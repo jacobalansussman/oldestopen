@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI  xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="grc">Ἱστορίαι</title>    
+            <author>Herodotus</author>
+            <editor>A.D. Godley</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent>about 258Kb</extent>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="1992">Perseus 1.0</date>
+            <idno type="filename">tlg0016.tlg001.perseus-grc2.xml</idno>
+            <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note anchored="true" place="unspecified">Text scanned at U. Chicago in 1988-9.  Basic tagging
+	done by EM, Scott Ettinger, Roger Travis.</note>
+         </notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <title>Herodotus</title>
+                  <editor>A.D. Godley</editor>
+                  <imprint>
+                     <pubPlace>Cambridge</pubPlace>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <publisher>William Heinemann Ltd.</publisher>
+                     <date type="printing">1920-1925</date>
+                  </imprint>
+               </monogr>
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>               
+               <ref target="https://archive.org/details/historiesvolumei00hero_249/page/n5/mode/2up">The Internet Archive</ref><!-- Volume 1 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_114/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 2 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_574/page/n10/mode/2up">The Internet Archive</ref><!-- Volume 3 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 4 -->
+              </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts Book and Chapter and Section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts Book and Chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts Book</p>
+            </cRefPattern>
+        </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n" n="chunk">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <creation>
+            <date from="-0450" to="-0425">5 c. B.C.</date>
+         </creation>
+         <langUsage>
+            <language ident="grc" usage="100">Greek
+	</language>
+            <language ident="eng">English
+      </language>
+         </langUsage>
+         <textClass/>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="19910801" who="EM">Revise DTDs and recheck texts.</change>
+         <change when="19920501" who="David Smith">Fixed capitalized words that had no accents and/or breathings. See the text log for an itemized list</change>
+         <change when="20151222" who="Bridget Almas">Converted to EpiDoc</change>
+         <change when="20151222" who="Bridget Almas">Bumped URN</change>
+         <change when="20180618" who="Gregory Crane">removed duplicated ἐκ in 7.26</change>
+         <change when="20220228" who="Alison Babeu">Updated bibliographic metadata</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (herodotus-histories-arithmetical-passages): Herodotus, Histories I.32 (Solon's count of the days in seventy years), II.109 (the Egyptian origin of geometry in the re-measurement of land), IV.85-86 (Darius at the Black Sea; the measurement of the Pontus in fathoms and stades) and V.52-54 (the stations and parasangs of the Royal Road from Sardis to Susa, and their conversion to stades and days), each chapter complete. Greek text of A. D. Godley's Loeb edition (1920-1925). Copied verbatim from PerseusDL canonical-greekLit data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 107, 108 and 109; each book div opening tag is copied from its source line (marked), the closing tag of each book div and of the edition div, body, text and TEI were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0016.tlg001.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source line 110 -->
+         <div type="textpart" subtype="book" n="1">
+<!-- source lines 642-686 -->
+            <div type="textpart" subtype="chapter" n="32">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">Σόλων μὲν δὴ εὐδαιμονίης δευτερεῖα ἔνεμε τούτοισι, Κροῖσος δὲ σπερχθεὶς εἶπε <q>ὦ ξεῖνε Ἀθηναῖε, ἡ δʼ ἡμετέρη εὐδαιμονίη οὕτω τοι ἀπέρριπται ἐς τὸ μηδὲν ὥστε οὐδὲ ἰδιωτέων ἀνδρῶν ἀξίους ἡμέας ἐποίησας;</q> ὁ δὲ εἶπε <q>ὦ Κροῖσε, ἐπιστάμενόν με τὸ θεῖον πᾶν ἐὸν φθονερόν τε καὶ ταραχῶδες ἐπειρωτᾷς ἀνθρωπηίων πρηγμάτων πέρι.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+                     <q rend="merge">ἐν γὰρ τῷ μακρῷ χρόνῳ πολλὰ μὲν ἐστὶ ἰδεῖν τὰ μή τις ἐθέλει, πολλὰ δὲ καὶ παθεῖν.  ἐς γὰρ ἑβδομήκοντα ἔτεα οὖρον τῆς ζόης ἀνθρώπῳ προτίθημι.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+                     <q rend="merge">οὗτοι ἐόντες ἐνιαυτοὶ ἑβδομήκοντα παρέχονται ἡμέρας διηκοσίας καὶ πεντακισχιλίας καὶ δισμυρίας, ἐμβολίμου μηνὸς μὴ γινομένου· εἰ  δὲ δὴ ἐθελήσει τοὔτερον τῶν ἐτέων μηνὶ μακρότερον γίνεσθαι, ἵνα δὴ αἱ ὧραι συμβαίνωσι παραγινόμεναι ἐς τὸ δέον, μῆνες μὲν παρὰ τὰ ἑβδομήκοντα ἔτεα οἱ ἐμβόλιμοι γίνονται τριήκοντα πέντε, ἡμέραι δὲ ἐκ τῶν μηνῶν τούτων χίλιαι πεντήκοντα.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="4">
+                  <p>
+                     <q rend="merge">τουτέων τῶν ἁπασέων ἡμερέων τῶν ἐς τὰ ἑβδομήκοντα ἔτεα, ἐουσέων πεντήκοντα καὶ διηκοσιέων καὶ ἑξακισχιλιέων καὶ δισμυριέων, ἡ ἑτέρη αὐτέων τῇ ἑτέρῃ ἡμέρῃ τὸ παράπαν οὐδὲν ὅμοιον προσάγει πρῆγμα.  οὕτω ὦν Κροῖσε πᾶν ἐστὶ ἄνθρωπος συμφορή.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="5">
+                  <p>
+                     <q rend="merge">ἐμοὶ δὲ σὺ καὶ πλουτέειν μέγα φαίνεαι καὶ βασιλεὺς πολλῶν εἶναι ἀνθρώπων· ἐκεῖνο δὲ τὸ εἴρεό με, οὔκω σε ἐγὼ λέγω, πρὶν τελευτήσαντα καλῶς τὸν αἰῶνα πύθωμαι. οὐ γάρ τι ὁ μέγα πλούσιος μᾶλλον τοῦ ἐπʼ ἡμέρην ἔχοντος ὀλβιώτερος ἐστί, εἰ μή οἱ τύχη ἐπίσποιτο πάντα καλὰ ἔχοντα εὖ τελευτῆσαὶ τὸν βίον. πολλοὶ μὲν γὰρ ζάπλουτοι ἀνθρώπων ἀνόλβιοι εἰσί, πολλοὶ δὲ μετρίως ἔχοντες βίου εὐτυχέες.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="6">
+                  <p>
+                     <q rend="merge">ὁ μὲν δὴ μέγα πλούσιος ἀνόλβιος δὲ δυοῖσι προέχει τοῦ εὐτυχέος μοῦνον, οὗτος δὲ τοῦ πλουσίου καὶ ἀνόλβου πολλοῖσι· ὃ μὲν ἐπιθυμίην ἐκτελέσαι καί ἄτην μεγάλην προσπεσοῦσαν ἐνεῖκαι δυνατώτερος, ὁ δὲ τοῖσιδε προέχει ἐκείνου· ἄτην μὲν καὶ ἐπιθυμίην οὐκ ὁμοίως δυνατὸς ἐκείνῳ ἐνεῖκαι, ταῦτα δὲ ἡ εὐτυχίη οἱ ἀπερύκει, ἄπηρος δὲ ἐστί, ἄνουσος, ἀπαθὴς κακῶν, εὔπαις, εὐειδής.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="7">
+                  <p>
+                     <q rend="merge">εἰ δὲ πρὸς τούτοισι ἔτι τελευτήσῃ τὸν βίον εὖ, οὗτος ἐκεῖνος τὸν σὺ ζητέεις, ὁ ὄλβιος κεκλῆσθαι ἄξιος ἐστί· πρὶν δʼ ἂν τελευτήσῃ, ἐπισχεῖν, μηδὲ καλέειν κω ὄλβιον ἀλλʼ εὐτυχέα.</q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="8">
+                  <p>
+                     <q rend="merge">τὰ πάντα μέν νυν ταῦτα  συλλαβεῖν ἄνθρωπον ἐόντα ἀδύνατον ἐστί, ὥσπερ χωρῇ οὐδεμία καταρκέει πάντα ἑωυτῇ παρέχουσα, ἀλλὰ ἄλλο μὲν ἔχει ἑτέρου δὲ ἐπιδέεται· ἣ δὲ ἂν τὰ πλεῖστα ἔχῃ, αὕτη ἀρίστη.  ὣς δὲ καὶ ἀνθρώπου σῶμα ἓν οὐδὲν αὔταρκες ἐστί· τὸ μὲν γὰρ ἔχει, ἄλλου δὲ ἐνδεές ἐστι· </q>
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="9">
+                  <p>
+                     <q rend="merge">ὃς δʼ ἂν αὐτῶν πλεῖστα ἔχων διατελέῃ καὶ ἔπειτα τελευτήσῃ εὐχαρίστως τὸν βίον, οὗτος παρʼ ἐμοὶ τὸ οὔνομα τοῦτο ὦ βασιλεῦ δίκαιος ἐστὶ φέρεσθαι.  σκοπέειν δὲ χρὴ παντὸς χρήματος τὴν τελευτήν, κῇ ἀποβήσεται· πολλοῖσι γὰρ δὴ ὑποδέξας ὄλβον ὁ θεὸς προρρίζους ἀνέτρεψε.</q> </p>
+               </div>
+            </div>
+<!-- added -->
+</div>
+<!-- source line 4029 -->
+         <div type="textpart" subtype="book" n="2">
+<!-- source lines 5952-5968 -->
+            <div type="textpart" subtype="chapter" n="109">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">τούτων μὲν δὴ εἵνεκα κατετμήθη ἡ Αἴγυπτος. κατανεῖμαι δὲ τὴν χώρην Αἰγυπτίοισι ἅπασι τοῦτον ἔλεγον τὸν βασιλέα, κλῆρον ἴσον ἑκάστῳ τετράγωνον διδόντα, καὶ ἀπὸ τούτου τὰς προσόδους ποιήσασθαι, ἐπιτάξαντα ἀποφορὴν ἐπιτελέειν κατʼ ἐνιαυτόν.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+εἰ δὲ τινὸς τοῦ κλήρου ὁ ποταμός τι παρέλοιτο, ἐλθὼν ἂν πρὸς αὐτὸν ἐσήμαινε τὸ γεγενημένον· ὁ δὲ ἔπεμπε τοὺς ἐπισκεψομένους καὶ ἀναμετρήσοντας ὅσῳ ἐλάσσων ὁ χῶρος γέγονε, ὅκως τοῦ λοιποῦ κατὰ λόγον τῆς τεταγμένης ἀποφορῆς τελέοι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+δοκέει δέ μοι ἐνθεῦτεν γεωμετρίη εὑρεθεῖσα ἐς τὴν Ἑλλάδα ἐπανελθεῖν· πόλον μὲν γὰρ καὶ γνώμονα καὶ τὰ δυώδεκα μέρεα τῆς ἡμέρης παρὰ Βαβυλωνίων ἔμαθον οἱ Ἕλληνες.
+
+</p>
+               </div>
+            </div>
+<!-- added -->
+</div>
+<!-- source line 10368 -->
+         <div type="textpart" subtype="book" n="4">
+<!-- source lines 11744-11789 -->
+            <div type="textpart" subtype="chapter" n="85">
+               <div type="textpart" subtype="section" n="1">
+                  <p>
+καὶ οὗτοι μὲν ἀποσφαγέντες αὐτοῦ ταύτῃ ἐλείποντο· Δαρεῖος δὲ ἐπείτε πορευόμενος ἐκ Σούσων ἀπίκετο τῆς Καλχηδονίης ἐπὶ τὸν Βόσπορον ἵνα ἔζευκτο ἡ γέφυρα, ἐνθεῦτεν ἐσβὰς ἐς νέα ἔπλεε ἐπὶ τὰς Κυανέας καλευμένας, τὰς πρότερον πλαγκτὰς Ἕλληνες φασὶ εἶναι, ἑζόμενος δὲ ἐπὶ ῥίῳ ἐθηεῖτο τὸν Πόντον ἐόντα ἀξιοθέητον.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+πελαγέων γὰρ ἁπάντων πέφυκε θωμασιώτατος· τοῦ τὸ μὲν μῆκος στάδιοι εἰσὶ ἑκατὸν καὶ χίλιοι καὶ μύριοι, τὸ δὲ εὖρος, τῇ εὐρύτατος αὐτὸς ἑωυτοῦ, στάδιοι τριηκόσιοι καὶ τρισχίλιοι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+τούτου τοῦ πελάγεος τὸ στόμα ἐστὶ εὖρος τέσσερες στάδιοι· μῆκος δὲ, τοῦ στόματος ὁ αὐχήν, τὸ δὴ Βόσπορος κέκληται, κατʼ ὃ δὴ ἔζευκτο ἡ γέφυρα, ἐπὶ σταδίους εἴκοσι καὶ ἑκατόν ἐστι. τείνει δʼ ἐς τὴν Προποντίδα ὁ Βόσπορος·
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="4">
+                  <p>
+ἡ δὲ Προποντὶς ἐοῦσα εὖρος μὲν σταδίων πεντακοσίων, μῆκος δὲ τετρακοσίων καὶ χιλίων, καταδιδοῖ ἐς τὸν Ἑλλήσποντον ἐόντα στεινότητα μὲν ἑπτὰ σταδίους, μῆκος δὲ τετρακοσίους.  ἐκδιδοῖ δὲ ὁ Ἑλλήσποντος ἐς χάσμα πελάγεος τὸ δὴ Αἰγαῖον καλέεται. 
+
+</p>
+               </div>
+            </div>
+            <div type="textpart" subtype="chapter" n="86">
+               <div type="textpart" subtype="section" n="1">
+                  <p>
+μεμέτρηται δὲ ταῦτα ὧδε.  νηῦς ἐπίπαν  μάλιστα κῃ κατανύει ἐν μακρημερίῃ ὀργυιὰς  ἑπτακισμυρίας, νυκτὸς δὲ ἑξακισμυρίας.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+ἤδη ὦν  ἐς μὲν Φᾶσιν ἀπὸ τοῦ στόματος (τοῦτο γὰρ ἐστὶ  τοῦ Πόντου μακρότατον) ἡμερέων ἐννέα πλόος  ἐστὶ καὶ νυκτῶν ὀκτώ· αὗται ἕνδεκα μυριάδες καὶ  ἑκατὸν ὀργυιέων γίνονται, ἐκ δὲ τῶν ὀργυιέων τουτέων στάδιοι ἑκατὸν καὶ χίλιοι καὶ μύριοι  εἰσί.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+ἐς δὲ Θεμισκύρην τὴν ἐπὶ Θερμώδοντι  ποταμῷ ἐκ τῆς Σινδικῆς (κατὰ τοῦτο γὰρ ἐστὶ  τοῦ Πόντου εὐρύτατον) τριῶν τε ἡμερέων καὶ δύο νυκτῶν πλόος· αὗται δὲ τρεῖς μυριάδες καὶ τριήκοντα ὀργυιέων γίνονται, στάδιοι δὲ τριηκόσιοι καὶ τρισχίλιοι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="4">
+                  <p>
+ὁ μέν νυν Πόντος οὗτος καὶ Βόσπορός τε καὶ Ἑλλήσποντος οὕτω τέ μοι μεμετρέαται καὶ κατὰ τὰ εἰρημένα πεφύκασι, παρέχεται  δὲ καὶ λίμνην ὁ Πόντος οὗτος ἐκδιδοῦσαν ἐς αὐτὸν οὐ πολλῷ τεῳ ἐλάσσω ἑωυτοῦ, ἣ Μαιῆτίς τε καλέεται καὶ μήτηρ τοῦ Πόντου.  
+
+</p>
+               </div>
+            </div>
+<!-- added -->
+</div>
+<!-- source line 13742 -->
+         <div type="textpart" subtype="book" n="5">
+<!-- source lines 14491-14541 -->
+            <div type="textpart" subtype="chapter" n="52">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">ἔχει γὰρ ἀμφὶ τῇ ὁδῷ ταύτῃ ὧδε· σταθμοί τε πανταχῇ εἰσι βασιλήιοι καὶ καταλύσιες κάλλισται, διὰ οἰκεομένης τε ἡ ὁδὸς ἅπασα καὶ ἀσφαλέος. διὰ μέν γε Λυδίης καὶ Φρυγίης σταθμοὶ τείνοντες εἴκοσι εἰσί, παρασάγγαι δὲ τέσσερες καὶ ἐνενήκοντα καὶ ἥμισυ.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+ἐκδέκεται δὲ ἐκ τῆς Φρυγίης ὁ Ἅλυς ποταμός, ἐπʼ ᾧ πύλαι τε ἔπεισι, τὰς διεξελάσαι πᾶσα ἀνάγκη καὶ οὕτω διεκπερᾶν τὸν ποταμόν, καὶ φυλακτήριον μέγα ἐπʼ αὐτῷ. διαβάντι δὲ ἐς τὴν Καππαδοκίην καὶ ταύτῃ πορευομένῳ μέχρι οὔρων τῶν Κιλικίων σταθμοὶ δυῶν δέοντες εἰσὶ τριήκοντα, παρασάγγαι δὲ τέσσερες καὶ ἑκατόν. ἐπὶ δὲ τοῖσι τούτων οὔροισι διξάς τε πύλας διεξελᾷς καὶ διξὰ φυλακτήρια παραμείψεαι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+ταῦτα δὲ διεξελάσαντι καὶ διὰ τῆς Κιλικίης ὁδὸν ποιευμένῳ τρεῖς εἱσι σταθμοί, παρασάγγαι δὲ πεντεκαίδεκα καὶ ἥμισυ. οὖρος δὲ Κιλικίης καὶ τῆς Ἀρμενίης ἐστὶ ποταμὸς νηυσιπέρητος, τῷ οὔνομα Εὐφρήτης. ἐν δὲ τῇ Ἀρμενίῃ σταθμοὶ μὲν εἰσὶ καταγωγέων πεντεκαίδεκα, παρασάγγαι δὲ ἓξ καὶ πεντήκοντα καὶ ἥμισυ, καὶ φυλακτήριον ἐν αὐτοῖσι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="4">
+                  <p>
+ἐκ δὲ ταύτης τῆς Ἀρμενίης ἐς βάλλοντι ἐς τὴν Ματιηνὴν γῆν σταθμοί εἰσι τέσσερες καὶ τριήκοντα, παρασάγγαι δὲ ἑπτὰ καὶ τριήκοντα καὶ ἑκατόν. ποταμοὶ δὲ νηυσιπέρητοι τέσσερες διὰ ταύτης ῥέουσι, τοὺς πᾶσα ἀνάγκη διαπορθμεῦσαι ἐστί, πρῶτος μὲν Τίγρης, μετὰ δὲ δεύτερός τε καὶ τρίτος ὡυτὸς ὀνομαζόμενος, οὐκ ὡυτὸς ἐὼν ποταμὸς οὐδὲ ἐκ τοῦ αὐτοῦ ῥέων· ὁ μὲν γὰρ πρότερον αὐτῶν καταλεχθεὶς ἐξ Ἀρμενίων ῥέει, ὁ δʼ ὕστερον ἐκ Ματιηνῶν·
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="5">
+                  <p>
+ὁ δὲ τέταρτος τῶν ποταμῶν οὔνομα ἔχει Γύνδης, τὸν Κῦρος διέλαβε κοτὲ ἐς διώρυχας ἑξήκοντα καὶ τριηκοσίας.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="6">
+                  <p>
+ἐκ δὲ ταύτης ἐς τὴν Κισσίην χώρην μεταβαίνοντι ἕνδεκα σταθμοί, παρασάγγαι δὲ δύο καὶ τεσσεράκοντα καὶ ἥμισυ ἐστὶ ἐπὶ ποταμὸν Χοάσπην, ἐόντα καὶ τοῦτον νηυσιπέρητον· ἐπʼ ᾧ Σοῦσα πόλις πεπόλισται.
+
+</p>
+               </div>
+            </div>
+            <div type="textpart" subtype="chapter" n="53">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">οὗτοι οἱ πάντες σταθμοί εἰσι ἕνδεκα καὶ ἑκατόν. καταγωγαὶ μέν νυν σταθμῶν τοσαῦται εἰσὶ ἐκ Σαρδίων ἐς Σοῦσα ἀναβαίνοντι. εἰ δὲ ὀρθῶς μεμέτρηται ἡ ὁδὸς ἡ βασιληίη τοῖσι παρασάγγῃσι καὶ ὁ παρασάγγης δύναται τριήκοντα στάδια, ὥσπερ οὗτός γε δύναται ταῦτα, ἐκ Σαρδίων στάδια ἐστὶ ἐς τὰ βασιλήια τὰ Μεμνόνια καλεόμενα πεντακόσια καὶ τρισχίλια καὶ μύρια, παρασαγγέων ἐόντων πεντήκοντα καὶ τετρακοσίων. πεντήκοντα δὲ καὶ ἑκατὸν στάδια ἐπʼ ἡμέρῃ ἑκάστῃ διεξιοῦσι ἀναισιμοῦνται ἡμέραι ἀπαρτὶ ἐνενήκοντα.
+
+</p>
+               </div>
+            </div>
+            <div type="textpart" subtype="chapter" n="54">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">οὕτω τῷ Μιλησίῳ Ἀρισταγόρῃ εἴπαντι πρὸς Κλεομένεα τὸν Λακεδαιμόνιον εἶναι τριῶν μηνῶν τὴν ἄνοδον τὴν παρὰ βασιλέα ὀρθῶς εἴρητο. εἰ δέ τις τὸ ἀτρεκέστερον τούτων ἔτι δίζηται, ἐγὼ καὶ τοῦτο σημανέω· τὴν γὰρ ἐξ Ἐφέσου ἐς Σάρδις ὁδὸν δεῖ προσλογίσασθαι ταύτῃ.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+καὶ δὴ λέγω σταδίους εἶναι τοὺς πάντας ἀπὸ θαλάσσης τῆς Ἑλληνικῆς μέχρι Σούσων (τοῦτο γὰρ Μεμνόνειον ἄστυ καλέεται), τεσσεράκοντα καὶ τετρακισχιλίους καὶ μυρίους· οἱ γὰρ ἐξ Ἑφέσου ἐς Σάρδις εἰσὶ τεσσεράκοντα καὶ πεντακόσιοι στάδιοι, καὶ οὕτω τρισὶ ἡμέρῃσι μηκύνεται ἡ τρίμηνος ὁδός.
+
+</p>
+               </div>
+            </div>
+<!-- added -->
+</div>
+</div>
+</body>
+</text>
+</TEI>

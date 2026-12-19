@@ -1,0 +1,125 @@
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="lat">Facta et Dicta Memorabilia</title>
+        <author>Valerius Maximus</author>
+        <editor>Karl Friedrich Kempf</editor>	       
+        <funder n="org:Mellon">The Mellon Foundation</funder>
+      <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Bridget Almas</name>
+          <name>Lisa Cerrato</name>
+          <name>Rashmi Singhal</name>
+        </respStmt>
+        <respStmt>
+          <persName>Zach Himes</persName>
+          <orgName>Tufts University</orgName>
+          <resp>CTS and EpiDoc conversion</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+<publisher>Trustees of Tufts Universities</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+        <date type="release">2011-09-12</date>
+</publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Valerius Maximus</author>
+            <title xml:lang="lat">Factorum et dictorum memorabilium libri novem
+              cum Iulii Paridis et Ianuarii Nepotiani epitomis</title>            
+            <editor>Karl Friedrich Kempf</editor>            
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1888</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+        <list><item>Keyboarding</item></list></sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <refsDecl n="CTS">
+        <cRefPattern n="section"
+          matchPattern="(\w+).(\w+).(\w+)" 
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+          <p>This pointer pattern extracts book and chapter and section</p>
+        </cRefPattern>
+        <cRefPattern n="chapter"
+          matchPattern="(\w+).(\w+)"
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts book and chapter</p>
+        </cRefPattern>
+        <cRefPattern n="book"
+          matchPattern="(\w+)"
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts book</p>
+        </cRefPattern>
+      </refsDecl>
+      <refsDecl>
+        <refState unit="book" delim="."/>
+        <refState unit="chapter" delim="."/>
+        <refState unit="section"/>
+      </refsDecl>
+        <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>	
+
+    <profileDesc>
+      <langUsage>
+	<language ident="lat">Latin</language>
+	<language ident="grc">Greek</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change><change who="Zach Himes" when="2015-11-13">Converted to TEI P5 and EpiDoc</change></revisionDesc>
+  </teiHeader>
+
+  <text xml:lang="lat"><body xml:base="urn:cts:latinLit:phi1038.phi001.perseus-lat1"><div type="edition" xml:lang="lat">
+<!-- Excerpt for Oldest Open (sulpicius-gallus-on-eclipses): Valerius Maximus, Facta et dicta memorabilia VIII.11 (quam magni effectus artium sint), preface and section 1: Sulpicius Gallus, legate of L. Paullus against Perseus, reassures the army after the sudden lunar eclipse 'de caeli ratione et siderum natura peritissime disputando'. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" n="8" subtype="book">
+<head>LIBER OCTAVVS</head> 
+<div type="textpart" n="11" subtype="chapter">
+
+
+<div type="textpart" n="pr" subtype="section">
+<head>QVAM MAGNI EFFECTVS ARTIVM SINT</head> 
+<p>Effectus etiam artium † recognosci posse aliquid 
+adferre uoluptatis, protinusque et quam utiliter
+excogitatae sint patebit, et memoratu dignae res lucido 
+in loco reponentur et labor in iis edendis suo fructu 
+non carebit. 
+</p></div>
+<div type="textpart" n="1" subtype="section">
+<p>Sulpicii Galli maximum in omni genere
+litterarum percipiendo studium plurimum rei publicae 
+profuit: nam cum L. Pauli bellum aduersum regem 
+Persen gerentis legatus esset, ac serena nocte subito 
+luna defecisset, eoque uelut diro quodam monstro 
+per<add>ter</add>ritus exercitus noster manus cum hoste
+conserendi fiduciam amisisset, de caeli ratione et
+siderum natura peritissime disputando alacrem eum 
+in aciem misit. itaque inclytae illi Paulianae
+uictoriae liberales artes Galli aditum dederunt, quia, nisi <pb/> 
+ille metum nostrorum militum uicisset, imperator 
+uincere hostes non potuisset. 
+</p></div>
+</div></div>
+</div></body></text></TEI>

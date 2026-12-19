@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Odyssey</title>
+                <editor role="translator">Augustus Taber Murray</editor>
+                <author>Homer</author>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            <extent>about 424Kb</extent>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note anchored="true">Text scanned at U. Chicago in 1989. Basic SGML tagging by
+                    Scott Ettinger.</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Homer</author>
+                        <title>The Odyssey</title>
+                        <editor role="translator">A. T. Murray</editor>
+                        <imprint>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann, Ltd.</publisher>
+                            <pubPlace>New York</pubPlace>
+                            <publisher>G.P. Putnam's Sons</publisher>
+                            <date>1919</date>
+                        </imprint>
+                        <biblScope unit="volume">1-2</biblScope>
+                    </monogr>
+                    <series>
+                        <title>Loeb Classical Library</title>
+                    </series>
+                    <ref target="http://www.archive.org/details/odysseymurray01homeuoft">Internet
+                        Archive</ref><!-- Volume 1 -->
+                    <ref
+                        target="https://archive.org/details/odysseywithengli02home/page/n7/mode/2up">Internet
+                        Archive</ref><!-- Volume 2 -->
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="card" matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and card</p>
+                </cRefPattern>
+                <cRefPattern n="book" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl xml:id="CTS">
+                <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                        <citeStructure unit="card" delim="." match="div[@subtype='card']" use="@n"
+                            n="chunk" />
+                    </citeStructure>
+                </citeStructure>
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="19901001" who="Nancy Sultan">Put in card breaks.</change>
+            <change when="19910301" who="Chiara Thayer">Proofread text</change>
+            <change when="19990801" who="EM">Revise DTDs and recheck texts.</change>
+            <change when="200151216" who="Bridget Almas">Convert to Valid Epidoc</change>
+            <change when="200151216" who="Bridget Almas">Bumped URN to eng3</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (homer-odyssey-counting-passages): A. T. Murray's English prose translation of Homer, Odyssey (Loeb Classical Library, 1919), as encoded by the Perseus Digital Library (canonical-greekLit tlg0012.tlg002.perseus-eng3). The translation is divided into Perseus 'cards', so whole cards are kept: Book IV cards 398 and 435 (lines 398-480: Eidothea's instructions, with Proteus counting the seals 'by fives', and the ambush in which he counts them) and Book XII card 111 (lines 111-152: Circe on the cattle and sheep of the Sun, seven herds of each with fifty in each). The teiHeader above is the source's, unchanged. The opening tags of text, body, the translation div and the two book divs are copied from source lines 96-98, 1561 and 6100, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="eng">
+        <body xml:base="urn:cts:greekLit:tlg0012.tlg002.perseus-eng3">
+            <div n="urn:cts:greekLit:tlg0012.tlg002.perseus-eng3" type="translation" xml:lang="eng">
+                <div type="textpart" subtype="book" n="4">
+<!-- source lines 1979-2062 -->
+                    <div type="textpart" subtype="card" n="398">
+                        <p> “So I spoke, and the beautiful goddess straightway made answer: ‘Then
+                            verily, stranger, will I frankly tell thee all.<milestone ed="p" n="400"
+                                unit="line" />When the sun hath reached mid-heaven, the unerring old
+                            man of the sea is wont to come forth from the brine at the breath of the
+                            West Wind, hidden by the dark ripple. And when he is come forth, he lies
+                            down to sleep in the hollow caves; and around him the seals, the brood
+                            of the fair daughter of the sea,<milestone ed="p" n="405" unit="line" />sleep
+                            in a herd, coming forth from the gray water, and bitter is the smell
+                            they breathe of the depths of the sea. Thither will I lead thee at break
+                            of day and lay you all in a row; for do thou choose carefully three of
+                            thy companions, who are the best thou hast in thy well-benched ships.<milestone
+                                ed="p" n="410" unit="line" />And I will tell thee all the wizard
+                            wiles of that old man. First he will count the seals, and go over them;
+                            but when he has told them all off by fives, and beheld them, he will lay
+                            himself down in their midst, as a shepherd among his flocks of sheep.
+                            Now so soon as you see him laid to rest,<milestone ed="p" n="415"
+                                unit="line" />thereafter let your hearts be filled with strength and
+                            courage, and do you hold him there despite his striving and struggling
+                            to escape. For try he will, and will assume all manner of shapes of all
+                            things that move upon the earth, and of water, and of wondrous blazing
+                            fire. Yet do ye hold him unflinchingly and grip him yet the more.<milestone
+                                ed="p" n="420" unit="line" />But when at length of his own will he
+                            speaks and questions thee in that shape in which you saw him laid to
+                            rest, then, hero, stay thy might, and set the old man free, and ask him
+                            who of the gods is wroth with thee, and of thy return, how thou mayest
+                            go over the teeming deep.’ <milestone ed="p" n="425" unit="line" />“So
+                            saying she plunged beneath the surging sea, but I went to my ships,
+                            where they stood on the sand, and many things did my heart darkly ponder
+                            as I went. But when I had come down to the ship and to the sea, and we
+                            had made ready our supper, and immortal night had come on,<milestone
+                                ed="p" n="430" unit="line" />then we lay down to rest on the shore
+                            of the sea. And as soon as early Dawn appeared, the rosy-fingered, I
+                            went along the shore of the broad-wayed sea, praying earnestly to the
+                            gods; and I took with me three of my comrades, in whom I trusted most
+                            for every adventure.</p>
+                    </div>
+                    <div type="textpart" subtype="card" n="435">
+                        <p>
+                            <milestone ed="p" n="435" unit="line" />“She meanwhile had plunged
+                            beneath the broad bosom of the sea, and had brought forth from the deep
+                            the skins of four seals, and all were newly flayed; and she devised a
+                            plot against her father. She had scooped out lairs in the sand of the
+                            sea, and sat waiting; and we came very near to her,<milestone ed="p"
+                                n="440" unit="line" />and she made us to lie down in a row, and cast
+                            a skin over each. Then would our ambush have proved most terrible, for
+                            terribly did the deadly stench of the brine-bred seals distress us—who
+                            would lay him down by a beast of the sea?—but she of herself delivered
+                            us, and devised a great boon;<milestone ed="p" n="445" unit="line" />she
+                            brought and placed ambrosia of a very sweet fragrance beneath each man's
+                            nose, and destroyed the stench of the beast. So all the morning we
+                            waited with steadfast heart, and the seals came forth from the sea in
+                            throngs. These then laid them down in rows along the shore of the sea,<milestone
+                                ed="p" n="450" unit="line" />and at noon the old man came forth from
+                            the sea and found the fatted seals; and he went over all, and counted
+                            their number. Among the creatures he counted us first, nor did his heart
+                            guess that there was guile; and then he too laid him down. Thereat we
+                            rushed upon him with a shout, and<milestone ed="p" n="455" unit="line" />threw
+                            our arms about him, nor did that old man forget his crafty wiles. Nay,
+                            at the first he turned into a bearded lion, and then into a serpent, and
+                            a leopard, and a huge boar; then he turned into flowing water, and into
+                            a tree, high and leafy; but we held on unflinchingly with steadfast
+                            heart.<milestone ed="p" n="460" unit="line" />But when at last that old
+                            man, skilled in wizard arts, grew weary, then he questioned me, and
+                            spoke, and said: “‘Who of the gods, son of Atreus, took counsel with
+                            thee that thou mightest lie in wait for me, and take me against my will?
+                            Of what hast thou need?’ “So he spoke, and I made answer, and said:<milestone
+                                ed="p" n="465" unit="line" />‘Thou knowest, old man—why dost thou
+                            seek to put me off with this question?—how long a time I am pent in this
+                            isle, and can find no sign of deliverance, and my heart grows faint
+                            within me. But do thou tell me—for the gods know all things—who of the
+                            immortals fetters me here, and has hindered me from my path, and tell me<milestone
+                                ed="p" n="470" unit="line" />of my return, how I may go over the
+                            teeming deep.’ “So I spoke, and he straightway made answer, and said:
+                            ‘Nay, surely thou oughtest to have made fair offerings to Zeus and the
+                            other gods before embarking, that with greatest speed thou mightest have
+                            come to thy country, sailing over the wine-dark sea.<milestone ed="p"
+                                n="475" unit="line" />For it is not thy fate to see thy friends, and
+                            reach thy well-built house and thy native land, before that thou hast
+                            once more gone to the waters of <placeName key="tgn,7016833">Aegyptus</placeName>,
+                            the heaven-fed river, and hast offered holy hecatombs to the immortal
+                            gods who hold broad heaven.<milestone ed="p" n="480" unit="line" />Then
+                            at length shall the gods grant thee the journey thou desirest.’</p>
+                    </div>
+</div>
+                <div type="textpart" subtype="book" n="12">
+<!-- source lines 6211-6250 -->
+                    <div type="textpart" subtype="card" n="111">
+                        <p> “So she spoke, but I made answer and said:‘Come, I pray thee, goddess,
+                            tell me this thing truly, if in any wise I might escape from fell
+                            Charybids, and ward off that other, when she works harm to my comrades.’ <milestone
+                                ed="p" n="115" unit="line" />“So I spoke, and the beautiful goddess
+                            answered and said: ‘Rash man, lo, now again thy heart is set on the
+                            deeds of war and on toil. Wilt thou not yield even to the immortal gods?
+                            She is not mortal, but an immortal bane, dread, and dire, and fierce,
+                            and not to be fought with;<milestone ed="p" n="120" unit="line" />there
+                            is no defence; to flee from her is bravest. For if thou tarriest to arm
+                            thyself by the cliff, I fear lest she may again dart forth and attack
+                            thee with as many heads and seize as many men as before. Nay, row past
+                            with all thy might, and call upon Crataiis,<milestone ed="p" n="125"
+                                unit="line" />the mother of Scylla, who bore her for a bane to
+                            mortals. Then will she keep her from darting forth again. “‘And thou
+                            wilt come to the isle Thrinacia. There in great numbers feed the kine of
+                            Helios and his goodly flocks, seven herds of kine and as many fair
+                            flocks of sheep,<milestone ed="p" n="130" unit="line" />and fifty in
+                            each. These bear no young, nor do they ever die, and goddesses are their
+                            shepherds, fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful
+                            Neaera bore to Helios Hyperion. These their honored mother, when she had
+                            borne and reared them,<milestone ed="p" n="135" unit="line" />sent to
+                            the isle Thrinacia to dwell afar, and keep the flocks of their father
+                            and his sleek kine. If thou leavest these unharmed and heedest thy
+                            homeward way, verily ye may yet reach <placeName key="tgn,1007519">
+                            Ithaca</placeName>, though in evil plight. But if thou harmest them,
+                            then I foretell ruin<milestone ed="p" n="140" unit="line" />for thy ship
+                            and for thy comrades, and even if thou shalt thyself escape, late shalt
+                            thou come home and in evil case, after losing all thy comrades.’ “So she
+                            spoke, and presently came golden-throned Dawn. Then the beautiful
+                            goddess departed up the island, but I went to the ship and roused my
+                            comrades<milestone ed="p" n="145" unit="line" />themselves to embark and
+                            to loose the stern cables. So they went on board straightway and sat
+                            down upon the benches, and sitting well in order smote the grey sea with
+                            their oars. And for our aid in the wake of our dark-prowed ship a fair
+                            wind that filled the sail, a goodly comrade, was sent<milestone ed="p"
+                                n="150" unit="line" />by fair-tressed Circe, dread goddess of human
+                            speech. So when we had straightway made fast all the tackling throughout
+                            the ship we sat down, but the wind and the helmsman guided the ship.</p>
+                    </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

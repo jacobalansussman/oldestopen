@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title>Phaedo</title>
+                <author>Plato</author> 
+                <editor role="translator">Harold North Fowler</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+		          <principal>Gregory Crane</principal>
+		          <respStmt>
+		             <resp>Prepared under the supervision of</resp>
+		             <name>Lisa Cerrato</name>
+		           <name>William Merrill</name>
+		             <name>Elli Mylonas</name>
+		             <name>David Smith</name>
+		          </respStmt> 
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder> 
+         </titleStmt>
+             
+         <publicationStmt>
+		          <publisher>Trustees of Tufts University</publisher>
+		          <pubPlace>Medford, MA</pubPlace>
+             <authority>Perseus Project</authority>
+             <date type="release">1996</date>
+             <availability>
+                 <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                 <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+             </availability>
+         </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title>Plato in Twelve Volumes</title>
+                        <editor role="translator">Harold North Fowler</editor>
+                        <editor>Walter Rangeley Maitland Lamb</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, MA</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <date>1914</date>
+                            <note>volumes renumbered in various printings</note>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/in.ernet.dli.2015.102296/page/n211/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+                    <p>This pointer pattern extracts section</p>
+                </cRefPattern>
+            </refsDecl>
+
+            <!--<refsDecl doctype="TEI.2">
+              
+                <state unit="section"/>
+            </refsDecl>
+           <<refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="page"/>
+            </refsDecl> -->
+
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+            <particDesc>
+                <person><persName>Echecrates</persName></person>
+                <person><persName>Phaedo</persName></person>
+                 <person><persName>Apollodorus</persName></person>
+                 <person><persName>Socrates</persName></person>
+                 <person><persName>Cebes</persName></person>
+                 <person><persName>Simmias</persName></person>
+                 <person><persName>Crito</persName></person>
+                 <person><persName>The Servant of the Eleven</persName></person>
+            </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+           <change when="2017-03-28" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags</change>
+           <change when="2013-10-01" who="Stella Dee">Converted section milestones to divs.</change>
+           <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+        </revisionDesc>
+
+    </teiHeader>
+   <text xml:lang="eng">
+       
+            <body xml:base="urn:cts:greekLit:tlg0059.tlg004.perseus-eng2">
+                <div n="urn:cts:greekLit:tlg0059.tlg004.perseus-eng2" type="translation" xml:lang="eng">
+            <head>Phaedo</head>
+
+<!-- Oldest Open excerpt: Fowler's English translation of the same pages (Plato, Phaedo, Perseus sections 104-105 (end of 103e to 105e: three and five are always odd, two and four always even, every number odd or even, 104a-105c)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg004/tlg0059.tlg004.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="104">  
+                        <p><said who="#Phaedo" rend="merge"><label>Phaedo.</label> 
+                            <milestone ed="P" unit="para"/><q type="spoken">But is this the only thing so called (for this is
+                    what I mean to ask), or is there something else, which is not <milestone unit="page" resp="Stephanus" n="104"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="104a"/>
+            identical with the
+                    odd but nevertheless has a right to the name of odd in addition to its own name,
+                    because it is of such a nature that it is never separated from the odd? I mean,
+                    for instance, the number three, and there are many other examples. Take the case
+                    of three; do you not think it may always be called by its own name and also be
+                    called odd, which is not the same as three? Yet the number three and the number
+                    five and half of numbers in general are so constituted, that each of them is odd
+                        
+         
+         <milestone unit="section" resp="Stephanus" n="104b"/>
+            though not identified with the idea of
+                    odd. And in the same way two and four and all the other series of numbers are
+                    even, each of them, though not identical with evenness. Do you agree, or
+                        not?</q><milestone ed="P" unit="para"/><q type="spoken">Of course,</q> he
+                        replied.<milestone ed="P" unit="para"/><q type="spoken">Now see what I want to make
+                    plain. This is my point, that not only abstract opposites exclude each other,
+                    but all things which, although not opposites one to another, always contain
+                    opposites; these also, we find, exclude the idea which is opposed to the idea
+                    contained in them, 
+         
+         <milestone unit="section" resp="Stephanus" n="104c"/>
+            and when it approaches
+                    they either perish or withdraw. We must certainly agree that the number three
+                    will endure destruction or anything else rather than submit to becoming even,
+                    while still remaining three, must we not?</q><milestone ed="P" unit="para"/><q type="spoken">Certainly,</q> said Cebes.<milestone ed="P" unit="para"/><q type="spoken">But
+                    the number two is not the opposite of the number three.</q><milestone ed="P" unit="para"/><q type="spoken">No.</q><milestone ed="P" unit="para"/><q type="spoken">Then not
+                    only opposite ideas refuse to admit each other when they come near, but certain
+                    other things refuse to admit the approach of opposites.</q><milestone ed="P" unit="para"/><q type="spoken">Very true,</q> he said.<milestone ed="P" unit="para"/><q type="spoken">Shall we then,</q> said Socrates, <q type="spoken">determine if we can, what
+                    these are?</q><milestone ed="P" unit="para"/><q type="spoken">Certainly.</q>
+                        
+         
+         <milestone unit="section" resp="Stephanus" n="104d"/>
+            <q type="spoken">Then, Cebes, will they be those
+                    which always compel anything of which they take possession not only to take
+                    their form but also that of some opposite?</q><milestone ed="P" unit="para"/><q type="spoken">What do you mean?</q><milestone ed="P" unit="para"/><q type="spoken">Such
+                    things as we were speaking of just now. You know of course that those things in
+                    which the number three is an essential element must be not only three but also
+                        odd.</q><milestone ed="P" unit="para"/><q type="spoken">Certainly.</q><milestone ed="P" unit="para"/><q type="spoken">Now such a thing can never admit the idea which
+                    is the opposite of the concept which produces this result.</q><milestone ed="P" unit="para"/><q type="spoken">No, it cannot.</q><milestone ed="P" unit="para"/><q type="spoken">But the result was produced by the concept of the
+                        odd?</q><milestone ed="P" unit="para"/><q type="spoken">Yes.</q><milestone ed="P" unit="para"/><q type="spoken">And the opposite of this is the idea 
+         
+         <milestone unit="section" resp="Stephanus" n="104e"/>
+            of the even?</q><milestone ed="P" unit="para"/><q type="spoken">Yes.</q><milestone ed="P" unit="para"/><q type="spoken">Then the idea of
+                    the even will never be admitted by the number three.</q><milestone ed="P" unit="para"/><q type="spoken">No.</q><milestone ed="P" unit="para"/><q type="spoken">Then
+                    three has no part in the even.</q><milestone ed="P" unit="para"/><q type="spoken">No,
+                    it has none.</q><milestone ed="P" unit="para"/><q type="spoken">Then the number three
+                            is uneven.</q><milestone ed="P" unit="para"/><q type="spoken">Yes.</q></said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="105">  
+<p><said who="#Phaedo" rend="merge"><label>Phaedo.</label> 
+                            <milestone ed="P" unit="para"/><q type="spoken">Now I propose to determine what things, without
+                    being the opposites of something, nevertheless refuse to admit it, as the number
+                    three, though it is not the opposite of the idea of even, nevertheless refuses
+                    to admit it, but always brings forward its opposite against it, and <milestone unit="page" resp="Stephanus" n="105"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="105a"/>
+            as the number two
+                    brings forward the opposite of the odd and fire that of cold, and so forth, for
+                    there are plenty of examples. Now see if you accept this statement: not only
+                    will opposites not admit their opposites, but nothing which brings an opposite
+                    to that which it approaches will ever admit in itself the oppositeness of that
+                    which is brought. Now let me refresh your memory; for there is no harm in
+                    repetition. The number five will not admit the idea of the even, nor will ten,
+                    the double of five, admit the idea of the odd. Now ten is not itself an
+                    opposite, and yet it will not admit the idea of the odd; 
+         
+         <milestone unit="section" resp="Stephanus" n="105b"/>
+            and so one-and-a-half and other mixed fractions and
+                    one-third and other simple fractions reject the idea of the whole. Do you go
+                    with me and agree to this?</q><milestone ed="P" unit="para"/><q type="spoken">Yes, I
+                    agree entirely,</q> he said, <q type="spoken">and am with you.</q><milestone ed="P" unit="para"/><q type="spoken">Then,</q> said Socrates, <q type="spoken">please begin again at
+                    the beginning. And do not answer my questions in their own words, but do as I
+                    do. I give an answer beyond that safe answer which I spoke of at first, now that
+                    I see another safe reply deduced from what has just been said. If you ask me
+                    what causes anything in which it is to be hot, I will not give 
+         
+         <milestone unit="section" resp="Stephanus" n="105c"/>
+            you that safe but stupid answer and say that it is
+                    heat, but I can now give a more refined answer, that it is fire; and if you ask,
+                    what causes the body in which it is to be ill, I shall not say illness, but
+                    fever; and if you ask what causes a number in which it is to be odd, I shall not
+                    say oddness, but the number one, and so forth. Do you understand sufficiently
+                    what I mean?</q><milestone ed="P" unit="para"/><q type="spoken">Quite
+                    sufficiently,</q> he replied.<milestone ed="P" unit="para"/><q type="spoken">Now
+                    answer,</q> said he. <q type="spoken">What causes the body in which it is to be
+                        alive?</q><milestone ed="P" unit="para"/><q type="spoken">The soul,</q> he
+                    replied. 
+         
+         <milestone unit="section" resp="Stephanus" n="105d"/>
+            <q type="spoken">Is this always the
+                        case?</q><milestone ed="P" unit="para"/><q type="spoken">Yes,</q> said he,
+                    <q type="spoken">of course.</q><milestone ed="P" unit="para"/><q type="spoken">Then if the soul
+                    takes possession of anything it always brings life to it?</q><milestone ed="P" unit="para"/><q type="spoken">Certainly,</q> he said.<milestone ed="P" unit="para"/><q type="spoken">Is there anything that is the opposite of
+                        life?</q><milestone ed="P" unit="para"/><q type="spoken">Yes,</q> said
+                        he.<milestone ed="P" unit="para"/><q type="spoken">What?</q><milestone ed="P" unit="para"/><q type="spoken">Death.</q><milestone ed="P" unit="para"/><q type="spoken">Now
+                    the soul, as we have agreed before, will never admit the opposite of that which
+                    it brings with it.</q><milestone ed="P" unit="para"/><q type="spoken">Decidedly
+                    not,</q> said Cebes.<milestone ed="P" unit="para"/><q type="spoken">Then what do we now
+                    call that which does not admit the idea of the even?</q><milestone ed="P" unit="para"/><q type="spoken">Uneven,</q> said he.<milestone ed="P" unit="para"/><q type="spoken">And those which do not admit justice and music?</q> 
+         
+         <milestone unit="section" resp="Stephanus" n="105e"/>
+            <q type="spoken">Unjust,</q> he replied, <q type="spoken">and
+                        unmusical.</q><milestone ed="P" unit="para"/><q type="spoken">Well then what do we
+                    call that which does not admit death?</q><milestone ed="P" unit="para"/><q type="spoken">Deathless or immortal,</q> he said.<milestone ed="P" unit="para"/><q type="spoken">And the soul does not admit death?</q><milestone ed="P" unit="para"/><q type="spoken">No.</q><milestone ed="P" unit="para"/><q type="spoken">Then the soul is
+                        immortal.</q><milestone ed="P" unit="para"/><q type="spoken">Yes.</q><milestone ed="P" unit="para"/><q type="spoken">Very well,</q> said he. <q type="spoken">Shall we say
+                    then that this is proved?</q><milestone ed="P" unit="para"/><q type="spoken">Yes, and
+                            very satisfactorily, Socrates.</q></said></p></div>
+</div>  
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,51 @@
+id: nicomachus-introduction-to-arithmetic-ii-5-1
+title: What do superparticulars and multiples compose?
+statement: Sesquialter then sesquitertian compound to a double (both orders) and every double resolves into them; for n ≥ 2, n-fold then (n+1)/n compound to (n+1)-fold (both orders) and every (n+1)-fold resolves into them.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.5.1-4 (p.68-70)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.5.1-4 (p.68-70). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἐπὶ τὰ τῆς εἰςαγωγῆς ἀκόλουθα. οἱ πρῶτοι τοίνυν
+    τοῦ ἐπιμορίου δύο λόγοι συλληφθέντες εἰς τὸ αὐτὸ
+    γεννῶσι τὸν τοῦ πολλαπλασίου πρῶτον λόγον, τουτέστι
+
+    τὸν διπλάσιον· πᾶς γὰρ διπλάσιος σύστημα
+    ἔσται ἡμιολίου καὶ ἐπιτρίτου καὶ πᾶς ἡμιόλιος καὶ
+    ἐπίτριτος συντεθέντες ἀποδοτικοὶ ἑνὸς διπλασίου
+    πάντως ἔσονται· οἷον ἐπεὶ ὁ γ ἡμιόλιος τοῦ β, ὁ δὲ
+    δ ἐπίτριτος τοῦ γ, ἔσται τοῦ β ὁ δ διπλάσιος σύνθετος
+
+    ὢν ἐξ ἡμιολίου καὶ ἐπιτρίτου· πάλιν ἐπεὶ ὁ Ϛ
+    διπλάσιός ἐστι τοῦ γ, εὑρήσομεν ἀνὰ μέσον αὐτῶν
+    ἀριθμόν τινα τεταγμένον, ὃς ἐξ ἀνάγκης πρὸς μὲν
+    τὸν ἕτερον τὸν ἐπίτριτον σώζει λόγον, πρὸς δὲ τὸν
+    λοιπὸν τὸν ἡμιόλιον· ὁ γοῦν δ ἀνὰ μέσον κείμενος
+
+    τοῦ Ϛ καὶ τοῦ γ πρὸς μὲν τὸν γ ἀποδίδωσι λόγον
+
+     ἐπίτριτον, πρὸς …
+  translation: "The first two superparticulars together make the first multiple, the double: every double is a system of sesquialter and sesquitertian, and these compounded give a double, as 3 sesquialter of 2 and 4 sesquitertian of 3 make 4 double of 2; again 6 double of 3 has the mean 4. From double and sesquialter a triple necessarily arises (12 of 6, 18 of 12; or 9 of 6 and 18 of 9), and into them it is resolved (6 of 2 with mean 3); the triple with the sesquitertian makes the quadruple, the quadruple with the sesquiquartan the quintuple, and so forever."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n * (n+1)/n = n+1 Checked in Lean (OldestOpen.Listed.r3u40.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c14
+  resolution: OldestOpen.Listed.r3u40.c14_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The double's mean is taken as a rational (ratio reading, R8): 4x/3 is whole only when 3 divides x. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind states mostly the numeric examples and lacks the general compounding in both orders and the resolution of the double (R10, R17). A fresh independent statement is still needed."

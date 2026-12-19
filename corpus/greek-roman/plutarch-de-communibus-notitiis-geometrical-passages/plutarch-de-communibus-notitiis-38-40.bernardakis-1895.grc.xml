@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τῶν κοινῶν ἐννοιῶν πρὸς τοὺς Στωικοὺς</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Lucy Parr</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg138.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/284">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+<!-- <state unit="chapter" delim="."/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+ -->
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+</langUsage>
+<particDesc>
+<person>
+<persName>Λαμπρίας</persName>
+</person>
+<person>
+<persName>Διαδουμενος</persName>
+</person>
+</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Lucy Parr" when="2019-07-25">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, De communibus notitiis adversus Stoicos chapters 38-40 (1078E-1081C), copied verbatim from canonical-greekLit data/tlg0007/tlg138/tlg0007.tlg138.perseus-grc2.xml with its teiHeader; only the section divs outside this range were omitted. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-grc2">
+<pb xml:id="v.6.p.284"/>
+<div n="urn:cts:greekLit:tlg0007.tlg138.perseus-grc2" type="edition" xml:lang="grc">
+<div n="38" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-grc2" type="textpart"> 
+<p rend="indent"><said rend="merge" who="#Διαδουμενος"><label resp="perseus">ΔΙΑΔΟΥΜ.</label> καὶ μὴν παρὰ τὴν ἔννοιαν μήτʼ ἄκρον ἐν τῇ φύσει τῶν σωμάτων μήτε πρῶτον μήτʼ ἔσχατον μηδέν, εἰς ὃ λήγει τὸ μέγεθος τοῦ σώματος, ἀλλʼ ἀεί τι τοῦ ληφθέντος ἐπέκεινα φαινόμενον εἰς ἄπειρον <milestone n="15" unit="tlnum"/> <milestone n="1078f" unit="stephpage" xml:id="stephpage-1078f"/> καὶ ἀόριστον ἐμβάλλειν τὸ ὑποκείμενον. οὔτε γὰρ μεῖζον οὔτε ἔλαττον ἔσται νοεῖν ἕτερον ἑτέρου μέγεθος, εἰ τὸ προϊέναι τοῖς μέρεσιν ἐπʼ ἄπειρον ἀμφοτέροις συμβέβηκεν, ἀλλʼ ἀνισότητος αἴρεται φύσις ἀνίσων γὰρ νοουμένων, τὸ μὲν προαπολείπεται <milestone n="20" unit="tlnum"/> τοῖς ἐσχάτοις μέρεσι τὸ δὲ παραλλάττει καὶ περίεστι· μὴ οὔσης δʼ ἀνισότητος, ἕπεται μὴ ἀνωμαλίαν εἶναι μηδὲ τραχύτητα σώματος· ἀνωμαλία μὲν γάρ ἐστι μιᾶς ἐπιφανείας ἀνισότης πρὸς ἑαυτήν, <milestone n="1079a" unit="stephpage" xml:id="stephpage-1079a"/> τραχύτης δʼ ἀνωμαλία μετὰ σκληρότητος· ὧν οὐδὲν <milestone n="25" unit="tlnum"/> ἀπολείπουσιν οἱ σῶμα εἰς ἔσχατον μέρος 
+<pb xml:id="v.6.p.341"/> περαίνοντες ἀλλὰ πάντα πλήθει μερῶν ἐπʼ ἄπειρον ἐξάγοντες καίτοι πῶς οὐκ ἐναργές ἐστι τὸν ἄνθρωπον ἐκ πλειόνων συνεστηκέναι μορίων ἢ τὸν δάκτυλον τοῦ ἀνθρώπου, καὶ πάλιν τὸν κόσμον ἢ <milestone n="5" unit="tlnum"/> τὸν ἄνθρωπον; ταῦτα γὰρ ἐπίστανται καὶ διανοοῦνται πάντες, ἂν μὴ Στωικοὶ γένωνται γενόμενοι δὲ Στωικοὶ τἀναντία λέγουσι καὶ δοξάζουσιν, ὡς οὐκ ἔστιν ἐκ πλειόνων μορίων ὁ ἄνθρωπος ἢ ὁ δάκτυλος <milestone n="1079b" unit="stephpage" xml:id="stephpage-1079b"/> οὐδʼ ὁ κόσμος ἢ ὁ ἄνθρωπος· ἐπʼ ἄπειρον γὰρ ἡ <milestone n="10" unit="tlnum"/> τομὴ προάγει τὰ σώματα· τῶν δʼ ἀπείρων οὐδέν ἐστι πλέον οὐδʼ ἔλαττον οὐδʼ ὅλως ὑπερβάλλει πλῆθος, ἢ παύσεται τὰ μέρη τοῦ ὑπολειπομένου μεριζόμενα καὶ παρέχοντα πλῆθος ἐξ αὑτῶν ὁτισοῦν. </said></p> 
+<p rend="indent"> <said who="#Λαμπρίας"><label>ΛΑΜΠΡ.</label>  Πῶς οὖν ἀμύνονται ταύτας; τὰς ἀπορίας; <milestone n="15" unit="tlnum"/> </said></p> 
+<p rend="indent"> <said who="#Διαδουμενος"><label>ΔΙΑΔΟΥΜ.</label> . εὐμηχάνως κομιδῇ καὶ ἀνδρείως λέγει γὰρ ὁ Χρύσιππος <quote>ἐρωτωμένους ἡμᾶς, εἴ τινα ἔχομεν μέρη καὶ πόσα καὶ ἐκ τίνων συγκείμενα μερῶν καὶ πόσων, διαστολῇ χρήσεσθαι, τὸ μὲν ὁλοσχερὲς <milestone n="20" unit="tlnum"/> τιθέντας, ὡς ἐκ κεφαλῆς καὶ θώρακος καὶ σκελῶν συγκείμεθα τοῦτο γὰρ ἦν πᾶν τὸ ζητούμενον καὶ ἀπορούμενον ἐὰν δʼ ἐπὶ τὰ ἔσχατα μέρη <milestone n="1079c" unit="stephpage" xml:id="stephpage-1079c"/> τὸ ἐρωτᾶν προάγωσιν, οὐδέν</quote> φησὶ <quote>τῶν τοιούτων 
+<pb xml:id="v.6.p.342"/> ἐστὶν ὑποληπτέον, ἀλλὰ ῥητέον οὔτʼ ἔκ τινων συνεστάναι καὶ ὁμοίως οὔτʼ ἐξ ὁποσωνοῦν οὔτʼ ἐξ ἀπείρων οὔτʼ ἐκ πεπερασμένων.</quote> καί μοι δοκῶ ταῖς ἐκείνου κεχρῆσθαι λέξεσιν αὐταῖς, ὅπως συνίδῃς ὃν τρόπον <milestone n="5" unit="tlnum"/> διεφύλαττε τὰς κοινὰς ἐννοίας, κελεύων ἡμᾶς νοεῖν τῶν σωμάτων ἕκαστον οὔτʼ ἔκ τινων οὔτʼ ἐξ ὁποσωνοῦν μερῶν οὔτʼ ἐξ ἀπείρων οὔτʼ ἐκ πεπερασμένων συγκείμενον. εἰ μὲν γάρ, ὡς ἀγαθοῦ καὶ κακοῦ τὸ ἀδιάφορον, οὕτω πεπερασμένου τι καὶ ἀπείρου <milestone n="10" unit="tlnum"/> μέσον ἐστίν, εἰπόντα τί τοῦτʼ ἐστὶν ἔδει λῦσαι τὴν ἀπορίαν· εἰ δέ, ὡς τὸ μὴ ἴσον εὐθὺς ἄνισον καὶ τὸ <milestone n="1079d" unit="stephpage" xml:id="stephpage-1079d"/> μὴ φθαρτὸν ἄφθαρτον, οὕτω τὸ μὴ πεπερασμένον ἄπειρον νοοῦμεν, ὅμοιόν ἐστιν, οἶμαι, τῷ τὸ σῶμα εἶναι μήτʼ ἐκ πεπερασμένων μήτʼ ἐξ ἀπείρων καὶ <milestone n="15" unit="tlnum"/> λόγον εἶναι μήτʼ ἐξ ἀληθῶν λημμάτων μήτʼ ἐκ ψευδῶν μήτʼ ἐξ <gap reason="lost"/> </said></p> </div>
+
+<div n="39" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-grc2" type="textpart"> 
+<p rend="indent"><said rend="merge" who="#Διαδουμενος"><label resp="perseus">ΔΙΑΔΟΥΜ.</label> ἐπὶ δὲ τούτοις ἐπινεανιευόμενός φησι <quote>τῆς πυραμίδος ἐκ τριγώνων συνισταμένης τὰς πλευρὰς κατὰ τὴν συναφὴν ἐγκεκλιμένας ἀνίσους μὲν εἶναι, <milestone n="20" unit="tlnum"/> μὴ ὑπερέχον δʼ ᾗ μείζονές εἰσιν</quote> οὕτως ἐτήρει τὰς ἐννοίας. εἰ γὰρ ἔστι τι μεῖζον καὶ μὴ ὑπερέχον, ἔσται τι μικρότερον καὶ μὴ ἐλλεῖπον· ὥστε καὶ ἄνισον μήθʼ ὑπερέχον μήτʼ ἐλλεῖπον, τουτέστιν ἴσον 
+<pb xml:id="v.6.p.343"/> τὸ ἄνισον καὶ οὐ μεῖζον τὸ μεῖζον οὐδὲ μικρότερον <milestone n="1079e" unit="stephpage" xml:id="stephpage-1079e"/> τὸ μικρότερον. ἔτι τοίνυν ὅρα τίνα τρόπον ἀπήντησε Δημοκρίτῳ, διαποροῦντι φυσικῶς καὶ ἐπιτυχῶς, εἰ κῶνος τέμνοιτο παρὰ τὴν βάσιν ἐπιπέδῳ, τί χρὴ <milestone n="5" unit="tlnum"/> διανοεῖσθαι τὰς τῶν τμημάτων ἐπιφανείας, ἴσας ἢ ἀνίσους γιγνομένας. ἄνισοι μὲν γὰρ οὖσαι τὸν κῶνον ἀνώμαλον παρέξουσι, πολλὰς ἀποχαράξεις λαμβάνοντα βαθμοειδεῖς; καὶ τραχύτητας· ἴσων δʼ οὐσῶν, ἴσα τμήματα ἔσται καὶ φανεῖται τὸ τοῦ <milestone n="10" unit="tlnum"/> κυλίνδρου πεπονθὼς ὁ κῶνος, ἐξ ἴσων συγκείμενος καὶ οὐκ ἀνίσων κύκλων, ὅπερ ἐστὶν ἀτοπώτατον. ἐνταῦθα δὴ τὸν Δημόκριτον ἀποφαίνων ἀγνοοῦντα <milestone n="1079f" unit="stephpage" xml:id="stephpage-1079f"/> <quote>τὰς μὲν ἐπιφανείας</quote> φησὶ <quote>μήτʼ ἴσας εἶναι μήτʼ ἀνίσους, ἄνισα δὲ τὰ σώματα τῷ μήτʼ ἴσας εἶναι μήτʼ <milestone n="15" unit="tlnum"/> ἀνίσους τὰς ἐπιφανείας.</quote> τὸ μὲν δὴ νομοθετεῖν τῶν ἐπιφανειῶν μήτʼ ἴσων μήτʼ ἀνίσων οὐσῶν τὰ σώματα συμβαίνειν ἄνισα εἶναι θαυμαστὴν ἐξουσίαν αὑτῷ τοῦ γράφειν ὅ τι ἂν ἐπίῃ διδόντος ἐστί. τοὐναντίον γὰρ ὁ λόγος μετὰ τῆς ἐναργείας νοεῖν <milestone n="20" unit="tlnum"/> δίδωσι τῶν ἀνίσων σωμάτων ἀνίσους εἶναι τὰς ἐπιφανείας, <milestone n="1080a" unit="stephpage" xml:id="stephpage-1080a"/> καὶ μείζονα τὴν τοῦ μείζονα· εἴ γε μὴ μέλλει τὴν ὑπεροχήν, μεῖζόν ἐστιν, ἐστερημένην 
+<pb xml:id="v.6.p.344"/> ἐπιφανείας ἕξειν. εἰ γὰρ οὐχ ὑπερβάλλουσι τὰς τῶν ἐλαττόνων ἐπιφανείας αἱ τῶν μειζόνων ἀλλὰ προαπολείπουσιν, ἔσται σώματος; πέρας ἔχοντος μέρος ἄνευ πέρατος καὶ ἀπεράτωτον. εἰ γὰρ λέγει, ὅτι <milestone n="5" unit="tlnum"/> βιαζόμενος οὕτω <gap reason="lost"/> ἃς γὰρ ὑφορᾶται περὶ τὸν κῶνον ἀναχαράξεις, ἡ τῶν σωμάτων ἀνισότης δήπουθεν οὐχ ἡ τῶν ἐπιφανειῶν ἀπεργάζεται. γελοῖον οὖν τὸ τὰς ἐπιφανείας ὑπεξαιρούμενον ἐν τοῖς σώμασιν <milestone n="1080b" unit="stephpage" xml:id="stephpage-1080b"/> ἐλεγχομένην ἀπολιπεῖν ἀνωμαλίαν. ἀλλʼ ἂν μένωμεν <milestone n="10" unit="tlnum"/> ἐπὶ τῆς ὑποθέσεως, τί μᾶλλόν ἐστι παρὰ τὴν ἔννοιαν ἢ τὰ τοιαῦτα πλάττειν; εἰ γὰρ ἐπιφάνειαν ἐπιφανείᾳ θήσομεν μήτʼ ἴσην εἶναι μήτʼ ἄνισον, καὶ τὸ μέγεθος ἔσται μεγέθει φάναι καὶ ἀριθμὸν ἀριθμῷμήτʼ ἴσον εἶναι μήτʼ ἄνισον καὶ ταῦτʼ ἴσου καὶ ἀνίσου <milestone n="15" unit="tlnum"/> καὶ ἀνίσου μέσον, ὃ μηδέτερόν ἐστιν, οὐκ ἔχοντας εἰπεῖν οὐδὲ νοῆσαι δυναμένους. ἔτι δʼ οὐσῶν ἐπιφανειῶν μήτʼ ἴσων μήτʼ ἀνίσων, τί κωλύει καὶ κύκλους νοεῖσθαι μήτʼ ἴσους μήτʼ ἀνίσους; αὐταὶ γὰρ δήπουθεν αἱ τῶν κωνικῶν τμημάτων ἐπιφάνειαι <milestone n="20" unit="tlnum"/> κύκλοι εἰσίν· εἰ δὲ κύκλους, καὶ διαμέτρους κύκλων θετέον μήτʼ ἴσους μήτʼ ἀνίσους εἰ δὲ τοῦτο, καὶ <milestone n="1080c" unit="stephpage" xml:id="stephpage-1080c"/> γωνίας καὶ τρίγωνα καὶ παραλληλόγραμμα καὶ 
+<pb xml:id="v.6.p.345"/> παραλληλεπίπεδα καὶ σώματα. καὶ γὰρ εἰ μήκη ἐστὶ μήτʼ ἴσα μήτʼ ἄνισα ἀλλήλοις, καὶ βάρος ἔσται καὶ πληγὴ καὶ σώματα. εἶτα πῶς τολμῶσιν ἐπιτιμᾶν τοῖς τὰς κενότητας εἰσάγουσι καὶ ἀμερῆ τινα καὶ <milestone n="5" unit="tlnum"/> μαχόμενον μήτε κινεῖσθαι μήτε μένειν ὑποτιθεμένοις, αὐτοὶ τὰ τοιαῦτα ἀξιώματα ψευδῆ λέγοντες εἶναι; <quote>εἴ τινα μή ἐστιν ἴσα ἀλλήλοις, ἐκεῖνα ἄνισὰ ἐστιν ἀλλήλοις·</quote> καὶ <quote>οὐκ ἔστι μὲν ἴσα ταῦτʼ ἀλλήλοις, οὐκ ἄνισα δʼ ἐστὶ ταῦτʼ ἀλλήλοις.</quote> ἐπεὶ δέ φησιν <milestone n="10" unit="tlnum"/> <milestone n="1080d" unit="stephpage" xml:id="stephpage-1080d"/> εἶναί τι μεῖζον οὐ μὴν ὑπερέχον ἄξιον ἀπορῆσαι πότερον ταῦτʼ ἐφαρμόσει ἀλλήλοις. εἰ μὲν γὰρ ἐφαρμόσει, πῶς μεῖζόν ἐστι θάτερον; εἰ δʼ οὐκ ἐφαρμόσει, πῶς οὐκ ἀνάγκη τὸ μὲν ὑπερέχειν τὸ δʼ ἐλλείπειν; τῷ δὲ μηδέτερον ὑπάρχειν καὶ οὐκ <milestone n="15" unit="tlnum"/> ἐφαρμόσει τῷ μεῖζον εἶναι καὶ ἐφαρμόσει τῷ μὴ μεῖζον εἶναι θάτερον. ἀνάγκη γὰρ ἐν· τοιαύταις ἀπορίαις γίγνεσθαι τοὺς τὰς κοινὰς ἐννοίας μὴ φυλάττοντας. </said></p> </div>
+
+<div n="40" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-grc2" type="textpart"> 
+<p rend="indent"><said rend="merge" who="#Διαδουμενος"><label resp="perseus">ΔΙΑΔΟΥΜ.</label> καὶ μὴν τὸ μηδενὸς ἅπτεσθαι μηδὲν παρὰ <milestone n="20" unit="tlnum"/> τὴν ἔννοιάν ἐστιν· οὐχ ἧττον δὲ τοῦτο, ἅπτεσθαι μὲν ἀλλήλων τὰ σώματα μηδενὶ δʼ ἅπτεσθαι τοῦτο δʼ ἀνάγκη προσδέχεσθαι τοῖς μὴ ἀπολείπουσιν ἐλάχιστα μέρη σώματος, ἀλλʼ ἀεί τι τοῦ δοκοῦντος 
+<pb xml:id="v.6.p.346"/> <milestone n="1080e" unit="stephpage" xml:id="stephpage-1080e"/> ἅπτεσθαι πρότερον λαμβάνουσι καὶ μηδέποτε τοῦ προάγειν ἐπέκεινα παυομένοις. ὃ γοῦν αὐτοὶ μάλιστα προφέρουσι τοῖς τῶν ἀμερῶν προϊσταμένοις, τοῦτʼ ἐστὶ <quote>τὸ μήθʼ ὅλοις ὅλων ἁφὴν εἶναι μήτε μέρεσι <milestone n="5" unit="tlnum"/> μερῶν τὸ μὲν γὰρ οὐχ ἁφὴν ἀλλὰ κρᾶσιν ποιεῖν, τὸ δʼ οὐκ εἶναι δυνατόν, μέρη τῶν ἀμερῶν οὐκ ἐχόντων</quote> πῶς οὖν οὐκ αὐτοὶ τούτῳ περιπίπτουσι, μηδὲν μέρος ἔσχατον μηδὲ πρῶτον ἀπολείποντες; ὅτι νὴ Δία <quote>ψαύειν κατὰ πέρας τὰ σώματα οὐχ ὅλα <milestone n="10" unit="tlnum"/> ὅλων οὐδὲ κατὰ μέρος λέγουσι· τὸ δὲ πέρας σῶμα οὔκ ἐστιν.</quote> ἅψεται τοίνυν σῶμα σώματος ἀσωμάτῳ· καὶ οὐχ ἅψεται πάλιν, ἀσωμάτου μεταξὺ ὄντος. εἰ <milestone n="1080f" unit="stephpage" xml:id="stephpage-1080f"/> δʼ ἅψεται, καὶ ποιήσει τι καὶ πείσεται τῷ ἀσωμάτῳ τὸ σῶμα· ποιεῖν γάρ τι καὶ πάσχειν ὑπʼ ἀλλήλων <milestone n="15" unit="tlnum"/> καὶ ἅπτεσθαι τὰ σώματα πέφυκεν. εἰ δʼ ἁφὴν ἴσχει τῷ ἀσωμάτῳ τὸ σῶμα, καὶ συναφὴν ἕξει καὶ κρᾶσιν καὶ συμφυΐαν. ἔτι γὰρ ἐν ταῖς συναφαῖς; καὶ κράσεσιν ἢ μένειν ἀναγκαῖον ἢ μὴ μένειν, ἀλλʼ ἐφθάρθαι τὰ πέρατα τῶν σωμάτων. ἑκάτερον δὲ παρὰ <milestone n="20" unit="tlnum"/> τὴν ἔννοιάν ἐστι· φθορὰς μὲν γὰρ ἀσωμάτων καὶ γενέσεις οὐδʼ αὐτοὶ καταλείπουσι κρᾶσις δὲ καὶ <milestone n="1081a" unit="stephpage" xml:id="stephpage-1081a"/> συναφὴ σωμάτων ἰδίοις χρωμένων πέρασιν οὐκ ἂν γένοιτο τὸ γὰρ πέρας ὁρίζει καὶ ἵστησι τὴν τοῦ σώματος φύσιν· αἱ δὲ κράσεις, εἰ μὴ μερῶν παρὰ 
+<pb xml:id="v.6.p.347"/> μέρη παραθέσεις εἰσὶν ἀλλʼ ὅλοις ὅλα τὰ κιρνάμενα συγχέουσιν, ὥσπερ οὗτοι λέγουσι, φθορὰς ἀπολειπτέον περάτων ἐν ταῖς μίξεσιν, εἶτα γενέσεις ἐν ταῖς διαστάσεσι ταῦτα δʼ οὐδεὶς ἂν ῥᾳδίως νοήσειεν. <milestone n="5" unit="tlnum"/> ἀλλὰ μὴν καθʼ ὃ γʼ ἅπτεται τὰ σώματα ἀλλήλων, κατὰ τοῦτο καὶ πιέζεται καὶ θλίβεται καὶ συντρίβεται ὑπʼ ἀλλήλων ἀσώματον δὲ ταῦτα πάσχειν ἢ ποιεῖν οὐ δυνατόν, ἀλλʼ οὐδὲ διανοητόν ἐστι· τοῦτο δὲ βιάζονται νοεῖν ἡμᾶς. εἰ γὰρ ἡ σφαῖρα τοῦ ἐπιπέδου <milestone n="10" unit="tlnum"/> κατὰ σημεῖον ἅπτεται, δῆλον ὅτι καὶ σύρεται <milestone n="1081b" unit="stephpage" xml:id="stephpage-1081b"/> κατὰ σημεῖον διὰ τοῦ ἐπιπέδου· κἂν μίλτῳ τὴν ἐπιφάνειαν ἀληλιμμένη, μιλτίνην ἐνομόρξεται τῷ ἐπιπέδῳ γραμμήν· κἂν πεπυρρωμένη, πυρρώσει τὸ ἐπίπεδον ἀσωμάτῳ δὲ χρώζεσθαι καὶ ἀσωμάτῳ πυροῦσθαι <milestone n="15" unit="tlnum"/> σῶμα παρὰ τὴν ἔννοιάν ἐστιν. ἂν δὲ δὴ κεραμεᾶν ἢ κρυσταλλίνην σφαῖραν εἰς ἐπίπεδον φερομένην λίθινον ἀφʼ ὕψους νοήσωμεν, ἄλογον εἰ μὴ συντριβήσεται, πληγῆς πρὸς ἀντίτυπον γενομένης ἀτοπώτερον δὲ τὸ συντριβῆναι κατὰ πέρας <milestone n="20" unit="tlnum"/> καὶ σημεῖον ἀσώματον προσπεσοῦσαν. ὥστε πάντῃ τὰς περὶ τῶν ἀσωμάτων καὶ σωμάτων αὐτοῖς ταράττεσθαι <milestone n="1081c" unit="stephpage" xml:id="stephpage-1081c"/> προλήψεις, μᾶλλον δʼ ἀναιρεῖσθαι, πολλὰ τῶν ἀδυνάτων παρατιθεμένοις </said></p> </div>
+</div>
+</body>
+</text>
+</TEI>

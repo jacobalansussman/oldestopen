@@ -1,0 +1,65 @@
+id: mad-1-188-eshnunna-silver-weights-list
+status: collected
+summary: "Two complete open transliterations of the tablet P212456 (MAD 1, 188 = TA 1933, 2): ORACC DCCMT (CC0) and CDLI (permissive terms), each with both inscribed columns of the list of silver weights and Dingir- names (13 lines each; col. 3 and the reverse are blank). Gelb's MAD 1 (1952; ISAC PDF under CC BY-NC-ND) and Westenholz's study are linked, not stored."
+files:
+  - path: P212456.oracc-dccmt.txt
+    content: transliteration
+    language: Sumerian (weights written logographically) with Akkadian personal names and Akkadian fraction words
+    script: cuneiform, in Latin transliteration (ORACC conventions)
+    coverage: complete
+    coverage_note: "Obverse col. i lines 1-13 and col. ii lines 1-13 (the same list written twice: a weight of silver followed by a Dingir- name, from 1 mina down to 1 shekel), col. iii blank, reverse blank. DCCMT restores col. i 1-2 after col. ii as 1 and 5/6 mina, and reads the Akkadian fraction words ša-<na>-bi₃ (2/3) and ša-<al-šu> (1/3)."
+    edition: E. Robson et al., DCCMT (Digital Corpus of Cuneiform Mathematical Texts, Oracc), transliteration of P212456 (TA 1933, 2), after Gelb, MAD 1 (1952) no. 188
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P212456
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P212456.json
+    sha256: 92a4eb11d49d1270e6823246a4ecaa8612b8c3ca5958f4dbbee17231df89e33d
+    bytes: 1066
+  - path: P212456.cdli.atf
+    content: transliteration
+    language: Sumerian (weights written logographically) with Akkadian personal names and Akkadian fraction words
+    script: cuneiform, in C-ATF transliteration
+    coverage: complete
+    coverage_note: Obverse col. 1 lines 1-13 (lines 1-2 broken), col. 2 lines 1-13, col. 3 blank, reverse blank. CDLI reads the fraction words as 'sza pi' and 'sza' and does not restore col. 1 lines 1-2.
+    edition: CDLI transliteration of P212456 (MAD 1, 188), inscription version 2320900; CDLI's primary publication is Gelb, MAD 1 (1952) no. 188
+    edition_year: null
+    source_url: https://cdli.earth/inscriptions/2320900/atf
+    license: "CDLI terms of use: transliterations may be freely copied and re-used with credit to CDLI (https://cdli.earth)"
+    license_class: permissive-terms
+    license_url: https://cdli.earth/terms-of-use
+    retrieved: 2026-12-13
+    derived_from: https://cdli.earth/P212456
+    sha256: fc0db4abafb27525370c6dda7bd1d73ca541a32d712035e8955674718d9598c2
+    bytes: 710
+links:
+  - citation: "Gelb, I. J. Sargonic Texts from the Diyala Region (Materials for the Assyrian Dictionary 1). Chicago: University of Chicago Press, 1952, no. 188."
+    url: https://isac.uchicago.edu/publications/sargonic-texts-diyala-region
+    content: edition (transliteration)
+    license: ISAC publication page states CC BY-NC-ND 4.0 for the free PDF (https://isac-assets.s3.amazonaws.com/isac-publications/mad1.pdf)
+    reason: other
+    note: "The first edition. Not stored: it is a scanned book (a PDF would go to the store as a scan), and the corpus keeps scans only when no machine-readable transliteration exists; two open transliterations are stored here."
+  - citation: 'Westenholz, A. "Old Akkadian School Texts: Some Goals of Sargonic Scribal Education." Archiv für Orientforschung 25 (1974-1977): 95-110, at p. 100, no. 11.'
+    url: null
+    content: study with transliteration
+    license: copyright
+    reason: copyright
+  - citation: DCCMT (Oracc) HTML edition of P212456, with English translation
+    url: https://oracc.museum.upenn.edu/dccmt/P212456/html
+    content: transliteration+translation
+    license: The translation is not part of the CC0 JSON download; not checked further
+    reason: other
+    note: The transliteration from the same edition is stored (P212456.oracc-dccmt.txt).
+notes: |
+  The two transliterations disagree in several readings (ORACC dingir-ku₇ vs CDLI dingir-gu2 in line 5; ORACC
+  5(aš) vs CDLI 5(disz) in line 10; the Akkadian fraction words in lines 4 and 8; the restorations of col. i 1-2
+  and col. ii 1-2). Both are kept so a reader can compare them. CDLI tags the text 'lang sux'.
+  The ORACC .txt is a plain rendering of the CC0 JSON (scripts/oracc-extract.mjs, one line per tablet line). It
+  takes each word's 'frag' field, which here drops the opening half-bracket and the query mark on the restored
+  numbers of col. i 1-2 (the JSON has '[1(diš)?' and '[5/6(diš)?') and the query marks of col. ii 1-2 and of
+  ša-<al-šu> in col. i 8. The JSON (derived_from) is authoritative for those marks.
+  CDLI's live record (checked 2026-12-13) places the tablet in the ISAC Museum, Chicago, with museum number 'OIM A—'
+  (not given) and excavation number TA 1933 T0002; the 2022 CDLI dump still had the collection as 'unlocated'.
+checked: true

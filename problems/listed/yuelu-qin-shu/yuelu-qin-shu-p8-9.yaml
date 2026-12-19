@@ -1,0 +1,41 @@
+id: yuelu-qin-shu-p8-9
+title: Is an embankment of unequal ends measured by averaging its lengths and its widths?
+statement: For the general embankment with unequal ends (bottom l0 x w0, top l1 x w1, height h) the volume is ((l0+l1)/2)((w0+w1)/2)h, and with equal ends it is lwh (refuted).
+kind: yes-no
+date:
+  earliest: -250
+  latest: -206
+  note: Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …
+source:
+  text: yuelu-qin-shu
+  author: null
+  work: Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers)
+  locus: Zhou-Dauben 2025 Problem 8.9, slip 184(0940)+185(0845)
+  citation: 'Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers), Zhou-Dauben 2025 Problem 8.9, slip 184(0940)+185(0845). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011.'
+  witness: The bamboo slips themselves.
+  original: |-
+    投隄廣袤不等者，同袤，半之，亦同廣，半之，乃各以其徐(餘)廣袤相乘，高乘，即成∟。
+      廣袤等者，徑令廣袤 184(0940)相乘高，即成。185(0845)
+  translation: "For an embankment whose widths and lengths are unequal: add the lengths and halve, also add the widths and halve, then multiply the remaining width and length together, multiply by the height, and it is done. Where widths and lengths are equal, simply multiply width, length and height."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: averaging both widths and lengths is not exact for a chutong solid; exact only if one dimension is constant Checked in Lean (OldestOpen.Listed.r3u16.c01_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c01
+  resolution: OldestOpen.Listed.r3u16.c01_false
+  fidelity: unchecked
+  reading: as-written
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by bottom 1x1, top 3x3, height 1: volume 13/3, rule gives 4. Exact volume is h/6(2l0w0+l0w1+l1w0+2l1w1); the averaging rule is exact only when one dimension is constant. The equal-ends clause is true. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same formula; solids modelled differently (main RSol/DSol in R x Pt, blind convex hull/explicit sets in Fin 3 -> R); bridging the measures is heavy, left (R11). A fresh independent statement is still needed.'

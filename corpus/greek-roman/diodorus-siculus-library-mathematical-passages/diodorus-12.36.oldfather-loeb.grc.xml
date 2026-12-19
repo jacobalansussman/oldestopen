@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="mul">Βιβλιοθήκη Ἱστορική (Books 11-17)</title>
+            <author xml:lang="lat">Diodorus Siculus</author>
+            <editor role="Vol_4_5_6">C. H. Oldfather</editor>
+            <editor role="Vol_7">Charles L. Sherman</editor>
+            <editor role="Vol_8">C. Bradford Welles</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent/>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="1996">Perseus 2.0</date>
+            <idno type="filename">tlg0060.tlg001.perseus-grc4.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+               <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Diodorus Siculus</author>
+                  <title>Diodorus of Sicily</title>
+                  <editor role="Vol_4_5_6">C. H. Oldfather</editor>
+                  <editor role="Vol_7">Charles L. Sherman</editor>
+                  <editor role="Vol_8">C. Bradford Welles</editor>
+
+                  <imprint>
+                     <pubPlace>Cambridge, MA</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann, Ltd.</publisher>
+                     <date type="printing">1946-1963</date>
+                  </imprint>
+                  <biblScope unit="volume">4-8</biblScope>
+               </monogr>
+               <ref target="https://archive.org/details/diodorusofsicily0004diod/page/n11/mode/2up" n="v4_IX_XII_40" >Internet Archive</ref>
+               <ref target="https://archive.org/details/diodorusofsicily0005diod/page/n13/mode/2up" n="v5_XII_41_XIII" >Internet Archive</ref>
+               <ref target="https://archive.org/details/diodorusofsicily0006diod/page/10/mode/2up" n="v6_XIV_XV_19" >Internet Archive</ref>
+               <ref target="https://archive.org/details/diodorusofsicily0007diod/page/n11/mode/2up" n="v7_XIV_20_XVI_65" >Internet Archive</ref>
+               <ref target="https://archive.org/details/diodorusofsicily8100diod/page/22/mode/2up" n="v8_XVI_65_95_XVII" >Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and chapter</p>
+            </cRefPattern>
+            <cRefPattern matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+         <!-- <refsDecl doctype="TEI.2">
+            <state unit="book"/>
+            <state unit="chapter"/>
+            <state unit="section"/>
+         </refsDecl>-->
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2023-04-04" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+         <change when="1994-06" who="grc">Edited the text to be in comformance with Oldfather</change>
+         <change when="1993-09" who="wpm">Corrected failed words, added tei headers, chopped into books</change>
+        <change when="1993-07" who="JN">Tagged in conformance with Prose.g dtd.</change>
+    </revisionDesc>
+   </teiHeader>
+   
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4">
+<div n="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4" type="edition" xml:lang="grc">      
+<!-- Oldest Open excerpt: Diodorus 12.36 (whole chapter), copied line for line from canonical-greekLit data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc4.xml with its teiHeader; only the book div open tag was repeated and the closing tags needed for well-formedness added. -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4" n="12"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4:12" n="36"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4:12.36" n="1"> 
+<p rend="align(indent)">ἐπʼ ἄρχοντος δʼ Ἀθήνησιν Ἀψεύδους Ῥωμαῖοι κατέστησαν ὑπάτους Τίτον Μενήνιον καὶ Πρόκλον Γεγάνιον Μακερῖνον. ἐπὶ δὲ τούτων Σπάρτακος μὲν ὁ Βοσπόρου βασιλεὺς ἐτελεύτησεν ἄρξας ἔτη ἑπτά, διεδέξατο δὲ τὴν ἀρχὴν Σέλευκος καὶ ἐβασίλευσεν ἔτη τετταράκοντα. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4:12.36" n="2"> 
+<p>ἐν δὲ ταῖς Ἀθήναις Μέτων ὁ Παυσανίου μὲν υἱός, δεδοξασμένος δὲ ἐν ἀστρολογίᾳ, ἐξέθηκε τὴν ὀνομαζομένην ἐννεακαιδεκαετηρίδα, τὴν ἀρχὴν ποιησάμενος ἀπὸ μηνὸς ἐν Ἀθήναις σκιροφοριῶνος τρισκαιδεκάτης. ἐν δὲ τοῖς εἰρημένοις ἔτεσι τὰ ἄστρα τὴν ἀποκατάστασιν ποιεῖται καὶ καθάπερ ἐνιαυτοῦ τινος μεγάλου τὸν ἀνακυκλισμὸν λαμβάνει· διὸ καί τινες αὐτὸν Μέτωνος ἐνιαυτὸν ὀνομάζουσι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4:12.36" n="3"> 
+<p>δοκεῖ δὲ ὁ ἀνὴρ οὗτος ἐν τῇ προρρήσει καὶ προγραφῇ ταύτῃ θαυμαστῶς ἐπιτετευχέναι· τὰ γὰρ ἄστρα τήν τε κίνησιν καὶ τὰς ἐπισημασίας ποιεῖται συμφώνως τῇ γραφῇ· διὸ μέχρι τῶν καθʼ ἡμᾶς χρόνων οἱ πλεῖστοι τῶν Ἑλλήνων χρώμενοι τῇ ἐννεακαιδεκαετηρίδι οὐ διαψεύδονται τῆς ἀληθείας. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc4:12.36" n="4"> 
+<p>κατὰ δὲ τὴν Ἰταλίαν Ταραντῖνοι τοὺς τὴν Σῖριν καλουμένην οἰκοῦντας μετοικίσαντες ἐκ τῆς πατρίδος καὶ ἰδίους προσθέντες οἰκήτορας, ἔκτισαν πόλιν τὴν ὀνομαζομένην Ἡράκλειαν. </p> </div> </div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

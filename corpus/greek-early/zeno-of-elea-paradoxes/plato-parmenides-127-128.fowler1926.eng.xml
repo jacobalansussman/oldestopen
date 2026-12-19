@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Parmenides</title>
+<author>Plato</author>
+	<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Harold North Fowler</editor>
+			<editor>Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1926</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">4</biblScope>
+		</monogr>
+		<ref target="https://hdl.handle.net/2027/uva.x000303015?urlappend=%3Bseq=213%3Bownerid=27021597769027172-213">HathiTrust</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Cephalus</persName></person>
+		<person><persName>Adeimantus</persName></person>
+		<person><persName>Antiphon</persName></person>
+		<person><persName>Glaucon</persName></person>
+		<person><persName>Pythodorus</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Zeno</persName></person>
+		<person><persName>Parmenides</persName></person>
+		<person><persName>Aristoteles</persName></person>
+	</particDesc>
+</profileDesc>
+	
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-13" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>		
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+</revisionDesc>
+
+</teiHeader>
+	
+<!-- Excerpt for Oldest Open (zeno-of-elea-paradoxes): Plato, Parmenides 127a-128e in H. N. Fowler's Loeb translation (1926). Copied verbatim from PerseusDL canonical-greekLit data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 116, 117 and 119; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+	<body xml:base="urn:cts:greekLit:tlg0059.tlg009.perseus-eng2">
+		<div n="urn:cts:greekLit:tlg0059.tlg009.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 137-145 -->
+			<div type="textpart" subtype="section" resp="perseus" n="127">				
+			<milestone unit="page" resp="Stephanus" n="127"/><milestone unit="section" resp="Stephanus" n="127a"/>
+				<milestone ed="P" unit="para"/>
+				<p><said who="#Cephalus" rend="merge">Thereupon we started, and we found Antiphon at home, giving a smith an order to make a bridle. When he had got rid of the smith and his brother told him what we were there for, he remembered me from my former visit and greeted me cordially, and when we asked him to repeat the conversation, he was at first unwilling—for he said it was a good deal of trouble—but afterwards he did so.  Antiphon, then, said that Pythodorus told him <milestone unit="section" resp="Stephanus" n="127b"/> that <placeName key="tgn,2786861">Zeno</placeName> and Parmenides once came to the Great Panathenaea; that Parmenides was already quite elderly, about sixty-five years old, very white-haired, and of handsome and noble countenance; <placeName key="tgn,2786859">Zeno</placeName> was at that time about forty years of age; he was tall and good-looking, and there was a story that Parmenides had been in love with him. <milestone unit="section" resp="Stephanus" n="127c"/> He said that they lodged with Pythodorus outside of the wall, in Cerameicus, and that <placeName key="tgn,2674867">Socrates</placeName> and many others with him went there because they wanted to hear <placeName key="tgn,2786859">Zeno</placeName>’s writings, which had been brought to <placeName key="tgn,7001393">Athens</placeName> for the first time by them.  <placeName key="tgn,2674867">Socrates</placeName> was then very young.  So <placeName key="tgn,2786861">Zeno</placeName> himself read aloud to them, and Parmenides was not in the house. <milestone unit="section" resp="Stephanus" n="127d"/> Pythodorus said the reading of the treatises was nearly finished when he came in himself with Parmenides and Aristoteles (the one who was afterwards one of the thirty), so they heard only a little that remained of the written works.  He himself, however, had heard <placeName key="tgn,2786861">Zeno</placeName> read them before.
+		<milestone ed="P" unit="para"/><placeName key="tgn,2674867">Socrates</placeName> listened to the end, and then asked that the first thesis of the first treatise be read again. When this had been done, he said: <milestone unit="section" resp="Stephanus" n="127e"/><said><placeName key="tgn,2786859">Zeno</placeName>, what do you mean by this?  That if existences are many, they must be both like and unlike, which is impossible; for the unlike cannot be like, nor the like unlike? Is not that your meaning?</said><milestone ed="P" unit="para"/><said>Yes,</said> said <placeName key="tgn,2786859">Zeno</placeName>.
+		<milestone ed="P" unit="para"/><said>Then if it is impossible for the unlike to be like and the like unlike, it is impossible for existences to be many; for if they were to be many, they would experience the impossible.  Is that the purpose of your treatises, to maintain against all arguments that existences are not many?  And you think each of your treatises is a proof of this very thing, and therefore you believe that the proofs you offer that existences are not many are as many as the treatises you have written?  Is that your meaning,
+			
+<milestone unit="page" resp="Stephanus" n="128"/><milestone unit="section" resp="Stephanus" n="128a"/> 
+		or have I misunderstood?</said></said></p></div>
+<!-- source lines 147-152 -->
+			<div type="textpart" subtype="section" resp="perseus" n="128">
+				<milestone unit="para" ed="P"/> 				
+				<p><said who="#Cephalos" rend="merge"><label>Ceph.</label>
+			    <said>No,</said> said <placeName key="tgn,2786859">Zeno</placeName>, <said>you have grasped perfectly the general intent of the work.</said>
+			<milestone ed="P" unit="para"/><said>I see, Parmenides,</said> said <placeName key="tgn,2674867">Socrates</placeName>, <said>that <placeName key="tgn,2786859">Zeno</placeName> here wishes to be very close to you not only in his friendship, but also in his writing.  For he has written much the same thing as you, but by reversing the process he tries to cheat us into the belief that he is saying something new.  For you, in your poems, say that the all is one, <milestone unit="section" resp="Stephanus" n="128b"/>and you furnish proofs of this in fine and excellent fashion; and he, on the other hand, says it is not many, and he also furnishes very numerous and weighty proofs.  That one of you says it is one, and the other that it is not many, and that each of you expresses himself so that although you say much the same you seem not to have said the same things at all, appears to the rest of us a feat of expression quite beyond our power.</said>
+			<milestone ed="P" unit="para"/><said>Yes, <placeName key="tgn,2674867">Socrates</placeName>,</said> said <placeName key="tgn,2786859">Zeno</placeName>, <said>but you have not perceived all aspects of the truth about my writings. You follow the arguments with a scent <milestone unit="section" resp="Stephanus" n="128c"/> as keen as a Laconian hound’s, but you do not observe that my treatise is not by any means so pretentious that it could have been written with the intention you ascribe to it, of disguising itself as a great performance in the eyes of men.  What you mentioned is a mere accident, but in truth these writings are meant to support the argument of Parmenides against those who attempt to jeer at him and assert that <milestone unit="section" resp="Stephanus" n="128d"/> if the all is one many absurd results follow which contradict his theory.  Now this treatise opposes the advocates of the many and gives them back their ridicule with interest, for its purpose is to show that their hypothesis that existences are many, if properly followed up, leads to still more absurd results than the hypothesis that they are one.  It was in such a spirit of controversy that I wrote it when I was young, <milestone unit="section" resp="Stephanus" n="128e"/> and when it was written some one stole it, so that I could not even consider whether it should be published or not. So, <placeName key="tgn,2674867">Socrates</placeName>, you are not aware of this and you think that the cause of its composition was not the controversial spirit of a young man, but the ambition of an old one.  In other respects, as I said, you guessed its meaning pretty well.</said></said></p></div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

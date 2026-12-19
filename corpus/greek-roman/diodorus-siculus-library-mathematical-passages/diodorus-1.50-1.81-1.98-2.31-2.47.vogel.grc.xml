@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="mul">Βιβλιοθήκη Ἱστορική (Books 1-5)</title>
+<author>Diodorus Siculus</author>
+<editor>Immanuel Bekker</editor>
+<editor>Ludwig Dindorf</editor>
+<editor>Friedrich Vogel</editor>
+<funder n="org:Google">Google Digital Humanities Awards Program</funder>
+</titleStmt>
+ 
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+ <date type="release" when="2011-04-14">Perseus 4.0</date>
+ <idno type="filename">tlg0060.tlg001.perseus-grc5.xml</idno>
+ <availability>
+  <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+  <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+ </availability>
+</publicationStmt>
+ 
+ <sourceDesc>
+  <biblStruct>
+   <monogr>
+    <author>Diodorus Siculus</author>
+    <title xml:lang="lat">Diodori Bibliotheca Historica</title>
+    <editor>Immanuel Bekker</editor>
+    <editor>Ludwig Dindorf</editor>
+    <editor>Friedrich Vogel</editor>
+    
+    <imprint>
+     <pubPlace>Leipzig</pubPlace>
+     <publisher>Teubner</publisher>
+     <date>1888-1890</date>
+    </imprint>
+    <biblScope unit="volume">1-2</biblScope>
+   </monogr>
+   <ref target="https://hdl.handle.net/2027/mdp.39015042024086" n="v1_I_IV" >HathiTrust</ref>
+   <ref target="https://hdl.handle.net/2027/mdp.39015066985527" n="v2_V_XII" >HathiTrust</ref>
+  </biblStruct>
+ </sourceDesc>
+</fileDesc>
+
+  <encodingDesc>
+   <editorialDecl><p>Keyboarding</p></editorialDecl>
+   <refsDecl n="CTS">
+    <cRefPattern matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+     <p>This pointer pattern extracts book and chapter and section</p>
+    </cRefPattern>
+    <cRefPattern matchPattern="(\w+).(\w+)"
+     replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+     <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern matchPattern="(\w+)"
+     replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+     <p>This pointer pattern extracts book</p>
+    </cRefPattern>
+   </refsDecl>
+    <refsDecl xml:id="CTS">
+    <citeStructure match="/TEI/text/body" use="@xml:base">
+      <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+        <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+          <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+        </citeStructure>
+      </citeStructure>
+    </citeStructure>
+  </refsDecl>
+</encodingDesc>
+  
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+</revisionDesc>
+</teiHeader>
+ 
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5">
+<div n="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Diodorus 1.50, 1.81, 1.98, 2.31 and 2.47 (whole chapters), copied line for line from canonical-greekLit data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml with its teiHeader; only the book div open tags were repeated and the closing tags needed for well-formedness added. -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5" n="1"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1" n="50"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="1"> 
+<p> ἀλλὰ καὶ τῇ τῶν τεχνιτῶν ἐπινοίᾳ. οἱ δὲ Θηβαῖοί φασιν ἑαυτοὺς ἀρχαιοτάτους εἶναι πάντων ἀνθρώπων καὶ παρʼ ἑαυτοῖς πρώτοις φιλοσοφίαν τε εὑρῆσθαι καὶ τὴν ἐπʼ ἀκριβὲς ἀστρολογίαν, ἅμα καὶ τῆς χώρας αὐτοῖς συνεργούσης πρὸς τὸ τηλαυγέστερον ὁρᾶν τὰς ἐπιτολάς τε καὶ δύσεις τῶν ἄστρων. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="2"> 
+<p> ἰδίως δὲ καὶ τὰ περὶ τοὺς μῆνας αὐτοῖς καὶ τοὺς ἐνιαυτοὺς διατετάχθαι. τὰς γὰρ ἡμέρας οὐκ ἄγουσι κατὰ σελήνην, ἀλλὰ κατὰ τὸν ἥλιον, τριακονθημέρους <pb n="v.1.p.87"/> μὲν τιθέμενοι τοὺς μῆνας, πέντε δʼ ἡμέρας καὶ τέταρτον τοῖς δώδεκα μησὶν ἐπάγουσι, καὶ τούτῳ τῷ τρόπῳ τὸν ἐνιαύσιον κύκλον ἀναπληροῦσιν. ἐμβολίμους δὲ μῆνας οὐκ ἄγουσιν οὐδʼ ἡμέρας ὑφαιροῦσι, καθάπερ οἱ πλεῖστοι τῶν Ἑλλήνων. περὶ δὲ τῶν ἐκλείψεων ἡλίου τε καὶ σελήνης ἀκριβῶς ἐπεσκέφθαι δοκοῦσι, καὶ προρρήσεις περὶ τούτων ποιοῦνται, πάντα τὰ κατὰ μέρος γινόμενα προλέγοντες ἀδιαπτώτως. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="3"> 
+<p>τῶν δὲ τούτου τοῦ βασιλέως ἀπογόνων ὄγδοος ὁ <del>ἀπὸ τοῦ πατρὸς</del> προσαγορευθεὶς Οὐχορεὺς ἔκτισε πόλιν Μέμφιν, ἐπιφανεστάτην τῶν κατʼ Αἴγυπτον. ἐξελέξατο μὲν γὰρ τόπον ἐπικαιρότατον ἁπάσης τῆς χώρας, ὅπου σχιζόμενος ὁ Νεῖλος εἰς πλείονα μέρη ποιεῖ τὸ καλούμενον ἀπὸ τοῦ σχήματος Δέλτα· διὸ καὶ συνέβη τὴν πόλιν εὐκαίρως κειμένην ἐπὶ τῶν κλείθρων εἶναι κυριεύουσαν τῶν εἰς τὴν ἄνω χώραν ἀναπλεόντων. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="4"> 
+<p>τὸ μὲν οὖν περίβολον τῆς πόλεως ἐποίησε σταδίων ἑκατὸν καὶ πεντήκοντα, τὴν δʼ ὀχυρότητα καὶ τὴν εὐχρηστίαν θαυμαστήν, τοιῷδέ τινι τρόπῳ κατασκευάσας. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="5"> 
+<p>ῥέοντος γὰρ τοῦ Νείλου περὶ τὴν πόλιν καὶ κατὰ τὰς ἀναβάσεις ἐπικλύζοντος, ἀπὸ μὲν τοῦ νότου προεβάλετο χῶμα παμμέγεθες, πρὸς μὲν τὴν πλήρωσιν τοῦ ποταμοῦ προβλήματος, πρὸς δὲ τοὺς ἀπὸ τῆς γῆς πολεμίους ἀκροπόλεως ἔχον τάξιν· ἐκ δὲ τῶν ἄλλων μερῶν πανταχόθεν ὤρυξε λίμνην μεγάλην καὶ βαθεῖαν, ἣ τὸ σφοδρὸν τοῦ ποταμοῦ δεχομένη καὶ πάντα τὸν περὶ τὴν <pb n="v.1.p.88"/> πόλιν τόπον πληροῦσα, πλὴν ᾗ τὸ χῶμα κατεσκεύαστο, </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="6"> 
+<p> θαυμαστὴν ἐποίει τὴν ὀχυρότητα. οὕτω δὲ καλῶς ὁ κτίσας αὐτὴν ἐστοχάσατο τῆς τῶν τόπων εὐκαιρίας ὥστε τοὺς ἑξῆς βασιλεῖς σχεδὸν ἅπαντας καταλιπόντας τὰς Θήβας τά τε βασίλεια καὶ τὴν οἴκησιν ἐν ταύτῃ ποιεῖσθαι. διόπερ ἀπὸ τούτων τῶν χρόνων ἤρξατο ταπεινοῦσθαι μὲν τὰ περὶ τὰς Θήβας, αὔξεσθαι δὲ τὰ περὶ τὴν Μέμφιν, ἕως Ἀλεξάνδρου τοῦ βασιλέως· τούτου γὰρ ἐπὶ θαλάττῃ τὴν ἐπώνυμον αὐτῷ πόλιν οἰκίσαντος οἱ κατὰ τὸ ἑξῆς βασιλεύσαντες τῆς Αἰγύπτου πάντες ἐφιλοτιμήθησαν εἰς τὴν ταύτης αὔξησιν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.50" n="7"> 
+<p> οἱ μὲν γὰρ βασιλείοις μεγαλοπρεπέσιν, οἱ δὲ νεωρίοις καὶ λιμέσιν, οἱ δʼ ἑτέροις ἀναθήμασι καὶ κατασκευάσμασιν ἀξιολόγοις ἐπὶ τοσοῦτον ἐκόσμησαν αὐτὴν ὥστε παρὰ τοῖς πλείστοις πρώτην ἢ δευτέραν ἀριθμεῖσθαι τῶν κατὰ τὴν οἰκουμένην πόλεων. ἀλλὰ περὶ μὲν ταύτης τὰ κατὰ μέρος ἐν τοῖς ἰδίοις χρόνοις ἀναγράψομεν. </p> </div> </div> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1" n="81"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="1"> 
+<p> παιδεύουσι δὲ τοὺς υἱοὺς οἱ μὲν ἱερεῖς γράμματα διττά, τά τε ἱερὰ καλούμενα καὶ τὰ κοινοτέραν ἔχοντα τὴν μάθησιν. γεωμετρίαν δὲ καὶ τὴν ἀριθμητικὴν ἐπὶ πλέον ἐκπονοῦσιν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="2"> 
+<p> ὁ μὲν γὰρ ποταμὸς κατʼ ἐνιαυτὸν ποικίλως μετασχηματίζων τὴν χώραν πολλὰς καὶ παντοίας ἀμφισβητήσεις ποιεῖ περὶ τῶν ὅρων τοῖς γειτνιῶσι, ταύτας δʼ οὐ ῥᾴδιον ἀκριβῶς ἐξελέγξαι μὴ γεωμέτρου τὴν ἀλήθειαν ἐκ τῆς ἐμπειρίας μεθοδεύσαντος. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="3"> 
+<p> ἡ δʼ ἀριθμητικὴ πρός τε τὰς κατὰ τὸν βίον οἰκονομίας αὐτοῖς χρησιμεύει <pb n="v.1.p.137"/> καὶ πρὸς τὰ γεωμετρίας θεωρήματα, πρὸς δὲ τούτοις οὐκ ὀλίγα συμβάλλεται καὶ τοῖς τὰ περὶ τὴν ἀστρολογίαν ἐκπονοῦσιν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="4"> 
+<p>ἐπιμελοῦς γὰρ, εἰ καὶ παρά τισιν ἄλλοις, καὶ παρʼ Αἰγυπτίοις παρατηρήσεως τυγχάνουσιν αἱ τῶν ἄστρων τάξεις τε καὶ κινήσεις· καὶ τὰς μὲν περὶ ἑκάστων ἀναγραφὰς ἐξ ἐτῶν ἀπίστων τῷ πλήθει φυλάττουσιν, ἐκ παλαιῶν χρόνων ἐζηλωμένης παρʼ αὐτοῖς τῆς περὶ ταῦτα σπουδῆς, τὰς δὲ τῶν πλανήτων ἀστέρων κινήσεις καὶ περιόδους καὶ στηριγμούς, ἔτι δὲ τὰς ἑκάστου δυνάμεις πρὸς τὰς τῶν ζῴων γενέσεις, τίνων εἰσὶν ἀγαθῶν ἢ κακῶν ἀπεργαστικαί, φιλοτιμότατα παρατετηρήκασι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="5"> 
+<p>καὶ πολλάκις μὲν τοῖς ἀνθρώποις τῶν αὐτοῖς μελλόντων ἀπαντήσεσθαι κατὰ τὸν βίον προλέγοντες ἐπιτυγχάνουσιν, οὐκ ὀλιγάκις δὲ καρπῶν φθορὰς ἢ τοὐναντίον πολυκαρπίας, ἔτι δὲ νόσους κοινὰς ἀνθρώποις ἢ βοσκήμασιν ἐσομένας προσημαίνουσι, σεισμούς τε καὶ κατακλυσμοὺς καὶ κομητῶν ἀστέρων ἐπιτολὰς καὶ πάντα τὰ τοῖς πολλοῖς ἀδύνατον ἔχειν δοκοῦντα τὴν ἐπίγνωσιν, ἐκ πολλοῦ χρόνου παρατηρήσεως γεγενημένης, προγινώσκουσι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="6"> 
+<p>φασὶ δὲ καὶ τοὺς ἐν Βαβυλῶνι Χαλδαίους, ἀποίκους Αἰγυπτίων ὄντας, τὴν δόξαν ἔχειν τὴν περὶ τῆς ἀστρολογίας παρὰ τῶν ἱερέων μαθόντας τῶν Αἰγυπτίων. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.81" n="7"> 
+<p>τὸ δʼ ἄλλο πλῆθος τῶν Αἰγυπτίων ἐκ παίδων μανθάνει παρὰ τῶν πατέρων ἢ συγγενῶν τὰς περὶ ἕκαστον βίον ἐπιτηδεύσεις, καθάπερ προειρήκαμεν. γράμματα <pb n="v.1.p.138"/> δʼ ἐπʼ ὀλίγον διδάσκουσιν οὐχ ἅπαντες, ἀλλʼ οἱ τὰς τέχνας μεταχειριζόμενοι μάλιστα. παλαίστραν δὲ καὶ μουσικὴν οὐ νόμιμόν ἐστι παρʼ αὐτοῖς μανθάνειν· ὑπολαμβάνουσι γὰρ ἐκ μὲν τῶν καθʼ ἡμέραν ἐν τῇ παλαίστρᾳ γυμνασίων τοὺς νέους οὐχ ὑγίειαν ἕξειν, ἀλλὰ ῥώμην ὀλιγοχρόνιον καὶ παντελῶς ἐπικίνδυνον, τὴν δὲ μουσικὴν νομίζουσιν οὐ μόνον ἄχρηστον ὑπάρχειν, ἀλλὰ καὶ βλαβεράν, ὡς <del>ἂν</del> ἐκθηλύνουσαν τὰς τῶν ἀκουόντων ψυχάς. </p> </div> </div> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1" n="98"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="1"> 
+<p>καὶ Λυκοῦργον δὲ καὶ Πλάτωνα καὶ Σόλωνα πολλὰ τῶν ἐξ Αἰγύπτου νομίμων εἰς τὰς ἑαυτῶν κατατάξαι νομοθεσίας. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="2"> 
+<p>Πυθαγόραν τε τὰ κατὰ τὸν ἱερὸν λόγον <pb n="v.1.p.166"/> καὶ τὰ κατὰ γεωμετρίαν θεωρήματα καὶ τὰ περὶ τοὺς ἀριθμούς, ἔτι δὲ τὴν εἰς πᾶν ζῷον τῆς ψυχῆς μεταβολὴν μαθεῖν παρʼ Αἰγυπτίων. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="3"> 
+<p> ὑπολαμβάνουσι δὲ καὶ Δημόκριτον παρʼ αὐτοῖς ἔτη διατρῖψαι πέντε καὶ πολλὰ διδαχθῆναι τῶν κατὰ τὴν ἀστρολογίαν. τόν τε Οἰνοπίδην ὁμοίως συνδιατρίψαντα τοῖς ἱερεῦσι καὶ ἀστρολόγοις μαθεῖν ἄλλα τε καὶ μάλιστα τὸν ἡλιακὸν κύκλον ὡς λοξὴν μὲν ἔχει τὴν πορείαν, ἐναντίαν δὲ τοῖς ἄλλοις ἄστροις τὴν φορὰν ποιεῖται. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="4"> 
+<p> παραπλησίως δὲ καὶ τὸν Εὔδοξον ἀστρολογήσαντα παρʼ αὐτοῖς καὶ πολλὰ τῶν χρησίμων εἰς τοὺς Ἕλληνας ἐκδόντα τυχεῖν ἀξιολόγου δόξης. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="5"> 
+<p> τῶν τε ἀγαλματοποιῶν τῶν παλαιῶν τοὺς μάλιστα διωνομασμένους διατετριφέναι παρʼ αὐτοῖς Τηλεκλέα καὶ Θεόδωρον, τοὺς Ῥοίκου μὲν υἱούς, κατασκευάσαντας δὲ τοῖς Σαμίοις τὸ τοῦ Ἀπόλλωνος τοῦ Πυθίου ξόανον. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="6"> 
+<p> τοῦ γὰρ ἀγάλματος ἐν Σάμῳ μὲν ὑπὸ Τηλεκλέους ἱστορεῖται τὸ ἥμισυ δημιουργηθῆναι, κατὰ δὲ τὴν Ἔφεσον ὑπὸ τἀδελφοῦ Θεοδώρου τὸ ἕτερον μέρος συντελεσθῆναι· συντεθέντα δὲ πρὸς ἄλληλα τὰ μέρη συμφωνεῖν οὕτως ὥστε δοκεῖν ὑφʼ ἑνὸς τὸ πᾶν ἔργον συντετελέσθαι. τοῦτο δὲ τὸ γένος τῆς ἐργασίας παρὰ μὲν τοῖς Ἕλλησι μηδαμῶς ἐπιτηδεύεσθαι, παρὰ δὲ τοῖς Αἰγυπτίοις μάλιστα συντελεῖσθαι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="7"> 
+<p> παρʼ ἐκείνοις γὰρ οὐκ ἀπὸ τῆς κατὰ τὴν ὅρασιν φαντασίας τὴν συμμετρίαν τῶν ἀγαλμάτων κρίνεσθαι, καθάπερ παρὰ τοῖς Ἕλλησιν, ἀλλʼ <pb n="v.1.p.167"/> ἐπειδὰν τοὺς λίθους κατακλίνωσι καὶ μερίσαντες κατεργάσωνται, τὸ τηνικαῦτα τὸ ἀνάλογον ἀπὸ τῶν ἐλαχίστων ἐπὶ τὰ μέγιστα λαμβάνεσθαι· </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="8"> 
+<p>τοῦ γὰρ παντὸς σώματος τὴν κατασκυὴν εἰς ἓν καὶ εἴκοσι μέρη καὶ προσέτι τέταρτον διαιρουμένους τὴν ὅλην ἀποδιδόναι συμμετρίαν τοῦ ζῴου. διόπερ ὅταν περὶ τοῦ μεγέθους οἱ τεχνῖται πρὸς ἀλλήλους σύνθωνται, χωρισθέντες ἀπʼ ἀλλήλων σύμφωνα κατασκευάζουσι τὰ μεγέθη τῶν ἔργων οὕτως ἀκριβῶς ὥστε ἔκπληξιν παρέχειν τὴν ἰδιότητα τῆς πραγματείας αὐτῶν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="9"> 
+<p>τὸ δʼ ἐν τῇ Σάμῳ ξόανον συμφώνως τῇ τῶν Αἰγυπτίων φιλοτεχνίᾳ κατὰ τὴν κορυφὴν διχοτομούμενον διορίζειν τοῦ ζῴου τὸ μέσον μέχρι τῶν αἰδοίων, ἰσάζον ὁμοίως ἑαυτῷ πάντοθεν· εἶναι δʼ αὐτὸ λέγουσι κατὰ τὸ πλεῖστον παρεμφερὲς τοῖς Αἰγυπτίοις, ὡς ἂν τὰς μὲν χεῖρας ἔχον παρατεταμένας, τὰ δὲ σκέλη διαβεβηκότα. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="10"> 
+<p>περὶ μὲν οὖν τῶν κατʼ Αἴγυπτον ἱστορουμένων καὶ μνήμης ἀξίων ἀρκεῖ τὰ ῤηθέντα· ἡμεῖς δὲ κατὰ τὴν ἐν ἀρχῇ τῆς βίβλου πρόθεσιν τὰς ἑξῆς πράξεις καὶ μυθολογίας ἐν τῇ μετὰ ταύτην διέξιμεν, ἀρχὴν ποιησάμενοι τὰ κατὰ τὴν Ἀσίαν τοῖς Ἀσσυρίοις πραχθέντα. </p> </div> </div> </div>
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5" n="2"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2" n="31"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="1"> 
+<p> τῶν δὲ πλανήτων ἴδιον ἕκαστον ἔχειν δρόμον καὶ διηλλαγμένως καὶ ποικίλως χρῆσθαι τοῖς τάχεσι καὶ τῇ τῶν χρόνων διαιρέσει. πλεῖστα δὲ πρὸς τὰς γενέσεις τῶν ἀνθρώπων συμβάλλεσθαι τούτους τοὺς ἀστέρας ἀγαθά τε καὶ κακά· διὰ δὲ τῆς τούτων φύσεώς τε καὶ θεωρίας μάλιστα γινώσκειν τὰ συμβαίνοντα τοῖς ἀνθρώποις. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="2"> 
+<p> πεποιῆσθαι δέ φασι προρρήσεις ἄλλοις τε βασιλεῦσιν οὐκ ὀλίγοις καὶ τῷ καταπολεμήσαντι Δαρεῖον Ἀλεξάνδρῳ καὶ τοῖς μετὰ ταῦτα βασιλεύσασιν Ἀντιγόνῳ τε καὶ Σελεύκῳ τῷ Νικάτορι, ἐν ἅπασι δὲ τοῖς ῥηθεῖσιν εὐστοχηκέναι δοκοῦσιν· ὑπὲρ ὧν ἡμεῖς τὰ κατὰ μέρος ἐν οἰκειοτέροις ἀναγράψομεν καιροῖς. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="3"> 
+<p> προλέγουσι δὲ καὶ τοῖς ἰδιώταις τὰ μέλλοντα συμβαίνειν οὕτως εὐστόχως ὥστε τοὺς πειραθέντας θαυμάζειν τὸ γινόμενον καὶ μεῖζον ἢ κατʼ ἄνθρωπον ἡγεῖσθαι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="4"> 
+<p> μετὰ δὲ τὸν ζῳδιακὸν κύκλον εἴκοσι καὶ τέτταρας ἀφορίζουσιν ἀστέρας, ὧν τοὺς μὲν ἡμίσεις ἐν τοῖς βορείοις μέρεσι, τοὺς δʼ ἡμίσεις ἐν τοῖς νοτίοις τετάχθαι φασί, καὶ τούτων τοὺς μὲν ὁρωμένους τῶν ζώντων εἶναι καταριθμοῦσι, τοὺς δʼ ἀφανεῖς τοῖς τετελευτηκόσι προσωρίσθαι νομίζουσιν, οὓς δικαστὰς τῶν ὅλων προσαγορεύουσιν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="5"> 
+<p> ὑπὸ πάντα δὲ τὰ προειρημένα τὴν σελήνην φέρεσθαι λέγουσιν, ἔγγιστα μὲν τῆς γῆς <pb n="v.1.p.222"/> οὖσαν διὰ τὴν βαρύτητα, διαπορευομένην δʼ ἐν ἐλαχίστῳ χρόνῳ τὸν ἑαυτῆς δρόμον, οὐ διὰ τὴν ὀξύτητα τῆς φορᾶς, ἀλλὰ διὰ τὴν βραχύτητα τοῦ κύκλου. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="6"> 
+<p> ὅτι δὲ τὸ φῶς ἀλλότριον ἔχει καὶ διότι τὰς ἐκλείψεις ποιεῖται διὰ τὸ σκίασμα τῆς γῆς παραπλήσια λέγουσι τοῖς Ἕλλησι. περὶ δὲ τῆς κατὰ τὸν ἥλιον ἐκλείψεως ἀσθενεστάτας ἀποδείξεις φέροντες οὐ τολμῶσι προλέγειν οὐδʼ ἀκριβῶς ὑπὲρ ταύτης περιγράφειν τοὺς χρόνους. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="7"> 
+<p> περὶ δὲ τῆς γῆς ἰδιωτάτας ἀποφάσεις ποιοῦνται, λέγοντες ὑπάρχειν αὐτὴν σκαφοειδῆ καὶ κοίλην, καὶ πολλὰς καὶ πιθανὰς ἀποδείξεις εὐποροῦσι περί τε ταύτης καὶ περὶ τῶν ἄλλων τῶν κατὰ τὸν κόσμον· ὑπὲρ ὧν τὰ κατὰ μέρος διεξιέναι τῆς ὑποκειμένης ἱστορίας ἀλλότριον εἶναι νομίζομεν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="8"> 
+<p> τοῦτο μέντοι γε διαβεβαιώσαιτʼ ἄν τις προσηκόντως ὅτι Χαλδαῖοι μεγίστην ἕξιν ἐν ἀστρολογίᾳ τῶν ἁπάντων ἀνθρώπων ἔχουσι καὶ διότι πλείστην ἐπιμέλειαν ἐποιήσαντο ταύτης τῆς θεωρίας. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="9"> 
+<p> περὶ δὲ τοῦ πλήθους τῶν ἐτῶν, ἐν οἷς φασι τὴν θεωρίαν τῶν κατὰ τὸν κόσμον πεποιῆσθαι τὸ σύστημα τῶν Χαλδαίων, οὐκ ἄν τις ῥᾳδίως πιστεύσειεν· ἐτῶν γὰρ ἑπτὰ καὶ τετταράκοντα μυριάδας καὶ τρεῖς ἐπὶ ταύταις χιλιάδας εἰς τὴν Ἀλεξάνδρου διάβασιν γεγονέναι καταριθμοῦσιν, ἀφʼ ὅτου τὸ παλαιὸν ἤρξαντο τῶν ἄστρων τὰς παρατηρήσεις ποιεῖσθαι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.31" n="10"> 
+<p> καὶ περὶ μὲν Χαλδαίων ἀρκεσθησόμεθα τοῖς ῥηθεῖσιν, ἵνα μὴ μακρότερον ἀποπλανώμεθα τῆς <pb n="v.1.p.223"/> οἰκείας ἱστορίας· περὶ δὲ τῆς Ἀσσυρίων βασιλείας ὡς ὑπὸ Μήδων κατελύθη προειρηκότες ἐπάνιμεν ὅθεν ἐξέβημεν. </p> </div> </div> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2" n="47"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="1"> 
+<p> ἡμεῖς δʼ ἐπεὶ τὰ πρὸς ἄρκτους κεκλιμένα μέρη τῆς Ἀσίας ἠξιώσαμεν ἀναγραφῆς, οὐκ ἀνοίκειον εἶναι νομίζομεν τὰ περὶ τῶν Ὑπερβορέων μυθολογούμενα διελθεῖν. τῶν γὰρ τὰς παλαιὰς μυθολογίας ἀναγεγραφότων Ἑκαταῖος καί τινες ἕτεροί φασιν ἐν τοῖς ἀντιπέρας τῆς Κελτικῆς τόποις κατὰ τὸν ὠκεανὸν εἶναι νῆσον οὐκ ἐλάττω τῆς Σικελίας. ταύτην ὑπάρχειν μὲν κατὰ τὰς ἄρκτους, κατοικεῖσθαι δὲ ὑπὸ τῶν ὀνομαζομένων Ὑπερβορέων ἀπὸ τοῦ πορρωτέρω κεῖσθαι τῆς βορείου πνοῆς· οὖσαν <pb n="v.1.p.245"/> δʼ αὐτὴν εὔγειόν τε καὶ πάμφορον, ἔτι δʼ εὐκρασίᾳ διαφέρουσαν, διττοὺς κατʼ ἔτος ἐκφέρειν καρπούς. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="2"> 
+<p>μυθολογοῦσι δʼ ἐν αὐτῇ τὴν Λητὼ γεγονέναι· διὸ καὶ τὸν Ἀπόλλω μάλιστα τῶν ἄλλων θεῶν παρʼ αὐτοῖς τιμᾶσθαι· εἶναι δʼ αὐτοὺς ὥσπερ ἱερεῖς τινας Ἀπόλλωνος διὰ τὸ τὸν θεὸν τοῦτον καθʼ ἡμέραν ὑπʼ αὐτῶν ὑμνεῖσθαι μετʼ ᾠδῆς συνεχῶς καὶ τιμᾶσθαι διαφερόντως. ὑπάρχειν δὲ καὶ κατὰ τὴν νῆσον τέμενός τε Ἀπόλλωνος μεγαλοπρεπὲς καὶ ναὸν ἀξιόλογον ἀναθήμασι πολλοῖς κεκοσμημένον, σφαιροειδῆ τῷ σχήματι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="3"> 
+<p>καὶ πόλιν μὲν ὑπάρχειν ἱερὰν τοῦ θεοῦ τούτου, τῶν δὲ κατοικούντων αὐτὴν τοὺς πλείστους εἶναι κιθαριστάς, καὶ συνεχῶς ἐν τῷ ναῷ κιθαρίζοντας ὕμνους λέγειν τῷ θεῷ μετʼ ᾠδῆς, ἀποσεμνύνοντας αὐτοῦ τὰς πράξεις. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="4"> 
+<p>ἔχειν δὲ τοὺς Ὑπερβορέους ἰδίαν τινὰ διάλεκτον, καὶ πρὸς τοὺς Ἕλληνας οἰκειότατα διακεῖσθαι, καὶ μάλιστα πρὸς τοὺς Ἀθηναίους καὶ Δηλίους, ἐκ παλαιῶν χρόνων παρειληφότας τὴν εὔνοιαν ταύτην. καὶ τῶν Ἑλλήνων τινὰς μυθολογοῦσι παραβαλεῖν εἰς Ὑπερβορέους, καὶ ἀναθήματα πολυτελῆ καταλιπεῖν γράμμασιν Ἑλληνικοῖς ἐπιγεγραμμένα. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="5"> 
+<p>ὡσαύτως δὲ καὶ ἐκ τῶν Ὑπερβορέων Ἄβαριν εἰς τὴν Ἑλλάδα καταντήσαντα τὸ παλαιὸν ἀνασῶσαι τὴν πρὸς Δηλίους εὔνοιάν τε καὶ συγγένειαν. φασὶ δὲ καὶ τὴν σελήνην ἐκ ταύτης τῆς νήσου φαίνεσθαι παντελῶς ὀλίγον ἀπέχουσαν τῆς γῆς καί τινας ἐξοχὰς γεώδεις ἔχουσαν ἐν αὐτῇ φανεράς. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="6"> 
+<p>λέγεται δὲ καὶ τὸν θεὸν <pb n="v.1.p.246"/> δι’ ἐτῶν ἐννεακαίδεκα καταντᾶν εἰς τὴν νῆσον, ἐν οἷς αἱ τῶν ἄστρων ἀποκαταστάσεις ἐπὶ τέλος ἄγονται· καὶ διὰ τοῦτο τὸν ἐννεακαιδεκαετῆ χρόνον ὑπὸ τῶν Ἑλλήνων Μέτωνος ἐνιαυτὸν ὀνομάζεσθαι. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:2.47" n="7"> 
+<p> κατὰ δὲ τὴν ἐπιφάνειαν ταύτην τὸν θεὸν κιθαρίζειν τε καὶ χορεύειν συνεχῶς τὰς νύκτας ἀπὸ ἰσημερίας ἐαρινῆς ἕως πλειάδος ἀνατολῆς ἐπὶ τοῖς ἰδίοις εὐημερήμασι τερπόμενον. βασιλεύειν δὲ τῆς πόλεως ταύτης καὶ τοῦ τεμένους ἐπάρχειν τοὺς ὀνομαζομένους Βορεάδας, ἀπογόνους ὄντας Βορέου, καὶ κατὰ γένος ἀεὶ διαδέχεσθαι τὰς ἀρχάς. </p> </div> </div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

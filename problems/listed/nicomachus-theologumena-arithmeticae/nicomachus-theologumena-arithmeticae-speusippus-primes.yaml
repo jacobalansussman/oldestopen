@@ -1,0 +1,32 @@
+id: nicomachus-theologumena-arithmeticae-speusippus-primes
+title: Is ten the first number with as many incomposites as composites up to it?
+statement: 10 has as many incomposites (1 and primes) as composites up to it, no n in 1..9 does, 12 does, and some n > 12 does.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: Composition date of the text (catalog nicomachus-theologumena-arithmeticae). Dated with Nicomachus's other works (see nicomachus-introduction-to-arithmetic).
+source:
+  text: nicomachus-theologumena-arithmeticae
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Theologumena arithmeticae (fragments and epitome)
+  locus: De Falco pp. 83-84 (decad, Speusippus)
+  citation: "Nicomachus of Gerasa, Theologumena arithmeticae (fragments and epitome), De Falco pp. 83-84 (decad, Speusippus). Edition named in the catalog: Ast, F. (ed.) Theologumena arithmeticae. Leipzig, 1817 (with Nicomachus's Introduction). Read in theologumena-arithmeticae.de-falco-1922.wikisource.grc.txt."
+  witness: Citations in Iamblichus's commentary on Nicomachus's Introduction (c. 300 CE) and in the anonymous Theologumena arithmeticae, often attributed to Iamblichus, which uses and quotes it; Photius, Bibliotheca cod. 187 (9th century) gives an epitome.
+  original: μακράς, αἳ γαῖάν τε καὶ οὐρανὸν ἀμφὶς ἔχουσιν'· ἡ δὲ δεκὰς τὸν τῶν σφαιρῶν συγκρατεῖ λόγον οἷον πασῶν τις διάμετρος οὖσα καὶ περιάγουσα ταύτας καὶ περικλείουσα συνεκτικώτατα. ὅτι καὶ Σπεύσιππος ὁ Πωτώνης μὲν υἱὸς τῆς τοῦ Πλάτωνος ἀδελφῆς, διάδοχος δὲ Ἀκαδημίας πρὸ Ξενοκράτου, ἐκ τῶν ἐξαιρέτως σπουδασθεισῶν ἀεὶ Πυθαγορικῶν ἀκροάσεων, μάλιστα δὲ τῶν Φιλολάου συγγραμμάτων, βιβλίδιόν τι συντάξας γλαφυρὸν ἐπέγραψε μὲν αὐτὸ Περὶ Πυθαγορικῶν ἀριθμῶν, ἀπ' ἀρχῆς δὲ μέχρι ἡμίσους περὶ τῶν ἐν αὐτοῖς γραμμικῶν ἐμμελέστατα διεξελθὼν πολυγωνίων τε καὶ παντοίων τῶν ἐν ἀριθμοῖς ἐπιπέδων ἅμα καὶ στερεῶν περί τε τῶν πέντε σχημάτων, ἃ τοῖς κοσμικοῖς ἀποδίδοται στοιχείοις, ἰδιότητός ‹τε› αὐτῶν καὶ πρὸς ἄλληλα κ …
+  translation: Next it must have the primes and incomposites equal to the secondary and composites; ten has them equal, and no other number less than ten has this property, though a greater one perhaps does (for 12 does, and some others), but ten is their root.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: enumeration: 1,2,3,5,7 vs 4,6,8,9,10; 12 also works Checked in Lean (OldestOpen.Listed.r3u41.c25_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c25
+  resolution: OldestOpen.Listed.r3u41.c25_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The monad is counted among the incomposites, as the count 5 = 5 requires (1,2,3,5,7 against 4,6,8,9,10); 14 is another. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind omits 'and some others' beyond 12, asserted in the cited words (R10). A fresh independent statement is still needed."

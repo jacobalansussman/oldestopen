@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="grc">Ὀδύσσεια</title>
+            <author>Homer</author>
+            <editor>Augustus Taber Murray</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent>about 419Kb</extent>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <availability>
+                 <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                 <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+             </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note anchored="true" place="unspecified">Text scanned at U. Chicago in 1989. Basic SGML
+               tagging by Lauren Burka and Chiara Thayer.</note>
+         </notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Homer</author>
+                  <title>The Odyssey</title>
+                  <title type="sub">with an English Translation</title>
+                  <editor>A. T. Murray</editor>
+                  <imprint>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann, Ltd.</publisher>
+                     <pubPlace>New York</pubPlace>
+                     <publisher>G.P. Putnam's Sons</publisher>
+                     <date>1919</date>
+                  </imprint>
+                  <biblScope unit="volume">1-2</biblScope>
+               </monogr>
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>
+               <ref target="http://www.archive.org/details/odysseymurray01homeuoft">Internet Archive</ref><!--
+               Volume 1 -->
+               <ref target="http://hdl.handle.net/2027/uc1.$b318748">HathiTrust</ref><!-- Volume 2 -->
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']//tei:l[@n='$2'])">
+               <p>This pointer pattern extracts Book and Line</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts Book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl>
+            <refState delim="." unit="book" />
+            <refState unit="card" />
+         </refsDecl>
+         <refsDecl>
+            <refState unit="book" delim="." />
+            <refState unit="line" />
+         </refsDecl>
+         <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="card" delim="." match="milestone[@unit='card']" use="@n"
+                     n="chunk" />
+               </citeStructure>
+            </citeStructure>
+         </refsDecl>
+
+         <refsDecl xml:id="CTS-card">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="card" delim="." match="milestone[@unit='card']"
+                     use="@n" n="chunk" />
+               </citeStructure>
+            </citeStructure>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change who="Charles Pletcher" when="2026-12-09">Use "." between book and card in CTS-card, matching the CTS refsDecl</change>
+         <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+         <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="19901001" who="Nancy Sultan">Put in card breaks.</change>
+         <change when="19910801" who="EM">Revise DTDs and recheck texts.</change>
+         <change when="20151216" who="Bridget Almas">Converted to EpiDoc</change>
+         <change when="20151216" who="Bridget Almas">Bumped URN</change>
+         <change when="2016-02-10" who="Lisa Cerrato">numerous typos</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (homer-odyssey-counting-passages): Homer, Odyssey IV.398-424 (Eidothea's instructions to Menelaus: Proteus 'will first count the seals and go over them; and when he has counted them all by fives (πεμπάσσεται)...', 411-413), IV.447-459 (Proteus counts the seals and the disguised men among them, 450-453) and XII.124-141 (Circe on the cattle of the Sun: seven herds of cattle and as many flocks of sheep, fifty in each, which neither breed nor die, 127-131). Greek text of A. T. Murray's Loeb edition (London and New York, 1919), as encoded by the Perseus Digital Library (canonical-greekLit tlg0012.tlg002.perseus-grc2). The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div and the two book divs are copied from source lines 114-116, 1766 and 7143, and the matching closing tags were added, so the excerpt is well-formed; the excerpted lines lie inside speeches (q elements) whose opening and closing tags fall outside the excerpt and are not reproduced. Everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0012.tlg002.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0012.tlg002.perseus-grc2" type="edition" xml:lang="grc">
+            <div n="4" type="textpart" subtype="book">
+<!-- source lines 2249-2279 -->
+                  <milestone n="398" unit="card" ed="p" />
+                  <l n="398">
+                     <milestone unit="para" ed="P" />ὣς ἐφάμην, ἡ δʼ αὐτίκʼ ἀμείβετο δῖα θεάων·</l>
+                  <q type="unspecified">
+                     <l n="399">τοιγὰρ ἐγώ τοι, ξεῖνε, μάλʼ ἀτρεκέως ἀγορεύσω.</l>
+                     <l n="400">ἦμος δʼ ἠέλιος μέσον οὐρανὸν ἀμφιβεβήκῃ,</l>
+                     <l n="401">τῆμος ἄρʼ ἐξ ἁλὸς εἶσι γέρων ἅλιος νημερτὴς</l>
+                     <l n="402">πνοιῇ ὕπο Ζεφύροιο μελαίνῃ φρικὶ καλυφθείς,</l>
+                     <l n="403">ἐκ δʼ ἐλθὼν κοιμᾶται ὑπὸ σπέσσι γλαφυροῖσιν·</l>
+                     <l n="404">ἀμφὶ δέ μιν φῶκαι νέποδες καλῆς ἁλοσύδνης</l>
+                     <l n="405">ἁθρόαι εὕδουσιν, πολιῆς ἁλὸς ἐξαναδῦσαι,</l>
+                     <l n="406">πικρὸν ἀποπνείουσαι ἁλὸς πολυβενθέος ὀδμήν.</l>
+                     <l n="407">ἔνθα σʼ ἐγὼν ἀγαγοῦσα ἅμʼ ἠοῖ φαινομένηφιν</l>
+                     <l n="408">εὐνάσω ἑξείης· σὺ δʼ ἐὺ κρίνασθαι ἑταίρους</l>
+                     <l n="409">τρεῖς, οἵ τοι παρὰ νηυσὶν ἐυσσέλμοισιν ἄριστοι.</l>
+                     <l n="410">πάντα δέ τοι ἐρέω ὀλοφώια τοῖο γέροντος.</l>
+                     <l n="411">φώκας μέν τοι πρῶτον ἀριθμήσει καὶ ἔπεισιν·</l>
+                     <l n="412">αὐτὰρ ἐπὴν πάσας πεμπάσσεται ἠδὲ ἴδηται,</l>
+                     <l n="413">λέξεται ἐν μέσσῃσι νομεὺς ὣς πώεσι μήλων.</l>
+                     <l n="414">τὸν μὲν ἐπὴν δὴ πρῶτα κατευνηθέντα ἴδησθε,</l>
+                     <l n="415">καὶ τότʼ ἔπειθʼ ὑμῖν μελέτω κάρτος τε βίη τε,</l>
+                     <l n="416">αὖθι δʼ ἔχειν μεμαῶτα καὶ ἐσσύμενόν περ ἀλύξαι.</l>
+                     <l n="417">πάντα δὲ γιγνόμενος πειρήσεται, ὅσσʼ ἐπὶ γαῖαν</l>
+                     <l n="418">ἑρπετὰ γίγνονται, καὶ ὕδωρ καὶ θεσπιδαὲς πῦρ·</l>
+                     <l n="419">ὑμεῖς δʼ ἀστεμφέως ἐχέμεν μᾶλλόν τε πιέζειν.</l>
+                     <l n="420">ἀλλʼ ὅτε κεν δή σʼ αὐτὸς ἀνείρηται ἐπέεσσι,</l>
+                     <l n="421">τοῖος ἐὼν οἷόν κε κατευνηθέντα ἴδησθε,</l>
+                     <l n="422">καὶ τότε δὴ σχέσθαι τε βίης λῦσαί τε γέροντα,</l>
+                     <l n="423">ἥρως, εἴρεσθαι δέ, θεῶν ὅς τίς σε χαλέπτει,</l>
+                     <l n="424">νόστον θʼ, ὡς ἐπὶ πόντον ἐλεύσεαι ἰχθυόεντα.</l>
+                  </q>
+<!-- source lines 2304-2316 -->
+                  <l n="447">πᾶσαν δʼ ἠοίην μένομεν τετληότι θυμῷ·</l>
+                  <l n="448">φῶκαι δʼ ἐξ ἁλὸς ἦλθον ἀολλέες. αἱ μὲν ἔπειτα</l>
+                  <l n="449">ἑξῆς εὐνάζοντο παρὰ ῥηγμῖνι θαλάσσης·</l>
+                  <l n="450">ἔνδιος δʼ ὁ γέρων ἦλθʼ ἐξ ἁλός, εὗρε δὲ φώκας</l>
+                  <l n="451">ζατρεφέας, πάσας δʼ ἄρʼ ἐπῴχετο, λέκτο δʼ ἀριθμόν·</l>
+                  <l n="452">ἐν δʼ ἡμέας πρώτους λέγε κήτεσιν, οὐδέ τι θυμῷ</l>
+                  <l n="453">ὠΐσθη δόλον εἶναι· ἔπειτα δὲ λέκτο καὶ αὐτός.</l>
+                  <l n="454">ἡμεῖς δὲ ἰάχοντες ἐπεσσύμεθʼ, ἀμφὶ δὲ χεῖρας</l>
+                  <l n="455">βάλλομεν· οὐδʼ ὁ γέρων δολίης ἐπελήθετο τέχνης,</l>
+                  <l n="456">ἀλλʼ ἦ τοι πρώτιστα λέων γένετʼ ἠυγένειος,</l>
+                  <l n="457">αὐτὰρ ἔπειτα δράκων καὶ πάρδαλις ἠδὲ μέγας σῦς·</l>
+                  <l n="458">γίγνετο δʼ ὑγρὸν ὕδωρ καὶ δένδρεον ὑψιπέτηλον·</l>
+                  <l n="459">ἡμεῖς δʼ ἀστεμφέως ἔχομεν τετληότι θυμῷ.</l>
+</div>
+            <div n="12" type="textpart" subtype="book">
+<!-- source lines 7290-7308 -->
+                  <l n="124">ἀλλὰ μάλα σφοδρῶς ἐλάαν, βωστρεῖν δὲ Κράταιιν,</l>
+                  <l n="125">μητέρα τῆς Σκύλλης, ἥ μιν τέκε πῆμα βροτοῖσιν·</l>
+                  <l n="126">ἥ μιν ἔπειτʼ ἀποπαύσει ἐς ὕστερον ὁρμηθῆναι.</l>
+                  <l n="127">
+                     <milestone unit="para" ed="P" />Θρινακίην δʼ ἐς νῆσον ἀφίξεαι· ἔνθα δὲ πολλαὶ</l>
+                  <l n="128">βόσκοντʼ Ἠελίοιο βόες καὶ ἴφια μῆλα,</l>
+                  <l n="129">ἑπτὰ βοῶν ἀγέλαι, τόσα δʼ οἰῶν πώεα καλά,</l>
+                  <l n="130">πεντήκοντα δʼ ἕκαστα. γόνος δʼ οὐ γίγνεται αὐτῶν,</l>
+                  <l n="131">οὐδέ ποτε φθινύθουσι. θεαὶ δʼ ἐπιποιμένες εἰσίν,</l>
+                  <l n="132">νύμφαι ἐυπλόκαμοι, Φαέθουσά τε Λαμπετίη τε,</l>
+                  <l n="133">ἃς τέκεν Ἠελίῳ Ὑπερίονι δῖα Νέαιρα.</l>
+                  <l n="134">τὰς μὲν ἄρα θρέψασα τεκοῦσά τε πότνια μήτηρ</l>
+                  <l n="135">Θρινακίην ἐς νῆσον ἀπῴκισε τηλόθι ναίειν,</l>
+                  <l n="136">μῆλα φυλασσέμεναι πατρώια καὶ ἕλικας βοῦς.</l>
+                  <l n="137">τὰς εἰ μέν κʼ ἀσινέας ἐάᾳς νόστου τε μέδηαι,</l>
+                  <l n="138">ἦ τʼ ἂν ἔτʼ εἰς Ἰθάκην κακά περ πάσχοντες ἵκοισθε·</l>
+                  <l n="139">εἰ δέ κε σίνηαι, τότε τοι τεκμαίρομʼ ὄλεθρον,</l>
+                  <l n="140">νηί τε καὶ ἑτάροις· αὐτὸς δʼ εἴ πέρ κεν ἀλύξῃς,</l>
+                  <l n="141">ὀψὲ κακῶς νεῖαι, ὀλέσας ἄπο πάντας ἑταίρους.</l>
+</div>
+</div>
+</body>
+</text>
+</TEI>

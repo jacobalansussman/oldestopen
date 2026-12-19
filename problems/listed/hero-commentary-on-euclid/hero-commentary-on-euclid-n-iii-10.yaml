@@ -1,0 +1,56 @@
+id: hero-commentary-on-euclid-n-iii-10
+title: Can a circle cut a circle in more than two points?
+statement: Two circles of positive radii that meet and have points of the first both inside and outside the second (cut one another) have no three distinct common points.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 120.5-121.2
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 120.5-121.2. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    5 Dixit Yrınus, quod nona figura?) consistit secundum
+    hoc, quod dixit EucLipEs.
+
+    De decima?) vero dixit: Hane figuram declarabo
+    per nonam. Dico ergo, si possibilis est, ut unus circulus
+    alium in pluribus secet notis,
+
+    10 secet ergo circulus abgez
+    circulum bhgekz in notis
+    pluribus duabus, scilicet in
+    notis b,9,e, 2. Inveniam ita-
+    que centrum circuli ab5gee,
+
+    15 sicut manifestum est ex pro-
+    batione figure prime (huius?
+    partis, et ponam, ut ipsum
+    sit nota ¢; et protraham
+    lineas ἐδ et te et tg. Et
+
+    20 quia punctum ¢ est centrum
+    circuli abgez, ergo linee tb
+    et tg et te sunt equales, et
+    quia a puncto ¢, quod est intra circulum bhgekz, protra-
+    huntur ad circonferentiam linee tb et | tg et te plures …
+  translation: I prove this figure by the ninth. If it is possible that one circle cuts another in more than two points, let circle abgez cut circle bhgekz at b, g, e, z. Find the centre t of abgez; tb, tg, te are equal and drawn from a point inside bhgekz, more than two, so t is also its centre; two circles cutting each other then have one centre, which is impossible by figure 5.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 120.5-121.2). Checked in Lean (OldestOpen.Listed.r4u06.c15_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c15
+  resolution: OldestOpen.Listed.r4u06.c15_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved via Mathlib's two-circle intersection lemma. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Source: 'a circle does not cut a circle in more than two points'; main keeps the hypothesis that they cut (R17, R18); blind assumes only distinct circles. A fresh independent statement is still needed."

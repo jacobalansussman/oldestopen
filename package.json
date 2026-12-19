@@ -1,0 +1,26 @@
+{
+  "name": "oldestopen",
+  "private": true,
+  "type": "module",
+  "description": "The oldest documented unsolved mathematical problem or claim, with every older one listed and checked in Lean.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "stats": "node scripts/stats.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server -d _site 8000",
+    "audit:lean": "node scripts/audit-lean.mjs",
+    "corpus:check": "node scripts/corpus.mjs check",
+    "corpus:stats": "node scripts/corpus.mjs stats",
+    "corpus:audit": "node scripts/corpus-audit.mjs",
+    "deploy": "npm run validate -- --quiet && npm run build && wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
+}

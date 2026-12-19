@@ -1,0 +1,44 @@
+id: euclid-i-prop-18
+title: "In any triangle, does the greater side subtend the greater angle?"
+statement: |
+  In any triangle the greater side subtends the greater angle: if in a triangle ABC the side AC is greater than the
+  side AB, then the angle ABC, which AC subtends, is greater than the angle BCA, which AB subtends.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.18"
+  citation: "Euclid, Elements I.18, enunciation and setting-out. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 18, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 283."
+  witness: null
+  original: |
+    παντὸς τριγώνου ἡ μείζων πλευρὰ τὴν μείζονα γωνίαν ὑποτείνει. ἔστω γὰρ τρίγωνον τὸ ΑΒΓ μείζονα ἔχον τὴν ΑΓ πλευρὰν τῆς ΑΒ· λέγω, ὅτι καὶ γωνία ἡ ὑπὸ ΑΒΓ μείζων ἐστὶ τῆς ὑπὸ ΒΓΑ.
+  translation: |
+    In any triangle the greater side subtends the greater angle. For let ABC be a triangle having the side AC greater than AB; I say that the angle ABC is also greater than the angle BCA.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The enunciation, read alone, sounds the same as I.19's; Euclid's setting-out, quoted here, states the direction
+    in so many words (the side AC greater than AB; the angle ABC greater than BCA), and no reader takes it
+    otherwise. Translating the two sentences gives the statement.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.18 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, p. 283), by I.3, I.16 and I.5."
+  year: null
+  note: |
+    Euclid cuts off AD = AB on AC and takes from the figure that D lies between A and C and so inside the angle ABC,
+    the same kind of gap as in I.16. The Lean proof is Mathlib's angle_lt_iff_dist_lt (law of sines and the
+    isosceles theorem).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop18
+  resolution: OldestOpen.Euclid.BookI.Prop18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The converse is I.19. Heath's note on I.18 explains that the two enunciations differ in word order, the datum
+  coming first (here the greater side).

@@ -1,0 +1,39 @@
+id: frontinus-de-aquaeductu-pipe-tables-1-24-6
+title: Is the square digit greater than the round by 3/14 of itself?
+statement: "For every square and every disc whose diameter equals the square's side: square − disc = 3/14 of the square, and square − disc = 3/11 of the disc. Refuted: for side 1 this would force π = 22/7."
+kind: yes-no
+date:
+  earliest: 97
+  latest: 104
+  note: Composition date of the text (catalog frontinus-de-aquaeductu-pipe-tables). Frontinus was made curator aquarum by Nerva in 97 CE (preface) and died c. 103/104; the work is an official report written during or soon after his tenure.
+source:
+  text: frontinus-de-aquaeductu-pipe-tables
+  author: Sextus Julius Frontinus
+  work: Frontinus, De aquaeductu urbis Romae, the quinaria and the table of standard pipes (chs. 23-63)
+  locus: 1.24.6
+  citation: "Frontinus, De aquaeductu urbis Romae, the quinaria and the table of standard pipes (chs. 23-63), 1.24.6. Edition named in the catalog: Bücheler, F. (ed.) Iulii Frontini de aquis urbis Romae libri II. Leipzig: Teubner, 1858."
+  witness: A single medieval manuscript from Monte Cassino (12th century), from which all other copies derive; it was found by Poggio Bracciolini in 1429. Reproduced photographically by Herschel (1899).
+  original: "[1.24] Aquarum moduli aut ad digitorum aut unciarum mensuram instituti sunt. [1.24.2] Digiti in Campania [p366] et in plerisque Italiae locis, unciae in pApula{º (sic) Apulia?} cita hunc observatur. [1.24.3] Est autem digitus, ut convenit, sextadecima pars pedis, uncia duodecima. [1.24.4] Quemadmodum autem inter unciam et digitum diversitas, ita et ipsius digiti non simplex observatio est. [1.24.5] Alius vocatur quadratus, alius rotundus. [1.24.6] Quadratus tribus quartisdecumis suis rotundo maior, rotundus tribus undecumis suis quadrato minor est, scilicet quia anguli deteruntur."
+  translation: The square (digit) is greater than the round by three fourteenths of itself, the round smaller than the square by three elevenths of itself, evidently because the corners are rubbed off.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: approximation: round/square = 11/14 versus pi/4 (first reader: round = 11/14 of square (a pi/4 approximation); stated as exact, not exact in fact) Checked in Lean (OldestOpen.Listed.r3u36.c21_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u36.c21
+  resolution: OldestOpen.Listed.r3u36.c21_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Frontinus' ratio uses π ≈ 22/7; stated as exact it is false. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u36.Fidelity.c21_equiv)."

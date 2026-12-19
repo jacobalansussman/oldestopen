@@ -1,0 +1,64 @@
+id: nicomachus-infinitely-many-perfect
+title: Are there infinitely many perfect numbers?
+statement: |
+  There are infinitely many perfect numbers (numbers equal to the sum of their proper divisors).
+caveat: |
+  By the Euclid–Euler theorem, even perfect numbers correspond one-to-one with Mersenne primes: they are precisely
+  the numbers 2ᵖ⁻¹(2ᵖ − 1) where 2ᵖ − 1 is prime. Euclid proved that every such number is perfect (Elements IX.36),
+  Euler proved the converse, and both directions are verified in Lean (in Mathlib's Archive). Thus there are
+  infinitely many even perfect numbers if and only if there are infinitely many Mersenne primes; if every perfect
+  number is even (the problem above), the two questions are equivalent.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: Composition date of the Introduction to Arithmetic (catalog; Robbins 1926 puts Nicomachus's life between the mid-1st and mid-2nd century CE).
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Introduction to Arithmetic
+  locus: "I.16.4"
+  citation: "Nicomachus, Introduction to Arithmetic I.16.4. Greek: R. Hoche (Teubner, 1866), p. 41, lines 15–20. English: M. L. D'Ooge (1926), p. 210."
+  witness: null
+  original: |
+    ἐὰν δὲ πρῶτος καὶ ἀσύνθετος, τῷ ἐσχάτῳ εἰς τὴν σύνθεσιν παραληφθέντι πολλαπλασιάσεις αὐτὸν καὶ ὁ γινόμενος
+    τέλειος ἔσται, καὶ τοῦτο μέχρις ἀπείρου· παραπλησίως πάντας ἑξῆς ἀπογεννήσεις τοὺς τελείους μηδενὸς
+    παραλειπομένου.
+  translation: |
+    But if it is prime and incomposite, multiply it by the last term added, and the result will be a perfect
+    number; and so on to infinity. In similar fashion you will produce all the perfect numbers in succession,
+    overlooking none.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    Nicomachus is describing Euclid's rule: add 1 + 2 + 4 + ..., and whenever the sum is prime, multiply it by the
+    last term added to obtain a perfect number. The phrase "and so on to infinity" (καὶ τοῦτο μέχρις ἀπείρου) admits
+    two readings: (1) the rule produces perfect numbers without end, meaning there are infinitely many; or (2) only
+    the summing and testing procedure continues indefinitely, with no claim about how often the sum is prime.
+    Supporting (1), the phrase immediately follows "the result will be a perfect number," and Nicomachus adds that the
+    rule generates "all the perfect numbers in succession." Supporting (2), he never calls the perfect numbers
+    themselves infinite, describes them as "few" (εὐαριθμήτους) in I.16.2, and uses a parallel phrase in I.16.7 ("as
+    far as it is convenient for one to follow") that refers only to continuing the calculation. Because an independent
+    reader of the Greek judged (2) a plausible reading, this entry is graded contested (revised from plain meaning in
+    December 2026).
+status: open
+lean:
+  statement: OldestOpen.Nicomachus.InfinitelyManyPerfect
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  In I.16.7 he works through 6, 28, 496 and 8128, one in each order of magnitude, and ends with "and so on, as far
+  as it is convenient for one to follow". It is contested whether this claims one perfect number for every number
+  of digits; Robbins (1926) hedges with "if he means to imply". If it does, it is false, because the fifth perfect
+  number, 33,550,336, has eight digits. That claim is stated outright only later, by Iamblichus (c. 300 CE).
+
+  That every number Euclid's rule produces is perfect is Elements IX.36, and true.
+
+  Attribution checked against the page images of Hoche's edition in the December 2026 attribution audit
+  (docs/attribution-audits.md).
+
+  Fidelity check (December 2026): an independent statement was written from the Greek alone, with "perfect" defined
+  from Nicomachus's own words (a number equal to the sum of its parts) instead of Mathlib's definition. Lean proves it
+  equivalent to this entry's statement (OldestOpen.Nicomachus.InfinitelyManyPerfect_equiv).

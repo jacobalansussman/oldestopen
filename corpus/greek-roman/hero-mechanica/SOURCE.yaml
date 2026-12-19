@@ -1,0 +1,64 @@
+id: hero-mechanica
+status: partial
+summary: The surviving Greek fragments of the Mechanics as printed by Nix and Schmidt (Heronis opera II.1, Teubner 1900), digitized by OGL First1KGreek (CC BY-SA 4.0), are in the repo. The whole volume is in the store as a scan, including Nix's edition of the complete Arabic text (Qusta ibn Luqa's translation) with facing German. No openly licensed digital Arabic text was found.
+files:
+  - path: mechanicorum-fragmenta.nix-schmidt-1900.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: partial
+    coverage_note: "'Heronis mechanicorum fragmenta', Nix-Schmidt pp. 256-298, with apparatus. I.1, the barulcus, comes from the version at the end of the Dioptra (Vincent p. 330) and from Pappus VIII (Hultsch pp. 1060-1068). I.11, Hero's two mean proportionals ('Κατὰ δὲ τοὺς περὶ τὸν Ἥρωνα ...'), comes from Pappus III (Hultsch p. 62). II.1-7, on the five powers (windlass, lever, pulley, wedge, screw) and their combination, come from Pappus VIII (pp. 1114-1130). II.18 is a short piece on the screw, II.35 is on the centre of gravity (Pappus VIII pp. 1034-1036), and III.1-2 are on lifting engines (Pappus VIII pp. 1130-1134). These are the parts of the three books that survive in Greek; the rest of the work survives only in Arabic."
+    edition: "Nix, L. and Schmidt, W. (eds.) Herons von Alexandria Mechanik und Katoptrik. Heronis Alexandrini opera quae supersunt omnia vol. II.1. Leipzig: Teubner, 1900, pp. 256-299 (Mechanicorum fragmenta); digitized by the Open Greek and Latin Project (First1KGreek), urn:cts:greekLit:tlg0559.tlg004.1st1K-grc1"
+    edition_year: 1900
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg004/tlg0559.tlg004.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg0559/tlg004/tlg0559.tlg004.1st1K-grc1.xml
+    sha256: 1490e9c4ae5ef05eeb041682c12d0076493c8889a234d3f6d07809188cc202f4
+    bytes: 64060
+store:
+  - path: scans/greek-roman/hero-mechanica/nix-schmidt-1900-heronis-opera-vol2-1.pdf
+    content: scan
+    language: Arabic, with German translation; Greek fragments
+    script: Arabic
+    coverage: complete
+    coverage_note: The whole volume. It contains Nix's critical text of the Arabic Mechanics, books I-III, with the manuscript variants in footnotes and a facing German translation. It also has the Greek fragments (pp. 256-299; PDF page = printed page + 48), Schmidt's edition of the Catoptrica (which is filed elsewhere) and the indexes. The Arabic is in print only, with no text layer.
+    edition: "Nix, L. and Schmidt, W. (eds.) Herons von Alexandria Mechanik und Katoptrik. Heronis Alexandrini opera quae supersunt omnia vol. II.1. Leipzig: Teubner, 1900; University of Illinois scan on the Internet Archive (item heronisalexandri21hero)"
+    edition_year: 1900
+    source_url: https://archive.org/details/heronisalexandri21hero
+    license: In public domain. Work published prior to 1923 (Internet Archive item statement)
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: scans/greek-hellenistic/archimedes-lost-mechanical-works/nix-schmidt-1900-heron-opera-vol2-1.pdf
+    note: A copy of the same file stored under archimedes-lost-mechanical-works, which was downloaded from https://archive.org/download/heronisalexandri21hero/heronisalexandri21hero.pdf.
+    sha256: 919c25c0c886fdb89d3aac140dc349129d1fc38c8a77f75221c58957f18fc6a3
+    bytes: 28239569
+links:
+  - citation: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1-2 (1893); offprint Paris, 1894 (Arabic text and French translation).
+    url: https://archive.org/details/lesmcaniquesoul00vauxgoog
+    content: edition+translation (French)
+    license: public domain (published 1893-1894)
+    reason: other
+    note: The editio princeps of the Arabic, superseded by Nix. Google scan, not stored; the Arabic would have to be read from the images.
+  - citation: Hero of Alexandria, Mechanics, Arabic text from Nix's edition (Internet Archive upload 'HeroOfAlexandriaAr').
+    url: https://archive.org/details/HeroOfAlexandriaAr
+    content: edition
+    license: the uploader marks it CC BY-NC-ND
+    reason: terms
+    note: A user upload of the Arabic pages of the stored Nix volume. Its text layer is uncorrected machine OCR and unusable, and the stated licence is non-commercial and no-derivatives, so nothing was copied.
+  - citation: Drachmann, A. G. The Mechanical Technology of Greek and Roman Antiquity. Copenhagen, 1963 (English translation of much of the Mechanics).
+    url: null
+    content: translation (English)
+    license: copyright
+    reason: copyright
+notes: |
+  The Greek original of the Mechanics is lost except for these extracts, which mostly come from Pappus VIII. The
+  complete work survives only in Arabic, in the translation attributed to Qusta ibn Luqa, so the stored Nix
+  volume is the primary witness for most of the content (Aristotle's wheel, the parallelogram of velocities,
+  the similar figures of I.9-19, the centre of gravity and the simple machines). The OGL file is OCR-based: the
+  letter Δ in figure labels is encoded as '&#8736;' (∠), and the figures are only in the scan. Page 284 of the
+  fragments is mostly fig. 70a, which carries only its few lines of text. Status is partial because the Arabic
+  text is stored only as a scan.
+checked: false

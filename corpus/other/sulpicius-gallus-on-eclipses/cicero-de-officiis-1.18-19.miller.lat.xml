@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">De Officiis</title>            
+            <author>M. Tullius Cicero</author>
+            <editor>Walter Miller</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi055.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author xml:lang="lat">M. Tullius Cicero</author>
+                  <title xml:lang="lat">De Officiis</title>
+                  <editor>Walter Miller</editor>
+                  <imprint>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann</publisher>
+                     <pubPlace>New York</pubPlace>
+                     <publisher>G.P. Putham's Sons</publisher>
+                     <date>1913</date>
+                     <date type="reprint">1928</date>
+                  </imprint>
+               </monogr>
+               <series>Loeb Classical Library</series>
+               <ref target="https://archive.org/details/deofficiiswithen00ciceuoft/page/2/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      
+      <profileDesc>
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      
+      <revisionDesc>
+        <change when="2026-09" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN. Revised section breaks where errors were evident.</change>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+         <change when="2022-11-03" who="Alison Babeu">Updated header and metadata</change>
+      </revisionDesc>
+   </teiHeader>
+   
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi0474.phi055.perseus-lat2">
+         
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi055.perseus-lat2">
+            <pb n="p.2"/>
+<!-- Excerpt for Oldest Open (sulpicius-gallus-on-eclipses): Cicero, De officiis I.19 (with I.18 as context): among those who rightly devoted themselves to sciences worth knowing, 'ut in astrologia C. Sulpicium audivimus, in geometria Sex. Pompeium ipsi cognovimus'. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+            
+<div type="textpart" n="1" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi055.perseus-lat2"> 
+<div type="textpart" n="18" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi055.perseus-lat2:1"> <p rend="align(indent)"> <milestone unit="chapter" n="6"/> Ex quattuor autem locis, in quos honesti naturam vimque divisimus, primus ille, qui in veri cognitione consistit, maxime naturam attingit humanam. Omnes enim trahimur et ducimur ad cognitionis et scientiae cupiditatem, in qua excellere pulchrum putamus, labi autem, errare, nescire, decipi et malum et turpe ducimus. In hoc genere et naturali et honesto duo vitia vitanda sunt, unum, ne incognitapro cognitis habeamus iisque temere assentiamur; quod vitium effugere qui volet (omnes autem <pb n="p.20"/> velle debent), adhibebit ad considerandas res et tempus et diligentiam. </p> </div> 
+<div type="textpart" n="19" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi055.perseus-lat2:1"> <p rend="align(indent)"> Alterum est vitium, quod quidam nimis magnum studium multamque operam in res obscuras atque difficiles conferunt easdemque non necessarias.</p> 
+<p rend="align(indent)">Quibus vitiis declinatis quod in rebus honestis et cognitione dignis operae curaeque ponetur, id iure laudabitur, ut in astrologia C. Sulpicium audivimus, in geometria Sex. Pompeium ipsi cognovimus, multos in dialecticis, plures in iure civili, quae omnes artes in veri investigatione versantur; cuius studio a rebus gerendis abduci contra officium est. Virtutis enim laus omnis in actione consistit; a qua tamen fit intermissio saepe multique dantur ad studia reditus; tum agitatio mentis, quae numquam acquiescit, potest nos in studiis cognitionis etiam sine opera nostra continere. Omnis autem cogitatio motusque animi aut in consiliis capiendis de rebus honestis et pertinentibus ad bene beateque vivendum aut in studiis scientiae cognitionisque versabitur.</p> 
+<p rend="align(indent)">Ac de primo quidem officii fonte diximus.</p></div> </div>
+</div></body></text></TEI>

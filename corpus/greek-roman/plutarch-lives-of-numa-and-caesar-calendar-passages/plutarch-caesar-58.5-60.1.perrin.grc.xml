@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+   <title xml:lang="grc">Καῖσαρ</title>
+<author>Plutarch</author>
+<editor>Bernadotte Perrin</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+   <name>Bridget Almas</name>
+   <name>Lisa Cerrato</name>
+   <name>Rashmi Singhal</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+   <date type="release" when="2010-10-22">Perseus 4.0</date> 
+   <idno type="filename">tlg0007.tlg048.perseus-grc2.xml</idno>
+   <availability>
+      <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+      <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+   </availability>
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+
+<monogr>
+<author>Plutarch</author>
+<title>Plutarch's Lives</title>
+   <editor>Bernadotte Perrin</editor>
+<imprint>
+<pubPlace>Cambridge, MA</pubPlace>
+<publisher>Harvard University Press</publisher>
+<pubPlace>London</pubPlace>
+<publisher>William Heinemann Ltd.</publisher>
+<date>1919</date>
+</imprint>
+<biblScope unit="volume">7</biblScope>
+</monogr>
+   <series>
+      <title>Loeb Classical Library</title>
+   </series>
+   <ref target="https://archive.org/details/plutarchslives07plut/page/442/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+   <refsDecl n="CTS">
+      <cRefPattern n="section"
+         matchPattern="(\w+).(\w+)"
+         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+         <p>This pointer pattern extracts chapter and section.</p>
+      </cRefPattern>
+      <cRefPattern n="chapter"
+         matchPattern="(\w+)"
+         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+         <p>This pointer pattern extracts chapter.</p>
+      </cRefPattern>
+   </refsDecl>
+   <refsDecl>
+      <refState unit="chapter" delim="."/>
+      <refState unit="section"/>
+   </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+   <language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2018-03-05" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+<change when="2010-03-01" who="RS">tagged and parsed</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg048/tlg0007.tlg048.perseus-grc2.xml with its teiHeader: Caesar 58.5, chapter 59 complete, and 60.1. Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2" n="58">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2:58" n="5"><p> πρὸς δὲ τούτοις τὰ μὲν ἕλη τὰ περὶ Πωμεντῖνον καὶ Σητίαν ἐκτρέψας πεδίον ἀποδεῖξαι πολλαῖς ἐνεργὸν ἀνθρώπων μυριάσι, τῇ δὲ ἔγγιστα τῆς Ῥώμης θαλάσσῃ κλεῖθρα διὰ χωμάτων ἐπαγαγών, καὶ τὰ τυφλὰ καὶ δύσορμα τῆς Ὠστιανῆς ἠϊόνος ἀνακαθηράμενος, λιμένας ἐμποιήσασθαι καὶ ναύλοχα πρὸς τοσαύτην ἀξιόπιστα ναυτιλίαν. καὶ ταῦτα μὲν ἐν παρασκευαῖς ἦν.</p> </div>
+</div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2" n="59"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2:59" n="1"><p>ἡ δὲ τοῦ ἡμερολογίου διάθεσις καὶ διόρθωσις τῆς περὶ τὸν χρόνον ἀνωμαλίας φιλοσοφηθεῖσα χαριέντως ὑπʼ αὐτοῦ καὶ τέλος λαβοῦσα γλαφυρωτάτην παρέσχε χρείαν. οὐ γὰρ μόνον ἐν τοῖς παλαιοῖς πάνυ χρόνοις τεταραγμέναις ἐχρῶντο Ῥωμαῖοι ταῖς τῶν μηνῶν πρὸς τὸν ἐνιαυτὸν περιόδοις, ὥστε τὰς θυσίας καὶ τὰς ἑορτὰς ὑποφερομένας κατὰ μικρὸν εἰς ἐναντίας <pb n="p.580"/> ἐκπεπτωκέναι τοῖς χρόνοις ὥρας, </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2:59" n="2"><p> ἀλλὰ καὶ περὶ τὴν τότε οὖσαν ἡλιακὴν οἱ μὲν ἄλλοι παντάπασι τούτων ἀσυλλογίστως εἶχον, οἱ δὲ ἱερεῖς μόνοι τὸν καιρὸν εἰδότες ἐξαίφνης καὶ προῃσθημένου μηδενὸς τὸν ἐμβόλιμον προσέγραφον μῆνα, Μερκηδόνιον ὀνομάζοντες, ὃν Νομᾶς ὁ βασιλεὺς πρῶτος ἐμβαλεῖν λέγεται, μικρὰν καὶ διατείνουσαν οὐ πόρρω βοήθειαν ἐξευρὼν τῆς περὶ τὰς ἀποκαταστάσεις πλημμελείας, ὡς ἐν τοῖς περὶ ἐκείνου γέγραπται.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2:59" n="3"><p>Καῖσαρ δὲ τοῖς ἀρίστοις τῶν φιλοσόφων καὶ μαθηματικῶν τὸ πρόβλημα προθείς ἐκ τῶν ὑποκειμένων ἤδη μεθόδων ἔμιξεν ἰδίαν τινὰ καὶ διηκριβωμένην μᾶλλον ἐπανόρθωσιν, ᾗ χρώμενοι μέχρι νῦν Ῥωμαῖοι δοκοῦσιν ἧττον ἑτέρων σφάλλεσθαι περὶ τὴν ἀνωμαλίαν. οὐ μὴν ἀλλὰ καὶ τοῦτο τοῖς βασκαίνουσι καὶ βαρυνομένοις τὴν δύναμιν αἰτίας παρεῖχε. Κικέρων γοῦν ὁ ῥήτωρ, ὡς ἔοικε, φήσαντός τινος αὔριον ἐπιτέλλειν Λύραν, <q>ναὶ,</q> εἶπεν, <q>ἐκ διατάγματος.</q> ὡς καὶ τοῦτο πρὸς ἀνάγκην τῶν ἀνθρώπων δεχομένων.</p> </div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2" n="60">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg048.perseus-grc2:60" n="1"><p>τὸ δὲ ἐμφανὲς μάλιστα μῖσος καὶ θανατηφόρον ἐπʼ αὐτὸν ὁ τῆς βασιλείας ἔρως ἐξειργάσατο, τοῖς μὲν πολλοῖς αἰτία πρώτη, τοῖς δὲ ὑπούλοις πάλαι πρόφασις εὐπρεπεστάτη γενομένη, καίτοι καὶ λόγον τινὰ κατέσπειραν εἰς τὸν δῆμον οἱ ταύτην Καίσαρι τὴν τιμὴν προξενοῦντες, ὡς ἐκ γραμμάτων Σιβυλλείων ἁλώσιμα <pb n="paris.1624.736"/> τὰ Πάρθων φαίνοιτο Ῥωμαίοις σὺν βασιλεῖ <pb n="p.582"/> στρατευομένοις ἐπʼ αὐτούς, ἄλλως ἀνέφικτα ὄντα·</p></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

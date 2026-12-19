@@ -1,0 +1,42 @@
+id: hero-stereometrica-ii-57-c
+title: Does every prism divide into three pyramids, the parallelepiped into two prisms, each prism three times its pyramid?
+statement: "In space, for prisms upright or oblique: every triangular prism is the union of three tetrahedra of equal volume meeting in null sets; a parallelepiped is the union of two equal triangular prisms meeting in a null set; a triangular prism is three times the pyramid on the same base with equal height; and the pyramid on a parallelogram base is a third of the parallelepiped on it with equal height."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. II 57.3
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. II 57.3. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    τοσούτου ἔσται τὸ στερεόν. διὰ τί δὲ τὸ γ΄;
+    ὅτι πᾶν πρίσμα στερεὸν διαιρεῖται εἰς γ πυραμίδας
+    ἴσας τῷ ὕψει τοῦ πρίσματος τριγώνους βάσεις ἐχούσας·
+    πεποιήκαμεν δὲ ὡς στερεὸν παραλληλεπίπεδον, τὸ δὲ
+
+    στερεὸν παραλληλεπίπεδον ἔχει πρίσματα β, ἕκαστον δὲ
+    πρίσμα τῆς καθʼ ἑαυτὸ πυραμίδος ἐστὶ τριπλάσιον τὸ
+    ἐπὶ τῆς ἡμισείας τῆς ὑποκειμένης πυραμίδος· ἔστι γὰρ
+    τετράγωνον βάσιν ἔχουσα. ἀπέδειξεν Εὐκλείδης ἐν τῷ
+    δωδεκάτῳ.
+  translation: Why the third? Because every solid prism is divided into three pyramids having triangular bases; we have made it as a solid parallelepiped, and the solid parallelepiped has two prisms, and each prism is triple its own pyramid; Euclid proved it in the twelfth book.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid Elements XII.7 and corollary"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u52.c58
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Unproved: the explicit three-tetrahedra decomposition of a prism (with null overlaps and equal volumes) was not formalized; the third clause follows from the cone-volume lemma. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Blind also states the parallelepiped's two equal prisms and the conclusion 'why the third', and allows oblique prisms (R10, R3). Unproved (Euclid XII). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c58_equiv)."

@@ -1,0 +1,44 @@
+id: euclid-i-prop-23
+title: "Can a rectilineal angle equal to a given one be constructed on a given straight line at a point on it?"
+statement: |
+  On a given straight line AB (A ≠ B) and at the point A on it, a rectilineal angle equal to a given rectilineal
+  angle DCE (D, C, E not in a straight line) can be constructed: there is a point F ≠ A, constructible with
+  straightedge and compass from A, B, C, D and E, with ∠BAF = ∠DCE.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.23"
+  citation: "Euclid, Elements I.23, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 23, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    πρὸς τῇ δοθείσῃ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῇ δοθείσῃ γωνίᾳ εὐθυγράμμῳ ἴσην γωνίαν εὐθύγραμμον συστήσασθαι.
+  translation: |
+    On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is a literal translation. A point inside a given line is covered by taking A to be that point and
+    B on either side, and 'rectilineal angle' (Defs. 8-9) excludes the zero and straight angles.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.23 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by I.22 and I.8."
+  year: null
+  note: |
+    Euclid's proof inherits the gaps of I.22 (the circles meet; here the condition holds by I.20) and of I.8
+    (superposition, and Proclus's case of I.7), and leaves implicit that AG is laid along AB. The Lean proof follows
+    it, with I.8 as side-side-side congruence in ℝ².
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop23
+  resolution: OldestOpen.Euclid.BookI.Prop23_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  One arm of the new angle lies along AB; the side of AB on which F lies is not fixed, as in the text. F ≠ A is
+  required because Mathlib gives an angle with a zero arm the value π/2.

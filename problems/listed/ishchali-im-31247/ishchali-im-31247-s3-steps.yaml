@@ -1,0 +1,32 @@
+id: ishchali-im-31247-s3-steps
+title: "Working: The area is 20; what are length and width? Half of 3,20 is 1,40; squared 2,46,40; added to 13,20 …"
+statement: "Each of these steps, as the text states it, holds: (1) 3,20 i-li-ku-a 3.20 GAZ 1.40 [10/3 / 2 = 5/3] (col. i); (2) 1.40 me-ekh-ra-am shu-ta-ki-il-ma 2.46.40 [5/3 * 5/3 = 25/9] (col. i); (3) 2.46.40 a-na 13.20 ... 16.6.40 (erased) [25/9 + 40/3 = 145/9] (col. i); (4) 2.46.40 a-na 13.20 ... 13.22.46.40 [25/9 + 800 = 7225/9] (col. i); (5) shu-li-i-ma 28.20 [sqrt(7225/9) = 85/3] (col. i); (6) 1.40 ... a-na ish-te-en u-su-ukh-ma 26.40 [85/3 - 5/3 = 80/3] (col. i); (7) pa-ni 40 SAG pu-tur 1.30 [1/(2/3) = 3/2] (col. i); (8) 1.30 a-na 26.40 i-shi-ma 40 [3/2 * 80/3 = 40] (col. i); (9) 40 USH-ka 30 SAG-ka [40 * 30 = 1200] (col. i)."
+kind: yes-no
+date:
+  earliest: -2000
+  latest: -1700
+  note: Composition date of the text (catalog ishchali-im-31247). CDLI assigns it to the early Old Babylonian period (c. 2000-1900 BCE). Friberg and al-Rawi group it with the Eshnunna-region texts from Me-Turran and Shaduppum, which Høyrup dates to c. 1790-1765 BCE. No dated context has been verified, so the range is kept wide.
+source:
+  text: ishchali-im-31247
+  author: null
+  work: "Ishchali recombination text IM 31247: rectangles of given form"
+  locus: col. i §3
+  citation: "Ishchali recombination text IM 31247: rectangles of given form, col. i §3. Edition named in the catalog: Bruins, E. M. Revision of the mathematical texts from Tell Harmal. Sumer 9 (1953) 241 ff., Appendix II, pp. 249-252 (transcription of the better-preserved parts; the primary publication per the DCCMT catalogue, Sumer 9, 250)."
+  witness: "The tablet itself: a very large tablet (200 x 150 mm) in four fragments (CDLI)."
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.IshchaliIm31247.r003_steps_true).
+  year: null
+  note: "Problem: The area is 20; what are length and width? Half of 3,20 is 1,40; squared 2,46,40; added to 13,20 gives 13,22,46,40; root 28,20; take 1,40 from it: 26,40; times 1,30 (reciprocal of 40) is 40. Length 40, width 30."
+lean:
+  statement: OldestOpen.Calc.IshchaliIm31247.r003_steps
+  resolution: OldestOpen.Calc.IshchaliIm31247.r003_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "floating; the full statement is lost (Bruins: a duplicate of IM 54559, with a second solution 45 and 26,40); the scribe first added 13,20 at the wrong place (16,6,40), erased, and continued with 13,22,46,40; width 30 is not computed in the text Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

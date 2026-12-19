@@ -1,0 +1,46 @@
+id: menelaus-sphaerica-i-34-cor
+title: If the sides exceed a semicircle, is the piece at the greater side greater, and do the arcs exceed the sides?
+statement: "As I.34 but with AB + BΓ greater than a semicircle: EΓ > AΔ (the piece at the greater side is the greater) and BΔ + BE > AB + BΓ. Lean proves this false."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.34 coroll., p.46
+  citation: "Menelaus of Alexandria, Sphaerica, I.34 coroll., p.46. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    Coroll. Quod fi latera trianguli fimul jampta majora fuerint
+
+    femicirculo ; & contra arcus qui adjacet majori latert major.
+
+    erit; arcufque duci fimul fumpti majores erunt. lateribus
+
+    trianguli.
+  translation: Corollary. But if the sides of the triangle together are greater than a semicircle, then conversely the arc adjacent to the greater side will be greater, and the arcs drawn together will be greater than the sides of the triangle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: from I.34 via the colunar triangle Checked in Lean (OldestOpen.Listed.r4u07.c31_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u07.c31
+  resolution: OldestOpen.Listed.r4u07.c31_false
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "corollary, possibly the editor's Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as written ('major'). Counterexample: B=(0,0,1), A=(60/169,144/169,-5/13), Γ=(4/13,-48/65,-3/5), Δ=E=(60/109,0,-91/109) bisecting angle B; then ΔΓ < AΔ. By the colunar triangle the piece at the greater side is the smaller one, so 'minor' was meant; the second clause is true. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u07.Fid.c31_equiv)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

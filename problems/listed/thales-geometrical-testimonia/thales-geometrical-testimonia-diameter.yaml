@@ -1,0 +1,46 @@
+id: thales-geometrical-testimonia-diameter
+title: Is the circle bisected by its diameter?
+statement: For every circle (centre c, radius r > 0) and every diameter pq, the parts of the closed disc strictly on either side of the line pq have equal area.
+kind: yes-no
+date:
+  earliest: -600
+  latest: -546
+  note: Composition date of the text (catalog thales-geometrical-testimonia). Thales is dated by his prediction of the solar eclipse of 585 BCE (Herodotus I.74); Apollodorus put his life at c. 624-547 BCE. Whether he wrote anything is doubtful, so the range is that of his activity.
+source:
+  text: thales-geometrical-testimonia
+  author: Thales of Miletus
+  work: Thales of Miletus, geometrical theorems and measurements (testimonia)
+  locus: Proclus, In Eucl. 157.10-24 Friedlein
+  citation: "Thales of Miletus, geometrical theorems and measurements (testimonia), Proclus, In Eucl. 157.10-24 Friedlein. Edition named in the catalog: Diels, H. and Kranz, W. Die Fragmente der Vorsokratiker, 6th ed., vol. I, ch. 11 (Thales). Berlin: Weidmann, 1951."
+  witness: Later reports only. The geometrical theorems come from Proclus, Commentary on Euclid I (5th century CE), who cites Eudemus's History of Geometry (late 4th century BCE) for some of them; the pyramid measurement is first reported by Hieronymus (pupil of Aristotle) as quoted by Diogenes Laertius I.27, and by Pliny, Natural History XXXVI.82 (77 CE) and Plutarch, Banquet of the Seven Sages 147a.
+  original: |-
+    10	Τὸ μὲν οὖν διχοτομεῖσθαι τὸν κύκλον ὑπὸ τῆς
+    11	διαμέτρου πρῶτον Θαλῆν ἐκεῖνον ἀποδεῖξαί φασιν,
+    12	αἰτία δὲ τῆς διχοτομίας ἡ τῆς εὐθείας ἀπαρέγκλιτος
+    13	διὰ τοῦ κέντρου χώρησις. φερομένη γὰρ διὰ τοῦ μέ-
+    14	σου καὶ ἀεὶ φυλάττουσα τὴν αὐτὴν κίνησιν ἀρρεπῆ
+    15	πρὸς τὰ ἀμφότερα κατὰ πάντα ἑαυτῆς τὰ μέρη τὸ ἴσον
+    16	ἐπ' ἀμφότερα ἀφαιρεῖ πρὸς τὴν τοῦ κύκλου περι-
+    17	φέρειαν. εἰ δὲ καὶ διὰ μαθηματικῆς ἐφόδου δεικνύειν
+    18	αὐτὸ ἐθέλοις, νόησον ἠγμένην τὴν διάμετρον καὶ θά-
+    19	τερον τοῦ κύκλου μέρος ἐπὶ τὸ λοιπὸν συναρμοζόμενον.
+    20	εἰ γὰρ μή ἐστιν ἴσον, ἢ ἐντὸς πεσεῖται ἢ ‖ ἐκτός· ὁπο-
+    21	τέρως δ' ἂν ἔχῃ, συμβήσεται τὴν ἐλάσσονα εὐθεῖαν
+    22	ἴσην εἶναι τῇ μείζονι· πᾶσαι γὰρ αἱ ἀπὸ τοῦ κέντρου
+    23	πρὸς τὴ …
+  translation: Thales is said to have been the first to demonstrate that the circle is bisected by the diameter.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Proclus gives a superposition proof here; Elements I def. 17 Checked in Lean (OldestOpen.Listed.r1u03.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u03.c10
+  resolution: OldestOpen.Listed.r1u03.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Attribution to Thales not formalized; proof is Elements I Def. 17 from the Euclid library. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same claim in two encodings (open halves on a diameter vs closed half-plane = half the disc); both faithful; equivalence now proved via the line being a null set and a side-of-line/inner-product lemma. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u03.Fidelity.c10_equiv).'

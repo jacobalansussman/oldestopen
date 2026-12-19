@@ -1,0 +1,46 @@
+id: nicomachus-introduction-to-arithmetic-ii-6-4
+title: Which number multiplied by itself produces nothing more than itself?
+statement: For every whole number n >= 1, n·n = n exactly when n = 1.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.6.4-5 (p.71-73)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.6.4-5 (p.71-73). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    οὔτε σημείῳ σημεῖον συντεθὲν πλεῖόν τι ποιεῖ,
+    ἀδιάστατον γὰρ ἀδιαστάτῳ συντεθὲν διάστημα οὐχ
+    ἕξει, ὥςπερ εἴ τις τὸ οὐδὲν οὐδενὶ συντεθὲν σκέπτοιτο,
+
+    οὐδὲν γὰρ ποιεῖ· κατὰ ταυτὰ γὰρ ἐφαίνετο
+    καὶ ἐπὶ τῆς ἰσότητος ἡμῖν ἐν ταῖς σχέσεσι, σώζεται
+    μὲν γὰρ ἀναλογία, ὡς ὁ πρῶτος πρὸς τὸν δεύτερον,
+    οὕτως ὁ δεύτερος πρὸς τὸν τρίτον, οὐ μὴν διάστημα
+    γεννᾶταί τι τοῖς ἄκροις πρὸς ἀλλήλους, ὥςπερ ἐπὶ
+
+    τῶν ἄλλων τῶν χωρὶς ἰσότητος σχέσεων πασῶν·
+    τὸν αὐτὸν δὴ τρόπον καὶ μονὰς ἐκ παντὸς μόνη τοῦ
+    ἀριθμοῦ ἑαυτὴν πολλαπλασιάσασα οὐδὲν πλέον ἑαυτῆς
+    γεννᾷ· ἀδιάστατος ἄρα ἡ μονὰς καὶ ἀρχοειδής,
+  translation: Unity alone of all number, multiplied by itself, produces nothing more than itself; so unity is without dimension and elementary, as a point added to a point makes nothing greater.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: 1 times 1 is 1 (first reader: 1*1=1 is true; the analogy with the point is philosophical) Checked in Lean (OldestOpen.Listed.r3u40.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c15
+  resolution: OldestOpen.Listed.r3u40.c15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The comparison with the point is not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c15_equiv)."

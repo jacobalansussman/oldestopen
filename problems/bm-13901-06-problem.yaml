@@ -1,0 +1,50 @@
+id: bm-13901-06-problem
+title: "The area and two-thirds of the side make 0;35: what is the side?"
+statement: |
+  A square's area and two-thirds of its side, added together, make 0;35 (= 7/12). The side is 0;30 (= 1/2): the only
+  positive rational number s with s² + (2/3)s = 7/12 is 1/2.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 6, obv. i 30"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 30 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 30. [... mi]-⸢it⸣-har-ti-ia
+  translation: |
+    [I summed the area and two-thirds] of my square-side [and it was 0;35].
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Only '... of my square-side' survives of the statement, and 0;35 survives nowhere; the restoration is forced by
+    the procedure (ši-ni-pa-a-at 'two-thirds', the preserved square-side 50 and answer 30). The question is
+    implicit.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P06Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    12(s² + (2/3)s − 7/12) = (2s − 1)(6s + 7), so 1/2 is the only positive solution; the other root, −7/6, is not a
+    length. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P06Problem
+  resolution: OldestOpen.BM13901.P06Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Only '[... mi]-⸢it⸣-har-ti-ia' ('... of my square-side') survives of the
+  statement. 'Two-thirds' (ši-ni-pa-a-at) is preserved in the procedure (obv. i 31). The number 0;35 is preserved
+  nowhere; Robson restores it from the procedure (0;41 40 − 0;06 40).

@@ -1,0 +1,45 @@
+id: euclid-i-prop-01
+title: "Can an equilateral triangle be constructed on a given finite straight line?"
+statement: |
+  On a given finite straight line AB (A ≠ B) an equilateral triangle can be constructed: there is a point C,
+  constructible with straightedge and compass from A and B, such that A, B, C do not lie in a straight line and AB =
+  BC = CA.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.1"
+  citation: "Euclid, Elements I.1, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 1, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 241."
+  witness: null
+  original: |
+    ἐπὶ τῆς δοθείσης εὐθείας πεπερασμένης τρίγωνον ἰσόπλευρον συστήσασθαι.
+  translation: |
+    On a given finite straight line to construct an equilateral triangle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    ἐπὶ τῆς δοθείσης εὐθείας πεπερασμένης τρίγωνον ἰσόπλευρον συστήσασθαι translates directly. 'A given' for the
+    Greek article is Heath's usual rendering, and 'on' (ἐπί) the line means AB is a side.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.1 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, p. 241); the meeting of the two circles, which his postulates do not supply, is shown in the direct proof in ℝ² checked in Lean."
+  year: null
+  note: |
+    Euclid takes C where the circle with centre A through B meets the circle with centre B through A; his postulates
+    do not guarantee that the circles meet. In ℝ² they do, and the Lean proof gives the point explicitly: the
+    midpoint of AB plus √3/2 times AB turned through a right angle.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop01
+  resolution: OldestOpen.Euclid.BookI.Prop01_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  A construction entry: the new point must be constructible from the given points, which keeps the statement from
+  being trivial. Requiring A, B, C not in a straight line adds nothing, since three points at equal positive
+  distances cannot be.

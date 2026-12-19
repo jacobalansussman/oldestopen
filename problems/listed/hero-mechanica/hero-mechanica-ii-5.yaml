@@ -1,0 +1,48 @@
+id: hero-mechanica-ii-5
+title: Does the hypotenuse of the right triangle with legs the cylinder's side and its base circle wind onto the cylinder as the helix?
+statement: For r,h>0, wrapping the plane onto the cylinder of radius r carries the hypotenuse from (0,h) to (2*pi*r,0) of the right triangle with legs the side h and the base circumference exactly onto the helix traced by a point running down the side while the side turns once.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.5, ed. p. 104-108
+  citation: "Hero of Alexandria, Mechanics, II.5, ed. p. 104-108. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    Die fünfte Potenz. Das ist diejenige, die Schraube ge-
+    nannt wird. Die Prinzipien der bis jetzt erwühnten
+    Werkzeuge sind klar und in sich selbst vollkommen.
+    Bei der Wirkung und Anwendung der Schraube aber
+    besteht eine Schwierigkeit, mag sie nun für sich allein
+    oder eine andre Kraft mit ihr zusammen wirken. Sie
+    ist aber nur ein gewundener Keil, den man aber nicht
+    schlagen kann, sondern der mittels des Hebels bewegt
+    wird. Das wird aus dem noch zu Erwühnenden klar
+    werden.
+
+    Wir sagen nun, dafs die Natur der um sie beschriebenen
+    Linie folgende ist: Nimmt man irgend eine Seite eines
+    Sieh auf einer Ebene bewegenden Cylinders an, und an
+    dem Ende dieser Seite einen Punkt, der sich auf der-
+    selben bew …
+  translation: "The line described about it is of this nature: take a side of a cylinder and at its end a point moving along it and running through it in the same time in which the side goes once round the cylinder's surface and returns; the line it describes is a helix. To draw it: take two lines at right angles, one equal to the side of the cylinder, the other to the circle of its base; join their ends; lay the first on the side and the second on the base circle; the side opposite the right angle winds onto the surface and a helix arises."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: development of the cylinder (helix unrolls to a straight line) Checked in Lean (OldestOpen.Listed.r3u34.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c48
+  resolution: OldestOpen.Listed.r3u34.c48_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Uniform motions and the starting end and sense of turning chosen to match the triangle's placement; 'the screw is a wound wedge' is not statable. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind states a pointwise parametrised identity for a differently placed hypotenuse with an added timing correspondence; main states the source's set claim, triangle laid as described (R3, R17). A fresh independent statement is still needed."

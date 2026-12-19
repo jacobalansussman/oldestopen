@@ -1,0 +1,61 @@
+id: ps-aristotle-problemata-mathematical-books
+status: collected
+summary: "The Greek text of the three catalogued books of the Problemata, each whole: XV (13 chapters), XVI (13 chapters) and XIX (50 chapters), in the Teubner text of Ruelle, Knoellinger and Klek (1922), excerpted verbatim from the Open Greek and Latin TEI file (CC BY-SA). The other 35 books are not stored."
+files:
+  - path: problemata-XV-XVI-XIX.ruelle1922.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: Books XV ('ΟΣΑ ΜΑΘΗΜΑΤΙΚΗΣ ΜΕΤΕΞΕΙ ΘΕΩΡΙΑΣ', chs. 1-13, Bekker 910b-913a), XVI ('ΟΣΑ ΠΕΡΙ ΤΑ ΑΨΥΧΑ', chs. 1-13, 913a-916a) and XIX ('ΟΣΑ ΠΕΡΙ ΑΡΜΟΝΙΑΝ', chs. 1-50, 917b-923a), the whole of each book, with the book headings, Bekker page milestones and the page breaks of the scanned Teubner volume. XV.3 (why all men count to ten) is included.
+    edition: "C. E. Ruelle, H. Knoellinger and J. Klek (eds.), Aristotelis quae feruntur Problemata physica, Leipzig: Teubner, 1922; TEI encoding by Open Greek and Latin (Center for Hellenic Studies), First1KGreek urn:cts:greekLit:tlg0086.tlg036.1st1K-grc1"
+    edition_year: 1922
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml
+    note: Source lines 1-177 (teiHeader, with its licence statement, and the opening text, body and edition tags), 1105-1162 (Books XV and XVI) and 1196-1302 (Book XIX) copied verbatim; a comment after the teiHeader and before each excerpt names the source lines and the last page break and Bekker milestone before them; the closing tags at the end were added. The OGL text carries no apparatus. The printed edition (Leipzig 1922) is in the public domain in the US.
+    sha256: 84083f5b8cc60b0d51a89a7f6ceb3ca6151564d2833a8a9800b710ca40de5655
+    bytes: 106855
+links:
+  - citation: "Bekker, I. (ed.) Aristotelis Opera, vol. II. Berlin: Reimer, 1831 (Problemata pp. 859-967)."
+    url: null
+    content: edition
+    license: public domain (published 1831)
+    reason: other
+    note: Not looked for as a digital text; the later Teubner text is stored.
+  - citation: "Forster, E. S. (trans.) Problemata. The Works of Aristotle Translated into English, ed. W. D. Ross, vol. VII. Oxford: Clarendon Press, 1927."
+    url: https://archive.org/details/workstranslatedi07arisuoft
+    content: translation
+    license: public domain in the US (published 1927)
+    reason: other
+    note: Not in the same source as the Greek text, so not stored.
+  - citation: "Hett, W. S. (ed., trans.) Aristotle: Problems. 2 vols. Loeb Classical Library. Cambridge, Mass.: Harvard University Press; London: Heinemann, 1936-1937."
+    url: null
+    content: edition+translation
+    license: copyright (US publication 1936-1937; renewal not checked)
+    reason: copyright
+  - citation: "Flashar, H. (trans., comm.) Aristoteles: Problemata Physica. Berlin: Akademie-Verlag, 1962."
+    url: null
+    content: translation+commentary
+    license: copyright
+    reason: copyright
+  - citation: "Mayhew, R. (ed., trans.) Aristotle: Problems. 2 vols. Loeb Classical Library. Cambridge, Mass., 2011."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+  - citation: "Barker, A. Greek Musical Writings, vol. II: Harmonic and Acoustic Theory. Cambridge, 1989 (translation of the harmonic problems of Book XIX)."
+    url: https://www.cambridge.org/core/books/greek-musical-writings/aristotelian-problemata/96F120922378D2DBDCC43D747CE95AEE
+    content: translation
+    license: copyright
+    reason: copyright
+notes: |
+  The OGL file numbers the books 1-38 and the chapters within each book as in the printed edition, so CTS passages
+  15.1-15.13, 16.1-16.13 and 19.1-19.50 are Problemata XV.1-13, XVI.1-13 and XIX.1-50. Book XV begins on Bekker 910b
+  (the 910b milestone is in the last chapter of Book XIV, before the excerpt) and Book XIX on 917b. The file places
+  the Bekker milestone 916a in XVII.1, so no milestone in the excerpt marks the end of Book XVI. Mirror snapshot:
+  First1KGreek commit ed91552.
+checked: false

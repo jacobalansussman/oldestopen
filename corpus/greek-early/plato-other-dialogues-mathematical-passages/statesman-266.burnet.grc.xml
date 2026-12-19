@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+ <title xml:lang="grc">Πολιτικός</title>
+<author>Plato</author>
+ <editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+	 <authority>Perseus Project</authority>
+	 <date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+ <notesStmt>
+  <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+  <note>Perseus 2.0</note>
+ </notesStmt>
+<sourceDesc>
+  	<biblStruct>
+  <monogr>
+   <author>Plato</author>
+   <title xml:lang="lat">Platonis Opera</title>
+   <editor>John Burnet</editor>                       
+   <imprint>
+    <pubPlace>Oxford</pubPlace>
+    <publisher>Clarendon Press</publisher>
+    <date>1905</date>
+   </imprint>
+   <biblScope unit="volume">1</biblScope>
+  </monogr> 
+  <ref target="https://archive.org/details/operarecognovitb01platuoft/page/356/mode/1up">Internet Archive</ref>
+ </biblStruct>
+ 
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+	 <cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/> 
+<state unit="section"/> 
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/> 
+<state unit="page"/> 
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Σωκράτης</persName></person>
+		<person><persName>Θεόδωρος</persName></person>
+		<person><persName>Ξένος</persName></person>
+		<person><persName>Σωκράτης ὁ Νεώτερος</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-11" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>	
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg008.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg008.perseus-grc2" type="edition" xml:lang="grc">
+<head>Πολιτικός</head>
+
+<!-- Oldest Open excerpt: Plato, Statesman, Stephanus page 266 (266a-e: the diagonal 'in power two feet' and the diagonal of the square on it, 266a-b), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg008/tlg0059.tlg008.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="266">
+
+<p><said who="#Ξένος"><milestone unit="page" resp="Stephanus" n="266"/><milestone unit="section" resp="Stephanus" n="266a"/><label>ΞΕ.</label> καὶ μὴν τό γε ζῷον, ὅσον ἥμερον καὶ ἀγελαῖον, σχεδὸν πλὴν γενοῖν δυοῖν πᾶν ἤδη κατακεκερμάτισται. τὸ γὰρ τῶν κυνῶν οὐκ ἐπάξιον καταριθμεῖν γένος ὡς ἐν ἀγελαίοις θρέμμασιν.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> οὐ γὰρ οὖν. ἀλλὰ τίνι δὴ τὼ δύο διαιροῦμεν;</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> ὧιπερ καὶ δίκαιόν γε Θεαίτητόν τε καὶ σὲ διανέμειν, ἐπειδὴ καὶ γεωμετρίας ἅπτεσθον.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> τῷ;</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> τῇ διαμέτρῳ δήπου καὶ πάλιν τῇ τῆς διαμέτρου διαμέτρῳ.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> πῶς εἶπες;</said></p>
+ <p><said who="#Ξένος"><milestone unit="section" resp="Stephanus" n="266b"/><label>ΞΕ.</label> ἡ φύσις, ἣν τὸ γένος ἡμῶν τῶν ἀνθρώπων κέκτηται, μῶν ἄλλως πως εἰς τὴν πορείαν πέφυκεν ἢ καθάπερ ἡ διάμετρος ἡ δυνάμει δίπους;</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> οὐκ ἄλλως.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> καὶ μὴν ἥ γε τοῦ λοιποῦ γένους πάλιν ἐστὶ κατὰ δύναμιν αὖ τῆς ἡμετέρας δυνάμεως διάμετρος, εἴπερ δυοῖν γέ ἐστι ποδοῖν δὶς πεφυκυῖα.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> πῶς δʼ οὐκ ἔστι; καὶ δὴ καὶ σχεδὸν ὃ βούλει δηλοῦν μανθάνω.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> πρὸς δὴ τούτοις ἕτερον αὖ τι τῶν πρὸς γέλωτα <milestone unit="section" resp="Stephanus" n="266c"/> εὐδοκιμησάντων ἄν, ὦ Σώκρατες, ἆρα καθορῶμεν ἡμῖν γεγονὸς ἐν τοῖς διῃρημένοις;</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> τὸ ποῖον;</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> τἀνθρώπινον ἡμῶν ἅμα γένος συνειληχὸς καὶ συνδεδραμηκὸς γένει τῷ τῶν ὄντων γενναιοτάτῳ καὶ ἅμα εὐχερεστάτῳ.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> καθορῶ καὶ μάλʼ ἀτόπως συμβαῖνον.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> τί δʼ; οὐκ εἰκὸς ὕστατα ἀφικνεῖσθαι τὰ βραδύτατα;</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> ναί, τοῦτό γε.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> τόδε δὲ οὐκ ἐννοοῦμεν, ὡς ἔτι γελοιότερος ὁ βασιλεὺς φαίνεται μετὰ τῆς ἀγέλης συνδιαθέων καὶ σύνδρομα <milestone unit="section" resp="Stephanus" n="266d"/> πεπορευμένος τῷ τῶν ἀνδρῶν αὖ πρὸς τὸν εὐχερῆ βίον ἄριστα γεγυμνασμένῳ;</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> παντάπασι μὲν οὖν.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> νῦν γάρ, ὦ Σώκρατες, ἐκεῖνό ἐστι καταφανὲς μᾶλλον τὸ ῥηθὲν τότʼ ἐν τῇ περὶ τὸν σοφιστὴν ζητήσει.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> τὸ ποῖον;</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> ὅτι τῇ τοιᾷδε μεθόδῳ τῶν λόγων οὔτε σεμνοτέρου μᾶλλον ἐμέλησεν ἢ μή, τόν τε σμικρότερον οὐδὲν ἠτίμακε πρὸ τοῦ μείζονος, ἀεὶ δὲ καθʼ αὑτὴν περαίνει τἀληθέστατον.</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> ἔοικεν.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> οὐκοῦν μετὰ τοῦτο, ἵνα μή με φθῇς ἐρωτήσας τὴν <milestone unit="section" resp="Stephanus" n="266e"/> βραχυτέραν ὁδὸν ἥτις τότε ἦν ἐπὶ τὸν τοῦ βασιλέως ὅρον, αὐτός σοι πρότερον ἔλθω;</said></p>
+
+<p><said who="#Νεώτερος Σωκράτης"><label>ΝΕ. ΣΩ.</label> σφόδρα γε.</said></p>
+
+<p><said who="#Ξένος"><label>ΞΕ.</label> λέγω δὴ δεῖν τότε εὐθὺς τὸ πεζὸν τῷ δίποδι πρὸς τὸ τετράπουν γένος διανεῖμαι, κατιδόντα δὲ τἀνθρώπινον ἔτι μόνῳ τῷ πτηνῷ συνειληχὸς τὴν δίποδα ἀγέλην πάλιν τῷ ψιλῷ καὶ τῷ πτεροφυεῖ τέμνειν, τμηθείσης δὲ αὐτῆς καὶ τότʼ ἤδη τῆς ἀνθρωπονομικῆς δηλωθείσης τέχνης, φέροντα τὸν πολιτικὸν καὶ βασιλικὸν οἷον ἡνίοχον εἰς αὐτὴν ἐνστήσαντα, παραδοῦναι τὰς τῆς πόλεως ἡνίας ὡς οἰκείας καὶ αὐτῷ ταύτης οὔσης τῆς ἐπιστήμης.</said></p></div>
+</div>
+		</body>
+	</text>
+</TEI>

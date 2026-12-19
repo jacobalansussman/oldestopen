@@ -1,0 +1,49 @@
+id: nicomachus-introduction-to-arithmetic-i-18-2
+title: Are the doubles all the evens, triples every third number alternately odd and even, quadruples every fourth and all even, quintuples every fifth alternately odd and even?
+statement: Positive evens are exactly the doubles; no multiple of 3 (4, 5) lies between successive ones; the triples and quadruples listed; triples and quintuples alternate odd/even; quadruples are all even.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.18.2-5 (p.44-46)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.18.2-5 (p.44-46). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἄπειρον φύσει προιόντα θεωρεῖται· τὸ γὰρ διπλάσιον
+    ἀρχόμενον ἀπὸ τοῦ β διὰ πάντων ἀρτίων πρόεισιν,
+    ἕνα παῤ ἕνα λαμβανόντων ἡμῶν τοὺς ἀριθμοὺς
+
+     ἀπὸ τοῦ φυσικοῦ χύματος· ἐν συγκρίσει δὲ
+    οὗτοι διπλάσιοι λεχθήσονται πρὸς τοὺς ἀπὸ μονάδος
+    ἑξῆς κειμένους ἀρτίους τε καὶ περισσούς. τριπλάσιοι
+
+    δὲ πάντες εἰσὶν οἱ ἀπʼ ἀρχῆς δύο παραλειπομένων
+    ἐκλεγόμενοι τρίτοι τῇ τάξει, οἷον
+    1. ὁ δὲ δ τετρ. om. H καὶ ὁ ε πενταπλάσιος add. PC
+    — 2. σημαίνει] συμβαένει H — 3. μέχρ. οὗ] προχωρεῖν add.
+    CSH — 6. ὁ P ὃς codd. ὃς . . δύναται C — μείζοσι P —
+    7. πληροῦντα G1m — 7. 8. τὸ δὲ . . . ἅπαξ om. mμ — 13.
+    τοῦ γ τὸ αὐτὸ α CSH — 14. τοῦ δ GS — 17. τῇ φύσει
+    CSH — θεωροῦνται CSH — 18. διὰ] ἐπὶ S — 19. παῤ
+    ἕνα] τῶν ἀριθμῶν …
+  translation: The double, from 2, goes through all the even numbers; the triples are those third in order, skipping two, 3, 6, 9, 12, 15, 18, 21, 24, alternately even and odd; the quadruples skip three, 4, 8, ..., 32, all even; the quintuples skip four, fifth from one another, alternately odd and even like the triples.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary Checked in Lean (OldestOpen.Listed.r3u39.c43_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c43
+  resolution: OldestOpen.Listed.r3u39.c43_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content in different encodings (blind: 3(n+1)=3n+3 and parity of 3n as of n; main: nothing divisible between, alternation); closed arithmetic facts, no conversion without proving each side. A fresh independent statement is still needed.'

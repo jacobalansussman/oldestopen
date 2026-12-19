@@ -1,0 +1,61 @@
+id: diophantus-on-polygonal-numbers-iv
+title: For numbers from unity in equal difference, is the sum times 8 times the difference plus the square of (difference less 2) a square of the stated kind?
+statement: "For d >= 1 and N >= 2, with S = 1 + (1+d) + ... + (1+(N-1)d): 8dS + (d-2)^2 = r^2 for a positive integer r, and r - 2 = d*m with m + 1 = 2N."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, prop. 4 (Tannery I pp. 460-466)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, prop. 4 (Tannery I pp. 460-466). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Si sint ab unitate quotlibet numeri in aequali
+    differentia, omnium summa, multiplicata in octuplum
+    differentiae ipsorum, si additur quadratus numeri qui
+    binario minor est quam differentia, fit quadratus, cuius
+    radix binario deminuta multiplex differentiae erit se-
+    eundum quendam numerum qui, unitate auctus, fit
+    duplus quoti omnium expositorum cum unitate.
+
+    Sint enim post unitatem numeri ef, yd, εξ in
+    aequali differentia, dico fieri enuntiatum.
+
+    3
+    — I-L— E ae ciu I
+    m
+    N |
+    LI T L] t +
+    |. 4 Ι 9
+
+    2 Σ
+    Quot enim sunt expositi cum unitate, tot unitates
+    sint in 7%, et quoniam!)
+    εξ — 1 — (a8 — 1) »« (n9 — 1),
+    si sumimus
+    ax=eh — qu — 1,
+
+    habebimus Af multiplicem xß secundum u®. Ita
+    At — xB. μϑ.
+
+    1) Lem …
+  translation: If there are any numbers from unity in equal difference, the sum of all, multiplied into eight times their difference, with the square of the number two less than the difference added, becomes a square, whose root, diminished by two, will be a multiple of the difference by a number which, increased by one, becomes double the count of all the numbers set out with the unity.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; 8d S + (d-2)^2 = (d(2n-1)+2)^2 Checked in Lean (OldestOpen.Listed.r4u09.c46_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c46
+  resolution: OldestOpen.Listed.r4u09.c46_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. N counts the numbers with the unity; (d-2)^2 taken in the integers. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c46_equiv)."

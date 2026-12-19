@@ -1,0 +1,43 @@
+id: aristotle-minor-works-mathematical-passages-da-2
+title: Does subtracting a number or a unit from a number always leave a number?
+statement: For natural numbers n ≥ 2 and m with m ≥ 2 or m = 1, and m < n, the difference n − m is at least 2 (a number).
+kind: yes-no
+date:
+  earliest: -360
+  latest: -322
+  note: Composition date of the text (catalog aristotle-minor-works-mathematical-passages). Aristotle joined Plato's Academy in 367 BCE and died in 322 BCE. The Categories is usually counted among his early works and De anima among his later ones; no closer date is needed for these passages.
+source:
+  text: aristotle-minor-works-mathematical-passages
+  author: Aristotle
+  work: Aristotle, mathematical passages in the Categories, De anima, Eudemian Ethics, De incessu animalium and De generatione et corruptione
+  locus: De anima I.4, 409a6-7
+  citation: "Aristotle, mathematical passages in the Categories, De anima, Eudemian Ethics, De incessu animalium and De generatione et corruptione, De anima I.4, 409a6-7. Edition named in the catalog: Bekker, I. (ed.) Aristotelis Opera, vols. I-II. Berlin: Reimer, 1831."
+  witness: Byzantine manuscripts of the Aristotelian corpus, on which Bekker's edition (1831) is based. No manuscript date was verified for this entry.
+  original: |-
+    πού ἐστι καὶ θέσιν ἔχει. Ἔτι δ’
+    ἀριθμοῦ μὲν ἐὰν ἀφέλῃ τις ἀριθμὸν ἢ μονάδα,
+     λείπεται
+    ἄλλος ἀριθμός· τὰ δὲ φυτὰ καὶ τῶν ζῴων πολλὰ διαιρούμενα
+  translation: Further, if one subtracts a number or a unit from a number, another number remains; but plants and many animals live when divided.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: fails subtracting a number from itself (first reader: fails when the whole number is subtracted, or a unit from two (one is not a number in Greek usage)) Checked in Lean (OldestOpen.Listed.r1u07.c09_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u07.c09
+  resolution: OldestOpen.Listed.r1u07.c09_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. False: 3 − 2 = 1 and 2 − 1 = 1, and the unit is not a number in Greek usage. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u07.Fidelity.c09_equiv)."

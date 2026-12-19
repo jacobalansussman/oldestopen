@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Περὶ τῶν ἐκλελοιπότων</title>
+                <author>Plutarch</author>
+                <editor>Grēgorios N. Vernardakēs</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>Rashmi Singhal</name> 
+                    <name>Bridget Almas</name>
+                    <name>Angelia Hanhardt</name>
+                </respStmt>
+                <funder n="org:NEH">The National Endowment for the Humanities</funder>
+                <respStmt>
+                    <persName>Sophia Elzie</persName>
+                    <orgName>Center for Hellenic Studies</orgName>
+                    <resp>CTS conversion</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" when="2010-12-13">Perseus 4.0</date>
+                <idno type="filename">tlg0007.tlg092.perseus-grc2.xml</idno>
+              <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plutarch</author>
+                        <title xml:lang="lat">Moralia</title>
+                        <editor>Grēgorios N. Vernardakēs</editor>
+                        <imprint>
+                            <pubPlace>Leipzig</pubPlace>
+                            <publisher>Teubner</publisher>
+                            <date>1891</date>
+                        </imprint>
+                        <biblScope unit="volume">3</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/moralia03plut/page/69">The Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <quotation marks="none"/>
+                <correction method="silent">
+                    <p>optical character recognition</p>
+                </correction>
+            </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts section.</p>
+                </cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change who="RS" when="2010-05">tagged and parsed</change>
+            <change who="Sophia Elzie" when="2019-07-11">EpiDoc and CTS Conversion</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (hesiod-fragment-lifespans-crow-to-nymphs): Plutarch, De defectu oraculorum, sections 11-12 (from within 415c; the last Stephanus milestone in section 12 is 416c): Cleombrotus quotes the five Hesiodic verses spoken by the Naiad (415c-d; Bernardakis notes 'Rzach. Fr. 183'), reckons the nymphs' life as 9720 years taking a generation as one year, and Demetrius objects that a generation is 30 years (Heraclitus) or 108 years; section 12 continues the argument about the meaning of 'generation'. Greek text of G. N. Bernardakis, Plutarchi Chaeronensis Moralia, vol. III (Leipzig: Teubner, 1891), with his inline apparatus notes. Copied verbatim from PerseusDL canonical-greekLit data/tlg0007/tlg092/tlg0007.tlg092.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 86, 87 and 88, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0007.tlg092.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 120-125 -->
+ <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-grc2" n="11">
+<p rend="indent"> <q>ὁ δʼ Ἡσίοδος οἴεται καὶ περιόδοις τισὶ χρόνων γίγνεσθαι τοῖς δαίμοσι τὰς τελευτάς· λέγει γὰρ <milestone unit="tlnum" n="10"/> ἐν τῷ τῆς Ναΐδος προσώπῳ καὶ τὸν χρόνον αἰνιττόμενος <quote rend="blockquote"> <l> ἐννέα τοι ζώει γενεὰς λακέρυζα κορώνη, </l><note xml:lang="lat" resp="editor" place="inline" anchored="true">Rzach. Fr. 183</note> <l> ἀνδρῶν ἡβώντων<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ἡβώντων</foreign>] <foreign xml:lang="grc">γηράντων</foreign> Bergkius</note> ἔλαφος δέ τε τετρακόρωνος </l> <l> τρεῖς δʼ ἐλάφους ὁ κόραξ γηράσκεται αὐτὰρ ὁ φοίνιξ <milestone unit="tlnum" n="15"/> <milestone unit="stephpage" xml:id="stephpage-415d" n="415d"/> </l> <l> ἐννέα τοὺς κόρακας· δέκα δʼ ἡμεῖς τοὺς φοίνικας<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">δ’ ἡμεῖς τοὺς φοίνικας</foreign>] <foreign xml:lang="grc">φοίνικας δέ τοι ἡμεῖς</foreign> Rzachius</note> </l> <l> νύμφαι ἐυπλόκαμοι, κοῦραι Διὸς αἰγιόχοιο. </l> </quote> τοῦτον τὸν χρόνον εἰς πολὺ πλῆθος ἀριθμοῦ συνάγουσιν οἱ μὴ καλῶς δεχόμενοι τὴν γενεάν. ἔστι γὰρ ἐνιαυτός ὥστε γίγνεσθαι τὸ σύμπαν ἐννακισχίλια <milestone unit="tlnum" n="20"/> ἔτη καὶ ἑπτακόσια καὶ εἴκοσι τῆς τῶν δαιμόνων ζωῆς. ἔλαττον μὲν οὖν νομίζουσιν οἱ πολλοὶ τῶν μαθηματικῶν, πλέον δʼ οὐδὲ<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">δ’ οὐδὲ</foreign> Turnebus: <foreign xml:lang="grc">δὲ οὖν</foreign> </note> Πίνδαρος<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">Πίνδαρος</foreign>] Bergk. 1 p. 437</note> εἴρηκεν εἰπὼν τὰς νύμφας ζῆν <quote rend="blockquote"> ἰσοδένδρου τέκμωρ<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">τέκμαρ</foreign> Turnebus: <foreign xml:lang="grc">τέκμωρ</foreign> </note> αἰῶνος λαχοίσας,<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">λαχοίσας</foreign> *: <foreign xml:lang="grc">λαχούσας</foreign> </note> </quote> <milestone unit="tlnum" n="25"/> διὸ καὶ καλεῖν αὑτὰς ἁμαδρυάδας.</q> ἔτι δʼ αὐτοῦ <pb xml:id="v.3.p.84"/> <milestone unit="stephpage" xml:id="stephpage-415e" n="415e"/> λέγοντος, Δημήτριος ὑπολαβών <q>πῶς</q> ἔφη <q>λέγεις, ὦ Κλεόμβροτε, γενεὰν ἀνδρὸς εἰρῆσθαι τὸν ἐνιαυτόν; οὔτε γάρ <q>ἡβῶντος</q> οὔτε <q>γηρῶντος,</q><note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ἡβώντων οὔτε γηρώντων</foreign> Amyotus</note> ὡς ἀναγιγνώσκουσιν ἔνιοι, χρόνος ἀνθρωπίνου βίου τοσοῦτὸς <milestone unit="tlnum" n="5"/> ἐστιν. ἀλλʼ οἱ μὲν <q>ἡβώντων</q><note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ἡβῶντος</foreign>] cf. Kinkel. Epic. Fragm. p. 165. <foreign xml:lang="grc">ἡβώντων</foreign> Stegmannus</note> ἀναγιγνώσκοντες ἔτη τριάκοντα ποιοῦσι τὴν γενεὰν καθʼ Ἡράκλειτον,<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">Ἡράκλειτον</foreign>] Bywater p. 36</note> ἐν ᾧ χρόνῳ γεννῶντα παρέχει τὸν ἐξ αὑτοῦ γεγεννημένον ὁ γεννήσας. οἱ δὲ <q>γηρώντων</q> πάλιν οὐχ <q>ἡβώντων</q> γράφοντες ὀκτὼ καὶ ἑκατὸν ἔτη νέμουσι τῇ <milestone unit="tlnum" n="10"/> γενεᾷ · τὰ γὰρ πεντήκοντα καί τέσσαρα μεσούσης ὅρον ἀνθρωπίνης ζωῆς εἶναι, συγκείμενον ἔκ τε τῆς <milestone unit="stephpage" xml:id="stephpage-415f" n="415f"/> ἀρχῆς καὶ τῶν πρώτων δυεῖν ἐπιπέδων καὶ δυεῖν τετραγώνων καὶ δυεῖν κύβων, οὓς καὶ Πλάτων ἀριθμοὺς ἔλαβεν ἐν τῇ ψυχογονίᾳ. καὶ ὁ λόγος ὅλως ᾐνίχθαι <milestone unit="tlnum" n="15"/> δοκεῖ τῷ Ἡσιόδῳ πρὸς τὴν ἐκπύρωσιν, ὁπηνίκα συνεκλείπειν τοῖς ὑγροῖς εἰκός ἐστι τὰς Νύμφας, <quote rend="blockquote"> <l> αἵ τʼ ἄλσεα καλὰ νέμονται </l><note xml:lang="lat" resp="editor" place="inline" anchored="true">Hom. <foreign xml:lang="grc">Υ</foreign> 8</note> <l>καὶ πηγὰς ποταμῶν καὶ πίσεα<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">πίσεα</foreign> *: <foreign xml:lang="grc">πείσεα</foreign> </note> ποιήεντα. </l> </quote></q> </p>
+ </div>
+ <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-grc2" n="12">
+<p rend="indent">καὶ ὁ Κλεόμβροτος <q>ἀκούω ταῦτʼ</q> ἔφη <q>πολλῶν <milestone unit="tlnum" n="20"/> καὶ ὁρῶ τὴν Στωικὴν ἐκπύρωσιν ὥσπερ τὰ Ἡρακλείτου καὶ Ὀρφέως ἐπινεμομένην ἔπη οὕτω <milestone unit="stephpage" xml:id="stephpage-416a" n="416a"/> καὶ τὰ Ἡσιόδου καὶ συνεξάπτουσαν<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">συνεξάπτουσαν</foreign> W: <foreign xml:lang="grc">συνεξαπαπτουσαν</foreign> </note> ἀλλʼ οὔτε τοῦ κόσμου τὴν φθορὰν ἀνέχομαι λεγομένην, τὰ τʼ <pb n="v.3.p.85"/> ἀμήχανα<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">τά τ’ ἀμήχανα κέ</foreign>] corrupta. ort. <foreign xml:lang="grc">τά τ’ ἄλλ’ ἀμήχανα καλῶν ὑπομνήσω σε τὰ τῶν νυμφῶν μάλιστα δὲ τὰ περὶ τὴν κορώνην καὶ τὴν ἔλ. ἐκλύεσθαι κατ’ ἐνιαυτοὺς ὑπερβάλλοντας</foreign>. Alii alia</note> <gap reason="ellipsis"/><note xml:lang="lat" resp="editor" place="inline" anchored="true">lacunam indicavit R</note> καὶ ὧν ὑπόμνησις τῶν φωνῶν μάλιστα περὶ τὴν κορώνην καὶ τὴν ἔλαφον ἐκδύεσθαι<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ἐκλύεσθαι</foreign> R: <foreign xml:lang="grc">ἐκδύεσθαι</foreign> </note> ἐπὶ τοὺς ὑπερβάλλοντας. οὐκ<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">οὐκ</foreign>] <foreign xml:lang="grc">οὐκοῦν</foreign> R</note> ἐνιαυτὸς ἀρχὴν ἐν, αὑτῷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">αὑτῷ</foreign> *: <foreign xml:lang="grc">αὐτῷ</foreign> </note> καὶ τελευτὴν ὁμοῦ τι <q>πάντων ὧν φέρουσιν ὧραι<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">πάντων ὧν φέρουσιν ὧραι</foreign>] Bywater p. 14</note> γῆ δὲ <milestone unit="tlnum" n="5"/> φύει</q> περιέχων, οὐδʼ ἀνθρώπων ἀπὸ τρόπου γενεὰ κέκληται. καὶ γὰρ ὑμεῖς ὁμολογεῖτε δήπου<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">δήπου</foreign> Turnebus: <foreign xml:lang="grc">μήπου</foreign> </note> τὸν Ἡσίοδον <milestone unit="stephpage" xml:id="stephpage-416b" n="416b" /> ἀνθρωπίνην ζωὴν τὴν γενεὰν<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">τὴν ἀνθρωπίνην ζωὴν γενεὰν</foreign> R</note> λέγειν. ἦ γὰρ οὐχ οὕτως·</q> συνέφησεν ὁ Δημήτριος. <q>ἀλλὰ μὴν κἀκεῖνο δῆλον</q> ὁ Κλεόμβροτος; εἶπε <q>τὸ πολλάκις <milestone unit="tlnum" n="10"/> τὸ μετροῦν<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">τὰ μετροῦντα</foreign> R</note> καὶ τὰ μετρούμενα τοῖς αὐτοῖς ὀνόμασι προσαγορεύεσθαι, κοτύλην καὶ χοίνικα καὶ ἀμφορέα καὶ μέδιμνον. ὃν τρόπον οὖν τοῦ παντὸς ἀριθμοῦ τὴν μονάδα μέτρον οὖσαν ἐλάχιστον καὶ ἀρχὴν ἀριθμὸν καλοῦμεν· οὕτω τὸν ἐνιαυτόν, ᾧ πρώτῳ μετροῦμεν <milestone unit="tlnum" n="15"/> ἀνθρώπου βίον, ὁμωνύμως τῷ μετρουμένῳ γενεὰν ὠνόμασεν. καὶ γὰρ οὓς μὲν ἐκεῖνοι ποιοῦσιν <milestone unit="stephpage" xml:id="stephpage-416c" n="416c"/> ἀριθμοὺς οὐδὲν ἔχουσι τῶν νενομισμένων ἐπιφανῶν καὶ λαμπρῶν ὡς ἐν ἀριθμοῖς· ὁ δὲ τῶν ἐννακισχιλίων ἑπτακοσίων εἴκοσι τὴν γένεσιν ἔσχηκε <milestone unit="tlnum" n="20"/> συνθέσει μὲν<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">συνθέσει μὲν</foreign>] <foreign xml:lang="grc">συντεθειμένος</foreign> Stegmannus</note> ἐκ τῶν ἀπὸ μονάδος τεσσάρων ἐφεξῆς τετράκις γενομένων τεσσάρων · τεσσαράκοντα γὰρ ἑκατέρως γίγνεται. ταῦτα δὲ πεντάκις τριγωνισθέντα τὸν ἐκκείμενον ἀριθμὸν παρέσχεν. ἀλλὰ περὶ μὲν τούτων οὐκ ἀναγκαῖον ἡμᾶς Δημητρίῳ διαφέρεσθαι. <milestone unit="tlnum" n="25"/> καὶ γὰρ κἂν πλείων ὁ χρόνος κἂν ἐλάττων κἄν <pb xml:id="v.3.p.86"/> τεταγμένος κἂν ἄτακτος, ἐν ᾧ μεταλλάττει δαίμονος ψυχὴ καὶ ἥρωος βίος,<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ψυχὴ - βίος</foreign> Eusebius: <foreign xml:lang="grc">ψυχὴν - βίον</foreign> </note> οὐδὲν ἧττον ἐφʼ ᾧ<note xml:lang="lat" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">ἐφ’ ᾧ</foreign> sc. <foreign xml:lang="grc">κριτῇ</foreign> R</note> βούλεται δεδείξεται μετὰ μαρτύρων σοφῶν καὶ παλαιῶν, ὅτι φύσεις εἰσί τινές ὥσπερ ἐν μεθορίῳ θεῶν καὶ ἀνθρώπων, <milestone unit="tlnum" n="5"/> δεχόμεναι πάθη θνητὰ καὶ μεταβολὰς ἀναγκαίας, οὓς δαίμονας ὀρθῶς ἔχει κατὰ νόμον πατέρων ἡγουμένους καὶ ὀνομάζοντας σέβεσθαι.</q> </p>
+ </div>
+</div>
+</body>
+</text>
+</TEI>

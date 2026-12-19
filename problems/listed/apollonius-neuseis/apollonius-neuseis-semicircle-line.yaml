@@ -1,0 +1,36 @@
+id: apollonius-neuseis-semicircle-line
+title: Can a line of given length be placed between a semicircle and a line perpendicular to its base, verging to an end of the base, with straightedge and compass?
+statement: "Given a base AB with an open semicircle on the side of C0 and a line FG perpendicular to AB at F, and a length P0Q0: if some segment XY of that length with X on the open semicircle and Y on FG has its line through A, then such a segment exists with X, Y constructible from the data."
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-neuseis). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-neuseis
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Neuseis (Vergings, lost)
+  locus: Pappus VII.27-28, p. 670.16-19, 25-26
+  citation: "Apollonius of Perga, Neuseis (Vergings, lost), Pappus VII.27-28, p. 670.16-19, 25-26. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with an account of the cases and lemmas.
+  original: |-
+    16 θέσει δεδομένων ἡμικυκλίου τε καὶ εὐθείας πρὸς ὀρ-
+    17 θὰς τῇ βάσει, ἢ δύο ἡμικυκλίων ἐπ’ εὐθείας ἐχόντων τὰς
+    18 βάσεις, θεῖναι δοθεῖσαν τῷ μεγέθει εὐθεῖαν μεταξὺ τῶν
+    19 δύο γραμμῶν, νεύουσαν ἐπὶ γωνίαν ἡμικυκλίου·
+  translation: A semicircle and a straight line at right angles to the base being given in position, ... to place between the two lines a straight line given in magnitude, verging to an angle of the semicircle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius's proof lost; ruler-and-compass solutions restored (Ghetaldi, Horsley)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c02
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as a plane problem (Apollonius's cases and diorismi are lost): whenever possible, possible with straightedge and compass. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main used the closed semicircle, admitting the end B as a degenerate solution point; a semicircle's points to be joined are off the base (R1). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c02_equiv)."

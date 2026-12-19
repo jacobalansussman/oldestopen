@@ -1,0 +1,39 @@
+id: zenodorus-on-isometric-figures-v-22
+title: Do similar polygons inscribed in or circumscribed about circles have perimeters as the radii, so that circumferences are as diameters?
+statement: Similar (Euclid VI def.1) polygons inscribed in circles (simple) or circumscribed about them (convex, sides touching) have perimeters in the ratio of the radii; and circumferences 2πr are as the diameters.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.22 prop. 12 (p. 336)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.22 prop. 12 (p. 336). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    22 ιβ΄. Τοῦτο ἀποδείκνυται καὶ χωρὶς τοῦ λαβεῖν ὅτι τὸ ὑπὸ τῆς διαμέτρου
+     τοῦ κύκλου καὶ τῆς περιφερείας τετραπλάσιόν
+     ἐστιν τοῦ
+     κύκλου. τά γὰρ ἐγγραφόμενα τοῖς κύκλοις ἢ περιγραφύμενα ὅμοια πολύγωνα
+     τὰς περιμέτρους ἔχει λόγον ἐχούσας πρὸς ἀλλήλας τὸν αὐτὸν ταῖς ἐκ τῶν
+     κέντρων, ὥστε καὶ αἱ τῶν κύκλων περιφέρειαι πρὸς ἀλλήλας εἰσὶν ὡς αἱ
+     διάμετροι.
+  translation: This is proved also without assuming that the rectangle contained by the diameter of the circle and the circumference is four times the circle. For similar polygons inscribed in or circumscribed about circles have their perimeters in the same ratio to one another as the radii, so that also the circumferences of the circles are to one another as the diameters.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (limit step assumed)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u24.c31
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved (clause 1). Circumscribed polygons are taken convex. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". main's inscribed polygons could be self-crossing; a polygon is a simple figure (R1); added simplicity; encodings (Fin n, angle similarity, 2πr) not bridged to blind. A fresh independent statement is still needed."

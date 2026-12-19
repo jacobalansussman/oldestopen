@@ -1,0 +1,32 @@
+id: "epaphroditus-and-vitruvius-rufus-geometry-13-steps"
+title: "Working: Scalene ('acute') triangle with sides 15, base 25, 20: the segment of the base under the lesser side …"
+statement: "Each of these steps, as the text states it, holds: (1) latus minorem multiplico, fit COXXV [15^2 = 225] (§13); (2) vasis multiplico, fit DCXXV [25^2 = 625] (§13); (3) iungo in unum, fit DCCCL [225 + 625 = 850] (§13); (4) latus maiorem multiplico. fit CCCC [20^2 = 400] (§13); (5) deduco de DCCCL, fit reliquum CCCCL [850 - 400 = 450] (§13); (6) partem dimidiam, fit CCXXV [450/2 = 225] (§13); (7) partem quod pedum est vasis, fit GIII [225/25 = 9] (§13); (8) praecisur in se. fit ped LXXXI [9^2 = 81] (§13); (9) CCXXV, fit reliquum CXLIIII [225 - 81 = 144] (§13); (10) huius querimus latus, fit XII [sqrt(144) = 12] (§13); (11) XII per XXV, fit CCC [12*25 = 300] (§13); (12) dimidiam partem, fit CL [300/2 = 150] (§13)."
+kind: "yes-no"
+date:
+  earliest: 101
+  latest: 350
+  note: "Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. \"Vitruvius Rufus\" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …"
+source:
+  text: "epaphroditus-and-vitruvius-rufus-geometry"
+  author: "\"Epaphroditus\" and \"Vitruvius Rufus, architect\" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)"
+  work: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum"
+  locus: "§13"
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §13. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: "Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit \"incipit Aprofiditi feliciter et Betrubi Rufi architectonis\"; excerpts also survive in later geometrical manuscripts described by Bubnov."
+  original: "8 18. Si fuerit trigonum scalenum, hoe est oxigonium, cuius sit\nlatus minor ped XV, vasis ped XXV, latus maior ped XX, quero huius\ntrigoni chatetum et embadum. S. Q. latus minorem multiplico, fit COXXV,\net vasis multiplico, fit DCXXV. utriusque summas iungo in unum, fit\nDCCCL. hoc sepono et latus maiorem multiplico. fit CCCC. hoc deduco\n\nCantor, die rómischen Agrimensoren. 14\n\n=== page 217 ===\n— 210 —\n\nde DCCCL, fit reliquum CCCCL. hinc sumo semper partem dimidiam,\nfit CCXXV, et de hoc sumo partem quod pedum est vasis, fit GIII.\ntot pedum est praecisura vasis sub latere minore. Nunc chatetum sic\ninvenimus. mensuro latus minore in se, fit ped CCXXV. et mensuro\npraecisur in se. fit ped LXXXI. …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r021_steps_true)."
+  year: null
+  note: "Problem: Scalene ('acute') triangle with sides 15, base 25, 20: the segment of the base under the lesser side is (225 + 625 - 400)/2/25 = 9; cathetus is the side of 225 - 81 = 144, 12; area 150."
+lean:
+  statement: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r021_steps"
+  resolution: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r021_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "feet; the triangle 15, 20, 25 is in fact right-angled though the text calls it acute; OCR labels the section 18 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

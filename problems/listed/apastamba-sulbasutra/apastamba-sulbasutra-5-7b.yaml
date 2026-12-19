@@ -1,0 +1,32 @@
+id: apastamba-sulbasutra-5-7b
+title: Does cutting the altar at twelve and turning the piece to the north make a rectangle?
+statement: The altar {0<=x<=36, |y|<=15-x/12} is the union of its parts y>=-12 and y<=-12, and the part y>=-12 together with the part y<=-12 moved by (x,y) -> (36-x, y+27) is exactly the rectangle [0,36] x [-12,15].
+kind: yes-no
+date:
+  earliest: -650
+  latest: -300
+  note: Composition date of the text (catalog apastamba-sulbasutra). Later than Baudhayana and Manava and earlier than Panini by most accounts (Sen and Bag). Bühler put Apastamba 150-200 years before Panini (5th-6th century BCE) and Garbe in the 5th century BCE; Keith would not place him earlier than c. 350-300 BCE; Kashikar (quoted by Dani) gives c. 650-300 BCE. …
+source:
+  text: apastamba-sulbasutra
+  author: Apastamba
+  work: Apastamba Sulbasutra
+  locus: ĀpŚus 5.7b
+  citation: "Apastamba Sulbasutra, ĀpŚus 5.7b. Edition named in the catalog: Bürk, A. 'Das Apastamba-Sulba-Sutra, herausgegeben, übersetzt und mit einer Einleitung versehen', Zeitschrift der Deutschen Morgenländischen Gesellschaft 55 (1901), 543-591 and 56 (1902), 227-291."
+  witness: Manuscripts of the second millennium CE, with the commentaries of Kapardisvamin, Karavinda and Sundararaja (dates of the commentators not checked here).
+  original: dakṣiṇasmād aṃsād dvādaśasu dakṣiṇasyāṃ śroṇyāṃ nipātayet | chedaṃ viparyasyottarata upadadhyāt | sā dīrghā caturaśrā | tathā yuktāṃ saṃcakṣīta || ĀpŚus_5.7b ||
+  translation: "From the southern amsa he should drop (a line) at twelve onto the southern sroni; turning the cut-off piece round, he should place it on the north: it is a rectangle; so joined he should reckon it."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: cut-and-paste: trapezium equals rectangle 27 x 36 Checked in Lean (OldestOpen.Listed.r1u09.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u09.c32
+  resolution: OldestOpen.Listed.r1u09.c32_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The rectangle is 36 by 27, i.e. area 972. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind states only equal areas of trapezium and rectangle; the source cuts, turns and moves a piece to make a rectangle, which main states (R3). A fresh independent statement is still needed.'

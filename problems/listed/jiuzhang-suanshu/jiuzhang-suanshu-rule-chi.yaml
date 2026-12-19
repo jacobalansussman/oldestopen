@@ -1,0 +1,42 @@
+id: jiuzhang-suanshu-rule-chi
+title: Do several channels together fill the pool in one day divided by the sum of their daily fillings, or equivalently by the cross-multiplication rule?
+statement: "For n≥1 channels, channel i filling the pool f_i times in d_i days (positive rationals): Σ t·f_i/d_i = 1 for t>0 exactly when t = 1/Σ f_i/d_i, and 1/Σ f_i/d_i = (∏ d_j)/Σ_i f_i·∏_{j≠i} d_j."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: VI, after 26
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VI, after 26. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰各置渠一日滿池之數并以爲法〈按此〉
+    　　〈術其一渠少半日滿者是一日三滿也次一日一滿次二日半滿者是一日五分滿〉
+    　　〈之二也次三日滿者是一日三分滿之一也次五日滿者是一日五分滿之一也并〉
+    　　〈之得四滿十五分滿之十四也〉以一日爲實實如法得一
+    　　日〈此猶矯矢之術也先令同於一日日同則滿齊自鳬鴈至此其爲同齊有二術〉
+    　　〈焉可隨率宜也〉其一術列置日數及滿數〈其一渠少半日〉
+    　　〈滿者是一日三滿也次一日一滿次二日半滿者是五日二滿次三日一滿次五日〉
+    [Page 0391/94]
+    　　〈一滿此謂之列置日數及滿數也〉令日互相乘滿并以爲
+    　　法日數相乘爲實實如法得一日〈亦如鳬鴈術也〉
+  translation: "The rule: set out for each channel the number of times it fills the pool in one day; add them for the divisor; take one day for the dividend; divide: days. Another rule: set out the numbers of days and fillings; multiply the fillings crosswise by the days and add for the divisor; multiply the days together for the dividend; divide: days."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u44.c47_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c47
+  resolution: OldestOpen.Listed.r3u44.c47_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u44.c47_equiv)."

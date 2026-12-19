@@ -1,0 +1,32 @@
+id: menelaus-sphaerica-iii-13
+title: "Menelaus, Sphaerica III.13: Greater side not over a quadrant; arcs from points on the smaller side, at the b"
+statement: "On the unit sphere, let ABΓ be a spherical triangle with ΓB < AΓ ≤ a quadrant and the angle at B not right. Let Δ, Z lie strictly inside the arc BΓ in the order B, Z, Δ, Γ. Let E, H lie strictly inside the arc BA with the spherical angles ΔEB and ZHB equal to the angle ΓAB. Let Θ, K, Λ be the (near) feet of the perpendicular arcs from Γ, Δ, Z to the great circle AB. Then: if AE = EH then ΘK < KΛ; if ΘK = KΛ then AE > EH; ΘK/KΛ < AE/EH; and ΓΔ/ΔZ < AE/EH."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica).
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: III.13, p.101-103
+  citation: "Menelaus of Alexandria, Sphaerica, III.13. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in Halley and Costard 1758."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: null
+  translation: "If the greater side of a triangle that is not equilateral does not exceed a quadrant, and on the smaller side two arcs are taken, and from their ends arcs are drawn to the base making with it angles equal to the angle that the remaining side makes with it, and from the same points other arcs are drawn perpendicular to the base: if the arcs intercepted between those making equal angles with the base are equal, the arcs on the base intercepted between the perpendiculars are unequal, and the greater is next to the smaller side of the triangle. If the two arcs cut off on the base by the perpendiculars are equal, the arcs intercepted between those making equal angles with the base are unequal, and the greater is next to the greater side; and the other consequences follow as we said, after the pattern of the preceding. (Exposition: universally AE has a greater ratio to EH than ΘK to KΛ; and hence, by the preceding, AE to EH greater than ΓΔ to ΔZ.)"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved here in words and tested numerically on thousands of random triangles; not yet proved in Lean. The edition read (Halley 1758) defers the proof to lemmas that are lost.
+  year: null
+  note: "Let T = tan h be the tangent of the height of a point of BΓ above the base. From the right triangles at the foot, the distance from B to the foot is u = arcsin(T/tan B), and the distance from the foot to the point where the arc at angle A meets the base is w = arcsin(T/tan A). With B acute, BE = u + w. (With B obtuse the foot falls beyond B and BE = w − u'; the same computation goes through.) Since AΓ > ΓB, A < B, so tan A < tan B; equivalently r = sin AΘ / sin ΘB > 1 because ΘB < AΘ ≤ AΓ ≤ 90°. Now dBE/du = 1 + σ_A/σ_B with σ_c = (c^2 − T^2)^(−1/2), and σ_A/σ_B increases with T exactly when tan A < tan B. So BE is a strictly convex increasing function of the foot position, which gives AE/EH > ΘK/KΛ and the two conditional clauses. The last claim chains this with the convexity from III.12: the foot position arctan(|cos B| tan x) is convex in x on [0, 90°], so ΘK/KΛ > ΓΔ/ΔZ. Numerical test: 5,000 random cases on the actual sphere (3,174 with B acute, 1,826 with B obtuse) and no counterexample. The extra case the text adds 'pari modo' (A obtuse, B acute, BΓ at most a quadrant) also passed 3,000 random cases."
+lean:
+  statement: OldestOpen.Listed.MenelausIII.Prop13
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "If the angle at B is right, all the perpendiculars fall at B and the arcs ΘK and KΛ vanish. The clause 'if ΘK = KΛ then AE > EH' would then be false (0 = 0, while AE and EH are arbitrary), so the Lean statement excludes a right angle at B (R1: the figure's named arcs are non-degenerate). The vague 'evenient cetera accidentia' (presumably sum and difference clauses like those of III.11) is not stated, and neither is the 'pari modo' obtuse-A case. No Lean proof was written, for the same reason as III.11. Listed by one reader in December 2026; the attribution has not been checked independently. The Latin was read from a machine-read scan."

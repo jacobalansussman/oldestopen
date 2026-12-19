@@ -1,0 +1,32 @@
+id: "hs-201-nippur-reciprocal-table-table-1-steps"
+title: "Working: Table of reciprocals running through consecutive numbers 3 to 32 (fewer than all), giving igi n = …"
+statement: "Each of these steps, as the text states it, holds: (1) 60 : igi 2 gal-bi 30 [2*30=60] (o 1); (2) 3 igi 20 [3*20=60] (o 2); (3) 4 igi 15 [4*15=60] (o 3); (4) 5 igi 12 [5*12=60] (o 4); (5) 6 igi 10 [6*10=60] (o 5); (6) 8 igi 7.30 [8*(7+30/60)=60] (o 7); (7) 10-la2+1 igi 6.40 [(10-1)*(6+40/60)=60] (o 8); (8) 10 igi 6 [10*6=60] (o 9); (9) 12 igi 5 [12*5=60] (o 11); (10) 15 igi 4 [15*4=60] (o 14); (11) 16 igi 3.45 [16*(3+45/60)=60] (o 15); (12) 20-la2+2 igi 3.20 [(20-2)*(3+20/60)=60] (r 2); (13) 20 igi 3 [20*3=60] (r 4); (14) 24 igi 2.30 [24*(2+30/60)=60] (r 8); (15) 25 igi 2.24 [25*(2+24/60)=60] (r 9); (16) 30-la2+3 igi 2.13.20 [(30-3)*(2+13/60+20/3600)=60] (r 11); (17) 30 igi 2 [30*2=60] (r 14); (18) 32 igi 1.52.30 [32*(1+52/60+30/3600)=60] (r 16)."
+kind: "yes-no"
+date:
+  earliest: -2112
+  latest: -1900
+  note: "Composition date of the text (catalog hs-201-nippur-reciprocal-table). DCCMT and Friberg (2009) treat the table as (presumably) Ur III; CDLI dates it Early Old Babylonian (c. 2000-1900 BC)."
+source:
+  text: "hs-201-nippur-reciprocal-table"
+  author: null
+  work: "HS 201: early table of reciprocals with \"igi nu\" entries (Nippur)"
+  locus: "o 1 - r 16"
+  citation: "HS 201: early table of reciprocals with \"igi nu\" entries (Nippur), o 1 - r 16. Edition named in the catalog: Neugebauer, O. Mathematische Keilschrift-Texte I (MKT 1). Berlin, 1935, p. 10."
+  witness: "The clay tablet itself."
+  original: "o 1\t⸢géš⸣-da ⸢igi 2 ŋál⸣-bi 30\no 2\t[3] igi 20\no 3\t[4] igi 15\no 4\t[5] ⸢igi⸣ 12\no 5\t[6 igi] 10\no 6\t[7 igi] nu\no 7\t[8 igi] ⸢7⸣.30\no 8\t⸢10⸣-lá+⸢1(diš) igi⸣ 6.40\no 9\t10 ⸢igi⸣ 6\no 10\t⸢11 igi⸣ nu\no 11\t12 igi 5\no 12\t13 igi nu\no 13\t14 igi nu\no 14\t15 igi 4\no 15\t⸢16⸣ igi 3.45\nReverse\nr 1\t20-lá+3(diš) igi nu\nr 2\t20-lá+2(diš) igi 3.20\nr 3\t20-lá+1(diš) igi nu\nr 4\t20 igi 3\nr 5\t⸢21⸣ igi nu\nr 6\t22 igi nu\nr 7\t23 igi nu\nr 8\t24 igi 2.30\nr 9\t25 igi 2.24\nr 10\t26 igi nu\nr 11\t30-lá+3(diš) igi 2.13.20\nr 12\t30-lá+2(diš) igi nu\nr 13\t30-lá+1(diš) igi nu\nr 14\t30 igi 2\nr 15\t31 igi nu\nr 16\t32 igi 1.52.30"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Hs201NippurReciprocalTable.r001_steps_true)."
+  year: null
+  note: "Problem: Table of reciprocals running through consecutive numbers 3 to 32 (fewer than all), giving igi n = the reciprocal for regular numbers, with igi nu 'no reciprocal' for the others; 17-19 and 27-29 written as 20-la2-3 etc."
+lean:
+  statement: "OldestOpen.Calc.Hs201NippurReciprocalTable.r001_steps"
+  resolution: "OldestOpen.Calc.Hs201NippurReciprocalTable.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating place: n and its reciprocal multiply to 60. Source gives only the numbers listed; the 'igi nu' lines are in the next record. Ends with 32. Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,48 @@
+id: ps-aristotle-mechanica-23
+title: In the rhombus, does the end point traverse a multiple of the other, and the side more than the point?
+statement: "For a rhombus ABDC (non-right angle): the diagonals AD and BC differ, the lesser diagonal is shorter than the side, and the greater diagonal is at least twice the lesser (refuted: c33_false, a rhombus with angle about 112.6 degrees)."
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: Ch.23, 854b16-855a27
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), Ch.23, 854b16-855a27. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: |-
+    Διὰ τί φερομένων δύο φορὰς ἐν τῷ ῥόμβῳ τῶν ἄκρων σημείων ἀμφοτέρων, οὐ τὴν ἴσην ἑκάτερον αὐτῶν εὐθεῖαν διέρχεται, ἀλλὰ πολλαπλασίαν θάτερον; Ὁ αὐτὸς δὲ λόγος καὶ διὰ τί τὸ ἐπὶ τῆς πλευρᾶς φερόμενον ἐλάττω διέρχεται τῆς πλευρᾶς. Τὸ μὲν γὰρ τὴν διάμετροντὴν ἐλάττω, ἡ δὲ τὴν πλευρὰν τὴν μείζω, καὶ ἡ μὲν μίαν, τὸ δὲ δύο φέρεται φοράς.
+
+    [section 2]
+
+    Φερέσθω γὰρ ἐπὶ τῆς ΑΒ τὸ μὲν Α πρὸς τὸ Β, τὸ δὲ Β πρὸς τὸ Δ τῷ αὐτῷ τάχει· φερέσθω δὲ καὶ ἡ ΑΒ ἐπὶ τῆς ΑΓ παρὰ τὴν Γ Δ τῷ αὑτῷ τάχει τούτοις. Ἀνάγκη δὴ τὸ μὲν Α ἐπὶ τῆς ΑΔ διαμέτρου φέρεσθαι, τὸ δὲ Β ἐπὶ τῆς ΒΓ, καὶ ἅμα διεληλυθέναι ἑκατέραν, καὶ τὴν Α Β τὴνΓ πλευράν.
+
+    [section 3]
+
+    Ἐνηνέχθω γὰρ τὸ μὲν Α τὴν ΑΕ, ἡ δὲ ΑΒ τὴν ΑΖ, καὶ ἔστω ἐκβεβλημένη ἡ …
+  translation: Why, when both end points in the rhombus are carried with two motions, does each of them not traverse an equal straight line, but the one a multiple of the other? And for the same reason, why does the point carried on the side traverse less than the side? For the one traverses the lesser diagonal, the side the greater ... and the side, carried with one motion, has traversed more than A.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: in the text (composition of motions; vector sum of equal speeds at acute vs obtuse angle) Checked in Lean (OldestOpen.Listed.r3u06.c33_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c33
+  resolution: OldestOpen.Listed.r3u06.c33_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The composed motion puts one point on diagonal AD, the other on BC, the side running one side length. 'The side traverses more than the point' holds only when the obtuse angle exceeds 120 degrees, and the greater diagonal is twice the lesser only for angles at most about 53 degrees; the text's general claim is false. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind weakens 'πολλαπλασίαν' (multiple) to 'greater' and corrects the scribe's 'B towards Δ' to 'towards A'; R18 and R7 keep the source's words, so main's (false) reading stands. A fresh independent statement is still needed."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

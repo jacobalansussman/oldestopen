@@ -1,0 +1,32 @@
+id: "hero-metrica-iii-20b-steps"
+title: "Working: Rule for a cube root, example 100: nearest cubes 125 and 64, excess 25, defect 36; 5·36 = 180, add …"
+statement: "Each of these steps, as the text states it, holds: (1) κε [125-100 = 25] (III.20); (2) λϛ [100-64 = 36] (III.20); (3) ρπ [5*36 = 180] (III.20); (4) σπ [180+100 = 280] (III.20); (5) θ [180/280 = 9/14] (III.20)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 100
+  note: "Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …"
+source:
+  text: "hero-metrica"
+  author: "Hero (Heron) of Alexandria"
+  work: "Hero of Alexandria, Metrica"
+  locus: "III.20"
+  citation: "Hero of Alexandria, Metrica, III.20. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: "Ὡς δὲ δεῖ λαβεῖν τῶν ρ μονάδων κυβικὴν πλευρὰν,\nνῦν ἐροῦμεν.\n\nΛαβὲ τὸν ἔγγιστα κύβον τοῦ ρ τόν τε ὑπερβάλλοντα\n\nκαὶ τὸν ἐλλείποντα· ἔστι δὲ ὁ ρκε καὶ ὁ ξδ. καὶ\nὅσα μὲν ὑπερβάλλει, μονάδες κε, ὅσα δὲ ἐλλείπει,\nfol. 108v μονάδες λϛ. | καὶ ποίησον τὰ ε ἐπὶ τὰ λϛ· γίγνεται\nρπ· καὶ τὰ ρ· γίγνεται σπ.\nκαὶ παράβαλε τὰ ρπ παρὰ τὰ\n\nσπ· γίγνεται θ. πρόσβαλε\nτῇ κατὰ τοῦ ἐλάσσονος κύβου\nπλευρᾷ, τουτέστι τῷ δ· γίγνεται\nμονάδες δ καὶ θ. τοσούτων\nἔσται ἡ τῶν ρ μονάδων\n\nκυβικὴ πλευρὰ ὡς ἔγγιστα."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroMetrica.r105_steps_true)."
+  year: null
+  note: "Problem: Rule for a cube root, example 100: nearest cubes 125 and 64, excess 25, defect 36; 5·36 = 180, add 100 to get 280; 180/280 = 9/14; root about 4 9/14."
+lean:
+  statement: "OldestOpen.Calc.HeroMetrica.r105_steps"
+  resolution: "OldestOpen.Calc.HeroMetrica.r105_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the 100 added is 4 times 25 (the text says 'and the 100'); (4 9/14)^3 is about 100.1 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

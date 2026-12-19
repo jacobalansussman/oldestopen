@@ -1,0 +1,39 @@
+id: euclid-elements-vi-16
+title: If four straight lines are proportional, is the rectangle of the extremes equal to that of the means, and conversely?
+statement: "For positive a, b, c, d, a rectangle PQRS with sides PQ = a, PS = d and a rectangle P'Q'R'S' with sides b, c: a/b = c/d if and only if the two rectangles have equal area."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg VI.16
+  citation: "Euclid, Elements (Books I-XIII), Heiberg VI.16. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐὰν τέσσαρες εὐθεῖαι ἀνάλογον ὦσιν, τὸ ὑπὸ τῶν
+    ἄκρων περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ὑπὸ τῶν
+    μέσων περιεχομένῳ ὀρθογωνίῳ· κἂν τὸ ὑπὸ τῶν ἄκρων
+    περιεχόμενον ὀρθογώνιον ἴσον ᾖ τῷ ὑπὸ τῶν μέσων
+
+    περιεχομένῳ ὀρθογωνίῳ, αἱ τέσσαρες εὐθεῖαι ἀνάλογον
+    ἔσονται.
+  translation: If four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means; and, if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines will be proportional.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg VI.16). Checked in Lean (OldestOpen.Listed.r2u06.c19_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u06.c19
+  resolution: OldestOpen.Listed.r2u06.c19_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. A rectangle is PQRS with PQ = RS and right angles at P and Q. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u06.c19_equiv)."

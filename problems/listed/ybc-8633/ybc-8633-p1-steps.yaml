@@ -1,0 +1,32 @@
+id: "ybc-8633-p1-steps"
+title: "Working: A triangle with both lengths 1,40 and width 2,20 (divided into three triangles): what is its area? …"
+statement: "Each of these steps, as the text states it, holds: (1) i-na 2,20 ... 20 u-su-uh-ma ... 2,0 [140 - 20 = 120] (obv. 2-3); (2) 2,0 sa te-zi-bu a-na si-na he-pe-ma 1,0 [120 / 2 = 60] (obv. 4); (3) 20 ma-ak-sa-ra-am a-na 4 i-si-ma 1,20 [20 * 4 = 80] (obv. 7); (4) 1 sag-ki sag-du a-na si-na he-pe-ma 30 a-na 1,20 ... 40 a-sa [60 / 2 * 80 = 2400] (obv. 8-10); (5) 20 sag-ki sag-du a-na si-na he-pe-ma 10 a-na 1,20 ... 13,20 [20 / 2 * 80 = 800] (obv. 11-13); (6) 1 sag-ki sag-du a-na si-na he-pe-ma 30 a-na 1,20 ... [4]0 [60 / 2 * 80 = 2400] (rev. 1-3); (7) 1,33,20 a-sa ki-nu-um [2400 + 800 + 2400 = 5600] (rev. 4)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog ybc-8633). Old Babylonian by script, language and tablet format (CDLI period: ca. 1900-1600 BCE, middle chronology). The tablet has no date formula, so the range is the whole period."
+source:
+  text: "ybc-8633"
+  author: null
+  work: "YBC 8633 (a triangle divided into three triangles, with drawing)"
+  locus: "obv. 1 - rev. 4"
+  citation: "YBC 8633 (a triangle divided into three triangles, with drawing), obv. 1 - rev. 4. Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, pp. 53-55, Text E, pls. 4 and 29."
+  witness: "The tablet itself (an original Old Babylonian clay tablet, not a later copy)."
+  original: "1 Isag-dü 1,40 uS-ta' ki-I[a-Ma-an 2,20 sag-ki a-8à\nmi-n|u-u]m\n\n49 The parts in [ ] are restored.\n47 The first six lines show so many traces of erasure that it\n\nis plausible to assume that our text was written over the be-\nginning of another.\n\n2at-ta i-na 2,20 sag 3a ..[...]...[...]...\n320 d-st-uh-ma a-na sag sag-dù ....[....]\n42 2 Sa te-zi-bu a-na Ki-na he-pé-ma 1\n51 sag-ki sag-dü 1$-te-en 1 sag sag-dü Sa-ni-im\nSus Sa-nu-um mi-nu-um\n720 ma-ak-sa-ra-am a-na 4 i-Si-ma 1,20\n81,20 uë ki-nu-um!® à 1 sag-ki salg-dü]\n9[a-nja Si-na he-pe-ma 30 a-na 1,20 u[S Sa-nim]\n10[;-])$i-ma 40 a-$A sag[-dü ........ ]\n1120 sag-ki s[ag]-d[ü a-Ina Si-na [he-pe-ma]\n1210 a-na 1,2[0 uS Fa-nim i-Si-ma]\n1313,20 a-BA sa …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ybc8633.r001_steps_true)."
+  year: null
+  note: "Problem: A triangle with both lengths 1,40 and width 2,20 (divided into three triangles): what is its area? Width of each outer triangle 1,0, second length 1,20 (20 times 4); areas 40,0, 13,20, 40,0; true area 1,33,20."
+lean:
+  statement: "OldestOpen.Calc.Ybc8633.r001_steps"
+  resolution: "OldestOpen.Calc.Ybc8633.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "floating; values as integers (1,40 = 100, 2,0 = 120); the inner width 20 and maksarum 20 are not given in the statement (MCT: taken from the figure); with sides 3, 4, 5 times 20 the outer triangles are right-angled, the inner area 13,20 is only approximate and the three bases cannot lie on one line (MCT); OCR of MCT text E Listed by one reader in December 2026; the attribution and the status have not been checked independently."

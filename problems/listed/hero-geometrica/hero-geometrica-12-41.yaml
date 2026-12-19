@@ -1,0 +1,39 @@
+id: hero-geometrica-12-41
+title: In an obtuse triangle, how much does the square on the side opposite the obtuse angle exceed the other two?
+statement: If the angle at B of a triangle ABC is obtuse and D is the foot of the perpendicular from A on line BC, then D lies beyond B (B strictly between D and C) and AC^2 = AB^2 + BC^2 + 2 BC*BD.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 12.41 (p. 254)
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.41 (p. 254). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    5  |Bei den stumpfwinkligen Dreiecken aber ist das Quadrat 41
+      der dem stumpfen Winkel gegenüberliegenden Seite größer
+      als die Quadrate der den stumpfen Winkel umschließenden
+      Seiten um das doppelte Rechteck der einen der den stumpfen
+    . Winkel umschlieBenden Seiten, auf welche die Kathete fällt,
+    10 und der von der Kathete am stumpfen Winkel auswendig
+      abgeschnittenen Geraden.
+  translation: In obtuse-angled triangles the square on the side opposite the obtuse angle is greater than the squares on the sides enclosing the obtuse angle by twice the rectangle of one of the sides enclosing the obtuse angle, on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements II.12 Checked in Lean (OldestOpen.Listed.r3u52.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c16
+  resolution: OldestOpen.Listed.r3u52.c16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Blind also asserts the foot falls outside beyond the obtuse vertex ('cut off outside'); main had only the identity (R10). Main restated with the obtuse angle at B, proved via Elements II.12. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c16_equiv)."

@@ -1,0 +1,54 @@
+id: bm-13901-10-problem
+title: "Two areas make 21;15 and one side is a seventh less than the other: what are the sides?"
+statement: |
+  Two squares: their areas added together make 21;15 (= 85/4), and one side is less than the other by a seventh of
+  the other. The sides are 3;30 and 3: the only pair of positive rational numbers (c₁, c₂) with c₁² + c₂² = 85/4 and
+  c₂ = c₁ − c₁/7 is (7/2, 3).
+caveat: |
+  The statement does not say whose seventh is meant. The procedure's model sides 7 and 6 show that it is a seventh
+  of the larger side; a seventh of the smaller side would give a different answer.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 10, obv. ii 11-12"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 11-12 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 11. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma 21.15
+    o ii 12. mi-it-har-tum a-na mi-it-har-tim se-be₂-a-tim im-ṭi
+  translation: |
+    I summed the areas of my two square-sides and (it was) 21;15. A square-side is less than the (other) square-side
+    by a seventh.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The sentence does not say whose seventh is meant; its natural sense, a seventh of the side it is compared with,
+    is fixed by the procedure's model sides 7 and 6. The question is implicit.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P10Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    From the conditions, (2c₁ − 7)(2c₁ + 7) = 0, so c₁ = 7/2 and c₂ = 3; the other root is negative. No print
+    edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P10Problem
+  resolution: OldestOpen.BM13901.P10Problem_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Fully preserved. Høyrup (Algebra in Cuneiform, 2017, p. 48) reads the
+  problem the same way: the second side is the first less a seventh of the first.

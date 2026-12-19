@@ -1,0 +1,32 @@
+id: bm-37338-table-of-products-table-m-steps
+title: "Working: Table of multiples f times 1.32.3.21.47.51.6.40 (= 2^35*5^3); on side X f runs 42 to 46, on side Y f …"
+statement: "Each of these steps, as the text states it, holds: (1) 1.⸢4⸣.26.21.⸢15⸣.[29.46.40 [3006477107200*60 = 4294967296000*42] (X.1'); (2) 1.5.58.24.3⸢7.17⸣.[37.46.40 [184683593728000 = 4294967296000*43] (X.2'); (3) 1.7.30.27.59.5.2⸢8⸣.[53.20 [188978561024000 = 4294967296000*44] (X.3'); (4) 1.9.2.31.20.5[3.20 [53687091200*3600 = 4294967296000*45] (X.4'); (5) ⸢1.10.34.34.42⸣.[41.11.6.40 [197568495616000 = 4294967296000*46] (X.5'); (6) ⸢11.39.37.3⸣3.39.[40.26.40 [32641751449600*60 = 4294967296000*456] (Y.1'); (7) 11.58.2.14.1.14.40 [558345748480*3600 = 4294967296000*468] (Y.2'); (8) 12.16.26.54.22.4[8.53.20 [34359738368000 = 4294967296000*8] (Y.3'); (9) 12.3⸢4.51.34⸣.[44.23.6.40 [35218731827200*60 = 4294967296000*492] (Y.4')."
+kind: yes-no
+date:
+  earliest: -450
+  latest: -100
+  note: Composition date of the text (catalog bm-37338-table-of-products). Undated. The mathematical fragments of the British Museum "Babylon collection" belong to lots of astronomical tablets dated from the Neo-Babylonian to the Parthian era (c. 550 BCE - 50 CE), mostly late Achaemenid or Seleucid (350-150 BCE); Ossendrijver dates Late Babylonian mathematics to c. …
+source:
+  text: bm-37338-table-of-products
+  author: null
+  work: BM 37338, table of products of a many-place number (Ossendrijver Text M)
+  locus: Text M, sides X.1'-5' and Y.1'-4'
+  citation: "BM 37338, table of products of a many-place number (Ossendrijver Text M), Text M, sides X.1'-5' and Y.1'-4'. Edition named in the catalog: Ossendrijver, M. The powers of 9 and related mathematical tables from Babylon. Journal of Cuneiform Studies 66 (2014) 149-165, Text M."
+  witness: The tablet itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Bm37338TableOfProducts.r001_steps_true).
+  year: null
+  note: "Problem: Table of multiples f times 1.32.3.21.47.51.6.40 (= 2^35*5^3); on side X f runs 42 to 46, on side Y f runs 7.36 to 8.12 in steps of 12. The f column is partly lost; f identified by Ossendrijver."
+lean:
+  statement: OldestOpen.Calc.Bm37338TableOfProducts.r001_steps
+  resolution: OldestOpen.Calc.Bm37338TableOfProducts.r001_steps_true
+  fidelity: unchecked
+  reading: restored
+other_formalizations: []
+notes: "Floating; where the source's number lacks trailing zero digits, eq multiplies by 60^k place value; numbers read as integers. The f values are Ossendrijver's identification (the source preserves f only as the factor in the header and the column to the right, partly broken); Y lines have f = 7.36 = 456 etc. 9 lines preserved. Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

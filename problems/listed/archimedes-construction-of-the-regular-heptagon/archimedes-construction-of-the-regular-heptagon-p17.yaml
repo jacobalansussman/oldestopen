@@ -1,0 +1,32 @@
+id: archimedes-construction-of-the-regular-heptagon-p17
+title: In the square with the ruler through D cutting off triangle ZAH equal to triangle GTD, is AB·KB = ZA², ZK·AK = KB², and are ZK, KB, ZA each longer than AK?
+statement: "For any square ABDG (AB, AG sides, BG a diagonal), any Z on BA produced beyond A, H on line AG and T on line BG both on line DZ, with area(triangle ZAH) = area(triangle GTD), and K on line AB, L on line GD with T on KL and KL parallel to AG: AB·KB = ZA², ZK·AK = KB², and AK < ZK, AK < KB, AK < ZA."
+kind: construction
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-construction-of-the-regular-heptagon). Attributed to Archimedes in the Arabic tradition; no Greek text survives. Hogendijk regards the heptagon construction as of Greek origin. If the attribution is wrong the date is uncertain.
+source:
+  text: archimedes-construction-of-the-regular-heptagon
+  author: Attributed to Archimedes
+  work: Archimedes (attributed), On the Construction of the Circle Divided into Seven Equal Parts
+  locus: Prop. 17 [I:1-9]
+  citation: "Archimedes (attributed), On the Construction of the Circle Divided into Seven Equal Parts, Prop. 17 [I:1-9]. Edition named in the catalog: Hogendijk, J. P. 'Greek and Arabic Constructions of the Regular Heptagon.' Archive for History of Exact Sciences 30 (1984), 197-330."
+  witness: Arabic manuscripts of Thabit ibn Qurra's (9th century) translation; the treatise was rediscovered in the 20th century. The Arabic bibliographers (Ibn al-Nadim) list a book on the heptagon in the circle among Archimedes's works.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text [I:5-9]; the inequalities are asserted without proof (Hogendijk supplies one); the verging step is not constructible by ruler and compass Checked in Lean (OldestOpen.Listed.r4u01.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u01.c02
+  resolution: OldestOpen.Listed.r4u01.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "manuscript has ZK for BK in [I:4] Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are. Both the manuscript's ZK > AK [I:4] and KB > AK [I:9] are stated; all inequalities hold, the last by the cubic x³ + 2x² − x − 1 = 0 satisfied by ZA/AB. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u01.c02_equiv)."

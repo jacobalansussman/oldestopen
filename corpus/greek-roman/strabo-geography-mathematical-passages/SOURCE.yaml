@@ -1,0 +1,65 @@
+id: strabo-geography-mathematical-passages
+status: collected
+summary: "Greek text of Strabo's mathematical geography in Meineke's Teubner text (1877 printing), as one TEI excerpt from Perseus canonical-greekLit (CC BY-SA 4.0): Geography 1.1.12-21, chapter 1.4 and all of Book 2 (including the whole of 2.5 with the axioms, the 252,000-stade earth and the klimata). Hamilton and Falconer's English for the same sections, from the same repository, is stored too."
+files:
+  - path: strabo-1.1.12-21-1.4-2.meineke.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Passage entry: 1.1.12-21 (Hipparchus on the need for astronomy and eclipse observations in geography, and the geometrical and astronomical assumptions of 1.1.20), chapter 1.4 complete (Eratosthenes' measurements of the earth and of the inhabited world), and Book 2 complete: 2.1 (Hipparchus's criticism of Eratosthenes' map and 'sphragides'), 2.2-2.3 (Posidonius and Polybius on the zones), 2.4 (Polybius's distances) and 2.5.1-43 (the mathematical chapter: axioms 2.5.1-2, the inhabited world on a sphere and on a plane map, the circumference of 252,000 stades and the 700-stade degree 2.5.7 and 2.5.34, the klimata with longest days and gnomon ratios 2.5.34-42). The rest of Books 1-2 (Homer as a geographer, 1.1.1-11 and 1.2; physical changes of the earth, 1.3) is omitted. teiHeader kept verbatim; the section, chapter and book divs are copied unchanged."
+    edition: "Meineke, A. (ed.) Strabonis Geographica, vol. I. Leipzig: Teubner, 1877 printing (first edition 1852-1853); digital text Perseus Digital Library, canonical-greekLit tlg0099.tlg001.perseus-grc2"
+    edition_year: 1877
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml
+    sha256: bd721a24b1c22d5dda8259d53bbf8e5a648c64d8b2659f9ce7ef4354ed326474
+    bytes: 356115
+  - path: strabo-1.1.12-21-1.4-2.hamilton-falconer.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same sections in Hamilton and Falconer's translation, with the same book, chapter and section divisions (Book 2 also has the translators' 'argument' summary). teiHeader kept verbatim.
+    edition: "Hamilton, H. C. and Falconer, W. (trans.) The Geography of Strabo, vol. I. London: Henry G. Bohn, 1854; digital text Perseus Digital Library, canonical-greekLit tlg0099.tlg001.perseus-eng4"
+    edition_year: 1854
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml
+    sha256: 60a54439247a2ec9d096e30e26e97c606878e1a49c02a80c13c5d27dd4b49fea
+    bytes: 313831
+links:
+  - citation: "Meineke, A. (ed.) Strabonis Geographica, vol. I. Leipzig: Teubner, 1877 (scan)."
+    url: https://archive.org/details/strabonisgeogra01meingoog
+    content: edition
+    license: public domain (1877)
+    reason: duplicate
+    note: Printed source of the stored Greek (Perseus also cites bub_gb_MvoHAAAAQAAJ).
+  - citation: Jones, H. L. (ed. and trans.) The Geography of Strabo, vol. I (Books 1-2). Loeb Classical Library. London and New York, 1917 (scan).
+    url: https://archive.org/details/geographyofstrab01strauoft
+    content: edition+translation
+    license: public domain (1917)
+    reason: duplicate
+    note: Public-domain Greek text with facing English, not stored because Meineke's Greek is already stored from Perseus; Perseus has Jones's English only for later books (perseus-eng3).
+  - citation: "Radt, S. (ed.) Strabons Geographika. 10 vols. Göttingen: Vandenhoeck und Ruprecht, 2002-2011."
+    url: null
+    content: edition+translation+commentary
+    license: copyright
+    reason: copyright
+    note: The current critical edition.
+notes: |
+  Meineke prints the Alexandria gnomon ratio at 2.5.38 as 'ὃν ἔχει τὰ πέντε πρὸς τρία', his emendation (the
+  manuscripts have five to seven, as the catalog notes); Carthage is 'τὰ ἕνδεκα πρὸς τὰ ἑπτά'. The Perseus file has no
+  apparatus; it carries only a dozen short notes in this excerpt, marked resp="Teubner" and of the form 'post X: words'
+  (words after X that are not printed in the text, e.g. at 2.5.38 'post σταδίοις· καὶ Ἀλεξανδρείας δὲ νοτιώτεροι'),
+  so a plain-text extraction mixes them into the Greek. The circumference is at 2.5.7 ('σταδίων μυριάδων πέντε καὶ εἴκοσι καὶ δισχιλίων',
+  quarter 'ἓξ μυριάδες καὶ τρισχίλιοι'). Scope: the catalog entry covers the mathematical-geographical material of
+  Books 1-2, which runs through all of Book 2 and through 1.4, so those are kept whole rather than cut to the five loci
+  the catalog names (1.1.20, 2.5.1-2, 2.5.5-7, 2.5.10, 2.5.34-42).
+checked: false

@@ -1,0 +1,36 @@
+id: eratosthenes-sieve-s7
+title: Are the numbers never struck prime?
+statement: Every number of the row struck by no measurer is prime.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.4 (Hoche p. 33)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.4 (Hoche p. 33). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    πλειόνων. οἱ μὲν οὖν μηδαμῶς μετρηθέντες, ἀλλὰ
+
+    διαφυγόντες τοῦτο πρῶτοί εἰσι καὶ ἀσύνθετοι, ὡς
+    ὑπὸ κοσκίνου διακριθέντες, οἱ δὲ ὑπὸ ἑνὸς μόνου
+  translation: Those not measured at all, but escaping this, are prime and incomposite, sifted out as by a sieve.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: sieve of Eratosthenes: an odd number with no odd divisor below it is prime Checked in Lean (OldestOpen.Listed.r3u16.c36_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c36
+  resolution: OldestOpen.Listed.r3u16.c36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u16.c36_equiv)."

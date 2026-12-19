@@ -1,0 +1,36 @@
+id: zenodorus-on-isometric-figures-v-10
+title: Can two lines be put on AΓ, summing to AB + BΓ, one of them equal to E?
+statement: For a triangle ABΓ with BΓ < AB and a given length PQ strictly between, there is a constructible Z with AZΓ a triangle, AZ+ZΓ = AB+BΓ, and AZ or ZΓ equal to PQ.
+kind: construction
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.10 lemma (pp. 316-318)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.10 lemma (pp. 316-318). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    10 Ἔστω τρίγωνον τὸ ΑΒΓ μείζονα ἔχον τὴν ΑΒ τῆς ΒΓ, καὶ εὐθεῖα ἡ Ε, ἥτις
+     ἔστω ἐλάσσων μὲν τῆς ΑΒ, μείζων δὲ τῆς ΒΓ· ὅτι δυνατόν ἐστιν ἐπὶ τῆς ΑΓ
+     δύο εὐθείας συσταθῆναι, ὥστε συναμφοτέρας μὲν ἴσας εἶναι ταῖς ΑΒΓ, μίαν
+     δὲ αὐτῶν ἴσην τῇ Ε.
+  translation: Let ABΓ be a triangle with AB greater than BΓ, and E a line less than AB and greater than BΓ; it is possible to construct on AΓ two lines that together equal AB, BΓ, one of them equal to E.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Zenodorus, On Isometric Figures, Pappus V.10 lemma (pp. 316-318)). Checked in Lean (OldestOpen.Listed.r3u24.c19_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c19
+  resolution: OldestOpen.Listed.r3u24.c19_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved with AZ = E, following Pappus' I.22 construction. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". blind adds AΔ ≤ ΓΔ from the proof; the enunciation asserts only the sum and one line equal to E (R17). A fresh independent statement is still needed."

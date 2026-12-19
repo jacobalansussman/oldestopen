@@ -1,0 +1,49 @@
+id: theon-of-smyrna-expositio-a06
+title: Are only odd numbers prime, except the dyad?
+statement: 3, 5, 7, 11, 13, 17 are prime; every prime is 2 or odd; 4 = 2x2 and 6 = 2x3 = 3x2; every even number greater than 2 has a divisor strictly between 1 and itself; 2 is prime.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.23-24 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.23-24 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    θετοι. πρῶτοι μὲν ἀπλῶς καὶ ἀσύνθετοι οἱ ὑπὸ μηδε-
+    νὸς μὲν ἀριθμοῦ, ὑπὸ μόνης δὲ μονάδος μετρούμενοι,
+
+    ὡς ὁ γʹ εʹ ζʹ ιαʹ ιγʹ ιζʹ καὶ οἱ τούτοις ὅμοιοι. λέγονται
+    δὲ οἱ αὐτοὶ οὗτοι γραμμικόὶ καὶ εὐθυμετρικοὶ διὰ τὸ
+    καὶ τὰ μήκη καὶ τὰς γραμμὰς κατὰ μίαν διάστασιν θεω-
+    ρεῖσθει· καλοῦνται δὲ καὶ περισσάκις περισσοί· ὥστε ὀνο-
+    μάζεσθαι αὐτοὺς πενταχῶς, πρώτους, ἀσυνθέτους, γραμ-
+
+    μικούς, εὐθυμετρικούς, περισσάκις περισσούς. μόνον δὲ
+    οὕτως καταμετροῦνται. τὰ γὰρ τρία οὐκ ἂν ὑπʼ ἄλλου
+    καταμετρηθείη ἀριθμοῦ ὥστε γεννηθῆναι ἐκ τοῦ πολλα-
+    πλασιασμοῦ αὐτῶν, ἢ ὑπὸ μόνης μονάδος· ἅπαξ γὰρ
+    τρία τρία. ὁμοίως δὲ καὶ ἅπαξ εʹ εʹ, καὶ ἅπαξ ζʹ ζʹ, καὶ
+
+    ἅπαξ ιαʹ ιά. διὸ καὶ περισσάκις περισσοὶ κέκληνται· οἵ
+    τε γὰ …
+  translation: "Prime and incomposite are those measured by no number but by the unit alone, as 3, 5, 7, 11, 13, 17 and the like... Hence only the odd are prime and incomposite. The even are neither prime nor incomposite nor measured by the unit alone, but also by other numbers: 4 by 2, 6 by 2 and 3; and the other evens likewise by numbers greater than the unit, except the dyad: to it alone it happened, as to some odd numbers, to be measured by the unit only, for once 2 is 2."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: by definition; 2 is the only even prime Checked in Lean (OldestOpen.Listed.r3u41.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c30
+  resolution: OldestOpen.Listed.r3u41.c30_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the text first says only odd numbers are prime, then makes 2 an exception ('odd-like') Listed by one reader in December 2026; the attribution and the status have not been checked independently. The names (linear, rectilinear, odd-times-odd) are not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c30_equiv)."

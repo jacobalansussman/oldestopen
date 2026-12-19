@@ -1,0 +1,42 @@
+id: euclid-elements-x-41-lem
+title: If a line is cut unequally at C and D with AC greater than DB, are the squares on AC, CB greater than those on AD, DB?
+statement: With the points in the order A, D, C, B and AD = x, DC = y, CB = z positive, if AC is not equal to CB, AD is not equal to DB, and AC > DB, then AD^2 + DB^2 < AC^2 + CB^2.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg X.41-lem
+  citation: "Euclid, Elements (Books I-XIII), Heiberg X.41-lem. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ὅτι δὲ αἱ εἰρημέναι ἄλογοι μοναχῶς διαιροῦνται εἰς
+
+    τὰς εὐθείας, ἐξ ὧν σύγκεινται ποιουσῶν τὰ προκείμενα
+    εἴδη, δείξομεν ἤδη προεκθέμενοι λημμάτιον τοιοῦτον·
+
+    Ἐκκείσθω εὐθεῖα ἡ ΑΒ καὶ τετμήσθω ἡ ὅλη εἰς ἄνισα
+    καθʼ ἑκάτερον τῶν Γ, Δ, ὑποκείσθω δὲ μείζων ἡ ΑΓ τῆς
+    ΔΒ· λέγω, ὅτι τὰ ἀπὸ τῶν ΑΓ, ΓΒ μείζονά ἐστι τῶν ἀπὸ
+
+    τῶν ΑΔ, ΔΒ.
+  translation: Let a straight line AB be set out, and let the whole be cut into unequal parts at each of the points C, D, and let AC be supposed greater than DB; I say that the squares on AC, CB are greater than the squares on AD, DB.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg X.41-lem). Checked in Lean (OldestOpen.Listed.r2u10.c02_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u10.c02
+  resolution: OldestOpen.Listed.r2u10.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The order A, D, C, B is taken from Euclid's figure and proof (he subtracts the common DC); without it the claim fails (e.g. AB = 10, AC = 4.9, AD = 5.2). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u10.c02_equiv)."

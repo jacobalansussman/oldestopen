@@ -1,0 +1,46 @@
+id: aristarchus-on-sizes-and-distances-10
+title: Is the sun to the moon between 5832:1 and 8000:1?
+statement: For any two balls, if the sun's diameter is more than 18 and less than 20 times the moon's, the sun's volume is more than 5832 and less than 8000 times the moon's.
+kind: yes-no
+date:
+  earliest: -290
+  latest: -230
+  note: Composition date of the text (catalog aristarchus-on-sizes-and-distances). Aristarchus lived c. 310-230 BCE; Ptolemy (Almagest III.1) reports his observation of the summer solstice of 280 BCE. The treatise does not use the heliocentric hypothesis and assumes an apparent lunar diameter of 2 degrees, whereas Archimedes reports that Aristarchus later found half a degree …
+source:
+  text: aristarchus-on-sizes-and-distances
+  author: Aristarchus of Samos
+  work: Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon
+  locus: Prop. 10
+  citation: "Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon, Prop. 10. Edition named in the catalog: Heath, T. L. Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913 (Greek text, translation and notes)."
+  witness: Byzantine manuscripts of the 'Little Astronomy' collection, notably Vatican, Vat. gr. 204 (10th century); the work also circulated in Arabic (Nasir al-Din al-Tusi's recension). Pappus (Collection VI) comments on it.
+  original: |-
+    Ὁ ἥλιος πρὸς τὴν σελήνην μείζονα μὲν λόγον ἔχει ἢ
+    ὃν τὰ εωλβ πρὸς α, ἐλάσσονα δὲ ἢ ὃν τὰ πρὸς α.
+
+    Εστω ἡ μὲν τοῦ ἡλίου διάμετρος ἡ Α, ἡ δὲ τῆς σελήνης ἡ Β.
+    ἡ Α ἄρα πρὸς τὴν Β μείζονα λόγον ἔχει ἡ ὃν τὰ ιη πρὸς α,
+    ἐλάσσονα δὲ ἢ ὃν τὰ κ πρὸς α. καὶ ἐπειδὴ ὁ ἀπὸ τῆς Α κύβος πρὸς
+    τὸν ἀπὸ τῆς Β κύβον γ λόγον ἔχει ἤπερ ἡ πρὸς τὴν Β, ἔχει δὲ
+    καὶ ἡ περὶ διάμετρον τὴν Α σφαῖρα πρὸς τὴν περὶ διάμετρον τὴν Β
+
+     σφαῖραν γ λόγον ἤπερ ἡ Α πρὸς τὴν Β, ἔστιν ἄρα, ὡς ἡ περὶ
+    διάμετρον τὴν Α σφαῖρα πρὸς τὴν περὶ διάμετρον τὴν Β σφαῖραν,
+    οὕτως ὁ ἀπὸ τῆς Α κύβος πρὸς τὸν ἀπὸ τῆς Β κύβον. ὁ δὲ ἀπὸ τῆς
+    Α κύβος πρὸς τὸν ἀπὸ τῆς Β κύβον μείζονα λόγον ἔχει ἢ ὃν τὰ
+    εωλβ πρὸς α, ἐλάσσονα δὲ ὃν τὰ η πρὸς α, ἐπειδὴ ἡ Α πρ …
+  translation: The sun has to the moon a ratio greater than that which 5832 has to 1, but less than that which 8000 has to 1.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon, Prop. 10). Checked in Lean (OldestOpen.Listed.r3u07.c18_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u07.c18
+  resolution: OldestOpen.Listed.r3u07.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the enunciation omits the upper number; the proof prints \"η\" for 8000 (thousands sign lost) Listed by one reader in December 2026; the attribution and the status have not been checked independently. Sizes are Lebesgue measures of the closed balls. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main assumed the treatise's posits (halving, eclipse); the proof derives Prop. 10 from Prop. 9's conclusion by cubing (R17), as main itself did for Prop. 18. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u07.c18_equiv)."

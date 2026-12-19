@@ -1,0 +1,35 @@
+id: jiuzhang-suanshu-rule-rongyuan
+title: What is the diameter of the circle contained in a right triangle?
+statement: In a right triangle ABC (right angle at C), if O is at distance r > 0 from feet D, E, F of perpendiculars on the closed sides AB, CA, CB, then 2r = 2*CA*CB/(CA+CB+AB).
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IX, after 16
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IX, after 16. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰八步爲句十五步爲股爲之求弦三
+    　　位并之爲法以句乘股倍之爲實實如法
+    　　得徑一步〈句股相乘爲圖之本體朱靑黃幂各二則倍之爲各四可用畫〉
+  translation: "The rule: take 8 bu as gou and 15 bu as gu, find the xian; add the three as the divisor; gou times gu, doubled, as the dividend; dividing gives the diameter."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: area = r x semiperimeter (Liu Hui's rearrangement) Checked in Lean (OldestOpen.Listed.r3u45.c09_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c09
+  resolution: OldestOpen.Listed.r3u45.c09_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. General rule stated for any right triangle (the numbers 8, 15 are the example). Tangency: radius perpendicular to each side at a point of that side. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". both state the incircle diameter in different encodings (feet on closed sides vs interior point equidistant from the lines); the bridge needs substantial geometry, left unproved A fresh independent statement is still needed.'

@@ -1,0 +1,32 @@
+id: erm-14645-intermediate-reciprocal-table-table-1-steps
+title: "Working: One-column table of reciprocals of intermediate type: incipit 'ges2-da igi 2-gal2-bi 30', entries …"
+statement: "Each of these steps, as the text states it, holds: (1) ges2-da igi 2-gal2-bi 30 [1/2 = 30/60] (incipit); (2) igi 3 20 [1/3 = 20/60] (row 1); (3) igi 4 15 [1/4 = 15/60] (row 2); (4) igi 5 12 [1/5 = 12/60] (row 3); (5) igi 6 10 [1/6 = 10/60] (row 4); (6) igi 7 30 8 [1/(7+30/60) = 8/60] (row 5); (7) igi 8 7 30 [1/8 = (7+30/60)/60] (row 6); (8) igi 9 6 40 [1/9 = (6+40/60)/60] (row 7); (9) igi 10 6 [1/10 = 6/60] (row 8); (10) igi 12 5 [1/12 = 5/60] (row 9); (11) igi 15 4 [1/15 = 4/60] (row 10); (12) igi 16 3 45 [1/16 = (3+45/60)/60] (row 11); (13) igi 20-2 3 20 (18, subtractive) [1/18 = (3+20/60)/60] (row 12); (14) igi 20 3 [1/20 = 3/60] (row 13); (15) igi 24 2 30 [1/24 = (2+30/60)/60] (row 14); (16) igi 25 2 24 [1/25 = (2+24/60)/60] (row 15); (17) igi 30-3 2 13 20 (27, subtractive) [1/27 = (2+13/60+20/3600)/60] (row 16); (18) igi 30 2 [1/30 = 2/60] (row 17); (19) igi 32 1 52 30 [1/32 = (1+52/60+30/3600)/60] (row 18); (20) igi 36 1 40 [1/36 = (1+40/60)/60] (row 19); (21) igi 40 1 30 [1/40 = (1+30/60)/60] (row 20); (22) igi 45 1 20 [1/45 = (1+20/60)/60] (row 21); (23) igi 50-2 1 15 (48, subtractive) [1/48 = (1+15/60)/60] (row 22); (24) igi 50 1 12 [1/50 = (1+12/60)/60] (row 23); (25) igi 1 04 56 15 [1/64 = (56+15/60)/3600] (row 24); (26) igi 1 21 44 26 40 [1/81 = (44+26/60+40/3600)/3600] (row 25)."
+kind: yes-no
+date:
+  earliest: -2112
+  latest: -1900
+  note: Composition date of the text (catalog erm-14645-intermediate-reciprocal-table). DCCMT dates the table Ur III. Friberg (2009) calls it an "intermediate" type between the presumably Ur III tables and the Old Babylonian standard table. CDLI dates it Old Babylonian. The range covers both views.
+source:
+  text: erm-14645-intermediate-reciprocal-table
+  author: null
+  work: 'Erm 14645: table of reciprocals of "intermediate" type (Hermitage)'
+  locus: Friberg 2009 (CDLJ 2009:3) fig. 8, whole tablet
+  citation: 'Erm 14645: table of reciprocals of "intermediate" type (Hermitage), Friberg 2009 (CDLJ 2009:3) fig. 8, whole tablet. Edition named in the catalog: Koslova, N. V. Hermitage 3, no. 470 (cited without date, "nd", by Friberg 2009 and CDLI).'
+  witness: The clay tablet itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Erm14645IntermediateReciprocalTable.r001_steps_true).
+  year: null
+  note: "Problem: One-column table of reciprocals of intermediate type: incipit 'ges2-da igi 2-gal2-bi 30', entries igi n = m for regular n from 3 to 50 including igi 7 30 = 8, then igi 1 04 = 56 15 and igi 1 21 = 44 26 40. No entries for 1/2, 2/3, 54, 1 or non-regular numbers."
+lean:
+  statement: OldestOpen.Calc.Erm14645IntermediateReciprocalTable.r001_steps
+  resolution: OldestOpen.Calc.Erm14645IntermediateReciprocalTable.r001_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Floating place value; igi n = m with n*m a power of 60. Rows reconstructed from Friberg's fig. 8, whose text layer is scrambled (columns interleaved); the order of rows follows the drawing and the sequence is checked by n*m. 26 lines including the incipit. Subtractive writings: Friberg's text (4.2.4) says only 18 and 48 (not 9) are subtractive; the caption says 9 and all tens followed by 7, 8, 9; the figure shows 18, 27 and 48 as 20-2, 30-3, 50-2 (flag x). Missing: igi 54 and igi 1; the 7 30 … Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

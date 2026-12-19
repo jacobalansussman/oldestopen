@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-24-steps"
+title: "Working: Square inscribed in the equilateral triangle of side 30: height 26, 26 + 30 = 56, 30 x 26 = 780 …"
+statement: "Each of these steps, as the text states it, holds: (1) 26 + 30 = 56 [26 + 30 = 56] (24.24); (2) Seite x Kathete = 780 [30*26 = 780] (24.24); (3) 780 : 56 = 13 13/14 [780/56 = 13 + 13/14] (24.24)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.24-25 (p. 432)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.24-25 (p. 432). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichseitiges Dreieck, das jede Seite  24\n  5 — 90 FuB hat, und darin eingeschrieben ein\n  Quadrat; zu finden dessen Seiten, folgender-\n  maßen:ich suche die Kathete des Dreiecks; sie\n  ist = 26 Fuß; 26 + 30 der Seite = 56 Fuß.\n  Seite > Kathete = 780 Fuß. Dann 780\n  10:56 — 1892 14, Fuß; so viel wird die Seite  Fig. 40.\n\n  des Quadrats sein.\n  Für ein beliebiges Dreieck mit einem eingeschriebenen 25\n  Quadrat ist ebenfalls dieselbe Methode gültig: Grundlinie\n  >< Höhe, Grundlinie + Höhe, der Flächeninhalt damit geteilt;\n  15 So viel werden  die Seiten  sein."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r165_steps_true)."
+  year: null
+  note: "Problem: Square inscribed in the equilateral triangle of side 30: height 26, 26 + 30 = 56, 30 x 26 = 780, side 780/56 = 13 13/14; the same rule (base x height / (base + height)) holds for any triangle."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r165_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r165_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "OCR shows side 90 for 30 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

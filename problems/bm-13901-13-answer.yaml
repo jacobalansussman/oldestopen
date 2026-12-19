@@ -1,0 +1,60 @@
+id: bm-13901-13-answer
+title: Are 0;40 and 0;10 the sides of the two squares in problem 13?
+statement: |
+  The text's answer, first side 0;40 (= 2/3) and second side 0;10 (= 1/6), satisfies the conditions of problem 13:
+  0;40² + 0;10² = 0;28 20 (4/9 + 1/36 = 17/36), and 0;10 = 0;40/4.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 13, obv. ii 36-37 and 42-43"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 36-37 (the conditions) and 42-43 (the answer) (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 36. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma 28.20
+    o ii 37. mi-it-har-tum ra-bi-a-at mi-it-ha-ar-tim
+    ...
+    o ii 42. 10 a-na 4 ta-na-ši-ma 40 mi-it-har-tum iš-ti-a-⸢at⸣
+    o ii 43. 10 a-na 1 ta-na-ši-ma 10 mi-it-har-tum ša-ni-tum
+  translation: |
+    I summed the areas of my two square-sides and (it was) 0;28 20.
+    A square-side was a quarter of the (other) square-side.
+    ...
+    You multiply 0;10 by 4 and the first square-side is 0;40.
+    You multiply 0;10 by 1 and the second square-side is 0;10.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The tablet writes 40 as the first square-side and 10 as the second. That they meet the problem's conditions is the
+    plain meaning of giving them as the answer, but the text never checks them, so the claim is not word for word.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P13Answer_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    0;40² + 0;10² = 0;26 40 + 0;01 40 = 0;28 20 (4/9 + 1/36 = 17/36), and 0;40/4 = 0;10. No print edition was
+    consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P13Answer
+  resolution: OldestOpen.BM13901.P13Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value.
+
+  Both answers (40 in obv. ii 42, 10 in obv. ii 43) and the data of obv. ii 36-37 are preserved. The reading is
+  marked restored because the last sign of iš-ti-a-⸢at⸣ ("first", obv. ii 42) is damaged and read by the editor; it is
+  part of a word, not a number, and the order of the sides also follows from the numbers 40 and 10. Positivity is not
+  part of this entry; both sides are positive.

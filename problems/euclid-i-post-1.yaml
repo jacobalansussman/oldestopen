@@ -1,0 +1,47 @@
+id: euclid-i-post-1
+title: "Can a straight line be drawn from any point to any point?"
+statement: |
+  A straight line can be drawn from any point to any other point: for any two distinct points A and B there are two
+  distinct points P and Q, both constructible with straightedge and compass from A and B, such that A and B lie on
+  the line PQ.
+caveat: |
+  Close to trivially true in the formal plane, where a line through two obtained points is a basic step of
+  construction (take P = A and Q = B). That is all the postulate says.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Postulate 1"
+  citation: "Euclid, Elements I, Postulate 1. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Postulate 1, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 154."
+  witness: null
+  original: |
+    Ἠιτήσθω ἀπὸ παντὸς σημείου ἐπὶ πᾶν σημεῖον εὐθεῖαν γραμμὴν ἀγαγεῖν.
+  translation: |
+    Let the following be postulated: To draw a straight line from any point to any point.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Euclid phrases the postulates as requests: the infinitive ἀγαγεῖν depends on Ἠιτήσθω, 'let it be postulated to
+    draw'. Reading that as 'a straight line can be drawn' is the natural sense of the idiom, but a step beyond a
+    literal translation. 'Other' only spells out that a straight line has two ends (Def. 3). Some commentators read
+    uniqueness of the line into the postulate from Euclid's later use; the words do not say it, and the statement
+    does not claim it.
+status: "true"
+proof:
+  citation: "Euclid gives no proof (a postulate). Settled by direct proof in the Euclidean plane ℝ², checked in Lean: the line through A and B is itself a line of the construction."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.Post1
+  resolution: OldestOpen.Euclid.BookI.Post1_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Ἠιτήσθω ('let it be postulated') governs all five postulates and is printed with the first. Whether a postulate
+  follows from the others is a later question, not asked by Euclid, and not this entry.

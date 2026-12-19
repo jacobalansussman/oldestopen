@@ -1,0 +1,53 @@
+id: hero-metrica-i-8c
+title: Is the area of a triangle the side of the product of the half perimeter and its excesses over the three sides?
+statement: For every triangle ABC (vertices not on a line) with s its half perimeter, (area of the triangle)^2 = s(s - AB)(s - BC)(s - CA).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.8
+  citation: "Hero of Alexandria, Metrica, I.8. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ἡ δὲ γεωμετρικὴ τούτου ἀπόδειξίς ἐστιν ἥδε· τριγώνου
+    δοθεισῶν τῶν πλευρῶν εὑρεῖν τὸ ἐμβαδόν.
+    δυνατὸν μὲν οὖν ἐστιν ἀγαγόντας μίαν κάθετον καὶ
+    πορισάμενον αὐτῆς τὸ μέγεθος εὑρεῖν τοῦ τριγώνου
+    τὸ ἐμβαδόν, δέον δὲ ἔστω χωρὶς τῆς καθέτου τὸ ἐμβαδὸν
+
+    πορίσασθαι.
+
+    3 ταῦτα: correxit Curtze 4 ἔλαττον: corr. et suppl. Heiberg
+    7 cf. Dioptr. cap. XXX; Hultsch Ζeitschrift f. Math. u. Phyvsik 1864
+    225—249; Heronis reliqu. p. 235 sq. 8 ἀγαγόντας: correxi
+
+     [pb 22]
+
+    ἔστω τὸ δοθὲν τρίγωνον τὸ ΑΝΓ καὶ ἔστω ἑκάστη
+    τῶν ΑΒ, ΒΓ, ΓΑ δοθεῖσα· εὑρεῖν τὸ ἐμβαδόν. ἐγγεγράφθω
+    εἰς τὸ τρίγωνον κύκλος ὁ ∠ΕΖ, οὗ κέντρον
+    ἔστω τὸ Η, καὶ ἐπεζεύχθωσαν αἱ ΑΗ, ΒΗ, ΓΗ, ∠Η,
+    ΕΗ, ΖΗ. τὸ μὲν ἄρα ὑπὸ ΒΓ ΕΗ διπλάσιόν ἐστι
+
+    τοῦ ΒΗΓ τρι …
+  translation: "The geometric proof of this is as follows: given the sides of a triangle, to find its area. It is possible to draw one perpendicular, find its size and so the area, but let it be required to obtain the area without the perpendicular. Let the given triangle be ABC with each of AB, BC, CA given; to find the area. Let a circle DEZ be inscribed in the triangle ..."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; Heron's formula Checked in Lean (OldestOpen.Listed.r3u35.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c28
+  resolution: OldestOpen.Listed.r3u35.c28_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Area is Lebesgue measure; proved through the coordinate formula for a triangle's area. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c28_equiv)."

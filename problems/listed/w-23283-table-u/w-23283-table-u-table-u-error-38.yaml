@@ -1,0 +1,39 @@
+id: "w-23283-table-u-table-u-error-38"
+title: "Wrong step (r i 20): IGI 2.25.48 & 24.⸢41⸣.[28.3.20]"
+statement: "As the source has it: IGI 2.25.48 & 24.⸢41⸣.[28.3.20] [(2+25/60^1+48/60^2)*(24/60^1+41/60^2+28/60^3+3/60^4+20/60^5) = 1] (r i 20). Problem: Table of regular numbers n from 1 to 4 (incomplete, roughly 160 rows) each with its many-place reciprocal, written 'IGI n & reciprocal', headed by 'the solution of 1 00 is 1 square-side'."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23283-table-u). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both. The colophon says …"
+source:
+  text: "w-23283-table-u"
+  author: null
+  work: "W 23283 + W 22905 (SpTU 4 174), table of many-place reciprocals (\"Table U\") from Uruk"
+  locus: "obv. i 7 - rev. ii 35"
+  citation: "W 23283 + W 22905 (SpTU 4 174), table of many-place reciprocals (\"Table U\") from Uruk, obv. i 7 - rev. ii 35. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 174."
+  witness: "The tablet itself."
+  original: "o i 7. IGI 1 & 1 IB₂.SI\no i 8. IGI 1.00.45 & 59.15.33.20\no i 9. IGI 1.01.02.06.33.45 & 58.58.56.38.24\no i 10. IGI 1.01.26.24 & 58.35.37.30\no i 11. IGI 1.01.30.33.45 & 58.31.37.35.18.31.06.40\no i 12. IGI 1.[01].⸢43⸣.42.13.20 & 58.19.12\no i 13. IGI [1.02].12.28.48 & 57.52.13.20\no i 14. IGI 1.02.30 & 57.36\no i 15. IGI 1.03.12.35.33.20 & 56.57.11.15\no i 16. IGI 1.03.16.52.30 & 56.53.20\no i 17. IGI 1.04 & 56.15\no i 18. IGI 1.04.48 & 55.33.20\no i 19. IGI 1.05.[06.15] & 55.17.45.36\no i 20. IGI 1.05.[36.36] & 54.52.10.51.51.06.40\no i 21. IGI 1.05.[50.37.02.13.20] & ⸢54⸣.40.30\no i 22. IGI 1.05.55.04.41.[15 & 54].36.48\no i 23. IGI 1.06.40 & 54\no i 24. IGI 1.07.30 & 53.20\no i 25. IGI 1.08.16 & 52.44.03 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23283TableU.r002_error38_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.W23283TableU.r002_error38"
+  resolution: "OldestOpen.Calc.W23283TableU.r002_error38_false"
+  fidelity: "unchecked"
+  reading: "restored"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: restored by the editor, damaged, wrong as the source has it. Floating: n = d0.d1.d2... read as d0 + d1/60 + d2/3600 ..., its reciprocal as 0;d0 d1 ... (first digit over 60), so each row claims n times its reciprocal = 1; the translation gives no absolute values. 160 complete rows (obv. i 7-51, obv. ii 1-55 partly lost, rev. i 1-55, rev. ii 1-35; rows with lost numbers skipped). Steps …"
+other_formalizations: []
+notes: "Floating: n = d0.d1.d2... read as d0 + d1/60 + d2/3600 ..., its reciprocal as 0;d0 d1 ... (first digit over 60), so each row claims n times its reciprocal = 1; the translation gives no absolute values. 160 complete rows (obv. i 7-51, obv. ii 1-55 partly lost, rev. i 1-55, rev. ii 1-35; rows with lost numbers skipped). Steps give the first 20 rows, the last 5 and every row that fails the check or carries an editorial correction (<<>> deleted, <> supplied, x!(y) emended); eq follows the source … Listed by one reader in December 2026; the attribution and the status have not been checked independently."

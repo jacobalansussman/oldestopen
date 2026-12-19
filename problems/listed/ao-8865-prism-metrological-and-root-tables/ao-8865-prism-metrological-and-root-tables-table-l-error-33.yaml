@@ -1,0 +1,39 @@
+id: "ao-8865-prism-metrological-and-root-tables-table-l-error-33"
+title: "Wrong step (II 29 (break: danna = 30 US)): 2/3 danna [20] (TD prints 2/3 after correcting the tablet's 1/3)"
+statement: "As the source has it: 2/3 danna [20] (TD prints 2/3 after correcting the tablet's 1/3) [10*(1/3*30*60*360) = 20*60^3] (II 29 (break: danna = 30 US)). Problem: Metrological table of lengths: each length from 1 su-si to 19 (20) danna paired with a sexagesimal number, 1 su-si = 10, so that 6 su-si = 1, 1 kus = 5, 1 ninda = 1, 1 US = 1, 2 danna = 1."
+kind: "yes-no"
+date:
+  earliest: -1749
+  latest: -1748
+  note: "Composition date of the text (catalog ao-8865-prism-metrological-and-root-tables). The colophon on face VI dates the prism to day 5 of month XI of the year in which Samsu-iluna became king. Proust (2005) converts this to 1749 BCE in the middle chronology. The latest year allows for month XI falling in the following Julian year. Other chronologies shift the date. The tables …"
+source:
+  text: "ao-8865-prism-metrological-and-root-tables"
+  author: null
+  work: "AO 8865, six-sided prism with metrological and root tables, dated to the first regnal year of Samsu-iluna (1749 BCE, middle chronology)"
+  locus: "faces I-II (Thureau-Dangin 1930 pp. 75-76; Proust 2005 annexe I)"
+  citation: "AO 8865, six-sided prism with metrological and root tables, dated to the first regnal year of Samsu-iluna (1749 BCE, middle chronology), faces I-II (Thureau-Dangin 1930 pp. 75-76; Proust 2005 annexe I). Edition named in the catalog: Thureau-Dangin, F. La graphie du système sexagésimal. Revue d'Assyriologie 27 (1930) 73-78 (copy, p. 74, and transliteration, pp. 75-76, of faces I-II only; the date is mentioned only in his prose on p. 76)."
+  witness: "The prism itself."
+  original: "1 šu-si\t10\n2 šu-si\t20\n3 šu-si\t30\n4 šu-si\t40\n5 šu-si\t50\n6 šu-si\t1\n7 šu-si\t1.10\n8 šu-si\t1.20\n9 šu-si\t1.30\n1/3 kùš\t1.40\n1/2 kùš\t2.30\n2/3 kùš\t3.20\n1 kùš\t5\n1 1/3 kùš\t6.40\n1 1/2 kùš\t7.30\n1 2/3 kùš\t8.20\n2 kùš\t10\n3 kùš\t15\n[4] kùš\t20\n5 kùš\t25\n1/2 GAR\t30\n1/2 GAR 1 kùš\t35\n1/2 GAR 2 kùš\t40\n1/2 GAR 3 kùš\t45\n1/2 GAR 4 kùš\t50\n1/2 GAR 5 kuš\t55\n1 GAR\t1\n1 1/2 GAR\t1.30\n2 GAR\t2\n2 1/2 GAR\t2.30\n3 GAR\t3\n3 1/2 GAR\t3.30\n\n## p. 75, second column\n4 GAR\t4\n4 1/2 GAR\t4.30\n5 GAR\t5\n5 1/2 GAR\t5.30\n6 GAR\t6\n6 1/2 GAR\t6.30\n7 GAR\t7\n7 1/2 GAR\t7.30\n8 GAR\t8\n8 1/2 GAR\t8.30\n9 GAR\t9\n9 1/2 GAR\t9.30\n10 GAR\t10\n15 GAR\t15\n20 GAR\t20\n25 GAR\t25\n30 GAR\t30\n35 GAR\t35\n40 GAR\t[40]\n45 GAR\t[45]\n50 GAR\t[50]\n55 GAR\t[55]\n1 gèš\t[1]\n1 gèš 10 GAR\t[1.10] …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r001_error33_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r001_error33"
+  resolution: "OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r001_error33_false"
+  fidelity: "unchecked"
+  reading: "restored"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: corrected by the editor (the source reading is kept), wrong as the source has it. Floating place values: the value is 10 per su-si, with the power of 60 left open (1 su-si = 360/... base unit su-si; 1 kus = 30 su-si, 1 ninda (GAR) = 12 kus = 360 su-si, 1 US = 60 ninda, 1 danna = 30 US). Eqs write value = 10 x su-si x 60^-k with k absorbed on the right side. About 100 rows (50 per face …"
+other_formalizations: []
+notes: "Floating place values: the value is 10 per su-si, with the power of 60 left open (1 su-si = 360/... base unit su-si; 1 kus = 30 su-si, 1 ninda (GAR) = 12 kus = 360 su-si, 1 US = 60 ninda, 1 danna = 30 US). Eqs write value = 10 x su-si x 60^-k with k absorbed on the right side. About 100 rows (50 per face per Proust); first 20 rows, last 5 and the rows where the pattern changes are given. Thureau-Dangin p.76 fn.1 says the tablet has 1/3 danna for 2/3 danna (Proust prints 2/3 danna); eq gives the … Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

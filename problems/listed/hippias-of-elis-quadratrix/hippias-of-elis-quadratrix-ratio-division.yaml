@@ -1,0 +1,48 @@
+id: hippias-of-elis-quadratrix-ratio-division
+title: Does the quadratrix cut a given arc in a given ratio?
+statement: For an angle φ ≤ π/2 and ratio m:n, a quadratrix point at height n/(m+n) of φ's point exists, lies on the radius of angle θ, and (φ − θ):θ = m:n.
+kind: construction
+date:
+  earliest: -440
+  latest: -390
+  note: Composition date of the text (catalog hippias-of-elis-quadratrix). Hippias of Elis was born c. 460 BCE and was a contemporary of Socrates. The identification of the Hippias named by Proclus with the sophist is accepted by Cantor, Tannery and Heath but denied by Blass and Apelt.
+source:
+  text: hippias-of-elis-quadratrix
+  author: Hippias of Elis
+  work: Hippias (of Elis?), the quadratrix (lost treatise)
+  locus: Pappus Coll. IV.69-70 (Hultsch p. 286)
+  citation: "Hippias (of Elis?), the quadratrix (lost treatise), Pappus Coll. IV.69-70 (Hultsch p. 286). Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873."
+  witness: "Proclus, Commentary on Euclid I, 272.7-16 (Hippias named at 272.7-8) and 356.6-12 Friedlein (5th century CE), probably from Geminus (1st century BCE): 'Hippias with the quadratrices'. The construction of the curve is described by Pappus, Collection IV (c. 320 CE), without naming Hippias."
+  original: |-
+    70 Ἔστω γὰρ κύκλου τοῦ ΚΛΘ περιφέρενει ἡ ΛΘ, καὶ δέον ἔστω τεμεῖν αὐτὴν
+     εἰς δοθέντα λόγον.
+
+    Ἐπὶ τὸ κέντρον αἱ ΛΒΘ, καὶ τῇ ΒΘ πρὸς ὀρθὰς ἡ ΒΚ, καὶ διὰ τοῦ Κ γεγράφθω
+
+     τετραγωνίζουσα γραμμὴ ἡ ΚΑ∠Γ, καὶ κάθετος ἀχθεῖσα
+     ἡ ΑΕ τετμήσθω κατὰ τὸ Ζ, ὥστε εἶναι ὡς τὴν ΑΖ πρὸς ΖΕ, οὕτως τὸν δοθέντα
+     λόγον
+     εἰς ὃν διελεῖν θέλομεν τὴν γωνίαν, καὶ τῇ μὲν ΒΓ
+     παράλληλος ἡ Ζ∠, ἐπεζεύχθω δὲ ἡ Β∠, καὶ κάθετος ἡ ∠Η.
+     ἐπεὶ οὖν διὰ τὸ σύμπτωμα τῆς γραμμῆς ἐστιν ὡς ἡ ΑΕ πρὸς ∠Η,
+     τουτέστιν πρὸς ΖΕ, ἡ ὑπὸ ΑΒΓ γωνία πρὸς
+     τὴν ὑπὸ ∠ΒΓ,
+     διελόντι ἄρα ἐστὶν ὡς ἡ ΑΖ πρὸς ΖΕ, τουτέστιν ὡς ὁ δοθεὶς λόγος, οὕτως ἡ
+     ἀπὸ ΑΒ∠ γωνία πρὸς τὴν ὑπὸ ∠ΒΓ, τουτέστιν ἡ ΛΜ περιφέρεια
+     πρὸς ΜΘ.
+  translation: Let ΛΘ be an arc of the circle ΚΛΘ, and let it be required to cut it in a given ratio. Let ΛΒ, ΒΘ be drawn to the centre, ΒΚ at right angles to ΒΘ, and through Κ the quadratrix ΚΑΓ; let the perpendicular ΑΕ be cut at Ζ so that ΑΖ:ΖΕ is the given ratio, ΖΔ drawn parallel to ΒΓ, ΒΔ joined and ΔΗ perpendicular. Since by the property of the curve ΑΕ:ΔΗ, that is ΑΕ:ΖΕ, is as angle ΑΒΓ to angle ΔΒΓ, by separation ΑΖ:ΖΕ, the given ratio, is as angle ΑΒΔ to angle ΔΒΓ, that is arc ΛΜ to ΜΘ.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, from the symptoma of the curve Checked in Lean (OldestOpen.Listed.r1u04.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u04.c27
+  resolution: OldestOpen.Listed.r1u04.c27_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The defining property (height proportional to angle) is built into the parametrisation, so the proof is short. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Source constructs D ('ZD parallel meets the curve'); blind assumes D given. R6. A fresh independent statement is still needed."

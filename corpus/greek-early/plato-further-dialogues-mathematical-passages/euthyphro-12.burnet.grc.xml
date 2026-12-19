@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>            
+            <titleStmt>
+                <title xml:lang="grc">Εὐθύφρων</title>
+                <author>Plato</author>
+                <editor>John Burnet</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+           
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title xml:lang="lat">Platonis Opera</title>
+                        <editor>John Burnet</editor>                       
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1905</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>                    
+                    <ref target="https://archive.org/details/operarecognovitb01platuoft/page/1/mode/1up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+            
+            
+        </fileDesc>
+        
+        <encodingDesc>
+            
+            <refsDecl n="CTS">
+                <cRefPattern n="section"  replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" matchPattern="(\w+)">
+                    
+<p>This pointer pattern extracts section</p>
+                </cRefPattern>
+            </refsDecl>
+            
+            
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+            <particDesc>
+                <person><persName>Εὐθύφρων</persName></person>
+                <person><persName>Σωκράτης</persName></person>
+            </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change who="Lisa Cerrato" when="2017-03-13">CTS and EpiDoc file conversion</change>
+            <change who="DAS" when="1992-07-01">Tagged in conformance with Prose.e dtd.</change>
+            
+        </revisionDesc>
+        
+    </teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): Plato, Euthyphro 12a-12e (J. Burnet, Platonis Opera vol. I, Oxford), the Perseus section 12, copied verbatim from canonical-greekLit data/tlg0059/tlg001/tlg0059.tlg001.perseus-grc1.xml. The catalogued passage is 12d: the even is the part of number that is isosceles, not scalene. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 92-94 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg001.perseus-grc1">
+            <div n="urn:cts:greekLit:tlg0059.tlg001.perseus-grc1" xml:lang="grc" type="edition">
+<!-- source lines 577-629 -->
+<div resp="perseus" n="12" subtype="section" type="textpart">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+ἆρʼ οὖν καὶ πᾶν τὸ δίκαιον ὅσιον; ἢ τὸ μὲν ὅσιον
+                                                                                                                                                                                        <milestone n="12" unit="page" resp="Stephanus"/><milestone n="12a" unit="section" resp="Stephanus"/>πᾶν δίκαιον, τὸ δὲ δίκαιον οὐ πᾶν ὅσιον, ἀλλὰ τὸ μὲν αὐτοῦ ὅσιον, τὸ δέ τι καὶ ἄλλο;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+οὐχ ἕπομαι, ὦ Σώκρατες, τοῖς λεγομένοις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+καὶ μὴν νεώτερός γέ μου εἶ οὐκ ἔλαττον ἢ ὅσῳ σοφώτερος· ἀλλʼ, ὃ λέγω, τρυφᾷς ὑπὸ πλούτου τῆς σοφίας. ἀλλʼ, ὦ μακάριε, σύντεινε σαυτόν· καὶ γὰρ οὐδὲ χαλεπὸν κατανοῆσαι ὃ λέγω. λέγω γὰρ δὴ τὸ ἐναντίον ἢ ὁ ποιητὴς ἐποίησεν ὁ ποιήσας—<quote type="verse"><l met="dactylic">Ζῆνα δὲ τὸν <del>θʼ</del> ἔρξαντα καὶ ὃς τάδε πάντʼ ἐφύτευσεν</l></quote>
+                                                                                                                                           <milestone n="12b" unit="section" resp="Stephanus"/><cit><quote type="verse"><l met="c">οὐκ ἐθέλει νεικεῖν· ἵνα γὰρ δέος ἔνθα καὶ αἰδώς.</l></quote><bibl>Stasinus Cypria Fr. 20</bibl></cit>ἐγὼ οὖν τούτῳ διαφέρομαι τῷ ποιητῇ. εἴπω σοι ὅπῃ;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+οὐ δοκεῖ μοι εἶναι <q>ἵνα δέος ἔνθα καὶ αἰδώς</q> πολλοὶ γάρ μοι δοκοῦσι καὶ νόσους καὶ πενίας καὶ ἄλλα πολλὰ τοιαῦτα δεδιότες δεδιέναι μέν, αἰδεῖσθαι δὲ μηδὲν ταῦτα ἃ δεδίασιν· οὐ καὶ σοὶ δοκεῖ;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+ἀλλʼ ἵνα γε αἰδὼς ἔνθα καὶ δέος εἶναι· ἐπεὶ ἔστιν ὅστις αἰδούμενός τι πρᾶγμα καὶ αἰσχυνόμενος οὐ πεφόβηταί
+                                                                                                                                                                                                <milestone n="12c" unit="section" resp="Stephanus"/>τε καὶ δέδοικεν ἅμα δόξαν πονηρίας;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+δέδοικε μὲν οὖν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+οὐκ ἄρʼ ὀρθῶς ἔχει λέγειν· <q>ἵνα γὰρ δέος ἔνθα καὶ αἰδώς,</q> ἀλλʼ ἵνα μὲν αἰδὼς ἔνθα καὶ δέος, οὐ μέντοι ἵνα γε δέος πανταχοῦ αἰδώς· ἐπὶ πλέον γὰρ οἶμαι δέος αἰδοῦς. μόριον γὰρ αἰδὼς δέους ὥσπερ ἀριθμοῦ περιττόν, ὥστε οὐχ ἵναπερ ἀριθμὸς ἔνθα καὶ περιττόν, ἵνα δὲ περιττὸν ἔνθα καὶ ἀριθμός. ἕπῃ γάρ που νῦν γε;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+τὸ τοιοῦτον τοίνυν καὶ ἐκεῖ λέγων ἠρώτων· ἆρα ἵνα
+                                                                                                                                                                                                    <milestone n="12d" unit="section" resp="Stephanus"/>δίκαιον ἔνθα καὶ ὅσιον; ἢ ἵνα μὲν ὅσιον ἔνθα καὶ δίκαιον, ἵνα δὲ δίκαιον οὐ πανταχοῦ ὅσιον· μόριον γὰρ τοῦ δικαίου τὸ ὅσιον; οὕτω φῶμεν ἢ ἄλλως σοι δοκεῖ;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+οὔκ, ἀλλʼ οὕτω. φαίνῃ γάρ μοι ὀρθῶς λέγειν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> 
+ὅρα δὴ τὸ μετὰ τοῦτο. εἰ γὰρ μέρος τὸ ὅσιον τοῦ δικαίου, δεῖ δὴ ἡμᾶς, ὡς ἔοικεν, ἐξευρεῖν τὸ ποῖον μέρος ἂν εἴη τοῦ δικαίου τὸ ὅσιον. εἰ μὲν οὖν σύ με ἠρώτας τι τῶν νυνδή, οἷον ποῖον μέρος ἐστὶν ἀριθμοῦ τὸ ἄρτιον καὶ τίς ὢν τυγχάνει οὗτος ὁ ἀριθμός, εἶπον ἂν ὅτι ὃς ἂν μὴ σκαληνὸς ᾖ ἀλλʼ ἰσοσκελής· ἢ οὐ δοκεῖ σοι;</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+ἔμοιγε.</said></p>
+
+<p><said who="#Σωκράτης"><milestone n="12e" unit="section" resp="Stephanus"/><label>ΣΩ.</label> 
+πειρῶ δὴ καὶ σὺ ἐμὲ οὕτω διδάξαι τὸ ποῖον μέρος τοῦ δικαίου ὅσιόν ἐστιν, ἵνα καὶ Μελήτῳ λέγωμεν μηκέθʼ ἡμᾶς ἀδικεῖν μηδὲ ἀσεβείας γράφεσθαι, ὡς ἱκανῶς ἤδη παρὰ σοῦ μεμαθηκότας τά τε εὐσεβῆ καὶ ὅσια καὶ τὰ μή.</said></p>
+
+<p><said who="#Εὐθύφρων"><label>ΕΥΘ.</label> 
+    τοῦτο τοίνυν ἔμοιγε δοκεῖ, ὦ Σώκρατες, τὸ μέρος τοῦ δικαίου εἶναι εὐσεβές τε καὶ ὅσιον, τὸ περὶ τὴν τῶν θεῶν θεραπείαν, τὸ δὲ περὶ τὴν τῶν ἀνθρώπων τὸ λοιπὸν εἶναι τοῦ δικαίου μέρος.</said></p></div>
+                    
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,36 @@
+id: zenodorus-on-isometric-figures-v-4-lem
+title: Does AK have to KM a greater ratio than angle AHK to angle MHK?
+statement: If the angle at K is right and M lies strictly between K and A, then ∠AHK / ∠MHK < AK / KM.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.4 (p. 310)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.4 (p. 310). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    πρὸς ΚΜ, οὕτως ἡ ὑπὸ ΑΗΚ πρὸς τὴν ὑπὸ ∠ΘΛ. ἡ δὲ ΑΚ πρὸς τὴν ΚΜ
+     μείζονα λόγον ἔχει ἤπερ ἡ ὑπὸ ΑΗΚ πρὸς τὴν ὑπὸ ΜΗΚ (τοῦτο γὰρ ἐν τοῖς
+     εἰς τὰ σφαιρικὰ
+     λήμμασιν δέδεὶκται)· καὶ ἡ ὑπὸ ΑΗΚ ἄρα γωνία
+  translation: But AK has to KM a greater ratio than the angle AHK has to the angle MHK (this is shown in the lemmas to the Sphaerica).
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: tan a / tan b > a / b for a > b (lemma in Ptolemy, Almagest I.10; Euclid Optics 8) Checked in Lean (OldestOpen.Listed.r3u24.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c14
+  resolution: OldestOpen.Listed.r3u24.c14_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Equivalent to tan a / tan b > a / b for 0 < b < a < π/2, proved because tan x / x is increasing. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u24.Fid.c14_equiv)."

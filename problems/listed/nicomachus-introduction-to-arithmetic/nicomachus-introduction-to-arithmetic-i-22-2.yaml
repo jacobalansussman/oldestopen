@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-i-22-2
+title: Which numbers are multiple superparticular to which?
+statement: "For j >= 1, (2j+3) : (j+1) is double superparticular with part the (j+1)-th; for k >= 1, 5k : 2k is double sesquialter, 7k : 2k triple sesquialter, 10k : 3k triple sesquitertian."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.22.2-5 (p.55-57)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.22.2-5 (p.55-57). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ὑποδείγματα δὲ αὐτοῦ· ὁ μὲν ε
+    τοῦ β διπλασιεφημιόλιος, ὁ δὲ ζ τοῦ γ διπλασιεπίτριτος,
+
+    1. αὐτοῦ om. — ἴδια καὶ εὔτακτα — 1. 2. τὸ
+    om. quater H — ἠμιόλιον S — 4. 5. διπλασιεφήμ. . . . δι-
+    πλασιεπίπεμπτ. om. — 10—12. καὶ πάλιν . . . τετραπλα-
+    σιεπίπεμπτ. om. G. — 13. ἄνωθεν om. H — 14. πεντα-
+    ηλασιεπίπ. om. — 15. τὰ ἐπὶ τούτοις PH — 17. γὰρ]
+    ἂν add — ὅλον om. C — 18. παρονομάσεται PS
+    — 19. συμπλεγμένων H τὸ συμπεπληρώμενον — 21.
+    προυπάρχον C προςυπάρχ. SH — 22. ἐστι SH — 23. εἶ-
+    δος] μέρος SH — 25. διπλασιεφήμισυς G2CSH
+
+     [pb 61]
+    ὁ δὲ θ τοῦ δ διπλασιεπιτέταρτος, ὁ δὲ ια
+    τοῦ ε διπλασιεπίπεμπτος· καὶ αἰεὶ οὕτως εὐτάκτους
+    αὐτοὺς γεννήσεις συγκρίνων τοῖς ἀπὸ δυάδος ἑξῆς
+    ἀρτίοις καὶ περισσοῖς τοὺς …
+  translation: "Examples: 5 of 2 is double sesquialter, 7 of 3 double sesquitertian, 9 of 4 double sesquiquartan, 11 of 5 double sesquiquintan; and always so, comparing the odd numbers alone from 5 with the numbers in order from 2, rank with rank; those from 5 differing by 5 are double sesquialters of the evens from 2; the other species begins with the triple sesquialter, as 7 to 2, 14 to 4, and simply those advancing by 7 to the evens from 2; then 10 to 3 is the first triple sesquitertian, 20 to 6 the second, and simply the tens to the threes."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (2n+1)/n = 2 + 1/n etc.; elementary Checked in Lean (OldestOpen.Listed.r3u40.c04_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c04
+  resolution: OldestOpen.Listed.r3u40.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c04_equiv)."

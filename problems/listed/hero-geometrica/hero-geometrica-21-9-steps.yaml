@@ -1,0 +1,32 @@
+id: "hero-geometrica-21-9-steps"
+title: "Working: Diameter, circumference and area together make 212: 154 x 212 = 32648, + 841 = 33489, root 183, less …"
+statement: "Each of these steps, as the text states it, holds: (1) 154 x 212 = 32648 [154*212 = 32648] (21.9); (2) 841 + 32648 = 33489 [841 + 32648 = 33489] (21.9); (3) V33489 = 183 [sqrt(33489) = 183] (21.9); (4) 183 - 29 = 154 [183 - 29 = 154] (21.9); (5) 1/11 x 154 = 14 [154/11 = 14] (21.9); (6) 2 x 154 = 308, 1/7 = 44 [2*154/7 = 44] (21.10); (7) 14 x 44 = 616, 1/4 = 154 [14*44/4 = 154] (21.10); (8) 14 + 44 + 154 = 212 [14 + 44 + 154 = 212] (21.10)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "21.9-10 (p. 380)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.9-10 (p. 380). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn beide**) Zahlen, die des Durchmessers, des Um- eo\n  kreises und des Flächeninhalts des Kreises, in einer Zahl ge-\n1 e geben sind, sie auseinander zu legen und jede Zahl zu fin-\n  den.***) Mache so: es sei die gegebene Zahl 212; immer\n  154 »« 212 = 32648, allgemein 841 + 32648 = 33489,\n  33489 = 183, 183 — 29 — 154, 1 x 154 — 14; so viel\n  der Durchmesser des Kreises. Wenn du aber auch die Peri-  0\n  EA\n\n\n20 pherie finden willst, subtrahiere 183 — 29 — 154, 2x 154\n  — 308, 1 »« 308 — 44; so viel der Umkreis. Den Flächen-\n  inhalt zu finden. Mache so: 14 des Durchmessers > 44 des\n  Umkreises — 616, t x 616 — 154; so groß der Flächen-\n  inhalt des Kreises. Und 14 + 44 + 154 = 212."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r134_steps_true)."
+  year: null
+  note: "Problem: Diameter, circumference and area together make 212: 154 x 212 = 32648, + 841 = 33489, root 183, less 29 = 154, divided by 11 gives diameter 14; circumference 44, area 154; 14 + 44 + 154 = 212."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r134_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r134_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "a mixed quadratic solved as (11d + 29)^2 = 154 x 212 + 841 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

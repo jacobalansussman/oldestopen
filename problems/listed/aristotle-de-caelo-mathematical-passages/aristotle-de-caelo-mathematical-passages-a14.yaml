@@ -1,0 +1,41 @@
+id: aristotle-de-caelo-mathematical-passages-a14
+title: Do only two solids, the pyramid and the cube, fill space?
+statement: "Copies of the regular pyramid (dihedral angle arccos 1/3) close up around an edge, so do cubes (π/2), and those of the octahedron, dodecahedron and icosahedron do not. Refuted: no whole number of angles arccos(1/3) makes 2π."
+kind: yes-no
+date:
+  earliest: -360
+  latest: -322
+  note: Composition date of the text (catalog aristotle-de-caelo-mathematical-passages). Usually placed in Aristotle's earlier period, possibly in the Academy or soon after.
+source:
+  text: aristotle-de-caelo-mathematical-passages
+  author: Aristotle
+  work: Aristotle, De caelo, mathematical passages (isoperimetry, space-filling solids, size of the earth)
+  locus: III.8, 306b7
+  citation: "Aristotle, De caelo, mathematical passages (isoperimetry, space-filling solids, size of the earth), III.8, 306b7. Edition named in the catalog: Bekker, I. (ed.) Aristotelis Opera, vols. I-II. Berlin: Academia Regia Borussica, 1831."
+  witness: Byzantine manuscripts, the oldest from the 9th-10th century CE; Simplicius's commentary (6th century CE).
+  original: |-
+    τετράγωνον καὶ ἑξάγωνον, ἐν δὲ τοῖς στερεοῖς δύο μόνον, πυραμὶς καὶ
+     κύβος· ἀνάγκη δὲ πλείω τούτων λαμβάνειν διὰ τὸ πλείω τα στοιχεῖα ποιεῖν.
+  translation: ...and among solids only two, the pyramid and the cube.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: regular tetrahedra do not fill space (dihedral angle about 70.53 degrees does not divide 360) Checked in Lean (OldestOpen.Listed.r1u06.c46_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u06.c46
+  resolution: OldestOpen.Listed.r1u06.c46_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted via the pyramid: 3^k cos(k arccos 1/3) is an integer not divisible by 3, so cos(k arccos 1/3) is never 1. Closing up around an edge is a necessary condition for filling space, so the regular pyramid does not fill space. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u06.c46_equiv)."

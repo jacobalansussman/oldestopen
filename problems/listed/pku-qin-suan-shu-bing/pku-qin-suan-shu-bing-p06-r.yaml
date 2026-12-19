@@ -1,0 +1,32 @@
+id: pku-qin-suan-shu-bing-p06-r
+title: Is the sum of fractions the cross-multiplied numerators over the product of the denominators, with the whole part and the remainder over the divisor?
+statement: "For positive whole fractions num_i/den_i, with D the product of denominators and N the sum of each numerator times the other denominators: their sum is N/D, N/D equals the quotient plus remainder/D, and each fraction equals (num_i times the other denominators)/D."
+kind: yes-no
+date:
+  earliest: -260
+  latest: -210
+  note: Composition date of the text (catalog pku-qin-suan-shu-bing). Copying date of the Peking University Qin slips as given by the editors.
+source:
+  text: pku-qin-suan-shu-bing
+  author: null
+  work: Peking University Qin slips, Suan shu C (bundle 3)
+  locus: "[6] slip 33"
+  citation: "Peking University Qin slips, Suan shu C (bundle 3), [6] slip 33. Edition named in the catalog: Beijing daxue chutu wenxian yu gudai wenming yanjiusuo (ed.), Beijing daxue cang Qin jiandu 北京大學藏秦簡牘, 5 vols. Shanghai: Shanghai guji chubanshe, 2023."
+  witness: "Bundle 3 (juan 3) of the Peking University Qin slips: Suan shu C is 71 slips after the 2023 edition (Tamura; the Osaka transcription runs from slip 1 to 71). Chinese Wikipedia's pre-publication figure was 82 slips."
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard fraction addition a/b + c/d = (ad+cb)/bd Checked in Lean (OldestOpen.Listed.r3u15.c09_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u15.c09
+  resolution: OldestOpen.Listed.r3u15.c09_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted the closing clause 令母同子相從 (common denominators) and required at least two fractions; added the clause, dropped n>=2 (R10, R3). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u15.c09_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

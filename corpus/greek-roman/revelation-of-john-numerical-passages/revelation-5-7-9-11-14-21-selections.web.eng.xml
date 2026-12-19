@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">     
+    
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title>Apocalypse</title>                
+                <author role="textgroup">New Testament</author>
+                <editor role="translator">Rainbow Missions, Inc.</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:FIPSE">Fund for the Improvement of Postsecondary Education</funder>
+            </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" notBefore="1999-10">Perseus 3.0</date>
+                <idno type="filename">tlg0031.tlg027.perseus-eng2.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence><p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p></availability>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <title>World English Bible</title>
+                        <editor>Michael Paul Johnson</editor>
+                        <edition>Revision of the American Standard Version of 1901</edition>
+                        <imprint>
+                            <publisher>Rainbow Missions, Inc.</publisher>
+                            <date>2000-2024</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="http://ebible.org/bible/web">The World English Bible</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="verse"
+                    matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts chapter and verse</p>
+                </cRefPattern>
+                <cRefPattern n="chapter"
+                    matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts chapter</p>
+                </cRefPattern>
+            </refsDecl>
+            
+            <refsDecl>
+                <!--<refState delim=" " unit="book"/>-->
+                <refState delim=":" unit="chapter"/>
+                <refState unit="verse"/>
+            </refsDecl>
+            
+            <!--<refsDecl>
+                <step to="DITTO" from="DESCENDANT (1 DIV1 N %1)" refunit="book" delim=" "/>
+                <step to="DITTO" from="DESCENDANT (1 DIV2 N %2)" refunit="chapter" delim="."/>
+                <step to="DITTO" from="DESCENDANT (1 MILESTONE N %3)" refunit="verse"/>
+            </refsDecl>-->
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+              <citeStructure unit="verse" delim="." match="div[@subtype='verse']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>      
+            <change when="2025-03-21" who="Alison Babeu">Metadata and header updates</change>
+            <change when="2016-10-30" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+            <change when="2014-08-01" who="Stella Dee">edited markup</change>
+            <change when="2010-06-29" who="student">fixing place tags AD</change>
+            <change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.created separate work directory in texts module to keep hopper files separate from in progress files</change>
+            <change when="2009-05-27" who="rsingh04">added/fixed cvs log keyword</change>
+            <change when="1999-10-14" who="Anne Mahoney">Initial markup from flat ASCII text</change> 
+        </revisionDesc>
+    </teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0031/tlg027/tlg0031.tlg027.perseus-eng2.xml with its teiHeader: Revelation 5.9-14, 7.1-9, 9.13-19, 11.1-14, 12.1-18, 13.1-18, 14.1-5, 21.9-21 (chapter.verse), World English Bible. Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+    <text xml:lang="eng">
+        <body xml:base="urn:cts:greekLit:tlg0031.tlg027.perseus-eng2">
+            <div n="urn:cts:greekLit:tlg0031.tlg027.perseus-eng2" type="translation" xml:lang="eng">
+                <div type="textpart" subtype="chapter" n="5">
+<div type="textpart" subtype="verse" n="9"><p>
+                        They sang a
+new song, saying,
+"You are worthy to take the book,
+   And to open its seals:
+For you were killed,
+   And bought us for God with your blood,
+   Out of every tribe, language, people, and nation,</p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                        And made them kings and priests to our God,
+   And they reign on earth."</p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                        I saw, and I heard something like a voice of many angels
+around the throne, the living creatures, and the elders; and the number
+of them was ten thousands of ten thousands, and thousands of thousands;</p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                        saying with a loud voice, "Worthy is the Lamb who has been
+killed to receive the power, riches, wisdom, might, honor, glory, and
+blessing!"</p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                        I heard every created thing which is in heaven, on the earth,
+under the earth, on the sea, and everything in them, saying, "To him
+who sits on the throne, and to the Lamb be the blessing, the honor, the
+glory, and the dominion, forever and ever! Amen."</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        The four living creatures said, "Amen!" The elders fell down
+and worshiped.
+                    </p>
+                </div>
+                </div>
+                <div type="textpart" subtype="chapter" n="7">
+                    <div type="textpart" subtype="verse" n="1"><p>
+                        After this, I saw four angels standing at the four corners of
+the earth, holding the four winds of the earth, so that no wind would
+blow on the earth, or on the sea, or on any tree.</p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                        I saw another
+angel ascend from the sunrise, having the seal of the living God. He
+cried with a loud voice to the four angels to whom it was given to harm
+the earth and the sea,</p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                        saying, "Don't harm the earth, neither the
+sea, nor the trees, until we have sealed the bondservants of our God on
+their foreheads!"</p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                        I heard the number of those who were sealed,
+one hundred forty-four thousand, sealed out of every tribe of the
+children of Israel:</p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                        Of the tribe of Judah were sealed twelve thousand,
+Of the tribe of Reuben twelve thousand,
+Of the tribe of Gad twelve thousand,</p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+                        Of the tribe of Asher twelve thousand,
+Of the tribe of Naphtali twelve thousand,
+Of the tribe of Manasseh twelve thousand,</p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+                        Of the tribe of Simeon twelve thousand,
+Of the tribe of Levi twelve thousand,
+Of the tribe of Issachar twelve thousand,</p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+                        Of the tribe of Zebulun twelve thousand,
+Of the tribe of Joseph twelve thousand,
+Of the tribe of Benjamin were sealed twelve thousand.</p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                        After these things I looked, and behold, a great multitude,
+which no man could number, out of every nation and of all tribes,
+peoples, and languages, standing before the throne and before the Lamb,
+dressed in white robes, with palm branches in their hands.</p></div>
+                </div>
+                <div type="textpart" subtype="chapter" n="9">
+<div type="textpart" subtype="verse" n="13"><p>
+                        The sixth angel sounded. I heard a voice from the horns of
+the golden altar which is before God,</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        saying to the sixth angel
+who had one trumpet, "Free the four angels who are bound at the great
+river Euphrates!"</p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                        The four angels were freed who had been prepared for that
+hour and day and month and year, so that they would kill one third of
+mankind.</p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                        The number of the armies of the horsemen was ten
+thousands of ten thousands. I heard the number of them.</p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                        Thus I
+saw the horses in the vision, and those who sat on them, having
+breastplates of fiery red, hyacinth blue, and sulfur yellow; and the
+heads of lions. Out of their mouths proceed fire, smoke, and sulfur.</p></div>
+<div type="textpart" subtype="verse" n="18"><p>
+                        By these three plagues were one third of mankind killed: by the
+fire, the smoke, and the sulfur, which proceeded out of their mouths.</p></div>
+<div type="textpart" subtype="verse" n="19"><p>
+                        For the power of the horses is in their mouths, and in their
+tails. For their tails are like serpents, and have heads, and with them
+they harm.</p></div>
+                </div>
+                <div type="textpart" subtype="chapter" n="11">
+                    <div type="textpart" subtype="verse" n="1"><p>
+A reed like a rod was given to me. Someone said, "Rise, and
+measure God's temple, and the altar, and those who worship in it.</p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                        Leave out the court which is outside of the temple, and don't
+measure it, for it has been given to the gentiles. They will tread the
+holy city under foot for forty-two months.</p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                        I will give power to
+my two witnesses, and they will prophesy one thousand two hundred sixty
+days, clothed in sackcloth.</p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                        These are the two olive trees and
+the two lampstands, standing before the Lord of the earth.</p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                        If
+anyone desires to harm them, fire proceeds out of their mouth and
+devours their enemies. If anyone desires to harm them, he must be
+killed in this way.</p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+                        These have the power to shut up the sky,
+that it may not rain during the days of their prophecy. They have power
+over the waters, to turn them into blood, and to strike the earth with
+every plague, as often as they desire.</p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+                        When they have finished
+their testimony, the beast that comes up out of the abyss will make war
+with them, and overcome them, and kill them.</p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+                        Their dead bodies
+will be in the street of the great city, which spiritually is called
+Sodom and
+                        <placeName key="tgn,7016833">Egypt</placeName>
+                        , where also their Lord was crucified.</p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                        From among
+the peoples, tribes, languages, and nations people will look at their
+dead bodies for three and a half days, and will not allow their dead
+bodies to be laid in a tomb.</p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                        Those who dwell on the earth
+rejoice over them, and they will be glad. They will give gifts to one
+another, because these two prophets tormented those who dwell on the
+earth.</p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                        After the three and a half days, the breath of life from
+God entered into them, and they stood on their feet. Great fear fell on
+those who saw them.</p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                        I heard a loud voice from heaven saying to
+them, "Come up here!" They went up into heaven in the cloud, and their
+enemies saw them.</p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                        In that day there was a great earthquake, and
+a tenth of the city fell. Seven thousand people were killed in the
+earthquake, and the rest were terrified, and gave glory to the God of
+heaven.</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        The second woe is past. Behold, the third woe comes
+quickly.</p></div>
+                </div>
+                <div type="textpart" subtype="chapter" n="12">
+                    <div type="textpart" subtype="verse" n="1"><p>
+                        A great sign was seen in heaven: a woman clothed with the
+sun, and the moon under her feet, and on her head a crown of twelve
+stars.</p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                        She was with child. She cried out, laboring and in pain,
+giving birth.</p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                        Another sign was seen in heaven. Behold, a great
+red dragon, having seven heads and ten horns, and on his heads seven
+crowns.</p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                        His tail drew one third of the stars of the sky, and
+threw them to the earth. The dragon stood before the woman who was
+about to give birth, so that when she gave birth he might devour her
+child.</p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                        She gave birth to a son, a male child, who is to rule all
+the nations with a rod of iron. Her child was caught up to God, and to
+his throne.</p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+                        The woman fled into the wilderness, where she has a
+place prepared by God, that there they may nourish her one thousand two
+hundred sixty days.</p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+                        There was war in the sky. Michael and his angels made war on
+the dragon. The dragon and his angels made war.</p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+                        They didn't
+prevail, neither was a place found for him any more in heaven.</p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                        The great dragon was thrown down, the old serpent, he who is called the
+devil and Satan, the deceiver of the whole world. He was thrown down to
+the earth, and his angels were thrown down with him.</p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                        I heard a
+loud voice in heaven, saying, "Now is come the salvation, the power,
+and the Kingdom of our God, and the authority of his Christ; for the
+accuser of our brothers has been thrown down, who accuses them before
+our God day and night.</p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                        They overcame him because of the Lamb's
+blood, and because of the word of their testimony. They didn't love
+their life, even to death.</p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                        Therefore rejoice, heavens, and you
+who dwell in them. Woe to the earth and to the sea, because the devil
+has gone down to you, having great wrath, knowing that he has but a
+short time."</p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                        When the dragon saw that he was thrown down to the earth, he
+persecuted the woman who gave birth to the male child.</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        Two
+wings of the great eagle were given to the woman, that she might fly
+into the wilderness to her place, so that she might be nourished for a
+time, and times, and half a time, from the face of the serpent.</p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                        The serpent spewed water out of his mouth after the woman like a river,
+that he might cause her to be carried away by the stream.</p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                        The
+earth helped the woman, and the earth opened its mouth and swallowed up
+the river which the dragon spewed out of his mouth.</p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                        The dragon
+grew angry with the woman, and went away to make war with the rest of
+her seed, who keep God's commandments and hold Jesus' testimony.
+                    </p>
+                </div></div>
+                <div type="textpart" subtype="chapter" n="13">
+                    <div type="textpart" subtype="verse" n="1"><p>
+Then I stood on the sand of the sea. I saw a beast coming up
+out of the sea, having ten horns and seven heads. On his horns were ten
+crowns, and on his heads, blasphemous names.</p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                        The beast which I
+saw was like a leopard, and his feet were like those of a bear, and his
+mouth like the mouth of a lion. The dragon gave him his power, his
+throne, and great authority.</p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                        One of his heads looked like it had
+been wounded fatally. His fatal wound was healed, and the whole earth
+marveled at the beast.</p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                        They worshiped the dragon, because he
+gave his authority to the beast, and they worshiped the beast, saying,
+"Who is like the beast? Who is able to make war with him?"</p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                        A
+mouth speaking great things and blasphemy was given to him. Authority
+to make war for forty-two months was given to him.</p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+                        He opened his
+mouth for blasphemy against God, to blaspheme his name, and his
+dwelling, those who dwell in heaven.</p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+                        It was given to him to make
+war with the saints, and to overcome them. Authority over every tribe,
+people, language, and nation was given to him.</p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+                        All who dwell on
+the earth will worship him, everyone whose name has not been written
+from the foundation of the world in the book of life of the Lamb who
+has been killed.</p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                        If anyone has an ear, let him hear.</p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                        If
+anyone has captivity, he goes away. If anyone is with the sword, he
+must be killed. Here is the endurance and the faith of the saints.</p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                        I saw another beast coming up out of the earth. He had two
+horns like a lamb, and he spoke like a dragon.</p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                        He exercises all
+the authority of the first beast in his presence. He makes the earth
+and those who dwell in it to worship the first beast, whose fatal wound
+was healed.</p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                        He performs great signs, even making fire come down
+out of the sky on the earth in the sight of men.</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        He deceives my
+own people who dwell on the earth because of the signs which it was
+given to him to do in front of the beast; saying to those who dwell on
+the earth, that they should make an image to the beast who had the
+sword wound and lived.</p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                        It was given to him to give breath to
+it, to the image of the beast, that the image of the beast should both
+speak, and cause as many as wouldn't worship the image of the beast to
+be killed.</p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                        He causes all, the small and the great, the rich and
+the poor, and the free and the slave, so that they should give them
+marks on their right hand, or on their forehead;</p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                        and that no
+one would be able to buy or to sell, unless he has that mark, the name
+of the beast or the number of his name.</p></div>
+<div type="textpart" subtype="verse" n="18"><p>
+                        Here is wisdom. He who
+has understanding, let him calculate the number of the beast, for it is
+the number of a man. His number is six hundred sixty-six.
+                    </p>
+                </div></div>
+                <div type="textpart" subtype="chapter" n="14">
+                    <div type="textpart" subtype="verse" n="1"><p>
+I saw, and behold, the Lamb standing on Mount Zion, and with
+him a number, one hundred forty-four thousand, having his name, and the
+name of his Father, written on their foreheads.</p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                        I heard a sound
+from heaven, like the sound of many waters, and like the sound of a
+great thunder. The sound which I heard was like that of harpers playing
+on their harps.</p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                        They sing a new song before the throne, and
+before the four living creatures and the elders. No one could learn the
+song except the one hundred forty-four thousand, those who had been
+redeemed out of the earth.</p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                        These are those who were not defiled
+with women, for they are virgins. These are those who follow the Lamb
+wherever he goes. These were redeemed by Jesus from among men, the
+first fruits to God and to the Lamb.</p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                        In their mouth was found no
+lie, for they are blameless.</p></div>
+                </div>
+                <div type="textpart" subtype="chapter" n="21">
+<div type="textpart" subtype="verse" n="9"><p>
+                        One of the seven angels who had the seven bowls, who were
+laden with the seven last plagues came, and he spoke with me, saying,
+"Come here. I will show you the wife, the Lamb's bride."</p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                        He
+carried me away in the Spirit to a great and high mountain, and showed
+me the holy city, Jerusalem, coming down out of heaven from God,</p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                        having the glory of God. Her light was like a most precious
+stone, as if it was a jasper stone, clear as crystal;</p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                        having a
+great and high wall; having twelve gates, and at the gates twelve
+angels; and names written on them, which are the names of the twelve
+tribes of the children of
+                        <placeName key="tgn,1000119">Israel</placeName>
+                        .</p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                        On the east were three gates;
+and on the north three gates; and on the south three gates; and on the
+west three gates.</p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                        The wall of the city had twelve foundations,
+and on them twelve names of the twelve Apostles of the Lamb.</p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                        He
+who spoke with me had for a measure, a golden reed, to measure the
+city, its gates, and its walls.</p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                        The city lies foursquare, and
+its length is as great as its breadth. He measured the city with the
+reed, twelve thousand twelve stadia. Its length, breadth, and height
+are equal.</p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                        Its wall is one hundred forty-four cubits, by the
+measure of a man, that is, of an angel.</p></div>
+<div type="textpart" subtype="verse" n="18"><p>
+                        The construction of its
+wall was jasper. The city was pure gold, like pure glass.</p></div>
+<div type="textpart" subtype="verse" n="19"><p>
+                        The
+foundations of the city's wall were adorned with all kinds of precious
+stones. The first foundation was jasper; the second, sapphire; the
+third, chalcedony; the fourth, emerald;</p></div>
+<div type="textpart" subtype="verse" n="20"><p>
+                        the fifth, sardonyx;
+the sixth, sardius; the seventh, chrysolite; the eighth, beryl; the
+ninth, topaz; the tenth, chrysoprasus; the eleventh, jacinth; and the
+twelfth, amethyst.</p></div>
+<div type="textpart" subtype="verse" n="21"><p>
+                        The twelve gates were twelve pearls. Each
+one of the gates was made of one pearl. The street of the city was pure
+gold, like transparent glass.</p></div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,32 @@
+id: "diophantus-arithmetica-vi-6-steps"
+title: "Working: Find a right triangle whose area plus one leg makes a given number (7)."
+statement: "Each of these steps, as the text states it, holds: (1) half difference 7, squared 49 = 14x + 1, x = 24/7 [14*(24/7)+1 = 49] (VI.6); (2) 7, 24, 25 [7^2+24^2 = 25^2] (VI.6); (3) 84x^2 + 7x = 7, x = 1/4 [84*(1/4)^2+7*(1/4) = 7] (VI.6)."
+kind: "yes-no"
+date:
+  earliest: -150
+  latest: 350
+  note: "Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …"
+source:
+  text: "diophantus-arithmetica"
+  author: "Diophantus of Alexandria"
+  work: "Diophantus of Alexandria, Arithmetica"
+  locus: "Arithmetica VI.6 (Tannery I, Latin)"
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica VI.6 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: "Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s."
+  original: "Invenire triangulum rectangulum tale ut area, plus\nuna perpendieularium, faciat datum numerum.\n\nEsto datus 7.\n\nPonatur rursus triangulum specie datum: 34. 42. bz.\nFit:\n\n623 + 85 — T.\n\nOportet dimidio coefficienti z in seipsum multiplieato\naddere productum coefficientium x? et unitatis et fa-\ncere D]; sed haud ita fit; oportebit igitur invenire\ntriangulum rectangulüm tale ut quadratus a dimidia\nperpendieulari una, plus \"?l^ areae, faciat quadratum.\n\nSit perpendicularis una z, altera 1. Fit 342+7 ᾿\net omnia quater: :\n\n14z -1-L,\net, ut triangulum rationale construamus, oportet quoque\ne@+i=D.\nτὸν AB, (item p. 404, 4,7). 21 M& suppl. Ba. 22 καὶ\nprius om. Ba. 28 μετὰ Ba, & ΑΒ, ἃ post.) 8 AB, εἶναι …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.DiophantusArithmetica.r245_steps_true)."
+  year: null
+  note: "Problem: Find a right triangle whose area plus one leg makes a given number (7)."
+lean:
+  statement: "OldestOpen.Calc.DiophantusArithmetica.r245_steps"
+  resolution: "OldestOpen.Calc.DiophantusArithmetica.r245_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "first, 6x^2 + 3x = 7 fails since 9/4 + 42 is not a square Listed by one reader in December 2026; the attribution and the status have not been checked independently."

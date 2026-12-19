@@ -1,0 +1,98 @@
+id: linear-a-numeracy-and-fractions
+status: partial
+summary: "SigLA's sign-by-sign record of 827 Linear A documents (CC BY-NC-SA 4.0), converted to one text file: every syllabogram, logogram, transaction sign and fraction sign (335 fraction-sign occurrences), with SigLA's word divisions, but no numerals, which SigLA does not record. A transliteration with numerals and fractions (the lineara.xyz data, after G. Douros's tabulation of GORILA) and page images of the GORILA corpus edition are kept only in local-only, as their licences do not allow redistribution."
+files:
+  - path: sigla-linear-a-signs.txt
+    content: transliteration
+    language: Minoan (undeciphered)
+    script: Linear A, in transliteration (SigLA's readings and AB/A sign numbers)
+    coverage: partial
+    coverage_note: "All 827 document pages of SigLA as of 2026-12-13 (452 tablets, 171 nodules, 164 roundels, and sealings, pithoi, sherds and other inscribed objects; Hagia Triada 373, Khania 229, Phaistos 65, Zakros 44, Knossos 36, Malia 20, and other sites). SigLA states that 'all tablets from GORILA are now present in SigLA' (August 2021) and has added later finds since; not all non-tablet inscriptions are included. For each document: the metadata line, the GORILA page SigLA links to, every sign occurrence in SigLA's order with its role, and the word view. Numerals (units, tens, hundreds) are not in SigLA, so quantities and the totals after KU-RO cannot be read from this file; the fraction signs (J 118, E 72, D 27, K 24, B 22, L 19, F 17, H 16, A 14 occurrences, and others) are recorded."
+    edition: "SigLA, The Signs of Linear A: a palaeographic database, ed. E. Salgarella and S. Castellan (2020-), https://sigla.phis.me/ (readings after GORILA and later publications), document pages as served on 2026-12-13"
+    edition_year: null
+    source_url: https://sigla.phis.me/browse.html
+    license: "'Dataset and drawings are available under the CC BY-NC-SA 4.0 license' (SigLA site footer); © 2020- Ester Salgarella and Simon Castellan"
+    license_class: cc-by-nc-sa
+    license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/other/linear-a-numeracy-and-fractions/sigla/document/
+    note: Converted by the collector from the scraped HTML (sign view index.html and word view index-word.html of each document); readings, roles and word sequences copied as SigLA gives them, with subscripts written inline and superscripts after ^.
+    sha256: eb556dec860bf9a6b587baef33b241c59771320f0522fd6c0be5bcbb54902e67
+    bytes: 265909
+store:
+  - path: raw/other/linear-a-numeracy-and-fractions/sigla
+    content: raw
+    language: Minoan (undeciphered)
+    script: Linear A, in transliteration
+    coverage: partial
+    coverage_note: "The SigLA pages as downloaded: browse.html (the document list), about.html (licence, change log), the SigLA paper (paper.pdf), and document/<name>/index.html and index-word.html for all 827 documents (the sign drawings themselves were not downloaded)."
+    edition: SigLA, The Signs of Linear A (E. Salgarella and S. Castellan), https://sigla.phis.me/
+    edition_year: null
+    source_url: https://sigla.phis.me/
+    license: "'Dataset and drawings are available under the CC BY-NC-SA 4.0 license' (SigLA site footer)"
+    license_class: cc-by-nc-sa
+    license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+  - path: local-only/other/linear-a-numeracy-and-fractions/lineara-xyz
+    content: transliteration
+    language: Minoan (undeciphered)
+    script: Linear A, in Unicode Linear A signs and in Latin transliteration
+    coverage: partial
+    coverage_note: "LinearAInscriptions.js (1,722 entries, one per inscription or face) and README.md from the Linear A Explorer (lineara.xyz): for each inscription the Linear A text in Unicode, the transliterated words with numerals and fractions as numbers (e.g. HT 9a 'PA-DE 5 ¾ ... KU-RO 31 ¾'), site, find-spot, support, context and scribe. The fraction values are the explorer's interpretation of the fraction signs, not readings."
+    edition: M. Wenger (mwenge), Linear A Explorer, https://github.com/mwenge/lineara.xyz, commit 9c81beba669a4ffec3f5b29d4e7748d02c060eff (2026-09-28); texts from G. Douros's tabulation of the GORILA transcriptions
+    edition_year: null
+    source_url: https://raw.githubusercontent.com/mwenge/lineara.xyz/master/LinearAInscriptions.js
+    license: The file header says 'The author disclaims copyright to this source code', but the README states that the texts come from George Douros's spreadsheet tabulating the GORILA transcriptions (Godart and Olivier, copyright), and no licence from Douros or the GORILA editors is stated; treated as restricted
+    license_class: restricted
+    retrieved: 2026-12-13
+  - path: local-only/other/linear-a-numeracy-and-fractions/gorila
+    content: scan
+    language: Minoan (undeciphered), with French
+    script: Linear A, with transcriptions
+    coverage: partial
+    coverage_note: Page images of GORILA from CEFAEL (one large greyscale JPEG per page, p###.jpg, with pages.tsv listing CEFAEL page number, file and page label), in EtCret21.1 to EtCret21.5. Vol. 1 (tablets edited before 1970, mostly Hagia Triada; 372 pages) and vol. 3 (tablets, nodules and roundels edited 1975-1976; 236 pages) are the volumes with the accounting tablets. Downloaded were vol. 1 complete, vol. 3 213 of 236 pages, one page of vol. 2, nothing of vols. 4-5 (see notes).
+    edition: "Godart, L. and J.-P. Olivier. Recueil des inscriptions en linéaire A (GORILA). Études crétoises 21.1-5. École française d'Athènes; Paris: Geuthner (dépositaire, vol. 1), 1976-1985 (digitised on CEFAEL)"
+    edition_year: 1976
+    source_url: https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1
+    license: © École française d'Athènes; CEFAEL states only 'Code sous licence AGPL-3.0, Éléments graphiques CC BY-NC 4.0' for its site, not for the digitised volumes
+    license_class: restricted
+    retrieved: 2026-12-13
+links:
+  - citation: Godart, L. and J.-P. Olivier. Recueil des inscriptions en linéaire A (GORILA). Études crétoises 21, 5 vols. Paris, 1976-1985 (CEFAEL, École française d'Athènes).
+    url: https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1
+    content: corpus edition (photographs, drawings, transcriptions)
+    license: copyright (École française d'Athènes)
+    reason: copyright
+    note: The standard corpus, with the numerals; page images in local-only (see store).
+  - citation: Younger, J. G. Linear A Texts & Inscriptions in phonetic transcription & commentary (University of Kansas website).
+    url: https://www.people.ku.edu/~jyounger/LinearA/
+    content: transliteration with numerals and commentary
+    license: copyright (no licence stated)
+    reason: other
+    note: The site did not respond on 2026-12-13 and was not collected.
+  - citation: "Corazza, M., S. Ferrara, B. Montecchi, F. Tamburini and M. Valério. 'The mathematical values of fraction signs in the Linear A script: A computational, statistical and typological approach.' Journal of Archaeological Science 125 (2021) 105214, doi:10.1016/j.jas.2020.105214."
+    url: https://doi.org/10.1016/j.jas.2020.105214
+    content: study
+    license: CC BY-NC-ND 4.0 (per Crossref licence metadata) / publisher terms
+    reason: other
+    note: A modern study, not a text; not stored.
+  - citation: Bennett, E. L. 'Fractional quantities in Minoan bookkeeping.' American Journal of Archaeology 54 (1950) 204-222, doi:10.2307/500299.
+    url: https://doi.org/10.2307/500299
+    content: study
+    license: copyright status not established (US 1950; renewal not checked)
+    reason: copyright
+notes: |
+  Linear A is undeciphered, so the 'original text' is the sign sequence of each inscription; a full
+  transliteration as in GORILA gives syllabograms, logograms, numerals and fraction signs. No openly licensed
+  transliteration with numerals was found. SigLA (CC BY-NC-SA) records every sign except the numerals, so the
+  repository file has the fraction signs and the KU-RO words but not the numbers they qualify; this is why the
+  entry is 'partial'. The numerals can be read from the GORILA page images and the lineara.xyz data in
+  local-only. SigLA's 827 documents compare with the catalog's estimate of about 1,400 readable inscriptions;
+  SigLA covers all GORILA tablets but only part of the nodules, roundels and inscribed objects.
+  GORILA page images in local-only: vol. 1 complete (372 of 372 CEFAEL pages); vol. 3 213 of 236 (CEFAEL
+  answered HTTP 500 for pages sp=2, 4, 25, 29, 133, 136, 138, 140, 141, 143, 144, 146-151, 156, 157, 168, 170,
+  235, 236, i.e. printed pages 1, 5, 109, 112, 114, 116, 117, 119, 120, 122-127, 132, 133, 144 and 146 of the text and two front and two end pages, on repeated tries); vol. 2
+  only its first page; vols. 4 (other inscribed documents) and 5 (addenda, concordances, sign plates) not
+  downloaded. Each page can be fetched from https://cefael.efa.gr/action.php?r=dl_image&serie_id=EtCret&volume_number=21&issue_number=<vol>&sp=<page>&actionID=page
+  (the pages.tsv in each volume folder lists all pages).
+checked: false

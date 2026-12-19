@@ -1,0 +1,32 @@
+id: "diophantus-arithmetica-i-11-steps"
+title: "Working: Add 20 to and subtract 100 from the same number so the first result is 3 times the second. 3x-300 = …"
+statement: "Each of these steps, as the text states it, holds: (1) 320 = 2x [300 + 20 = 320] (I.11); (2) x = 160 [320/2 = 160] (I.11); (3) 180, 60 [160 + 20 = 3*(160 - 100)] (I.11)."
+kind: "yes-no"
+date:
+  earliest: -150
+  latest: 350
+  note: "Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …"
+source:
+  text: "diophantus-arithmetica"
+  author: "Diophantus of Alexandria"
+  work: "Diophantus of Alexandria, Arithmetica"
+  locus: "I.11"
+  citation: "Diophantus of Alexandria, Arithmetica, I.11. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: "Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s."
+  original: "Duorum datorum numerorum alterum addere, alte-\nrum auferre ab eodem numero et facere summam\ndatam habentem rationem ad residuum.\n\nProponatur addere 20, auferre 100 ab eodem nu-\nmero et maiora facere minorum 3l»,\n\nSit quaesitus = z, si huic addimus 20, fit x + 20;\nsi ab eo auferuntur 100, remanet z — 100, et oportebit\nmaiora minorum esse 3°, Ter ergo minora maiori-\nbus aequalia sunt; sed ter minora fiunt 82 — 300; ergo\n\n8. — 300 = x + 20.\n\nUtrimque addantur negata et auferantur a similibus\nsimilia. Sic\n820 = 2x et ft x — 160.\n\nAd positiones. Erunt maiora — 180 et minora\n== 60; constat maiora minorum 3°! esse."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.DiophantusArithmetica.r022_steps_true)."
+  year: null
+  note: "Problem: Add 20 to and subtract 100 from the same number so the first result is 3 times the second. 3x-300 = x+20, 2x = 320, x = 160; 180 and 60."
+lean:
+  statement: "OldestOpen.Calc.DiophantusArithmetica.r022_steps"
+  resolution: "OldestOpen.Calc.DiophantusArithmetica.r022_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

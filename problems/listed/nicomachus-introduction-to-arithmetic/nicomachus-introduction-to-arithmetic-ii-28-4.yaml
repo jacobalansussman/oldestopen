@@ -1,0 +1,60 @@
+id: nicomachus-introduction-to-arithmetic-ii-28-4
+title: Does the fifth mean always make the product of the greatest and the mean double that of the greatest and the least?
+statement: "For all whole numbers 0<a<b<c with b(c-b) = (b-a)a (mean:least = their difference : difference of greatest and mean), c·b = 2·(c·a)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.28.3-5 (p.115-117)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.28.3-5 (p.115-117). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    μεγίστων· ὃ δʼ ὑπεναντίον αὐτὴν τῇ γεωμετρικῇ
+    ποιεῖ, ἐκεῖνό ἐστιν, ὅτι ἐπὶ μὲν ἐκείνης ὡς
+    ὁ μέσος πρὸς τὸν ἐλάττονα, οὕτως ἡ τοῦ μείζονος
+
+    πρὸς τὸν μέσον ὑπεροχὴ πρὸς τὴν τού μέσου πρὸς
+    τὸν ἐλάττονα, ἐπὶ δὲ ταύτης ἀνάπαλιν ἡ τοῦ ἐλάττονος
+    πρὸς τὴν τοῦ μείζονος· ἴδιον δʼ ὅμως καὶ
+    ταύτης ἐστὶ τὸ διπλάσιον γίνεσθαι τὸ ὑπὸ τοῦ μεγίστου
+    καὶ μέσου τοῦ ὑπὸ τοῦ μεγίστου καὶ ἐλαχίστου,
+
+     τὸ γὰρ πεντάκις δ διπλάσιον τοῦ πεντάκις β. ἡ δὲ
+    ἕκτη γίνεται, ὅταν ἐν τρισὶν ὅροις ᾖ ὡς ὁ μέγιστος
+    πρὸς τὸν μέσον, οὕτως ἡ τοῦ μέσου παρὰ τὸν ἐλάχιστον
+    ὑπεροχὴ πρός τὴν τοῦ μεγίστου παρὰ τὸν
+    μέσον, οἷον
+
+    α, δ, ϛ,
+
+    ἐν ἡμιολίῳ γὰρ ἑκάτεροι λόγῳ· ἐοικυῖα δʼ αἰτία καὶ
+    ταύτῃ τῆς πρὸς τήν γεωμετρικήν ὑπεναντιότητος,
+    ἀναστ …
+  translation: The fifth is when in three terms as the mean is to the least, so their difference is to that of the greatest over the mean, as 2, 4, 5 ... its peculiarity is that the product of the greatest and the mean is double that of the greatest and the least, for 5 times 4 is double 5 times 2. These six means were handed down from Pythagoras to Plato and Aristotle; four others were found later by some who rearranged the terms and differences.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: product property holds only for the example (first reader: the product property is derived from one example; attribution historical) Checked in Lean (OldestOpen.Listed.r3u41.c02_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c02
+  resolution: OldestOpen.Listed.r3u41.c02_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by 3, 9, 11 (9:3 = 6:2), where 11·9 is triple 11·3. The historical report is not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c02_equiv)."

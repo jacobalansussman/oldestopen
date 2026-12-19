@@ -1,0 +1,32 @@
+id: "san-tong-li-f-wen-leap-steps"
+title: "Working: Wen Gong's first year is 29 years after the xinhai solstice; its leap remainder is 13 so the leap …"
+statement: "Each of these steps, as the text states it, holds: (1) 距辛亥朔旦冬至二十九歲 [33-5+1 = 29] (2902); (2) 是歲閏餘十三 [29*7-10*19 = 13] (2902); (3) 後五年閏餘十 [13+5*7-2*19 = 10] (2902)."
+kind: "yes-no"
+date:
+  earliest: -32
+  latest: 23
+  note: "Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin \"made the San tong li and Pu to explain the Chunqiu\". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE."
+source:
+  text: "san-tong-li"
+  author: "Liu Xin"
+  work: "San tong li (Triple Concordance astronomical system) of Liu Xin"
+  locus: "Hanshu 21 世經, 文公"
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 世經, 文公. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: "Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints."
+  original: "春秋，釐公即位三十三年，子文公興立。文公元年，距辛亥朔旦冬至二十九歲。是歲閏餘十三，正小雪，閏當在十一月後，而在三月，故傳曰「非禮也」。後五年，閏餘十，是歲亡閏，而置閏。閏，所以正中朔也。亡閏而置閏，又不告朔，故經曰「閏月不告朔」，言亡此月也。傳曰：「不告朔，非禮也。」"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SanTongLi.r067_steps_true)."
+  year: null
+  note: "Problem: Wen Gong's first year is 29 years after the xinhai solstice; its leap remainder is 13 so the leap belongs after the 11th month; five years later the remainder is 10 and there is no leap."
+lean:
+  statement: "OldestOpen.Calc.SanTongLi.r067_steps"
+  resolution: "OldestOpen.Calc.SanTongLi.r067_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "first step reconstructed from the 33-year reign of Xi Gong Listed by one reader in December 2026; the attribution and the status have not been checked independently."

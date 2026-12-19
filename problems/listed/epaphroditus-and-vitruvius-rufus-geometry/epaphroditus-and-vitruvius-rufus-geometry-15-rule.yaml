@@ -1,0 +1,45 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-15-rule
+title: Is the area of an equilateral triangle its side by itself with the side added, halved?
+statement: "Every equilateral triangle with side s > 0 has area (s^2 + s)/2 (refuted: sides 2 and 4)."
+kind: yes-no
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §15
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §15. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    § 15. Si fuerit trigonus hysopleurus, quod est solidum paribus
+    lateribus clausis, et sint latera singula sed et vasis numero pari ped
+    XXGII, quero huins trigoni hysopleuri sive solidi quod pedum area
+    colligat. 8, Q. multiplico unum latus, id est XXGII, fit DCCLXXXIIII.
+    huic adiungo ipsam eram, fit DCCCXII. sumpta parte dimidia fit CCCCG.
+    tot pedum est huius trigoni hysopleuri sive solidi area, alii arca (Fig.
+  translation: "If there is an equilateral triangle, and the sides are each 28 feet, I seek how many feet its area holds. I multiply one side [by itself], it makes 784; to this I add the side itself, it makes 812; taking half, it makes 406: so many feet is the area of this equilateral triangle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: the area is s^2*sqrt(3)/4; (s^2+s)/2 is the triangular number Checked in Lean (OldestOpen.Listed.r4u10.c11_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c11
+  resolution: OldestOpen.Listed.r4u10.c11_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by the triangles of side 2 and 4: the second has four times the area of the first, but the rule gives 3 and 10. (s^2+s)/2 is the triangular number. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". 'latera singula sed et vasis numero pari ped XXVIII' says sides and base are of equal measure (restating 'hysopleurus'), not 'even' as blind reads it; the rule (triangular number) needs no parity; refutation uses even sides 2 and 4 anyway (R7, R12). A fresh independent statement is still needed."

@@ -1,0 +1,51 @@
+id: nicomachus-introduction-to-arithmetic-i-13-10
+title: Does alternate subtraction of two odd numbers end in the unit exactly when they are prime to one another?
+statement: For odd a, b, repeatedly taking the lesser from the greater always reaches a pair of equal numbers (g, g); any such g is odd, divides both a and b, and g = 1 exactly when a and b are coprime.
+kind: construction
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.13.10-11 (p.34-35)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.13.10-11 (p.34-35). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    μέτρον τούτοις οὐδέν, εἰ μὴ μονάς. ὡς δʼ ἂν
+
+    καὶ μέθοδον ἔχοιμεν διαγνωστικὴν τῶν πρὸς ἀλλήλους
+    ἤτοι πρώτων καὶ ἀσυνθέτων ἢ δευτέρων καὶ
+    συνθέτων, ὅτι ἐκείνων μὲν κοινὸν μέτρον μονάς ἐστι,
+    τούτων δὲ πρὸς τῇ μονάδι καὶ ἕτερός τις ἀριθμός,
+
+     καὶ ποῖος οὗτος ὑπάρχει. εἰ ὁρισθείησαν ἡμῖν δύο
+
+    περισσοὶ ἀριθμοί, προτείναντός τινος καὶ ἐπιτάξαντος
+    διαγνῶναι, πότερον πρῶτοι πρὸς ἀλλήλους καὶ
+    ἀσύνθετοί εἰσιν ἢ δεύτεροι καὶ σύνθετοι, καὶ εἰ
+    δεύτεροι καὶ σύνθετοι, ποῖος ἀριθμὸς αὐτῶν κοινὸν
+    μέτρον ἐστί, χρὴ ἀντισυγκρίνειν τοὺς προτεθέντας
+
+    ἀριθμοὺς καὶ τὸν ἐλάττονα ἀπὸ τοῦ μείζονος ἀεὶ
+    ἀφαιρεῖν, ὁσάκις δυνατόν, εἶτα τούτου ἀφαιρεθέντος
+    ἀνταφαιρεῖν ἀπὸ τοῦ λοιποῦ, ὁσάκις πάλιν δυνατόν·
+    1. 2. οἱ καθʼ ἑαυ …
+  translation: Given two odd numbers, take the lesser from the greater as often as possible, then the remainder from the other; this must end in the unit or in some one and the same number, necessarily odd. Ending in the unit they are prime to one another; in some other number, they are composite to one another, and that number is their common measure.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid VII.1-2 (Euclidean algorithm) Checked in Lean (OldestOpen.Listed.r3u39.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c37
+  resolution: OldestOpen.Listed.r3u39.c37_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c37_equiv)."

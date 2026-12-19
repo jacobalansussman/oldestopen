@@ -1,0 +1,38 @@
+id: zenodorus-on-isometric-figures-v-9
+title: Is the circle greater than every polygon of equal perimeter, and the greatest n-gon regular?
+statement: Every simple n-gon with perimeter 2πr bounds a region of area less than the circle of radius r; and an n-gon of greatest area among simple n-gons of equal perimeter is equilateral and equiangular.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.9 (p. 316)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.9 (p. 316). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    9 δ΄. Οὐ μόνον δὲ τῶν τεταγμένων ἐπιπέδων σχημάτων, ἅ ἐστιν ἰσόπλευρά τε
+     καὶ ἰσογώνια, ὁ κύκλος γίνεται μείζων, ἀλλὰ καὶ τῶν ἀνισοπλεύρων καὶ τῶν
+     ἀνομοιογωνίων,
+     ὅταν τὴν αὐτὴν αὐτοῖς περίμετρον ἔχῃ.
+     δειχθήσεται γὰρ ὅτι καὶ τῶν ἰσοπεριμέτρων σχημάτων πολυγώνων καὶ πλευρὰς
+     ἰσοπληθεῖς ἐχόντων τὸ μέγιστον ἰσόπλευρόν τέ ἐστιν καὶ ἶσογώνιον.
+  translation: The circle is greater not only than the regular plane figures, which are equilateral and equiangular, but also than those with unequal sides and unequal angles, when it has the same perimeter. For it will be shown that, of isoperimetric polygonal figures with equally many sides, the greatest is equilateral and equiangular.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text V.10-19 (assuming a greatest polygon exists); isoperimetric inequality"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u24.c18
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Figures are taken to be convex, as in Zenodorus. Left unproved (isoperimetric inequality for polygons). Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". main restricted to convex polygons; the text speaks of unequal-sided, unequal-angled figures generally, so simple polygons (R3); now same as blind up to 2πr vs μH[1] circumference. A fresh independent statement is still needed.'

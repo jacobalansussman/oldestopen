@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Lives of Eminent Philosophers</title>
+				<author xml:lang="lat">Diogenes Laertius</author>
+				<editor>R. D. Hicks</editor>
+				
+			<principal>Gregory Crane</principal>
+			<respStmt>
+				<resp>Prepared under the supervision of</resp>
+				<name>Bridget Almas</name>
+				<name>Lisa Cerrato</name>
+				<name>Rashmi Singhal</name>
+			</respStmt>
+			<funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+			<publicationStmt>
+				<publisher>Cultural Heritage Langauge Technologies</publisher>
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date when="2005-11-01">November 1, 2005</date>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date cert="medium">2009</date>
+				<idno type="filename">tlg0004.tlg001.perseus-eng2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Diogenes Laertius</author>
+						<title rend="italic">Lives of Eminent Philosophers</title>
+						<editor role="translator">R. D. Hicks</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+						</imprint>
+						<extent>Two volumes</extent>
+					</monogr>
+					<ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="low"> <p>Data Entry</p> </correction>
+			</editorialDecl>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+					<p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p></cRefPattern>
+			</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="fre">French</language>
+			</langUsage>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change> 
+<change who="gcrane" when="2013-06-30">file tagging modified to bring it into easier conformance with CTS</change> 
+<change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+<change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+<change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+<change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+<change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+	</revisionDesc>
+	</teiHeader>
+	
+<!-- Excerpt for Oldest Open (theophrastus-mathematical-works): Diogenes Laertius, Lives V.42-50 (the catalogue of Theophrastus's writings) in R. D. Hicks's Loeb translation (1925). Copied verbatim from PerseusDL canonical-greekLit data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 105, 106 and 108; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source line 1985 -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" n="5"> 
+<!-- source line 2234 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5" n="2"> 
+<!-- source lines 2252-2488 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="42">
+<p rend="align(indent)">He too has left a very large number of writings. I think it right to catalogue them also because they abound in excellence of every kind. They are as follows:
+<l>Three books of Prior Analytics.</l> 
+<l>Seven books of Posterior Analytics.</l> 
+<l>On the Analysis of Syllogisms, one book.</l> 
+<l>Epitome of Analytics, one book.</l> 
+<l>Two books of Classified Topics.</l> 
+<l>Polemical discussion on the Theory of Eristic Argument.</l> 
+<l>Of the Senses, one book.</l> 
+<l>A Reply to Anaxagoras, one book.</l> 
+<l>On the Writings of Anaxagoras, one book.</l> 
+<l>On the Writings of Anaximenes, one book.</l> 
+<l>On the Writings of Archelaus, one book.</l> 
+<l>Of Salt, Nitre and Alum, one book.</l> 
+<l>Of Petrifactions, two books.</l> 
+<l>On Indivisible Lines, one book.</l> 
+<l>Two books of Lectures.</l> 
+<l>Of the Winds, one book.</l> 
+<l>Characteristics of Virtues, one book.</l> 
+<l>Of Kingship, one book.</l> 
+<l>Of the Education of Kings, one book.</l> 
+<l>Of Various Schemes of Life, three books.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="43"> 
+<p><l>Of Old Age, one book.</l> 
+<l>On the Astronomy of Democritus, one book.</l> <pb n="V1_491"/> 
+<l>On Meteorology, one book.</l> 
+<l>On Visual Images or Emanations, one book.</l> 
+<l>On Flavours, Colours and Flesh, one book.</l> 
+<l>Of the Order of the World, one book.</l> 
+<l>Of Mankind, one book.</l> 
+<l>Compendium of the Writings of Diogenes, one book.</l> 
+<l>Three books of Definitions.</l> 
+<l>Concerning Love, one book.</l> 
+<l>Another Treatise on Love, one book.</l> 
+<l>Of Happiness, one book.</l> 
+<l>On Species or Forms, two books.</l> 
+<l>On Epilepsy, one book.</l> 
+<l>On Frenzy, one book.</l> 
+<l>Concerning Empedocles, one book.</l> 
+<l>Eighteen books of Refutative Arguments.</l> 
+<l>Three books of Polemical Objections.</l> 
+<l>Of the Voluntary, one book.</l> 
+<l>Epitome of Plato’s Republic, two books.</l> 
+<l>On the Diversity of Sounds uttered by Animals of the same Species, one book.</l> 
+<l>Of Sudden Appearances, one book.</l> 
+<l>Of Animals which bite or gore, one book.</l> 
+<l>Of Animals reputed to be spiteful, one book.</l> 
+<l>Of the Animals which are confined to Dry Land, one book.</l></p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="44"> 
+<p><l>Of those which change their Colours, one book.</l> 
+<l>Of Animals that burrow, one book.</l> 
+<l>Of Animals, seven books.</l> 
+<l>Of Pleasure according to Aristotle, one book.</l> 
+<l>Another treatise on Pleasure, one book.</l> 
+<l>Theses, twenty-four books.</l> 
+<l>On Hot and Cold, one book.</l> 
+<l>On Vertigo and Dizziness, one book.</l> 
+<l>On Sweating Sickness, one book.</l> <pb n="V1_493"/> 
+<l>On Affirmation and Negation, one book.</l> 
+<l>Callisthenes, or On Bereavement, one book.</l> 
+<l>On Fatigues, one book.</l> 
+<l>On Motion, three books.</l> 
+<l>On Precious Stones, one book.</l> 
+<l>On Pestilences, one book.</l> 
+<l>On Fainting, one book.</l> 
+<l>Megarian Treatise, one book.</l> 
+<l>Of Melancholy, one book.</l> 
+<l>On Mines, two books.</l> 
+<l>On Honey, one book.</l> 
+<l>Compendium on the Doctrines of Metrodorus, one book.</l> 
+<l>Two books of Meteorology.</l> 
+<l>On Intoxication, one book.</l> 
+<l>Twenty-four books of Laws distinguished by the letters of the alphabet.</l> 
+<l>Ten books of an Epitome of Laws.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="45"> 
+<p><l>Remarks upon Definitions, one book.</l> 
+<l>On Smells, one book.</l> 
+<l>On Wine and Oil.</l> 
+<l>Introduction to Propositions, eighteen books.</l> 
+<l>Of Legislators, three books.</l> 
+<l>Of Politics, six books.</l> 
+<l>A Political Treatise dealing with important Crises, four books.</l> 
+<l>Of Social Customs, four books.</l> 
+<l>Of the Best Constitution, one book.</l> 
+<l>A Collection of Problems, five books.</l> 
+<l>On Proverbs, one book.</l> 
+<l>On Coagulation and Liquefaction, one book.</l> 
+<l>On Fire, two books.</l> 
+<l>On Winds, one book.</l> 
+<l>Of Paralysis, one book.</l> <pb n="V1_495"/> 
+<l>Of Suffocation, one book.</l> 
+<l>Of Mental Derangement, one book.</l> 
+<l>On the Passions, one book.</l> 
+<l>On Symptoms, one book.</l> 
+<l>Two books of Sophisms.</l> 
+<l>On the solution of Syllogisms, one book.</l> 
+<l>Two books of Topics.</l> 
+<l>Of Punishment, two books.</l> 
+<l>On Hair, one book.</l> 
+<l>Of Tyranny, one book.</l> 
+<l>On Water, three books.</l> 
+<l>On Sleep and Dreams, one book.</l> 
+<l>Of Friendship, three books.</l> 
+<l>Of Ambition, two books.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="46"> 
+<p><l>On Nature, three books.</l> 
+<l>On Physics, eighteen books.</l> 
+<l>An Epitome of Physics, two books.</l> 
+<l>Eight books of Physics.</l> 
+<l>A Reply to the Physical Philosophers, one book</l> 
+<l>Of Botanical Researches, ten books.</l> 
+<l>Of Botanical Causes, eight books.</l> 
+<l>On Juices, five books.</l> 
+<l>Of False Pleasure, one book.</l> 
+<l>One Dissertation on the Soul.</l> 
+<l>On Unscientific Proofs, one book.</l> 
+<l>On Simple Problems, one book.</l> 
+<l>Harmonics, one book.</l> 
+<l>Of Virtue, one book.</l> 
+<l>Materials for Argument, or Contrarieties, one book.</l> 
+<l>On Negation, one book.</l> 
+<l>On Judgement, one book.</l> 
+<l>Of the Ludicrous, one book.</l> 
+<l>Afternoon Essays, two books.</l> <pb n="V1_497"/> 
+<l>Divisions, two books.</l> 
+<l>On Differences, one book.</l> 
+<l>On Crimes, one book.</l> 
+<l>On Calumny, one book.</l> 
+<l>Of Praise, one book.</l> 
+<l>Of Experience, one book.</l> 
+<l>Three books of Letters.</l> 
+<l>On Animals produced spontaneously, one book.</l> 
+<l>Of Secretion, one book.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="47"> 
+<p><l>Panegyrics on the Gods, one book.</l> 
+<l>On Festivals, one book.</l> 
+<l>Of Good Fortune, one book.</l> 
+<l>On Enthymemes, one book.</l> 
+<l>Of Discoveries, two books.</l> 
+<l>Lectures on Ethics, one book.</l> 
+<l>Character Sketches, one book.</l> 
+<l>On Tumult or Riot, one book.</l> 
+<l>On Research, one book.</l> 
+<l>On Judging of Syllogisms, one book.</l> 
+<l>Of Flattery, one book.</l> 
+<l>Of the Sea, one book.</l> 
+<l>To Casander on Kingship, one book.</l> 
+<l>Of Comedy, one book.</l> 
+<l>[Of Metres, one book.]</l> 
+<l>Of Diction, one book.</l> 
+<l>A Compendium of Arguments, one book.</l> 
+<l>Solutions, one book.</l> 
+<l>On Music, three books.</l> 
+<l>On Measures, one book.</l> 
+<l>Megacles, one book.</l> 
+<l>On Laws, one book.</l> 
+<l>On Illegalities, one book.</l> 
+<l>A Compendium of the Writings of Xenocrates, one book.</l> <pb n="V1_499"/> 
+<l>Concerning Conversation, one book.</l> 
+<l>On Taking an Oath, one book.</l> 
+<l>Rhetorical Precepts, one book.</l> 
+<l>Of Wealth, one book.</l> 
+<l>On the Art of Poetry, one book.</l> 
+<l>Problems in Politics, Ethics, Physics, and in the Art of Love, one book.</l></p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="48"> 
+<p><l>Preludes, one book.</l> 
+<l>A Collection of Problems, one book.</l> 
+<l>On Physical Problems, one book.</l> 
+<l>On Example, one book.</l> 
+<l>On Introduction and Narrative, one book.</l> 
+<l>Another tract on the Art of Poetry, one book.</l> 
+<l>Of the Wise, one book.</l> 
+<l>On Consultation, one book.</l> 
+<l>On Solecisms, one book.</l> 
+<l>On the Art of Rhetoric, one book.</l> 
+<l>The Special Commonplaces of the Treatises on Rhetoric, seventeen books.</l> 
+<l>On Acting, one book.</l> 
+<l>Lecture Notes of Aristotle or Theophrastus, six books.</l> 
+<l>Sixteen books of Physical Opinions.</l> 
+<l>Epitome of Physical Opinions, one book.</l> 
+<l>On Gratitude, one book.</l> 
+<l>[Character Sketches, one book.]</l> 
+<l>On Truth and Falsehood, one book.</l> 
+<l>The History of Theological Inquiry, six books.</l> 
+<l>Of the Gods, three books.</l> 
+<l>Geometrical Researches, four books.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="49"> 
+<p><l>Epitomes of Aristotle’s work on Animals, six books.</l> 
+<l>Two books of Refutative Arguments.</l> 
+<l>Theses, three books.</l> 
+<l>Of Kingship, two books.</l> 
+<l>Of Causes, one book.</l> <pb n="V1_501"/> 
+<l>On Democritus, one book.</l> 
+<l>[Of Calumny, one book.]</l> 
+<l>Of Becoming, one book.</l> 
+<l>Of the Intelligence and Character of Animals, one book.</l> 
+<l>On Motion, two books.</l> 
+<l>On Vision, four books.</l> 
+<l>Relating to Definitions, two books.</l> 
+<l>On Data, one book.</l> 
+<l>On Greater and Less, one book.</l> 
+<l>On the Musicians, one book.</l> 
+<l>Of the Happiness of the Gods, one book.</l> 
+<l>A Reply to the Academics, one book.</l> 
+<l>Exhortation to Philosophy, one book.</l> 
+<l>How States can best be governed, one book.</l> 
+<l>Lecture-Notes, one book.</l> 
+<l>On the Eruption in Sicily, one book.</l> 
+<l>On Things generally admitted, one book.</l> 
+<l>[On Problems in Physics, one book.]</l> 
+<l>What are the methods of attaining Knowledge, one book.</l> 
+<l>On the Fallacy known as the Liar, three books.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:5.2" n="50"> 
+<p><l>Prolegomena to Topics, one book.</l> 
+<l>Relating to Aeschylus, one book.</l> 
+<l>Astronomical Research, six books.</l> 
+<l>Arithmetical Researches on Growth, one book.</l> 
+<l>Acicharus, one book.</l> 
+<l>On Forensic Speeches, one book.</l> 
+<l>[Of Calumny, one book.]</l> 
+<l>Correspondence with Astycreon, Phanias and Nicanor.</l> 
+<l>Of Piety, one book.</l> 
+<l>Evias, one book.</l> 
+<l>On Times of Crisis, two books.</l> 
+<l>On Relevant Arguments, one book.</l> <pb n="V1_503"/> 
+<l>On the Education of Children, one book.</l> 
+<l>Another treatise with the same title, one book.</l> 
+<l>Of Education or of the Virtues or of Temperance, one book.</l> 
+<l>[An Exhortation to Philosophy, one book.]</l> 
+<l>On Numbers, one book.</l> 
+<l>Definitions concerning the Diction of Syllogisms, one book.</l> 
+<l>Of the Heavens, one book.</l> 
+<l>Concerning Politics, two books.</l> 
+<l>On Nature.</l> 
+<l>On Fruits.</l> 
+<l>On Animals.</l></p>
+<p rend="align(indent)">In all 232,808 lines. So much for his writings.</p> </div>
+<!-- added -->
+      </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

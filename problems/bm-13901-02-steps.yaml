@@ -1,0 +1,74 @@
+id: bm-13901-02-steps
+title: "Are the computations in the procedure of problem 2 right?"
+statement: |
+  Each value stated in the procedure of problem 2 is right: (1) half of 1 is 0;30 (1/2 × 1 = 1/2); (2) 0;30 × 0;30 =
+  0;15 (1/4); (3) 0;15 + 14,30 = 14,30;15 (1/4 + 870 = 3481/4); (4) 29;30 is the square-side of 14,30;15 ((59/2)² =
+  3481/4 and 59/2 ≥ 0); (5) 0;30 + 29;30 = 30 (1/2 + 59/2 = 30). The square-side 29;30 is the tablet's reading as
+  Høyrup transliterates it and Robson translates it; the ORACC transliteration prints 28.30 (see the notes).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 2, obv. i 5-8"
+  citation: "Transliteration: J. Høyrup, Algebra in Cuneiform: Introduction to an Old Babylonian Geometrical Technique (Berlin: Edition Open Access, 2017), App. B, p. 135, BM 13901 #2, obv. i 5-8 (from his Lengths, Widths, Surfaces, 2002). Translation: E. Robson, edition of BM 13901 (P254406), ORACC DCCMT, http://oracc.org/dccmt/P254406, obv. i 5-8."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    obv. i 5. mi-it-ḫar-ti lìb-bi a.šà [a]s-sú-uḫ-ma 14,30.e 1 wa-ṣi-tam
+    obv. i 6. ta-ša-ka-an ba-ma-at 1 te-ḫe-pe 30 ù 30 tu-uš-ta-kal
+    obv. i 7. 15 a-[na 14,30 tu-ṣa-]ab-ma 14,30,15.e 29,30 íb.si₈
+    obv. i 8. 30 ša tu-uš-ta-ki-lu a-na 29,30 tu-ṣa-ab-ma 30 mi-it-ḫar-tum
+  translation: |
+    I took away my square-side from inside the area and it was 14 30. You put down 1, the projection. You break off
+    half of 1. You combine 0;30 and 0;30. You add 0;15 to 14 30. 14 30;15 squares 29;30. You add 0;30 which you
+    combined to 29;30 so that the square-side is 30.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The two attribution checks read the square-side differently. Read from the ORACC transliteration, which prints
+    28.30 in obv. i 7 and 8, the tablet says that 28;30 is the square-side of 14,30;15 and that 0;30 + 28;30 = 30,
+    both false, and steps 4-5 as stated here are not said. Read as 29,30, with Høyrup's transliteration, Robson's
+    own translation of both lines and the preserved result 30, steps 3-5 are written out and steps 1-2 are implicit:
+    plain meaning. The disagreement comes only from the digital transliteration; no edition consulted reads 28 on
+    the tablet.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P02Steps_true). The values are taken from J. Høyrup's
+    transliteration (Algebra in Cuneiform, 2017, App. B, p. 135), whose chapter 3 (pp. 43-45) works the same steps
+    with the square-side 29;30, and from E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition
+    consulteds.
+  year: null
+  note: |
+    1/2 × 1 = 1/2; 1/2 × 1/2 = 1/4; 1/4 + 870 = 3481/4; (59/2)² = 3481/4; 1/2 + 59/2 = 30. The arithmetic is settled
+    by direct computation, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P02Steps
+  resolution: OldestOpen.BM13901.P02Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value.
+
+  Reading of the square-side. The ORACC transliteration prints '28.30' in obv. i 7 ('14.30.⸢15⸣-E 28.30 IB₂.SI₈')
+  and obv. i 8 ('a-na 28.30 tu-ṣa-ab-⸢ma⸣ 30'), with no error mark or note. Robson's own translation of both lines
+  reads 29;30, Høyrup's transliteration reads 29,30 in both, and 29;30 is the correct square-side, which gives the
+  preserved result 30. So 28.30 is a typing slip of the digital transliteration: the tablet's 29,30 is formalized,
+  no false entry is made, and emendation is empty because no editor corrected the tablet. Thureau-Dangin (1936,
+  1938) and Neugebauer (1937) were not collated; if the tablet read 28;30, this entry would become two false entries
+  (28;30² = 14,30;15 and 0;30 + 28;30 = 30).
+
+  Damage: the editor restores [as] of assuḫma (obv. i 5) and the words '[na 14,30 tu-ṣa-]' of obv. i 7, whose 14,30
+  repeats the preserved datum of obv. i 5.
+
+  The second formalization first followed the ORACC 28.30. Its square-side was corrected to 29;30 after the main
+  formalization had been seen, and the two were then proved equivalent; only that numeral changed.

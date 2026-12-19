@@ -1,0 +1,47 @@
+id: euclid-i-cn-7
+title: "Are things which coincide with one another equal to one another?"
+statement: |
+  Things which coincide with one another are equal to one another, where coinciding is superposition: a motion of
+  the plane (an isometry, reflections allowed) carries one onto the other. (1) If a motion carries the straight line
+  AB onto the straight line CD, then AB = CD. (2) If a motion carries the vertex B of the rectilineal angle ABC to
+  the vertex E of the rectilineal angle DEF, A onto the ray ED and C onto the ray EF, then ∠ABC = ∠DEF. (3) If a
+  motion carries a rectilineal figure S onto a rectilineal figure T, they have equal areas. Straight lines have
+  distinct ends, angles are rectilineal, and a rectilineal figure is a nonempty finite union of triangles.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Common Notion 7 (Heath's 4)"
+  citation: "Euclid, Elements I, Common Notion 7. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 7, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155 (Heath's 4)."
+  witness: null
+  original: |
+    καὶ τὰ ἐφαρμόζοντα ἐπʼ ἄλληλα ἴσα ἀλλήλοις ἐστίν.
+  translation: |
+    Things which coincide with one another are equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ τὰ ἐφαρμόζοντα ἐπʼ ἄλληλα ἴσα ἀλλήλοις ἐστίν means 'things fitting onto one another are equal to one
+    another'; 'coincide' is Heath's word. Reading the participle as 'made to fit by applying one to the other' is
+    how Euclid uses the verb (ἐφαρμοζομένου in I.4). Only the stated direction is claimed, not the converse.
+status: "true"
+proof:
+  citation: "Euclid gives no proof: the common notions are his axioms. Settled by direct proof in the Euclidean plane ℝ², checked in Lean: a motion preserves distance, is affine and so preserves angles, and preserves area."
+  year: null
+  note: |
+    The Lean proof uses Mathlib's Mazur-Ulam theorem (a motion of the real plane is affine) and the invariance of
+    Lebesgue measure under motions.
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion7
+  resolution: OldestOpen.Euclid.BookI.CommonNotion7_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg's 7, unbracketed; Heath numbers it 4. Book I superposes only single straight lines, angles and triangles
+  (I.4, I.8), so there is no clause for magnitudes taken together.

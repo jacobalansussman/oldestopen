@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		
+
+<fileDesc>
+
+<titleStmt>
+<title>Hippias Minor</title>
+<author>Plato</author>
+	<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Harold North Fowler</editor>
+			<editor>Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1926</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">4</biblScope>
+		</monogr>
+		<ref target="https://hdl.handle.net/2027/uva.x000303015?urlappend=%3Bseq=443%3Bownerid=27021597769018391-465">HathiTrust</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+	
+	<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Eudicus</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Hippias</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+
+<change when="2014-07-01" 
+    who="Stella Dee">
+   split composite text and converted to unicode
+      </change></revisionDesc>
+
+</teiHeader><text xml:lang="eng">
+	<body xml:base="urn:cts:greekLit:tlg0059.tlg026.perseus-eng2">
+
+		<div n="urn:cts:greekLit:tlg0059.tlg026.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Fowler's English translation of the same pages (Plato, Hippias Minor, Stephanus pages 366-367 (366a-367e: Hippias's skill in calculation, three times seven hundred, 366c-367a)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg026/tlg0059.tlg026.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="366">
+			
+<milestone unit="page" resp="Stephanus" n="366"/><milestone unit="section" resp="Stephanus" n="366a"/>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Wise, surely, in just this, deception.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Stop. Let us recall what you say. You say that the false are powerful and intelligent, and knowing and wise in those things in which they are false?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, I do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And that the true and the false are different and complete opposites of one another?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>I do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, then, the false are among the powerful and the wise, according to your statement.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Certainly.</p></said> <milestone unit="section" resp="Stephanus" n="366b"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>And when you say that the false are powerful and wise for falsehood, do you mean that they have power to utter falsehoods if they like, or that they are powerless in respect to the falsehoods which they utter?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>That they have power.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>In short, then, the false are those who are wise and powerful in uttering falsehoods.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>A man, then, who has not the power to utter falsehoods and is ignorant would not be false.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>That is true.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, but every man has power who does what he wishes at the time when he wishes; <milestone unit="section" resp="Stephanus" n="366c"/> I am not speaking of one who is prevented by disease or that sort of thing, but as I might say of you that you have power to write my name when you wish or do you not say that a man has power who is in such a condition?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, I do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Tell me, then, Hippias, are you not skillful in arithmetical calculations?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Most assuredly, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then if some one were to ask you what the product of three times seven hundred is, you could, if you wished, <milestone unit="section" resp="Stephanus" n="366d"/> tell him the truth about that more quickly and better than anyone else?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Because you are the most powerful and wisest of men in these matters?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Are you, then, merely wisest and most powerful, or are you also best in those matters in which you are most powerful and wisest, namely calculations?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Best also, to be sure, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then you would have the greatest power to tell the truth about these things, would you not?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>I think so.</p></said> <milestone unit="section" resp="Stephanus" n="366e"/></div>
+<div type="textpart" subtype="section" resp="perseus" n="367">
+
+<said who="#Socrates"><label>Soc.</label> <p>But what of falsehoods about these same things? And please answer this with the same splendid frankness as my previous questions, Hippias. If some one were to ask you how much three times seven hundred is, would you have the most power to tell falsehoods and always uniformly to say false things about these matters, if you wished to tell falsehoods and never to reply truly; <milestone unit="page" resp="Stephanus" n="367"/><milestone unit="section" resp="Stephanus" n="367a"/> or would he who is ignorant of calculations have more power to tell falsehoods than you, if you wished to do so? Or would the ignorant man often, when he wished to tell falsehoods, involuntarily tell the truth, if it so happened, because he did not know, whereas you, the wise man, if you wished to tell falsehoods, would tell them always and uniformly?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, it is as you say.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Is the false man, then, false about other things, but not about number, and would he not tell falsehoods when dealing with number?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>He is false about number also, by Zeus.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Shall we, then, assume this also, <milestone unit="section" resp="Stephanus" n="367b"/> that there is such a person as a man who is false about calculation and number?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now who would that man be? Must he not, as you just now agreed, have power to tell falsehoods, if he is to be false? For it was said by you, if you recollect, that he who has not the power to tell falsehoods would never be false.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, I recollect, that was said.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And just now you were found to have most power to tell falsehoods about calculations, were you not?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, that also was said.</p></said> <milestone unit="section" resp="Stephanus" n="367c"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Have you, then, also most power to tell the truth about calculations?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then the same man has most power to speak both falsehood and truth about calculations; and this man is the one who is good in respect to them, namely the calculator.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Who, then, becomes false in respect to calculation, Hippias, other than the good man? For the same man is also powerful and he is also true.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>So it appears.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>You see, then, that the same man is both false and true in respect to these matters, and the true is in no wise better than the false? For he is indeed the same man, and the two are not utter opposites, <milestone unit="section" resp="Stephanus" n="367d"/> as you thought just now.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Apparently not, at least in this field.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Shall we, then, investigate elsewhere?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>If you like.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, then, are you expert in geometry also?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>I am.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, has not the same man most power to speak falsehood and truth about geometry, namely the geometrician?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>In respect to that, then, is any other good than he?</p></said> <milestone unit="section" resp="Stephanus" n="367e"/>
+
+<said who="#Hippias"><label>Hipp.</label> <p>No, no other.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>The good and wise geometrician, then, has the most power in both respects, has he not? And if anyone is false in respect to diagrams, it would be this man, the good geometrician? For he has the power, and the bad one was powerless, to speak falsehood; so that he who has no power to speak falsehood would not become false, as has been agreed.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>That is true.</p></said></div>
+</div></body></text>
+
+</TEI>

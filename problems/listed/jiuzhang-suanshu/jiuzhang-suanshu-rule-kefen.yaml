@@ -1,0 +1,35 @@
+id: jiuzhang-suanshu-rule-kefen
+title: Is the excess of one fraction over another the difference of cross products over the product of denominators?
+statement: For positive a,b,c,d, (greater cross product - lesser)/(b·d) = |a/b - c/d|.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 14
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 14. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰母互乘子以少減多餘爲實母相乗
+    [Page 0390/19]
+    　　爲法實如法而一卽相多也〈臣淳風等謹按此術母互〉
+  translation: "Rule: the denominators multiply the numerators crosswise; subtract the lesser from the greater; the remainder is the dividend; the denominators multiplied together are the divisor; divide: that is the excess."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u43.c43_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c43
+  resolution: OldestOpen.Listed.r3u43.c43_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". The rule's words give the excess; blind adds an iff deciding which fraction is greater (asked in the problem, not stated in the rule) and allows zero numerators (R3, R2). A fresh independent statement is still needed."

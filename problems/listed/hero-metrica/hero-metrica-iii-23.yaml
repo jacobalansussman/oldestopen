@@ -1,0 +1,49 @@
+id: hero-metrica-iii-23
+title: Can a sphere be cut by a plane into segments in a given ratio?
+statement: "For every ball of positive radius and positive a, b, some plane cuts the ball into two parts whose volumes are in the ratio a : b."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.23
+  citation: "Hero of Alexandria, Metrica, III.23. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    κγ. Τὴν δοθεῖσαν σφαῖραν ἐπιπέδῳ τεμεῖν, ὥστε
+    τὰ τμήματα τῆς σφαίρας πρὸς ἄλληλα λόγον ἔχειν τὸν
+    ἐπιταχθέντα. ἔστω δὴ ὁ δοθεὶς λόγος τῆς Α πρὸς
+    τὴν Β· καὶ ἐκκείσθω κύκλος ἐν ἐπιπέδῳ εἷς τῶν μεγίστων
+    τῶν ἐν τῇ σφαίρᾳ, οὗ κέντρον μὲν τὸ Γ,
+
+    διάμετρος δὲ ἡ ∠Ε· καὶ τῇ ΓΕ ἴση κείσθω ἡ ΕΖ καὶ
+    τετμήσθω κατὰ τὸ Η, ὥστε εἶναι ὡς τὴν ΖΗ πρὸς
+    τὴν ΗΕ, τὴν Α πρὸς τὴν Β· ἡ δὲ ∠Ε τετμήσθω
+    κατὰ τὸ Θ, ὥστε εἶναι ὡς τὴν ΕΖ πρὸς ΖζΗ, οὕτως
+    τὸ ἀπὸ Ε∠ πρὸς τὸ ἀπὸ ∠Θ· καὶ τῇ ∠Ε πρὸς ὀρθὰς
+
+    ἡ ΘΚΛ· καὶ ἐπεζεύχθω ἡ Κ∠· καὶ εἰλήφθω τυχὸν
+    σημεῖον ἐπὶ τῆς ἐπιφανείας τῆς σφαίρας καὶ πόλῳ τῷ
+    Μ, διαστήματι δὲ τῷ ἴσῳ τῇ Κ∠ κύκλος γεγράφθω
+    ἐν τῇ ἐπιφανείᾳ τῆς σφαίρας ὁ ΝΞ. λέγω ὅτι τὰ
+    ἀπολαμβανόμενα τμήματα ὑπὸ τοῦ γραφέντο …
+  translation: "To cut the given sphere by a plane so that the segments of the sphere have to one another the prescribed ratio. Let the ratio be A to B; set out a great circle with centre Γ and diameter ΔE; set EZ equal to ΓE and cut it at H so that ZH : HE = A : B; cut ΔE at Θ so that EZ : ZH = sq. EΔ : sq. ΔΘ; draw ΘKΛ at right angles to ΔE ... the segments cut off have the ratio of A to B; this was proved by Archimedes in Sphere and Cylinder II."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Sphere and Cylinder II.4"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u36.c08
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. Hero's own construction as transmitted is wrong (for A = B it gives a cap of height √2·r, not the hemisphere); the general problem is cubic (Archimedes II.4), so the constructible version is presumably false, but non-constructibility was not attempted. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main demanded a ruler-and-compass cut point, but Hero cuts the diameter by Archimedes SC II.4 (a cubic problem), so only existence of the plane is asserted (R6). Not proved (needs continuity of segment volume). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u36.Fidelity.c08_equiv)."

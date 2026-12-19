@@ -1,0 +1,51 @@
+id: antiphon-quadrature-of-the-circle-c1
+title: Can the inscribed polygon be doubled by bisecting its sides?
+statement: For a chord AB (not a diameter) of the circle about O, the midpoint M and the point P where the perpendicular at M meets the arc beyond AB (opposite O) are constructible from O, A, B, with PA = PB.
+kind: construction
+date:
+  earliest: -440
+  latest: -400
+  note: Composition date of the text (catalog antiphon-quadrature-of-the-circle). Antiphon the Sophist was a contemporary of Socrates active in Athens in the second half of the 5th century BCE; his identity with Antiphon the orator (condemned to death after the oligarchic coup, in 411 or 410 BCE) is disputed.
+source:
+  text: antiphon-quadrature-of-the-circle
+  author: Antiphon the Sophist
+  work: Antiphon the Sophist, quadrature of the circle by inscribed polygons (testimonia)
+  locus: Simplicius in Phys. 54.20-55.3 Diels (Eudemus)
+  citation: "Antiphon the Sophist, quadrature of the circle by inscribed polygons (testimonia), Simplicius in Phys. 54.20-55.3 Diels (Eudemus). Edition named in the catalog: Diels, H. (ed.) Simplicii in Aristotelis Physicorum libros quattuor priores commentaria (Commentaria in Aristotelem Graeca IX). Berlin, 1882, pp. 54.20-55.24."
+  witness: Aristotle, Physics I.2, 185a14-17 and Sophistical Refutations 11, 172a2-7 (c. 350-322 BCE), who mentions the quadrature without describing it; the method is described by Themistius, In Physica 4.2 ff. Schenkl (4th century CE) and Simplicius, In Physica 54.20-55.24 Diels (6th century CE), the latter citing Eudemus and Alexander.
+  original: |-
+    Ὁ δὲ Ἀντιφῶν γράψας κύκλον ἐνέγραψέ
+    τι χωρίον εἰς αὐτὸν πολύγωνον τῶν ἐγγράφε-
+    σθαι δυναμένων. ἔστω δὲ εἰ τύχοι τετράγωνον
+    τὸ ἐγγεγραμμένον. ἔπειτα ἑκάστην τῶν τοῦ
+    τετραγώνου πλευρῶν δίχα τέμνων ἀπὸ τῆς
+
+     τομῆς ἐπὶ τὰς περιφερείας πρὸς ὀρθὰς ἦγε γραμ-
+    μάς, αἳ δηλονότι δίχα ἔτεμνον ἑκάστη τὸ καθ’
+    αὑτὴν τμῆμα τοῦ κύκλου. ἔπειτα ἀπὸ τῆς
+    τομῆς ἐπεζεύγνυεν ἐπὶ τὰ πέρατα τῶν γραμμῶν
+    Ἀντιφῶντος
+    ψευδογράφημα
+    τοῦ τετραγώνου εὐθείας, ὡς γίνεσθαι τέτταρα
+
+     τρίγωνα τὰ ἀπὸ τῶν εὐθειῶν, τὸ δὲ ὅλον
+    σχῆμα τὸ ἐγγεγραμμένον ὀκτάγωνον. καὶ οὕτως πάλιν κατὰ τὴν αὐτὴν
+    θοδον, ἑκάστην τῶν τοῦ ὀκταγώνου πλευρῶν δίχα τέμνων ἀπὸ τῆς τομῆς
+    1 ἐνεργείας D1 2 ὑπέθου DEb F: ὑποθέτου a 3 ἄμα τὸ F 4 τῶ συνιδεῖν F1
+    ὑποθέντ …
+  translation: Inscribing a polygon, say a square, in the circle, he bisected each side, drew from the point of section perpendiculars to the circumference, which bisect each arc, and joined the points, making an octagon, then a sixteen-sided figure, and so on.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard construction (Elements IV.6, III.30) Checked in Lean (OldestOpen.Listed.r1u04.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u04.c16
+  resolution: OldestOpen.Listed.r1u04.c16_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The step of the construction for one side; repeating it is immediate since P lies on the circle. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main allowed P on either arc (could fall inside the polygon); blind dropped constructibility (R6). Now P is on the segment's own arc, beyond AB from O. A fresh independent statement is still needed."

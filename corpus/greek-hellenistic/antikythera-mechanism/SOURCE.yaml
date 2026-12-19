@@ -1,0 +1,75 @@
+id: antikythera-mechanism
+status: collected
+summary: "The standard edition of all the Mechanism's Greek inscriptions (Antikythera Mechanism Research Project, Inscriptions of the Antikythera Mechanism, Almagest 7.1, 2016; open access, CC BY-NC 4.0): the complete PDF in the store, and a UTF-8 extraction of its four \"Transcription and translation\" sections (front dial and parapegma, back dial and back plate, back cover, front cover) in the repo. Later partial re-editions are linked."
+files:
+  - path: iam-2016-transcriptions.grc-eng.txt
+    content: text
+    language: Ancient Greek (Koine), with English translation and apparatus
+    script: Greek, epigraphic Leiden conventions (dots under letters, brackets)
+    coverage: complete
+    coverage_note: "Every inscription edited in IAM 3-6: zodiac and Egyptian calendar scale names, index letters, Parapegma Inscription (PP1 cols. i-ii, PP2 cols. iii-iv, Fragment 28), Metonic, Games, Saros and Exeligmos dial inscriptions, Back Plate Inscription, Back Cover Inscription (parts I and II) and Front Cover Inscription, with the editors' apparatus and translations. Extracted from the PDF text layer: underlining, superscripts and exact layout are lost (see the file header); the commentary sections of the papers are not included."
+    edition: Antikythera Mechanism Research Project (Y. Bitsakis, A. Jones, M. Anastasiou, J. M. Steele, M. Zafeiropoulou, X. Moussas, A. Tselikas et al.), "The Inscriptions of the Antikythera Mechanism", Almagest 7.1 (2016), papers IAM 3 sect. 3.4 (pp. 83-89), IAM 4 sect. 4.4 (pp. 155-168), IAM 5 sect. 5.4 (pp. 232-238), IAM 6 sect. 6.4 (pp. 265-276)
+    edition_year: 2016
+    source_url: https://hdl.handle.net/2451/71597
+    license: This is an open access chapter distributed under a CC BY-NC 4.0 International License.
+    license_class: cc-by-nc
+    license_url: https://creativecommons.org/licenses/by-nc/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/greek-hellenistic/antikythera-mechanism/iam-almagest-7.1-2016-complete.pdf
+    sha256: ff2f44a96651bc545d94ba651b11c83bfe5af79b342a0aeed37092a872f8356e
+    bytes: 105782
+store:
+  - path: raw/greek-hellenistic/antikythera-mechanism/iam-almagest-7.1-2016-complete.pdf
+    content: text
+    language: Ancient Greek (Koine), with English translation and commentary
+    script: Greek, epigraphic Leiden conventions
+    coverage: complete
+    coverage_note: "The whole special issue (311 PDF pages): general preface, historical background, the four edition papers with commentary, and supplementary illustrations. In this compiled PDF the papers run IAM 1, 2, 3, 6, 5, 4, while the printed page numbers follow the journal (IAM 4 = pp. 138-215, IAM 5 = pp. 216-248, IAM 6 = pp. 250-297)."
+    edition: Antikythera Mechanism Research Project, "The Inscriptions of the Antikythera Mechanism", Almagest 7.1 (2016), complete issue as compiled by A. Jones on the NYU Faculty Digital Archive ("IAM Almagest 7.1 2016 Complete.pdf")
+    edition_year: 2016
+    source_url: https://archive.nyu.edu/bitstream/2451/71597/2/IAM%20Almagest%207.1%202016%20Complete.pdf
+    license: This is an open access chapter distributed under a CC BY-NC 4.0 International License.
+    license_class: cc-by-nc
+    license_url: https://creativecommons.org/licenses/by-nc/4.0/
+    retrieved: 2026-12-13
+    derived_from: https://archive.nyu.edu/bitstream/2451/71597/2/IAM%20Almagest%207.1%202016%20Complete.pdf
+    sha256: 35e9774927ca76aa7442f84822759413f405559600f0440b9036b06475afdbf8
+    bytes: 5292997
+links:
+  - citation: Iversen, P. and Jones, A. 'The Back Plate Inscription and eclipse scheme of the Antikythera Mechanism revisited.' Archive for History of Exact Sciences 73 (2019), 469-511.
+    url: https://doi.org/10.1007/s00407-019-00229-9
+    content: edition+translation (Back Plate Inscription only)
+    license: CC BY 4.0 (open access)
+    reason: other
+    note: Newer edition of the Back Plate Inscription, superseding IAM 4 for that text. Openly licensed; the PDF could not be fetched without a browser session, so it is linked.
+  - citation: Freeth, T. and Jones, A. 'The Cosmos in the Antikythera Mechanism.' ISAW Papers 4 (2012).
+    url: http://dlib.nyu.edu/awdl/isaw/isaw-papers/4/
+    content: edition+translation (eleven lines of the Back Cover Inscription on Fragment B, superseded by IAM 5)
+    license: open access
+    reason: duplicate
+  - citation: Freeth, T. 'Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism.' PLoS ONE 9(7) (2014), e103275.
+    url: https://doi.org/10.1371/journal.pone.0103275
+    content: readings of the Saros dial glyphs and Back Plate Inscription (with C. Crowther's transcription)
+    license: CC BY 4.0
+    reason: duplicate
+  - citation: Freeth, T. et al. 'Decoding the Ancient Greek Astronomical Calculator Known as the Antikythera Mechanism.' Nature 444 (2006), 587-591, supplementary information (provisional transcriptions).
+    url: https://doi.org/10.1038/nature05357
+    content: provisional transcriptions of the inscriptions
+    license: copyright (Nature)
+    reason: copyright
+  - citation: Price, D. J. de S. Gears from the Greeks. Transactions of the American Philosophical Society 64.7 (1974).
+    url: null
+    content: earlier transcriptions (after Rehm)
+    license: copyright
+    reason: copyright
+notes: |
+  The Mechanism's texts are inscriptions on the bronze plates and dials (and offset impressions of the cover plates in
+  the corrosion layers), read from CT and PTM imaging; IAM (2016) is the first edition of all of them in full Leiden
+  conventions and is the standard edition. The catalog entry lists only reconstruction studies, not this edition.
+  The repo file was extracted from the PDF's glyph stream (PyMuPDF), which keeps the typesetter's own spaces and the
+  dots under letters in place (2,113 dots below and 115 overlines; pdftotext finds 2,112 and 115 on the same
+  pages). One private-use character (U+E68B) stands for the ὥρα digraph glyph the editors use in the Saros glyph
+  apparatus. A corrigendum (2026-08-09) to IAM 6 corrects only the formulas on pp. 282-283, not the text.
+  Price (1974) gives earlier readings after Rehm's unpublished transcriptions; Rehm's notes are in the Bayerische
+  Staatsbibliothek (Rehmiana III/7).
+checked: false

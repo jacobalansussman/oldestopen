@@ -1,0 +1,47 @@
+id: menaechmus-conic-solutions-two-mean-proportionals-t6
+title: Is every hexagonal number triangular, but not every triangular number hexagonal?
+statement: Every number n(2n-1) with n >= 1 is of the form m(m+1)/2 with m >= 1, but not conversely (3 is triangular and not hexagonal).
+kind: yes-no
+date:
+  earliest: -365
+  latest: -330
+  note: Composition date of the text (catalog menaechmus-conic-solutions-two-mean-proportionals). Menaechmus was a pupil of Eudoxus and an associate of Plato, flourishing in the middle of the 4th century BCE; the anecdote of his reply to Alexander the Great ('in geometry there is one road for all') would place him as Alexander's teacher in the 340s.
+source:
+  text: menaechmus-conic-solutions-two-mean-proportionals
+  author: Menaechmus
+  work: Menaechmus, two mean proportionals by conic sections (in Eutocius) and other testimonia
+  locus: Proclus, In Eucl. 253.16-254.5 Friedlein
+  citation: "Menaechmus, two mean proportionals by conic sections (in Eutocius) and other testimonia, Proclus, In Eucl. 253.16-254.5 Friedlein. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. III. Leipzig: Teubner, 1915."
+  witness: The epigram of Eratosthenes (3rd century BCE), quoted by Eutocius, warns not to 'cut the cone in the triads of Menaechmus'; the two solutions themselves are given by Eutocius, Commentary on Archimedes's Sphere and Cylinder II.1 (early 6th century CE). Other testimonia are in Proclus, Commentary on Euclid I (67.9, 72.23-73.14, 78.8-20, 111.20-23, 254.4-5 Friedlein; 111.20-23 names Menaechmus as discoverer of the conic sections, with Eratosthenes's half-line), Theon of Smyrna (pp. 201-202 Hiller) and Stobaeus.
+  original: |-
+    16	Δεῖ δὲ ἐφιστάνειν καὶ ἐν τούτοις, ὅτι πολλαὶ ἀντι-
+    17	στροφαὶ γίγνονται ψευδεῖς καὶ οὐκ εἰσὶ κυρίως ἀντι-
+    18	στροφαί· οἷον πᾶς ἑξάγωνος ἀριθμὸς τρίγωνός ἐστιν,
+    19	ἀλλ' οὐκ ἔτι ἀληθὲς, ὅτι πᾶς τρίγωνος ἑξάγωνός ἐστιν.
+    20	αἴτιον δὲ ὅτι τὸ μέν ἐστι κοινότερον, τὸ δὲ μερικώτε-
+
+    [Apparatus, p. 253, lines 16-20]
+    19 ἀλλ οὐκ .... ἐστιν om. G, add. C. ‖ ἔτι ἐπαληθὲς M.
+
+    [Friedlein p. 254]
+    1	ρον καὶ κατὰ παντὸς λέγεται μόνον θατέρου θάτερον.
+    2	ἐφ' ὧν δὲ τὸ πρώτως ὑπάρχον καὶ τὸ ᾗ αὐτὸ λαμ-
+    3	βάνεται, ἐπ' ἐκείνων καὶ ἀντιστροφὴ παρακολουθεῖ.
+    4	καὶ ταῦτα οὐδὲ τοὺς περὶ τὸν Μέναιχμον καὶ Ἀμ-
+    5	φίνομον λέληθεν μαθηματικούς.
+  translation: "Many conversions are false: every hexagonal number is triangular, but it is not true that every triangular is hexagonal; this did not escape Menaechmus and Amphinomus."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: hexagonal n(2n-1) is the (2n-1)th triangular number; 3 is triangular, not hexagonal Checked in Lean (OldestOpen.Listed.r1u06.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u06.c21
+  resolution: OldestOpen.Listed.r1u06.c21_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u06.c21_equiv)."

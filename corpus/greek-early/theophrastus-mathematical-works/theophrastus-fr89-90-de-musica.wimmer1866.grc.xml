@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+
+<titleStmt>
+<title xml:lang="lat">Fragmenta varia (13-190)</title>
+<author>Theophrastus</author>
+<editor>Friedrich Wimmer</editor>
+<funder>University of Virginia</funder>
+<respStmt>
+<resp>Published original versions of the electronic texts</resp>
+<orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>  
+<persName role="principal">Gregory Crane</persName>
+<persName role="principal">Leonard Muellner</persName>
+<persName role="principal">Bruce Robertson</persName>
+</respStmt>
+
+<respStmt>
+<resp>Proofreading</resp>
+<orgName>University of Virginia</orgName>
+<persName>Rebecca Frank</persName>
+</respStmt>
+
+<respStmt>
+<resp>CTS conversion</resp>
+<orgName>Perseus Digital Library</orgName>
+<persName>Lisa M. Cerrato</persName>
+</respStmt>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Open Greek and Latin</publisher>
+<idno type="filename">tlg0093.tlg010x09.1st1K-grc1</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+</availability>
+<date>2020-08-12</date>
+</publicationStmt> 
+
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Theophrastus</author>
+<title xml:lang="lat">Theophrasti Eresii Opera, Quae Supersunt, Omnia.</title>
+<editor>
+<persName><name>Friedrich Wimmer</name></persName>
+</editor>
+<imprint>
+<pubPlace>Paris</pubPlace>
+<publisher>A.F. Didot</publisher>
+<date type="printing">1866</date>
+</imprint>
+<biblScope unit="volume"/>
+</monogr>
+<ref target="https://hdl.handle.net/2027/uiug.30112023840660?urlappend=%3Bseq=453">HathiTrust</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+
+<encodingDesc>
+<editorialDecl>
+<quotation marks="none"/>
+<normalization>
+<p></p>
+</normalization>
+<correction>
+<p>Lace 0.6.0. Lace copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison University. Developed through the support of the <ref target="https://nbif.ca/en">NBIF</ref>.</p>
+</correction>
+</editorialDecl>
+<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>    
+
+ <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts fragment and section</p>
+</cRefPattern>
+<cRefPattern n="fragment"  matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts fragment.</p>
+</cRefPattern>
+                    </refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+<language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc>
+<change when="2020-08-12" who="Lisa Cerrato">initial markup of new file</change>
+</revisionDesc>
+</teiHeader>
+
+<!-- Excerpt for Oldest Open (theophrastus-mathematical-works): Theophrastus, fragments 89 and 90 in F. Wimmer's collection (Theophrasti Eresii opera quae supersunt omnia, Paris: Didot, 1866): fr. 89, the long fragment of On Music (Περὶ μουσικῆς) quoted by Porphyry in his commentary on Ptolemy's Harmonics (Wimmer's reference: ed. Wallis pp. 241-244), arguing against those who reduce the intervals of music to numerical ratios; fr. 90, Plutarch's report (Quaestiones convivales I.5, 623a) that Theophrastus in On Music named three origins of music, pain, pleasure and inspiration. Copied verbatim from OGL First1KGreek data/tlg0093/tlg010x09/tlg0093.tlg010x09.1st1K-grc1.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 97, 98 and 99; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text>
+<body>
+<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0093.tlg010x09.1st1K-grc1">
+<!-- source lines 390-407 -->
+<div type="textpart" subtype="fragment" n="89">
+<div type="textpart" subtype="section" n="1"><label rend="center" xml:lang="lat">Fr. 89</label><p rend="indent">Ἔστι γὰρ τὸ γινόμενον κίνημα μελωδητικὸν περὶ τὴν ψυχὴν σφόδρα ἀκριβὲς ὁπόταν φωνῇ ἐθελήσῃ ἑρμηνεύειν αὐτὸ, τρέπει μὲν τήνδε, τρέπει δὲ ἐφʼ ὅσον οἵα τέ ἐστι τὴν ἄλογον τρέψαι καθὸ ἐθέλει. Ἧς τὴν ἀκρίβειάν τινες ἐπεβάλοντο εἰς τοὺς ἀριθμοὺς ἀναπέμπειν κατὰ τοὺς ἐν τούτοις λόγους τὴν ἀκρίβειαν τῶν διαστημάτων γίνεσθαι φήσαντες. Ἕνα γὰρ λόγον εἶναι τοῦ διὰ πασῶν ἔφασαν ὡς καὶ τὸν τοῦ διπλασίονος καὶ τὸν τοῦ διὰ πέντε. Ὡς τὸν τοῦ ἡμιολίου καὶ τὸν τοῦ διὰ τεσσάρων ὡς τὸν τοῦ ἐπιτρίτου, καὶ τῶν ἄλλων διαστημάτων ἁπάντων ὁμοίους, ὥσπερ καὶ τῶν ἄλλων ἀριθμῶν ἑκάστου ἴδιον. Οὕτω τε ἐν ποσότητι τὴν μουσικὴν εἶναι, ἐπειδὴ παρὰ τήνδε αἱ διαφοραί. </p></div>
+<div type="textpart" subtype="section" n="2"><p>Ἃ δὴ λέγοντες συνετώτεροί τισιν ἐφαίνοντο τῶν ἁρμονικῶν καὶ αἰσθήσει κρινόντων, τοῖς τῶν νοητῶν ἀριθμῶν λόγοις ἐπικρίνοντες. Οἳ οὐκ ᾔδεισαν ὅτι, εἰ μέν τι ποσότης ἐστὶν, ἡ διαφορὰ γίγνεται αὕτη παρὰ τὸ ποσότητι διάφορον κἂν μέλος ἢ μέλους μέρος εἴη· ὥστε καὶ ἡ χρόα χρόας ποσότητι διαφέροι, ὅπερ ἀνάγκη κἂν μέλος ἢ μέλους <add>μέρος</add> εἴη, εἴ γε τὸ μέλος καὶ τὸ διάστημα ἀριθμὸς καὶ διὰ τὸν ἀριθμὸν τὸ μέλος καὶ ἡ τοῦδε διαφορά. Καὶ γὰρ εἰ πᾶν διάστημα πλῆθός τι, τὸ δὲ μέλος ἐκ διαφόρων φθόγγων, τὸ μέλος ὅτι ἀριθμὸς τοιόνδε ἂν εἴη. </p></div>
+<div type="textpart" subtype="section" n="3"><p>Ἀλλʼ εἰ μηδὲν ἀλλʼ ἢ ἀριθμὸς, πᾶν ἀριθμητὸν μετέχοι ἂν καὶ μέλους ὅσον καὶ ἀριθμοῦ. Εἰ δ' ὡς τῷ χρώματι συμβέβηκε τὸ πλῆθος ἄλλῳ ὄντι, καὶ τοῖς φθόγγοις, ἔστι τι ἄλλο φθόγγος καὶ ἄλλο τὸ περὶ αὐτὸν πλῆθος. Ἀλλʼ εἰ ἄλλο τι φθόγγος ὁ ἀκουστὸς καὶ ὁ βαρύτερος καὶ ὁ ὀξύτερος, διαφέρουσιν ἀλλήλων ἢ ὡς φθόγγοι ἢ ὡς τὸ πλήθει. Εἰ μὲν <add>ὡς</add> τὸ πλήθει, καί ἐστιν ὁ ὀξύτερος τοιοῦτος τῷ πλείονας ἀριθμοὺς κεκινῆσθαι καὶ ὁ βαρύτερος τῷ ἐλάττους, τί ἄλλο τὸ ἴδιον τῆς φωνῆς ἂν εἴη; πᾶσα γὰρ ἀντιληπτικὴ ἢ κατὰ τὸ ὀξὺ ἢ κατὰ τὸ βαρύ ἐστι· πᾶσα γὰρ φωνή ἐστιν ἧς μὲν ὀξυτέρα ἧς δὲ βαρυτέρα, ὥστε ἧς μὲν ἔλαττον τὸ πλῆθος ἧς δὲ πλεῖον, ὥστε ἀριθμός· οὗ αἰρομένου τί τὸ ἀπολειπόμενον εἴη ἄλλο τι καθὸ φωνή; ἡ φωνὴ δὲ ὀξυτέρα τινὸς ἢ βαρυτέρα ἐστίν· ἔχει τὸ ποσὸν ἡ φωνή· εἰ δὲ ἄλλο τι οὐκ ἔτι ἔσται φωνή τις. </p></div>
+<div type="textpart" subtype="section" n="4"><p>Εἰ δὲ ᾗ φθόγγοι διοίσουσιν οἱ ὀξεῖς καὶ βαρεῖς, οὐκέτι τοῦ πλήθους δεησόμεθα· ἡ γὰρ αὐτῶν φύσει διαφορὰ αὐτάρκης ἔσται εἰς τὴν τῶν μελῶν γένεσιν. Καὶ εἴδησις ἔσται τῶν διαφορῶν. Οὐκέτι γὰρ ἔσονται διαφοραὶ παρὰ τὰ πλήθη ἀλλὰ παρὰ τὴν ἰδιότητα τῶν φωνῶν ὥσπερ ἐν τοῖς χρώμασιν. Οὐδὲ γὰρ χρῶμα ἁπλοῦν ἁπλοῦ χρώματος ποσότητι διαφέρει· ἴσαι γὰρ ἂν εἶεν αἱ ποσότητες· ὥσπερ εἰ συμμιγείη ἢ μέλαν λευκῷ ἴσον ἴσῳ, οὐκ ἂν οἱ τοῦ λευκοῦ ἀριθμοὶ τῶν τοῦ μέλανος πλείους λέγοιντο οὐδʼ ἂν οἱ τοῦ μέλανος τῶν τοῦ λευκοῦ. Οὕτως οὐδὲ τὸ γλυκύπικρον· ἕκαστον γὰρ καθὸ ἐπιτέτακται ἴσον· ἀλλʼ ἔστι τὸ πλῆθος ἐπʼ ἴσον ἐπιτεταγμένον κατὰ τὸ ἴδιον. <pb facs="uiug.30112023840660-1583374486redo_0465"/></p></div>
+<div type="textpart" subtype="section" n="5"><p>Οὕτως οὐδὲ ἡ ὀξεῖα φωνὴ ἐκ πλειόνων συνέστηκεν ἢ πλείους ἀριθμοὺς κινεῖται οὐδὲ ἡ βαρεῖα· οἷόν τε γὰρ ἢ ταύτην λέγειν ἢ κἀκείνην, ἐπειδὴ ἴδιόν τι μέγεθος βαρείας ἐστὶ φωνῆς. Δῆλον δὲ ἐκ τῆς βίας τῆς γεονομένης περὶ τοὺς μελῳδοῦντας· ὡς γάρ τινος δέονται δυνάμεως εἰς τὸ τὴν ὀξεῖαν ἐκφωνῆσαι οὕτω εἰς τὸ τὴν βαρεῖαν φλέγξασθαι. Ἔνθα μὲν γὰρ συνάγουσι τὰ πλεῦρα καὶ τὴν ἀρτηρίαν ἐκτείνουσι <del>διὸ βραχύτερον</del> βίᾳ ἀποστενοῦντες. Ἔνθα δὲ διευρύνουσι τὴν ἀρτηο ρίαν, διὸ βραχύτερον τὸν τράχηλον ποιοῦσι τὸ μῆκος τῆς εὐρύτητος συναγούσης. </p></div>
+<div type="textpart" subtype="section" n="6"><p>Τοιαύτης ἔοικεν ἔν τε τοῖς αὐλοῖς εἰς τὸ ἐμπνεῦσαι βίᾳ τῷ στενωτέρῳ δυνάμεως δεῖν καὶ εἰς τὸ τῷ εὐρυτέρῳ ἵνα πληρωθῇ· καὶ γὰρ δὴ καὶ μᾶλλον ἐν τοῖς αὐλοῖς· ἀπονώτερον γὰρ τὸ ὀξὺ τῷ διὰ τῶν ἄνω γίγνεσθαι τρημάτων· βίας δὲ δεόμενον τὸ βαρὺ καὶ μείζονος εἰ διʼ ὅλου τὸ πνεῦμα πέμποιτο, ὥστε ὅσον μήκους προστίθεται τοσόνδε καὶ πνεύματος ἰσχύος προστίθεται. </p></div>
+<div type="textpart" subtype="section" n="7"><p>Ἐν δὲ ταῖς χορδαῖς τὸ ἴσον κατὰ θάτερον δῆλον· ὅσῳ γὰρ εὐτονωτέρα ἡ τῆς λεπτοτέρας τάσις τοσῷδε ἡ ἀνεῖσθαι δοκοῦσα παχυτέρα, οὕτω τε ὅσῳ ἰσχυρότερος ὁ ἦχος ἐκ τῆς λεπτοτέρας τοσῷδε βαρύτερος ὁ ἕτερος· ἐκ γὰρ μείζονος ὁ πλείων καὶ τοῦ πέριξ ἦχος. Πῶς γὰρ ἂν σύμφωνοι ἐγίγνοντό τινες φθόγγοι εἰ μὴ ἰσότης ἦν; ἀσύγκριτον γὰρ τὸ πλεονάζον, τὸ γὰρ ὑπέρμετρον ὑπὲρ τὴν μῖξιν διάδηλον γίγνεται. Διὸ τοῖς κατὰ τὴν κρᾶσιν ἰσχυροτέροις τὸ ἀνειμένον πλεῖον ἐπιμίγνυται εἰς τὸ ἰσοδυναμῆσαι· </p></div>
+<div type="textpart" subtype="section" n="8"><p>ὥστε ἐστί τις συμφωνία καὶ ἰσότης τῶν ἐξ ὧν γίνεται. Εἰ γὰρ ὁ ὀξὺς πλείους κινοῖτο ἀριθμοὺς, πῶς ἂν συνήχησις γένοιτο; καὶ γὰρ, ὥς φασι, καὶ πορρωτέρω ἀκούεται ὁ ὀξύτερος φθόγγος τῷ πορρωτέρω διὰ τὴν τῆς κινήσεως ὀξύτητα διικνεῖσθαι. Εἰ διὰ τὸ πλῆθος γίγνεται, οὐκ ἄν ποτε γένοιτο σύμφωνος οὗτος πρὸς τὸν βαρὺν, οὔθʼ ὅτε ἀκούεται, εἴ γε ἐν ἀμφοτέροις ἡ συμφωνία, οὔθʼ ὅτε ἐκλείπει ὁ βαρύτερος, ἀνάγκη γὰρ κατὰ τὴν λεληθυῖαν ἔκλειψιν μηκέτʼ ἀκούεσθαι· οὔτε μάλιστα ἄμφω ἀκούονται· καὶ τότε γὰρ ὁ ὀξὺς σφοδρότερός ἐστιν ἅτε οἷός τε ὢν καὶ πόρρω διικνεῖσθαι· φθάνει τε οὖν τὸν βαρὺν καὶ κατισχύει ὥστε σφετερίζεσθαι τὴν αἴσθησιν ἀεὶ <del>μὴ</del> μειονεκτοῦντος τοῦ βαρυτέρου. </p></div>
+<div type="textpart" subtype="section" n="9"><p>Ἀλλʼ ἐπεί ἐστί τι σύμφωνον ἰσότητα δηλοῦν ἀμφοῖν τοῖν φθόγγοιν, ἰσότης ἐστὶ τῶν δυνάμεων διαφέρουσα τῇ ἰδιότητι ἑκατέρα. Τὸ γὰρ ὀξύτερον φύσει ὂν ἐκδηλότερον οὐκ ἰσχυρότερον πορὁ ρωτέρω ἀντιληπτόν ἐστι τοῦ βαρυτέρου, ὥσπερ τὸ λευκὸν ἄλλου του χρώματος, ἤ τι ἕτερον ὃ οὐχὶ τῷ θάτερον ἧττον εἶναι ὁ πέφυκε μᾶλλον ἀντιληπτόν ἐστιν, ἢ τῷ μὴ διὰ τοὺς ἴσους ἀριθμοὺς κινεῖσθαι, ἀλλὰ τῷ μᾶλλον τῷδε ἢ τῶδε ἐπιβάλλειν τὴν αἴσθησιν διὰ τὴν πρὸς τὰ πέριξ ἀνομοιότητα. Οὕτως διικνεῖται μὲν καὶ ὁ βαρύς, ἡ δʼ ἀκοὴ θᾶττον ἀντιλαμβάνεται διὰ τὴν ἰδιότητα τοῦ ὀξέος, οὐ διὰ τὸ ἐν αὐτῷ πλῆθος. </p></div>
+<div type="textpart" subtype="section" n="10"><p>Καὶ γὰρ δή γε εἰ καὶ πορρωτέρω ἐκινεῖτο οὐ διὰ τὸ πλείους κινεῖσθαι ἀριθμοὺς ὁ ὀξύτερος ἀλλὰ διὰ τὸ <pb facs="uiug.30112023840660-1583374486redo_0466"/> σχῆμα· ἐπειδὴ ὁ μὲν ὀξὺς ἦχος πρόσω μᾶλλον φέρεται καὶ ἄνω ὁ δὲ βαρὺς πέριξ κατʼ ἴσον μᾶλλον. Δῆλον δὲ καὶ ἐκ τῶν ὀργάνων· τὸ μὲν γὰρ ὑπόκερας καὶ τὸ σὺν τῷ χαλκώματι περιηχητικώτερα ἅτε τοῦ ἤχου ἴσου περὶ πᾶν γιγνομένου. Καὶ γὰρ εἴ τις ὀξὺν φθεγγόμενος φθόγγον ἅπτοιτο τῆς αὑτοῦ πλευρᾶς, ἔπειτα πάλιν βαρὺν, αἰσθάνοιτο ἂν μᾶλλον ἐπὶ τοῦ βαρέος φθόγγου τῇ χειρὶ τῆς περὶ τὴν πλευρὰν κινήσεως. Κἂν τοῦ ὀργάνου ἅπτηται τῆς χέλυος ἢ τοῦ κέρατος ἢ ἀγκῶνος ὁπότε τὴν λεπτὴν τύπτοι καὶ τὴν τοῦ βαρέος προετικὴν, πάλιν ἐπαίσθοιτο ἂν μᾶλλον τῆς περὶ τὸ κύτος κινήσεως ὁπότε τὴν τοῦ βαρυτέρου τύπτοι ἤχου προετικήν. Εἰς πᾶν γὰρ ὁ βαρὺς φθόγγος διικνεῖται πέριξ, ὁ δὲ ὀξὺς πρόσω ἢ εἰς ὁ βιάζεται ὁ φθεγγόμενος. </p></div>
+<div type="textpart" subtype="section" n="11"><p>Εἰ οὖν ὅσῳ πρόσω κινεῖται ὁ ὀξὺς τοσόνδε περὶ πᾶν κινοῖτο ὁ βαρὺς οὐκ ἂν ἐλάττους κινοῖτο ἀριθμούς· ὅπερ κἀκ τῶν αὐλητικῶν δῆλον· ὁ γὰρ μακρότερος αὐλὸς βαρύτερος ἐν ᾧ πλεῖον τὸ πνεῦμα περὶ ὃ πᾶν ἡ κίνησις. Ἀλλʼ οὐδὲ τάχει ἂν διαφέροι ὁ ὀξύς· προκαυ τελαμβάνετο γὰρ ἂν τὴν ἀκοὴν ὥστε μὴ γίγνεσθαι σύμφωνον· εἰ δὲ γίγνεται ἰστοταχοῦσιν ἄμφω· οὐχὶ οὖν ἀριθμοί τινες ἄνισοι τὸν τῶν διαφορῶν λόγον ποιοῦσιν. Αἱ δὲ φύσει τοιαίδε φωναὶ φύσει συνηρμοσμέναι οὖσαι· οὐδὲ γὰρ τὰ διαστήματα, ὥς τινές φᾶ σιν, αἴτια τῶν διαφορῶν, διὸ καὶ ἀρχαί· </p></div>
+<div type="textpart" subtype="section" n="12"><p>ἐπειδὴ καὶ τούτων παραλειπομένων γίγνεται τάδε αἴτια τοῦ εἶναι οὐχ ὡς ποιοῦντα ἀλλὰ ὡς μὴ κωλύοντα. Οὐδὲ γὰρ ἡ ἐκμέλεια τῆς ἐμμελείας αἰτία· ἐπειδὴ οὐκ ἂν γένοιτο ἐμμέλεια εἰ μὴ ἡ ἐκμέλεια παραπέμποιτο. Οὐδʼ ἄν τι ἄλλο ἐπιστημονικὸν γένοιτο εἰ μὴ τοὐναντίον ἀνεπίστημον τοῦ ἐπιστήμονος, ἀλλὰ παραπεμπόμενον, τοῦ μὴ κωλύειν. </p></div>
+<div type="textpart" subtype="section" n="13"><p>Ὥστʼ οὐδὲ τὰ ὁιαστήματα τοῦ μέλους αἴτια ὡς ποιοῦντα ἀλλʼ ὡς μὴ κωλύοντα. Εἰ γάρ τις ἅμα φθέγγοιτο κατὰ τὸ συνεχὲς καὶ τοὺς μεταξὺ τόπους, ἆρʼ οὖν ἐκμελῆ ποιοῖτο φωνήν; ὧν οὖν μὴ παραπεμπομένων ἐκμέλεια γίγνοιτο ἂν οὐχὶ λειφθεῖεν κωλυσόντων. Μέγα οὖν ὄφελος τὸ περιίστασθαι ταύταις τὴν μελῳδίαν, ὥστε ἀνευρίσκειν τοὺς συνηρμοσμένους πρὸς ἀλλήλους φθόγγους· ἀλλʼ οὗτοι μὲν αἴτιοι τοῦ μέλους ὄντες, τὰ δὲ διαστήματα παραπεμπόμενα ἐπιδηλούμενα ἐκμελείας αἴτιά ἐστιν· ἧς καὶ ἀρχαὶ λέγοιντʼ ἂν οὐχὶ τῆς ἐμμελοῦς φωνῆς. </p></div>
+<div type="textpart" subtype="section" n="14"><p>Οὔτʼ οὖν τὰ διαστήματα αἴτια τῆς ἐμμελείας ἀλλὰ βλαπτικὰ αὐτῆς φαινόμενά γε· οὔτε οἱ ἀριθμοὶ αἴτιοι τῇ ποσότητι διαφέρειν ἀλλήλων τοὺς φθόγγους· κατʼ ἄλλο γὰρ ἴσοι εὑρίσκονται οἱ βαρεῖς τοῖς ὀξέσι καθὸ καὶ ὁ πόνος ἴσος κατὰ τοὐναντίον· οὐ γὰρ ἧττον τῶν τοὺς ὀξεῖς φθόγγους φθεγγομένων οἱ τοὺς βαρεῖς πονοῦσι βιαζόμενοι εἰς τοὐναντίον πάλιν. Μία δὲ φύσις τῆς μουσικῆς, κίνησις τῆς ψυχῆς ἡ κατὰ ἀπόλυσιν γιγνομένη τῶν διὰ τὰ πάθη κακῶν. <bibl xml:lang="eng">(Porphyr. ad Ptolemaei Harmonica ed. Wallis p. 241-244.)</bibl></p></div>
+</div>
+<div type="textpart" subtype="fragment" n="90">
+<div type="textpart" subtype="section" n="1"><label rend="center" xml:lang="lat">Fr. 90</label><p rend="indent"><pb facs="bub_gb_6dXhmh761sYC_0477"/>Θ. περὶ μουσικῆς ἀρχὰς μουσικῆς τρεῖς εἶναι λέγει, λύπην ἡδονὴν ἐνθουσιασμὸν, ὡς ἑκάστου τούτων παρατρέποντος ἐκ τοῦ συνήθους καὶ ἐγκλίνοντος τὴν φωνήν. <bibl xml:lang="eng">(Plut. Qu. Sympos. P. 623.)</bibl></p></div></div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

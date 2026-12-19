@@ -1,0 +1,51 @@
+id: hero-metrica-iii-14
+title: Can a line from a point on a side of a polygon divide it in a given ratio?
+statement: For a convex polygon (convex hull of finitely many points with interior), a point H on its boundary and a given ratio of two lengths, some line through H and a point constructible from the data divides the polygon into closed parts with areas in that ratio, both positive.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.14
+  citation: "Hero of Alexandria, Metrica, III.14. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιδ. Ἑξῆς δὲ δείξομεν, ὡς δεῖ πολυπλεύρου εὐθυγράμμου
+
+    δοθέντος καὶ σημείου ἐπὶ μιᾶς αὐτοῦ πλευρᾶς
+    διαγαγεῖν ἀπὸ τοῦ σημιείου εὐθεῖαν διαιροῦσαν τὸ
+    χωρίον ἐν τῷ δοθέντι λόγῳ· ἔστω τὸ δοθὲν χωρίον
+    τὸ ΑΒΓ∠ΕΖ, τὸ δὲ δοθὲν σημεῖον ἐπὶ μιᾶς
+    αὐτοῦ πλευρᾶς ἔστω τὸ Η· καὶ διήχθω ἡ ΗΘ διαιροῦσα
+
+    τὸ ΑΒΓ∠ΕΖ ἐν τῷ δοθέντι λόγῳ· ἐπεὶ οὖν
+    λόγος ἐστὶν τοῦ ΑΒΘΗΖ χωρίου πρὸς τὸ ΗΘΓ∠Ε
+    δοθείς, καὶ συνθέντι ἄρα λόγος ἐστὶν τοῦ ΑΒΓ∠ΕΖ
+    πρὸς τὸ ΗΘΓ∠Ε δοθείς· δοθὲν δὲ τὸ ΑΒΓ∠ΕΖ.
+    δοθὲν ἄρα καὶ τὸ ΗΘΓ∠Ε ὧν τὸ ΗΓ∠Ε δοθέν
+
+    ἐστι· λοιπὸν ἄρα τὸ ΗΘΓ τρίγωνον δοθέν ἐστιν. καὶ
+    ἔστιν αὐτοῦ διπλάσιον, καθέτου ἀχθείσης τῆς ΗΚ ἐπὶ
+    τὴν ΓΒ, τὸ ὑπὸ ΓΘ ΗΚ. καὶ ἔστι δοθεῖσα ἡ ΗΚ·
+    δοθεῖσα ἄρα καὶ ἡ ΓΘ. δοθὲν ἄρα τὸ Θ· θέσει ἄρα
+    1 δοθε …
+  translation: Next we shall show how, given a polygonal rectilinear figure and a point on one of its sides, to draw from the point a straight line dividing the area in the given ratio. Let the area be ABΓΔEZ and the point H ... (analysis and synthesis by applying the remaining area to the perpendicular HK).
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Metrica, III.14).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u36.c02
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Both sides said the same in different encodings (ordered vertex list vs finset hull); main re-encoded as hull/frontier so the equivalence is definitional (R13). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u36.Fidelity.c02_equiv).'

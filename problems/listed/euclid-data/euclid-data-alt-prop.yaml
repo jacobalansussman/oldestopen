@@ -1,0 +1,37 @@
+id: euclid-data-alt-prop
+title: If two lines contain a given area in a given angle and the square on the greater exceeds the square on the less by a given area, is each given?
+statement: "For equal non-degenerate angles ABC, A'B'C' with parallelograms of equal area, BA > BC, B'A' > B'C' and BA^2 - BC^2 = B'A'^2 - B'C'^2: BA = B'A' and BC = B'C'."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data, demonstrationes alterae p. 220 (prop. found after scholium 175 in P, Vat.)
+  citation: "Euclid, Data, Data, demonstrationes alterae p. 220 (prop. found after scholium 175 in P, Vat.). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δύο εὐθεῖαι δοθὲν χωρίον περιέχωσιν ἐν δεδο-
+
+     μένῃ γωνίᾳ, τὸ δὲ ἀπὸ τῆς μείζονος τοῦ ἀπὸ τῆς
+    ἐλάσσονος δοθέντι μεῖζον ᾖ, καὶ ἑκατέρα αὐτῶν ἔσται
+    δοθεῖσα.
+  translation: If two straight lines contain a given area in a given angle, and the square on the greater is greater than the square on the less by a given area, each of them will be given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data, demonstrationes alterae p. 220 (prop. found after scholium 175 in P, Vat.)). Checked in Lean (OldestOpen.Listed.r2u04.c14_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u04.c14
+  resolution: OldestOpen.Listed.r2u04.c14_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "additional proposition transmitted in P and Vat. only Listed by one reader in December 2026; the attribution and the status have not been checked independently. Additional proposition transmitted in P and Vat. only. Data 'given' is formalised as: any two figures agreeing in all the given data agree in the sought thing. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u04.Fidelity.c14_equiv)."

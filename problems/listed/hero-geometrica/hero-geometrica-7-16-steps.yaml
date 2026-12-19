@@ -1,0 +1,32 @@
+id: "hero-geometrica-7-16-steps"
+title: "Working: Right triangle with area 600 fathoms and height 30: base 1200/30 = 40; hypotenuse root of 900 + …"
+statement: "Each of these steps, as the text states it, holds: (1) 2 x 600 = 1200 [2*600 = 1200] (7.16); (2) 1200 : 30 = 40 [1200/30 = 40] (7.16); (3) 900 + 1600 = 2500 [30*30 + 40*40 = 2500] (7.17); (4) V2500 = 50 [sqrt(2500) = 50] (7.17)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "7.16-17 (p. 218)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 7.16-17 (p. 218). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein rechtwinkliges Dreieck, dessen Rauminhalt — 600 16\n  Klafter, die Kathete — 30 Klafter; zu finden sowohl seine\n  Grundlinie als die Hypotenuse. Mache so: 2 »« Rauminhalt\n=  1200, 1200: Kathete = 40; so viel Klafter ist die Grund-\n|  linie. Ebenso auch die Hypotenuse zu finden. Multipliziere 17\n  die Kathete mit sich selbst; macht 900; und die Grundlinie\n  mit sich selbst; macht 1600; 900 + 1600 — 2500; V/2500\n  — 50; so viel Klafter ist die Hypotenuse."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r035_steps_true)."
+  year: null
+  note: "Problem: Right triangle with area 600 fathoms and height 30: base 1200/30 = 40; hypotenuse root of 900 + 1600, i.e. 50."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r035_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r035_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

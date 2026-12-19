@@ -1,0 +1,42 @@
+id: susa-tms-02-r1
+title: Is the area of the 7-gon 4 times the square of its side less one twelfth?
+statement: "For every side s > 0, the area of the regular heptagon, 7 s^2 / (4 tan(pi/7)), equals 4 s^2 - (4 s^2)/12 = 3;40 s^2. Refuted: tan(pi/7) > 21/44, so the true area is about 3.634 s^2."
+kind: yes-no
+date:
+  earliest: -1894
+  latest: -1595
+  note: Composition date of the text (catalog susa-tms-02). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian.
+source:
+  text: susa-tms-02
+  author: null
+  work: "Susa mathematical text 2 (TMS II): regular hexagon and heptagon"
+  locus: reverse L1-L3
+  citation: "Susa mathematical text 2 (TMS II): regular hexagon and heptagon, reverse L1-L3. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 2, pp. 23-24, pl. II-III."
+  witness: The tablet itself, Louvre Sb 13088 (121 x 119 x 26 mm).
+  original: |-
+    (L1) [s]ag-7 a-na 4 te-[şi]-ip-ma
+    (L2) ší-in-šé-ra-ti
+    (L3) ta-na-as-sà-ah-ma a-šà
+  translation: (The square of the side of) the 7-gon multiply by 4, take away one twelfth, and the area (you see).
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: approximation: the true area is (7/4)cot(pi/7) s^2 = 3.634 s^2, the rule gives 3.667 s^2; the reading 'square of a side' is the editors' interpretation Checked in Lean (OldestOpen.Listed.r1u01.c34_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u01.c34
+  resolution: OldestOpen.Listed.r1u01.c34_false
+  fidelity: passed
+  reading: restored
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. An approximation rule; 'square of the side' is the editors' reading. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r1u01.c34_equiv)."

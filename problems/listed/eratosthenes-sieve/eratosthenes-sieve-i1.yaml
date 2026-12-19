@@ -1,0 +1,37 @@
+id: eratosthenes-sieve-i1
+title: Which numbers does each measurer strike, by Iamblichus' account?
+statement: For the measurer in place k >= 1, struck indices (k-1)+(2k+1)j are 2k+1 apart, it divides each struck number, and the (j+1)-th is row(k-1)*row(j).
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: Iamblichus, In Nic. p. 39-40 Pistelli
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), Iamblichus, In Nic. p. 39-40 Pistelli. Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    Ἵνα δὲ τάξει πάντας ἡμεῖς τοὺς δευτέρους καὶ συνθέτους καθ’ ἑαυτούς τε καὶ πρὸς ἀλλήλους εἰδῶμεν γεννᾶν, καὶ μέτρα αὐτῶν καὶ τὰ ἀντιπαρονομαζόμενα μέρη ὅσα ἂν ᾖ, ἔφοδον τοιαύτην τιν’ ἰστέον, ἥτις ὡσανεὶ κόσκινον τοὺς μὲν τοιούτους ἐντὸς τοῦ λόγου καθέξει, τοὺς δὲ λοιποὺς, δηλονότι πρώτους καὶ ἀσυνθέτους, ὥσπερ ἐκβόλους ἀποχωρίσει. στοιχηδὸν εὐτάκτους τοὺς ἀπὸ τριάδος περισσοὺς ἐφεξῆς ὡς ὅτι μάλιστα ἐπὶ μήκιστον ἐκθοῦ, καὶ τῷ πρώτῳ πειρώμενος μετρεῖν πληρούντως τῶν ἐφεξῆς δυνήσῃ τοὺς δύο μέσους παραλιπόντας ἐπ’ ἄπειρον,
+
+    [page 40]
+
+    τῷ δὲ δευτέρῳ τοὺς τέσσαρας μέσους διαλείποντας, τῷ δὲ τρίτῳ τοὺς ἕξ καὶ τετάρτῳ τοὺς ὀκτὼ καὶ ἁπλῶς ἑκάστῳ τοὺς δι- πλασίους τῆς ἑαυτοῦ τάξεως διαλείποντας. ἐκ δὴ …
+  translation: Set out in a row the odd numbers from 3 in order, as long as possible; trying to measure with the first, you will be able to measure fully those of the following that leave two between, without end; with the second those leaving four between; with the third six, with the fourth eight, and in general with each those leaving between double its own place.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary, as s5 Checked in Lean (OldestOpen.Listed.r3u16.c39_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c39
+  resolution: OldestOpen.Listed.r3u16.c39_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'same rule as s1-s5, reported by Iamblichus Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main added "only" (R4) and omitted the multiplier clause (three times, five times ...) stated in the cited lines (R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c39_equiv).'

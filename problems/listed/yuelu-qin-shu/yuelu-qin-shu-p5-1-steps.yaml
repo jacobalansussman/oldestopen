@@ -1,0 +1,32 @@
+id: "yuelu-qin-shu-p5-1-steps"
+title: "Working: Grain conversion rules as denominator and numerator: husked millet to wheat x3/2, wheat to husked …"
+statement: "Each of these steps, as the text states it, holds: (1) 米求麥倍母三實；麥求米三母倍實 [3/2*2/3 = 1]; (2) 粟求麥十母九實；麥求粟九母十實 [9/10*10/9 = 1]; (3) 米求粟三母五實；粟求米五母三實 [5/3*3/5 = 1]; (4) 粺求米九母十實；米求粺十母九實 [10/9*9/10 = 1]; (5) 粺求粟廿七母五十實；粟求粺五十母廿七實 [50/27*27/50 = 1]; (6) 粟求粺 = 粟求米 then 米求粺 [3/5*9/10 = 27/50]; (7) 毇求米八母十實；米求毇十母八實 [10/8*8/10 = 1]; (8) 粺求毇九母八實；毇求粺八母九實 [8/9*9/8 = 1]; (9) 稻米求毇粲米三母倍實；毇求稻米倍母三實 [2/3*3/2 = 1]; (10) 粟求毇五十母廿四實；毇求粟廿四母五十實 [24/50*50/24 = 1]; (11) 粟求毇 = 粟求粺 then 粺求毇 [27/50*8/9 = 24/50]; (12) 粟求麥 = 粟求米 then 米求麥 [3/5*3/2 = 9/10]."
+kind: "yes-no"
+date:
+  earliest: -250
+  latest: -206
+  note: "Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …"
+source:
+  text: "yuelu-qin-shu"
+  author: null
+  work: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers)"
+  locus: "Zhou-Dauben 2025 Problem 5.1, slip 84(0971)-88(0974)"
+  citation: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers), Zhou-Dauben 2025 Problem 5.1, slip 84(0971)-88(0974). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011."
+  witness: "The bamboo slips themselves."
+  original: "以米求麥，倍母三𬥒(實)；84(0971)壹以麥求米，三母倍𬥒(實)。84(0971)貳以粟求麥，十母九𬥒(實)；\n  84(0971)叁以麥求粟，九母十𬥒(實)。84(0971)肆以米求粟，三母五𬥒(實)；85(0823)壹以粟求米，五母三\n  𬥒(實)。85(0823)貳以粺求米，九母十𬥒(實)；85(0823)叁以米求粺，十母九𬥒(實)。85(0823)肆以粺求粟，\n  廿七母五十𬥒(實)；86(0853)壹以粟求粺，五十母廿七𬥒(實)。86(0853)貳以毁(毇)求米，八母十𬥒(實)；\n  86(0853)叁以米求毁(毇)，十母八𬥒(實)。86(0853)肆以粺求毁(毇)，九母八𬥒(實)；87(0756)壹以毁(毇)求\n  粺，八母九𬥒(實)。87(0756)貳以稻米求毁(毇)粲米，三母倍𬥒(實)；87(0756)叁以毁(毇)求稻米，倍母\n  三𬥒(實)。87(0756)肆以粟求毁(毇)，五十母廿四𬥒(實)；88(0974)壹以毁(毇)求粟，廿四母五十𬥒(實)。\n  88(0974)貳"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YueluQinShu.r031_steps_true)."
+  year: null
+  note: "Problem: Grain conversion rules as denominator and numerator: husked millet to wheat x3/2, wheat to husked x2/3, unhusked to wheat x9/10, ..., unhusked to hui x24/50, hui to unhusked x50/24."
+lean:
+  statement: "OldestOpen.Calc.YueluQinShu.r031_steps"
+  resolution: "OldestOpen.Calc.YueluQinShu.r031_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "18 rules in 9 inverse pairs; steps check each pair and the consistency of the chain Listed by one reader in December 2026; the attribution and the status have not been checked independently."

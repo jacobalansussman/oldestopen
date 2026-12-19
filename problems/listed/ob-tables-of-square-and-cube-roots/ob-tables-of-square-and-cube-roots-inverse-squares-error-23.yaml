@@ -1,0 +1,39 @@
+id: "ob-tables-of-square-and-cube-roots-inverse-squares-error-23"
+title: "Wrong step (l. 85): (2.25-)e = (1.25) ib₂-si₈"
+statement: "As the source has it: (2.25-)e = (1.25) ib₂-si₈ [85*85 = 145] (l. 85). Problem: Table of square roots: n squared (as 'n-e') followed by 'n ib2-si8' (n is the equal side), for n = 1 to 59, then 60 to 90 with sides written 1.01 to 1.30."
+kind: "yes-no"
+date:
+  earliest: -2000
+  latest: -1600
+  note: "Composition date of the text (catalog ob-tables-of-square-and-cube-roots). Range of the school copies. The cube-root table IM 92224 from Tulul Khatab is classed as Early Old Babylonian by CDLI."
+source:
+  text: "ob-tables-of-square-and-cube-roots"
+  author: null
+  work: "Old Babylonian tables of squares, square roots and cube roots"
+  locus: "Q002476, lines 1-90a"
+  citation: "Old Babylonian tables of squares, square roots and cube roots, Q002476, lines 1-90a. Edition named in the catalog: Neugebauer, O. Mathematische Keilschrift-Texte I. Berlin: Springer, 1935, pp. 68-73 (tables of squares, roots and cubes)."
+  witness: "School tablets from Nippur (Istanbul, Jena, Philadelphia), Kish, Larsa, Mari, the Diyala sites and elsewhere, and unprovenanced copies; counted in the group entries."
+  original: "1. ; 1-e ; 1 ib₂-si₈\n2. ; 4-e ; 2 ib₂-si₈\n3. ; 9-e ; 3 ib₂-si₈\n4. ; 16-e ; 4 ib₂-si₈\n5. ; 25-e ; 5 ib₂-si₈\n6. ; 36-e ; 6 ib₂-si₈\n7. ; 49-e ; 7 ib₂-si₈\n8. ; (1.04-)e ; 8 ib₂-si₈\n9. ; (1.21-)e ; 9 ib₂-si₈\n10. ; (1.40-)e ; 10 ib₂-si₈\n11. ; (2.01-)e ; 11 ib₂-si₈\n12. ; (2.24-)e ; 12 ib₂-si₈\n13. ; (2.49-)e ; 13 ib₂-si₈\n14. ; (3.16-)e ; 14 ib₂-si₈\n15. ; (3.45-)e ; 15 ib₂-si₈\n16. ; (4.16-)e ; 16 ib₂-si₈\n17. ; (4.49-)e ; 17 ib₂-si₈\n18. ; (5.24-)e ; 18 ib₂-si₈\n19. ; (6.01-)e ; 19 ib₂-si₈\n20. ; (6.40-)e ; 20 ib₂-si₈\n21. ; (7.21-)e ; 21 ib₂-si₈\n22. ; (8.04-)e ; 22 ib₂-si₈\n23. ; (8.49-)e ; 23 ib₂-si₈\n24. ; (9.36-)e ; 24 ib₂-si₈\n25. ; (10.25-)e ; 25 ib₂-si₈\n26. ; (11.16-)e ; 26 ib₂-si₈\n27. ; (12.09-)e ; 2 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ObTablesOfSquareAndCubeRoots.r002_error23_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.ObTablesOfSquareAndCubeRoots.r002_error23"
+  resolution: "OldestOpen.Calc.ObTablesOfSquareAndCubeRoots.r002_error23_false"
+  fidelity: "unchecked"
+  reading: "as-written"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: wrong as the source has it. 91 rows. Steps give rows 1-20, line 60 (the pattern restarts at 1), the last five rows (86-90, 90a) and every row that fails the check (80, 85, 90a). All other rows 21-90 hold (n squared in sexagesimal, trailing places dropped where needed). Row 90a: side 1.02.01 (3721) with square 1.02.03.01, whose true square is 1.04.06.04.01; floating value used. Row 85 …"
+other_formalizations: []
+notes: "91 rows. Steps give rows 1-20, line 60 (the pattern restarts at 1), the last five rows (86-90, 90a) and every row that fails the check (80, 85, 90a). All other rows 21-90 hold (n squared in sexagesimal, trailing places dropped where needed). Row 90a: side 1.02.01 (3721) with square 1.02.03.01, whose true square is 1.04.06.04.01; floating value used. Row 85 gives 2.25 for 7225 = 2.00.25; row 80 gives 1.44.40 for 6400 = 1.46.40. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

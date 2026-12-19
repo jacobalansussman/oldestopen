@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+         	<title>A Discourse Concerning Socrates's Daemon</title>
+            <author>Plutarch</author>
+            <editor>William W. Goodwin</editor>
+         	<editor role="translator">Thomas Creech</editor>
+         	<sponsor>Perseus Project, Tufts University</sponsor>
+         	<principal>Gregory Crane</principal>
+         	<respStmt>
+         		<resp>Prepared under the supervision of</resp>
+         		<name>Lisa Cerrato</name>
+         		<name>Rashmi Singhal</name>
+         		<name>Bridget Almas</name>
+         		<name>Angelia Hanhardt</name>
+         		<name>Michael Konieczny</name>
+         	</respStmt>
+         	<funder n="org:NEH">The National Endowment for the Humanities</funder>
+            <respStmt>
+               <persName>Sophia Elzie</persName>
+               <orgName>Center for Hellenic Studies</orgName>
+               <resp>CTS conversion</resp>
+            </respStmt>
+         </titleStmt>
+      	<publicationStmt>
+      		<publisher>Trustees of Tufts University</publisher>
+      		<pubPlace>Medford, MA</pubPlace>
+      		<authority>Perseus Project</authority>
+      		<date type="release" when="2010-12-13">Perseus 4.0</date>
+      	   <idno type="filename">tlg0007.tlg109.perseus-eng2.xml</idno>
+      	  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+      	</publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Plutarch</author>
+                  <title>Plutarch's Morals.</title>
+                  <respStmt>
+                     <resp>Translated from the Greek by several hands. Corrected and revised	by</resp>
+                     <name>William W. Goodwin, PH. D.</name>
+                  </respStmt>
+                  <imprint>
+                     <pubPlace>Boston</pubPlace>
+                     <publisher>Little, Brown, and Company</publisher>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>Press of John Wilson and Son</publisher>
+                     <date>1874</date>
+                  </imprint>
+                  <biblScope unit="volume">2</biblScope>
+               </monogr>
+            	<ref target="https://archive.org/details/plutarchsmoralst02plutuoft/page/378">The Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      	<editorialDecl>
+      		<quotation marks="none"/>
+      		<correction method="silent">
+      			<p>optical character recognition</p>
+      		</correction>
+      	</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+         <refsDecl n="CTS">
+         	<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+         		<p>This pointer pattern extracts section.</p>
+         	</cRefPattern>
+            
+         </refsDecl>
+      	<!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>-->
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+         	<language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      	<change who="GRC" when="2006">tagging</change>
+      	<change who="Sophia Elzie" when="2010-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt: Plutarch, A Discourse concerning Socrates s Daemon, section 7, in the translation of Thomas Creech revised by W. W. Goodwin (Plutarch s Morals, 1874-1878). Source lines 120-121 copied verbatim from canonical-greekLit tlg0007.tlg109.perseus-eng2.xml, inside the source teiHeader and wrapper tags. -->
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg109.perseus-eng2">
+      	<div n="urn:cts:greekLit:tlg0007.tlg109.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 120-121 -->
+<div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg109.perseus-eng2" type="textpart" n="7"> 
+<p rend="indent">Well, said Phidolaus, when he comes we will entertain him; but at the present, Simmias, if you know any thing more of those letters about which we were talking, pray let us have it; for it is said that the Egyptian priests took into consideration the writing of a certain table which Agesilaus had from us when he opened Alcmena’s tomb. As for the table, replied Simmias, I know nothing of it; but Agetoridas the Spartan came to Memphis with letters from Agesilaus to Chonouphis the priest, whilst I, Plato, and Ellopio the Peparethian, studied together at his house. He came by order of the king, who enjoined Chonouphis, if he understood the writing, to send him the interpretation with all speed. And he in three days’ study, having collected all the different sorts of characters that could be found in the old books, wrote back to the king and likewise told us, that the writing enjoined the Greeks to institute games in honor of the Muses; that the characters were such as were used in the time of Proteus, and that Hercules, the son of Amphitryo, then learned them; and that the Gods by this admonished the Greeks to live peaceably and at quiet, to contend in philosophy to the honor of the Muses, and, laying aside their arms, to determine what is right and just by reason and discourse. We then thought that Chonouphis spoke right; and that opinion was confirmed when, as we were sailing from Egypt, about Caria some Delians met us, who desired Plato, being well skilled in geometry, to solve an odd oracle lately delivered by Apollo. The oracle was this: <q>Then the Delians and all the other Greeks should enjoy some respite from their present evils, when they had doubled the altar at Delos.</q> They, not comprehending <pb xml:id="v.2.p.386"/> the meaning of the words, after many ridiculous endeavors (for each of the sides being doubled, they had framed a body, instead of twice, eight times as big) made application to Plato to clear the difficulty. He, calling to mind what the Egyptian had told him, said that the God was merry upon the Greeks, who despised learning; that he severely reflected on their ignorance, and admonished them to apply themselves to the deepest parts of geometry; for this was not to be done by a dull short-sighted intellect, but one exactly skilled in the natures and properties of lines; it required skill to find the true proportion by which alone a body of a cubic figure can be doubled, all its dimensions being equally increased. He said that Eudoxus the Cnidian or Helico the Cyzicenian might do this for them; but that was not the thing desired by the God; for by this oracle he enjoined all the Greeks to leave off war and contention, and apply themselves to study, and, by learning and arts moderating the passions, to live peaceably with one another, and profit the community.</p> </div> 
+</div></body></text>
+</TEI>

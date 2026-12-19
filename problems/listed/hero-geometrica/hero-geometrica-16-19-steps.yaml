@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-19-steps"
+title: "Working: Isosceles trapezia: top 4, base 16, legs 10 gives height root of 100 - 36 = 8, area 10 x 8 = 80 = 40 …"
+statement: "Each of these steps, as the text states it, holds: (1) 16 - 4 = 12, 1/2 = 6 [(16 - 4)/2 = 6] (16.19); (2) 100 - 36 = 64 [100 - 6*6 = 64] (16.19); (3) V64 = 8 [sqrt(64) = 8] (16.19); (4) 4 + 16 = 20, 1/2 = 10, 10 x 8 = 80 [(4 + 16)/2*8 = 80] (16.19); (5) 4 x 8 = 32 [4*8 = 32] (16.20); (6) 3 x 8 = 24 [6/2*8 = 24] (16.20); (7) 32 + 24 + 24 = 80 [32 + 24 + 24 = 80] (16.20); (8) 18 - 2 = 16, 1/2 = 8 [(18 - 2)/2 = 8] (16.21); (9) 100 - 64 = 36, V36 = 6 [sqrt(100 - 64) = 6] (16.21); (10) 2 + 18 = 20, 10 x 6 = 60 [(2 + 18)/2*6 = 60] (16.21); (11) 2 x 6 = 12 [2*6 = 12] (16.22); (12) 4 x 6 = 24 [8/2*6 = 24] (16.22)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.19-22 (p. 310-314)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.19-22 (p. 310-314). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichsehenkliges Trapez, dessen Scheitellinie — 4\n  Klafter, die Grundlinie aber — 16 Klafter und jede der\n  gleichen Seiten — 10 Klafter; zu finden seine Kathete.\n  Grundlinie —- Scheitellinie oder 16 —-4 — 12;  12«12 — 6;\n  6 »« 6 — 36; 10 der einen Seite X 10 = 100; 100—- 36\n  — 64; / 64 = 8; und es ist die Kathete so viel Schoinien.\n  Und den Flächeninhalt zu finden. Mache so: Scheitellinie +\n  Grundlinie oder 4 + 16 = 20;!» x 20— 10; 102«8  der\n  Kathete — 80; und es ist der Flächeninhalt UIDES gleich-\n  schenkligen M os — 80 Schoinien. j »« 80 — 40; und\n  er ist 40 Modien Land.\n  Dasselbe gleichschenklige Trapez in drei Stücke geteilt,  8\n  fer\n\n  nämlich in ein rechtwinkliges Par …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r100_steps_true)."
+  year: null
+  note: "Problem: Isosceles trapezia: top 4, base 16, legs 10 gives height root of 100 - 36 = 8, area 10 x 8 = 80 = 40 modii (= rectangle 32 + two triangles 24); top 2, base 18, legs 10 gives height 6, area 60 = 30 modii (= 12 + 24 + 24)."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r100_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r100_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

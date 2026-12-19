@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Μένων</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1903</date>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb03platuoft/page/480/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)"
+				replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+				<p>This pointer pattern extracts section</p>
+			</cRefPattern>
+		</refsDecl>
+			
+			<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Μένων</persName></person>
+		<person><persName>Σωκράτης</persName></person>
+		<person><persName>Παῖς Μένωνος</persName></person>
+		<person><persName>Ἄνυτος</persName></person>
+	</particDesc>
+</profileDesc>
+		
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-07-10" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+    <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-meno-geometrical-passages): Plato, Meno 81e-87e (J. Burnet, Platonis Opera vol. III, Oxford 1903), the Perseus sections 82-87, copied verbatim from canonical-greekLit data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml. It contains both catalogued passages: the doubling of the square with the slave boy (82b-85b) and the geometers' method of hypothesis, whether a given area can be inscribed as a triangle in a given circle (86e-87b). 81e-82b, 85b-86e (the recollection argument that joins the two passages) and 87b-87e are context. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 104-106 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg024.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg024.perseus-grc2" type="edition" xml:lang="grc"> 
+<!-- source lines 526-899 -->
+<div type="textpart" subtype="section" resp="perseus" n="82">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ ἄρτι εἶπον, ὦ Μένων, ὅτι πανοῦργος εἶ, καὶ <milestone n="82" unit="page"/><milestone unit="section" resp="Stephanus" n="82a"/> νῦν ἐρωτᾷς εἰ ἔχω σε διδάξαι, ὃς οὔ φημι διδαχὴν εἶναι ἀλλʼ ἀνάμνησιν, ἵνα δὴ εὐθὺς φαίνωμαι αὐτὸς ἐμαυτῷ τἀναντία λέγων.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> οὐ μὰ τὸν Δία, ὦ Σώκρατες, οὐ πρὸς τοῦτο βλέψας εἶπον, ἀλλʼ ὑπὸ τοῦ ἔθους· ἀλλʼ εἴ πώς μοι ἔχεις ἐνδείξασθαι ὅτι ἔχει ὥσπερ λέγεις, ἔνδειξαι.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ ἔστι μὲν οὐ ῥᾴδιον, ὅμως δὲ ἐθέλω προθυμηθῆναι σοῦ ἕνεκα. ἀλλά μοι προσκάλεσον τῶν πολλῶν <milestone unit="section" resp="Stephanus" n="82b"/> ἀκολούθων τουτωνὶ τῶν σαυτοῦ ἕνα, ὅντινα βούλει, ἵνα ἐν τούτῳ σοι ἐπιδείξωμαι.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ γε. δεῦρο πρόσελθε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> Ἕλλην μέν ἐστι καὶ ἑλληνίζει;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ γε σφόδρα, οἰκογενής γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πρόσεχε δὴ τὸν νοῦν ὁπότερʼ ἄν σοι φαίνηται, ἢ ἀναμιμνῃσκόμενος ἢ μανθάνων παρʼ ἐμοῦ.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀλλὰ προσέξω.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰπὲ δή μοι, ὦ παῖ, γιγνώσκεις τετράγωνον χωρίον ὅτι τοιοῦτόν ἐστιν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἔγωγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔστιν οὖν <milestone unit="section" resp="Stephanus" n="82c"/> τετράγωνον χωρίον ἴσας ἔχον τὰς γραμμὰς ταύτας πάσας, τέτταρας οὔσας;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐ καὶ ταυτασὶ τὰς διὰ μέσου ἐστὶν ἴσας ἔχον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν εἴη ἂν τοιοῦτον χωρίον καὶ μεῖζον καὶ ἔλαττον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ οὖν εἴη αὕτη ἡ πλευρὰ δυοῖν ποδοῖν καὶ αὕτη δυοῖν, πόσων ἂν εἴη ποδῶν τὸ ὅλον; ὧδε δὲ σκόπει· εἰ ἦν ταύτῃ δυοῖν ποδοῖν, ταύτῃ δὲ ἑνὸς ποδὸς μόνον, ἄλλο τι ἅπαξ ἂν ἦν δυοῖν ποδοῖν τὸ χωρίον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label>  <milestone unit="section" resp="Stephanus" n="82d"/> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἐπειδὴ δὲ δυοῖν ποδοῖν καὶ ταύτῃ, ἄλλο τι ἢ δὶς δυοῖν γίγνεται;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> γίγνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> δυοῖν ἄρα δὶς γίγνεται ποδῶν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πόσοι οὖν εἰσιν οἱ δύο δὶς πόδες; λογισάμενος εἰπέ.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> τέτταρες, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν γένοιτʼ ἂν τούτου τοῦ χωρίου ἕτερον διπλάσιον, τοιοῦτον δέ, ἴσας ἔχον πάσας τὰς γραμμὰς ὥσπερ τοῦτο;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πόσων οὖν ἔσται ποδῶν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ὀκτώ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> φέρε δή, πειρῶ μοι εἰπεῖν πηλίκη τις ἔσται <milestone unit="section" resp="Stephanus" n="82e"/> ἐκείνου ἡ γραμμὴ ἑκάστη. ἡ μὲν γὰρ τοῦδε δυοῖν ποδοῖν· τί δὲ ἡ ἐκείνου τοῦ διπλασίου;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> δῆλον δή, ὦ Σώκρατες, ὅτι διπλασία.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὁρᾷς, ὦ Μένων, ὡς ἐγὼ τοῦτον οὐδὲν διδάσκω, ἀλλʼ ἐρωτῶ πάντα; καὶ νῦν οὗτος οἴεται εἰδέναι ὁποία ἐστὶν ἀφʼ ἧς τὸ ὀκτώπουν χωρίον γενήσεται· ἢ οὐ δοκεῖ σοι;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἔμοιγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οἶδεν οὖν;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> οὐ δῆτα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οἴεται δέ γε ἀπὸ τῆς διπλασίας;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p></div>
+
+				<div type="textpart" subtype="section" resp="perseus" n="83">
+					<p><said who="#Σωκράτης"><label>ΣΩ.</label> θεῶ δὴ αὐτὸν ἀναμιμνῃσκόμενον ἐφεξῆς, ὡς δεῖ ἀναμιμνῄσκεσθαι.<milestone unit="para" ed="P"/>σὺ δέ μοι λέγε· ἀπὸ τῆς διπλασίας γραμμῆς φῂς τὸ <milestone n="83" unit="page"/><milestone unit="section" resp="Stephanus" n="83a"/> διπλάσιον χωρίον γίγνεσθαι; τοιόνδε λέγω, μὴ ταύτῃ μὲν μακρόν, τῇ δὲ βραχύ, ἀλλὰ ἴσον πανταχῇ ἔστω ὥσπερ τουτί, διπλάσιον δὲ τούτου, ὀκτώπουν· ἀλλʼ ὅρα εἰ ἔτι σοι ἀπὸ τῆς διπλασίας δοκεῖ ἔσεσθαι.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἔμοιγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν διπλασία αὕτη ταύτης γίγνεται, ἂν ἑτέραν τοσαύτην προσθῶμεν ἐνθένδε;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀπὸ ταύτης δή, φῄς, ἔσται τὸ ὀκτώπουν χωρίον, ἂν τέτταρες τοσαῦται <milestone unit="section" resp="Stephanus" n="83b"/> γένωνται;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀναγραψώμεθα δὴ ἀπʼ αὐτῆς ἴσας τέτταρας. ἄλλο τι ἢ τουτὶ ἂν εἴη ὃ φῂς τὸ ὀκτώπουν εἶναι;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἐν αὐτῷ ἐστιν ταυτὶ τέτταρα, ὧν ἕκαστον ἴσον τούτῳ ἐστὶν τῷ τετράποδι;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πόσον οὖν γίγνεται; οὐ τετράκις τοσοῦτον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πῶς δʼ οὔ;</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> διπλάσιον οὖν ἐστιν τὸ τετράκις τοσοῦτον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> οὐ μὰ Δία.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλὰ ποσαπλάσιον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> τετραπλάσιον.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀπὸ τῆς διπλασίας <milestone unit="section" resp="Stephanus" n="83c"/> ἄρα, ὦ παῖ, οὐ διπλάσιον ἀλλὰ τετραπλάσιον γίγνεται χωρίον.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἀληθῆ λέγεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τεττάρων γὰρ τετράκις ἐστὶν ἑκκαίδεκα. οὐχί;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὀκτώπουν δʼ ἀπὸ ποίας γραμμῆς; οὐχὶ ἀπὸ μὲν ταύτης τετραπλάσιον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> φημί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τετράπουν δὲ ἀπὸ τῆς ἡμισέας ταυτησὶ τουτί;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἶεν· τὸ δὲ ὀκτώπουν οὐ τοῦδε μὲν διπλάσιόν ἐστιν, τούτου δὲ ἥμισυ;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> <add>ναί.</add></said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκ ἀπὸ μὲν μείζονος ἔσται ἢ τοσαύτης γραμμῆς, ἀπὸ ἐλάττονος δὲ ἢ <milestone unit="section" resp="Stephanus" n="83d"/> τοσησδί; ἢ οὔ;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἔμοιγε δοκεῖ οὕτω.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καλῶς· τὸ γάρ σοι δοκοῦν τοῦτο ἀποκρίνου. καί μοι λέγε· οὐχ ἥδε μὲν δυοῖν ποδοῖν ἦν, ἡ δὲ τεττάρων;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> δεῖ ἄρα τὴν τοῦ ὀκτώποδος χωρίου γραμμὴν μείζω μὲν εἶναι τῆσδε τῆς δίποδος, ἐλάττω δὲ τῆς τετράποδος.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> δεῖ.</said></p>
+
+<p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="83e"/><label>ΣΩ.</label> πειρῶ δὴ λέγειν πηλίκην τινὰ φῂς αὐτὴν εἶναι.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> τρίποδα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἄνπερ τρίπους ᾖ, τὸ ἥμισυ ταύτης προσληψόμεθα καὶ ἔσται τρίπους; δύο μὲν γὰρ οἵδε, ὁ δὲ εἷς· καὶ ἐνθένδε ὡσαύτως δύο μὲν οἵδε, ὁ δὲ εἷς· καὶ γίγνεται τοῦτο τὸ χωρίον ὃ φῄς.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἂν ᾖ τῇδε τριῶν καὶ τῇδε τριῶν, τὸ ὅλον χωρίον τριῶν τρὶς ποδῶν γίγνεται;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τρεῖς δὲ τρὶς πόσοι εἰσὶ πόδες;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἐννέα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔδει δὲ τὸ διπλάσιον πόσων εἶναι ποδῶν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ὀκτώ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐδʼ ἄρʼ ἀπὸ τῆς τρίποδός πω τὸ ὀκτώπουν χωρίον γίγνεται.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> οὐ δῆτα.</said></p></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="84">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ ἀπὸ ποίας; πειρῶ ἡμῖν εἰπεῖν ἀκριβῶς· καὶ <milestone n="84" unit="page"/><milestone unit="section" resp="Stephanus" n="84a"/> εἰ μὴ βούλει ἀριθμεῖν, ἀλλὰ δεῖξον ἀπὸ ποίας.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἀλλὰ μὰ τὸν Δία, ὦ Σώκρατες, ἔγωγε οὐκ οἶδα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἐννοεῖς αὖ, ὦ Μένων, οὗ ἐστιν ἤδη βαδίζων ὅδε τοῦ ἀναμιμνῄσκεσθαι; ὅτι τὸ μὲν πρῶτον ᾔδει μὲν οὔ, ἥτις ἐστὶν ἡ τοῦ ὀκτώποδος χωρίου γραμμή, ὥσπερ οὐδὲ νῦν πω οἶδεν, ἀλλʼ οὖν ᾤετό γʼ αὐτὴν τότε εἰδέναι, καὶ θαρραλέως ἀπεκρίνετο ὡς εἰδώς, καὶ οὐχ ἡγεῖτο ἀπορεῖν· νῦν δὲ ἡγεῖται <milestone unit="section" resp="Stephanus" n="84b"/> ἀπορεῖν ἤδη, καὶ ὥσπερ οὐκ οἶδεν, οὐδʼ οἴεται εἰδέναι.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀληθῆ λέγεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν νῦν βέλτιον ἔχει περὶ τὸ πρᾶγμα ὃ οὐκ ᾔδει;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> καὶ τοῦτό μοι δοκεῖ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀπορεῖν οὖν αὐτὸν ποιήσαντες καὶ ναρκᾶν ὥσπερ ἡ νάρκη, μῶν τι ἐβλάψαμεν;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> οὐκ ἔμοιγε δοκεῖ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> προὔργου γοῦν τι πεποιήκαμεν, ὡς ἔοικε, πρὸς τὸ ἐξευρεῖν ὅπῃ ἔχει· νῦν μὲν γὰρ καὶ ζητήσειεν ἂν ἡδέως οὐκ εἰδώς, τότε δὲ ῥᾳδίως ἂν καὶ πρὸς πολλοὺς καὶ πολλάκις <milestone unit="section" resp="Stephanus" n="84c"/> ᾤετʼ ἂν εὖ λέγειν περὶ τοῦ διπλασίου χωρίου, ὡς δεῖ διπλασίαν τὴν γραμμὴν ἔχειν μήκει.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἔοικεν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οἴει οὖν ἂν αὐτὸν πρότερον ἐπιχειρῆσαι ζητεῖν ἢ μανθάνειν τοῦτο ὃ ᾤετο εἰδέναι οὐκ εἰδώς, πρὶν εἰς ἀπορίαν κατέπεσεν ἡγησάμενος μὴ εἰδέναι, καὶ ἐπόθησεν τὸ εἰδέναι;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> οὔ μοι δοκεῖ, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὤνητο ἄρα ναρκήσας;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> δοκεῖ μοι.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> σκέψαι δὴ ἐκ ταύτης τῆς ἀπορίας ὅτι καὶ ἀνευρήσει ζητῶν μετʼ ἐμοῦ, οὐδὲν ἀλλʼ ἢ ἐρωτῶντος ἐμοῦ καὶ οὐ διδάσκοντος· <milestone unit="section" resp="Stephanus" n="84d"/> φύλαττε δὲ ἄν που εὕρῃς με διδάσκοντα καὶ διεξιόντα αὐτῷ, ἀλλὰ μὴ τὰς τούτου δόξας ἀνερωτῶντα.<milestone unit="para" ed="P"/>λέγε γάρ μοι σύ· οὐ τὸ μὲν τετράπουν τοῦτο ἡμῖν ἐστι χωρίον; μανθάνεις;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἔγωγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἕτερον δὲ αὐτῷ προσθεῖμεν ἂν τουτὶ ἴσον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ τρίτον τόδε ἴσον ἑκατέρῳ τούτων;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν προσαναπληρωσαίμεθʼ ἂν τὸ ἐν τῇ γωνίᾳ τόδε;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἄλλο τι οὖν γένοιτʼ ἂν τέτταρα ἴσα χωρία <milestone unit="section" resp="Stephanus" n="84e"/> τάδε;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί οὖν; τὸ ὅλον τόδε ποσαπλάσιον τοῦδε γίγνεται;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> τετραπλάσιον.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔδει δέ γε διπλάσιον ἡμῖν γενέσθαι· ἢ οὐ μέμνησαι;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ γε.</said></p></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="85">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἐστιν αὕτη γραμμὴ ἐκ γωνίας εἰς γωνίαν <milestone n="85" unit="page"/><milestone unit="section" resp="Stephanus" n="85a"/> <del>τινὰ</del> τέμνουσα δίχα ἕκαστον τούτων τῶν χωρίων;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν τέτταρες αὗται γίγνονται γραμμαὶ ἴσαι, περιέχουσαι τουτὶ τὸ χωρίον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> γίγνονται γάρ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> σκόπει δή· πηλίκον τί ἐστιν τοῦτο τὸ χωρίον;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> οὐ μανθάνω.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐχὶ τεττάρων ὄντων τούτων ἥμισυ ἑκάστου ἑκάστη ἡ γραμμὴ ἀποτέτμηκεν ἐντός; ἢ οὔ;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πόσα οὖν τηλικαῦτα ἐν τούτῳ ἔνεστιν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> τέτταρα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πόσα δὲ ἐν τῷδε;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> δύο.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τὰ δὲ τέτταρα τοῖν δυοῖν τί ἐστιν;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> διπλάσια.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τόδε οὖν <milestone unit="section" resp="Stephanus" n="85b"/> ποσάπουν γίγνεται;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ὀκτώπουν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀπὸ ποίας γραμμῆς;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ἀπὸ ταύτης.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀπὸ τῆς ἐκ γωνίας εἰς γωνίαν τεινούσης τοῦ τετράποδος;</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καλοῦσιν δέ γε ταύτην διάμετρον οἱ σοφισταί· ὥστʼ εἰ ταύτῃ διάμετρος ὄνομα, ἀπὸ τῆς διαμέτρου ἄν, ὡς σὺ φῄς, ὦ παῖ Μένωνος, γίγνοιτʼ ἂν τὸ διπλάσιον χωρίον.</said></p>
+
+<p><said who="#Παῖς"><label>ΠΑΙ.</label> πάνυ μὲν οὖν, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί σοι δοκεῖ, ὦ Μένων; ἔστιν ἥντινα δόξαν οὐχ αὑτοῦ οὗτος ἀπεκρίνατο;</said></p>
+
+<p><said who="#Μένων"><milestone unit="section" resp="Stephanus" n="85c"/><label>ΜΕΝ.</label> οὔκ, ἀλλʼ ἑαυτοῦ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ μὴν οὐκ ᾔδει γε, ὡς ἔφαμεν ὀλίγον πρότερον.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀληθῆ λέγεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἐνῆσαν δέ γε αὐτῷ αὗται αἱ δόξαι· ἢ οὔ;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τῷ οὐκ εἰδότι ἄρα περὶ ὧν ἂν μὴ εἰδῇ ἔνεισιν ἀληθεῖς δόξαι περὶ τούτων ὧν οὐκ οἶδε;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ νῦν μέν γε αὐτῷ ὥσπερ ὄναρ ἄρτι ἀνακεκίνηνται αἱ δόξαι αὗται· εἰ δὲ αὐτόν τις ἀνερήσεται πολλάκις τὰ αὐτὰ ταῦτα καὶ πολλαχῇ, οἶσθʼ ὅτι τελευτῶν οὐδενὸς ἧττον ἀκριβῶς <milestone unit="section" resp="Stephanus" n="85d"/> ἐπιστήσεται περὶ τούτων.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἔοικεν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν οὐδενὸς διδάξαντος ἀλλʼ ἐρωτήσαντος ἐπιστήσεται, ἀναλαβὼν αὐτὸς ἐξ αὑτοῦ τὴν ἐπιστήμην;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τὸ δὲ ἀναλαμβάνειν αὐτὸν ἐν αὑτῷ ἐπιστήμην οὐκ ἀναμιμνῄσκεσθαί ἐστιν;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἆρʼ οὖν οὐ τὴν ἐπιστήμην, ἣν νῦν οὗτος ἔχει, ἤτοι ἔλαβέν ποτε ἢ ἀεὶ εἶχεν;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν εἰ μὲν ἀεὶ εἶχεν, ἀεὶ καὶ ἦν ἐπιστήμων· εἰ δὲ ἔλαβέν ποτε, οὐκ ἂν ἔν γε τῷ νῦν βίῳ εἰληφὼς εἴη. ἢ <milestone unit="section" resp="Stephanus" n="85e"/> δεδίδαχέν τις τοῦτον γεωμετρεῖν; οὗτος γὰρ ποιήσει περὶ πάσης γεωμετρίας ταὐτὰ ταῦτα, καὶ τῶν ἄλλων μαθημάτων ἁπάντων. ἔστιν οὖν ὅστις τοῦτον πάντα δεδίδαχεν; δίκαιος γάρ που εἶ εἰδέναι, ἄλλως τε ἐπειδὴ ἐν τῇ σῇ οἰκίᾳ γέγονεν καὶ τέθραπται.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀλλʼ οἶδα ἔγωγε ὅτι οὐδεὶς πώποτε ἐδίδαξεν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔχει δὲ ταύτας τὰς δόξας, ἢ οὐχί;</said></p>
+
+	<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀνάγκη, ὦ Σώκρατες, φαίνεται.</said></p></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="86">
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ δὲ μὴ ἐν τῷ νῦν βίῳ λαβών, οὐκ ἤδη τοῦτο <milestone n="86" unit="page"/><milestone unit="section" resp="Stephanus" n="86a"/> δῆλον, ὅτι ἐν ἄλλῳ τινὶ χρόνῳ εἶχε καὶ ἐμεμαθήκει;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν οὗτός γέ ἐστιν ὁ χρόνος ὅτʼ οὐκ ἦν ἄνθρωπος;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ οὖν ὅν τʼ ἂν ᾖ χρόνον καὶ ὃν ἂν μὴ ᾖ ἄνθρωπος, ἐνέσονται αὐτῷ ἀληθεῖς δόξαι, αἳ ἐρωτήσει ἐπεγερθεῖσαι ἐπιστῆμαι γίγνονται, ἆρʼ οὖν τὸν ἀεὶ χρόνον μεμαθηκυῖα ἔσται ἡ ψυχὴ αὐτοῦ; δῆλον γὰρ ὅτι τὸν πάντα χρόνον ἔστιν ἢ οὐκ ἔστιν ἄνθρωπος.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="86b"/><label>ΣΩ.</label> οὐκοῦν εἰ ἀεὶ ἡ ἀλήθεια ἡμῖν τῶν ὄντων ἐστὶν ἐν τῇ ψυχῇ, ἀθάνατος ἂν ἡ ψυχὴ εἴη, ὥστε θαρροῦντα χρὴ ὃ μὴ τυγχάνεις ἐπιστάμενος νῦν—τοῦτο δʼ ἐστὶν ὃ μὴ μεμνημένος—ἐπιχειρεῖν ζητεῖν καὶ ἀναμιμνῄσκεσθαι;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> εὖ μοι δοκεῖς λέγειν, ὦ Σώκρατες, οὐκ οἶδʼ ὅπως.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ γὰρ ἐγὼ ἐμοί, ὦ Μένων. καὶ τὰ μέν γε ἄλλα οὐκ ἂν πάνυ ὑπὲρ τοῦ λόγου διισχυρισαίμην· ὅτι δʼ οἰόμενοι δεῖν ζητεῖν ἃ μή τις οἶδεν βελτίους ἂν εἶμεν καὶ ἀνδρικώτεροι καὶ ἧττον ἀργοὶ ἢ εἰ οἰοίμεθα ἃ μὴ ἐπιστάμεθα μηδὲ <milestone unit="section" resp="Stephanus" n="86c"/> δυνατὸν εἶναι εὑρεῖν μηδὲ δεῖν ζητεῖν, περὶ τούτου πάνυ ἂν διαμαχοίμην, εἰ οἷός τε εἴην, καὶ λόγῳ καὶ ἔργῳ.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> καὶ τοῦτο μέν γε δοκεῖς μοι εὖ λέγειν, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> βούλει οὖν, ἐπειδὴ ὁμονοοῦμεν ὅτι ζητητέον περὶ οὗ μή τις οἶδεν, ἐπιχειρήσωμεν κοινῇ ζητεῖν τί ποτʼ ἐστὶν ἀρετή;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ μὲν οὖν. οὐ μέντοι, ὦ Σώκρατες, ἀλλʼ ἔγωγε ἐκεῖνο ἂν ἥδιστα, ὅπερ ἠρόμην τὸ πρῶτον, καὶ σκεψαίμην καὶ ἀκούσαιμι, πότερον ὡς διδακτῷ ὄντι αὐτῷ δεῖ ἐπιχειρεῖν, <milestone unit="section" resp="Stephanus" n="86d"/> ἢ ὡς φύσει ἢ ὡς τίνι ποτὲ τρόπῳ παραγιγνομένης τοῖς ἀνθρώποις τῆς ἀρετῆς.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ εἰ μὲν ἐγὼ ἦρχον, ὦ Μένων, μὴ μόνον ἐμαυτοῦ ἀλλὰ καὶ σοῦ, οὐκ ἂν ἐσκεψάμεθα πρότερον εἴτε διδακτὸν εἴτε οὐ διδακτὸν ἡ ἀρετή, πρὶν ὅτι ἐστὶν πρῶτον ἐζητήσαμεν αὐτό· ἐπειδὴ δὲ σὺ σαυτοῦ μὲν οὐδʼ ἐπιχειρεῖς ἄρχειν, ἵνα δὴ ἐλεύθερος ᾖς, ἐμοῦ δὲ ἐπιχειρεῖς τε ἄρχειν καὶ ἄρχεις, συγχωρήσομαί σοι—τί γὰρ χρὴ ποιεῖν; —ἔοικεν οὖν σκεπτέον <milestone unit="section" resp="Stephanus" n="86e"/> εἶναι ποῖόν τί ἐστιν ὃ μήπω ἴσμεν ὅτι ἐστίν. εἰ μή τι οὖν ἀλλὰ σμικρόν γέ μοι τῆς ἀρχῆς χάλασον, καὶ συγχώρησον ἐξ ὑποθέσεως αὐτὸ σκοπεῖσθαι, εἴτε διδακτόν ἐστιν εἴτε ὁπωσοῦν.</said></p></div>
+
+			
+<div type="textpart" subtype="section" resp="perseus" n="87">
+<p><said who="#Σωκράτης" rend="merge"><label>ΣΩ.</label> λέγω δὲ τὸ ἐξ ὑποθέσεως ὧδε, ὥσπερ οἱ γεωμέτραι πολλάκις σκοποῦνται, ἐπειδάν τις ἔρηται αὐτούς, οἷον περὶ χωρίου, εἰ οἷόν τε ἐς τόνδε τὸν κύκλον τόδε τὸ χωρίον <milestone n="87" unit="page"/><milestone unit="section" resp="Stephanus" n="87a"/> τρίγωνον ἐνταθῆναι, εἴποι ἄν τις ὅτι <q>οὔπω οἶδα εἰ ἔστιν τοῦτο τοιοῦτον, ἀλλʼ ὥσπερ μέν τινα ὑπόθεσιν προὔργου οἶμαι ἔχειν πρὸς τὸ πρᾶγμα τοιάνδε· εἰ μέν ἐστιν τοῦτο τὸ χωρίον τοιοῦτον οἷον παρὰ τὴν δοθεῖσαν αὐτοῦ γραμμὴν παρατείναντα ἐλλείπειν τοιούτῳ χωρίῳ οἷον ἂν αὐτὸ τὸ παρατεταμένον ᾖ, ἄλλο τι συμβαίνειν μοι δοκεῖ, καὶ ἄλλο αὖ, εἰ ἀδύνατόν ἐστιν ταῦτα παθεῖν. ὑποθέμενος οὖν ἐθέλω <milestone unit="section" resp="Stephanus" n="87b"/> εἰπεῖν σοι τὸ συμβαῖνον περὶ τῆς ἐντάσεως αὐτοῦ εἰς τὸν κύκλον, εἴτε ἀδύνατον εἴτε μή.</q> οὕτω δὴ καὶ περὶ ἀρετῆς ἡμεῖς, ἐπειδὴ οὐκ ἴσμεν οὔθʼ ὅτι ἐστὶν οὔθʼ ὁποῖόν τι, ὑποθέμενοι αὐτὸ σκοπῶμεν εἴτε διδακτὸν εἴτε οὐ διδακτόν ἐστιν, ὧδε λέγοντες· εἰ ποῖόν τί ἐστιν τῶν περὶ τὴν ψυχὴν ὄντων ἀρετή, διδακτὸν ἂν εἴη ἢ οὐ διδακτόν; πρῶτον μὲν δὴ εἰ ἔστιν ἀλλοῖον ἢ οἷον ἐπιστήμη, ἆρα διδακτὸν ἢ οὔ, ἢ ὃ νυνδὴ ἐλέγομεν, ἀναμνηστόν—διαφερέτω δὲ μηδὲν ἡμῖν <milestone unit="section" resp="Stephanus" n="87c"/> ὁποτέρῳ ἂν τῷ ὀνόματι χρώμεθα—ἀλλʼ ἆρα διδακτόν; ἢ τοῦτό γε παντὶ δῆλον, ὅτι οὐδὲν ἄλλο διδάσκεται ἄνθρωπος ἢ ἐπιστήμην;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἔμοιγε δοκεῖ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ δέ γʼ ἐστὶν ἐπιστήμη τις ἡ ἀρετή, δῆλον ὅτι διδακτὸν ἂν εἴη.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πῶς γὰρ οὔ;</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τούτου μὲν ἄρα ταχὺ ἀπηλλάγμεθα, ὅτι τοιοῦδε μὲν ὄντος διδακτόν, τοιοῦδε δʼ οὔ.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τὸ δὴ μετὰ τοῦτο, ὡς ἔοικε, δεῖ σκέψασθαι πότερόν ἐστιν ἐπιστήμη ἡ ἀρετὴ ἢ ἀλλοῖον ἐπιστήμης.</said></p>
+
+<p><said who="#Μένων"><milestone unit="section" resp="Stephanus" n="87d"/><label>ΜΕΝ.</label> ἔμοιγε δοκεῖ τοῦτο μετὰ τοῦτο σκεπτέον εἶναι.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί δὲ δή; ἄλλο τι ἢ ἀγαθὸν αὐτό φαμεν εἶναι τὴν ἀρετήν, καὶ αὕτη ἡ ὑπόθεσις μένει ἡμῖν, ἀγαθὸν αὐτὸ εἶναι;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> πάνυ μὲν οὖν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν εἰ μέν τί ἐστιν ἀγαθὸν καὶ ἄλλο χωριζόμενον ἐπιστήμης, τάχʼ ἂν εἴη ἡ ἀρετὴ οὐκ ἐπιστήμη τις· εἰ δὲ μηδέν ἐστιν ἀγαθὸν ὃ οὐκ ἐπιστήμη περιέχει, ἐπιστήμην ἄν τινʼ αὐτὸ ὑποπτεύοντες εἶναι ὀρθῶς ὑποπτεύοιΜΕΝ.</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἔστι ταῦτα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ μὴν <milestone unit="section" resp="Stephanus" n="87e"/> ἀρετῇ γʼ ἐσμὲν ἀγαθοί;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ δὲ ἀγαθοί, ὠφέλιμοι· πάντα γὰρ τἀγαθὰ ὠφέλιμα. οὐχί;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ ἡ ἀρετὴ δὴ ὠφέλιμόν ἐστιν;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ἀνάγκη ἐκ τῶν ὡμολογημένων.</said></p>
+	
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> σκεψώμεθα δὴ καθʼ ἕκαστον ἀναλαμβάνοντες ποῖά ἐστιν ἃ ἡμᾶς ὠφελεῖ. ὑγίεια, φαμέν, καὶ ἰσχὺς καὶ κάλλος καὶ πλοῦτος δή· ταῦτα λέγομεν καὶ τὰ τοιαῦτα ὠφέλιμα. οὐχί;</said></p>
+
+<p><said who="#Μένων"><label>ΜΕΝ.</label> ναί.</said></p></div>
+				
+</div>
+</body>
+</text>
+</TEI>

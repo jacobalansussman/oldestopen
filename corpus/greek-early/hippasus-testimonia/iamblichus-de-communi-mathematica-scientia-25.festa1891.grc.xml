@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+  <fileDesc>
+    <titleStmt>
+      <title xml:lang="lat">De communi mathematica scientia</title>
+      <author>Iamblichus</author>
+      <editor>Nicolaus Festa</editor>
+      <funder>Center for Hellenic Studies</funder>
+      <respStmt>
+        <resp>Published original versions of the electronic texts</resp>
+        <orgName ref="https://www.opengreekandlatin.org">Open Greek and
+        Latin</orgName>
+        <persName role="principal">Gregory Crane</persName>
+        <persName role="principal">Leonard Muellner</persName>
+        <persName role="principal">Bruce Robertson</persName>
+      </respStmt>
+      <respStmt>
+        <persName><forename>Taylor</forename><surname>Cassidy</surname></persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Eva Carrera</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Matthew Nicholas Collura</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Karinne Finley</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Katia Krelits</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Eleni Mosiou</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Katie Painter</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+       <respStmt>
+        <persName>Giorgio Scalvini</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Staroslav</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Theo Tsilimparis</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Ipek Tuncel</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Barbara Witucki</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <resp>CTS conversion</resp>
+        <orgName>Center for Hellenic Studies</orgName>
+        <persName>Lia Hanhardt</persName>
+      </respStmt>
+    </titleStmt>
+    
+    <publicationStmt>
+      <publisher>Open Greek and Latin</publisher>
+      <idno type="filename">tlg2023.tlg003.1st1K-grc1.xml</idno>
+      <pubPlace />
+      <availability>
+       <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+      </availability>
+      <date when="2021-08-24" />
+    </publicationStmt>
+    
+    <sourceDesc>
+      <biblStruct>
+        <monogr>
+          <author>
+            <persName>Iamblichus</persName>
+          </author>
+          <title xml:lang="lat">Iamblichi De communi mathematica scientia liber</title>
+          <editor>Nicolaus Festa</editor>
+          <imprint>
+            <pubPlace>Stuttgart </pubPlace>
+            <publisher>Teubner</publisher>
+            <date>1891</date>
+          </imprint>
+        </monogr>
+        <ref target="https://archive.org/details/iamblichidecommu0000iamb/page/n29/mode/2up">The Internet Archive
+        </ref>
+      </biblStruct>
+    </sourceDesc>
+  </fileDesc>
+    
+    <encodingDesc>
+      <editorialDecl>
+        <correction><p>Lace v. 0.6.18 copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison University. Developed through the support of the <ref target="https://nbif.ca/en">NBIF</ref>.</p></correction>
+      </editorialDecl>
+      <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+      
+      <refsDecl n="CTS">
+     <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts section.</p>
+      </cRefPattern>
+    </refsDecl>
+  </encodingDesc>
+    
+  <profileDesc>
+    <langUsage>
+      <language ident="grc">Greek</language>
+      <language ident="lat">Latin</language>
+    </langUsage>
+  </profileDesc>
+    
+  <revisionDesc>
+    <change when="2022-03-03" who="Lisa Cerrato">Markup and encoding review.</change>
+   <change when="2021-09-09" who="Lia Hanhardt">initial markup of new file.</change>
+  </revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (hippasus-testimonia): Iamblichus, De communi mathematica scientia, chapter 25 (Festa pp. 76.16-78.26): the two kinds of Italian philosophy; the teaching of the mathematici said by the acusmatici to be Hippasus's; Hippasus perished at sea for having divulged and been the first to write up 'the sphere from the twelve hexagons' (so Festa's text, 77.18-24); mathematics advanced once divulged, chiefly by Theodorus of Cyrene and Hippocrates of Chios (77.24-78.1). Text of N. Festa, Iamblichi De communi mathematica scientia liber (Leipzig: Teubner, 1891), as digitized by the Open Greek and Latin Project (First1KGreek tlg2023.tlg003.1st1K-grc1). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from the source lines named in the spec (source lines 142, 143 and 144), and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text>
+  <body>
+    <div type="edition" n="urn:cts:greekLit:tlg2023.tlg003.1st1K-grc1" xml:lang="grc">
+<!-- source lines 264-266 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg2023.tlg003.1st1K-grc1" n="25">
+        <p rend="indent">Δύο δ’ ἐστὶ τῆς Ἰταλικῆς φιλοσοφίας εἴδη, καλουμένης δὲ Πυθαγορικῆς. δύο γὰρ ἦν γένη καὶ τῶν μεταχειριζομένων αὐτήν, οἱ μὲν ἀκουσματικοί, οἱ δὲ μαθηματικοί. τούτων δὲ οἱ μὲν ἀκουσματικοὶ ὡμολογοῦντο Πυθαγόρειοι εἶναι ὑπὸ τῶν ἑτέρων, τοὺς δὲ μαθηματικοὺς οὗτοι οὐχ ὡμολόγουν, οὔτε τὴν πραγματείαν αὐτῶν εἶναι Πυθαγόρου, ἀλλὰ Ἱππάσου. τὸν δ’ Ἵππασον οἱ μὲν Κροτωνιάτην φασίν, οἱ δὲ Μεταποντῖνον. οἱ δὲ περὶ τὰ μαθήματα τῶν Πυθαγορείων <pb facs="iamblichidecommu0000iamb_0105"/> τούτους τε ὁμολογοῦσιν εἶναι Πυθαγορείους, καὶ αὐτοί φασιν ἔτι μᾶλλον, καὶ ἃ λέγουσιν αὐτοὶ ἀληθῆ εἶναι. τὴν δὲ αἰτίαν τῆς ἀνομοιότητος τοιαύτην γενέσθαι φασίν. ἀφικέσθαι τὸν Πυθαγόραν ἐξ Ἰωνίας καὶ Σάμου κατὰ τὴν Πολυκράτους τυραννίδα καὶ ἀκμαζού‐ σης Ἰταλίας, καὶ γενέσθαι συνήθεις αὐτῷ τοὺς πρώτους ἐν ταῖς πόλεσι. τούτων δὲ τοῖς μὲν πρεσβυτέροις καὶ ἀσχόλοις διὰ τὸ ἐν πολιτικοῖς 〈πράγμασι κατέχεσθαι,〉 ὡς χαλεπὸν ὂν διὰ τῶν μαθημάτων καὶ ἀποδείξεων ἐντυγχάνειν, ψιλῶς διαλεχθῆναι, ἡγούμενον οὐδὲν ἧττον ὠφελεῖσθαι ἂν καὶ ἄνευ τῆς αἰτίας εἰδότας τί δεῖ πράττειν, ὥσπερ καὶ οἱ ἰατρευόμενοι οὐ προσακούοντες διὰ τί αὐτοῖς ἕκαστα πρακτέον οὐδὲν ἧττον τυγχάνουσι τῆς ὑγείας. ὅσοις δὲ νεωτέροις ἐνετύγχανε καὶ δυναμένοις πονεῖν καὶ μανθάνειν, τοῖς τοιούτοις διὰ ἀποδείξεως καὶ τῶν μαθημάτων ἐνετύγχανεν. αὐτοὶ μὲν οὖν εἶναι ἀπὸ τούτων, ἐκείνους δὲ ἀπὸ τῶν ἑτέρων. περὶ δ’ Ἱππάσου λέγουσιν, ὡς ἦν μὲν τῶν Πυθαγορείων, διὰ δὲ τὸ ἐξενεγκεῖν καὶ γράψασθαι πρῶτος σφαῖραν τὴν ἐκ τῶν δώδεκα ἑξαγώνων ἀπόλοιτο κατὰ θάλατταν ὡς ἀσεβήσας, δόξαν δὲ λάβοι ὡς 〈εὑρών,〉 εἶναι δὲ πάντα ἐκείνου τοῦ ἀνδρός· προσαγορεύουσι γὰρ οὕτω τὸν Πυθαγόραν καὶ οὐ καλοῦσιν ὀνόματι. ἐπέδωκε δὲ τὰ μαθήματα, ἐπεὶ ἐξηνέχθησαν δισσοὶ προάγοντε μάλιστα, Θεόδωρός τε <pb facs="iamblichidecommu0000iamb_0106"/> ὁ Κυρηναῖος καὶ Ἱπποκράτης ὁ Χῖος. λέγουσι δὲ οἱ Πυθαγόρειοι ἐξενηνέχθαι γεωμετρίαν οὕτως. ἀποβαλεῖν τινα τὴν οὐσίαν τῶν Πυθαγορείων, ὡς δὲ τοῦτ’ ἠτύχησε, δοθῆναι αὐτῷ χρηματίσασθαι ἀπὸ γεωμετρίας. ἐκαλεῖτο δὴ ἡ γεωμετρία πρὸς Πυθαγόρου ἱστορία. περὶ μὲν οὖν τῆς διαφορᾶς ἑκατέρας τῆς πραγματείας καὶ περὶ τῶν μαθημάτων σχεδὸν ταῦτά τε καὶ τοιαῦτά ἐστι τὰ συμβεβηκότα. οἱ δὲ Πυθαγόρειοι διατρίψαντες ἐν τοῖς μαθήμασι καὶ τό τε ἀκριβὲς τῶν λόγων ἀγαπήσαντες, ὅτι μόνα εἶχεν ἀποδείξεις ὧν μετεχειρίζοντο ἄνθρωποι, καὶ ὁμολογούμενα ὁρῶντες ἔνισον τὰ περὶ τὴν ἁρμονίαν [ὅτι] δι’ ἀριθμῶν καὶ τὰ περὶ τὴν ὄψιν μαθήματα διὰ 〈δια〉γραμμάτων, ὅλως αἴτια τῶν ὄντων ταῦτα ᾠήθησαν εἶναι καὶ τὰς τούτων ἀρχάς· ὥστε τῷ βουλομένῳ θεωρεῖν τὰ ὄντα πῶς ἔχει, εἰς ταῦτα βλεπτέον εἶναι, τοὺς ἀριθμοὺς καὶ τὰ γεωμετρούμενα εἴδη τῶν ὄντων καὶ λόγους, διὰ τὸ δηλοῦσθαι πάντα διὰ τούτων. ὡς οὖν οὔτ’ ἐγκαιροτέρων ἂν οὔτε τιμιωτέρων ἀνάψαντες ἑκάστων τὰς δυνάμεις ἢ εἰς τὰ πάντων αἴτια καὶ πρῶτα σχεδὸν ὁμοτρόπως καὶ τὰ ἄλλα τούτοις διώριζον. αἱ μὲν οὖν ἀγωγαὶ εἰς τοὺς ἀριθμοὺς καὶ τὰ μαθήματα τῶν πραγμάτων διὰ ταῦτά τε καὶ τοῦτον τὸν τύπον ἐδόκουν ἔχειν αὐτοῖς. τοιαύτη τις ἦν παρ’ αὐτοῖς καὶ ἡ μέθοδος τῶν ἀποδείξεων, ἐκ τοιούτων τε ἀρχῶν ὁρμωμένη καὶ οὕτως ἔχουσα τὸ πιστὸν καὶ βέβαιον ἐν τοῖς λόγοις.</p></div> 
+      <pb facs="iamblichidecommu0000iamb_0107"/> 
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,32 @@
+id: "hero-geometrica-15-1-steps"
+title: "Working: Rhomboid with sides 6 and 8 and a diagonal 4: two obtuse triangles 4, 6, 8; segment 22/8 = 2 3/4 …"
+statement: "Each of these steps, as the text states it, holds: (1) 4 x 4 = 16, 8 x 8 = 64 [16 + 64 = 80] (15.2); (2) 80 - 36 = 44 [80 - 6*6 = 44] (15.2); (3) 1/2 x 44 = 22 [44/2 = 22] (15.2); (4) 22 : 8 = 2 3/4 [22/8 = 2 + 3/4] (15.2); (5) 64 + 36 = 100 [64 + 36 = 100] (15.3); (6) 100 - 16 = 84 [100 - 16 = 84] (15.3); (7) 1/2 x 84 = 42, 42 : 8 = 5 1/4 [84/2/8 = 5 + 1/4] (15.3)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "15.1-4 (p. 286-290)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 15.1-4 (p. 286-290). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein nieht rechtwinkliges aber rhomboides Parallelogramm 1\n20 wird so gemessen: es seien in einem rhomboiden Parallelo-\n  gramm das eine Seitenpaar je = 6 Schoinien, das andere\n  je — 8 Schoinien, und der eine der Durchmesser — 4 Schoi-\n  nien; es muß nämlich auch einer der Durchmesser hinzu-\n  genommen werden. Dies vorausgesetzt soll also der Flächen-\n 25 inhalt des rhomboiden Parallelogramms gefunden werden.\n  Und das ergibt sich von selbst; es sind nämlich zwei un-\n  gleichschenklige stumpfwinklige*) Dreiecke entstanden, um-\n  schlossen vom Durchmesser und den Seiten, deren Vermessung\n  folgendermaßen geschieht: die größere Seite jedes einzelnen  2\n\n  *) Der stumpfe Winkel  wird gebildet v …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r090_steps_true)."
+  year: null
+  note: "Problem: Rhomboid with sides 6 and 8 and a diagonal 4: two obtuse triangles 4, 6, 8; segment 22/8 = 2 3/4, height about 2 9/10; area of the rhomboid about 23 1/4 (11 modii ...); a second, more exact method gives about 23 1/4 from root 135."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r090_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r090_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "fractions largely garbled; Heron says the second method is more exact Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,32 @@
+id: pku-qin-suan-shu-jia-p08-steps
+title: "Working: Side of a square field of 1 mu: side 16 gives 16 too much, side 15 gives 15 too little; combine …"
+statement: "Each of these steps, as the text states it, holds: (1) 耤方十六而有餘十六 [16 * 16 - 240 = 16] (86); (2) 耤方十五不足十五 [240 - 15 * 15 = 15] (86); (3) 并贏・不足以爲法而直十五 [15 + 15 / (16 + 15) = 15 + 15/31] (86-87); (4) 十五令相乘…卅一分十五令維乘上十五…十五自乘、十五成一…卅一成一 [15 * 15 + (2 * 15 * 15 + 15 * 15 / 15) / 31 = 240] (87-88)."
+kind: yes-no
+date:
+  earliest: -260
+  latest: -210
+  note: Composition date of the text (catalog pku-qin-suan-shu-jia). The editors date the copying of the Peking University Qin slips to the end of the Warring States period and the reign of the First Emperor (to 210 BCE). The range is that of the copy.
+source:
+  text: pku-qin-suan-shu-jia
+  author: null
+  work: Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers")
+  locus: problem [8], slips 86-89
+  citation: 'Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers"), problem [8], slips 86-89. Edition named in the catalog: Beijing daxue chutu wenxian yu gudai wenming yanjiusuo 北京大學出土文獻與古代文明研究所 (ed.), Beijing daxue cang Qin jiandu 北京大學藏秦簡牘, 5 vols. Shanghai: Shanghai guji chubanshe, May 2023. Read in tamura-2024-pku-qin-suanshu-yakuchu-2-jia-jiujiu-and-problems-1-17.pdf.'
+  witness: Bamboo-slip bundle 4 (juan 4) of the Peking University Qin slips, front side.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.PkuQinSuanShuJia.r029_steps_true).
+  year: null
+  note: "Problem: Side of a square field of 1 mu: side 16 gives 16 too much, side 15 gives 15 too little; combine excess and deficit as divisor to get 15 15/31 bu, then a check that is made to come out at 240."
+lean:
+  statement: OldestOpen.Calc.PkuQinSuanShuJia.r029_steps
+  resolution: OldestOpen.Calc.PkuQinSuanShuJia.r029_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: unit bu; approximation of sqrt(240); the check replaces (15/31)^2 by 15/31 so that it gives exactly 240 Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

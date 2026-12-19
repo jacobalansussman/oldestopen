@@ -1,0 +1,36 @@
+id: euclid-elements-xiii-18-c4
+title: Can any figure besides the five be contained by equal equilateral and equiangular figures?
+statement: Every convex solid contained by m congruent regular k-gons in which every vertex lies in the same number of faces has (m,k) one of (4,3), (8,3), (20,3), (6,4), (12,5).
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg XIII.18
+  citation: "Euclid, Elements (Books I-XIII), Heiberg XIII.18. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    λέγω δή, ὅτι παρὰ τὰ εἰρημένα πέντε σχήματα οὐ
+
+    συσταθήσεται ἕτερον σχῆμα περιεχόμενον ὑπὸ ἰσοπλεύρων
+    τε καὶ ἰσογωνίων ἴσων ἀλλήλοις.
+  translation: I say next that no other figure, besides the said five figures, can be constructed which is contained by equilateral and equiangular figures equal to one another.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (angle sum at a solid angle less than four right angles, XI.21)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u03.c25
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. R8: equal solid angles added; literally the six-triangle double pyramid is a counterexample. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main assumed congruent solid angles (local isometries); Euclid's count of solid angles uses only that each solid angle has the same number of faces, so the weaker hypothesis is the faithful R8 reading (R8, R17); solid definitions still differ in form. A fresh independent statement is still needed."

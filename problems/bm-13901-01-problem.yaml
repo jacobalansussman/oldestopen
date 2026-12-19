@@ -1,0 +1,52 @@
+id: bm-13901-01-problem
+title: "Area and side together make 0;45: what is the side?"
+statement: |
+  A square's area and its side, added together, make 0;45 (= 3/4). The side is 0;30 (= 1/2): the only positive
+  rational number s with s² + s = 3/4 is 1/2.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 1, obv. i 1"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 1 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 1. A.ŠA₃[{am}] u₃ mi-it-har-ti ak-⸢mur-ma⸣ 45-E …
+  translation: |
+    I summed the area and my square-side and it was 0;45. …
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The data are stated outright: the area and the side summed make 45. The question, find the side, is only
+    implicit in the problem format, and the place value 0;45 comes from the procedure (0;15 + 0;45 = 1).
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P01Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    s² + s − 3/4 = (s − 1/2)(s + 3/2), so 1/2 is the only positive solution; the other root, −3/2, is not a length.
+    No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P01Problem
+  resolution: OldestOpen.BM13901.P01Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. The question is implicit: the line gives the data, and the procedure ends
+  '0;30 is the square-side' (bm-13901-01-answer, bm-13901-01-steps). A side is a positive length, so the entry asks
+  for the positive solutions.
+
+  Damage: the editor restores the phonetic complement [am] of A.ŠA₃ ('area') and reads the half-damaged ⸢mur-ma⸣ of
+  akmurma ('I summed'); the number 45 is preserved.

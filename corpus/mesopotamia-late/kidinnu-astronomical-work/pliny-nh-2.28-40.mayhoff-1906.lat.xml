@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+<!-- Oldest Open excerpt (kidinnu-astronomical-work): Pliny the Elder, Naturalis historia 2.8 (the chapter with section milestones 28-40; at 2.39 Mercury is never more than 22 degrees from the Sun, 'ut Cidenas et Sosigenes docent'), div copied verbatim from Perseus canonical-latinLit phi0978.phi001.perseus-lat2.xml (Mayhoff, Teubner 1906); the rest of the work is omitted. -->
+<div type="textpart" subtype="book" n="2">
+<div type="textpart" subtype="chapter" n="8">
+            <p><milestone unit="section" n="28"/><milestone unit="paragraph" n="6" /> Hinc redeamus ad reliqua naturae. sidera,
+quae adfixa diximus mundo, non illa<note place="unspecified">illa <hi rend="italics">ll.v.an</hi> ita?</note>, ut existimat volgus,<note type="margin" place="unspecified">7-9</note>
+singulis attributa nobis et clara divitibus, minora pauperibus,
+obscura defectis ac pro sorte cuiusque lucentia adnumerata
+mortalibus, cum<note place="unspecified">cum <hi rend="italics">ll.</hi> nec cum <hi rend="italics">G.</hi> quia nec cum
+<hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">opz</hi><hi rend="italics">v</hi></note> suo quaeque homine orta<note place="unspecified">orti <hi rend="bold">a.</hi><hi rend="italics">del.D</hi></note> moriuntur<note place="unspecified">oriuntur <hi rend="bold">Rp</hi><hi rend="italics">D</hi></note> nec
+aliquem exstingui decidua significant.<milestone unit="section" n="29"/> non<note place="unspecified">nec <hi rend="bold">op</hi><hi rend="sup">2</hi>. nunc <hi rend="bold">p</hi><hi rend="sup">1</hi></note> tanta caelo
+societas nobiscum est, ut nostro fato mortalis sit ibi<note place="unspecified">ille (<hi rend="italics">pro</hi> ibi) <hi rend="bold">op</hi><hi rend="italics">va.H</hi></note> quoque
+siderum fulgor. illa nimio alimento tracti umoris ignea<note place="unspecified">ignea ut <hi rend="bold">FR.</hi> -ea in <hi rend="bold">p.</hi> ut <hi rend="bold">a.</hi> cum <hi rend="bold">z</hi></note>
+vi abundantiam reddunt, cum<note place="unspecified">tum <hi rend="bold">FRa.</hi> tune <hi rend="bold">z</hi></note> decidere creduntur, ut<note place="unspecified">ut <hi rend="bold">dTE</hi><hi rend="sup">3</hi><hi rend="bold">v</hi>(<hi rend="italics">D</hi>). quo ut (<hi rend="italics">an</hi> quod?) <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg. om.rS</hi></note> apud
+nos quoque luminibus<note place="unspecified">id luminibus <hi rend="bold">p</hi><hi rend="italics">va.D.</hi> id in lum- <hi rend="bold">o</hi></note> accensis liquore olei notamus<note place="unspecified">hoc
+Notamus <hi rend="bold">F</hi><hi rend="sup">2</hi></note> accidere
+.<milestone unit="section" n="30"/> ceterum aeterna caelestibus<note place="unspecified">caelestibus <hi rend="bold">p</hi><hi rend="italics">S.</hi> -stis (&amp; cel- <hi rend="bold">F</hi><hi rend="sup">2</hi>) <hi rend="bold">FdEa.</hi>
+???ce???lestis <hi rend="bold">R.</hi> (est caelestibus <hi rend="italics">v</hi>)</note> est natura intexen<note place="unspecified">inte???xentibus <hi rend="bold">F.</hi> intertex- <hi rend="italics">D</hi></note>-
+tibus mundum intextuque<note place="unspecified">intextumque <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R.</hi> -toque <hi rend="bold">a.</hi><hi rend="italics">an recte</hi> (<hi rend="italics">sc.</hi> mundo)?</note> concretis, potentia autem ad
+terram magnopere eorum pertinens, quae propter effectus
+claritatemque et magnitudinem in tanta subtilitate nosci
+potuerunt, sicut suo demonstrabimus loco. circulorum<note type="margin" place="unspecified">8,210 sqq.</note>
+quoque caeli ratio in terrae mentione aptius dicetur,
+quando ad eam tota pertinet, signiferi modo invento<add>r</add>ibus<note place="unspecified">in- uentoribus <hi rend="italics">D cum Sabell.</hi> -tionibus <hi rend="italics">ll.v</hi></note>
+non dilatis. obliquitatem eius intellexisse, hoc est rerum<note type="margin" place="unspecified">6,211 sqq.</note>
+fores<note place="unspecified">??? fores <hi rend="bold">R.</hi> fortis-
+simi fores <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ea.</hi> -mas fores <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">z</hi></note> aperuisse,<milestone unit="section" n="31?"/><note place="unspecified">cfr. Plin. VII 203.—Diog. La. II 1, 2.—Cic. nat.
+deor. II 52. Diodor. II 60, 2. IV 27, 1. Vitr. VI 10, 6.—32. 33:
+Beda n. r. 12. cfr. Vitr. IX 4, 10.</note> Anaximander Milesius traditur primus Olympiade
+ quinquagesima octava, signa deinde in eo Cleostratus, et
+prima arietis ac sagittarii, sphaeram ipsam<note place="unspecified">ipsam ante multo (-ta <hi rend="bold">R</hi>)
+<hi rend="bold">dR</hi><hi rend="italics">v</hi>(<hi rend="italics">J</hi>). ipsā ???ante (undante <hi rend="bold">F</hi><hi rend="sup">2</hi>) mundo <hi rend="bold">F.</hi> ipso mandante
+mundo <hi rend="bold">Eap</hi><hi rend="italics">S</hi></note> ante multo Atlas.</p>
+            <p>Nunc relicto mundi ipsius corpore reliqua inter
+caelum terrasque tractentur.<milestone unit="section" n="32"/> summum esse quod vocant
+
+<pb xml:id="v.1.p.137"/>
+
+Saturni sidus ideoque minimum videri et maximo ambire
+circulo ac tricesimo anno ad brevissima sedis suae principia
+ regredi certum est, omnium autem errantium siderum
+meatus, interque<note place="unspecified">interque ea <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="italics">v</hi>(<hi rend="italics">J</hi>). -reaque (quae <hi rend="bold">i</hi>) a <hi rend="bold">yi.</hi> inter quae <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="italics">S.</hi> -rque <hi rend="italics">r.</hi> iterque <hi rend="bold">p</hi></note> ea solis et lunae, contrarium mundo
+agere cursum, id<note place="unspecified">id est laeuum <hi rend="italics">del. U9</hi></note> est laevum, illo semper in dextra<note place="unspecified">dextera
+<hi rend="bold">Tapy.</hi> -tram <hi rend="italics">va.S</hi>(<hi rend="italics">D</hi>)</note> praecipiti.
+<milestone unit="section" n="33"/>et quamvis adsidua conversione immensae celeritatis attollantur
+ ab eo rapianturque in occasum, adverso tamen ire
+motu per suos quaeque passus. ita fieri, ne convolutus
+aer eandem in partem aeterna mundi vertigine ignavo
+globo torpeat, sed fundatur adverso siderum verbere discretus
+ et digestus.<milestone unit="section" n="34"/><note place="unspecified">34: Beda n. r. 13. tp. r. 8<hi rend="sup">b</hi>. MCap. VIII 885. cfr. Cic. nat.
+deor. II 52. 53. 119. somn. Scip. 4, 19. Vitr. IX 4, 16. 10. Cen-
+sorin. fragm. 3, 3. 4. Hygin. astr. II 42. Apul. de mundo 293.</note> Saturni autem sidus gelidae ac rigentis
+esse naturae, multumque ex<note place="unspecified">ex <hi rend="italics">del.G</hi></note> eo inferiorem<note place="unspecified">inferiorem <hi rend="bold">Rpm</hi><hi rend="italics">v.</hi> in
+inf- <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> in terris inf- <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">doz.</hi> interiorem in terris <hi rend="bold">y</hi></note> Iovis circulum
+et ideo motu celeriore<note place="unspecified">celeriorem <hi rend="bold">FRmy.</hi> -ri <hi rend="italics">C</hi></note> duodenis circumagi annis. tertium
+Martis, quod quidam Herculis vocant, igne<note place="unspecified">igne <hi rend="bold">FRm</hi><hi rend="italics">D.</hi> -nea <hi rend="bold">Eaopz</hi><hi rend="italics">v.</hi>
+-nei <hi rend="bold">dy</hi><hi rend="italics">G.</hi> -nis <hi rend="bold">i</hi></note> ardens<note place="unspecified">ardens <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">m</hi><hi rend="italics">D.</hi> -ntis a <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">y</hi><hi rend="italics">G.</hi> -ntis <hi rend="italics">rv</hi>(<hi rend="italics">S</hi>)</note> solis
+vicinitate, binis fere<note place="unspecified">ferme <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">y</hi><hi rend="italics">S</hi></note> annis converti, ideoque huius ardore
+nimio et rigore<note place="unspecified">frigore <hi rend="bold">y</hi></note> Saturni, interiectum ambobus, ex utroque
+temperari Iovem salutaremque fieri.<milestone unit="section" n="35"/><note place="unspecified">Beda n. r. 13.</note> deinde<note place="unspecified">deinde <hi rend="bold">op</hi><hi rend="italics">G.</hi> deum. inde
+<hi rend="bold">dT</hi><hi rend="italics">v.</hi> inde <hi rend="bold">FRE</hi><hi rend="sup">1</hi><hi rend="bold">a</hi><hi rend="italics">S.</hi> dein <hi rend="bold">y</hi><hi rend="italics">D.</hi> deum dein <hi rend="bold">E</hi><hi rend="sup">2</hi>. tum <hi rend="bold">m</hi></note> solis meatum
+esse partium quidem trecentarum sexaginta, sed ut observatio
+ umbrarum eius redeat ad notas<note place="unspecified">no- tus <hi rend="bold">y.</hi> motus (m <hi rend="italics">in ras.</hi>) <hi rend="bold">i.</hi> metas <hi rend="italics">D coll. § 61</hi> anni <hi rend="bold">o</hi></note>, quinos annis dies
+adici superque quartam partem diei. quam ob causam
+quinto anno unus intercalarius<note place="unspecified">inter- calarius <hi rend="bold">FRm</hi><hi rend="italics">S.</hi> -latur <hi rend="bold">a.</hi> -laris <hi rend="italics">rv(J). cfr. §130. XVIII 207</hi></note> dies additur, ut temporum
+ratio solis<note place="unspecified">folis <hi rend="bold">Rdmyz</hi><hi rend="italics">G.</hi> facilis <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ea.</hi> -lius <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">op.</hi> -lius solis <hi rend="italics">v</hi></note> itineri<note place="unspecified">itineri
+facilius <hi rend="bold">z</hi></note> congruat.</p>
+            <pb xml:id="v.1.p.138"/>
+            <p><milestone unit="section" n="36"/><note place="unspecified">Cic. nat. deor. II 53. Vitr. IX 4, 7. Censorin. fragm.
+3, 4. 5. MCap. VIII 883.</note>Infra solem ambit ingens sidus appellatum Veneris,
+alterno meatu vagum<note place="unspecified">uacum <hi rend="bold">F</hi><hi rend="sup">1</hi>. -cuum <hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note> ipsisque cognominibus aemulum solis
+ac lunae. praeveniens quippe et ante matutinum exoriens
+luciferi nomen accepit<note place="unspecified">accepit <hi rend="bold">FTaopy</hi><hi rend="italics">S.</hi> accipere
+<hi rend="bold">R</hi><hi rend="sup">1</hi>. -pit <hi rend="italics">rv</hi>(<hi rend="italics">J</hi>)</note> ut sol alter diemque maturans,
+contra ab occasu refulgens nuncupatur vesper ut prorogans
+lucem vicemve<note place="unspecified">uicemque <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">e corr. va.S</hi>(<hi rend="italics">J</hi>). uicino <hi rend="bold">i.</hi> -ni <hi rend="bold">y</hi></note> lunae reddens.<milestone unit="section" n="37"/><note place="unspecified">cfr. Diog. La. VIII 1, 14.
+MCap. VIII 882.—cfr. Hygin. astr. II 42. Apul. de mundo 293.</note> quam naturam eius Pythagoras
+ Samius primus deprehendit Olympiade circiter
+XLII<note place="unspecified">XLII <hi rend="bold">Fd</hi><hi rend="sup">2</hi><hi rend="bold">RE</hi><hi rend="sup">1</hi><hi rend="bold">a</hi><hi rend="italics">B</hi>(<hi rend="italics">S</hi>). XXXII <hi rend="bold">d</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">v</hi>(<hi rend="italics">H</hi>). LXII <hi rend="italics">Brot.</hi>(<hi rend="italics">U 10</hi>)</note>, qui fuit urbis Romae<note place="unspecified">romanae <hi rend="bold">FRd</hi></note> annus CXLII<note place="unspecified">CXLII <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). CXIII <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">T</hi><hi rend="italics">H.</hi> CXVI <hi rend="bold">FRd</hi><hi rend="sup">1</hi>.
+CX??? <hi rend="bold">E</hi><hi rend="sup">1</hi>. CVI <hi rend="bold">a.</hi> CCXXII <hi rend="italics">Brot.</hi> (qui—CXLII <hi rend="italics">del.U 10</hi>)</note>. iam<note place="unspecified">iam
+<hi rend="bold">FRa</hi><hi rend="italics">Bas.</hi> luo <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="italics">inras.</hi> Iuno <hi rend="bold">e.</hi> largiori <hi rend="bold">op</hi><hi rend="italics">v. om.</hi><hi rend="bold">dT</hi></note> magnitudine
+extra cuncta alia sidera est, claritatis quidem tantae, ut
+unius huius stellae radiis umbrae reddantur. itaque et in
+magno nominum ambitu<note place="unspecified">am- bitus <hi rend="bold">Fa</hi></note> est. alii enim lunonis, alii Isidis, alii
+Matris Deum appellavere.<milestone unit="section" n="38"/><note place="unspecified">15-139, 1) Beda n. r. 13. tp. r. 8.</note> huius natura cuncta generantur
+in terris. namque in alterutro<note place="unspecified">alterutro <hi rend="bold">Eopy</hi><hi rend="italics">v.</hi> -tro??? <hi rend="bold">d.</hi> -troque <hi rend="bold">Ra.</hi> -tro quae
+<hi rend="bold">F</hi><hi rend="sup">1</hi>. -tro quaeque <hi rend="bold">F</hi><hi rend="sup">2</hi>(<hi rend="italics">D Herm. XXXII p. 334</hi>)</note> exortu genitali rore con<note place="unspecified">conspargens <hi rend="bold">opy</hi></note>-
+spergens non<note place="unspecified">non (In <hi rend="bold">R</hi><hi rend="sup">2</hi>) terrae motu <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ra.</hi> non modo terrae <hi rend="bold">opy</hi></note> terrae modo conceptus inplet, verum animantium
+quoque omnium<note place="unspecified">omnium naturam <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">z</hi>(<hi rend="italics">D l.l.</hi>)</note> stimulat. signiferi autem ambitum peragit
+trecenis<note place="unspecified">trecentis <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">G.</hi> -cens<hi rend="bold">F</hi><hi rend="sup">1</hi>. recens <hi rend="bold">a.</hi> tricenis <hi rend="bold">Roi</hi><hi rend="italics">v.</hi> trinis <hi rend="bold">p</hi></note> et duodequinquagenis diebus, a sole numquam
+absistens partibus sex atque quadraginta longius, ut Timaeo
+placet.</p>
+            <p><milestone unit="section" n="39"/><note place="unspecified">extr.: cfr.
+MCap. VIII 880. Cic. nat. deor. II 53.</note>Simili ratione, sed nequaquam magnitudine aut vi,
+proximum illi Mercurii sidus, a quibusdam appellatum
+Apollinis, inferiore circulo fertur VIIII diebus ociore ambitu,
+modo ante solis exortum, modo post occasum splendens,
+
+<pb xml:id="v.1.p.139"/>
+
+numquam ab eo XXII<note place="unspecified">XXIII <hi rend="italics">B</hi></note> parlibus remotior<note place="unspecified">remotius <hi rend="bold">op</hi></note>, ut Cidenas<note place="unspecified">cidenas <hi rend="bold">dEopy</hi><hi rend="italics">S coll. Strab. XVI</hi><hi rend="italics">p. 739.</hi> -nac <hi rend="bold">a.</hi> cidaene <hi rend="bold">F</hi><hi rend="sup">1</hi>. chideas <hi rend="bold">R</hi><hi rend="sup">2</hi>. cide <hi rend="bold">R</hi><hi rend="sup">1</hi>. ciden <hi rend="bold">F</hi><hi rend="sup">2</hi>. hic
+idem <hi rend="italics">G.</hi> ctesias <hi rend="bold">z</hi><hi rend="italics">v</hi></note> et<note place="unspecified">to (<hi rend="italics">pro</hi> et) <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note>
+Sosigenes docent. ideo et peculiaris horum siderum
+ratio<note place="unspecified">statio <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">dz</hi><hi rend="italics">va.G</hi></note> est neque communis cum supra dictis.<milestone unit="section" n="40"/> nam ea et
+quarta parte caeli a sole abesse et tertia, et adversa soli
+saepe cernuntur, maioresque alios habent cuncta plenae<note place="unspecified">plenae <hi rend="bold">do</hi><hi rend="italics">v.</hi> -na <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">py.</hi> plana <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -nae <hi rend="bold">F</hi><hi rend="sup">2</hi>. -ne <hi rend="bold">R</hi></note>
+conversionis ambitus in<note place="unspecified">in <hi rend="italics">del.</hi><hi rend="bold">F</hi><hi rend="sup">2</hi></note> magni<note place="unspecified">magnitudine <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -ne in <hi rend="bold">F</hi><hi rend="sup">2</hi>. magn??? <hi rend="bold">R</hi><hi rend="sup">1</hi></note> anni ratione dicendos.</p>
+            <note type="margin" place="unspecified">10, 5</note>
+          </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

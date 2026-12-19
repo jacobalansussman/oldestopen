@@ -1,0 +1,52 @@
+id: nicomachus-introduction-to-arithmetic-ii-11-1
+title: By how much do the gnomons of each polygon differ?
+statement: For every k ≥ 3 the sums of the gnomons 1, 1+(k-2), 1+2(k-2), ... are the k-gonal numbers; the hexagonal and heptagonal gnomon rows and numbers are as listed; octagonals come from gnomons differing by 6.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.11.1-4 (p.80-81)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.11.1-4 (p.80-81). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ια. Ἑξάγωνοι δὲ καὶ ἑπτάγωνοι καὶ οἱ ἑξῆς κατὰ
+    τὴν αὐτὴν ἔφοδον προβιβασθήσονται ἀπὸ τοῦ φυσικοῦ
+    χύματος τοῦ ἀριθμοῦ στοιχηδὸν ἐκτεθέντος
+    αἰεὶ κατὰ μονάδος πρόςθεσιν τῶν ἀποστάσεων γινομένων·
+    ὡς γὰρ ὁ μὲν τρίγωνος τοὺς μονάδι διαφέροντας,
+
+    μηδὲν παραλείποντας εἰς τὴν σωρείαν
+    δεχόμενος ἀπετελεῖτο, ὁ δὲ τετράγωνος τοὺς δυάδι
+    μὲν διαφέροντας, ἕνα δὲ παραλείποντας, πεντάγωνος
+    δὲ ἀκολούθως τοὺς τριάδι μὲν διαφέροντας, δύο δὲ
+    παραλείποντας, οὓς καὶ ἀπεδείξαμεν ὑποδείγματα
+
+    αὐτῶν τε καὶ τῶν ἀποτελουμένων ἐκθέμενοι ἐξ αὐτῶν,
+    οὕτως καὶ ἑξάγωνοι γνώμονας ἕξουσι τοῦς τετράδι
+    μὲν διαφέροντας, τρεῖς δὲ παραλείποντας, ἐξ
+    ὧν συντεθέντων σωρηδὸν ἀποτελοῦνται, οἷον
+
+    α, ε, θ, ιγ, ιζ, κα
+
+    καὶ ἐφεξῆς, ἵνα οἱ ἀπ …
+  translation: "Hexagonals 1, 6, 15, 28, 45, 66 come from gnomons differing by 4: 1, 5, 9, 13, 17, 21; heptagonals have gnomons differing by 5, 1, 6, 11, 16, 21, 26, 31, 36, and are 1, 7, 18, 34, 55, 81, 112, 148; octagonals advance by gnomons differing by 6; universally the gnomons of each polygon differ by two less than the number of its angles."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: k-gonal gnomons 1+(k-2)(n-1); elementary Checked in Lean (OldestOpen.Listed.r3u40.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c20
+  resolution: OldestOpen.Listed.r3u40.c20_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind defines polygonals as gnomon sums (generation by definition) and omits the gnomon lists (R10, R15). A fresh independent statement is still needed.'

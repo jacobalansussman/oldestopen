@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Iliad</title>
+                <author>Homer</author>
+                <editor role="translator">Augustus Taber Murray</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            <extent>about 529Kb</extent>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note anchored="true">Text scanned at U. Chicago in 1989.  Basic SGML tagging by Lauren Burka and Chiara Thayer.</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Homer</author>
+                        <title>The Iliad</title>
+                        <title type="sub">with an English Translation</title>
+                        <editor role="translator">A. T. Murray</editor>
+                        <imprint>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann, Ltd.</publisher>
+                            <pubPlace>New York</pubPlace>
+                            <publisher>G.P. Putnam's Sons</publisher>
+                            <date>1924-1925</date>
+                        </imprint>
+                       <biblScope unit="volume">1-2</biblScope>
+                    </monogr>
+                    <series>
+                        <title>Loeb Classical Library</title>                        
+                    </series>
+                    <ref target="https://archive.org/details/iliadmurray01homeuoft/">Internet Archive</ref>
+                </biblStruct>                
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="card" matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and card</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+            <refsDecl>
+                <refState unit="Book" delim="."/>
+                <refState unit="card"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="card" delim="." match="div[@subtype='card']" use="@n" n="chunk"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="19901001" who="Nancy Sultan">Put in card breaks.</change>
+            <change when="19910301" who="Chiara Thayer">Proofread text</change>
+            <change when="19910801" who="EM">Revise DTDs and recheck texts.</change>
+            <change when="19951001" who="Lisa Cerrato">Fixed typo in 1.150 cam to came.</change>
+            <change when="19990201" who="Lisa Cerrato">Fixed three typos reported to webmaster.</change>
+            <change when="20151216" who="Bridget Almas">Converted to EpiDoc.</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (homer-iliad-counting-passages): A. T. Murray's English prose translation of Homer, Iliad (Loeb Classical Library, 1924-1925), as encoded by the Perseus Digital Library (canonical-greekLit tlg0012.tlg001.perseus-eng3). The translation is divided into Perseus 'cards', so whole cards are kept: Book II cards 109 (lines 109-154, Agamemnon's speech with the count by tens) and 459 to 734 (lines 459-779, which contain the whole Catalogue of Ships, 484-760), and Book VIII card 553 (553-565, the thousand watch-fires). The teiHeader above is the source's, unchanged. The opening tags of text, body, the translation div and the two book divs are copied from source lines 96-98, 299 and 1347, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="eng" >
+        <body xml:base="urn:cts:greekLit:tlg0012.tlg001.perseus-eng3">
+            <div n="urn:cts:greekLit:tlg0012.tlg001.perseus-eng3" type="translation" xml:lang="eng">
+            <div type="textpart" subtype="book" n="2">
+<!-- source lines 328-334 -->
+                <div type="textpart" subtype="card" n="109">
+                    <p>  Thereon he leaned, and spake his word among the Argives:<milestone n="110" unit="line"/>
+                        <quote>My friends, Danaan warriors, squires of Ares, great Zeus, son of Cronos, hath ensnared me in grievous blindness of heart, cruel god! seeing that of old he promised me, and bowed his head thereto, that not until I had sacked well-walled <placeName key="tgn,7002329">Ilios</placeName> should I get me home; but now hath he planned cruel deceit, and bids me return inglorious to <placeName key="perseus,Argos">Argos</placeName>,<milestone n="115" unit="line"/>when I have lost much people.  So, I ween, must be the good pleasure of Zeus, supreme in might, who hath laid low the heads of many cities, yea, and shall yet lay low, for his power is above all.  A shameful thing is this even for the hearing of men that are yet to be,<milestone n="120" unit="line"/>how that thus vainly so goodly and so great a host of the Achaeans warred a bootless war, and fought with men fewer than they, and no end thereof hath as yet been seen.  For should we be minded, both Achaeans and Trojans, to swear a solemn oath with sacrifice, and to number ourselves,<milestone n="125" unit="line"/>and should the Trojans be gathered together, even all they that have dwellings in the city, and we Achaeans be marshalled by tens, and choose, each company of us, a man of the Trojans to pour our wine, then would many tens lack a cup-bearer; so far, I deem, do the sons of the Achaeans outnumber the Trojans that dwell in the city.<milestone n="130" unit="line"/>But allies there be out of many cities, men that wield the spear, who hinder me mightily, and for all that I am fain, suffer me not to sack the well-peopled citadel of <placeName key="tgn,7002329">Ilios</placeName>.  Already have nine years of great Zeus gone by,<milestone n="135" unit="line"/>and lo, our ships' timbers are rotted, and the tackling loosed; and our wives, I ween, and little children sit in our halls awaiting us; yet is our task wholly unaccomplished in furtherance whereof we came hither.  Nay, come, even as I shall bid, let us all obey:<milestone n="140" unit="line"/>let us flee with our ships to our dear native land; for no more is there hope that we shall take broad-wayed <placeName key="perseus,Troy">Troy</placeName>.
+</quote>
+So spake he, and roused the hearts in the breasts of all throughout the multitude, as many as had not heard the council.  And the gathering was stirred like the long sea-waves of the Icarian main,<milestone n="145" unit="line"/>which the East Wind or the South Wind has raised, rushing upon them from the clouds of father Zeus. And even as when the West Wind at its coming stirreth a deep cornfield with its violent blast, and the ears bow thereunder, even so was all their gathering stirred, and they with loud shouting rushed towards the ships;<milestone n="150" unit="line"/>and from beneath their feet the dust arose on high.  And they called each one to his fellow to lay hold of the ships and draw them into the bright sea, and they set themselves to clear the launching-ways, and their shouting went up to heaven, so fain were they of their return home; and they began to take the props from beneath the ships.
+</p>
+                </div>
+<!-- source lines 413-479 -->
+                <div type="textpart" subtype="card" n="459">
+                    <p>
+And as the many tribes of winged fowl,<milestone n="460" unit="line"/>wild geese or cranes or long-necked swans on the Asian mead by the streams of Caystrius, fly this way and that, glorying in their strength of wing, and with loud cries settle ever onwards,<note resp="Loeb" anchored="true">1</note> and the mead resoundeth; even so their many tribes poured forth from ships and huts<milestone n="465" unit="line"/>into the plain of Scamander, and the earth echoed wondrously beneath the tread of men and horses.  So they took their stand in the flowery mead of Scamander, numberless, as are the leaves and the flowers in their season.
+Even as the many tribes of swarming flies<milestone n="470" unit="line"/>that buzz to and fro throughout the herdsman's farmstead in the season of spring, when the milk drenches the pails, even in such numbers stood the long-haired Achaeans upon the plain in the face of the men of Troy, eager to rend them asunder.
+And even as goatherds separate easily the wide-scattered flocks of goats,<milestone n="475" unit="line"/>when they mingle in the pasture, so did their leaders marshal them on this side and on that to enter into the battle, and among them lord Agamemnon, his eyes and head like unto Zeus that hurleth the thunderbolt, his waist like unto Ares, and his breast unto Poseidon.<milestone n="480" unit="line"/>Even as a bull among the herd stands forth far the chiefest over all, for that he is pre-eminent among the gathering kine, even such did Zeus make Agamemnon on that day, pre-eminent among many, and chiefest amid warriors.
+Tell me now, ye Muses that have dwellings on Olympus—<milestone n="485" unit="line"/>for ye are goddesses and are at hand and know all things, whereas we hear but a rumour and know not anything—who were the captains of the Danaans and their lords.  But the common folk I could not tell nor name, nay, not though ten tongues were mine and ten mouths<milestone n="490" unit="line"/>and a voice unwearying, and though the heart within me were of bronze, did not the Muses of Olympus, daughters of Zeus that beareth the aegis, call to my mind all them that came beneath Ilios.  Now will I tell the captains of the ships and the ships in their order.<note resp="Loeb" anchored="true">1</note>
+Of the Boeotians Peneleos and Leïtus were captains,<milestone n="495" unit="line"/>and Arcesilaus and Prothoënor and Clonius; these were they that dwelt in Hyria and rocky Aulis and Schoenus and Scolus and Eteonus with its many ridges, Thespeia, Graea, and spacious Mycalessus; and that dwelt about Harma and Eilesium and Erythrae;<milestone n="500" unit="line"/>and that held Eleon and Hyle and Peteon, Ocalea and Medeon, the well-built citadel, Copae, Eutresis, and Thisbe, the haunt of doves; that dwelt in Coroneia and grassy Haliartus, and that held Plataea and dwelt in Glisas;<milestone n="505" unit="line"/>that held lower Thebe, the well-built citadel, and holy Onchestus, the bright grove of Poseidon; and that held Arne, rich in vines, and Mideia and sacred Nisa and Anthedon on the seaboard.  Of these there came fifty ships, and on board of each<milestone n="510" unit="line"/>went young men of the Boeotians an hundred and twenty.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="511">
+                    <p>
+And they that dwelt in Aspledon and Orchomenus of the Minyae were led by Ascalaphus and Ialmenus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares, when she had entered into her upper chamber;<milestone n="515" unit="line"/>for he lay with her in secret.  And with these were ranged thirty hollow ships.
+And of the Phocians Schedius and Epistrophus were captains, sons of great-souled Iphitus, son of Naubolus; these were they that held Cyparissus and rocky Pytho,<milestone n="520" unit="line"/>and sacred Crisa and Daulis and Panopeus; and that dwelt about Anemoreia and Hyampolis, and that lived beside the goodly river Cephisus, and that held Lilaea by the springs of Cephisus.  With these followed forty black ships.<milestone n="525" unit="line"/>And their leaders busily marshalled the ranks of the Phocians, and made ready for battle hard by the Boeotians on the left.
+And the Loerians had as leader the swift son of Oïleus, Aias the less, in no wise as great as Telamonian Aias, but far less.  Small of stature was he, with corselet of linen,<milestone n="530" unit="line"/>but with the spear he far excelled the whole host of Hellenes and Achaeans. These were they that dwelt in Cynus and Opus and Calliarus and Bessa and Scarphe and lovely Augeiae and Tarphe and Thronium about the streams of Boagrius.  With Aias followed forty black ships of<milestone n="535" unit="line"/>the Locrians that dwell over against sacred Euboea.
+And the Abantes, breathing fury, that held Euboea and Chalcis and Eretria and Histiaea, rich in vines, and Cerinthus, hard by the sea, and the steep citadel of Dios; and that held Carystus and dwelt in Styra,—<milestone n="540" unit="line"/>all these again had as leader Elephenor, scion of Ares, him that was son of Chalcodon and captain of the great-souled Abantes. And with him followed the swift Abantes, with hair long at the back, spearmen eager with outstretched ashen spears to rend the corselets about the breasts of the foemen.<milestone n="545" unit="line"/>And with him there followed forty black ships.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="546">
+                    <p>
+And they that held Athens, the well-built citadel, the land of great-hearted Erechtheus, whom of old Athene, daughter of Zeus, fostered, when the earth, the giver of grain, had borne him; and she made him to dwell in Athens, in her own rich sanctuary,<milestone n="550" unit="line"/>and there the youths of the Athenians, as the years roll on in their courses, seek to win his favour with sacrifices of bulls and rams;—these again had as leader Menestheus, son of Peteos.  Like unto him was none other man upon the face of the earth for the marshalling of chariots and of warriors that bear the shield.<milestone n="555" unit="line"/>Only Nestor could vie with him, for he was the elder.  And with him there followed fifty black ships.
+And Aias led from Salamis twelve ships, and stationed them where the battalions of the Athenians stood.
+And they that held Argos and Tiryns, famed for its walls,<milestone n="560" unit="line"/>and Hermione and Asine, that enfold the deep gulf, Troezen and Eïonae and vine-clad Epidaurus, and the youths of the Achaeans that held Aegina and Mases,—these again had as leaders Diomedes, good at the war-cry, and Sthenelus, dear son of glorious Capaneus.<milestone n="565" unit="line"/>And with them came a third, Euryalus, a godlike warrior, son of king Mecisteus, son of Talaus; but leader over them all was Diomedes, good at the war-cry.  And with these there followed eighty black ships.
+And they that held Mycenae, the well-built citadel,<milestone n="570" unit="line"/>and wealthy Corinth, and well-built Cleonae, and dwelt in Orneiae and lovely Araethyrea and Sicyon, wherein at the first Adrastus was king; and they that held Hyperesia and steep Gonoessa and Pellene,<milestone n="575" unit="line"/>and that dwelt about Aegium and throughout all Aegialus, and about broad Helice,—of these was the son of Atreus, lord Agamemnon, captain, with an hundred ships.  With him followed most people by far and goodliest; and among them he himself did on his gleaming bronze, a king all-glorious, and was pre-eminent among all the warriors,<milestone n="580" unit="line"/>for that he was noblest, and led a people far the most in number.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="581">
+                    <p>
+And they that held the hollow land of Lacedaemon with its many ravines, and Pharis and Sparta and Messe, the haunt of doves, and that dwelt in Bryseiae and lovely Augeiae, and that held Amyclae and Helus, a citadel hard by the sea,<milestone n="585" unit="line"/>and that held Laas, and dwelt about Oetylus,—these were led by Agamemnon's brother, even Menelaus, good at the war-cry, with sixty ships; and they were marshalled apart.  And himself he moved among them, confident in his zeal, urging his men to battle; and above all others was his heart fain<milestone n="590" unit="line"/>to get him requital for his strivings and groanings for Helen's sake.
+And they that dwelt in Pylos and lovely Arene and Thryum, the ford of Alpheius, and fair-founded Aepy, and that had their abodes in Cyparisseïs and Amphigeneia and Pteleos and Helus and Dorium,<milestone n="595" unit="line"/>where the Muses met Thamyris the Thracian and made an end of his singing, even as he was journeying from Oechalia, from the house of Eurytus the Oechalian: for he vaunted with boasting that he would conquer, were the Muses themselves to sing against him, the daughters of Zeus that beareth the aegis; but they in their wrath maimed him,<milestone n="600" unit="line"/>and took from him his wondrous song, and made him forget his minstrelsy;—all these folk again had as leader the horseman, Nestor of Gerenia.  And with him were ranged ninety hollow ships.
+And they that held Arcadia beneath the steep mountain of Cyllene, beside the tomb of Aepytus, where are warriors that fight in close combat;<milestone n="605" unit="line"/>and they that dwelt in Pheneos and Orchomenus, rich in flocks, and Rhipe and Stratia and wind-swept Enispe; and that held Tegea and lovely Mantineia; and that held Stymphalus and dwelt in Parrhasia, —all these were led by the son of Ancaeus, Lord Agapenor,<milestone n="610" unit="line"/>with sixty ships; and on each ship embarked full many Arcadian warriors well-skilled in fight.  For of himself had the king of men, Agamemnon, given them benched ships wherewith to cross over the wine-dark sea, even the son of Atreus, for with matters of seafaring had they naught to do.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="615">
+                    <p>
+                        <milestone n="615" unit="line"/>And they that dwelt in Buprasium and goodly Elis, all that part thereof that Hyrmine and Myrsinus on the seaboard and the rock of Olen and Alesium enclose between them—these again had four leaders, and ten swift ships followed each one, and many Epeians embarked thereon.<milestone n="620" unit="line"/>Of these some were led by Amphimachus and Thalpius, of the blood of Actor, sons, the one of Cteatus and the other of Eurytus; and of some was the son of Amarynceus captain, even mighty Diores; and of the fourth company godlike Polyxeinus was captain, son of king Agasthenes, Augeias' son.
+<milestone n="625" unit="line"/>And those from Dulichiuni and the Echinae, the holy isles, that lie across the sea, over against Elis, these again had as leader Meges, the peer of Ares, even the son of Phyleus, whom the horseman Phyleus, dear to Zeus, begat—he that of old had gone to dwell in Dulichium in wrath against his father.<milestone n="630" unit="line"/>And with Meges there followed forty black ships.
+And Odysseus led the great-souled Cephallenians that held Ithaca and Neritum, covered with waving forests, and that dwelt in Crocyleia and rugged Aegilips; and them that held Zacynthus, and that dwelt about Samos,<milestone n="635" unit="line"/>and held the mainland and dwelt on the shores over against the isles.  Of these was Odysseus captain, the peer of Zeus in counsel. And with him there followed twelve ships with vermilion prows.
+And the Aetolians were led by Thoas, Andraemon's son, even they that dwelt in Pleuron and Olenus and Pylene and Chalcis, hard by the sea, and rocky Calydon.  For the sons of great-hearted Oeneus were no more, neither did he himself still live, and fair-haired Meleager was dead, to whom had commands been given that he should bear full sway among the Aetolians.  And with Thoas there followed forty black ships.
+<milestone n="645" unit="line"/>And the Cretans had as leader Idomeneus, famed for his spear, even they that held Cnosus and Gortys, famed for its walls, Lyctus and Miletus and Lycastus, white with chalk, and Phaestus and Rhytium, well-peopled cities; and all they beside that dwelt in Crete of the hundred cities.<milestone n="650" unit="line"/>Of all these was Idomeneus, famed for his spear, captain, and Meriones, the peer of Enyalius, slayer of men. And with these there followed eighty black ships.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="653">
+                    <p>
+And Tlepolemus, son of Heracles, a valiant man and tall, led from Rhodes nine ships of the lordly Rhodians,<milestone n="655" unit="line"/>that dwelt in Rhodes sundered in three divisions—in Lindos and Ialysus and Cameirus, white with chalk.  These were led by Tlepolemus, famed for his spear, he that was born to mighty Heracles by Astyocheia, whom he had led forth out of Ephyre from the river Selleïs,<milestone n="660" unit="line"/>when he had laid waste many cities of warriors fostered of Zeus. But when Tlepolemus had grown to manhood in the well-fenced palace, forthwith he slew his own father's dear uncle, Licymnius, scion of Ares, who was then waxing old.  So he straightway built him ships, and when he had gathered together much people,<milestone n="665" unit="line"/>went forth in flight over the sea, for that the other sons and grandsons of mighty Heracles threatened him.  But he came to Rhodes in his wanderings, suffering woes, and there his people settled in three divisions by tribes, and were loved of Zeus that is king among gods and men;<milestone n="670" unit="line"/>and upon them was wondrous wealth poured by the son of Cronos.
+Moreover Nireus led three shapely ships from Syme, Nireus that was son of Aglaïa and Charops the king, Nireus the comeliest man that came beneath Ilios of all the Danaans after the fearless son of Peleus.<milestone n="675" unit="line"/>Howbeit he was a weakling, and but few people followed with him.
+And they that held Nisyrus and Crapathus and Casus and Cos, the city of Eurypylus, and the Calydnian isles, these again were led by Pheidippus and Antiphus, the two sons of king Thessalus, son of Heracles.<milestone n="680" unit="line"/>And with them were ranged thirty hollow ships.
+Now all those again that inhabited Pelasgian Argos, and dwelt in Alos and Alope and Trachis, and that held Phthia and Hellas, the land of fair women, and were called Myrmidons and Hellenes and Achaeans—<milestone n="685" unit="line"/>of the fifty ships of these men was Achilles captain.  Howbeit they bethought them not of dolorous war, since there was no man to lead them forth into the ranks.  For he lay in idleness among the ships, the swift-footed, goodly Achilles, in wrath because of the fair-haired girl Briseïs,<milestone n="690" unit="line"/>whom he had taken out of Lyrnessus after sore toil, when he wasted Lyrnessus and the walls of Thebe, and laid low Mynes and Epistrophus, warriors that raged with the spear, sons of king Evenus, Selepus' son.  In sore grief for her lay Achilles idle; but soon was he to arise again.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="695">
+                    <p>
+                        <milestone n="695" unit="line"/>And they that held Phylace and flowery Pyrasus, the sanctuary of Demeter, and Iton, mother of flocks, and Antron, hard by the sea, and Pteleos, couched in grass, these again had as leader warlike Protesilaus, while yet he lived; howbeit ere now the black earth held him fast.<milestone n="700" unit="line"/>His wife, her two cheeks torn in wailing, was left in Phylace and his house but half established,<note resp="Loeb" anchored="true">1</note> while, for himself, a Dardanian warrior slew him as he leapt forth from his ship by far the first of the Achaeans.  Yet neither were his men leaderless, though they longed for their leader; for Podarces, scion of Ares, marshalled them,<milestone n="705" unit="line"/>he that was son of Phylacus' son, Iphiclus, rich in flocks, own brother to great-souled Protesilaus, and younger-born; but the other was the elder and the better man, even the warrior, valiant Protesilaus. So the host in no wise lacked a leader, though they longed for the noble man they had lost.<milestone n="710" unit="line"/>And with him there followed forty black ships.
+And they that dwelt in Pherae beside the lake Boebeïs, and in Boebe, and Glaphyrae, and well-built Iolcus, these were led by the dear son of Admetus with eleven ships, even by Eumelus, whom Alcestis, queenly among women, bare to Admetus,<milestone n="715" unit="line"/>even she, the comeliest of the daughters of Pelias.
+And they that dwelt in Methone and Thaumacia, and that held Meliboea and rugged Olizon, these with their seven ships were led by Philoctetes, well-skilled in archery,<milestone n="720" unit="line"/>and on each ship embarked fifty oarsmen well skilled to fight amain with the bow. But Philoctetes lay suffering grievous pains in an island, even in sacred Lemnos, where the sons of the Achaeans had left him in anguish with an evil wound from a deadly water-snake.  There he lay suffering;<milestone n="720" unit="line"/>yet full soon were the Argives beside their ships to bethink them of king Philoctetes. Howbeit neither were these men leaderless, though they longed for their leader; but Medon marshalled them, the bastard son of Oïleus, whom Rhene bare to Oïleus, sacker of cities.
+And they that held Tricca and Ithome of the crags,<milestone n="730" unit="line"/>and Oechalia, city of Oechalian Eurytus, these again were led by the two sons of Asclepius, the skilled leeches Podaleirius and Machaon.  And with these were ranged thirty hollow ships.
+</p>
+                </div>
+                <div type="textpart" subtype="card" n="734">
+                    <p>
+And they that held Ormenius and the fountain Hypereia,<milestone n="735" unit="line"/>and that held Asterium and the white crests of Titanus, these were led by Eurypylus, the glorious son of Euaemon.  And with him there followed forty black ships.
+And they that held Argissa, and dwelt in Gyrtone, Orthe, and Elone, and the white city of Oloösson,<milestone n="740" unit="line"/>these again had as leader Polypoetes, staunch in fight, son of Peirithous, whom immortal Zeus begat— even him whom glorious Hippodameia conceived to Peirithous on the day when he got him vengeance on the shaggy centaurs, and thrust them forth from Pelium, and drave them to the Aethices.<milestone n="745" unit="line"/>Not alone was he, but with him was Leonteus, scion of Ares, the son of Caenus' son, Coronus, high of heart.  And with them there followed forty black ships.
+And Gouneus led from Cyphus two and twenty ships, and with him followed the Enienes and the Peraebi, staunch in fight,<milestone n="750" unit="line"/>that had set their dwellings about wintry Dodona, and dwelt in the ploughland about lovely Titaressus, that poureth his fair-flowing streams into Peneius; yet doth he not mingle with the silver eddies of Peneius, but floweth on over his waters like unto olive oil;<milestone n="755" unit="line"/>for that he is a branch of the water of Styx, the dread river of oath.
+And the Magnetes had as captain Prothous, son of Tenthredon.  These were they that dwelt about Peneius and Pelion, covered with waving forests. Of these was swift Prothous captain; and with him there followed forty black ships.
+<milestone n="760" unit="line"/>These were the leaders of the Danaans and their lords.  But who was far the best among them do thou tell me, Muse—best of the warriors and of the horses that followed with the sons of Atreus.
+Of horses best by far were the mares of the son of Pheres, those that Eumelas drave, swift as birds,<milestone n="765" unit="line"/>like of coat, like of age, their backs as even as a levelling line could make.  These had Apollo of the silver bow reared in Pereia, both of them mares, bearing with them the panic of war.  And of warriors far best was Telamonian Aias, while yet Achilles cherished his wrath; for Achilles was far the mightiest,<milestone n="770" unit="line"/>he and the horses that bare the peerless son of Peleus.  Howbeit he abode amid his beaked, seafaring ships in utter wrath against Agamemnon, Atreus' son, shepherd of the host; and his people along the sea-shore took their joy in casting the discus and the javelin, and in archery;<milestone n="775" unit="line"/>and their horses each beside his own car, eating lotus and parsley of the marsh, stood idle, while the chariots were set, well covered up, in the huts of their masters.  But the men, longing for their captain, dear to Ares, roared hither and thither through the camp, and fought not.
+</p>
+                </div>
+</div>
+            <div type="textpart" subtype="book" n="8">
+<!-- source lines 1491-1494 -->
+                <div type="textpart" subtype="card" n="553">
+                    <p>
+These then with high hearts abode the whole night through along the dykes of war, and their fires burned in multitudes.<milestone n="555" unit="line"/>Even as in heaven about the gleaming moon the stars shine clear, when the air is windless, and forth to view appear all mountain peaks and high headlands and glades, and from heaven breaketh open the infinite air,<note resp="Loeb" anchored="true">379.1</note> and all stars are seen, and the shepherd joyeth in his heart;<milestone n="560" unit="line"/>even in such multitudes between the ships and the streams of Xanthus shone the fires that the Trojans kindled before the face of Ilios.  A thousand fires were burning in the plain and by each sat fifty men in the glow of the blazing fire.  And their horses, eating of white barley and spelt,<milestone n="565" unit="line"/>stood beside the cars and waited for fair-throned Dawn.</p>
+                </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

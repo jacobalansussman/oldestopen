@@ -1,0 +1,42 @@
+id: cleomedes-caelestia-ii-1-triangle
+title: Does producing the equal sides of an isosceles triangle by themselves double the base, and so on without end?
+statement: For any non-degenerate isosceles triangle C A B (apex C) and points a_n, b_n with a_0 = A, b_0 = B, each a_{n+1} on ray C a_n beyond a_n with a_n a_{n+1} = C a_n (likewise b), the base a_n b_n equals 2^n times A B for every n.
+kind: yes-no
+date:
+  earliest: -50
+  latest: 400
+  note: Composition date of the text (catalog cleomedes-caelestia). Undated. Cleomedes cites no author later than Posidonius (d. c. 51 BCE) and seems not to know Ptolemy, so Hultsch and Heath put him in the mid-1st century BCE, and Heath held that he can hardly be later than the early 2nd century CE. Neugebauer argued from the astronomical data for 371 CE (+-50 …
+source:
+  text: cleomedes-caelestia
+  author: Cleomedes
+  work: Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia)
+  locus: II.1, p.142
+  citation: "Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia), II.1, p.142. Edition named in the catalog: Ziegler, H. (ed.) Cleomedis De motu circulari corporum caelestium libri duo. Leipzig: Teubner, 1891. Read in cleomedes-caelestia.ziegler-1891.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    ἔφοδος, διʼ ἧς τοῦτο κατασκευάζεται, ὧδε ἔχει. Ἂν
+    τρίγωνον ἰσοσκελὲς σταδιαίαν, φέρε εἰπεῖν, ἔχον τὴν
+    βάσιν, καὶ προσεκβληθῶσιν ἴσαι πλευραὶ ταῖς τὴν σταδιαίαν
+    βάσιν περιεχούσαις, ἔστι διπλασίων ἡ τοῦδε
+    τοῦ τριγώνου βάσις τῆς σταδιαίας. Καὶ λοιπὸν ἂν
+
+    πάλιν ταῖς ὅλαις πλευραῖς ἴσας προσεκβάλωμεν, τετραπλασίων
+    ἡ βάσις γενήσεται τῆς βάσεως τοῦ πρώτου
+    ὑποτεθέντος τριγώνου· καὶ λοιπὸν ἡ αὐτὴ ἀναλογία
+    μέχρις ἀπείρου πρόεισιν. Ἔστω τοίνυν ὁρᾶν ἡμᾶς ἐκ
+  translation: If an isosceles triangle with a base of, say, a stade has its sides produced by lengths equal to the sides containing the base, the base of this triangle is double the stade; and if again we produce lengths equal to the whole sides, the base becomes fourfold the base of the first triangle; and the same proportion proceeds to infinity.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: similar triangles (Elements VI.2, VI.4) Checked in Lean (OldestOpen.Listed.r3u49.c31_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u49.c31
+  resolution: OldestOpen.Listed.r3u49.c31_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'And the same proportion goes on to infinity' stated as the general n-th step. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u49.c31_equiv)."

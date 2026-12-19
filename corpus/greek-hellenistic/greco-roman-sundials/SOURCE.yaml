@@ -1,0 +1,86 @@
+id: greco-roman-sundials
+status: partial
+summary: "The dials are instruments whose 'text' is their engraved lines; what is stored is the inscribed text found on a small number of them, plus the open catalogue data. Stored: 16 records from the Epigraphic Database Heidelberg (CC BY-SA), 9 inscriptions on Roman sundials (Latin, one Greek-Latin bilingual) and 7 Latin inscriptions recording the gift or restoration of a horologium. In the store: the full Berlin Ancient Sundials (BSDP) catalogue export, 782 dial-face records (CC BY-NC-SA 3.0 DE), which has descriptions but no inscription texts. Greek dial inscriptions and most Latin ones are not collected."
+files:
+  - path: edh-sundial-inscriptions.lat-grc.txt
+    content: text
+    language: Latin; Ancient Greek (one bilingual verse dedication, HD060993)
+    script: Latin; Greek
+    coverage: partial
+    coverage_note: "16 EDH records: A. inscriptions on sundials, by EDH's commentary (HD000189 Rome?, HD004783 portable bronze dial near Trier with month names, HD004795 Heraclea Lynkestis, HD017705 Die, HD037053, HD055080 near Metulum, HD059612 Lepcis Magna, HD060993 Pommern on the Moselle (Greek-Latin verse, hemispherical dial), HD078723 Mainz ivory dial with month names); B. inscriptions naming a horologium (HD008995 Ricina, HD009495 Marruvium, HD023459 Bulla Regia, HD024296 Tucci, HD031803 Surrentum, HD032587 Puteoli, HD053848 Docimium quarry mark). For each: find place, province, date range, object type, material, EDH's commentary, edited and diplomatic text, bibliography, copied unchanged from the EDH CSV. Found by searching EDH's text and commentary fields, so even EDH's own sundial inscriptions may be incomplete."
+    edition: Epigraphic Database Heidelberg (EDH), open data CSV edh_data_text.csv; texts edited by the EDH team (editor named per record in the database)
+    edition_year: null
+    source_url: https://edh.ub.uni-heidelberg.de/data/download
+    license: All data of the Open Data Repository by the Epigraphic Database Heidelberg can be reused under the CC BY-SA 4.0 licence.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/edh/edh_data_text.csv
+    note: Records are dated from the 1st century BCE to the 3rd century CE where EDH gives a date; several are undated. Not all fall before 120 CE.
+    sha256: 10a42b0a9baf22e6c95f1d8acdafc0b420e6f3aa081a65727707b288da0a3ea3
+    bytes: 15081
+store:
+  - path: raw/edh/edh_data_text.csv
+    content: raw
+    language: Latin, Ancient Greek (texts); German (metadata)
+    script: Latin, Greek
+    coverage: complete
+    coverage_note: The whole EDH inscription table (82,450 records) as downloaded; source of the stored selection.
+    edition: Epigraphic Database Heidelberg, open data dump edh_data_text.csv
+    edition_year: null
+    source_url: https://edh.ub.uni-heidelberg.de/data/download
+    license: All data of the Open Data Repository by the Epigraphic Database Heidelberg can be reused under the CC BY-SA 4.0 licence.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: https://edh.ub.uni-heidelberg.de/data/download/edh_data_text.csv
+    sha256: 2346db8c1b578ae09c00f29222fe852b420c502bf80265a62d06e7aa2645643f
+    bytes: 59953145
+  - path: raw/greek-hellenistic/greco-roman-sundials/BSDP_objects.cite.json
+    content: raw
+    language: English (descriptions)
+    script: Latin
+    coverage: complete
+    coverage_note: "The complete object export of the Berlin Ancient Sundials collection: 782 dial-face records (694 objects) with find place, holder, inventory number, type, material, dating, descriptions of the dial face, bibliography, Gibbs numbers (318 records) and links to images and 3D models (not downloaded). No inscription texts; 68 records mention inscriptions in their descriptions."
+    edition: "Graßhoff, G., Rinner, E., Schaldach, K., Fritsch, B. and Taub, L. (eds.) Ancient Sundials (BSDP). Berlin: Edition Topoi, doi:10.17171/1-1; object export"
+    edition_year: 2016
+    source_url: https://repository.edition-topoi.org/collection/BSDP
+    license: Creative Commons BY-NC-SA 3.0 DE (the 'Rights' field of every record)
+    license_class: cc-by-nc-sa
+    license_url: https://creativecommons.org/licenses/by-nc-sa/3.0/de/
+    retrieved: 2026-12-13
+    derived_from: https://repository.edition-topoi.org/collection/BSDP/export/BSDP_objects.cite?dl=1
+    sha256: 7fa61ff8ae340ebe528f21b6ed1f18b52a053452f895808d79bfe528542376e3
+    bytes: 12313372
+links:
+  - citation: "Graßhoff, G., Rinner, E., Schaldach, K., Fritsch, B. and Taub, L. (eds.) Ancient Sundials (online database). Berlin: Edition Topoi, 2016. doi:10.17171/1-1."
+    url: https://repository.edition-topoi.org/collection/BSDP
+    content: images
+    license: CC BY-NC-SA 3.0 DE
+    reason: too-large
+    note: Photographs and 3D models of the dials (several MB per object); only the catalogue export is stored. The repository worked when checked on 2026-12-13.
+  - citation: "Gibbs, S. L. Greek and Roman Sundials. New Haven and London: Yale University Press, 1976."
+    url: null
+    content: catalogue+study
+    license: copyright
+    reason: copyright
+    note: Catalogue of 256 dials, with the inscriptions as published at the time.
+  - citation: "Jones, A. 'Greco-Roman Sundials: Precision and Displacement.' In Down to the Hour: Short Time in the Ancient Mediterranean and Near East. Leiden: Brill, 2020, ch. 4. doi:10.1163/9789004416291_006"
+    url: https://archive.nyu.edu/jspui/bitstream/2451/69873/2/Jones%202020%20Greco-Roman%20Sundials%20Precision%20and%20Displacement.pdf
+    content: study
+    license: CC BY 4.0 (open access, as stated in the catalog)
+    reason: other
+    note: Modern study in English, not an original-language text; not stored.
+notes: |
+  What counts as the 'text' of this group is unclear: the dials' content is geometric (hour lines and day curves
+  for a latitude), which BSDP records as descriptions, measurements and 3D models rather than as text. Their
+  inscriptions (makers' and dedicators' names, hour numerals, month or wind names, the occasional verse) are
+  published in epigraphic corpora (IG, CIL, AE, regional corpora) and in Gibbs 1976, mostly not under open
+  licences; EDH is the only openly licensed source searched here, and it covers mainly Latin inscriptions. Greek
+  inscriptions on dials (for example the Delos fragment BSDP dial-face 2, 'with remains of at least three
+  different inscriptions') were not collected; open Greek epigraphic sources (for example regional corpora with CC
+  licences) were not searched. Excluded from the EDH selection: HD015946 (Tucci; EDH: 'vielleicht auf eine
+  Sonnenuhr'), HD038284 (Apulum, 'horologiar(ium?) templum'), and HD005118 and HD020330, where 'solarium' means
+  a terrace. Literary sources on sundials, such as Vitruvius IX.8 and Pliny, Natural History 7.214 (both in
+  Perseus, Latin), are not stored because the catalog entry is the group of instruments.
+checked: false

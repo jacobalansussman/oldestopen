@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+  <fileDesc>
+   <titleStmt>
+    <title xml:lang="lat">Dioptra</title>
+    <author>Hero of Alexandria</author>
+    <editor xml:lang="deu">Hermann Schöne</editor>
+    <funder>Harvard Library Arcadia Fund</funder>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+     <persName xml:id="DDD">Digital Divide Data</persName>
+     <resp>Corrected and encoded the text</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Gregory Crane</persName>
+     <resp>Editor-in-Chief, Perseus Digital Library</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Matt Munson</persName>
+     <resp>Project Manager (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Annette Gessner</persName>
+     <resp>Project Assistant (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Thibault Clérice</persName>
+     <resp>Lead Developer (University of Leipzig) 2015 - 2017</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Bruce Robertson</persName>
+     <resp>Technical Advisor (Mount Allison University)</resp>
+    </respStmt>
+   </titleStmt>
+   <publicationStmt>
+    <authority>Harvard College Library</authority>
+    <idno type="filename">tlg0559.tlg007.1st1K-grc1.xml</idno>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+    </availability>
+    <date>2018</date>
+    <publisher>Harvard College Library</publisher>
+    <pubPlace>United States</pubPlace>
+   </publicationStmt>
+   <sourceDesc>
+    <listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Herons Von Alexandria Vermessungslehre und Dioptra</title>
+       <editor>
+        <persName>
+         <name xml:lang="deu">Hermann Schöne</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg0559">Hero of Alexandria</author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1903</date>
+       </imprint>
+      </monogr>
+      <series>
+       <title xml:lang="lat">Heronis Alexandrini Opera Quae Superunt Omnia</title>
+       <biblScope unit="volume">3</biblScope>
+      </series>
+      <ref target="https://archive.org/details/heronisalexandr00schogoog/page/189/mode/2up">The Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <p>Text encoded in accordance with the latest EpiDoc standards</p>
+   <refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+)" n="chapter"
+     replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+   </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+   <langUsage>
+    <language ident="grc">Greek</language>
+    <language ident="lat">Latin</language>
+    <language ident="deu">German</language>
+   </langUsage>
+  </profileDesc>
+  <revisionDesc>
+   <change/>
+  </revisionDesc>
+ </teiHeader>
+<text>
+<body>
+ <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0559.tlg007.1st1K-grc1">
+<!-- Oldest Open excerpt (eratosthenes-measurement-of-the-earth): Hero of Alexandria, Dioptra chapter 35 (the distance Alexandria-Rome from a lunar eclipse, assuming the circumference given by Eratosthenes 'ἐν τῷ ἐπιγραφομένῳ περὶ τῆς ἀναμετρήσεως τῆς γῆς'), div copied verbatim from OGL First1KGreek tlg0559.tlg007.1st1K-grc1.xml; the rest of the work is omitted. -->
+<pb n="302"/>
+<div type="textpart" subtype="chapter" n="35">
+<note type="marginal">fol. 79r</note> <p>λε. | Ὅσοι μὲν οὖν τόποι βαδίζεσθαι δύνανται, τούτων
+<note type="marginal">p. 320</note> τὰ μήκη ἢ διὰ τῆς κατασκευασθείσης διόπτρας ἢ
+τοῦ ῥηθέντος ὁδομέτρου εὑρίσκεται· ἐπεὶ δὲ εὔχρηστον <lb n="5"/>
+ὑπάρχει καὶ τὴν μεταξὺ δύο κλιμάτων ὁδὸν ἡλίκη ἐστὶν
+ἐπίστασθαι, ἐμπιπτόντων εἰς αὐτὴν νήσων τε καὶ πελαγῶν
+καὶ, εἰ τύχοι, ἀβάτων τινῶν τόπων, ἀναγκαῖόν ἐστι
+καὶ πρὸς τοῦτο μέθοδόν τινα ὑπάρχειν, ὅπως παντελῶς
+εἴη ἡμῖν ἡ ἐκδεδομένη πραγματεία. δέον δὲ ἔστω, εἰ <lb n="10"/>
+τύχοι, τὴν μεταξὺ Ἀλεξανδρείας καὶ Ῥώμης ὁδὸν ἐκμετρῆσαι
+τὴν ἐπʼ εὐθείας, τήν γε ἐπὶ κύκλου περιφερείας
+μεγίστου τοῦ ἐν τῇ γῇ, προσομολογουμένου τοῦ ὅτι
+περίμετρος τῆς γῆς σταδίων ἐστὶ καὶ ἔτι β, ὡς ὁ
+μάλιστα τῶν ἄλλων ἀκριβέστερον πεπραγματευμένος <lb n="15"/>
+Ἐρατοσθένης δείκνυσιν ἐν <add cause="omitted">τῷ</add> ἐπιγραφομένῳ περὶ
+τῆς ἀναμετρήσεως τῆς γῆς. τετηρήσθω οὖν ἔν τε Ἀλεξανδρείᾳ
+καὶ Ῥώμῃ <add cause="omitted">ἡ</add> αὐτὴ ἔκλειψις τῆς σελήνης·
+εἰ μὲν γὰρ ἐν ταῖς ἀναγραφείσαις εὑρίσκεται, ταύτῃ
+χρησόμεθα· εἰ δὲ οὔ, δυνατὸν ἔσται ἡμᾶς αὐτοὺς <lb n="20"/>
+<note type="marginal">fol. 79v</note> τηρήσαντας εἰπεῖν διὰ τὸ τὰς τῆς σελήνης ἐκλείψεις
+<note type="marginal">p. 322</note> διὰ πενταμήνων καὶ ἑξαμήνων γίνεσθαι. ἔστω οὖν
+εὑρημένη ἐν τοῖς εἰρημένοις κλίμασιν αὕτη <add cause="omitted">ἡ</add> ἔκλειψις,
+ἐν Ἀλεξανδρείᾳ μὲν νυκτὸς ὥρας ε, ἐν Ῥώμῃ δὲ ἡ
+αὐτὴ νυκτὸς ὥρας γ, δηλονότι τῇ αὐτῇ νυκτί. ἔστω <lb n="25"/>
+δὲ καὶ ἡ νύξ, τουτέστιν ὁ ἡμερήσιος κύκλος, καθʼ οὗ
+φέρεται ὁ ἥλιος ἐν τῇ εἰρημένῃ νυκτί, ἀπέχων ἀπὸ
+ἰσημερίας ἐαρινῆς, ὡς ἐπὶ τροπὰς χειμερινὰς, ἡμέρας
+<note type="footnote">4 τῶ μήκει 9 μέθον: corr. Vi f. παντελὴς 10 δεδόσθω
+δὲ: correxi 12 γην τε την επὶ 13 τούτου ὅτι Vi 14 ἐστι</note>
+
+<pb n="304"/>
+δέκα· καὶ καταγεγράφθω ἡμισφαίριον τὸ διὰ τῶν τροπικῶν,
+εἰ μὲν ἐν Ἀλεξανδρείᾳ ἐσμὲν, πρὸς τὸ ἐν Ἀλεξανδρείᾳ,
+εἰ δὲ ἐν Ῥώμῃ, πρὸς τὸ ἐν Ῥώμῃ κλίμα.
+ἔστω δὴ ἡμᾶς εἶναι ἐν Ἀλεξανδρείᾳ· καὶ ἐγκείσθω
+κοῖλον ἡμισφαίριόν τι<del>η</del>διὰ τῶν τροπικῶν καταγράφειν <lb n="5"/>
+πρὸς τὸ ἐν Ἀλεξανδρείᾳ κλίμα. καὶ ἔστω αὐτοῦ ὁ
+περὶ τὸ χεῖλος κύκλος ὁ ΑΒΓ&#8736; μεσημβρινὸς δὲ ἐν
+αὐτῷ ἔστω ὁ ΒΕΖΗ<add cause="omitted">&#8736;</add> ἰσημερινὸς δὲ ὁ ΑΗΓ·
+πόλος δὲ τῶν παραλλήλων ὁ Ε· τοῦ δὲ περὶ τὸ χεῖλος
+τοῦ ἡμισφαιρίου πόλος ὁ Ζ. καὶ ἐντετάχθω ὁμοταγὴς <lb n="10"/>
+τῷ κύκλῳ τῷ καθʼ ὃν φέρεται ἐν τῇ εἰρημένῃ νυκτὶ
+ὁ ἥλιος ὥρας πέμπτης, τότε μὲν ἀπέχων ἀπὸ ἰσημερίας
+ἐαρινῆς καὶ ἐπὶ τροπὰς χειμερινὰς ἡμέρας ι, καὶ ἔστω
+ὁ ΘΚΛ· καὶ διῃρήσθω ἡ ΘΚ&#8736; περιφέρεια εἰς τὰς
+ιβ· καὶ ἔστω τούτων ἡ πέμπτη ἡ ΘΜ, ἐπειδήπερ πέμπτης <lb n="15"/>
+ὥρας ἡ ἔκλειψις ἐτηρήθη ἐν Ἀλεξανδρείᾳ· ἔσται
+ἄρα τὸ Μ ὁμοταγὲς τῷ πρὸς ὃ ἦν ὁ ἥλιος τῆς ἐκλείψεως
+γενομένης. καὶ γεγράφθω δὲ καὶ τὸ διὰ Ῥώμης
+ἀνάλημμα, ἐν ᾧ ἐγγεγράφθω καὶ ὁ ἡμερήσιος κύκλος
+ὁ ὁμοταγὴς τῷ ΘΚΛ. καὶ ὁρίζοντος μὲν διάμετρος ἡ <lb n="20"/>
+ΝΞ· γνώμων <add cause="omitted">δὲ</add> ὁ ΟΠ· ἡ δὲ τοῦ ἡμερησίου διάμετρος
+<note type="marginal">p. 324</note> ἡ ΡΣ· δίορον δὲ ἡ ΤΥ. καὶ οἵων ἐστὶν ἡ
+ΓΦΣ περιφέρεια ἡμερησίων ὡρῶν ϛ, τοιούτων ὡρῶν
+ἡ ΥΦ γ, ἐπειδήπερ ἡ τήρησις ἐν Ῥώμῃ γεγένηται
+ὥρας γ καὶ τῇ ΥΦ περιφερείᾳ ὁμοία κείσθω ἡ ΜΧ. <lb n="25"/>
+τὸ ἄρα Χ σημεῖον πρὸς τῷ ὁρίζοντι τῷ διὰ Ῥώμης.
+ἔστω δὲ καὶ ἄξων ἐν τῷ ἀναλήμματι ὁ ΨΩ, καὶ τῇ
+ΥΦΣ περιφερείᾳ ὁμοία κείσθω ἡ ΧΚϛ· ἔσται δὴ τὸ
+<note type="footnote">4 δὲ 5 κοινὸν τι η ὃς τῶν 10 πολος ὁ ΟΖ (sic)
+ὁμοταγεὶς 11 καθω 12 τὸ μὲν ἀπέχειν 14 διειρησθω
+15 τοιοῦτον ἡ ΕΗΘΜ: correxi 17 πρὸς ο μη ἡλιος 20 καὶ ο</note>
+
+<pb n="306"/>
+ϛ ἐπὶ τοῦ μεσημβρινοῦ τοῦ διὰ Ῥώμης· ἀλλὰ καὶ τὸ
+Ε πόλος τῶν παραλλήλων· γεγράφθω διὰ τῶν Ε, ϛ
+μέγιστος κύκλος ὁ Εϛ· τοῦτο δὴ ἔσται ὁ εἰρημένος
+διὰ Ῥώμης μεσημβρινός. καὶ τῇ ΞΩ περιφερείᾳ ὁμοία
+κείσθω ἡ <add cause="omitted">Α Β,</add> ἀπὸ δὲ τοῦ ϛ Α τετραγώνου κείσθω <lb n="5"/>
+ἡ ΑΒΖ· τὸ ἄρα Β σημεῖον ἔσται τοῦ διὰ Ῥώμης
+ὁρίζοντος πόλος, ἀλλὰ καὶ τὸ Ζ τοῦ διʼ Ἀλεξανδρείας.
+γεγράφθω οὖν διὰ τῶν Β, Ζ, μεγίστου κύκλου περιφέρεια
+ἡ Β Ζ, καὶ ἐξητάσθω πόσων γίνεται μοιρῶν
+πρὸς τὸν ΑΒΓ&#8736; κύκλον· εὑρήσθω, εἰ τύχοι, μοιρῶν <lb n="10"/>
+<note type="marginal">fol. 80r</note> | κ. ἔσται οὖν ἡ ἀπολαμβανομένη ἐν τῇ γῇ μεταξὺ
+Ῥώμης καὶ Ἀλεξανδρείας μοιρῶν κ, οἵων ἐσ<add cause="omitted">τὶν</add> καὶ ὁ
+μέγας κύκλος μοιρῶν τξ. ἔχει δὲ ἡ μία μοῖρα τῶν ἐν τῇ
+γῇ σταδίους ψ, εἴ γε ὅλη <add cause="omitted">ἡ</add> περίμετρός ἐστι μ καὶ β.
+αἱ ἄρα κ μοῖραι γίνονται εἰς μ δ. τοσούτους δὴ σταδίους <lb n="15"/>
+ἀποφανούμεθα καὶ τὸ τῆς εἰρημένης ὁδοῦ μῆκος.
+ἐὰν δὲ τὸ Α σημεῖον ὑπερπίπτῃ τοῦ <add cause="omitted"><gap reason="omitted"/></add>
+τῆς ὑπερπιπτούσης περιφερείας ἣν θήσομεν τὴν Γ,
+καὶ ἔσται τὸ Β τε διάμετρον τῷ ὑπερπίπτοντι σημείῳ.
+πάλιν οὖν τετραγώνου θέντες τὴν ΣΒ ἕξομεν τὸ Β <lb n="20"/>
+σημεῖον.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,39 @@
+id: euclid-elements-ii-13
+title: In an acute-angled triangle, is the square on the side opposite an acute angle less than the squares on the other two sides by twice the rectangle by one side and the part cut off within by the perpendicular?
+statement: If ABC is a triangle with all three angles acute, and D is the point of line BC with AD perpendicular to BC, then AC² + 2·CB·BD = AB² + BC².
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg II.13
+  citation: "Euclid, Elements (Books I-XIII), Heiberg II.13. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐν τοῖς ὀξυγωνίοις τριγώνοις τὸ ἀπὸ τῆς τὴν ὀξεῖαν
+    γωνίαν ὑποτεινούσης πλευρᾶς τετράγωνον ἔλαττόν ἐστι
+    τῶν ἀπὸ τῶν τὴν ὀξεῖαν γωνίαν περιεχουσῶν πλευρῶν
+    τετραγώνων τῷ περιεχομένῳ δὶς ὑπό τε μιᾶς τῶν περὶ
+
+    τὴν ὀξεῖαν γωνίαν, ἐφʼ ἣν ἡ κάθετος πίπτει, καὶ τῆς ἀπολαμβανομένης
+    ἐντὸς ὑπὸ τῆς καθέτου πρὸς τῇ ὀξείᾳ γωνίᾳ.
+  translation: In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acute angle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg II.13). Checked in Lean (OldestOpen.Euclid.BookII.Prop13_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookII.Prop13
+  resolution: OldestOpen.Euclid.BookII.Prop13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. All three angles acute, as the enunciation says; the proof uses only the angle at B. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Euclid.BookII.Prop13_equiv)."

@@ -1,0 +1,54 @@
+id: british-museum-ob-tables-and-calculations-misc
+status: partial
+summary: "One of the two published tablets: the ORACC DCCMT transliteration (CC0) of BM 22706, powers of 1:40 and of 5. BM 80762 is published only as a hand copy (OECT 14, copyrighted); BM 23183, BM 114566 and BM 24972 are unpublished. CDLI has no transliteration for any of the five."
+files:
+  - path: P235773.oracc-dccmt.txt
+    content: transliteration
+    language: Sumerian (a-ra2 'times' with sexagesimal numbers)
+    script: cuneiform, in Latin transliteration (ORACC conventions)
+    coverage: complete
+    coverage_note: "BM 22706: obverse, nine successive multiplications by 1:40 (from 1:40 x 1:40 = 2:46:40); reverse, nine successive multiplications by 5 (from 5 x 5 = 25). As much as ORACC transliterates."
+    edition: ORACC DCCMT (Digital Corpus of Cuneiform Mathematical Texts, E. Robson), P235773 (designation BM 022706; catalogue reference Frühe Schrift 18.19)
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P235773
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P235773.json
+    sha256: f5410e5d903f2682955ac3e6177ceed0855604b2a6b62b867b96a3a9af73f580
+    bytes: 916
+links:
+  - citation: Nissen, H. J., Damerow, P. and Englund, R. K. Frühe Schrift und Techniken der Wirtschaftsverwaltung im alten Vorderen Orient. Bad Salzdetfurth, 1990 (2nd ed. 1991), no. 18.19 (BM 22706).
+    url: null
+    content: illustration and description
+    license: copyright (1990)
+    reason: copyright
+  - citation: "Robson, E. Mesopotamian Mathematics, 2100-1600 BC. OECT 14. Oxford: Clarendon Press, 1999, fig. A.5.49 (BM 80762, copy)."
+    url: https://cdli.earth/P368237
+    content: copy (CDLI shows it as line art)
+    license: copyright (1999)
+    reason: copyright
+    note: No transliteration of BM 80762 in CDLI, ORACC or eBL (checked 2026-12-13); the British Museum catalogue calls it a school exercise with 'random signs'.
+  - citation: "CDLI, BM 23183 (P512958), BM 114566 (P602155) and BM 24972 (P206874): catalogue records of unpublished tablets."
+    url: https://cdli.earth/P512958
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: Unpublished; no text exists to collect.
+  - citation: eBL Fragmentarium records BM.22706, BM.80762, BM.23183, BM.114566 and BM.24972 (British Museum catalogue descriptions; no transliterations, checked 2026-12-13).
+    url: https://www.ebl.lmu.de/fragmentarium/BM.22706
+    content: metadata
+    license: not checked
+    reason: other
+notes: |
+  The ORACC text writes sexagesimal numbers in parentheses and marks the column divisions with ';'. Recomputing
+  the obverse of BM 22706 (each line = previous x 1.40): lines 1-4 are right; line 5 reads 21.26.29.37.46.40
+  where 21.26.00.29.37.46.40 is expected (an internal zero place dropped); lines 6-7 follow correctly from the
+  written line 5; lines 8 and 9 do not (from the written values 1.39.15.59.23.47.09.37.46.40 and
+  2.45.26.39.27.25.14.22.57.46.40 would follow). Whether these are scribal errors or transliteration slips should
+  be checked against Frühe Schrift 18.19 or a photograph. The reverse (powers of 5 up to 5^10 = 45.12.40.25) is
+  correct throughout. eBL's British Museum record describes BM 23183 as an 'OB multiplication table, x40' with a
+  day date and the line count 23. The five tablets were checked one by one against CDLI (fetch-cdli), the 2022
+  CDLI dump, the ORACC index and eBL.
+checked: true

@@ -1,0 +1,32 @@
+id: greek-astronomical-tables-papyri-1st-2nd-century-borderline-psi-d92-steps
+title: "Working: Template for Mars after second station: running totals 151;12, 151;20,13,20, 151;28,53,20, ... …"
+statement: "Each of these steps, as the text states it, holds: (1) 152 30 13 20 / 152 42 0 [0 [(152 + 30/60 + 13/3600 + 20/216000) + (11/60 + 46/3600 + 40/216000) = (152 + 42/60)] (l.9-10); (3) 153 6 53 [20 / 153 20 0 0 [(153 + 6/60 + 53/3600 + 20/216000) + (13/60 + 6/3600 + 40/216000) = (153 + 20/60)] (l.12-13); (4) first differences [(13/60 + 6/3600 + 40/216000) - (12/60 + 40/3600) = (26/3600 + 40/216000)] (l.12-13)."
+kind: yes-no
+date:
+  earliest: 1
+  latest: 199
+  note: Composition date of the text (catalog greek-astronomical-tables-papyri-1st-2nd-century-borderline). Most of these tables are dated palaeographically to the 2nd century or to the '1st or 2nd' century CE, and copies dated 2nd century may be later than 120 CE; hence borderline. Two members are firmly of the 1st century (the almanac PSI inv. D 95 + P.Tebt. suppl. 1721 + P.Yale 3609 and P.Cair. Mus. …
+source:
+  text: greek-astronomical-tables-papyri-1st-2nd-century-borderline
+  author: null
+  work: Greek astronomical tables on papyrus of the 1st-2nd century CE outside the P.Oxy. astr. series (Jones 2023 checklist; borderline)
+  locus: PSI inv. D 92, lines 1-13 (right column)
+  citation: "Greek astronomical tables on papyrus of the 1st-2nd century CE outside the P.Oxy. astr. series (Jones 2023 checklist; borderline), PSI inv. D 92, lines 1-13 (right column). Edition named in the catalog: Jones, A. and Perale, M. 'Greek Astronomical Tables in the Papyrus Carlsberg Collection (with associated fragments from other collections)', Archiv für Papyrusforschung 58/2 (2012), 308-343 (P.Carlsberg 239 and 726; description of P.Tebt. suppl. 1721). Read in jones-perale-2011-comunicazioni-vitelli-9-psi-inv-d92-d93.pdf."
+  witness: PSI inv. D 95 + P.Tebt. suppl. 1721 + P.Yale 3609 (TM 63096), a monthly almanac from regnal year 9 of Claudius to regnal year 7 of Nero (48/9-60/1 CE), 1st century CE, on the front of a roll whose back carries the Demotic 'Song of Horus of the Vineyard'.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.GreekAstronomicalTablesPapyri1st2ndCenturyBorderline.r011_steps_true).
+  year: null
+  note: "Problem: Template for Mars after second station: running totals 151;12, 151;20,13,20, 151;28,53,20, ... 153;20 as a second-order arithmetic sequence (constant second difference 0;0,26,40)."
+lean:
+  statement: OldestOpen.Calc.GreekAstronomicalTablesPapyri1st2ndCenturyBorderline.r011_steps
+  resolution: OldestOpen.Calc.GreekAstronomicalTablesPapyri1st2ndCenturyBorderline.r011_steps_true
+  fidelity: unchecked
+  reading: restored
+other_formalizations: []
+notes: degrees; first differences are editors' reconstruction; line 11 has 44 where the sequence needs 54 (scribal error per editors); left column a second sequence with second difference ending 13,20 Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

@@ -1,0 +1,41 @@
+id: hero-definitions-133-2c
+title: Is the circumference of every circle 3 1/7 times the diameter?
+statement: For every circle, 2πr = (3 + 1/7)·2r; false.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: 133, 2 (p. 92)
+  citation: "Hero of Alexandria, Definitions (Definitiones), 133, 2 (p. 92). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: |-
+    gleich, und in jedem Kreis ist der Umkreis 31 mal so groß
+      als der Durchmesser,  und in Flächenmaß  ist Durchmesser
+  translation: and in every circle the circumference is 3 1/7 times the diameter,
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: pi is not 22/7; Archimedes, Measurement of a Circle 3, gives 22/7 only as upper bound Checked in Lean (OldestOpen.Listed.r3u46.c36_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u46.c36
+  resolution: OldestOpen.Listed.r3u46.c36_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "OCR '31' = 3 1/7 Listed by one reader in December 2026; the attribution and the status have not been checked independently. False: pi < 3.141593 < 22/7; 22/7 is Archimedes' upper bound. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same claim; main circumference 2πr, blind H^1 of the circle; conversion needs H^1(circle)=2πr, left. A fresh independent statement is still needed."

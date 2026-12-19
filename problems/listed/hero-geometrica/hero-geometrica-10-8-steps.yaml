@@ -1,0 +1,32 @@
+id: "hero-geometrica-10-8-steps"
+title: "Working: Equilateral triangle of side 30 schoinia: area (1/3 + 1/10) x 900 = 390, also 13 x 30 and 11700/30 …"
+statement: "Each of these steps, as the text states it, holds: (1) 30 x 30 = 900 [30*30 = 900] (10.8); (2) (1/3 + 1/10) x 900 = 390 [(1/3 + 1/10)*900 = 390] (10.8); (3) (1/3 + 1/10) x 30 = 13 [(1/3 + 1/10)*30 = 13] (10.9); (4) 13 x 30 = 390 [13*30 = 390] (10.9); (5) 900 x 13 = 11700 [900*13 = 11700] (10.9); (6) 1/30 x 11700 = 390 [11700/30 = 390] (10.9); (7) 1/4 x 900 = 225 [900/4 = 225] (10.10); (8) 900 - 225 = 675 [900 - 225 = 675] (10.10); (10) 30 x 26 = 780 [30*26 = 780] (10.10); (11) 1/2 x 780 = 390 [780/2 = 390] (10.11); (12) 1/2 x 390 = 195 [390/2 = 195] (10.11)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "10.8-11 (p. 224-226)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 10.8-11 (p. 224-226). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes gleichseitiges Dreieck, in dem jede Seite  el\n\n — 30 Schoinien; zu finden seinen Rauminhalt. Mache so:\n  30 x 30 = 900, (3 + 1) >< 900 = 390; so viel Schoinien\n  der Rauminhalt.\n  )  Wenn du aber auch auf andere Weise den Rauminhalt\n  finden willst, so nimm (3 4- 1) »« 30 = 13, 13 X Seite\n  oder 13 x 30 = 390; so viel Schoinien wird der Raum-\n  inhalt sein.\n  Wenn du auch auf andere Weise den Rauminhalt finden\n  ; willst, mache 30 x 30 = 900, 900 x 13 = 11700;\n(g  > 11700 = 390; so viel Schoinien wird der Raum-\n  inhalt sein.\n  [Und noch auf andere Weise den Rauminhalt zu finden.\n  Nimm  30  der einen  Seite >< 26  der Kathete  =  780;\n  1$ >< 780 = 390; so viel Schoinien wird de …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r048_steps_true)."
+  year: null
+  note: "Problem: Equilateral triangle of side 30 schoinia: area (1/3 + 1/10) x 900 = 390, also 13 x 30 and 11700/30; height root of 900 - 225 = 675, about 26; 30 x 26 / 2 = 390; 195 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r048_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r048_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

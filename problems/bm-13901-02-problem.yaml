@@ -1,0 +1,52 @@
+id: bm-13901-02-problem
+title: "The side taken from the area leaves 14,30: what is the side?"
+statement: |
+  A square's side, taken away from its area, leaves 14,30 (= 870). The side is 30: the only positive rational number
+  s with s² − s = 870 is 30.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 2, obv. i 5"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 5 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 5. mi-it-har-ti ŠA₃-BI A.ŠA₃ [as]-⸢su₂⸣-uh-ma 14.30-E …
+  translation: |
+    I took away my square-side from inside the area and it was 14 30. …
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The data are stated outright. The question is implicit, and the place value 14,30 = 870 is the only one that
+    fits the text's answer 30.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P02Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    s² − s − 870 = (s − 30)(s + 29), so 30 is the only positive solution; the other root, −29, is not a length. No
+    print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P02Problem
+  resolution: OldestOpen.BM13901.P02Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Robson's translation writes 14,30 as '14 30'. Read as 14;30, the condition
+  would have the positive root (1 + √59)/2, which is not a finite sexagesimal number, so the answer 30 fixes the
+  place value.
+
+  Damage: the editor restores [as] and reads the half-damaged ⸢su₂⸣ of assuḫma ('I took away'); the number 14.30 is
+  preserved.

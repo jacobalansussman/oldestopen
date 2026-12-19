@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Νεφέλαι</title>
+                <author>Aristophanes</author>
+                <editor>F. W. Hall</editor>
+                <editor>W. M. Geldart</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder> 
+                <respStmt>
+                    <persName>Aurélien Berra</persName>
+                    <orgName/>
+                    <resp>Digital editor</resp>
+                </respStmt>
+            </titleStmt>
+            <extent/>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" when="1996">Perseus 2.0</date>
+                <idno type="filename">tlg0019.tlg003.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                
+                <biblStruct>
+                    <monogr>
+                        <author>Aristophanes</author>
+                        <title>Aristophanis Comoediae</title>
+                        <editor>F. W. Hall</editor>
+                        <editor>William M. Geldart</editor>
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1906</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/aristophaniscomo01arisuoft/page/n127/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+                    <p>This pointer pattern extracts line.</p>
+                </cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="scene" delim=":" match="div/div[@type]" use="concat((.//l)[1]/@n, '-', (.//l)[last()]/@n)" n="chunk"/>
+          </citeStructure>
+        </refsDecl>
+
+                <refsDecl xml:id="CTS-card">
+                    <citeStructure match="/TEI/text/body" use="@xml:base">
+                        <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                            use="@n" n="chunk" />
+                    </citeStructure>
+                </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+          <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+<change when="2023-03-03" who="Lisa Cerrato">EpiDoc and CTS updates: header compliance and line numbering verification</change>
+<change who="Aurélien Berra" when="2018-05-12">Test full compliance with CapiTainS CTS via HookTest and revise file: harmonise language @ident to grc and lat, de-duplicate lines where needed adding letters to numbers in @n, fix Latin content in some bibl tags erroneously in Greek, update EpiDoc schema metadata.</change>
+<change when="2014-06-09" who="Bridget Almas"> Converted from TEI edition at https://github.com/PerseusDL/canonical/blob/master/CTS_XML_TEI/perseus/greekLit/tlg0019/tlg006/tlg0019.tlg007.perseus-grc1.xml Conversion involved: converting speaker tags to said tags, adding line numbers, converting div1 and div2 to divs.</change>
+<change when="2010-06-21" who="gcrane">small fixes to Greek errors -- mainly accent issues with the speaker names </change>
+<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection. created separate work directory in texts module to keep hopper files separate from in progress files</change>
+<change when="2009-09-08" who="lcerrato"> fixed typo</change>
+<change when="2005-08-01" who="packel">removed stray item tags</change>
+<change when="2005-07-25" who="packel">Converted to XML</change>
+<change when="2004-04-21" who="mimno">added card 1s</change>
+<change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+<change when="2000-03-06" who="amahoney">remove spurious headers, which mess up short toc</change>
+<change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+<change when="2000-01-31" who="amahoney">bring up to P3</change>
+<change when="1992-08" who="Bill Merrill">Refined tagging</change>
+<change when="1988" who="EM, Scott Ettinger and Roger Travis">Text scanned at U. Chicago in 1988. Basic SGML tagging by Lowell Bowditch</change>
+</revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (aristophanes-clouds-measurement-and-geometry-scenes): Aristophanes, Clouds 141-153 (the flea's jump measured in flea-feet) and 198-218 (astronomy, geometry for measuring the whole earth, the map of the earth), F. W. Hall and W. M. Geldart, Oxford Classical Texts, 1906, copied verbatim from canonical-greekLit data/tlg0019/tlg003/tlg0019.tlg003.perseus-grc2.xml; lines 154-197 are omitted between the two ranges. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 106, 107, 109, 111, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" type="edition" xml:lang="grc"> 
+<div type="textpart" subtype="Prologue"> 
+<!-- source lines 367-389 -->
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="141">λέγε νυν ἐμοὶ θαρρῶν· ἐγὼ γὰρ οὑτοσὶ</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="142">ἥκω μαθητὴς ἐς τὸ φροντιστήριον.</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="143">λέξω. νομίσαι δὲ ταῦτα χρὴ μυστήρια.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="144">ἀνήρετʼ ἄρτι Χαιρεφῶντα Σωκράτης</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="145">ψύλλαν ὁπόσους ἅλλοιτο τοὺς αὑτῆς πόδας·</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="146">δακοῦσα γὰρ τοῦ Χαιρεφῶντος τὴν ὀφρῦν</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="147">ἐπὶ τὴν κεφαλὴν τὴν Σωκράτους ἀφήλατο.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="148" part="I">πῶς δῆτα διεμέτρησε;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="148b" part="F">δεξιώτατα.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="149">κηρὸν διατήξας, εἶτα τὴν ψύλλαν λαβὼν</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="150">ἐνέβαψεν ἐς τὸν κηρὸν αὐτῆς τὼ πόδε,</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="151">κᾆτα ψυχείσῃ περιέφυσαν Περσικαί.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="152">ταύτας ὑπολύσας ἀνεμέτρει τὸ χωρίον.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="153">ὦ Ζεῦ βασιλεῦ τῆς λεπτότητος τῶν φρενῶν.</l> </sp> 
+<!-- source lines 484-550 -->
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="198">ἀλλʼ οὐχ οἷόν τʼ αὐτοῖσι πρὸς τὸν ἀέρα</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="199">ἔξω διατρίβειν πολὺν ἄγαν ἐστὶν χρόνον.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="200">πρὸς τῶν θεῶν τί γὰρ τάδʼ ἐστίν; εἰπέ μοι.</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="201" part="I">ἀστρονομία μὲν αὑτηί.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="201b" part="F">τουτὶ δὲ τί;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="202" part="I">γεωμετρία.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="202b" part="F">τοῦτʼ οὖν τί ἐστι χρήσιμον;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="203" part="I">γῆν ἀναμετρῆσαι.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="203b" part="F">πότερα τὴν κληρουχικήν;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="204" part="I">οὔκ, ἀλλὰ τὴν σύμπασαν.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="204b" part="F">ἀστεῖον λέγεις.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="205">τὸ γὰρ σόφισμα δημοτικὸν καὶ χρήσιμον.</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="206">αὕτη δέ σοι γῆς περίοδος πάσης. ὁρᾷς;</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="207" part="I">αἵδε μὲν Ἀθῆναι.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="207b" part="F">τί σὺ λέγεις; οὐ πείθομαι,</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="208">ἐπεὶ δικαστὰς οὐχ ὁρῶ καθημένους.</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="209">ὡς τοῦτʼ ἀληθῶς Ἀττικὸν τὸ χωρίον.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="210">καὶ ποῦ Κικυννῆς εἰσὶν οὑμοὶ δημόται;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="211">ἐνταῦθʼ ἔνεισιν. ἡ δέ γʼ Εὔβοἰ, ὡς ὁρᾷς,</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="212">ἡδὶ παρατέταται μακρὰ πόρρω πάνυ.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="213">οἶδʼ· ὑπὸ γὰρ ἡμῶν παρετάθη καὶ Περικλέους.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="214" part="I">ἀλλʼ ἡ Λακεδαίμων ποῦ ʼσθʼ;</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="214b" part="F">ὅπου ʼστίν; αὑτηί.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="215">ὡς ἐγγὺς ἡμῶν. τοῦτο πάνυ φροντίζετε,</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="216">ταύτην ἀφʼ ἡμῶν ἀπαγαγεῖν πόρρω πάνυ.</l> </sp> 
+
+<sp><speaker>Μαθητής</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="217" part="I">ἀλλʼ οὐχ οἷόν τε.</l> </sp> 
+
+<sp><speaker>Στρεψιάδης</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="217b" part="F">νὴ Δίʼ οἰμώξεσθʼ ἄρα.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-grc2" n="218">φέρε τίς γὰρ οὗτος οὑπὶ τῆς κρεμάθρας ἀνήρ;</l> </sp> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

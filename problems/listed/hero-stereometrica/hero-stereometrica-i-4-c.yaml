@@ -1,0 +1,41 @@
+id: hero-stereometrica-i-4-c
+title: Is the surface of the sphere four times a greatest circle?
+statement: The 2-dimensional Hausdorff measure of a sphere is four times that of a great circle's disc (plane section through the centre).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. I 4.2
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. I 4.2. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    ἐποίησα δὲ τὰ γενόμενα τετράκις
+    παρὰ ταύτην τὴν αἰτίαν· δείκνυσι γὰρ Ἀρχιμήδης, ὅτι
+    ἡ ἐπιφάνεια τῆς σφαίρας τετραπλάσιον ἑνὸς μεγίστου
+
+    κύκλου.
+
+    Κύκλου ἐπιπέδου διδάσκει τὸ ἐμβαδὸν τετραπλούμενον
+    ποιεῖν σφαίρας ἐπιφάνειαν. μέγιστος δὲ
+    κύκλος ἐστὶν ὁ αὐτὸ τὸ κέντρον ἔχων τῆς σφαίρας.
+  translation: "I made the results four times for this reason: Archimedes shows that the surface of the sphere is four times one greatest circle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Sphere and Cylinder I.33"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u52.c40
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Surface measured as the rate of growth of the volume with the radius. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main measured the surface as the derivative of the ball's volume, not the measure of the actual surface (R11); the Hausdorff normalization cancels in the ratio. Now unproved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c40_equiv)."

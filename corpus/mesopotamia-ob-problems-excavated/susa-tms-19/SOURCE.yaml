@@ -1,0 +1,126 @@
+id: susa-tms-19
+status: collected
+summary: "Heydari and Muroi's transliteration and translation (CC BY 4.0) of the whole text, combined from two of their arXiv articles of 2023: the obverse problem (lines 1-11) from 'Pythagorean Theorem in Elamite Mathematics' and the reverse problem (lines 1-13) from 'Systems of Equations in Elamite Mathematics'. Bruins and Rutten (1961) is under copyright and only linked."
+files:
+  - path: P254826.heydari-muroi-2023.translit.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: cuneiform, in Latin transliteration (Heydari and Muroi's conventions; Sumerian logograms in lower case)
+    coverage: complete
+    coverage_note: "The whole text: obverse lines 1-11 (first problem, from arXiv:2305.17753) and reverse lines 1-13 (second problem, from arXiv:2310.06994), each under a comment line naming its source."
+    edition: N. Heydari and K. Muroi, "Pythagorean Theorem in Elamite Mathematics", arXiv:2305.17753v1 (2023), section 3.4 (obverse), and "Systems of Equations in Elamite Mathematics", arXiv:2310.06994v1 (2023), section 5.4 (reverse)
+    edition_year: 2023
+    source_url: https://arxiv.org/abs/2305.17753v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on both arXiv records, https://arxiv.org/abs/2305.17753 and https://arxiv.org/abs/2310.06994 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2305.17753v1.src.tar.gz
+    note: "From PythagoreanTheorem.tex in the arXiv source, lines 856-871. Converted by the collector with a small LaTeX-to-text converter: accents to precomposed Unicode (the source's own cedilla letters ş ţ kept), \\frac to ½ ⅓ ⅔, \\cdots to ⋯, LaTeX quotes to “ ”, layout commands dropped. Compared with the pdftotext output of the PDF: every character, spaces, line labels and stacked fractions aside, occurs in the PDF in the same order (no differences). A comment header gives source, licence and conventions. The reverse is from SystemsofEquations.tex in the source of arXiv:2310.06994v1, lines 1030-1054 (store: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2310.06994v1.src.tar.gz). The LaTeX typo \\`{i|} in obverse line 1 is given as ì, as the PDF prints it."
+    sha256: a7d373d5a32388ca30e7b62e80d4523e649ef8e5c9728e36a7686ca031e57da1
+    bytes: 2846
+  - path: P254826.heydari-muroi-2023.translation.en.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The authors' English translation of both problems (obverse 1-11, reverse 1-13), from the same two articles.
+    edition: N. Heydari and K. Muroi, "Pythagorean Theorem in Elamite Mathematics", arXiv:2305.17753v1 (2023), section 3.4 (obverse), and "Systems of Equations in Elamite Mathematics", arXiv:2310.06994v1 (2023), section 5.4 (reverse)
+    edition_year: 2023
+    source_url: https://arxiv.org/abs/2305.17753v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on both arXiv records, https://arxiv.org/abs/2305.17753 and https://arxiv.org/abs/2310.06994 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2305.17753v1.src.tar.gz
+    note: "From PythagoreanTheorem.tex in the arXiv source, lines 882-895. Converted by the collector with a small LaTeX-to-text converter: accents to precomposed Unicode (the source's own cedilla letters ş ţ kept), \\frac to ½ ⅓ ⅔, \\cdots to ⋯, LaTeX quotes to “ ”, layout commands dropped. Compared with the pdftotext output of the PDF: every character, spaces, line labels and stacked fractions aside, occurs in the PDF in the same order (no differences). A comment header gives source, licence and conventions. The reverse is from SystemsofEquations.tex in the source of arXiv:2310.06994v1, lines 1065-1081."
+    sha256: 1c7ca5e157d0c472ce5df9552f0d182af67e7ec9ea307befee6446e46fc121d6
+    bytes: 3025
+store:
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2305.17753v1.pdf
+    content: raw
+    language: English; Akkadian in transliteration
+    script: PDF
+    coverage: partial
+    coverage_note: The whole article (26 pages); SMT No. 19 (obverse) is treated in section 3.4.
+    edition: N. Heydari and K. Muroi, "Pythagorean Theorem in Elamite Mathematics", arXiv:2305.17753v1 (2023), PDF
+    edition_year: 2023
+    source_url: https://arxiv.org/pdf/2305.17753v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2305.17753 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: b073d10cc75d6d47db76cc647c7b6575a2fe946ab96fe02ff67d5002a7debe45
+    bytes: 492555
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2305.17753v1.src.tar.gz
+    content: raw
+    language: English; Akkadian in transliteration
+    script: LaTeX source (gzipped tar)
+    coverage: partial
+    coverage_note: The arXiv source package of the whole article (main file PythagoreanTheorem.tex, with the figures); SMT No. 19 (obverse) is treated in section 3.4.
+    edition: N. Heydari and K. Muroi, "Pythagorean Theorem in Elamite Mathematics", arXiv:2305.17753v1 (2023), LaTeX source
+    edition_year: 2023
+    source_url: https://arxiv.org/e-print/2305.17753v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2305.17753 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: 30bbc349b99dd80f31677ab1beb7e4b59695e76fb7882d3ebcba2f53e163660b
+    bytes: 4353699
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2310.06994v1.pdf
+    content: raw
+    language: English; Akkadian in transliteration
+    script: PDF
+    coverage: partial
+    coverage_note: The whole article (25 pages); SMT No. 19 (reverse) is treated in section 5.4.
+    edition: N. Heydari and K. Muroi, "Systems of Equations in Elamite Mathematics", arXiv:2310.06994v1 (2023), PDF
+    edition_year: 2023
+    source_url: https://arxiv.org/pdf/2310.06994v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2310.06994 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: e1e3c40228be4bbda5b1619fe30d9684fc5de51e966abbd66d1d06eac4f63a39
+    bytes: 265219
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-19/heydari-muroi-2023.arXiv-2310.06994v1.src.tar.gz
+    content: raw
+    language: English; Akkadian in transliteration
+    script: LaTeX source (gzipped tar)
+    coverage: partial
+    coverage_note: The arXiv source package of the whole article (main file SystemsofEquations.tex, with the figures); SMT No. 19 (reverse) is treated in section 5.4.
+    edition: N. Heydari and K. Muroi, "Systems of Equations in Elamite Mathematics", arXiv:2310.06994v1 (2023), LaTeX source
+    edition_year: 2023
+    source_url: https://arxiv.org/e-print/2310.06994v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2310.06994 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: 9ee051290afca2d9d5e51f0fbd0a55d854a7fe6be4e9b1e1de40d1acf272a4ca
+    bytes: 2318068
+links:
+  - citation: "Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 19, pp. 101-105, pl. XXVIII-XXIX."
+    url: null
+    content: edition+translation (French; transliteration, translation, commentary, hand copy)
+    license: copyright (published in France in 1961; Bruins died in 1990, so the work was protected in France in 1996 and its US copyright was restored)
+    reason: copyright
+    note: The first edition (MDP 34). Later scholars, Høyrup and Heydari-Muroi among them, treat many of its readings and interpretations with caution.
+  - citation: Musée du Louvre, collections database, Sb 13929
+    url: https://collections.louvre.fr/ark:/53355/cl010186429
+    content: images
+    license: Louvre terms of use (photographs not openly licensed; not checked in detail)
+    reason: other
+    note: Photographs of the tablet and catalogue data (dimensions, find-spot, bibliography); no transliteration.
+  - citation: CDLI artifact record P254826 (MDP 34, 19; catalogue data, no transliteration)
+    url: https://cdli.earth/artifacts/254826
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: No transliteration in the current CDLI record (JSON checked 2026-12-13 for TMS 10 and 12, the others in this batch earlier the same day) or in the 2022 CDLI ATF dump (mirror/cdli-2022).
+  - citation: "Malayeri, M. Schülertexte aus Susa. Tübingen: Universitätsbibliothek Tübingen, 2014, p. 275, 392, T. 411 (cited in the Louvre record)."
+    url: null
+    content: study
+    license: not checked
+    reason: other
+    note: Not consulted; cited by the Louvre record.
+notes: The two parts come from different articles by the same authors under the same licence; each part is introduced by a comment line naming its source. derived_from names the source package of the obverse; the reverse package is listed under store.
+checked: false

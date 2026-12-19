@@ -1,0 +1,44 @@
+id: eratosthenes-sieve-s9
+title: Are the squares of different primes prime to one another?
+statement: For two different prime numbers of the row, their squares are coprime and each square is not prime; and gcd(9, 25) = 1.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.5 (Hoche p. 34)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.5 (Hoche p. 34). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    ἀμφοτέρων, ὃ καθʼ ἑαυτὸ μὲν δεύτερον καὶ σύνθετον,
+    πρὸς ἄλλο δὲ πρῶτον καὶ ἀσύνθετον, ἔσονται
+    οἱ ἀποτελούμενοι ἀριθμοὶ κατὰ τὴν ἑαυτοῦ ποσότητα
+    πρώτου καὶ ἀσυνθέτου μετρήσαντός τινος, εἴ
+    τις γενόμενος συγκρίνοιτο πρὸς ἄλλον ὡςαύτως τὴν
+
+    γένεσιν ἔχοντα· ὥςπερ ὁ θ (ἐγίνετο ἐκ τοῦ γ κατὰ
+    τὴν ἑαυτοῦ ποσότητα μετρήσαντος, τρὶς γάρ), εἰ
+    συγκρίνοιτο πρὸς τὸν κε (ἐγίνετο ἐκ τοῦ ε κατὰ τὴν
+    ἑαυτοῦ ποσότητα μετρήσαντος, πεντάκις γάρ), κοινὸν
+
+     μέτρον τούτοις οὐδέν, εἰ μὴ μονάς. ὡς δʼ ἂν
+  translation: "The third kind, common to both, secondary and composite in itself but prime and incomposite to another, will be the numbers produced when some prime and incomposite number measures by its own quantity, if one so produced is compared with another having the same generation: as 9 (it came from 3 measuring by its own quantity, three times), compared with 25 (from 5 measuring by its own quantity, five times), has no common measure but the unit."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: squares of distinct primes are coprime Checked in Lean (OldestOpen.Listed.r3u16.c38_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c38
+  resolution: OldestOpen.Listed.r3u16.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u16.c38_equiv)."

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (cleostratus-octaeteris-early-greek-calendar-cycles): Pliny, Naturalis historia II, chapter 8 (sections 28-31) complete (C. Mayhoff, C. Plini Secundi Naturalis historiae libri XXXVII, vol. I, Leipzig: Teubner 1906), copied verbatim from Perseus canonical-latinLit data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml, chapter div n=8 of book 2. At II.31: the obliquity of the zodiac was first understood by Anaximander of Miletus in the 58th Olympiad, 'signa deinde in eo Cleostratus, et prima arietis ac sagittarii'. Mayhoff's apparatus is encoded in note elements. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div, div) are copied from source lines 73, 74, 75, 4895, 5162, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+        <div type="textpart" subtype="book" n="2">
+          <div type="textpart" subtype="chapter" n="8">
+<!-- source lines 5163-5191 -->
+            <p><milestone unit="section" n="28"/><milestone unit="paragraph" n="6" /> Hinc redeamus ad reliqua naturae. sidera,
+quae adfixa diximus mundo, non illa<note place="unspecified">illa <hi rend="italics">ll.v.an</hi> ita?</note>, ut existimat volgus,<note type="margin" place="unspecified">7-9</note>
+singulis attributa nobis et clara divitibus, minora pauperibus,
+obscura defectis ac pro sorte cuiusque lucentia adnumerata
+mortalibus, cum<note place="unspecified">cum <hi rend="italics">ll.</hi> nec cum <hi rend="italics">G.</hi> quia nec cum
+<hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">opz</hi><hi rend="italics">v</hi></note> suo quaeque homine orta<note place="unspecified">orti <hi rend="bold">a.</hi><hi rend="italics">del.D</hi></note> moriuntur<note place="unspecified">oriuntur <hi rend="bold">Rp</hi><hi rend="italics">D</hi></note> nec
+aliquem exstingui decidua significant.<milestone unit="section" n="29"/> non<note place="unspecified">nec <hi rend="bold">op</hi><hi rend="sup">2</hi>. nunc <hi rend="bold">p</hi><hi rend="sup">1</hi></note> tanta caelo
+societas nobiscum est, ut nostro fato mortalis sit ibi<note place="unspecified">ille (<hi rend="italics">pro</hi> ibi) <hi rend="bold">op</hi><hi rend="italics">va.H</hi></note> quoque
+siderum fulgor. illa nimio alimento tracti umoris ignea<note place="unspecified">ignea ut <hi rend="bold">FR.</hi> -ea in <hi rend="bold">p.</hi> ut <hi rend="bold">a.</hi> cum <hi rend="bold">z</hi></note>
+vi abundantiam reddunt, cum<note place="unspecified">tum <hi rend="bold">FRa.</hi> tune <hi rend="bold">z</hi></note> decidere creduntur, ut<note place="unspecified">ut <hi rend="bold">dTE</hi><hi rend="sup">3</hi><hi rend="bold">v</hi>(<hi rend="italics">D</hi>). quo ut (<hi rend="italics">an</hi> quod?) <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg. om.rS</hi></note> apud
+nos quoque luminibus<note place="unspecified">id luminibus <hi rend="bold">p</hi><hi rend="italics">va.D.</hi> id in lum- <hi rend="bold">o</hi></note> accensis liquore olei notamus<note place="unspecified">hoc
+Notamus <hi rend="bold">F</hi><hi rend="sup">2</hi></note> accidere
+.<milestone unit="section" n="30"/> ceterum aeterna caelestibus<note place="unspecified">caelestibus <hi rend="bold">p</hi><hi rend="italics">S.</hi> -stis (&amp; cel- <hi rend="bold">F</hi><hi rend="sup">2</hi>) <hi rend="bold">FdEa.</hi>
+???ce???lestis <hi rend="bold">R.</hi> (est caelestibus <hi rend="italics">v</hi>)</note> est natura intexen<note place="unspecified">inte???xentibus <hi rend="bold">F.</hi> intertex- <hi rend="italics">D</hi></note>-
+tibus mundum intextuque<note place="unspecified">intextumque <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R.</hi> -toque <hi rend="bold">a.</hi><hi rend="italics">an recte</hi> (<hi rend="italics">sc.</hi> mundo)?</note> concretis, potentia autem ad
+terram magnopere eorum pertinens, quae propter effectus
+claritatemque et magnitudinem in tanta subtilitate nosci
+potuerunt, sicut suo demonstrabimus loco. circulorum<note type="margin" place="unspecified">8,210 sqq.</note>
+quoque caeli ratio in terrae mentione aptius dicetur,
+quando ad eam tota pertinet, signiferi modo invento<add>r</add>ibus<note place="unspecified">in- uentoribus <hi rend="italics">D cum Sabell.</hi> -tionibus <hi rend="italics">ll.v</hi></note>
+non dilatis. obliquitatem eius intellexisse, hoc est rerum<note type="margin" place="unspecified">6,211 sqq.</note>
+fores<note place="unspecified">??? fores <hi rend="bold">R.</hi> fortis-
+simi fores <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ea.</hi> -mas fores <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">z</hi></note> aperuisse,<milestone unit="section" n="31?"/><note place="unspecified">cfr. Plin. VII 203.—Diog. La. II 1, 2.—Cic. nat.
+deor. II 52. Diodor. II 60, 2. IV 27, 1. Vitr. VI 10, 6.—32. 33:
+Beda n. r. 12. cfr. Vitr. IX 4, 10.</note> Anaximander Milesius traditur primus Olympiade
+ quinquagesima octava, signa deinde in eo Cleostratus, et
+prima arietis ac sagittarii, sphaeram ipsam<note place="unspecified">ipsam ante multo (-ta <hi rend="bold">R</hi>)
+<hi rend="bold">dR</hi><hi rend="italics">v</hi>(<hi rend="italics">J</hi>). ipsā ???ante (undante <hi rend="bold">F</hi><hi rend="sup">2</hi>) mundo <hi rend="bold">F.</hi> ipso mandante
+mundo <hi rend="bold">Eap</hi><hi rend="italics">S</hi></note> ante multo Atlas.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

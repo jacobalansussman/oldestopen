@@ -1,0 +1,52 @@
+id: hero-metrica-iii-10
+title: From a given point on a side of a triangle produced, can a line be drawn dividing the triangle in a given ratio?
+statement: For a triangle ABC, D on BC produced and ratio PQ:RT, there are constructible E on AB and Z on AC collinear with D such that triangle AEZ is to the rest of ABC as PQ:RT.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.10
+  citation: "Hero of Alexandria, Metrica, III.10. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    Ἔστω τριγώνου δοθέντος τοῦ ΑΒΓ καὶ ἐκβληθείσης
+    αὐτοῦ μιᾶς πλευρᾶς τῆς ΒΓ ἀπὸ δοθέντος τοῦ
+    ∠ διαγαγεῖν τὴν ∠ Ε διαιροῦσαν τὸ ΑΒΓ τρίγωνον
+
+    ἐν λόγῳ δοθέντι. γεγονέτω· ἐπεὶ οὖν λόγος ἐστὶ τοῦ
+    ΑΕΖ τριγώνου πρὸς τὸ ΖΕΒΓ τετράπλευρον, συνθέντι
+    λόγος ἄρα τοῦ ΑΒΓ τριγώνου πρὸς τὸ ΑΖΕ.
+    καὶ ἔστι δοθὲν τὸ ΑΒΓ δοθὲν ἄρα καὶ τὸ ΑΖΕ
+    δοθὲν ἄρα καὶ τὸ ΖΑ Ε. καὶ ἔστι δοθὲν τὸ ∠. εἰς
+
+    δύο ἄρα θέσεις τὰς ΑΒ, ΑΓ πεπερασμένας κατὰ τὸ
+    αὐτὸ τὸ Α ἀπὸ δοθέντος τοῦ ∠ διῆκταί τις εὐθεῖα
+    2 τὸν Γ∠: correxi 3 κύκλον: correxi 10 τὸ νε: correxi
+    12 ιε ιγ΄: correxi 13 ἑξῆς ἡ καταγραφή in mg. inf. m. 1
+    25 del. m. 2 26 θέσεις: θέσει δεδομένας m. 2 ΑΒ, ΑΕ:
+    ?? Nath.
+
+     [pb 162]
+    χωρίον ἀποτέμνουσα δοθέν· δοθέντα ἄρα τὰ Ε, Ζ
+    σημεῖα …
+  translation: Given a triangle ABC and one of its sides BC produced, from a given point D to draw DE dividing the triangle ABC in a given ratio. Suppose it done; since the ratio of the triangle AEZ to the quadrilateral ZEBC is given, componendo the ratio of ABC to AZE is given ... a line has been drawn from the given D to two lines AB, AC given in position, cutting off a given area; so E, Z are given. This has been shown in the second book of the Cutting off of an Area. Even if D is not on BC but anywhere, it will make no difference.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, via Apollonius"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u35.c48
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The closing remark about D anywhere is too vague to state. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content; weak vs strict betweenness and area difference vs quadrilateral area; area decomposition not done. A fresh independent statement is still needed.'

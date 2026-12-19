@@ -1,0 +1,59 @@
+id: diophantus-arithmetica-i-14-dior
+title: In I.14, must the number assumed be greater than the number of the ratio?
+statement: "For positive rationals k, x, y: if xy = k(x + y), then x > k."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I.14
+  citation: "Diophantus of Alexandria, Arithmetica, I.14. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Oportet suppositam quantitatem unitatum pro uno
+    at
+    === page 54 ===
+    86 ! APIOMHTIKQN A;
+
+    τῶν ἀριϑμῶν μεῖξον εἶναι τοῦ ὁμωνύμου τοῦ διδὸο-
+    μένου λόγου.
+
+    ᾿Επιτετάχϑω δὴ τὸν ἐκ τοῦ πολλαπλασιασμοῦ πρὸς
+    τὸν ἐκ τῆς συνθέσεως λόγον ἔχειν y™.
+
+    56 — Τετάχϑω ὃ μὲν εἷς αὐτῶν Sa, ὃ δὲ ἕτερος, κατὰ
+    τὸν προσδιορισμόν, πλείων M y: ἔστω MiB. καὶ ἔστι
+    τὸ μὲν ὑπ᾽ αὐτῶν Sif, ἡ δὲ σύνϑεσιρ αὐτῶν 5ἃ Mif.
+    λοιπόν ἐστιν 5ιβ y": εἶναι 5 ἃ MiB: τρὶς ἄρα τὰ ἐλάσ-
+    cova ἴσα [ἐστὶ] τοῖς μείξοσι' καὶ γένεται ὃ s Mo.
+
+    10 ἔσται ὁ μὲν αὐτῶν Μδ, 6 δὲ Mi. καὶ ποιοῦσι
+    τὸ πρόβλημα.
+
+    | ἐξ.
+    Εὑρεῖν δύο ἀριϑμοὺς ὕπως ἑκάτερος παρὰ ϑατέρου
+    λαβὼν τὸν ἐπιταχϑέντα ἀριϑμόν, λόγον ἔχῃ πρὸς τὸν
+
+    15 ὑπολειφϑέντα τὸν ἐπιταχϑέντα.
+
+    ᾿Επιτετάχϑ …
+  translation: The number of units assumed for one of the numbers must be greater than the number named by the given ratio.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: xb = k(x+b) gives x = kb/(b-k), positive only if b > k Checked in Lean (OldestOpen.Listed.r4u08.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c40
+  resolution: OldestOpen.Listed.r4u08.c40_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c40_equiv)."

@@ -1,0 +1,41 @@
+id: apollonius-conics-books-i-iv-iii-37
+title: Does the chord of contact divide a secant from the meeting point of the tangents harmonically?
+statement: "For a parabola, ellipse/circle or single hyperbola: if the tangents at distinct points P, Q meet at D and a line from D meets the curve at distinct X1, X2 and the chord PQ at H, then DX2*HX1 = DX1*HX2. For opposite sections the same holds when P, Q lie one on each section and X1, X2 lie on the same section."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-conics-books-i-iv). Apollonius lived c. 240-190 BCE by the usual modern dating (Heath preferred a birth c. 262 BCE); Eutocius, citing Heraclides, says he flourished under Ptolemy III Euergetes (246-222 BCE). Books I-III were sent to Eudemus of Pergamum as a revised second edition; Book IV and the later books went to …
+source:
+  text: apollonius-conics-books-i-iv
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Conics, Books I-IV (Greek)
+  locus: Conics III.37 (Heiberg ed. vol. I)
+  citation: "Apollonius of Perga, Conics, Books I-IV (Greek), Conics III.37 (Heiberg ed. vol. I). Edition named in the catalog: Heiberg, J. L. (ed.) Apollonii Pergaei quae Graece exstant cum commentariis antiquis, 2 vols. Leipzig: Teubner, 1891-1893."
+  witness: The Greek text survives in Eutocius's edition (c. 500 CE) of Books I-IV; the best manuscript is Vatican, Vat. gr. 206 (12th-13th century), with Eutocius's commentary in Vat. gr. 204 (10th century). Books I-IV were also translated into Arabic by Hilal ibn Abi Hilal al-Himsi (died 883/4).
+  original: |-
+    Si duae rectae coni sectionem uel ambitum circuli
+    uel sectiones oppositas contingentes concurrunt, et ad
+    puncta contactus earum recta ducitur, a puncto autem
+
+    ' eoneursus contingentium recta ducitur lineam in duobus
+    punctis secans, erunt, αὖ tota ad partem extrinsecus
+    abscisam, ita partes a recta puncta contactus coniun-
+
+    ' genti effectae.
+  translation: If two lines touching a section of a cone or the circumference of a circle or the opposite sections meet, and a line joins the points of contact, and from the meeting point a line is drawn cutting the curve in two points, as the whole is to the part cut off outside, so are the parts made by the line joining the points of contact.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Apollonius of Perga, Conics, Books I-IV (Greek), Conics III.37 (Heiberg ed. vol. I)). Checked in Lean (OldestOpen.Listed.r3u21.c06_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u21.c06
+  resolution: OldestOpen.Listed.r3u21.c06_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Conics are affine images of y=x², x²+y²=1, xy=1 (as in r2u02); a line touches when it meets the section and no point of it falls within. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main allowed the line from the tangents' meeting point to cut the opposite sections one point on each (III.39's own case, c08); III.37 'cutting the line in two points' is one section, so restricted to that (R3). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u21.c06_equiv)."

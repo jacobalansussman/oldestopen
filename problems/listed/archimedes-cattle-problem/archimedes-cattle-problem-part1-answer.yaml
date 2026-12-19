@@ -1,0 +1,32 @@
+id: "archimedes-cattle-problem-part1-answer"
+title: "Answer: Find the numbers of white, black, yellow and dappled bulls and cows of the Sun, given seven …"
+statement: "The text's answer (W = 829318560; B = 596841120; D = 588644800; Y = 331950960; w = 576508800; b = 391459680; d = 281265600; y = 435137040) satisfies the stated conditions (W = (1/2+1/3)*B + Y; B = (1/4+1/5)*D + Y; D = (1/6+1/7)*W + Y; w = (1/3+1/4)*(B+b); b = (1/4+1/5)*(D+d); d = (1/5+1/6)*(Y+y); y = (1/6+1/7)*(W+w)). Problem: Find the numbers of white, black, yellow and dappled bulls and cows of the Sun, given seven conditions: white bulls = (1/2+1/3) black + yellow, etc.; white cows = (1/3+1/4) whole black herd, etc."
+kind: "yes-no"
+date:
+  earliest: -245
+  latest: -212
+  note: "Composition date of the text (catalog archimedes-cattle-problem). The heading says Archimedes sent the problem in an epigram, in a letter to Eratosthenes, to the mathematicians of Alexandria. Whether the verse form is Archimedes's own is disputed; Heath saw no sufficient reason to doubt that he set the problem."
+source:
+  text: "archimedes-cattle-problem"
+  author: "Archimedes of Syracuse (attributed)"
+  work: "Archimedes (attributed), Cattle Problem (epigram to Eratosthenes)"
+  locus: "Epigram vv. 1-26 (Heiberg II p. 450-452)"
+  citation: "Archimedes (attributed), Cattle Problem (epigram to Eratosthenes), Epigram vv. 1-26 (Heiberg II p. 450-452). Edition named in the catalog: Lessing, G. E. Zur Geschichte und Litteratur. Aus den Schatzen der Herzoglichen Bibliothek zu Wolfenbuttel, Zweyter Beytrag. Braunschweig, 1773. Read in heiberg-1881-archimedis-opera-vol2.pdf.txt."
+  witness: "A Greek manuscript in the Herzog August Bibliothek, Wolfenbuttel, published by G. E. Lessing in 1773; a scholium gives an incorrect 'solution'."
+  original: "Πληϑυν Ἠελίοιο βοῶν, ὦ ξεῖνε, μέτρηδον\nφροντίδ᾽ ἐπιστήσας, εἰ μετέχεις σοφίης.\n\nπόσδη ἄρ᾽ ἐν πεδίοις Σικελῆς ποτ᾽ ἐβόσκετο νήδου\nΘρινακέίης τετραχῇ στίφεα δασδαμένη\n\nχροίην ἀλλάσσοντα᾽ τὸ μὲν λευκοῖο γάλακτος,\nκυανέῳ δ᾽ ἕτερον χρώματι λαμπόμενον,\n\nἄλλο γε μὲν ξανϑόν, τὸ δὲ ποικίλον. ἐν δὲ ἑκάστῳ\nστίφει ἔσαν ταῦροι πλήϑεσι βριϑόμενοι\nσυμμετρίης τοιῆδδε τετευχότες᾽ ἀργότριχας μέν\nκυανέων ταύρων ἡμίσει ἠδὲ τρίτῳ\n\nκαὶ ξανϑοῖς σύμπασιν ἴσους, ὦ ξεῖνε, νόησον,\nαὐτὰρ κυανέους τῷ τετράτῳ TE μέρει\n\nμικτοχρόων καὶ πέμπτῳ, ἔτι ξανϑοῖσί te πᾶσιν\nτοὺς δ᾽ ὑπολειπομένους ποικιλόχρωτας ἄϑρει\nἀργεννῶν ταύρων ἕκτῳ μέρει ἑβδομάτῳ τε\n\nκαὶ ξανϑοῖς αὖτις πᾶσιν ἰδαξομένους.\n\nϑηλείαισι δὲ βουσὶ τάδ᾽ ἔπλετο\" λευκότρ …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ArchimedesCattleProblem.r001_answer_true)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.ArchimedesCattleProblem.r001_answer"
+  resolution: "OldestOpen.Calc.ArchimedesCattleProblem.r001_answer_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "The epigram gives no answer; the answer is from the accompanying scholium (lines 18912-18978, double myriads / myriads / units, OCR garbled), which is 80 times the least solution. Herd numbers W..y in head. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

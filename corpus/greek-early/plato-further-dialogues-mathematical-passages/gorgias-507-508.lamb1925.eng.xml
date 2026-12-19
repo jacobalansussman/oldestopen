@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Gorgias</title>
+<author>Plato</author>
+	<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+	
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1925</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/in.ernet.dli.2015.183496/page/258/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Callicles</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Chaerephon</persName></person>
+		<person><persName>Gorgias</persName></person>
+		<person><persName>Polus</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-06-23" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+	<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): English translation of Plato, Gorgias 507a-508e (W. R. M. Lamb, Plato in Twelve Volumes vol. III, Loeb Classical Library, 1925), the Perseus sections 507-508, copied verbatim from canonical-greekLit data/tlg0059/tlg023/tlg0059.tlg023.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 106-108 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg023.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg023.perseus-eng2" type="translation" xml:lang="eng"> 
+<!-- source lines 2253-2269 -->
+				<div type="textpart" subtype="section" resp="perseus" n="507"> 
+					<said who="#Socrates" rend="merge"><label>Soc.</label> <p>
+	<milestone unit="page" resp="Stephanus" n="507"/><milestone unit="section" resp="Stephanus" n="507a"/>And the orderly one is temperate?  Most necessarily.  So the temperate soul is good.  For my part, I can find nothing to say in objection to this, my dear Callicles;  but if you can, do instruct me.</p></said>
+
+<said who="#Callicles"><label>Call.</label> <p>Proceed, good sir.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>I say, then, that if the temperate soul is good, one that is in the opposite state to this sensible<note resp="Loeb" anchored="true">The argument here makes use of a more literal meaning of <foreign xml:lang="grc">σώφρων</foreign>—<gloss>sound-minded</gloss> (verging on <gloss>conscientious,</gloss> as in what immediately follows).</note> one is bad;  and that was the senseless and dissolute one.  Certainly.  And further, the sensible man will do what is fitting as regards both gods and men;  for he could not be sensible if he did what was unfitting.  That must needs be so.  And again, when he does what is fitting <milestone unit="section" resp="Stephanus" n="507b"/> as regards men, his actions will be just, and as regards the gods, pious;  and he who does what is just and pious must needs be a just and pious man.  That is so.  And surely he must be brave also:  for you know a sound or temperate mind is shown, not by pursuing and shunning what one ought not, but by shunning and pursuing what one ought, whether they be things or people or pleasures or pains, and by steadfastly persevering in one’s duty;  so that it follows of strict necessity,
+		<milestone unit="section" resp="Stephanus" n="507c"/>Callicles, that the temperate man, as shown in our exposition, being just and brave and pious, is the perfection of a good man;  and that the good man does well and fairly whatever he does and that he who does well is blessed and happy,<note resp="Loeb" anchored="true">As the various meanings of <foreign xml:lang="grc">σωφροσύνη</foreign> have been brought out to suggest that one side of virtues involves the others, so here the apparent quibble of <foreign xml:lang="grc">εὖ πράττειν</foreign> (<gloss>act well</gloss> and <gloss>fare well</gloss>) is intended to suggest a real dependence of happiness upon virtue.</note> while the wicked man or evil-doer is wretched.  And this must be the man who is in an opposite case to the temperate,—the licentious man whom you were commending.
+
+	<milestone ed="P" unit="para"/>So there is my account of the matter, and I say that this is the truth;  and that, if this is true, anyone, as it seems, <milestone unit="section" resp="Stephanus" n="507d"/> who desires to be happy must ensue and practice temperance, and flee from licentiousness, each of us as fast as his feet will carry him, and must contrive, if possible, to need no correction;  but if he have need of it, either himself or anyone belonging to him, either an individual or a city, then right must be applied and they must be corrected, if they are to be happy.  This, in my opinion, is the mark on which a man should fix his eyes throughout life;  he should concentrate all his own and his city’s efforts on this one business of providing <milestone unit="section" resp="Stephanus" n="507e"/> a man who would be blessed with the needful justice and temperance;  not letting one’s desires go unrestrained and in one’s attempts to satisfy them—an interminable trouble—leading the life of a robber.  For neither to any of his fellow-men can such a one be dear, nor to God;  since he cannot commune with any, and where there is no communion, there can be no friendship.</p></said></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="508"> 
+<said who="#Socrates" rend="merge"><label>Soc.</label> <p>  And wise men tell us, Callicles, that heaven and earth
+		<milestone unit="page" resp="Stephanus" n="508"/><milestone unit="section" resp="Stephanus" n="508a"/>and gods and men are held together by communion and friendship, by orderliness, temperance, and justice;  and that is the reason, my friend, why they call the whole of this world by the name of order,<note resp="Loeb" anchored="true"><foreign xml:lang="grc">Κόσμος</foreign> (<gloss>order</gloss>) was the name first given to the universe by the Pythagoreans.</note> not of disorder or dissoluteness.  Now you, as it seems to me, do not give proper attention to this, for all your cleverness, but have failed to observe the great power of geometrical equality amongst both gods and men:  you hold that self-advantage is what one ought to practice, because you neglect geometry.  Very well:  either we must refute this statement, that it is by the possession <milestone unit="section" resp="Stephanus" n="508b"/> of justice and temperance that the happy are happy and by that of vice the wretched are wretched;  or if this is true, we must investigate its consequences.  Those former results, Callicles, must all follow, on which you asked me if I was speaking in earnest when I said that a man must accuse himself or his son or his comrade if he do any wrong, and that this is what rhetoric must be used for;  and what you supposed Polus to be conceding from shame is after all true— <milestone unit="section" resp="Stephanus" n="508c"/> that to do wrong is worse, in the same degree as it is baser, than to suffer it, and that whoever means to be the right sort of rhetorician must really be just and well-informed of the ways of justice, which again Polus said that Gorgias was only shamed into admitting.
+
+	<milestone ed="P" unit="para"/>This being the case, let us consider what weight, if any, there is in the reproaches you cast upon me:<note resp="Loeb" anchored="true">Socrates proceeds to recall the reproaches of Callicles, above, <bibl n="Plat. Gorg. 486">Plat. Gorg. 486</bibl>.</note> is it fairly alleged or not that I am unable to stand up for myself or any of my friends and relations, or to deliver them from the sorest perils, but am exposed like an outcast to the whim of anyone who chooses to give me— <milestone unit="section" resp="Stephanus" n="508d"/> the dashing phrase is yours—a box on the ear;  or strip me of my substance or expel me from the city;  or, worst of all, put me to death;  and that to be in such a case is the lowest depth of shame, as your account has it?  But mine—though it has been frequently stated already, there can be no objection to my stating it once again—is this:  I deny, Callicles, that to be wrongfully boxed on the ear <milestone unit="section" resp="Stephanus" n="508e"/> is the deepest disgrace, or to have either my person cut or my purse;  I hold that to strike or cut me or mine wrongfully is yet more of a disgrace and an evil, and likewise stealing and kidnapping and housebreaking, and in short any wrong whatsoever done to me or mine, are both worse and more shameful to the wrongdoer than to me the wronged.</p></said></div>
+				
+</div>
+</body>
+</text>
+</TEI>

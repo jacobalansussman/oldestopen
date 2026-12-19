@@ -1,0 +1,48 @@
+id: euclid-i-post-3
+title: "Can a circle be described with any centre and distance?"
+statement: |
+  A circle can be described with any centre and distance: for any two distinct points O and P, the circle with
+  centre O and distance OP (its circumference, the points at distance OP from O) is a circle of the construction,
+  that is, it has a centre and a point on it that are constructible with straightedge and compass from O and P.
+caveat: |
+  True by the definition of constructibility in the formal plane, which allows any circle with an obtained centre
+  through an obtained point; that definition builds the postulate in, so the Lean proof is no evidence beyond it.
+  The distance is set off from the centre, as in every circle Euclid describes in Book I.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Postulate 3"
+  citation: "Euclid, Elements I, Postulate 3. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Postulate 3, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 154."
+  witness: null
+  original: |
+    καὶ παντὶ κέντρῳ καὶ διαστήματι κύκλον γράφεσθαι.
+  translation: |
+    To describe a circle with any centre and distance.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    παντί governs both datives, 'any centre and any distance', and the request γράφεσθαι under Ἠιτήσθω is read as
+    'can be described': the natural reading of the idiom. διάστημα is in every Book I use the distance from the
+    centre to a named point (I.1, I.2, I.3, I.12, I.22), and I.2 exists only to carry a length to another point, so
+    the rigid and collapsing compass readings do not split careful readers here.
+status: "true"
+proof:
+  citation: "Euclid gives no proof (a postulate). Settled by direct proof in the Euclidean plane ℝ², checked in Lean: the points at distance OP from O form a circle with centre O."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.Post3
+  resolution: OldestOpen.Euclid.BookI.Post3_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  That a straight line from the centre meets the circle is not in the postulate; Euclid uses it tacitly (I.2). It is
+  proved in Lean as circle_meets_ray and is not this entry. O ≠ P so that the circle is proper; since P ranges over
+  all points, every distance is covered.

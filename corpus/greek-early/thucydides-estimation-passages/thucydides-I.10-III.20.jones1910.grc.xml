@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+      <fileDesc>
+      
+         <titleStmt>
+             <title xml:lang="grc">Ἱστορίαι</title>
+            <author>Thucydides</author>
+             <editor>Henry Stuart Jones</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+         </titleStmt>
+      
+         <extent/>
+      
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release">1992</date>
+             <idno type="filename">tlg0003.tlg001.perseus-grc2.xml</idno>
+             <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+             </availability>
+         </publicationStmt>
+      
+          <sourceDesc>
+              <biblStruct>
+                  <monogr>
+                      <author>Thucydides</author>
+                      <title xml:lang="lat">Historiae</title>
+                      <editor>Henry Stuart Jones</editor>
+                      <imprint>
+                          <pubPlace>Oxford</pubPlace>
+                          <publisher>Oxford University Press</publisher>
+                          <date type="published">1910</date>
+                          <date type="reprint">1942</date>
+                      </imprint>
+                   <biblScope unit="volume">1-2</biblScope>
+                  </monogr>
+                  <ref target="https://archive.org/details/historiaerecogno01thucuoft/page/n27/mode/2up" n="v1">Internet Archive</ref>
+                  <ref target="https://archive.org/details/historiaerecogno02thucuoft/page/n9/mode/2up" n="v2">Internet Archive</ref>
+              </biblStruct>
+          </sourceDesc>
+      
+      </fileDesc>
+    
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+         <refsDecl>
+            <refState unit="book" delim="."/>
+            <refState unit="chapter" delim="."/>
+            <refState unit="section"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+    
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Greek</language> 
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+    
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="1991-08-01" who="EM">revise DTDs and recheck texts.</change>
+         <change when="2014-03-24" who="Simona Stoyanova">converted to EpiDoc</change>
+      </revisionDesc>
+  </teiHeader>
+  
+<!-- Excerpt for Oldest Open (thucydides-estimation-passages): Thucydides, Histories I.10 (the size of the expedition against Troy judged from Homer's 1,200 ships and the mean of the largest and smallest crews, 120 and 50) and III.20 (the Plataeans measure the enemy wall for their ladders by counting the courses of bricks many times), each chapter complete. Greek text of H. Stuart Jones's Oxford Classical Text (printing of c. 1910, per the source's sourceDesc). Copied verbatim from PerseusDL canonical-greekLit data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 105, 106 and 107; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+  <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source line 108 -->
+        <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2" n="1"> 
+<!-- source lines 319-353 -->
+               <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1" n="10">
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.10" n="1">
+                     <p rend="align(indent)">καὶ ὅτι μὲν Μυκῆναι μικρὸν ἦν, ἢ εἴ τι τῶν τότε πόλισμα
+              νῦν μὴ ἀξιόχρεων δοκεῖ εἶναι, οὐκ ἀκριβεῖ ἄν τις σημείῳ χρώμενος ἀπιστοίη μὴ γενέσθαι
+              τὸν στόλον τοσοῦτον ὅσον οἵ τε ποιηταὶ εἰρήκασι καὶ ὁ λόγος κατέχει. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.10" n="2">
+                     <p>Λακεδαιμονίων γὰρ εἰ ἡ πόλις ἐρημωθείη, λειφθείη δὲ τά τε ἱερὰ καὶ τῆς κατασκευῆς τὰ
+              ἐδάφη, πολλὴν ἂν οἶμαι ἀπιστίαν τῆς δυνάμεως προελθόντος πολλοῦ χρόνου τοῖς ἔπειτα
+              πρὸς τὸ κλέος αὐτῶν εἶναι (καίτοι Πελοποννήσου τῶν πέντε τὰς δύο μοίρας νέμονται, τῆς
+              τε ξυμπάσης ἡγοῦνται καὶ τῶν ἔξω ξυμμάχων πολλῶν· ὅμως δὲ οὔτε ξυνοικισθείσης πόλεως
+              οὔτε ἱεροῖς καὶ κατασκευαῖς πολυτελέσι χρησαμένης, κατὰ κώμας δὲ τῷ παλαιῷ τῆς Ἑλλάδος
+              τρόπῳ οἰκισθείσης, φαίνοιτ’ ἂν ὑποδεεστέρα), Ἀθηναίων δὲ τὸ αὐτὸ τοῦτο παθόντων
+              διπλασίαν ἂν τὴν δύναμιν εἰκάζεσθαι ἀπὸ τῆς φανερᾶς ὄψεως τῆς πόλεως ἢ ἔστιν. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.10" n="3">
+                     <p>οὔκουν ἀπιστεῖν εἰκός, οὐδὲ τὰς ὄψεις τῶν πόλεων μᾶλλον σκοπεῖν ἢ τὰς δυνάμεις,
+              νομίζειν δὲ τὴν στρατείαν ἐκείνην μεγίστην μὲν γενέσθαι τῶν πρὸ αὑτῆς, λειπομένην δὲ
+              τῶν νῦν, τῇ Ὁμήρου αὖ ποιήσει εἴ τι χρὴ κἀνταῦθα πιστεύειν, ἣν εἰκὸς ἐπὶ τὸ μεῖζον μὲν
+              ποιητὴν ὄντα κοσμῆσαι, ὅμως δὲ φαίνεται καὶ οὕτως ἐνδεεστέρα. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.10" n="4">
+                     <p>πεποίηκε γὰρ χιλίων καὶ διακοσίων νεῶν τὰς μὲν Βοιωτῶν εἴκοσι καὶ ἑκατὸν ἀνδρῶν, τὰς
+              δὲ Φιλοκτήτου πεντήκοντα, δηλῶν, ὡς ἐμοὶ δοκεῖ, τὰς μεγίστας καὶ ἐλαχίστας· ἄλλων γοῦν
+              μεγέθους πέρι ἐν νεῶν καταλόγῳ οὐκ ἐμνήσθη. αὐτερέται δὲ ὅτι ἦσαν καὶ μάχιμοι πάντες,
+              ἐν ταῖς Φιλοκτήτου ναυσὶ δεδήλωκεν· τοξότας γὰρ πάντας πεποίηκε τοὺς προσκώπους.
+              περίνεως δὲ οὐκ εἰκὸς πολλοὺς ξυμπλεῖν ἔξω τῶν βασιλέων καὶ τῶν μάλιστα ἐν τέλει,
+              ἄλλως τε καὶ μέλλοντας πέλαγος περαιώσεσθαι μετὰ σκευῶν πολεμικῶν, οὐδ’ αὖ τὰ πλοῖα
+              κατάφαρκτα ἔχοντας, ἀλλὰ τῷ παλαιῷ τρόπῳ λῃστικώτερον παρεσκευασμένα. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.10" n="5">
+                     <p>πρὸς τὰς μεγίστας δ’ οὖν καὶ ἐλαχίστας ναῦς τὸ μέσον σκοποῦντι οὐ πολλοὶ φαίνονται
+              ἐλθόντες, ὡς ἀπὸ πάσης τῆς Ἑλλάδος κοινῇ πεμπόμενοι. </p>
+                  </div>
+               </div>
+<!-- added -->
+      </div>
+<!-- source line 6442 -->
+            <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2" n="3">
+<!-- source lines 6873-6898 -->
+               <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:3" n="20">
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:3.20" n="1">
+                     <p rend="align(indent)">τοῦ δ’ αὐτοῦ χειμῶνος οἱ Πλαταιῆς (ἔτι γὰρ
+              ἐπολιορκοῦντο ὑπὸ τῶν Πελοποννησίων καὶ Βοιωτῶν) ἐπειδὴ τῷ τε σίτῳ ἐπιλείποντι
+              ἐπιέζοντο καὶ ἀπὸ τῶν Ἀθηνῶν οὐδεμία ἐλπὶς ἦν τιμωρίας οὐδὲ ἄλλη σωτηρία ἐφαίνετο,
+              ἐπιβουλεύουσιν αὐτοί τε καὶ Ἀθηναίων οἱ ξυμπολιορκούμενοι πρῶτον μὲν πάντες ἐξελθεῖν
+              καὶ ὑπερβῆναι τὰ τείχη τῶν πολεμίων, ἢν δύνωνται βιάσασθαι, ἐσηγησαμένων τὴν πεῖραν
+              αὐτοῖς Θεαινέτου τε τοῦ Τολμίδου ἀνδρὸς μάντεως καὶ Εὐπομπίδου τοῦ Δαϊμάχου, ὃς καὶ
+              ἐστρατήγει· </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:3.20" n="2">
+                     <p>ἔπειτα οἱ μὲν ἡμίσεις ἀπώκνησάν πως τὸν κίνδυνον μέγαν ἡγησάμενοι, ἐς δὲ ἄνδρας
+              διακοσίους καὶ εἴκοσι μάλιστα ἐνέμειναν τῇ ἐξόδῳ ἐθελονταὶ τρόπῳ τοιῷδε. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:3.20" n="3">
+                     <p>κλίμακας ἐποιήσαντο ἴσας τῷ τείχει τῶν πολεμίων· ξυνεμετρήσαντο δὲ ταῖς ἐπιβολαῖς τῶν
+              πλίνθων, ᾗ ἔτυχε πρὸς σφᾶς οὐκ ἐξαληλιμμένον τὸ τεῖχος αὐτῶν. ἠριθμοῦντο δὲ πολλοὶ ἅμα
+              τὰς ἐπιβολάς, καὶ ἔμελλον οἱ μέν τινες ἁμαρτήσεσθαι οἱ δὲ πλείους τεύξεσθαι τοῦ
+              ἀληθοῦς λογισμοῦ, ἄλλως τε καὶ πολλάκις ἀριθμοῦντες καὶ ἅμα οὐ πολὺ ἀπέχοντες, ἀλλὰ
+              ῥᾳδίως καθορωμένου ἐς ὃ ἐβούλοντο τοῦ τείχους. </p>
+                  </div>
+                  <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:3.20" n="4">
+                     <p>τὴν μὲν οὖν ξυμμέτρησιν τῶν κλιμάκων οὕτως ἔλαβον, ἐκ τοῦ πάχους τῆς πλίνθου
+              εἰκάσαντες τὸ μέτρον. </p>
+                  </div>
+               </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

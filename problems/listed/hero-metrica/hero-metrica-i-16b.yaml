@@ -1,0 +1,46 @@
+id: hero-metrica-i-16b
+title: Can the area of an arbitrary quadrilateral be stated from its four sides alone?
+statement: Every convex quadrilateral has another convex quadrilateral with the same four sides and a different area; and two convex quadrilaterals with the same sides and the same diagonal AC have equal areas.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.16
+  citation: "Hero of Alexandria, Metrica, I.16. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    Ὅσα μὲν οὖν ἔδει ἐπί τε τριπλεύρων καὶ τετραπλεύρων
+    τεταγμένων εἰπεῖν, προγέγραπται· ἐὰν δὲ
+    δέῃ καὶ τετραπλεύρου τυχόντος τὰς πλευρὰς λαβόντας
+    τὸ ἐμβαδὸν εἰπεῖν, δεήσει καὶ μίαν διαγώνιον λαβεῖν
+
+    αὐτοῦ, ὥστε διαιρεθὲν αὐτὸ εἰς δύο τρίγωνα ἔχειν
+    τὸ ἐμβαδὸν δοθέν. ἐμάθομεν γὰρ τριγώνου τῶν
+    πλευρῶν δοθεισῶν τὸ ἐμβαδὸν εὑρεῖν τῇ καθολικῇ
+    μεθόδῳ. ἄνευ δὲ μιᾶς διαγωνίου ἀδύνατον ἔσται τὸ
+    ἐμβαδὸν τοῦ τετραπλεύρου εἰπεῖν. τῶν γὰρ αὐτῶν
+
+    πλευρῶν δοθεισῶν τοῦ τετραπλεύρου μεταπίπτει τὸ
+    ἐμβαδὸν διαρομβουμένου αὐτοῦ καὶ παρασπωμένου
+    ἐν ταῖς αὐταῖς πλευραῖς. καὶ τὰ μὲν περὶ τῶν
+  translation: "What had to be said about ordered three-sided and four-sided figures has been written above; but if we must also state the area of an arbitrary quadrilateral, taking its sides, we shall have to take one diagonal of it too, so that, divided into two triangles, it has its area given; for we learned how to find the area of a triangle from its sides by the general method. Without one diagonal it will be impossible to state the area of the quadrilateral: for with the same sides given, the area of the quadrilateral changes as it is pushed into a rhombus and drawn aside on the same sides."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: quadrilateral with given sides is not rigid"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u35.c30
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved with the unit square (area 1) and the rhombus of side 1 with vertices (0,0),(1,0),(8/5,4/5),(3/5,4/5) (area 4/5). The sufficiency remark (sides plus a diagonal give the area) is not stated. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main stated only one counterexample to "sides determine the area"; the text asserts the area changes for any quadrilateral and that sides plus a diagonal determine it (R10). Left unproved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u35.c30_equiv).'

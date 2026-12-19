@@ -1,0 +1,54 @@
+id: nicomachus-introduction-to-arithmetic-ii-15-2
+title: Does a square multiplied by its side become a cube with 6 faces, 12 edges and 8 solid angles?
+statement: For n ≥ 1, n²·n = n³ (instances 4·2 = 8, 9·3 = 27, 16·4 = 64); the cube has 8 vertices, 12 edges each of length n, 6 faces each with 4 vertices joined as a square, and each vertex on 3 edges.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.15.2-3 (p.89-90)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.15.2-3 (p.89-90). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    προβάσεως τάξιν ἔχουσα τοιαύτην τινά. οἱ προφρασθέντες
+
+    τετράγωνοι
+
+    α, δ, θ, ιϚ, κε, λϚ μθ, ξδ
+
+    καὶ οἱ ἑξῆς διχῆ ὄντες διαστατοὶ καὶ ἐν τῇ ἐπιπέδῳ
+    σχηματογραφίᾳ μῆκος καὶ πλάτος μόνον ἔχοντες ἔτι
+    καὶ τρίτον προςλήψονται διάστημα καὶ ἔσονται στερεοὶ
+    καὶ τριχῆ διαστατοί, ἐὰν τῇ ἰδίᾳ πλευρᾷ ἕκαστος
+
+     πολλαπλασιασθῇ, ὁ μὲν δ δὶς β ὢν πάλιν δὶς
+    γενόμενος, ἵνα ὀγδοὰς ἀποτελεσθῇ, ὁ δὲ θ τρὶς γ
+    ὤν πάλιν τριάδι ἐπ᾿ ἄλλο διάστημα αὐξηθῇ καὶ γένηται
+    ὁ κζ, ὁ δὲ ιϚ τετράκις δ ὑπάρχων πάλιν τετράδι
+    τῇ αὐτοῦ πλευρᾷ μεγεθυνθῇ καὶ γένηται ὁ
+
+     ξδ, καὶ οἱ ἑξῆς παραπλησίως μέχρι παντός. τοσούτων
+
+    XV. Io. Phil. rec. l, μθ, ν; rec. II, λη. — Iambl.
+    p. 137. 138. — Boëth II. 16.
+    XV. 2. πυραμίδων Ρ -μίδων H — γέννησ …
+  translation: "The squares 1, 4, 9, 16, 25, 36, 49, 64 ... will become solid if each is multiplied by its own side: 4, twice 2, taken twice again makes 8; 9 times 3 makes 27; 16 times 4 makes 64, and so on. The sides of the cubes have as many units as those of their squares. Each cube grown from a square multiplied by its own side will have six faces, each equal to its parent square, twelve edges, each equal to the side of the parent square, and eight solid angles, each contained by three edges."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary; cube has 6 faces, 12 edges, 8 vertices Checked in Lean (OldestOpen.Listed.r3u40.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c27
+  resolution: OldestOpen.Listed.r3u40.c27_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The cube is modelled combinatorially (vertices Bool^3); each edge has length n and each face is the square of side n by construction of the model. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted that the 12 edges equal the side (R10); added edge length n and proved. Equivalence left: vertex encodings differ (Bool×Bool×Bool graph versus Fin 3 → Bool pairs). A fresh independent statement is still needed.'

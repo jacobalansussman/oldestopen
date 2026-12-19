@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τοῦ ἐμφαινομένου προσώπου τῷ κύκλῳ τῆς σελήνης</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name>
+    <name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Sophia Elzie</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg126.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1893</date>
+</imprint>
+<biblScope unit="volume">5</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia05plut/page/402">The Internet Archive</ref></biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+    <normalization>
+        <p>Notes are not included.</p>
+    </normalization>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+    <refsDecl n="CTS">
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts section.</p>
+</cRefPattern>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+<language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Sophia Elzie" when="2019-07-19">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (aristarchus-heliocentric-hypotheses): Plutarch, De facie in orbe lunae, section 6 (922f-923f; the testimonium on Aristarchus and Cleanthes is at 922f-923a), copied verbatim from PerseusDL canonical-greekLit data/tlg0007/tlg126/tlg0007.tlg126.perseus-grc2.xml line 98, inside the source's own text, body and edition-div opening tags (source lines 89-91). Everything else is left out. The teiHeader above is the source's, unchanged. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg126.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg126.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 98-98 -->
+<div n="6" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg126.perseus-grc2" type="textpart"><p rend="indent">καὶ ὁ Φαρνάκης, ἔτι μου λέγοντος, <q>τοῦτʼ ἐκεῖνο πάλιν</q> εἶπεν· <q>ἐφʼ ἡμᾶς ἀφῖκται τὸ περίακτον ἐκ τῆς Ἀκαδημείας, ἐν τῷ πρὸς ἑτέρους λέγειν διατρίβοντας <milestone n="25" unit="tlnum" /> ἑκάστοτε μὴ παρέχειν ἔλεγχον ὧν αὐτοὶ <pb xml:id="v.5.p.410" /> λέγουσιν, ἀλλʼ ἀπολογουμένοις ἀεὶ χρῆσθαι μὴ κατηγοροῦσιν, ἂν ἐντυγχάνωσιν ἐμὲ δʼ οὖν οὐκ ἐξάξεσθε τήμερον εἰς τὸ διδόναι λόγον ὧν ἐπικαλεῖτε τοῖς Στωικοῖς, πρὶν εὐθύνας λαβεῖν παρʼ ὑμῶν, ἄνω τὰ κάτω τοῦ κόσμου ποιούντων</q> καὶ ὁ Λεύκιος γελάσας <q>μόνον</q> εἶπεν <q>ὦ τάν, μὴ κρίσιν ἡμῖν ἀσεβείας <milestone n="5" unit="tlnum" /> <milestone n="923a" unit="stephpage" xml:id="stephpage-923a" /> ἐπαγγείλῃς, ὥσπερ Ἀρίσταρχον ᾤετο δεῖν Κλεάνθης τὸν Σάμιον ἀσεβείας προσκαλεῖσθαι τοὺς Ἕλληνας, ὡς κινοῦντα τοῦ κόσμου τὴν ἑστίαν, ὅτι τὰ <milestone n="10" unit="tlnum" /> φαινόμενα σῴζειν ἁνὴρ ἐπειρᾶτο, μένειν τὸν οὐρανὸν ὑποτιθέμενος, ἐξελίττεσθαι δὲ κατὰ λοξοῦ κύκλου τὴν γῆν, ἅμα καὶ περὶ τὸν αὑτῆς ἄξονα δινουμένην. ἡμεῖς μὲν οὖν οὐδὲν αὐτοὶ παρʼ αὑτῶν λέγομεν, οἱ δὲ γῆν ὑποτιθέμενοι τὴν σελήνην, ὦ <milestone n="15" unit="tlnum" /> βέλτιστε, τί μᾶλλον ὑμῶν ἄνω τὰ κάτω ποιοῦσι, τὴν γῆν ἱδρυόντων ἐνταῦθα μετέωρον ἐν τῷ ἀέρι, πολλῷ τινι μείζονα τῆς σελήνης οὖσαν, ὡς ἐν τοῖς ἐκλειπτικοῖς πάθεσιν οἱ μαθηματικοὶ καὶ ταῖς διὰ <milestone n="923b" unit="stephpage" xml:id="stephpage-923b" /> τοῦ σκιάσματος παρόδοις τῆς ἐποχῆς τὸ μέγεθος <milestone n="20" unit="tlnum" /> ἀναμετροῦσιν; ἥ τε γὰρ σκιὰ τῆς γῆς ἐλάττων ὑπὸ μείζονος τοῦ φωτίζοντος ἀνατείνει καὶ τῆς σκιᾶς αὐτῆς λεπτὸν ὂν τὸ ἄνω καὶ στενὸν οὐδʼ Ὅμηρον, ὥς φασιν, ἔλαθεν, ἀλλὰ τὴν νύκτα <q>θοήν</q> ὀξύτητι τῆς σκιᾶς προσηγόρευσεν ὑπὸ τούτου δʼ ὅμως <pb xml:id="v.5.p.411" /> ἁλισκομένη ταῖς ἐκλείψεσιν ἡ σελήνη τρισὶ μόλις τοῖς αὑτῆς μεγέθεσιν ἀπαλλάττεται. σκόπει δὴ πόσων, γῆ σεληνῶν ἐστιν, εἰ σκιὰν ἀφίησιν, ᾗ βραχυτάτη, πλάτος τρισέληνον. ἀλλʼ ὅμως ὑπὲρ τῆς <milestone n="5" unit="tlnum" /> σελήνης μὴ πέσῃ δεδοίκατε· περὶ δὲ τῆς γῆς ἴσως Αἰσχύλος ὑμᾶς πέπεικεν, ὡς ὁ Ἄτλας <milestone n="923c" unit="stephpage" xml:id="stephpage-923c" /> <quote rend="blockquote"> <l> ἕστηκε, κίονʼ οὐρανοῦ τε καὶ χθονὸς </l> <l>ὤμοις ἐρείδων, ἄχθος οὐκ εὐάγκαλον</l> </quote> εἰ τῇ μὲν σελήνῃ κοῦφος ἀὴρ ὑποτρέχει καὶ στερεὸν <milestone n="10" unit="tlnum" /> ὄγκον οὐκ ἐχέγγυος ἐνεγκεῖν, τὴν δὲ γῆν κατὰ Πίνδαρον <q>ἀδαμαντοπέδιλοι κίονες</q> περιέχουσι· καὶ διὰ τοῦτο Φαρνάκης αὐτὸς μὲν ἐν ἀδείᾳ τοῦ πεσεῖν τὴν γῆν ἐστιν, οἰκτίρει δὲ τοὺς ὑποκειμένους τῇ μεταφορᾷ τῆς σελήνης Αἰθίοπας ἢ Ταπροβηνούς, <milestone n="15" unit="tlnum" /> μὴ βάρος αὐτοῖς ἐμπέσῃ τοσοῦτον. καίτοι τῇ μὲν σελήνῃ βοήθεια πρὸς τὸ. μὴ πεσεῖν ἡ κίνησις αὐτὴ <milestone n="923d" unit="stephpage" xml:id="stephpage-923d" /> καὶ τὸ ῥοιζῶδες τῆς περιαγωγῆς, ὥσπερ ὅσα ταῖς σφενδόναις ἐντεθέντα τῆς καταφορᾶς κώλυσιν ἴσχει τὴν κύκλῳ περιδίνησιν ἄγει γὰρ ἕκαστον ἡ κατὰ <milestone n="20" unit="tlnum" /> φύσιν κίνησις, ἂν ὑπʼ ἄλλου μηδενὸς ἀποστρέφηται. διὸ τὴν σελήνην οὐκ ἄγει τὸ βάρος, ὑπὸ τῆς περιφορᾶς τὴν ῥοπὴν ἐκκρουόμενον. ἀλλὰ μᾶλλον ἴσως λόγον εἶχε θαυμάζειν μένουσαν αὐτὴν παντάπασιν ὥσπερ ἡ γῆ καὶ ἀτρεμοῦσαν. νῦν δὲ σελήνη μὲν <pb xml:id="v.5.p.412" /> ἔχει μεγάλην αἰτίαν τοῦ δεῦρο μὴ φέρεσθαι· τὴν δὲ γῆν, ἑτέρας κινήσεως ἄμοιρον οὖσαν, εἰκὸς ἦν. μόνῳ τῷ βαρύνοντι κινεῖν · βαρυτέρα δʼ ἐστὶ τῆς σελήνης οὐχ ὅσῳ μείζων, ἀλλʼ ἔτι μᾶλλον, ἅτε δὴ <milestone n="5" unit="tlnum" /> <milestone n="923e" unit="stephpage" xml:id="stephpage-923e" /> διὰ θερμότητα καὶ πύρωσιν ἐλαφρᾶς γεγενημένης. ὅλως δʼ ἔοικεν ἐξ ὧν λέγεις ἡ σελήνη, μᾶλλον, εἰ πῦρ ἐστι, γῆς δεῖσθαι καὶ ὕλης, ἐν ᾗ βέβηκε καὶ προσπέφυκε καὶ συνέχει καὶ ζωπυρεῖ τὴν δύναμιν· οὐ γὰρ ἔστι πῦρ χωρὶς ὕλης διανοηθῆναι σῳζόμενον· <milestone n="10" unit="tlnum" /> γῆν δέ φατε ὑμεῖς ἄνευ βάσεως καὶ ῥίζης διαμένειν.</q> <q>πάνυ μὲν οὖν</q> εἶπεν ὁ Φαρνάκης <q>τὸν μέσον τόπον ἔχουσαν, ὥσπερ αὐτῇ οἰκεῖον καὶ κατὰ φυσιν· οὗτος γάρ ἐστι, περὶ· ὃν ἀντερείδει πάντα τὰ βάρη ῥέποντα καὶ φέρεται καὶ συννεύει πανταχόθεν· <milestone n="15" unit="tlnum" /> <milestone n="923f" unit="stephpage" xml:id="stephpage-923f" /> ἡ δʼ ἄνω χώρα πᾶσα, κἄν τι δέξηται γεῶδες ὑπὸ βίας ἀναρριφέν, εὐθὺς ἐκθλίβει δεῦρο, μᾶλλον δʼ ἀφίησιν, πέφυκεν οἰκείᾳ ῥοπῇ καταφερόμενον.</q> </p> </div>
+</div>
+</body>
+</text>
+</TEI>

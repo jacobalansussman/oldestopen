@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-23-steps"
+title: "Working: Isosceles trapezium with top 8, base 38, legs 17: height root of 289 - 225 = 64, i.e. 8; area 23 x 8 …"
+statement: "Each of these steps, as the text states it, holds: (1) 38 - 8 = 30, 1/2 = 15 [(38 - 8)/2 = 15] (16.23); (2) 289 - 225 = 64 [17*17 - 15*15 = 64] (16.23); (3) V64 = 8 [sqrt(64) = 8] (16.23); (4) 8 + 38 = 46, 1/2 = 23 [(8 + 38)/2 = 23] (16.23); (5) 23 x 8 = 184 [23*8 = 184] (16.23); (6) 8 x 8 = 64 [8*8 = 64] (16.24); (7) 4 x 15 = 60 [8/2*15 = 60] (16.24); (8) 64 + 60 + 60 = 184 [64 + 60 + 60 = 184] (16.24); (9) 4 + 19 = 23, 11 1/2 x 8 = 92 [(4 + 19)/2*8 = 92] (16.25)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.23-25 (p. 314-316)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.23-25 (p. 314-316). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes gleichschenkliges Trapez, dessen Scheitel- ?  -\n\n\n\n  linie — 8 Schoinien, die Grundlinie = 38 Schoinien, die\n  Schenkel aber je — 17 Schoinien; zu finden seine Kathete.\n  Wie vorhin, Grundlinie —- Scheitellinie oder 38 — 8 = 30;\n  $2€«30— 15; 15 2« 15 = 225; 17 des einen Schenkels\n  >< 17 = 289; 289 — 225 = 64; V64 = 8; so viel Schoi-\n  nien die Kathete. Und den Flächeninhalt 2 finden. Scheitel-\n  linie + Grundlinie oder 8 + 38— 46; 31 x46 = 23; 23\n  >< 8 der Kathete = 184; und es ist der Flächeninhalt des-\n  selben Trapezes — 184 note  3 >< 184— 92; und er\n  ist 92 Modien Land.\n  Dasselbe gleichschenklige Trapez in drei Stücke geteilt,\n  nämlich ein gleichseitiges und rechtwinkl …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r101_steps_true)."
+  year: null
+  note: "Problem: Isosceles trapezium with top 8, base 38, legs 17: height root of 289 - 225 = 64, i.e. 8; area 23 x 8 = 184 = 92 modii; equally a square 64 plus two triangles 60, or two right trapezia 4, 19, height 8 of 92 each."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r101_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r101_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

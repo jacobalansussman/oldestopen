@@ -1,0 +1,45 @@
+id: euclid-i-prop-04
+title: "If two triangles have two sides and the angle they contain equal, are the base, the triangle and the remaining angles equal?"
+statement: |
+  If two triangles ABC and DEF have AB = DE and AC = DF, and the angles BAC and EDF contained by the equal sides are
+  equal, then the base BC equals the base EF, the triangle ABC equals the triangle DEF in area, and the remaining
+  angles subtended by the equal sides are equal: ∠ABC = ∠DEF and ∠ACB = ∠DFE.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.4"
+  citation: "Euclid, Elements I.4, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 4, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν δύο τρίγωνα τὰς δύο πλευρὰς [ταῖς] δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ καὶ τὴν γωνίαν τῇ γωνίᾳ ἴσην ἔχῃ τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην, καὶ τὴν βάσιν τῇ βάσει ἴσην ἕξει, καὶ τὸ τρίγωνον τῷ τριγώνῳ ἴσον ἔσται, καὶ αἱ λοιπαὶ γωνίαι ταῖς λοιπαῖς γωνίαις ἴσαι ἔσονται ἑκατέρα ἑκατέρᾳ, ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν.
+  translation: |
+    If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Clause by clause the statement translates the enunciation. Which sides and angles correspond is fixed by
+    ἑκατέραν ἑκατέρᾳ and by ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν. Heiberg's bracket around the article ταῖς changes
+    nothing.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.4 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by superposition; a proof without superposition, in ℝ², is checked in Lean."
+  year: null
+  note: |
+    Euclid applies one triangle to the other (superposition), a step his postulates do not license. In ℝ² the Lean
+    proof uses the law of cosines for the base and the remaining angles, and area = ½·AB·AC·sin A for the triangles.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop04
+  resolution: OldestOpen.Euclid.BookI.Prop04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  'The triangle will be equal to the triangle' is read as equal area, Euclid's equality of figures; the other
+  conclusions already give congruence. The sentence in the proof that two straight lines would enclose a space is
+  not in the enunciation.

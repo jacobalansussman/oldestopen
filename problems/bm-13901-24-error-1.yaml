@@ -1,0 +1,71 @@
+id: bm-13901-24-error-1
+title: Do 0;00 25 and 0;00 25 added make 0;25 25?
+statement: |
+  As the tablet reads (rev. ii 18'): 0;00 25 added to 0;00 25 is 0;25 25, that is, 0;00 25 + 0;00 25 = 0;25 25
+  (1/144 + 1/144 = 61/144).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 24, rev. ii 17'-18'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. ii 17'-18' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r ii 17'. tu-uš-ta-kal ⸢25 ta⸣-la-pa-at 5 u₃ 5 tu-uš-ta-kal
+    r ii 18'. 25 a-na 25 tu-ṣa-ab-ma 25.25 ŠA₃-BA 29.10 ta-na-sa₃;ah
+  translation: |
+    You write down 0;00 25. You combine 0;05 and 0;05.
+    You add 0;00 25 to 0;00 25 and you take away «0;25 25» <0;00 50> from the middle of 0;29 10.
+  emendation: |
+    Robson's translation marks the tablet's 0;25 25 as an error for 0;00 50: «0;25 25» <0;00 50>. The transliteration
+    has 25.25, unbracketed. The tablet's 0;25 25 is formalized.
+  attribution: plain-meaning
+  attribution_note: |
+    "25 to 25 you add, and 25.25 from 29.10 you take away": in this procedure "verb-ma NUMBER next-operation", with the
+    number both the result and the next operand, is the regular way of stating a result (as in "ta-ka-mar-ma 1.33.20
+    a-na 3.45 ta-na-ši-ma 5.50"), and Robson's correction treats 25.25 as standing for the sum. It is not word for
+    word, because the result is stated through the next operation.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P24Error1_false): 0;00 25 + 0;00 25 = 0;00 50 (1/72), not
+    0;25 25 (61/144). E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted, marks the error
+    («0;25 25» <0;00 50>).
+  year: null
+  note: |
+    The claim is false at every placement of the floating numbers: 25 × 61 = 1525 is not 50 times a power of 60. No
+    print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P24Error1
+  resolution: OldestOpen.BM13901.P24Error1_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: "0;00 25 + 0;00 25 = 0;00 50 (1/144 + 1/144 = 1/72)"
+  note: |
+    0;25 25 is the sum of the squares of the first two sides (0;15 + 0;10 25), and the total of problem 14. The wrong
+    value is built into the procedure: 0;29 10 − 0;25 25 = 0;03 45 (step 5 of bm-13901-24-steps), and the rest of the
+    procedure is designed around 0;03 45, which with the text's other steps leads to the known answer (0;15 satisfies
+    X² + 2 × 0;04 10 × X = 1;33 20 × 0;03 45). So the error most likely lies in the composer's design of the
+    procedure, which worked back from the answer, rather than in a copyist's slip; hence conceptual, origin
+    composition, and propagated. Alternative: a copying slip, the scribe writing problem 14's total 25.25 in place of
+    the sum 50; the result would be the same on the tablet.
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;00 25 = 1/144, 0;00 50 = 1/72, 0;25 25 = 61/144.
+
+  All numbers of the two lines are preserved; only the 25 of rev. ii 17' and the first sign of ta-la-pa-at are
+  damaged but read. The correct values of the procedure are bm-13901-24-steps.

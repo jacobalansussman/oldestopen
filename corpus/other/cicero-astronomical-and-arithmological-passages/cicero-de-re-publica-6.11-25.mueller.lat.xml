@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc >
+         <titleStmt>
+            <title xml:lang="lat">De Re Publica</title>
+            
+            <author>M. Tullius Cicero</author>
+            <editor>Carl Friedrich Wilhelm Mueller</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi043.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+        
+         
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <author>M. Tullius Cicero</author>
+                  <title xml:lang="lat">Librorum de Re Publica Sex</title>
+                  <editor>Carl Friedrich Wilhelm Mueller</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1889</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://archive.org/details/mtuliciceronisl00mlgoog/page/n6/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><correction><p>OCR cleanup</p></correction></editorialDecl>
+         
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section.</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+         <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure  unit="book" delim=":" match="div/div[@subtype=book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+               </citeStructure>
+            </citeStructure> 
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-07" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="lat"> 
+  <body xml:base="phi0474.phi043.perseus-lat2.xml"> 
+
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi043.perseus-lat2"> 
+<div type="textpart" n="6" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2"> 
+<head rend="align(center)">Liber Sextus</head> 
+<!-- Excerpt for Oldest Open: De re publica VI.11-25 (Somnium Scipionis): VI.12 (septenos octiens, the fated age 56), VI.17-18 (the nine spheres, eight motions, seven distinct tones, "qui numerus rerum omnium fere nodus est"), VI.24 (the vertens annus; not yet a twentieth part elapsed since the death of Romulus), with VI.11 and VI.25 as context. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" n="11" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p rend="align(indent)"> <milestone unit="chapter_alt" n="2"/> <milestone unit="chapter" n="11"/>Videsne illam urbem, quae parere populo Romano coacta per me renovat pristina bella nec potest quiescere? (ostendebat autem Karthaginem de excelso et pleno stellarum illustri et claro quodam loco) ad quam tu oppugnandam nunc venis paene miles. Hanc hoc biennio consul evertes, eritque cognomen id tibi per te partum, quod habes adhuc a nobis hereditarium. Cum autem Karthaginem deleveris, triumphum egeris censorque fueris et obieris legatus Aegyptum, Syriam, Asiam, Graeciam, deligere iterum consul absens bellumque maximum conficies, Numantiam excindes. Sed cum eris curru in Capitolium invectus, offendes rem publicam consiliis perturbatam nepotis mei. </p> </div> 
+
+<div type="textpart" n="12" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p rend="align(indent)"> <milestone unit="chapter" n="12"/>Hic tu, Africane, ostendas oportebit patriae lumen animi, ingenii consiliique tui. Sed eius temporis ancipitem video quasi fatorum viam. Nam cum aetas tua septenos octiens solis anfractus reditusque converterit, duoque ii numeri, quorum uterque plenus alter altera de causa habetur, circuitu naturali summam tibi fatalem confecerint, in te unum atque in <pb n="p.372"/> tuum nomen se tota convertet civitas, te senatus, te omnes boni, te socii, te Latini intuebuntur, tu eris unus, in quo nitatur civitatis salus, ac, ne multa, dictator rem publicam constituas oportet, si impias propinquorum manus effugeris. Hic cum exclamasset Laelius ingemuissentque vehementius ceteri, leniter arridens Scipio: St! quaeso, inquit, ne me e somno excitetis, et parumper audite cetera. </p>  </div>
+
+ <div type="textpart" n="13" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="13"/><milestone unit="chapter_alt" n="3"/>
+Sed quo sis, Africane, alacrior ad tutandam rem publicam, sic habeto: omnibus, qui patriam conservaverint, adiuverint, auxerint, certum esse in caelo definitum locum, ubi beati aevo sempiterno fruantur; nihil est enim illi principi deo, qui omnem mundum regit, quod quidem in terris fiat, acceptius quam concilia coetusque hominum iure sociati, quae civitates appellantur; harum rectores et conservatores hinc profecti huc revertuntur. </p> </div>
+
+<div type="textpart" n="14" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="14"/>
+Hic ego, etsi eram perterritus non tam mortis metu quam insidiarum a meis, quaesivi tamen, viveretne ipse et Paulus pater et alii, quos nos extinctos arbitraremur. Immo vero, inquit, hi vivunt, qui e corporum vinculis tamquam e carcere evolaverunt, vestra vero, quae dicitur, vita mors est. Quin tu aspicis ad te venientem Paulum patrem? Quem ut vidi, equidem vim lacrimarum profudi, ille autem me complexus atque osculans flere prohibebat. </p> </div>
+
+<div type="textpart" n="15" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="15"/>
+Atque ego ut primum fletu represso loqui posse coepi, Quaeso, inquam, pater sanctissime atque optime, quoniam haec est vita, ut Africanum audio dicere, quid moror in terris? quin huc ad vos venire propero? Non est ita, inquit ille. Nisi enim deus is, cuius hoc templum est omne, quod conspicis, istis te corporis custodiis liberaverit, huc tibi aditus patere non potest. Homines enim sunt hac lege generati, qui tuerentur illum globum, quem in hoc templo medium vides, quae terra dicitur, iisque animus datus est ex illis sempiternis ignibus, quae sidera et stellas vocatis, <pb n="p.373"/> quae globosae et rotundae, divinis animatae mentibus, circulos suos orbesque conficiunt celeritate mirabili. Quare et tibi, Publi, et piis omnibus retinendus animus est in custodia corporis nec iniussu eius, a quo ille est vobis datus, ex hominum vita migrandum est, ne munus humanum adsignatum a deo defugisse videamini.  </p> </div> 
+
+<div type="textpart" n="16" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p rend="align(indent)"><milestone unit="chapter" n="16"/> Sed sic, Scipio, ut avus hic tuus, ut ego, qui te genui, iustitiam cole et pietatem, quae cum magna in parentibus et propinquis, tum in patria maxima est; ea vita via est in caelum et in hunc coetum eorum, qui iam vixerunt et corpore laxati illum incolunt locum, quem vides, (erat autem is splendidissimo candore inter flammas circus elucens) quem vos, ut a Graiis accepistis, orbem lacteum nuncupatis; ex quo omnia mihi contemplanti praeclara cetera et mirabilia videbantur. Erant autem eae stellae, quas numquam ex hoc loco vidimus, et eae magnitudines omnium, quas esse numquam suspicati sumus, ex quibus erat ea minima, quae ultima a caelo, citima <add>a</add> terris luce lucebat aliena. Stellarum autem globi terrae magnitudinem facile vincebant. Iam ipsa terra ita mihi parva visa est, ut me imperii nostri, quo quasi punctum eius attingimus, paeniteret. </p>  </div>
+
+ <div type="textpart" n="17" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="17"/><milestone unit="chapter_alt" n="4"/>
+Quam cum magis intuerer, Quaeso, inquit Africanus, quousque humi defixa tua mens erit? Nonne aspicis, quae in templa veneris? Novem tibi orbibus vel potius globis conexa sunt omnia, quorum unus est caelestis, extumus, qui reliquos omnes complectitur, summus ipse deus arcens et continens ceteros; in quo sunt infixi illi, qui volvuntur, stellarum cursus sempiterni; cui subiecti sunt septem, qui versantur retro contrario motu atque caelum; ex quibus unum globum possidet illa, quam in terris Saturniam nominant. Deinde est hominum generi prosperus et salutaris ille fulgor, qui dicitur Iovis; tum rutilus horribilisque terris, quem Martium dicitis; deinde subter mediam fere regionem sol obtinet, <pb n="p.374"/> dux et princeps et moderator luminum reliquorum, mens mundi et temperatio, tanta magnitudine, ut cuncta sua luce lustret et compleat. Hunc ut comites consequuntur Veneris alter, alter Mercurii cursus, in infimoque orbe luna radiis solis accensa convertitur. Infra autem iam nihil est nisi mortale et caducum praeter animos munere deorum hominum generi datos, supra lunam sunt aeterna omnia. Nam ea, quae est media et nona, tellus, neque movetur et infima est, et in eam feruntur omnia nutu suo pondera. </p>  </div>
+
+   <div type="textpart" n="18" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="18"/><milestone unit="chapter_alt" n="5"/>
+Quae cum intuerer stupens, ut me recepi, Quid? hic, inquam, quis est, qui conplet aures meas tantus et tam dulcis sonus? Hic est, inquit, ille, qui intervallis disiunctus inparibus, sed tamen pro rata parte ratione distinctis inpulsu et motu ipsorum orbium efficitur et acuta cum gravibus temperans varios aequabiliter concentus efficit; nec enim silentio tanti motus incitari possunt, et natura fert, ut extrema ex altera parte graviter, ex altera autem acute sonent. Quam ob causam summus ille caeli stellifer cursus, cuius conversio est concitatior, acuto et excitato movetur sono, gravissimo autem hic lunaris atque infimus; nam terra nona inmobilis manens una sede semper haeret complexa medium mundi locum. Illi autem octo cursus, in quibus eadem vis est duorum, septem efficiunt distinctos intervallis sonos, qui numerus rerum omnium fere nodus est; quod docti homines nervis imitati atque cantibus aperuerunt sibi reditum in hunc locum, sicut alii, qui praestantibus ingeniis in vita humana divina studia coluerunt. </p> </div> 
+
+<div type="textpart" n="19" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p> Hoc sonitu oppletae aures hominum obsurduerunt; nec est ullus hebetior sensus in vobis, sicut, ubi Nilus ad illa, quae Catadupa nominantur, praecipitat ex altissimis montibus, ea gens, quae illum locum adcolit, propter magnitudinem sonitus sensu audiendi caret. Hic vero tantus est totius mundi incitatissima conversione sonitus, ut eum aures hominum capere non possint, <pb n="p.375"/> sicut intueri solem adversum nequitis, eiusque radiis acies vestra sensusque vincitur. Haec ego admirans referebam tamen oculos ad terram identidem. </p> </div>
+
+ <div type="textpart" n="20" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="19"/><milestone unit="chapter_alt" n="6"/> 
+Tum Africanus: Sentio, inquit, te sedem etiam nunc hominum ac domum contemplari; quae si tibi parva, ut est, ita videtur, haec caelestia semper spectato, illa humana contemnito. Tu enim quam celebritatem sermonis hominum aut quam expetendam consequi gloriam potes? Vides habitari in terra raris et angustis in locis et in ipsis quasi maculis, ubi habitatur, vastas solitudines interiectas, eosque, qui incolunt terram, non modo interruptos ita esse, ut nihil inter ipsos ab aliis ad alios manare possit, sed partim obliquos, partim transversos, partim etiam adversos stare vobis; a quibus expectare gloriam certe nullam potestis. </p> </div>
+
+<div type="textpart" n="21" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="20"/>
+Cernis autem eandem terram quasi quibusdam redimitam et circumdatam cingulis, e quibus duos maxime inter se diversos et caeli verticibus ipsis ex utraque parte subnixos obriguisse pruina vides, medium autem illum et maximum solis ardore torreri. Duo sunt habitabiles, quorum australis ille, in quo qui insistunt, adversa vobis urgent vestigia, nihil ad vestrum genus; hic autem alter subiectus aquiloni, quem incolitis, cerne quam tenui vos parte contingat. Omnis enim terra, quae colitur a vobis, angustata verticibus, lateribus latior, parva quaedam insula est circumfusa illo mari, quod Atlanticum, quod magnum, quem Oceanum appellatis in terris, qui tamen tanto nomine quam sit parvus, vides. </p> </div> 
+
+   <div type="textpart" n="22" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p> Ex his ipsis cultis notisque terris num aut tuum aut cuiusquam nostrum nomen vel Caucasum hunc, quem cernis, transcendere potuit vel illum Gangen tranatare? Quis in reliquis orientis aut obeuntis solis ultimis aut aquilonis austrive partibus tuum nomen audiet? quibus amputatis cernis profecto quantis in angustiis vestra se gloria dilatari velit. Ipsi autem, qui de nobis loquuntur, quam loquentur diu? </p> </div><pb n="p.376"/> 
+
+   <div type="textpart" n="23" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="21"/> <milestone unit="chapter_alt" n="7"/>
+Quin etiam si cupiat proles illa futurorum hominum deinceps laudes unius cuiusque nostrum a patribus acceptas posteris prodere, tamen propter eluviones exustionesque terrarum, quas accidere tempore certo necesse est, non modo <del>non</del> aeternam, sed ne diuturnam quidem gloriam adsequi possumus. Quid autem interest ab iis, qui postea nascentur, sermonem fore de te, cum ab iis nullus fuerit, qui ante nati sunt? </p> </div> 
+
+   <div type="textpart" n="24" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"> <p><milestone unit="chapter" n="22"/> 
+   qui nec pauciores et certe meliores fuerunt viri, praesertim cum apud eos ipsos, a quibus audiri nomen nostrum potest, nemo unius anni memoriam consequi possit. Homines enim populariter annum tantum modo solis, id est unius astri, reditu metiuntur; cum autem ad idem, unde semel profecta sunt, cuncta astra redierint eandemque totius caeli discriptionem longis intervallis rettulerint, tum ille vere vertens annus appellari potest; in quo vix dicere audeo quam multa hominum saecula teneantur. Namque ut olim deficere sol hominibus exstinguique visus est, cum Romuli animus haec ipsa in templa penetravit, quandoque ab eadem parte sol eodemque tempore iterum defecerit, tum signis omnibus ad principium stellisque revocatis expletum annum habeto; cuius quidem anni nondum vicesimam partem scito esse conversam. </p> </div>
+
+<div type="textpart" n="25" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:6"><p rend="align(indent)"><milestone unit="chapter" n="23"/>
+      Quocirca si reditum in hunc locum desperaveris, in quo omnia sunt magnis et praestantibus viris, quanti tandem est ista hominum gloria, quae pertinere vix ad unius anni partem exiguam potest? Igitur alte spectare si voles atque hanc sedem et aeternam domum contueri, neque te sermonibus vulgi dedideris nec in praemiis humanis spem posueris rerum tuarum; suis te oportet inlecebris ipsa virtus trahat ad verum decus, quid de te alii loquantur, ipsi videant, sed loquentur tamen. Sermo autem omnis ille et angustiis cingitur iis regionum, quas vides, nec umquam de ullo perennis fuit et obruitur hominum interitu et oblivione posteritatis extinguitur.  </p>  </div><pb n="p.377"/>
+</div> </div> </body> </text>
+</TEI>

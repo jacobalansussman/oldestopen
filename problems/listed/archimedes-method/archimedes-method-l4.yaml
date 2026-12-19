@@ -1,0 +1,32 @@
+id: archimedes-method-l4
+title: Is the centre of gravity of a straight line its midpoint?
+statement: The centre of gravity of any straight line is its midpoint.
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-method). Addressed to Eratosthenes, who went to Alexandria at the invitation of Ptolemy III (reigned from 246 BCE). Heath places it after the Quadrature of the Parabola and before On the Sphere and Cylinder.
+source:
+  text: archimedes-method
+  author: Archimedes of Syracuse
+  work: Archimedes, The Method of Mechanical Theorems (to Eratosthenes)
+  locus: lemma 4
+  citation: "Archimedes, The Method of Mechanical Theorems (to Eratosthenes), lemma 4. Edition named in the catalog: Heiberg, J. L. 'Eine neue Archimedeshandschrift.' Hermes 42 (1907), 235-303 (first edition); and Archimedis opera omnia, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in methodus.mugler-ogl.grc.xml."
+  witness: Only in the Archimedes Palimpsest (Codex C), a 10th-century Byzantine copy erased and overwritten as a prayer book (completed in April 1229, per its colophon), identified by J. L. Heiberg in Constantinople in 1906, sold at Christie's in 1998 and now at the Walters Art Museum, Baltimore. Parts of the text are lost or illegible.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: symmetry; Plane Equilibria Checked in Lean (OldestOpen.Listed.r3u11.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u11.c40
+  resolution: OldestOpen.Listed.r3u11.c40_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. A homogeneous line is modelled as the image of the uniform measure on [0,1] under t ↦ lineMap a b t. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content in both; encodings differ (main uniform measure on [0,1] pushed to the line, blind mu_H[1] on the segment (proportional); not done), conversion needs heavy machinery, left not proved. A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

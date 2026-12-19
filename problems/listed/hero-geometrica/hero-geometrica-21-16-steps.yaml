@@ -1,0 +1,32 @@
+id: "hero-geometrica-21-16-steps"
+title: "Working: Regular polygons: hexagon of side 30: 900 x 13 / 5 = 2340 (also 6 equilateral triangles of 390) …"
+statement: "Each of these steps, as the text states it, holds: (1) 13 x 900 = 11700, 1/5 = 2340 [13*900/5 = 2340] (21.16); (2) (1/3 + 1/10) x 900 = 390, 6 x 390 = 2340 [6*(1/3 + 1/10)*900 = 2340] (21.17); (3) 43 x 100 = 4300, 1/12 = 358 1/3 [4300/12 = 358 + 1/3] (21.18); (4) 29 x 100 = 2900, 1/6 = 483 1/3 [2900/6 = 483 + 1/3] (21.19); (5) 51 x 100 = 5100, 1/8 = 637 1/2 [5100/8 = 637 + 1/2] (21.20); (6) 15 x 100 = 1500, 1/2 = 750 [1500/2 = 750] (21.21); (7) 66 x 100 = 6600, 1/7 = 942 6/7 [6600/7 = 942 + 6/7] (21.22); (8) 45 x 100 = 4500, 1/4 = 1125 [4500/4 = 1125] (21.23)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "21.16-25 (p. 382-386)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.16-25 (p. 382-386). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichseitiges Sechseck, in dem jede Seite — 30 Fuß;\n  zu finden dessen Flächeninhalt. Mache so: 30 x 30 = 900,\n  immer 13 »« 900 = 11700, 1 x 11700 — 2340; so viel\n  Fuß wird der Flächeninhalt des Sechsecks sein.**)\n  Auf andere Weise in einem anderen Buch.***)  Es sei\n\n  *) Vgl. Heron, Meroıxd S. 52, 9; Diophantus ed. Tannery\n  HTB. 5.8:\n  **) Vgl. Diophantus II S. 18, 20.\n  ***) Vgl. Diophantus II S. 18, 16.\n\n  11—13  et hoc loco (CP) et post 20, 14 (O9) habet C (etr.\n  ad p. 374).\n  5 2 ['] AC5, ıs” Ce.  vocoórov| C^, vocobrov C*, rocoó-\n  vov À.  8 Allac] ACh, xoi GAAec 08. — 10 voco?rov] C*C^,\n  To0600T0» A.  12 zvonosıs] C*Ch, sbosiv: molsı A. 13 ytvs-\n  rar A.  17 Praemittit zsel …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r137_steps_true)."
+  year: null
+  note: "Problem: Regular polygons: hexagon of side 30: 900 x 13 / 5 = 2340 (also 6 equilateral triangles of 390); side 10: heptagon 100 x 43 / 12 = 358 1/3, octagon 100 x 29 / 6 = 483 1/3, nonagon 100 x 51 / 8 = 637 1/2, decagon 100 x 15 / 2 = 750, hendecagon 100 x 66 / 7 = 942 6/7, dodecagon 100 x 45 = 4500, /4 = 1125."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r137_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r137_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "feet; approximate polygon coefficients, Heron Metrica I.17-25 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

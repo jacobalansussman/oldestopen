@@ -1,0 +1,39 @@
+id: "babylonian-mars-ephemerides-act501-error-54"
+title: "Wrong step (r5 longitude): 20 ABSIN -> 30 RIN2; dt 1.13.37.52"
+statement: "As the source has it: 20 ABSIN -> 30 RIN2; dt 1.13.37.52 [(180+30) - (150+20) + 0 + 23+37/60+52/3600 = 60+13+37/60+52/3600] (r5 longitude). Problem: System A Mars ephemeris for one synodic phenomenon, years SE 123-202: year, intercalation, time-difference Δt (tithis beyond 2 years), date (month, day), longitude (degrees in sign). Each date = previous date + Δt; Δt = Δλ + 23;37,52."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-mars-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-mars-ephemerides"
+  author: null
+  work: "Babylonian Mars ephemerides (ACT 500-510 and later additions)"
+  locus: "AO 6481 (ACT 501) obv. 1-30, rev. 1-8"
+  citation: "Babylonian Mars ephemerides (ACT 500-510 and later additions), AO 6481 (ACT 501) obv. 1-30, rev. 1-8. Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 500-510."
+  witness: "About 9 tablets linked to ACT nos. 500-510 in CDLI, plus AO 6481 (P363699, ACT 501), which CDLI's publication field files as ACT 620 (Jupiter) although its sub-genre and the eBL make it a Mars table."
+  original: "1. 2.3 & A & 1.22#.2[2.52 & x & x x x x x x & AN & x x x x & x]\n#note: As @bib{ossendrijver2026planetary@210} points out: “The leftmost column includes an abbreviation for the intercalary month, KIN.A = VI₂  or A = XII₂. If the intercalary year falls in between two tabulated years the abbreviation is written halfway between the rows.”\n2. 2.5 & A & 1.7#.47#.[52 & x & x x x x x x & AN & x x x x & x]\n#note: The sign @akk{A} is placed between lines 2 and 3.\n3. 2.7 & A & 0.53.37.52# & APIN# & [x x x x x x & AN & x x x x & x]\n4. 2.9 & A & 0.54.11.12 & AB# & [x x x x x x & AN & x x x x & x]\n5. 2.11 & KIN.A & 1.3.37.52# & ZIZ₂# & 6#.[20.40] & AN# & [x x x x & x]\n#note: @akk{KIN.A} is placed between …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianMarsEphemerides.r001_error54_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.BabylonianMarsEphemerides.r001_error54"
+  resolution: "OldestOpen.Calc.BabylonianMarsEphemerides.r001_error54_false"
+  fidelity: "unchecked"
+  reading: "restored"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: wrong as the source has it. Units: days (tithis) and degrees. Date steps: day(n) = day(n-1) + Δt - 30k (month shift depends on intercalation). Longitude steps use the constant 23;37,52 (Δt minus Δλ), inferred from the table, not written in it; the zodiac is counted Aries=0. Readings differ between eBL (used) and GKAB/translation: o15 Δt 1.42.22.52 vs 1.52.22.52 (eBL fits both checks) …"
+other_formalizations: []
+notes: "Units: days (tithis) and degrees. Date steps: day(n) = day(n-1) + Δt - 30k (month shift depends on intercalation). Longitude steps use the constant 23;37,52 (Δt minus Δλ), inferred from the table, not written in it; the zodiac is counted Aries=0. Readings differ between eBL (used) and GKAB/translation: o15 Δt 1.42.22.52 vs 1.52.22.52 (eBL fits both checks); o25 day 13.24.40 vs 13.24.30; r4 day 9.25.28 vs 9.24.28 (eBL fits). r5: Δt 1,13;37,52 implies Δλ 50 but longitudes 20 Virgo -> 30 Libra … Flags on this record: restored by the editor, transliteration and translation disagree. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,32 @@
+id: "han-sifen-li-constants-mercury-steps"
+title: "Working: Constants of Mercury: zhoulu 11908, rilu 1889, months 1 rem 217660/226252, new-moon day 29 rem 499 …"
+statement: "Each of these steps, as the text states it, holds: (1) 月法 [19*11908 = 226252]; (4) 大餘 小餘 [1*27759 = 29*940+499]; (5) 大餘 [29-0 = 29]."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 287-293"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 287-293. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "水周率萬一千九百八　日率千八百八十九　合積¶\n月一　月餘二十一萬七千六百六十　月法二十二¶\n<pb:KR2a0009_WYG_013-16b>¶\n萬六千二百五十二　大餘二十九　小餘四百九十¶\n九　虚分四百四十九　入月日二十七　日餘四萬¶\n四千八百五　日度法四萬七千六百三十一　積度¶\n五十七　度餘四萬四千八百五¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r037_steps_true)."
+  year: null
+  note: "Problem: Constants of Mercury: zhoulu 11908, rilu 1889, months 1 rem 217660/226252, new-moon day 29 rem 499, empty 449, day in month 27 rem 44805/47631, degrees 57 rem 44805."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r037_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r037_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "derivations reconstructed from the rule at ll.254-260 and 312; written column names the constant; for Venus and Mercury degrees = rilu x 1461; day-in-month (入月日) not checked: the ll.309-311 rule gives one day more than the table for Mars, Saturn, Venus, Mercury and a different remainder for Jupiter Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

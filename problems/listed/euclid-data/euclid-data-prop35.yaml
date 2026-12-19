@@ -1,0 +1,38 @@
+id: euclid-data-prop35
+title: Is the parallel through the point of section given in position?
+statement: "For a line l and a point E off it: if segments EP, EP' (P, P' on l) are cut at X, X' strictly between their ends with EX : XP = EX' : X'P', then the parallels to l through X and through X' are the same line."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 35 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 35 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν ἀπὸ δεδομένου σημείου ἐπὶ θέσει δεδομένην
+    εὐθεῖαν εὐθεῖα γραμμὴ ἀχθῇ καὶ τμηθῇ εἰς δεδομένον
+    λόγον, διὰ δὲ τῆς τομῆς παρὰ τὴν θέσει δεδομένην
+    εὐθεῖαν εὐθεῖα γραμμὴ ἀχθῇ, δέδοται ἡ ἀχθεῖσα τῇ
+
+     θέσει.
+  translation: If from a given point a straight line is drawn to a straight line given in position and is cut in a given ratio, and through the point of section a straight line is drawn parallel to the line given in position, the drawn line is given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 35 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c04_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c04
+  resolution: OldestOpen.Listed.r2u03.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as 'determined': any two configurations agreeing in the data agree in the conclusion. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u03.c04_equiv)."

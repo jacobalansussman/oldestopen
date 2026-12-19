@@ -1,0 +1,32 @@
+id: "hero-geometrica-15-5-steps"
+title: "Working: Rhomboid with sides 12 and 10 and diagonal 8: two acute triangles 8, 10, 12; segment 54/12 = 4 1/2 …"
+statement: "Each of these steps, as the text states it, holds: (1) 144 + 64 = 208 [144 + 64 = 208] (15.5); (2) 208 - 100 = 108 [208 - 100 = 108] (15.5); (3) 1/2 x 108 = 54 [108/2 = 54] (15.5); (4) 54 : 12 = 4 1/2 [54/12 = 4 + 1/2] (15.5); (5) 4 1/2 x 4 1/2 = 20 1/4 [(4 + 1/2)^2 = 20 + 1/4] (15.5); (6) 64 - 20 1/4 = 43 3/4 [64 - (20 + 1/4) = 43 + 3/4] (15.5); (7) 144 x 43 3/4 = 6300 [144*(43 + 3/4) = 6300] (15.9); (9) 36 x 43 3/4 = 1575 [36*(43 + 3/4) = 1575] (15.11)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "15.5-11 (p. 290-296)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 15.5-11 (p. 290-296). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "e  Ein anderes Rhomboid, in dem das eine Seitenpaar je\n  = 12 Schoinien, das andere je = 10 Schoinien, und der\n  eine der Durchmesser — 8 Schoinien; bei diesen muß man näm-\n  lich stets auch einen der Durchmesser hinzunehmen wegen\n  der Unbestimmtheit. Und unter diesen Voraussetzungen sind\n  zwei ungleichschenklige spitzwinklige Dreiecke entstanden,\n  umschlossen von dem Durchmesser und den Seiten, deren\n- Vermessung folgendermaßen geschieht: die kleinere Seite\n  eines jeden derselben = 8 Schoinien, die größere Seite =\n  10 Schoinien, die überspannende Grundlinie = 12 Schoinien.\n  8 der kleineren Seite > 8 — 64; 10 der größeren Seite\n  2« 10 = 100; 12 der Grundlinie »« 12 = 144; zu finden …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r091_steps_true)."
+  year: null
+  note: "Problem: Rhomboid with sides 12 and 10 and diagonal 8: two acute triangles 8, 10, 12; segment 54/12 = 4 1/2, height root of 64 - 20 1/4 = 43 3/4, about 6 2/3; rhomboid about 79 1/2 (root of 6300); also by splitting into a rectangle and two right triangles."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r091_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r091_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Heron also notes rhombus and any trapezium are measured the same way Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

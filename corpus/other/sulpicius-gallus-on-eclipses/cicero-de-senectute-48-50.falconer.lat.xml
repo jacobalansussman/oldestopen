@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">Cato Maior De Senectute</title>
+            
+            <author>M. Tullius Cicero</author>
+            <editor>William Armistead Falconer</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+                 <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi051.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>M. Tullius Cicero</author>
+                  <title xml:lang="lat">De Senectute, De Amicitia, De Divinatione</title>
+                  <editor role="editor">William Armistead Falconer</editor>
+                  <imprint>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann</publisher>
+                     <pubPlace>New York</pubPlace>
+                     <publisher>G. P. Putnam's Sons</publisher>
+                     <date type="printing">1923</date> 
+                     <date type="reprint">1927</date>
+                  </imprint>
+               </monogr>     
+               <series>Loeb Classical Library</series>
+               <ref target="https://babel.hathitrust.org/cgi/pt?id=uiuo.ark:/13960/t1fk4dn2x&amp;seq=20">HathiTrust</ref>
+               <ref target="https://archive.org/details/cicerodesenectut00cice_2/page/8/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+         </fileDesc>
+      
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts section.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="section"/>
+         </refsDecl>
+        <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+            </citeStructure>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+         <particDesc>
+            <person><persName>Scipio Aemilianus</persName></person>
+            <person><persName>Marcus Porcius Cato</persName></person>
+            <person><persName>Gaius Laelius</persName></person>
+         </particDesc>
+      </profileDesc>
+      
+      <revisionDesc>
+         <change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+         <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+      </revisionDesc>
+   </teiHeader>
+   
+<text xml:lang="lat">
+  <body xml:base="urn:cts:latinLit:phi0474.phi051.perseus-lat2">
+  <div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi051.perseus-lat2">
+<!-- Excerpt for Oldest Open (sulpicius-gallus-on-eclipses): Cicero, Cato maior de senectute 49 (with 48 and 50 as context): Cato recalls Gallus 'in studio dimetiendi paene caeli atque terrae' and how he delighted in predicting eclipses of sun and moon long beforehand. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi051.perseus-lat2" n="48"> 
+<p rend="align(indent)"><said who="#Marcus Porcius Cato" rend="merge"><reg>quod</reg> si istis ipsis voluptatibus bona aetas fruitur libentius, primum parvulis fruitur rebus, ut diximus, deinde eis, quibus senectus, etiam si non abunde potitur, non omnino caret. <reg>ut</reg> Turpione Ambivio magis delectatur qui in prima cavea spectat, delectatur tamen etiam qui in ultima, sic adulescentia voluptates propter intuens magis fortasse laetatur, sed delectatur etiam senectus, procul eas spectans, tantum quantum sat est.</said></p> </div> 
+
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi051.perseus-lat2" n="49"> 
+<p rend="align(indent)"><said who="#Marcus Porcius Cato" rend="merge">At illa quanti sunt, animum tamquam emeritis stipendiis libidinis ambitionis, contentionum inimicitiarum, cupiditatum omnium secum esse secumque, ut dicitur, vivere! <reg>si</reg> vero habet aliquod tamquam <pb n="p.60"/> pabulum studi atque doctrinae, nihil est otiosa senectute iucundius. <reg>videbamus</reg> <note>mori <hi rend="italic">before</hi> videbamus <hi rend="italic">in the MSS., omitted by most editors. For</hi> mori <hi rend="italic">Bennett conjectured</hi> exerceri, <hi rend="italic">cf. infra</hi> § 50.</note> in studio dimetiendi paene caeli atque terrae Gallum familiarem patris tui, Scipio. <reg>quotiens</reg> illum lux noctu aliquid describere ingressum, quotiens nox oppressit cum mane coepisset! <reg>quam</reg> delectabat eum defectiones solis et lunae multo ante nobis praedicere!</said></p> </div> 
+
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi051.perseus-lat2" n="50"> 
+<p><said who="#Marcus Porcius Cato" rend="merge"><reg>quid</reg> in levioribus studiis, sed tamen acutis? <reg>quam</reg> gaudebat Bello suo Punico Naevius, quam Truculento Plautus, quam Pseudolo! <reg>vidi</reg> etiam senem Livium, qui, cum sex annis ante quam ego natus sum fabulam docuisset Centone Tuditanoque consulibus, usque ad adulescentiam meam processit aetate.</said></p> 
+<p rend="align(indent)"><said who="#Marcus Porcius Cato" rend="merge"><reg>quid</reg> de P. Licini Crassi et pontifici et civilis iuris studio loquar aut de huius P. Scipionis, qui his paucis diebus pontifex maximus factus est? <reg>atque</reg> eos omnis, quos commemoravi, his studiis flagrantis senes vidimus. M. vero Cethegum, quem recte <quote>suadae medullam</quote> dixit Ennius, quanto studio exerceri in dicendo videbamus etiam senem! <reg>quae</reg> sunt igitur epularum aut ludorum aut scortorum voluptates cum his voluptatibus comparandae? <reg>atque</reg> haec quidem studia doctrinae, quae quidem prudentibus et bene institutis pariter cum aetate crescunt, ut honestum illud Solonis sit, quod ait versiculo <pb n="p.62"/> quodam, ut ante dixi, senescere se multa in dies addiscentem, qua voluptate animi nulla certe potest esse maior.</said></p> </div> 
+
+</div></body></text></TEI>

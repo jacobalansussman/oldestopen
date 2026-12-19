@@ -1,0 +1,47 @@
+id: eudemus-history-of-geometry-s6
+title: Is the outer arc of the third lune less than a semicircle, angle EKH being obtuse?
+statement: "In Hippocrates' construction: angle KZB > angle ZKB, KB > BZ, EB:BK = EK:KZ, EK^2 > 2 KZ^2, EZ^2 > EK^2 + KZ^2, angle EKH is obtuse, and K lies on the far side of EH from the centre of circle EKH."
+kind: yes-no
+date:
+  earliest: -335
+  latest: -290
+  note: Composition date of the text (catalog eudemus-history-of-geometry). Eudemus was a pupil and 'companion' of Aristotle and flourished in the second half of the 4th century BCE; his dates of birth and death are unknown, so the range is approximate.
+source:
+  text: eudemus-history-of-geometry
+  author: Eudemus of Rhodes
+  work: Eudemus of Rhodes, History of Geometry (lost)
+  locus: Simplicius in Phys. 66.14-67.2 (Eudemus)
+  citation: "Eudemus of Rhodes, History of Geometry (lost), Simplicius in Phys. 66.14-67.2 (Eudemus). Edition named in the catalog: Spengel, L. (ed.) Eudemi Rhodii Peripatetici fragmenta quae supersunt. Berlin, 1866 (a 2nd ed. of 1870 is reported but was not found on the Internet Archive or verified)."
+  witness: Quotations and reports in Pappus's commentary on Euclid X (c. 320 CE, preserved in Arabic), Proclus's Commentary on Euclid I (5th century CE), Simplicius's Commentary on the Physics (6th century CE) and Eutocius's Commentary on Archimedes's Sphere and Cylinder (6th century CE).
+  original: |-
+    “Ὅτι δὲ οὗτος ὁ μηνίσκος ἐλάττονα ἡμικυκλίου τὴν ἐκτὸς ἔχει
+    περιφέρειαν, δείκνυσι διὰ τοῦ τὴν EKH γωνίαν ἐν τῷ ἐκτὸς οὖσαν
+
+    τμήματι ἀμβλεῖαν εἶναι.’’ δέδεικται γὰρ ἐν τῷ λᾶ τοῦ τρίτου τῶν
+    Εὐχλείδου Στοιχείων, ὅτι “ἡ ἐν τῷ ἐλάττονι ἡμικυκλίου τμήματι μείζων ὀρ-
+    θῆς “ὅτι δὲ ἀμβλεῖά ἐστιν ἡ ὑπὸ EKH γωνία, δείκνυσιν
+
+     οὕτως· ἐπεὶ ἡ μὲν ἐφ’ ᾗ EZ ἡμιολία ἐστὶ τῶν ἐκ τοῦ κέντρου
+    δυνάμει, ἡ δὲ ἐφ’ ᾗ ΚΒ μείζων τῆς ἐφ’ ἧ BZ. διότι καὶ γωνία
+    ἡ πρὸς τῷ Z μείζων, ὡς δείξω, ἴση δὲ ἡ ΒΚ τῇ ΚΕ, φανερὸν ὅτι
+    κἄν ἡ ἐφ’ ᾗ ΒΚ μείζων ᾖ τῆς ἐφ’ ᾗ BZ ἢ διπλασία μήκει, καὶ
+    ἡ ἐφ’ ᾗ KE * * * ὥστε τῆς ἐφ’ ᾖ ΚΖ ἄρα μείζων ἢ διπλασία μήκει
+
+     καὶ δυνάμει διὰ τὴν ὁμοιότητα τῶν τριγώνων τῶν BEK ΒΚΖ
+    ἔστι γὰρ ὡς ἡ EB πρὸς ΒΚ …
+  translation: That this lune has its outer circumference less than a semicircle he shows by the angle EKH in the outer segment being obtuse ... since EZ is one and a half times the radii in square ... EK is greater than double KZ in square ... and EZ is one and a half times EK in square, EZ is greater in square than EK, KZ (as 6 than 5); therefore the angle at K is obtuse, and the segment in which it is, is less than a semicircle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (cf. Elements II.12, III.31) Checked in Lean (OldestOpen.Listed.r2u01.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u01.c29
+  resolution: OldestOpen.Listed.r2u01.c29_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'numerical illustration: if EK^2:KZ^2 were 4:1, EZ^2 would be 6 and EK^2+KZ^2 5; text damaged at 66.25 Listed by one reader in December 2026; the attribution and the status have not been checked independently. The numerical illustration (if EK^2:KZ^2 were 2:1 the squares would be as 6 to 6; text damaged) is not stated separately. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". main omitted the cited steps angle KZB > ZKB, KB > BZ and EB:BK = EK:KZ; added and proved (R10); hypotheses still encoded differently A fresh independent statement is still needed.'

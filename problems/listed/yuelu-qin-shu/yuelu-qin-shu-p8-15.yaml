@@ -1,0 +1,41 @@
+id: yuelu-qin-shu-p8-15
+title: Is the circular frustum (C_bottom^2 + C_top^2 + C_top*C_bottom) x height / 36?
+statement: The circular frustum with radii r0, r1 and height h has volume ((2pi r0)^2+(2pi r1)^2+(2pi r1)(2pi r0))h/36 (refuted).
+kind: yes-no
+date:
+  earliest: -250
+  latest: -206
+  note: Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …
+source:
+  text: yuelu-qin-shu
+  author: null
+  work: Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers)
+  locus: Zhou-Dauben 2025 Problem 8.15, slip 191(0768+0808)
+  citation: 'Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers), Zhou-Dauben 2025 Problem 8.15, slip 191(0768+0808). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011.'
+  witness: The bamboo slips themselves.
+  original: |-
+    乘園(圜)亭之述(術)曰：下周，耤(藉)之，上周，耤(藉)之∟，  各自乘也，以上周壹乘下周，
+      【皆并，】以高乘之，丗六而成一。191(0768+0808)
+  translation: "Method for the volume of a circular frustum: lay out the bottom circumference and the top circumference, multiply each by itself, multiply the bottom circumference once by the top, add all, multiply by the height, divide by 36."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: exact volume h(C1^2+C1C2+C2^2)/(12 pi); /36 takes pi = 3 Checked in Lean (OldestOpen.Listed.r3u16.c04_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c04
+  resolution: OldestOpen.Listed.r3u16.c04_false
+  fidelity: unchecked
+  reading: restored
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted (r0=2, r1=1, h=1: volume 7pi/3, rule 7pi^2/9). The rule is exact only with pi = 3; true volume is h(C0^2+C0C1+C1^2)/(12pi). Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same formula; solids modelled differently (main RSol/DSol in R x Pt, blind convex hull/explicit sets in Fin 3 -> R); bridging the measures is heavy, left (R11). A fresh independent statement is still needed.'

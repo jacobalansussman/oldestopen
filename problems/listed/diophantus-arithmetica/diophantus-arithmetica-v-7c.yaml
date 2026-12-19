@@ -1,0 +1,35 @@
+id: diophantus-arithmetica-v-7c
+title: Is the square of the hypotenuse of every right triangle, plus or minus four times the area, a square?
+statement: For positive rationals a, b, c with a^2 + b^2 = c^2, both c^2 + 4(ab/2) and c^2 - 4(ab/2) are rational squares.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica V.7 (Tannery I, Latin)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica V.7 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Quoniam quaerimus X,? - (X, + X,-] X;) fa
+    cere L], et omnis trianguli rectanguli hypotenusae qua-
+    dratus, sive plus sive minus area 4°, facit O, illi tres
+  translation: Since we seek that X1^2 plus or minus (X1 + X2 + X3) make a square, and the square of the hypotenuse of every right triangle, plus or minus four times the area, makes a square, those three numbers will be hypotenuses of right triangles ...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: c^2 +- 2ab = (a +- b)^2; stated in the text Checked in Lean (OldestOpen.Listed.r4u09.c33_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c33
+  resolution: OldestOpen.Listed.r4u09.c33_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c33_equiv)."

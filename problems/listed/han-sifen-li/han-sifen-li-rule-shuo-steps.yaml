@@ -1,0 +1,32 @@
+id: "han-sifen-li-rule-shuo-steps"
+title: "Working: Rule: accumulated months times 27759 over 940 gives days and remainder; cast out 60 to name the day …"
+statement: "Each of these steps, as the text states it, holds: (1) 小餘四百四十一以上其月大 [441+499 = 940] (l.149)."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 146-151"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 146-151. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "推天正朔日置入蔀積月以蔀日乗之滿蔀月得一名¶\n為積日不滿為小餘積日以六十除去之其餘為大餘¶\n以所入蔀名命之算盡之外則前年天正十一月朔日¶\n也小餘四百四十一以上其月大求後月朔加大餘二¶\n十九小餘四百九十小餘滿蔀月得一上加大餘命之¶\n如前¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r014_steps_true)."
+  year: null
+  note: "Problem: Rule: accumulated months times 27759 over 940 gives days and remainder; cast out 60 to name the day of the 11th-month new moon; if the remainder is 441 or more the month is long; next new moon add 29 and 490."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r014_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r014_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "month is 29 499/940 days (cf. l.179, 242); both editions read 四百九十 here Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

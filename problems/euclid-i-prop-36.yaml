@@ -1,0 +1,45 @@
+id: euclid-i-prop-36
+title: Are parallelograms on equal bases and in the same parallels equal?
+statement: |
+  Let ABCD and EFGH be parallelograms on equal bases BC and FG, both lying on one straight line, with A, D, E and H
+  on one straight line parallel to it. Then ABCD and EFGH are equal in area, for every position and direction of FG
+  on the line BC.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.36"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 36, enunciation, ll. 1-2 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.36); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.36."
+  witness: null
+  original: |
+    τὰ παραλληλόγραμμα τὰ ἐπὶ ἴσων βάσεων ὄντα καὶ ἐν ταῖς αὐταῖς παραλλήλοις ἴσα ἀλλήλοις ἐστίν.
+  translation: |
+    Parallelograms which are on equal bases and in the same parallels are equal to one another.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    As in I.35, "equal" means equal in area. The gloss of "in the same parallels" (both bases on one line, the
+    opposite sides on one parallel line) is Euclid's own setting-out, with the parallels AH and BG. A
+    parallelogram with its base on the upper parallel is the same figure relabelled.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.36, by I.33, I.34 and I.35 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid reduces
+    I.36 to I.35 twice through the parallelogram EBCH, so he inherits the positions missing from I.35, and joining
+    BE and CH assumes that the two bases point the same way. The Lean proof (a shear and a translation, as in
+    I.35) handles every position and both directions of FG.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop36
+  resolution: OldestOpen.Euclid.BookI.Prop36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg brackets a clause in the proof that repeats I.33 for EB and HC; the enunciation is not affected.

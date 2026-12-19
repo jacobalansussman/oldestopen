@@ -1,0 +1,32 @@
+id: "han-sifen-li-constants-venus-steps"
+title: "Working: Constants of Venus: zhoulu 5830, rilu 4661, months 9 rem 98405/110770, new-moon day 25 rem 731 …"
+statement: "Each of these steps, as the text states it, holds: (1) 月法 [19*5830 = 110770]; (2) 日度法 [4*5830 = 23320]; (3) 合積月 月餘 [235*4661 = 9*110770+98405]; (4) 大餘 小餘 [9*27759 = 265*940+731]; (5) 大餘 [265-240 = 25]; (6) 虚分 [940-731 = 209]; (7) 積度 度餘 [4661*1461 = 292*23320+281]."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 281-286"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 281-286. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "金周率五千八百三十　日率四千六百六十一　合¶\n積月九　月餘九萬八千四百五　月法十一萬七百¶\n七十　大餘二十五　小餘七百三十一　虛分二百¶\n九　入月日二十六　日餘二百八十一　日度法二¶\n萬三千三百二十　積度二百九十二　度餘二百八¶\n十一¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r036_steps_true)."
+  year: null
+  note: "Problem: Constants of Venus: zhoulu 5830, rilu 4661, months 9 rem 98405/110770, new-moon day 25 rem 731, empty 209, day in month 26 rem 281/23320, degrees 292 rem 281."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r036_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r036_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "derivations reconstructed from the rule at ll.254-260 and 312; written column names the constant; for Venus and Mercury degrees = rilu x 1461; day-in-month (入月日) not checked: the ll.309-311 rule gives one day more than the table for Mars, Saturn, Venus, Mercury and a different remainder for Jupiter Listed by one reader in December 2026; the attribution and the status have not been checked independently."

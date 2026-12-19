@@ -1,0 +1,32 @@
+id: "yuelu-qin-shu-p9-4-steps"
+title: "Working: Rice 9 coins, millet 7, beans 5 per 10 dou; 10 dou of the three for 8 coins: rice 6 dou, millet 3 …"
+statement: "Each of these steps, as the text states it, holds: (1) 不足一乘稻九，叔贏三乘秶七，同之，丗爲稻實 [1*9+3*7 = 30]; (2) 以叔三乘叔五，十五爲秶實 [3*5 = 15]; (3) 以稻不足一乘叔五爲叔實 [1*5 = 5]; (4) 同贏不足五以爲法 [1+1+3 = 5]; (5) 稻六斗 [30/5 = 6]."
+kind: "yes-no"
+date:
+  earliest: -250
+  latest: -206
+  note: "Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …"
+source:
+  text: "yuelu-qin-shu"
+  author: null
+  work: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers)"
+  locus: "Zhou-Dauben 2025 Problem 9.4, slip 207-210"
+  citation: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers), Zhou-Dauben 2025 Problem 9.4, slip 207-210. Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011."
+  witness: "The bamboo slips themselves."
+  original: "【稻十】  斗九錢，秶(粢)十 【斗】七錢，叔(菽)十斗五 【錢，今欲買三物共十】斗，\n  用八錢。問：各得幾可(何)？曰：稻六斗，207(C020107+2197+0799)【秶(粢)三斗，叔(菽)一斗。】\n  术(術)曰：直(置)稻九，不足一其下，秶(粢)七，直(置)贏(盈)  一其下，叔(菽)五，直(置)贏\n  (盈)三其下；秶〈稻〉不足 【一乘稻九，】208(2198+2179)【叔(菽)贏(盈)三】  乘秶(粢)七，同\n  之，丗爲稻𬥒(實)，以叔(菽)三乘叔(菽)五∟，十五爲秶(粢)𬥒(實)，以稻不足一乘叔(菽)五爲\n  【叔(菽)】𬥒(實)，同贏(盈)、209(0496)不足五以爲法，如法各得一斗。210(C100108+0497)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YueluQinShu.r094_steps_true)."
+  year: null
+  note: "Problem: Rice 9 coins, millet 7, beans 5 per 10 dou; 10 dou of the three for 8 coins: rice 6 dou, millet 3, beans 1. Method: deficits and excesses 1, 1, 3; dividends 30, 15, 5; divisor 5."
+lean:
+  statement: "OldestOpen.Calc.YueluQinShu.r094_steps"
+  resolution: "OldestOpen.Calc.YueluQinShu.r094_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "unit dou; millet and beans answers supplied by editors; 秶 corrected to 稻 Flags on this record: restored by the editor, corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently."

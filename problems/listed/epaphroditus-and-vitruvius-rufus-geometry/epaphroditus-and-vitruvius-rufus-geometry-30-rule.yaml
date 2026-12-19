@@ -1,0 +1,35 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-30-rule
+title: In a right-angled triangle, is the diameter of the circle touching all its sides the cathetus and base joined, less the hypotenuse?
+statement: In every right triangle (right angle at C) a circle touching all three sides exists, and every circle touching the three sides (tangent at a point of each side segment) has diameter CA + CB - AB.
+kind: construction
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §30
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §30. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    § 30. In trigonum hortogonium circulum inscribere, qui omnes eius
+    lineas tangat. sic. iunge chatetum et vasem, deme ypotenusam. erit
+    diametron circuli. (Figur 49.)
+  translation: "To inscribe in a right-angled triangle a circle which touches all its lines. Thus: join the cathetus and the base, take away the hypotenuse; it will be the diameter of the circle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard: inradius of a right triangle r = (a + b - c)/2 Checked in Lean (OldestOpen.Listed.r4u10.c24_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c24
+  resolution: OldestOpen.Listed.r4u10.c24_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "the manuscript figure has corrupt numbers (not in this edition's text) Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same claim; main defines touching by tangency at a point of each side segment, blind by an interior centre at distance r from the three side lines; identifying them needs distance-to-line machinery, left (R12). A fresh independent statement is still needed."

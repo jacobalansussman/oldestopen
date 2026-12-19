@@ -1,0 +1,43 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-2b
+title: In the right trapezoid with base 40, cathetus 30 and top 25, is the slanting side the side of 1325 (about 36 1/2)?
+statement: For every quadrilateral ABCD with AB = 40, AD = 30, angle DAB right, and C - D = (25/40)(B - A) (top DC of 25 parallel to the base and in the same direction), BC^2 = 1325.
+kind: find
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §2
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §2. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    dedueo chatetum, id est XXX, fit DCCCCLXXV. item hypotenusam
+    invenire. basem in se et chorauste in se in unum fit IICCXXV. hine
+    tollo chatetum in se, id est DCCCC. reliqui ooCCCXXV per XXXVIS.
+    erit hypotenusa. (Figur 24.)
+  translation: "Likewise to find the hypotenuse: the base by itself and the top by itself together make 2225; from this I take away the cathetus by itself, that is 900; there remain 1325, by 36 1/2: it will be the hypotenuse."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: the slant side is sqrt(15^2 + 30^2) = sqrt(1125), about 33 1/2 (Elements I.47); the rule used is wrong Checked in Lean (OldestOpen.Listed.r4u10.c06_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c06
+  resolution: OldestOpen.Listed.r4u10.c06_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "feet Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by the trapezoid (0,0),(40,0),(25,30),(0,30): BC^2 = 15^2 + 30^2 = 1125. The approximate root 36 1/2 is not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c06_equiv)."

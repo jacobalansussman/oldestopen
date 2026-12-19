@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+    
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Meteorologica</title>
+				<author>Aristotle</author>
+				<editor>Immanuel Bekker</editor>
+				<funder>Andrew W. Mellon Foundation</funder>
+				<respStmt>
+					<resp>Published original versions of the electronic texts</resp>
+					<orgName ref="http://www.graeco-arabic-studies.org/">A Digital Corpus for Graeco-Arabic
+						Studies, funded by the Andrew W. Mellon Foundation</orgName>
+					<persName>Mark Schiefsky, Harvard University</persName>
+					<persName>Gregory R. Crane, Universität Leipzig</persName>
+					<persName>Uwe Vagelpohl, University of Warwick</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Keyboarding</resp>
+					<orgName xml:id="DDD">Digital Divide Data</orgName>
+				</respStmt>
+				<respStmt>
+					<resp>Editor-in-Chief, Perseus Digital Library</resp>
+					<persName>Gregory R. Crane</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Project Manager (University of Leipzig)</resp>
+					<persName>Matt Munson</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Project Assistant (University of Leipzig)</resp>
+					<persName>Annette Geßner</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Lead Developer (University of Leipzig)</resp>
+					<persName>Thibault Clérice</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Technical Advisor</resp>
+					<persName>Bruce Robertson</persName>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<authority>A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon
+					Foundation</authority>
+				<publisher>University of Leipzig</publisher>
+				<pubPlace>Germany</pubPlace>
+				<idno type="filename">tlg0086.tlg026.1st1K-grc1.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a
+						Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+				</availability>
+				<date>2016</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Aristotelis Opera</title>
+						<author>Aristotle</author>
+						<editor>Immanuel Bekker</editor>
+						<imprint>
+							<publisher>Oxford University Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<biblScope unit="vol">3</biblScope>
+							<biblScope unit="pp" from="1" to="130">1-130</biblScope>
+							<date>1837</date>
+						</imprint>
+					</monogr>
+					<ref target="https://hdl.handle.net/2027/nyp.33433022676005?urlappend=%3Bseq=14">HathiTrust</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+				Architecture.</p>
+			  <refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+				<cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+			</refsDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+			</langUsage>
+		</profileDesc>
+	</teiHeader>
+    <!-- Oldest Open excerpt: Aristotle, Meteorologica III.5 only (Bekker 375b16-377a28), the whole chapter copied verbatim (header and markup unchanged) from First1KGreek data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml; the rest of the work is omitted. Page numbers (pb) are those of the Oxford 1837 reprint of Bekker. -->
+
+	<text>
+		<body>
+
+			<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0086.tlg026.1st1K-grc1">
+<div type="textpart" subtype="book" n="3">
+<!-- Oldest Open excerpt: book=3/chapter=5; last page break before this point in the source: pb n="92" -->
+					<div type="textpart" subtype="chapter" n="5">
+						<p>Ὅτι δ’ οὔτε κύκλον οἷόν τε γίγνεσθαι τῆς ἴριδος οὔτε <lb/>μεῖζον ἡμικυκλίου τμῆμα,
+							καὶ περὶ τῶν ἄλλων τῶν συμβαίνόντων <lb/>περὶ αὐτήν, ἐκ τοῦ διαγράμματος ἔσται
+							θεωροῦσι δῆλον. <lb/>Ἡμισφαιρίου γὰρ ὄντος ἐπὶ τοῦ ὁρίζοντος κύκλου τοῦ <lb/>ἐφ’ ᾧ τὸ
+							Α, κέντρου δὲ τοῦ Κ, ἄλλου δέ τινος ἀνατέλλοντος <lb/>σημείου ἐφ’ ᾧ τὸ Η, ἐὰν αἱ ἀπὸ
+							τοῦ Κ γραμμαὶ κατὰ κῶνον <pb n="93"/> ἐκπίπτουσαι ποιῶσιν ὥσπερ ἄξονα τὴν ἐφ’ ᾗ ἡ Η Κ,
+							<lb/>καὶ ἀπὸ τοῦ Κ ἐπὶ τὸ Μ ἐπιζευχθεῖσαι ἀνακλασθῶσιν ἀπὸ <lb/>τοῦ ἡμισφαιρίου ἐπὶ τὸ
+							Η, ἐπὶ τὴν μείζω γωνίαν πρὸς κύκλου <lb/>περιφέρειαν προσπεσοῦνται αἱ ἀπὸ τοῦ Κ· καὶ
+							ἐὰν <lb/>μὲν ἐπ’ ἀνατολῆς ἢ ἐπὶ δύσεως τοῦ ἄστρου ἡ ἀνάκλασις γένηται, <lb/>ἡμικύκλιον
+							ἀποληφθήσεται τοῦ κύκλου ὑπὸ τοῦ ὁρίζοντος <lb/>τὸ ὑπὲρ γῆν γιγνόμενον, ἐὰν δ’ ἐπάνω,
+							ἔλαττον ἀεὶ <lb/>ἡμικυκλίου. Ἐλάχιστον δ’, ὅταν ἐπὶ τοῦ μεσημβρινοῦ γένηται <lb/>τὸ
+							ἄστρον. Ἔστω γὰρ ἐπ’ ἀνατολῆς πρῶτον, οὗ <lb/>τὸ Η, καὶ ἀνακεκλάσθω ἡ Κ Μ ἐπὶ τὸ Η,
+							καὶ τὸ ἐπίπεδον <lb/>ἐκβεβλήσθω ἐν ᾧ τὸ Α, τὸ ἀπὸ τοῦ τριγώνου ἐν ᾧ τὸ <lb/>Η Κ Μ.
+							Κύκλος οὖν ἡ τομὴ ἔσται τῆς σφαίρας. Ὁ μέγιστος <lb/>ἔστω ὁ ἐφ’ ᾧ Α· διοίσει γὰρ
+							οὐθέν, ἂν ὁποιανοῦν <lb/>τῶν ἐπὶ τῆς Η Κ κατὰ τὸ τρίγωνον τὸ Κ Μ Η ἐκβληθῇ τὸ
+							<lb/>ἐπίπεδον. Αἱ οὖν ἀπὸ τῶν Η Κ ἀναγόμεναι γραμμαὶ ἐν <lb/>τούτῳ τῷ λόγῳ οὐ
+							συσταθήσονται τοῦ ἐφ’ ᾧ Α ἡμικυκλίου <lb/>πρὸς ἄλλο καὶ ἄλλο σημεῖον· ἐπεὶ γὰρ τά τε Η
+							Κ σημεῖα <lb/>δέδοται, καὶ ἡ Κ Η δεδομένη ἂν εἴη καὶ ἡ Μ Η, ὥστε καὶ ὁ <lb/>λόγος τῆς
+							Μ Η πρὸς τὴν Μ Κ. Δεδομένης οὖν περιφερείας <lb/>ἐφάψεται τὸ Μ. Ἔστω δὴ αὕτη ἐφ’ ἧς τὰ
+							Ν Μ· <lb/>ὥστε ἡ τομὴ τῶν περιφερειῶν δέδοται. Πρὸς ἄλλῃ δὲ τῇ <lb/>πρὸς τῇ Μ Ν
+							περιφερείᾳ ἀπὸ τῶν αὐτῶν σημείων ὁ αὐτὸς <lb/>λόγος ἐν τῷ αὐτῷ ἐπιπέδῳ οὐ συνίσταται.
+							Ἐκκείσθω οὖν <lb/>τις γραμμὴ ἡ Δ Β, καὶ τετμήσθω ὡς ἡ Μ Η πρὸς Μ Κ, ἡ <lb/>Δ πρὸς τὸ
+							Β. Μείζων δὲ ἡ Μ Η τῆς Μ Κ, ἐπείπερ ἐπὶ <lb/>τὴν μείζω γωνίαν ἡ ἀνάκλασις τοῦ κώνου·
+							ὑπὸ γὰρ τὴν μείζω <lb/>γωνίαν ὑποτείνει τὴν τοῦ Κ Μ Η τριγώνου. Μείζων <pb n="94"/>
+							ἄρα καὶ ἡ Δ τῆς Β. Προσπεπορίσθω οὖν πρὸς τὴν Β, ἐφ’ <lb/>ἧς τὸ Ζ· ὥστ’ εἶναι ὅπερ τὴν
+							Δ πρὸς τὴν Β, τὴν Β Ζ πρὸς <lb/>τὴν Δ. Εἶτα ὅπερ ἡ Ζ πρὸς τὴν Κ Η, ἡ τὸ Β πρὸς ἄλλην
+							<lb/>πεποιήσθω τὴν Κ Π, καὶ ἀπὸ τοῦ Π ἐπὶ τὸ Μ ἐπεζεύχθω <lb/>ἡ τὸ Μ Π. Ἔσται οὖν τὸ Π
+							πόλος τοῦ κύκλου, <lb/>πρὸς ὃν αἱ ἀπὸ τοῦ Κ γραμμαὶ προσπίπτουσιν· ἔσται γὰρ <lb/>ὅπερ
+							ἡ Ζ πρὸς τὴν Κ Η, καὶ ἡ Β πρὸς τὴν Κ Π, καὶ ἡ <lb/>Δ πρὸς τὴν Π Μ. Μὴ γὰρ ἔστω, ἀλλ’ ἢ
+							πρὸς ἐλάττω <lb/>ἢ πρὸς μείζω τῆς Π Μ· οὐθὲν γὰρ διοίσει. Ἔστω <lb/>πρὸς Π Ρ. Τὸν
+							αὐτὸν ἄρα λόγον αἱ Η Κ καὶ Κ Π καὶ ἡ <lb/>Π Ρ πρὸς ἀλλήλας ἕξουσιν ὅνπερ αἱ Δ Β Ζ. Αἱ
+							δὲ Δ Β Ζ <lb/>ἀνάλογον ἦσαν, ὅπερ ἡ Δ πρὸς Β, ἡ Ζ Β πρὸς Δ· ὥστε <lb/>ὅπερ ἡ Π Η πρὸς
+							τὴν Π Ρ, ἡ τὸ Π Ρ πρὸς τὴν Π Κ. <lb/>Ἂν οὖν ἀπὸ τῶν Κ Η αἱ Η Ρ καὶ Κ Ρ ἐπὶ τὸ Ρ
+							ἐπιζευχθῶσιν, <lb/>αἱ ἐπιζευχθεῖσαι αὗται τὸν αὐτὸν ἕξουσι λόγον ὅνπερ <lb/>ἡ Π Η πρὸς
+							τὴν Π Ρ· περὶ γὰρ τὴν αὐτὴν γωνίαν τὴν Π <lb/>ἀνάλογον αἵ τε τοῦ Η Π Ρ τριγώνου καὶ
+							τοῦ Κ Ρ Π. <lb/>Ὥστε καὶ ἡ Π Ρ πρὸς τὴν Κ Ρ τὸν αὐτὸν ἕξει λόγον, <lb/>καὶ ἡ Η Π πρὸς
+							τὴν Π Ρ. Ἔχει δὲ καὶ ἡ Μ Η πρὸς <lb/>τὴν Μ Κ τὸν αὐτὸν λόγον ὅνπερ ἡ τὸ Δ πρὸς τὸ Β
+							<lb/>ἀμφότεραι. Ὥστ’ ἀπὸ τῶν Η Κ σημείων οὐ μόνον πρὸς τῇ <lb/>Μ Ν περιφερείᾳ
+							συσταθήσονται τὸν αὐτὸν ἔχουσαι λόγον, <lb/>ἀλλὰ καὶ ἄλλοθι· ὅπερ ἀδύνατον. Ἐπεὶ οὖν ἡ
+							Δ οὔτε πρὸς <lb/>ἐλάττω τῆς Π Μ οὔτε πρὸς μείζω (ὁμοίως γὰρ δείξομεν), <lb/>δῆλον ὅτι
+							πρὸς αὐτὴν ἂν εἴη τὴν ἐφ’ ᾖ Μ Π. Ὥστ’ <pb n="95"/> ἔσται ὅπερ ἡ Μ Π πρὸς τὴν Π Κ, ἡ τὸ
+							Π Η πρὸς τὴν <lb/>Μ Π, καὶ λοιπὴ ἡ τὸ Μ Η πρὸς Μ Κ. Ἂν οὖν τῷ ἐφ’ <lb/>ᾧ τὸ Π πόλῳ
+							χρώμενος, διαστήματι δὲ τῷ ἐφ’ ᾧ Μ Π, <lb/>κύκλος γραφῇ, ἁπασῶν ἐφάψεται τῶν γωνιῶν ἃς
+							ἀνακλώμεναι <lb/>ποιοῦσιν αἱ ἀπὸ τοῦ Μ Η κύκλου· εἰ δὲ μή, ὁμοίως <lb/>δειχθήσονται
+							τὸν αὐτὸν ἔχουσαι λόγον αἱ ἄλλοθι καὶ ἄλλοθι <lb/>τοῦ ἡμικυκλίου συνιστάμεναι, ὅπερ ἦν
+							ἀδύνατον. Ἃν <lb/>οὖν περιαγάγῃς τὸ ἡμικύκλιον τὸ ἐφ’ ᾧ τὸ Α περὶ τὴν ἐφ’ <lb/>ᾗ Η Κ Π
+							διάμετρον, αἱ ἀπὸ τοῦ Η Κ ἀνακλώμεναι πρὸς τὸ <lb/>ἐφ’ ᾧ τὸ Μ ἐν πᾶσι τοῖς ἐπιπέδοις
+							ὁμοίως ἕξουσι, καὶ ἴσην <lb/>ποιήσουσι γωνίαν τὴν Κ Μ Η. Καὶ ἣν ποιοῦσι δὲ γωνίαν
+							<lb/>αἱ Η Π καὶ Μ Π ἐπὶ τῆς Η Π, ἀεὶ ἴση ἔσται. Τρίγωνα <lb/>οὖν ἐπὶ τῆς Η Π καὶ Κ Π
+							ἴσα τῷ Η Μ Π καὶ Κ Μ Π <lb/>συνεστήκασιν. Τούτων δ’ αἱ κάθετοι ἐπὶ τὸ αὐτὸ σημεῖον
+							<lb/>πεσοῦνται τῆς Η Π καὶ ἴσαι ἔσονται. Πιπτέτωσαν ἐπὶ τὸ <lb/>Ο. Κέντρον ἄρα τοῦ
+							κύκλου τὸ Ο, ἡμικύκλιον δὲ τὸ περὶ τὴν <lb/>Μ Ν ἀφῄρηται ἀπὸ τοῦ ὁρίζοντος· τῶν μὲν
+							γὰρ ἄνω τὸν <lb/>ἤλιον οὐ κρατεῖν, τῶν δὲ πρὸς τῇ γῇ στηριζομένων κρατεῖν, <lb/>καὶ
+							διαχεῖν τὸν ἀέρα. Καὶ διὰ τοῦτο τὴν ἶριν οὐ συμβάλλειν <lb/>τὸν κύκλον. Γίνεσθαι δὲ
+							καὶ νύκτωρ ἀπὸ τῆς σελήνης <lb/>ὀλιγάκις· οὔτε γὰρ ἀεὶ πλήρης, ἀσθενεστέρα τε τὴν
+							φύσιν <lb/>ὥστε κρατεῖν τοῦ ἀέρος. Μάλιστα δ’ ἵστασθαι τὴν ἶριν, <lb/>ὅπου μάλιστα
+							κρατεῖται ὁ ἥλιος· πλείστη γὰρ ἐν αὐτῇ <lb/>ἰκμὰς ἐνέμεινεν. Πάλιν ἔστω ὁ ὁρίζων μὲν
+							ἐφ’ οὗ τὸ <lb/>Α Β Γ, ἐπανατεταλκέτω δὲ τὸ Η, ὁ δ’ ἄξων ἔστω νῦν ἐφ’ ᾧ <lb/>τὸ Η Π. Τὰ
+							μὲν οὖν ἄλλα πάντα ὁμοίως δειχθήσεται ὡς <pb n="96"/> καὶ πρότερον, ὁ δὲ πόλος τοῦ
+							κύκλου ὁ ἐφ’ ᾧ Π κάτω <lb/>ἔσται τοῦ ὁρίζοντος τοῦ ἐφ’ ᾧ τὸ ΑΓ, ἀρθέντος τοῦ ἐφ’ ᾧ
+							<lb/>τὸ Η σημείου. Ἐπὶ δὲ τῆς αὐτῆς ὅτε πόλος καὶ τὸ κέντρον <lb/>τοῦ κύκλου καὶ τὸ
+							τοῦ ὁρίζοντος νῦν τὴν ἀνατολήν· <lb/>ἔστι γὰρ οὗτος ἐφ’ ᾧ τὸ ΗΠ. Ἐπεὶ δὲ τῆς διαμέτρου
+							<lb/>τῆς ΑΓ τὸ ΚΗ ἐπάνω, τὸ κέντρον εἴη ἂν ὑποκάτω τοῦ <lb/>ὁρίζοντος πρότερον τοῦ ἐφ’
+							ᾧ τὸ ΑΓ, ἐπὶ τῆς ΚΠ γραμμῆς, <lb/>ἐφ’ οὗ τὸ Ο. Ὥστ’ ἔλαττον ἔσται τὸ ἐπάνω τμῆμα
+							<lb/>ἡμικυκλίου τὸ ἐφ’ ᾧ ΨΥΩ· τὸ γαρ ΨΥΩ ἡμικύκλιον <lb/>ἦν, νῦν δ’ ἀποτέτμηται ἀπὸ
+							τοῦ ΑΓ ὁρίζοντος. Τὸ δὴ <lb/>ΥΩ ἀφανὲς ἔσται ἐπαρθέντος αὐτοῦ τοῦ ἡλίου, ἐλάχιστον
+							<lb/>δ’, ὅταν ἐπὶ μεσημβρίαν· ὅσῳ γὰρ ἀνώτερον τὸ Η, κατώτερος <lb/>ὅ τε πόλος καὶ τὸ
+							κέντρον τοῦ κύκλου ἔσται. Ὅτι <lb/>δ’ ἐν μὲν ταῖς ἐλάττοσιν ἡμέραις ταῖς μετ’
+							ἰσημερίαν τὴν <lb/>μετοπωρινὴν ἐνδέχεται ἀεὶ γίγνεσθαι ἶριν, ἐν δὲ ταῖς μακροτέραις
+							<lb/>ἡμέραις ταῖς ἀπὸ ἰσημερίας τῆς ἑτέρας ἐπὶ τὴν <lb/>ἰσημερίαν τὴν ἑτέραν περὶ
+							μεσημβρίαν οὐ γίγνεται ἶρις, <lb/>αἴτιον ὅτι τὰ μὲν πρὸς ἄρκτον τμήματα πάντα μείζω
+							<lb/>ἡμικυκλίου καὶ ἀεὶ ἐπὶ μείζω ἡμικυκλίου, τὸ δ’ ἀφανὲς <lb/>μικρόν, τὰ δὲ πρὸς
+							μεσημβρίαν τμήματα τοῦ ἰσημερινοῦ, τὸ <lb/>μὲν ἄνω τμῆμα μικρόν, τὸ δ’ ὑπὸ γῆν μέγα.
+							Καὶ ἀεὶ δὴ <lb/>τὰ πορρωτέρω μείζω· ὥστ’ ἐν μὲν ταῖς πρὸς τὰς θερινὰς <lb/>τροπὰς
+							ἡμέραις διὰ τὸ μέγεθος τοῦ τμήματος, πρὶν ἐπὶ τὸ <lb/>μέσον ἐλθεῖν τοῦ τμήματος καὶ
+							ἐπὶ τὸ μεσημβρινὸν τὴν τὸ <lb/>Η, κάτω ἤδη παντελῶς γίνεται τὸ Π, διὰ τὸ πόρρω
+							<lb/>ἀφεστάναι τῆς γῆς τὴν μεσημβρίαν διὰ τὸ μέγεθος τοῦ <pb n="97"/> τμήματος. Ἐν δὲ
+							ταῖς πρὸς τὰς χειμερινὰς τροπὰς ἡμέραις, <lb/>διὰ τὸ μὴ πολὺ ὑπὲρ γῆς εἶναι τὰ τμήματα
+							τῶν κύκλων, <lb/>τοὐναντίον ἀναγκαῖον γίγνεσθαι· βραχὺ γὰρ ἀρθείσης τῆς <lb/>ἐφ’ ᾧ τὸ
+							Η, ἐπὶ τῆς μεσημβρίας γίγνεται ὁ ἥλιος. </p>
+					</div>
+</div>
+</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+  <fileDesc>
+   
+   <titleStmt>
+    <title xml:lang="grc">Περί Σημείων Ὑδάτων και Pνευμάτων και Xειμώνων και Εὐδιών</title>
+    <author>Theophrastus</author>
+    <editor>Friedrich Wimmer</editor>
+    <funder>University of Virginia</funder>
+    <respStmt>
+     <resp>Published original versions of the electronic texts</resp>
+     <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>  
+     <persName role="principal">Gregory Crane</persName>
+     <persName role="principal">Leonard Muellner</persName>
+     <persName role="principal">Bruce Robertson</persName>
+    </respStmt>
+    
+    <respStmt>
+     <resp>Proofreading</resp>
+     <orgName>University of Virginia</orgName>
+     <persName>Rebecca Frank</persName>
+    </respStmt>
+    
+    <respStmt>
+     <resp>CTS conversion</resp>
+     <orgName>Perseus Digital Library</orgName>
+     <persName>Lisa M. Cerrato</persName>
+    </respStmt>
+   </titleStmt>
+   
+   <publicationStmt>
+    <publisher>Open Greek and Latin</publisher>
+    <idno type="filename">tlg0093.tlg010x03.1st1K-grc1</idno>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+    </availability>
+    <date>2020-08-11</date>
+   </publicationStmt> 
+   
+   <sourceDesc>
+    <biblStruct>
+     <monogr>
+      <author>Theophrastus</author>
+      <title xml:lang="lat">Theophrasti Eresii Opera, Quae Supersunt, Omnia.</title>
+      <editor>
+       <persName><name>Friedrich Wimmer</name></persName>
+      </editor>
+      <imprint>
+       <pubPlace>Paris</pubPlace>
+       <publisher>A.F. Didot</publisher>
+       <date type="printing">1866</date>
+      </imprint>
+      <biblScope unit="volume"/>
+     </monogr>
+     <ref target="https://hdl.handle.net/2027/uiug.30112023840660?urlappend=%3Bseq=425">HathiTrust</ref>
+    </biblStruct>
+   </sourceDesc>
+  </fileDesc>
+  
+  <encodingDesc>
+   <editorialDecl>
+    <quotation marks="none"/>
+    <normalization>
+     <p></p>
+    </normalization>
+    <correction>
+     <p>Lace 0.6.0. Lace copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison University. Developed through the support of the <ref target="https://nbif.ca/en">NBIF</ref>.</p>
+    </correction>
+   </editorialDecl>
+   <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>    
+   
+   <refsDecl n="CTS">
+    <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+     <p>This pointer pattern extracts chapter and section</p>
+    </cRefPattern>
+    <cRefPattern n="chapter"  matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+     <p>This pointer pattern extracts chapter</p>
+    </cRefPattern>
+   </refsDecl>
+  </encodingDesc>
+  
+  <profileDesc>
+   <langUsage>
+    <language ident="grc">Greek</language>
+    <language ident="lat">Latin</language>
+   </langUsage>
+  </profileDesc>
+  
+  <revisionDesc>
+   <change when="2020-08-11" who="Lisa Cerrato">initial markup of new file</change>
+   <change when="2020-07-21" who="Michael Konieczny">stitched together Lace files</change>
+  </revisionDesc>
+ </teiHeader>
+<!-- Excerpt for Oldest Open (cleostratus-octaeteris-early-greek-calendar-cycles): [Theophrastus], De signis tempestatum, sections 1-4 (Theophrasti Eresii opera quae supersunt omnia, Paris: Didot 1866, p. 389), copied verbatim from OGL First1KGreek data/tlg0093/tlg010x03/tlg0093.tlg010x03.1st1K-grc1.xml, chapter 1, section divs 1-4. In section 4, good local astronomers are named: Matricetas at Methymna from Mount Lepetymnus, 'Κλεόστρατος ἐν Τενέδῳ ἀπὸ τῆς Ἴδης', and Phaeinus at Athens from Lycabettus, from whom Meton learned and composed his 19-year cycle. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 98, 99, 100, 101, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text>
+ <body xmlns:tei="http://www.tei-c.org/ns/1.0">
+  <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0093.tlg010x03.1st1K-grc1">
+   <div type="textpart" subtype="chapter" n="1">
+<!-- source lines 102-105 -->
+    <div type="textpart" subtype="section" n="1"><p rend="indent"><pb facs="uiug.30112023840660-1583374486redo_0418"/><milestone unit="page" n="389" type="print"/>Σημεῖα ὑδάτων καὶ πνευμάτων καὶ χειμώνων καὶ εὐδιῶν ὧδε ἐγράψαμεν καθʼ ὅσον ἦν ἐφικτὸν, ἃ μὲν αὐτοὶ προσκοπήσαντες ἃ δὲ παρʼ ἑτέρων οὐκ ἀδοκίμων λαβόντες. Τὰ μὲν οὖν ἐπὶ τοῖς ἄστροις δυομένοις καὶ ἀνατέλλουσιν ἐκ τῶν ἀστρονομικῶν δεῖ λαμβάνειν. </p></div>
+<div type="textpart" subtype="section" n="2"><p>Εἰσὶ δὲ δύσεις διτταί· οἵ τε γὰρ ἀφαυ νισμοὶ δύσεις εἰσί· τοῦτο δέ ἐστιν ὅταν ἅμα συνδύνῃ τῷ ἡλίῳ τὸ ἄστρον, καὶ ὅταν ἀνατέλλοντος δύνῃ. Ὁμοίως δὲ καὶ ἀνατολαὶ διτταὶ, αἱ μὲν ἑῷοι ὅταν προανατέλλῃ τοῦ ἡλίου τὸ ἄστρον, αἱ δʼ ἀκρόνυχοι ὅταν ἅμα δυομένῳ ἀνατέλλῃ. Αἱ μὲν οὖν τοῦ ἀρκτούρου λεγόμεναι ἀνατολαὶ ἀμφοτέρως συμβαίνουσιν· ἡ μὲν γὰρ τοῦ χειμῶνος ἀκρόνυχός ἐστιν, ἡ δὲ μετωπορινὴ ἑῴα. Τῶν δʼ ἄλλων αἱ πλεῖσται τῶν ὀνομαζομένων ἑῷαι οἷον Πλειάδος καὶ Ὠρίωνος καὶ κυνός. </p></div>
+<div type="textpart" subtype="section" n="3"><p>Τῶν δὲ λοιπῶν σημείων ἔνια μὲν ἴδια κατὰ πάσας χώρας ἐστὶν ἐν ὅσαις ὄρη ὑψηλὰ καὶ αὐλῶνές εἰσι, μάλιστα δὲ ὅσα πρὸς θάλασσαν καθήκει τῶν ὑψηλῶν· τῶν τε γὰρ πνευμάτων ἀρχομένων τὰ νέφη προσπίπτει πρὸς τοὺς τοιούτους τόπους καὶ μεθισταμένων εἰς τοὐναντίον ἀντιμεθίστανται καὶ ὑγρότερα γινόμενα διὰ βάρος εἰς τὰ κοῖλα συγκαθίζει. Διὸ δεῖ προσέχειν οὗ ἄν τις ἱδρυμένος ᾖ. Ἔστι γὰρ ἀεί τινα λαβεῖν τοιοῦτον γνώμονα καὶ ἔστι σαφέστατα σημεῖα τὰ ἀπὸ τούτων. </p></div>
+<div type="textpart" subtype="section" n="4"><p>Διὸ καὶ ἀγαθοὶ γεγένηνται κατὰ τόπους τινὰς ἀστρονόμοι ἔνιοι οἷον Ματρικέτας ἐν Μηθύμνῃ ἀπὸ τοῦ Λεπετύμνου, καὶ Κλεόστρατος ἐν Τενέδῳ ἀπὸ τῆς Ἴδης, καὶ Φαεινὸς Ἀθήνῃσιν ἀπὸ τοῦ Λυκαβηττοῦ τὰ περὶ τὰς τροπὰς συνεῖδε, παρʼ οὗ Μέτων ἀκούσας τὸν τοῦ ἑνὸς δέοντα εἴκοσιν ἐνιαυτὸν συνέταξεν. Ἦν δὲ ὁ μὲν Φαεινὸς μέτοικος Ἀθήνησιν ὁ δὲ Μέτων Ἀθηεναῖος. Καὶ ἄλλοι δὲ τὸν τρόπον τοῦτον ἠστρολόγησαν. </p></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

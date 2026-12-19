@@ -1,0 +1,45 @@
+id: hero-metrica-i-26b
+title: "Is the ratio of the perimeter of a circle to its diameter greater than 211875 : 67441 and less than 197888 : 62351?"
+statement: 211875/67441 < pi < 197888/62351.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.26
+  citation: "Hero of Alexandria, Metrica, I.26. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ὁ δὲ αὐτὸς Ἀρχιμήδης δείκνυσιν ἐν τῷ περὶ πλινθίδων
+    καὶ κυλίνδρων, ὅτι παντὸς κύκλου ἡ περίμετρος
+    πρὸς τὴν διάμετρον μείζονα μὲν λόγον ἔχει ἢ ὃν ἔχει
+
+    μ αωοε πρὸς μ ζυμα, ἐλάσσονα δὲ ἢ ὃν ἔχειν μ
+    ζωπη πρὸς μ βτνα· ἀλλʼ ἐπεὶ οὗτοι οἱ ἀριθμοὶ πρὸς
+  translation: The same Archimedes shows in the work on plinthides and cylinders that the perimeter of every circle has to the diameter a ratio greater than that of 211875 to 67441 and less than that of 197888 to 62351; but since these numbers are not convenient for measurements, they are reduced to smaller numbers, as 22 to 7.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: 211875/67441 = 3.14163 exceeds pi = 3.14159, so the lower bound is false as written Checked in Lean (OldestOpen.Listed.r3u35.c34_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c34
+  resolution: OldestOpen.Listed.r3u35.c34_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "numbers as transmitted; editors suspect corruption Listed by one reader in December 2026; the attribution and the status have not been checked independently. Numbers as transmitted. 211875/67441 = 3.14163... > pi (pi < 3.1416), so the lower bound fails; editors suspect corruption. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c34_equiv)."

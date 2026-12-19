@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+        
+        <fileDesc>
+            
+            <titleStmt>
+               <title xml:lang="grc">Φίληβος</title>
+                <author>Plato</author>
+               <editor>John Burnet</editor>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+               <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+             <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+              <note>Perseus 2.0</note>
+         </notesStmt>
+            <sourceDesc>
+               <biblStruct>
+                  <monogr>
+                     <author>Plato</author>
+                     <title xml:lang="lat">Platonis Opera</title>
+                     <editor>John Burnet</editor>                       
+                     <imprint>
+                        <pubPlace>Oxford</pubPlace>
+                        <publisher>Clarendon Press</publisher>
+                        <date>1910</date>
+                     </imprint>
+                     <biblScope unit="volume">2</biblScope>
+                  </monogr> 
+                  <ref target="https://archive.org/details/operarecognovitb02platuoft/page/n16/mode/1up">Internet Archive</ref>
+               </biblStruct>
+            </sourceDesc>
+            
+            
+        </fileDesc>
+        
+        <encodingDesc>
+           <refsDecl n="CTS">
+              <cRefPattern n="section" matchPattern="(\w+)"
+                 replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+                 <p>This pointer pattern extracts section</p>
+              </cRefPattern>
+           </refsDecl>
+            
+            <!--<refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="section"/>
+            </refsDecl>
+            <refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="page"/>
+            </refsDecl>-->
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+      
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+           <particDesc>
+              <person><persName>Σωκράτης</persName></person>
+              <person><persName>Πρώταρχος</persName></person>
+              <person><persName>Φίληβος</persName></person>
+           </particDesc>
+        </profileDesc>
+        
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+           <change when="2017-04-18" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>	
+           <change when="2014-05-01" who="Bridget Almas">Converted speaker to said and section milestones to divs.</change>
+           <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>     
+        </revisionDesc>
+        
+    </teiHeader>
+   
+    <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0059.tlg010.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0059.tlg010.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Philebus, Stephanus pages 56-57 (56a-57e: the arithmetic of the many, counting unequal units, against that of the philosophers; exact measurement, 56d-57e), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg010/tlg0059.tlg010.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="56">   
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τὸ γοῦν μετὰ ταῦτʼ εἰκάζειν λείποιτʼ ἂν καὶ τὰς αἰσθήσεις καταμελετᾶν ἐμπειρίᾳ καί τινι τριβῇ, ταῖς τῆς στοχαστικῆς προσχρωμένους δυνάμεσιν ἃς πολλοὶ τέχνας
+           
+           <milestone  unit="page" resp="Stephanus" n="56"/><milestone unit="section" resp="Stephanus" n="56a"/> ἐπονομάζουσι, μελέτῃ καὶ πόνῳ τὴν ῥώμην ἀπειργασμένας.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ἀναγκαιότατα λέγεις.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν μεστὴ μέν που μουσικὴ πρῶτον, τὸ σύμφωνον ἁρμόττουσα οὐ μέτρῳ ἀλλὰ μελέτης στοχασμῷ, καὶ σύμπασα αὐτῆς αὐλητική, τὸ μέτρον ἑκάστης χορδῆς τῷ στοχάζεσθαι φερομένης θηρεύουσα, ὥστε πολὺ μεμειγμένον ἔχειν τὸ μὴ σαφές, σμικρὸν δὲ τὸ βέβαιον.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ἀληθέστατα.</said></p>
+         
+         <p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="56b"/><label>ΣΩ.</label> καὶ μὴν ἰατρικήν τε καὶ γεωργίαν καὶ κυβερνητικὴν καὶ στρατηγικὴν ὡσαύτως εὑρήσομεν ἐχούσας.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> καὶ πάνυ γε.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τεκτονικὴν δέ γε οἶμαι πλείστοις μέτροις τε καὶ ὀργάνοις χρωμένην τὰ πολλὴν ἀκρίβειαν αὐτῇ πορίζοντα τεχνικωτέραν τῶν πολλῶν ἐπιστημῶν παρέχεται.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> πῇ;</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> κατά τε ναυπηγίαν καὶ κατʼ οἰκοδομίαν καὶ ἐν πολλοῖς ἄλλοις τῆς ξυλουργικῆς. κανόνι γὰρ οἶμαι καὶ <milestone unit="section" resp="Stephanus" n="56c"/> τόρνῳ χρῆται καὶ διαβήτῃ καὶ στάθμῃ καί τινι προσαγωγίῳ κεκομψευμένῳ.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> καὶ πάνυ γε, ὦ Σώκρατες, ὀρθῶς λέγεις.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> θῶμεν τοίνυν διχῇ τὰς λεγομένας τέχνας, τὰς μὲν μουσικῇ συνεπομένας ἐν τοῖς ἔργοις ἐλάττονος ἀκριβείας μετισχούσας, τὰς δὲ τεκτονικῇ πλείονος.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> κείσθω.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τούτων δὲ ταύτας ἀκριβεστάτας εἶναι τέχνας, ἃς νυνδὴ πρώτας εἴπομεν.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ἀριθμητικὴν φαίνῃ μοι λέγειν καὶ ὅσας μετὰ ταύτης τέχνας ἐφθέγξω νυνδή.</said></p>
+         
+         <p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="56d"/><label>ΣΩ.</label> πάνυ μὲν οὖν. ἀλλʼ, ὦ Πρώταρχε, ἆρʼ οὐ διττὰς αὖ καὶ ταύτας λεκτέον; ἢ πῶς;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ποίας δὴ λέγεις;</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀριθμητικὴν πρῶτον ἆρʼ οὐκ ἄλλην μέν τινα τὴν τῶν πολλῶν φατέον, ἄλλην δʼ αὖ τὴν τῶν φιλοσοφούντων;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> πῇ ποτε διορισάμενος οὖν ἄλλην, τὴν δὲ ἄλλην θείη τις ἂν ἀριθμητικήν;</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐ σμικρὸς ὅρος, ὦ Πρώταρχε. οἱ μὲν γάρ που μονάδας ἀνίσους καταριθμοῦνται τῶν περὶ ἀριθμόν, οἷον στρατόπεδα δύο καὶ βοῦς δύο καὶ δύο τὰ σμικρότατα ἢ καὶ <milestone unit="section" resp="Stephanus" n="56e"/> τὰ πάντων μέγιστα· οἱ δʼ οὐκ ἄν ποτε αὐτοῖς συνακολουθήσειαν, εἰ μὴ μονάδα μονάδος ἑκάστης τῶν μυρίων μηδεμίαν ἄλλην ἄλλης διαφέρουσάν τις θήσει.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> καὶ μάλα εὖ λέγεις οὐ σμικρὰν διαφορὰν τῶν περὶ ἀριθμὸν τευταζόντων, ὥστε λόγον ἔχειν δύʼ αὐτὰς εἶναι.</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="57">   
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τί δέ; λογιστικὴ καὶ μετρητικὴ <add>ἡ</add> κατὰ τεκτονικὴν καὶ κατʼ ἐμπορικὴν τῆς κατὰ φιλοσοφίαν γεωμετρίας τε καὶ
+           
+           <milestone  unit="page" resp="Stephanus" n="57"/><milestone unit="section" resp="Stephanus" n="57a"/> λογισμῶν καταμελετωμένων—πότερον ὡς μία ἑκατέρα λεκτέον ἢ δύο τιθῶμεν;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> τῇ πρόσθεν ἑπόμενος ἔγωγʼ ἂν δύο κατὰ τὴν ἐμὴν ψῆφον τιθείην ἑκατέραν τούτων.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ὀρθῶς. οὗ δʼ ἕνεκα ταῦτα προηνεγκάμεθα εἰς τὸ μέσον, ἆρα ἐννοεῖς;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ἴσως, ἀλλὰ σὲ βουλοίμην ἂν ἀποφήνασθαι τὸ νῦν ἐρωτώμενον.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> δοκεῖ τοίνυν ἔμοιγε οὗτος ὁ λόγος, οὐχ ἧττον ἢ ὅτε λέγειν αὐτὸν ἠρχόμεθα, ταῖς ἡδοναῖς ζητῶν ἀντίστροφον ἐνταῦθα προβεβληκέναι σκοπῶν ἆρά ἐστί τις ἑτέρας <milestone unit="section" resp="Stephanus" n="57b"/> ἄλλη καθαρωτέρα ἐπιστήμης ἐπιστήμη, καθάπερ ἡδονῆς ἡδονή.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> καὶ μάλα σαφὲς τοῦτό γε, ὅτι ταῦθʼ ἕνεκα τούτων ἐπικεχείρηκεν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τί οὖν; ἆρʼ οὐκ ἐν μὲν τοῖς ἔμπροσθεν ἐπʼ ἄλλοις ἄλλην τέχνην οὖσαν ἀνηυρήκειν σαφεστέραν καὶ ἀσαφεστέραν ἄλλην ἄλλης;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> πάνυ μὲν οὖν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἐν τούτοις δὲ ἆρʼ οὔ τινα τέχνην ὡς ὁμώνυμον φθεγξάμενος, εἰς δόξαν καταστήσας ὡς μιᾶς, πάλιν ὡς <milestone unit="section" resp="Stephanus" n="57c"/> δυοῖν ἐπανερωτᾷ τούτοιν αὐτοῖν τὸ σαφὲς καὶ τὸ καθαρὸν περὶ ταῦτα πότερον ἡ τῶν φιλοσοφούντων ἢ μὴ φιλοσοφούντων ἀκριβέστερον ἔχει;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> καὶ μάλα δοκεῖ μοι τοῦτο διερωτᾶν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τίνʼ οὖν, ὦ Πρώταρχε, αὐτῷ δίδομεν ἀπόκρισιν;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> ὦ Σώκρατες, εἰς θαυμαστὸν διαφορᾶς μέγεθος εἰς σαφήνειαν προεληλύθαμεν ἐπιστημῶν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἀποκρινούμεθα ῥᾷον;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> τί μήν; καὶ εἰρήσθω γε ὅτι πολὺ μὲν αὗται τῶν ἄλλων τεχνῶν διαφέρουσι, τούτων δʼ αὐτῶν αἱ περὶ τὴν <milestone unit="section" resp="Stephanus" n="57d"/> τῶν ὄντως φιλοσοφούντων ὁρμὴν ἀμήχανον ἀκριβείᾳ καὶ ἀληθείᾳ περὶ μέτρα τε καὶ ἀριθμοὺς διαφέρουσιν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔστω ταῦτα κατὰ σέ, καὶ σοὶ δὴ πιστεύοντες θαρροῦντες ἀποκρινόμεθα τοῖς δεινοῖς περὶ λόγων ὁλκήν—</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> τὸ ποῖον;</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ὡς εἰσὶ δύο ἀριθμητικαὶ καὶ δύο μετρητικαὶ καὶ ταύταις ἄλλαι τοιαῦται συνεπόμεναι συχναί, τὴν διδυμότητα ἔχουσαι ταύτην, ὀνόματος δὲ ἑνὸς κεκοινωμέναι.</said></p>
+         
+         <p><said who="#Πρώταρχος"><milestone unit="section" resp="Stephanus" n="57e"/><label>ΠΡΩ.</label> διδῶμεν τύχῃ ἀγαθῇ τούτοις οὓς φῂς δεινοὺς εἶναι ταύτην τὴν ἀπόκρισιν, ὦ Σώκρατες.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ταύτας οὖν λέγομεν ἐπιστήμας ἀκριβεῖς μάλιστʼ εἶναι;</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> πάνυ μὲν οὖν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ ἡμᾶς, ὦ Πρώταρχε, ἀναίνοιτʼ ἂν ἡ τοῦ διαλέγεσθαι δύναμις, εἴ τινα πρὸ αὐτῆς ἄλλην κρίναιμεν.</said></p>
+            <p><said who="#Πρώταρχος"><label>ΠΡΩ.</label> τίνα δὲ ταύτην αὖ δεῖ λέγειν;</said></p></div>
+</div>
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,50 @@
+id: theon-of-smyrna-expositio-a25
+title: Does each triangular number have as many units on its side as the last gnomon added?
+statement: For every n >= 1 the triangle of side n (points (i,j), j <= i < n) has 1+2+...+n units, its last gnomon (row) has n units and its side has n units; and the triangles of side 2,3,4,5 are 1+2, 3+3, 6+4, 10+5.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.37-38 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.37-38 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    τῶν δὲ ἐπιπέδων καὶ πολυγώνων ἀριθμῶν πρῶτος
+    ὁ τρίγωνος, ὡς καὶ τῶν ἐπιπέδων εὐθυγράμμων σχη-
+    μάτων πρῶτόν ἐστι τὸ τρίγωνον. πῶς δὲ γεννῶνται
+    προείρηται, ὅτι τῷ πρώτῳ ἀριθμῷ τοῦ ἐξῆς ἀρτίου καὶ
+
+    περιττοῦ προστιθεμένου. πάντες δὲ οἱ ἐφεξῆς ἀριθμοί,
+    ἀπογεννῶντες τριγώνους ἢ τετραγώνους ἢ πολυγώνους,
+    γνώμονες καλοῦνται. τοσούτων δὲ μονάδων ἕκαστον
+    τρίγωνον ἔχει πλευρὰς πάντως, ὅσων καὶ μόνος ἐστὶν
+    ὁ προσλαμβανόμενος γνώμων. οἷον ἔστω πρῶτον ἡ
+
+    μονάς, λεγομένη τρίγωνον οὐ κατʼ ἐντελέχειαν, ὡς
+    προειρήκαμεν, ἀλλὰ κατὰ δύναμιν· ἐπεὶ γὰρ αὕτη οἷον
+    σπέρμα πάντων ἐστὶν ἀριθμῶν, ἔχει ἐν αὑτῇ καὶ τρι-
+    γωνοειδῆ δύναμιν. προσλαμβάνουσα γοῦν τὴν δυάδα
+    ἀποτελεῖ τρίγωνον, ἔχον πλευρὰς τοσούτων μονάδων,
+
+    ὅσων …
+  translation: "Each triangle has as many units in its sides as the gnomon last taken on. The monad taking the dyad makes a triangle with sides of as many units as the gnomon taken, two; the whole triangle has as many units as the gnomons put together: 1 and 2 made 3, and each side has two. Then 3 takes the gnomon 3 and becomes 6, with sides of three; 6 takes 4 and becomes 10, each side of four, from four gnomons 1, 2, 3, 4; 10 takes 5 and becomes a triangle with each side of five units, from five gnomons."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: T(n) = 1+...+n has side n Checked in Lean (OldestOpen.Listed.r3u41.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c40
+  resolution: OldestOpen.Listed.r3u41.c40_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The monad as 'triangle in potency' is philosophy and not stated. The editor's insertion 'of 15' is not used. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind's side clause (card of Icc 1 k = k) is vacuous; main counts the units of the last gnomon and of the side (R10). A fresh independent statement is still needed."

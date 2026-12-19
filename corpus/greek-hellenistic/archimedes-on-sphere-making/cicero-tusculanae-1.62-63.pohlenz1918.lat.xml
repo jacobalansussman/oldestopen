@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc >
+         <titleStmt>
+            <title xml:lang="lat">Tusculanae Disputationes</title>
+            <author>M. Tullius Cicero</author>
+            <editor>Max Pohlenz</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi049.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <title xml:lang="lat">Scripta Quae Manserunt Omnia, Fasc. 44</title>
+                  <title xml:lang="lat" type="subtitle">Tusculanae Disputationes</title>
+                  <author>M. Tullius Cicero</author>
+                  <editor>Max Pohlenz</editor>
+                  
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1918</date>
+                     <biblScope/>
+                  </imprint>   
+               </monogr>
+               <series xml:lang="lat">Scripta Quae Manserunt Omnia</series>
+               <ref target="https://babel.hathitrust.org/cgi/pt?id=ufl.31262040316167&amp;seq=28">HathiTrust</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><p>The footnotes appear to be highly suspect, often in the wrong place with incorrect beta code which may  or may not have been correctly converted, many oddities in presentation that were not initially captured, and incorrect line assignments. Many unusal things were labeled as figures. Milestones were not encoded.</p></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts chapter and section.</p>
+            </cRefPattern>
+            <cRefPattern n="chapter"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts chapter.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+         
+         <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure  unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+               </citeStructure>
+            </citeStructure> 
+         </refsDecl>
+      </encodingDesc>
+      
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+            <language ident="fre">French</language>
+         </langUsage>
+      </profileDesc>
+      
+      <revisionDesc>
+         <change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN. Removed front and back matter for clarity.</change>
+ <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change who="gcrane" when="2013-06-08">TEI XML converted to facilitate CTS compatibility</change>
+<change who="gcrane" when="2011-07-19">typo fixed</change>
+<change who="gcrane" when="2011-01-15">base SDL file</change>
+<change who="rsingh04" when="2009-10-09">more reorganizing of texts module by collection</change>
+<change who="rsingh04" when="2009-09-15">added more cicero texts, removed old cicero files that aren't used</change>
+<change who="ajones06" when="2009-09-10">Fixed some of the metadata for the Cicero philosophical works.</change>
+<change who="gcrane" when="2009-09-09">base files</change>
+<change who="gcrane" when="2006-04-27">added to the repository</change>
+<change who="gcrane" when="2006-04-26">added to repository</change>
+ </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (archimedes-on-sphere-making): Cicero, Tusculanae disputationes I.62-63 (M. Pohlenz, Teubner 1918), copied verbatim from canonical-latinLit data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml: section 63 (Archimedes bound the motions of the moon, sun and five planets into a sphere) with section 62 as context. The wrapper opening tags (text, body, edition div, book 1 div) are copied from source lines 104, 105, 106 and 112, and the closing tags added, so the excerpt is well-formed. The teiHeader above is the source's, unchanged. -->
+   <text xml:lang="lat">
+      <body xml:base="phi0474.phi049.perseus-lat2.xml">
+       <div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi049.perseus-lat2">
+ <div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi049.perseus-lat2" n="1"> 
+<!-- source lines 378-379 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi049.perseus-lat2:1" n="62"> 
+<p>illa vis quae tandem est quae investigat occulta, quae inventio atque excogitatio dicitur? ex hacne tibi terrena mortalique natura et caduca concreta ea<note> <w>concreta ea</w> concretus esse <hi rend="italic">Bentl.</hi> </note> videtur? aut qui primus, quod summae sapientiae Pythagorae visum est, omnibus rebus imposuit nomina? aut qui dissipatos homines congregavit et ad societatem vitae convocavit,<note>vocum V<hi rend="sup">2</hi> </note> aut qui sonos vocis, qui infiniti videbantur, paucis litterarum notis terminavit, aut qui errantium stellarum cursus praegressiones insti<del>tu</del>tiones<note>institiones <hi rend="italic">Man.</hi> </note> notavit? omnes magni; etiam superiores, qui fruges, qui vestitum, qui tecta, qui cultum vitae, qui praesidia contra feras invenerunt, a quibus mansuefacti et exculti a necessariis artificiis ad elegantiora<note>eligantiora K ele<figure/>g. R<hi rend="sup">1</hi> </note> defluximus. nam et auribus oblectatio magna parta est inventa<note>parata <hi rend="italic">ss.</hi> K<hi rend="sup">2</hi> que <hi rend="italic">post</hi> inventa <hi rend="italic">add.</hi> V<hi rend="sup">2</hi> </note> et temperata varietate et natura sonorum, et astra suspeximus cum<note>cum V, <hi rend="italic">sed</hi> c <hi rend="italic">in r.</hi> scr, V<hi rend="sup">c</hi> tum X</note> ea quae sunt infixa certis locis, tum illa non re sed vocabulo <pb n="p.249"/> errantia, quorum conversiones omnisque motus qui animo<note>animo <hi rend="italic">Man.</hi> <foreign xml:lang="grc">ς</foreign> animus</note> vidit, is docuit similem animum suum eius esse, qui ea fabricatus esset in caelo. </p> </div>
+<!-- source lines 381-382 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi049.perseus-lat2:1" n="63"> 
+<p>nam cum Archimedes lunae solis quinque errantium motus in sphaeram<note>spher. GRV sper. K</note> inligavit, effecit<note>efficit K<hi rend="sup">1</hi> </note> idem quod ille, qui in Timaeo<note>timeo X <hi rend="italic">Tim. p.39</hi> </note> mundum aedificavit, Platonis deus, ut tarditate et celeritate dissimillimos motus una regeret conversio. quod si in hoc mundo fieri sine deo non potest, ne in sphaera<note>spher. GRV sper. K</note> quidem eosdem motus Archimedes sine<note>sine<figure/> V</note> divino ingenio<note>ne<figure/> V</note> potuisset imitari. </p> </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

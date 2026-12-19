@@ -1,0 +1,32 @@
+id: marcus-junius-nipsus-fluminis-varatio-and-podismus-p6-rule
+title: Does an even number n give a right triangle with cathetus n and base (n/2)^2 - 1?
+statement: For every even n >= 4, (n/2)^2 - 1 > 0 and n^2 + ((n/2)^2-1)^2 is the square of a whole number.
+kind: yes-no
+date:
+  earliest: 101
+  latest: 300
+  note: Composition date of the text (catalog marcus-junius-nipsus-fluminis-varatio-and-podismus). Nothing is known of Nipsus beyond the heading "Incipit Marci Iuni Nipsi liber II feliciter". The common opinion places the text in the 2nd century CE (Schindel 1992, as cited by German Wikipedia), which puts its earliest plausible date inside this project's scope; the upper bound is a rough …
+source:
+  text: marcus-junius-nipsus-fluminis-varatio-and-podismus
+  author: Marcus Junius Nipsus
+  work: Marcus Junius Nipsus, Fluminis varatio, Limitis repositio and Podismus (surveying geometry)
+  locus: Podismus 6
+  citation: "Marcus Junius Nipsus, Fluminis varatio, Limitis repositio and Podismus (surveying geometry), Podismus 6. Edition named in the catalog: Blume, F., K. Lachmann and A. Rudorff (eds.) Gromatici veteres. Die Schriften der römischen Feldmesser, vol. I. Berlin, 1848, pp. 285-301. Read in guillaumin-1996-car-iii-Balbus96_2_1.pdf.txt."
+  witness: The illustrated manuscripts of the Corpus Agrimensorum; Lachmann could use the Codex Arcerianus (Wolfenbüttel, 6th-7th century) for part of the text, the rest surviving only in later manuscripts.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^2 + ((n/2)^2 - 1)^2 = ((n/2)^2 + 1)^2; Heron, Geometrica (method of Plato) Checked in Lean (OldestOpen.Listed.r3u47.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u47.c10
+  resolution: OldestOpen.Listed.r3u47.c10_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. n = 2 is left out: it gives base 0. The cited words give no hypotenuse; the proof uses (n/2)^2 + 1. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind puts the hypotenuse h before the triangles (exists h, forall triangles), which is vacuous and omits b>0; main states the rule (R5/R2). A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

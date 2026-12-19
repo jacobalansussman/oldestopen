@@ -1,0 +1,32 @@
+id: "epaphroditus-and-vitruvius-rufus-geometry-19c-steps"
+title: "Working: Sum of the heptagon numbers from one up to 10: double the tenth, add 10, multiply by 11 and take a …"
+statement: "Each of these steps, as the text states it, holds: (1) CCXXXV. hoc duco bis, fit CCCCLXX [235*2 = 470] (§19); (2) adicio ipsum, fit CCCCLXXX [470 + 10 = 480] (§19); (3) duco per unum plus et partior per partem sextam, fit DCCCCXXXX [480*11/6 = 880] (§19); (4) numerum datum in trigonum fit LV. adicis ad DCCCLXXX, fit DCCCCXXXV [880 + 55 = 935] (§19); (5) Bi sine lateribus, deduces et fit DCCCXXY [880 - 55 = 825] (§19)."
+kind: "yes-no"
+date:
+  earliest: 101
+  latest: 350
+  note: "Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. \"Vitruvius Rufus\" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …"
+source:
+  text: "epaphroditus-and-vitruvius-rufus-geometry"
+  author: "\"Epaphroditus\" and \"Vitruvius Rufus, architect\" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)"
+  work: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum"
+  locus: "§19"
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §19. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: "Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit \"incipit Aprofiditi feliciter et Betrubi Rufi architectonis\"; excerpts also survive in later geometrical manuscripts described by Bubnov."
+  original: "Ab asse usque X in eptagonum. numerum datum in eptagonum fit\nCCXXXV. hoc duco bis, fit CCCCLXX. adicio ipsum, fit CCCCLXXX.\nduco per unum plus et partior per partem sextam, fit DCCCCXXXX.\nSi cum lateribus dixerit, numerum datum in trigonum fit LV. adicis\n\n)4*\n=== page 219 ===\n— 212 —\n\nad DCCCLXXX, fit DCCCCXXXV. Bi sine lateribus, deduces et fit\nDCCCXXY."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r039_steps_true)."
+  year: null
+  note: "Problem: Sum of the heptagon numbers from one up to 10: double the tenth, add 10, multiply by 11 and take a sixth, 880; 'with sides' add the triangular 55, 'without sides' take it away."
+lean:
+  statement: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r039_steps"
+  resolution: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r039_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the first total is printed DCCCCXXXX (940) in the OCR but DCCCLXXX (880) in the next sentence Listed by one reader in December 2026; the attribution and the status have not been checked independently."

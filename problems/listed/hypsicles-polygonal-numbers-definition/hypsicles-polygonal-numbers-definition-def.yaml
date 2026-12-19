@@ -1,0 +1,53 @@
+id: hypsicles-polygonal-numbers-definition-def
+title: Is the sum of numbers from the unit in equal difference a polygonal number?
+statement: For every difference d >= 1 and number of terms n >= 1, the sum 1 + (1+d) + ... + (1+(n-1)d) is the polygonal number with d+2 angles and side n, i.e. twice the sum equals n((d)(n-1)+2) (triangular for d = 1, square for d = 2, pentagonal for d = 3).
+kind: yes-no
+date:
+  earliest: -175
+  latest: -120
+  note: Composition date of the text (catalog hypsicles-polygonal-numbers-definition). Dated with Hypsicles (c. 190-120 BCE per MacTutor); the work it came from is unknown.
+source:
+  text: hypsicles-polygonal-numbers-definition
+  author: Hypsicles of Alexandria
+  work: Hypsicles, definition of polygonal numbers (fragment quoted by Diophantus)
+  locus: quoted in Diophantus, On Polygonal Numbers (Tannery I pp. 470-472)
+  citation: "Hypsicles, definition of polygonal numbers (fragment quoted by Diophantus), quoted in Diophantus, On Polygonal Numbers (Tannery I pp. 470-472). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis, 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Diophantus, On Polygonal Numbers (date of Diophantus uncertain, usually placed c. 250 CE), which quotes the definition under Hypsicles's name.
+  original: |-
+    Demonstratum quoque est quod ab Hypsicle in
+    definitione dictum fuit, nempe: ‘Si sint numeri ab
+    unitate in aequali differentia quotlibet, et unitas re-
+
+    1) Lemma I.
+
+    12 ic.) ἴσός ἐστι Ba. 12/13 συναμφοτέρῳ A. 18 ἡ] Ba add.
+    τούτου. 14 τοὺς om. Ba. 15 εἰσι Ba. 16 Ante μονάδα,
+    Ba add. τὴν. 19 ἐστι Ba (item p. 472, 1). 23 yovíag|
+    πλευρὰν AB,. μείξων τῇ OK] uiv τῆς ow AB, τῇ OK μεί-
+    o» Ba. 24 τοῦ] τὸ AB, τῷ Ba. 25 τῶν ἐκτεϑέντων Ba,
+    τῆς ἐκτεϑείσης AB.
+    === page 490 ===
+    412 ΠΕΡῚ IIOATT'ONSN APIOMQN.
+
+    ἐστὶν (ζτρίγωνος, δυάδος δέν, τετράγωνος, τριάδος δέ,
+    πεντάγωνος" λέγεται δὲ τὸ πλῆϑος τῶν γωνιῶν κατὰ
+    τὸν δυάδι μείξονα τῆς ὑπεροχῆς, πλευραὶ δὲ αὐτῶν τὸ
+    πλῆϑος τῶν ἐχτεϑέντων σὺν τῇ μονάδι.᾽
+
+    5 — "O8c …
+  translation: "It has also been demonstrated what was said by Hypsicles in his definition: if there are numbers from the unit in equal difference, as many as you like, and the difference is the unit, the sum of all is triangular; if 2, square; if 3, pentagonal; the number of angles is called after the number greater by 2 than the difference, and the side is the number of the terms set out, with the unit."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: proved by Diophantus in the same text (On Polygonal Numbers, after prop. 5); n-th a-gonal number n[2+(n-1)(a-2)]/2 Checked in Lean (OldestOpen.Listed.r4u05.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u05.c30
+  resolution: OldestOpen.Listed.r4u05.c30_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The polygonal number with a angles and side n is taken by its closed form n((a-2)(n-1)+2)/2, which Diophantus derives in the same text; Hypsicles' words are themselves the definition. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u05.c30_equiv)."

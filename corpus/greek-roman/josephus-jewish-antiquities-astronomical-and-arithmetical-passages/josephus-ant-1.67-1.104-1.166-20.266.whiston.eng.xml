@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+	<title>Antiquities of the Jews</title>
+	<author xml:lang="lat">Flavius Josephus</author>
+	<editor role="translator">William Whiston</editor>     
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>David Smith</name>
+        </respStmt>
+    <funder n="org:Tufts" >Tufts University</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="1997-12-01" cert="medium">Perseus 3.0</date>
+        <idno type="filename">tlg0526.tlg001.perseus-eng2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p> 
+        </availability>
+      </publicationStmt>
+     
+      <sourceDesc>
+	<biblStruct>
+	  <monogr>
+	    <title>The Works of Flavius Josephus</title>
+	    <author xml:lang="lat">Flavius Josephus</author>
+	    <editor role="translator">William Whiston</editor>     
+	    <imprint>
+	      <pubPlace>Auburn and Rochester, NY</pubPlace>
+	      <publisher>Alden and Beardsley</publisher>
+	      <date>1856</date>
+	    </imprint>
+	  </monogr>
+	  <ref target="https://archive.org/details/worksofflaviusj00joseuoft/page/26/mode/2up">Internet Archive</ref>
+	</biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    
+    <encodingDesc>
+      <refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+).(\w+)"
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" n="section">
+          <p>This pointer pattern extracts book and section.</p>
+        </cRefPattern>
+        <cRefPattern matchPattern="(\w+)"
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" n="book">
+          <p>This pointer pattern extracts book.</p>
+        </cRefPattern>
+      </refsDecl>
+      
+      <!--<refsDecl>
+	<state delim="." unit="book"/>
+	<state unit="section"/>
+      </refsDecl>
+      <refsDecl>
+	<state delim="." unit="book"/>
+	<state delim="." n="chunk" unit="Whiston_chapter"/>
+	<state unit="Whiston_section"/>
+      </refsDecl>-->
+        <refsDecl xml:id="CTS">
+      <citeStructure match="/TEI/text/body" use="@xml:base">
+        <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+          <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+        </citeStructure>
+      </citeStructure>
+    </refsDecl>
+</encodingDesc>
+    
+    <profileDesc>
+      <langUsage>
+	<language ident="eng">English</language>
+	<language ident="grc">Greek</language>
+        <language ident="xgreek">Transliterated Greek</language>
+        <language ident="xhebrew">Transliterated Hebrew</language>
+      </langUsage>
+    </profileDesc>
+    
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2024-09-26" who="Lisa Cerrato">EpiDoc and CTS Conversion</change>
+<change when="2011-01-08" who="gcrane">small fixes</change>
+<change when="2011-01-05" who="gcrane">improvements to the quotation marks</change>
+<change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+<change when="2009-01-29" who="lcerrato">fixed duplicated note and added accurate one</change>
+<change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+<change when="2005-07-25" who="packel">Converted to XML</change>
+<change when="2005-03-30" who="packel">fixed milestone units</change>
+<change when="2004-05-12" who="dasmith">Treat book headings as annotations.</change>
+<change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+<change when="2003-05-21" who="lcerrato">two notes were conflated in section 208: restored according to email report and taking out wrong phrases</change>
+<change when="2000-03-15" who="amahoney">remove spurious empty notes</change>
+<change when="2000-03-08" who="dasmith">Funded by Tufts, not NEH.</change>
+<change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+<change when="2000-03-01" who="dasmith">Moved unnecessary initial header to TEI header.</change> 
+<change when="2000-01-31" who="dasmith">Use ED attribute in STATE.</change> 
+  <change when="1999-11-18" who="lcerrato">fixed typo</change> 
+  <change when="1999-10-21" who="dasmith">Made book headers HEADs.</change> 
+  <change when="1999-08-04" who="dasmith">Mark chunking milestones.</change> 
+  <change when="1999-07-20" who="dasmith">Regularized resDecl</change> 
+  <change when="1997-11-25" who="textgod">Fixed Greek word.</change> 
+<change when="1997-11-24" who="textgod">Added to repository. Passed SGML parse.</change>   </revisionDesc>
+</teiHeader>
+  
+<!-- Oldest Open excerpt: Whiston's English of Antiquitates Iudaicae, Perseus sections 1.67 (= Niese 1.67-71), 1.104 (= 1.104-108), 1.166 (= 1.166-168) and 20.266 (= 20.266-268), copied verbatim from canonical-greekLit data/tlg0526/tlg001/tlg0526.tlg001.perseus-eng2.xml with its teiHeader; only the book div open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2" n="1">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2:1" n="67"> <milestone n="3" unit="Whiston_section"/><p>Now Adam, who was the first man, and made out of the earth, (for
+our discourse must now be about him,) after Abel was slain, and Cain fled
+away, on account of his murder, was solicitous for posterity, and had a
+vehement desire of children, he being two hundred and thirty years old;
+after which time he lived other seven hundred, and then died. He had indeed
+many other children, <note resp="editor">The
+number of Adam’s children, as says the old tradition was thirty-three sons,
+and twenty-three daughters.</note>
+but Seth in particular. As for the rest, it would be tedious to name them;
+I will therefore only endeavor to give an account of those that proceeded
+from Seth. Now this Seth, when he was brought up, and came to those years
+in which he could discern what was good, became a virtuous man; and as
+he was himself of an excellent character, so did he leave children behind
+him who imitated his virtues. <note resp="editor">The
+number of Adam’s children, as says the old tradition was thirty-three sons,
+and twenty-three daughters.</note>
+All these proved to be of good dispositions. They also inhabited the same
+country without dissensions, and in a happy condition, without any misfortunes
+falling upon them, till they died. They also were the inventors of that
+peculiar sort of wisdom which is concerned with the heavenly bodies, and
+their order. And that their inventions might not be lost before they were
+sufficiently known, upon Adam’s prediction that the world was to be destroyed
+at one time by the force of fire, and at another time by the violence and
+quantity of water, they made two pillars, <note resp="editor">Of Josephus’s mistake here, when he took Seth the son of Adam, for Seth
+or Sesostris, king of <placeName key="tgn,7016833">Egypt</placeName>, the erector of this pillar in the land of
+Siriad, see Essay on the Old Testament, Appendix, p. 159, 160. Although
+the main of this relation might be true, and Adam might foretell a conflagration
+and a deluge, which all antiquity witnesses to be an ancient tradition;
+nay, Seth’s posterity might engrave their inventions in astronomy on two
+such pillars; yet it is no way credible that they could survive the deluge,
+which has buried all such pillars and edifices far under ground in the
+sediment of its waters, especially since the like pillars of the Egyptian
+Seth or Sesostris were extant after the flood, in the land of Siriad, and
+perhaps in the days of Josephus also, as is shown in the place here referred
+to.</note>
+the one of brick, the other of stone: they inscribed their discoveries
+on them both, that in case the pillar of brick should be destroyed by the
+flood, the pillar of stone might remain, and exhibit those discoveries
+to mankind; and also inform them that there was another pillar of brick
+erected by them. Now this remains in the land of Siriad to this day.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2:1" n="104"> <milestone n="9" unit="Whiston_section"/><p>Now when Noah had lived three hundred and fifty years after the Flood,
+and that all that time happily, he died, having lived the number of nine
+hundred and fifty years. But let no one, upon comparing the lives of the
+ancients with our lives, and with the few years which we now live, think
+that what we have said of them is false; or make the shortness of our lives
+at present an argument, that neither did they attain to so long a duration
+of life, for those ancients were beloved of God, and [lately] made by God
+himself; and because their food was then fitter for the prolongation of
+life, might well live so great a number of years: and besides, God afforded
+them a longer time of life on account of their virtue, and the good use
+they made of it in astronomical and geometrical discoveries, which would
+not have afforded the time of foretelling [the periods of the stars] unless
+they had lived six hundred years; for the great year is completed in that
+interval. Now I have for witnesses to what I have said, all those that
+have written Antiquities, both among the Greeks and barbarians; for even
+Manetho, who wrote the Egyptian History, and Berosus, who collected the
+Chaldean Monuments, and Mochus, and Hestieus, and, besides these, Hieronymus
+the Egyptian, and those who composed the Phoenician History, agree to what
+I here say: Hesiod also, and Hecatseus, Hellanicus, and Acusilaus; and,
+besides these, Ephorus and <placeName key="tgn,2012948">Nicolaus</placeName> relate that the ancients lived a thousand
+years. But as to these matters, let every one look upon them as he thinks
+fit.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2:1" n="166"> <milestone n="2" unit="Whiston_section"/><p>For whereas the Egyptians were formerly addicted to different customs,
+and despised one another’s sacred and accustomed rites, and were very angry
+one with another on that account, <placeName key="tgn,1028256">Abram</placeName> conferred with each of them, and,
+confuting the reasonings they made use of, every one for their own practices,
+demonstrated that such reasonings were vain and void of truth: whereupon
+he was admired by them in those conferences as a very wise man, and one
+of great sagacity, when he discoursed on any subject he undertook; and
+this not only in understanding it, but in persuading other men also to
+assent to him. He communicated to them arithmetic, and delivered to them
+the science of astronomy; for before <placeName key="tgn,1028256">Abram</placeName> came into <placeName key="tgn,7016833">Egypt</placeName> they were unacquainted
+with those parts of learning; for that science came from the Chaldeans
+into <placeName key="tgn,7016833">Egypt</placeName>, and from thence to the Greeks also.</p></div>
+</div>
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2" n="20">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-eng2:20" n="266"> <milestone n="2" unit="Whiston_section"/><p>And now it will not be perhaps an invidious thing, if I treat briefly
+of my own family, and of the actions of my own life <note resp="editor">See the Life at the beginning of the volume.</note>
+while there are still living such as can either prove what I say to be
+false, or can attest that it is true; with which accounts I shall put an
+end to these Antiquities, which are contained in twenty books, and sixty
+thousand verses. And if God permit me, I will briefly run over this war
+<note resp="editor">What Josephus here declares his intention to do, if God permitted, to give
+the public again an abridgement of the Jewish War hear of it elsewhere,
+whether he performed what he now intended or not. Some of the reasons of
+this design of his might possibly be, his observation of the many errors
+he had been guilty of in the two first of those seven books of the War,
+which were written when he was comparatively young, and less acquainted
+with the Jewish antiquities than he now was, and in which abridgement we
+might have hoped to find those many passages which himself, as well as
+those several passages which others refer to, as written by him, but which
+are not extant in his present works. However, since many of his own references
+to what he had written elsewhere, as well as most of his own errors, belong
+to such early times as could not well come into this abridgement of the
+Jewish War; and since none of those that quote things not now extant in
+his works, including himself as well as others, ever cite any such abridgement;
+I am forced rather to suppose that he never did publish any such work at
+all; I mean, as distinct from his own Life, written by himself, for an
+appendix to these Antiquities, and this at least seven years after these
+Antiquities were finished. Nor indeed does it appear to me that Josephus
+ever published that other work here mentioned, as intended by him for the
+public also: I mean the three or four books concerning God and his essence,
+and concerning the Jewish laws; why, according to them, some things were
+permitted the Jews, and others prohibited; which last seems to be the same
+work which Josephus had also promised, if God permitted, at the conclusion
+of his preface to these Antiquities; nor do I suppose that he ever published
+any of them. The death of all his friends at court, Vespasian, Titus, and
+Domitian, and the coming of those he had no acquaintance with to the crown,
+I mean Nerva and Trajan, together with his removal from Rome to Judea,
+with what followed it, might easily interrupt such his intentions, and
+prevent his publication of those works.</note>,
+and to add what befell them further to that very day, the 13th of Domitian,
+or A.D. 03, is not, that I have observed, taken distinct notice of by any
+one; nor do we ever again, with what befell us therein to this very day,
+which is the thirteenth year of the reign of Caesar Domitian, and the fifty-sixth
+year of my own life. I have also an intention to write three books concerning
+our Jewish opinions about God and his essence, and about our laws; why,
+according to them, some things are permitted us to do, and others are prohibited.</p></div>
+</div></div>
+</body></text></TEI>

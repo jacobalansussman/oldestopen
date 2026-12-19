@@ -1,0 +1,32 @@
+id: pythagoras-testimonia-plut-qc
+title: Given two figures, can one apply a third equal to the one and similar to the other?
+statement: Given two rectilineal figures, each a nonempty finite union of non-degenerate triangles, there is a similarity (ratio k > 0) whose images of the second figure's vertices are constructible from all given vertices and which carries the second figure onto a figure of the same area as the first.
+kind: construction
+date:
+  earliest: -540
+  latest: -490
+  note: Composition date of the text (catalog pythagoras-testimonia). Pythagoras lived c. 570 to c. 495 BCE and moved from Samos to Croton around 530 BCE. He left no writings; the range is his period of teaching.
+source:
+  text: pythagoras-testimonia
+  author: Pythagoras of Samos
+  work: Pythagoras of Samos, mathematical discoveries (testimonia)
+  locus: Plutarch, Quaest. conv. VIII.2.4 (720a)
+  citation: "Pythagoras of Samos, mathematical discoveries (testimonia), Plutarch, Quaest. conv. VIII.2.4 (720a). Edition named in the catalog: Diels, H. and Kranz, W. Die Fragmente der Vorsokratiker, 6th ed., vol. I, ch. 14 (Pythagoras). Berlin: Weidmann, 1951."
+  witness: "The attributions of particular theorems are late: Vitruvius IX preface (1st century BCE) links the sacrifice story to the 3-4-5 triangle; Plutarch, Athenaeus and Diogenes Laertius (VIII.12) quote the verses of Apollodorus 'the calculator' on the sacrifice; Proclus, Commentary on Euclid I (5th century CE) gives the theorem (426), the rule for right-angled triangles in whole numbers (428.7-21), and the summary statement (65.15-21)."
+  original: "ἐπὶ τούτοις ῥηθεῖσιν ἠξίουνem. M: ἠξίου κἀμὲκἀμὲ *: καὶ ἐμὲ συμβαλέσθαι [tlnum 20] τι πρὸς τὸν λόγον αὐτοῖς. ἐγὼ δὲ τὰς μὲν εἰρημένας δόξας ὡς ἰθαγενεῖς καὶ ἰδίας αὐτῶν ἐκείνων ἐπῄνεσα καὶ τὸ εἰκὸς ἔφην ἔχειν ἱκανῶς· ὅπως δʼ εἶπον ἑαυτῶν μὴ καταφρονῆτε μηδʼ ἔξω βλέπητε παντάπασιν, ἀκούσατε τὸν μάλιστα παρὰ [tlnum 25] τοῖς καθηγηταῖς ἡμῶν εὐδοκιμοῦντα περὶ τούτου [stephpage 720a] λόγον. ἔστι γὰρ ἐν τοῖς γεωμετρικωτάτοις θεωρήμασι, μᾶλλον δὲ προβλήμασι, τὸ δυεῖν εἰδῶν δοθέντων ἄλλο τοίἰονἄλλο τρίτον] ἀλλότριον mei τρίτον παραβάλλειν τῷ μὲν ἴσον τῷ δʼ ὅμοιον· ἐφʼ ᾧ καί φασιν ἐξευρεθέντι θῦσαι τὸν Πυθαγόραν. πολὺ γὰρ ἀμέλει γλαφυρώτερον τοῦτο [tlnum 5] καὶ μουσικώτερον ἐκείνου τοῦ θεωρήματος, ὃὃ …"
+  translation: "For among the most geometrical theorems, or rather problems, is this: two figures being given, to apply a third, equal to the one and similar to the other; on finding which they say Pythagoras sacrificed. It is much more elegant and musical than that theorem in which he showed the hypotenuse equal in square to the sides about the right angle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements VI.25"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r1u03.c28
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Elements VI.25; true, but not proved here (needs constructibility of a mean proportional of areas). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind restricts figures to convex hulls of finite vertex sets (convex only) with other nondegeneracy; 'two figures being given' covers any rectilineal figure (R3); main unchanged and still has no proof. A fresh independent statement is still needed."

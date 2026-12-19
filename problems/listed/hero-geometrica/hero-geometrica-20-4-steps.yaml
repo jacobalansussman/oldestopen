@@ -1,0 +1,32 @@
+id: "hero-geometrica-20-4-steps"
+title: "Working: Segment greater than a semicircle with base 24, height 16: the rest of the diameter is 144/16 = 9 …"
+statement: "Each of these steps, as the text states it, holds: (1) Grundlinie x Höhe = 384 [24*16 = 384] (20.4); (2) 11 x 384 = 4224 [11*384 = 4224] (20.4); (3) 12 x 12 = 144 [12*12 = 144] (20.4); (4) 144 : 16 = 9 [144/16 = 9] (20.4); (5) 25 x 25 = 625, 625 x 11 = 6875 [25*25*11 = 6875] (20.4); (6) 1/14 x 6875 = 491 1/14 [6875/14 = 491 + 1/14] (20.4); (7) 24 + 9 = 33, 1/2 = 16 1/2 [(24 + 9)/2 = 16 + 1/2] (20.5); (8) 16 1/2 x 9 = 148 1/2 [(16 + 1/2)*9 = 148 + 1/2] (20.5); (9) 1/14 x 144 = 10 2/7 [144/14 = 10 + 2/7] (20.5); (10) 576 + 324 = 900, V900 = 30 [sqrt(24*24 + 4*9*9) = 30] (20.6)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "20.4-7 (p. 364-368)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 20.4-7 (p. 364-368). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei ein Abschnitt größer  Ein  anderer. Abschnitt 4\n als ein Halbkreis, die Grund-  größer als ein Halbkreis, des-\n linie — 24 Fuß, die Höhe =  sen Grundlinie — 24 Schoi-\n 16 Fuß; zu finden dessen  nien;zufinden dessenFlächen-\n Flächeninhalt. Ich mache so: sinhalt. Mache so: es sei die\n Grundlinie >< Höhe = 384  Hóhe dureh den Mittelpunkt\n Fuß, 11 >< 384 Fuß = 4224  senkrecht auf die Grundlinie\n Fuß, i x 4224 Fuß =  gezogen und sei gemessen —\n 30157, Fuß; so viel wird  16 Schoinien; man ergänze\n der Flächeninhalt sein.**)  10 den Kreis und verlängere die\n  Höhe; sie halbiere die Grund-\n  linie, so daß jedes Stück —\n  12 Schoinien. 12x12 =\n  144, 144:16 der Hóhe — 9;\n  15 so viel Schoinien …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r127_steps_true)."
+  year: null
+  note: "Problem: Segment greater than a semicircle with base 24, height 16: the rest of the diameter is 144/16 = 9, diameter 25; circle 625 x 11 / 14 = 491 1/14; the small segment (24, 9) 158 1/14; the greater 332 13/14 ...; arcs from root of 576 + 324 = 900."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r127_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r127_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the feet column uses the wrong rule 11bh/14 (Heiberg); several results garbled Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

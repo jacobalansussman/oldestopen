@@ -1,0 +1,39 @@
+id: theon-of-smyrna-expositio-a33
+title: Does the sum of doubles, when prime, times the last double make a perfect number?
+statement: For every k, if 1 + 2 + ... + 2^k is prime, then (1 + 2 + ... + 2^k) x 2^k is perfect (equal to the sum of its proper divisors).
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.45 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.45 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    ποιεῖ τὸν Ϛ΄. γεννῶνται δὲ οἱ τέλειοι τοῦτον τὸν τρό-
+    κον. ἐὰν ἐκθώμεθα τοὺς ἀπὸ μονάδος διπλασίους καὶ
+    συντιθῶμεν αὐτούς, μέχρις οὗ ἂν γένηται πρῶτος καὶ
+
+    ἀσύνθετος ἀριθμός, καὶ τὸν ἐκ τῆς συνθέσεως ἐπὶ τὸν
+    ἔσχατον τῶν συντιθεμένων πολλαπλασιάσωμεν, ὁ ἀπο-
+    γεννηθεὶς ἔσται τέλειος. οἷον ἐκκείσθωσαν διπλάσιοι
+  translation: "Perfect numbers are generated this way: if we set out the doubles from the monad and add them until a prime and incomposite number arises, and multiply the sum by the last of those added, the product will be perfect."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid IX.36 Checked in Lean (OldestOpen.Listed.r3u41.c42_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c42
+  resolution: OldestOpen.Listed.r3u41.c42_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Euclid IX.36. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c42_equiv)."

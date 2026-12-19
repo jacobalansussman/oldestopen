@@ -1,0 +1,32 @@
+id: natyasastra-prosody-metre-counts-total-steps
+title: "Working: The total number of (even, sama) metres of all classes from ukta (1 syllable) to utkrti (26) is 13 …"
+statement: "Each of these steps, as the text states it, holds: (1) tisraḥ koṭayo daśa ... sahasrāṇāṃ śatāni catvāriṃśat ... dve ... sahasrāṇi daśa … [2+4+8+16+32+64+128+256+512+1024+2048+4096+8192+16384+32768+65536+131072+262144+524288+1048576+2097152+4194304+8388608+16777216+33554432+67108864 = 130000000+4200000+17000+700+26] (14.81-83)."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 500
+  note: "Composition date of the text (catalog natyasastra-prosody-metre-counts). Wikipedia summarizes the scholarly estimates: Lidova dates the first complete compilation to between 200 BCE and 200 CE, and other estimates range from 500 BCE to 500 CE. Kane held that the text was altered and expanded between the 3rd and 8th centuries CE, and it was revised in 9th-century …"
+source:
+  text: natyasastra-prosody-metre-counts
+  author: Bharata (traditional attribution)
+  work: Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules
+  locus: NS 14.80-83
+  citation: "Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules, NS 14.80-83. Edition named in the catalog: Ramakrishna Kavi, M. and others (eds.) Natyasastra with the Commentary of Abhinavagupta. 4 vols. Gaekwad's Oriental Series 36, 68, 124, 145. Baroda: Oriental Institute, 1926-1964. The metre chapter (ch. 14, with the counts and variant readings) is in vol. 2 (GOS 68, 1934)."
+  witness: Manuscripts of several recensions, which differ in chapter numbering (not individually checked here). The work was commented on by Abhinavagupta in Kashmir (Abhinavabharati, c. 1000 CE).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.NatyasastraProsodyMetreCounts.r004_steps_true).
+  year: null
+  note: "Problem: The total number of (even, sama) metres of all classes from ukta (1 syllable) to utkrti (26) is 13 koti, 42 lakh, 17 thousand, 7 hundred and 26."
+lean:
+  statement: OldestOpen.Calc.NatyasastraProsodyMetreCounts.r004_steps
+  resolution: OldestOpen.Calc.NatyasastraProsodyMetreCounts.r004_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: counts for classes 1-5 (2..32) are not stated in the text but are included in the total; equals 2^27-2 Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

@@ -1,0 +1,56 @@
+id: bm-13901-13-problem
+title: Which two squares have areas summing to 0;28 20, one side a quarter of the other?
+statement: |
+  Two squares with sides c1 and c2: the areas added together make 0;28 20 (= 17/36), and one side is a quarter of the
+  other, c2 = c1/4. Find the sides. As formalized: exactly one pair of positive rational numbers (c1, c2) has
+  c1² + c2² = 17/36 and c2 = c1/4, namely c1 = 0;40 (= 2/3), c2 = 0;10 (= 1/6).
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 13, obv. ii 36-37"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 36-37 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 36. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma 28.20
+    o ii 37. mi-it-har-tum ra-bi-a-at mi-it-ha-ar-tim
+  translation: |
+    I summed the areas of my two square-sides and (it was) 0;28 20.
+    A square-side was a quarter of the (other) square-side.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Both conditions are in the words: the two areas summed make 28.20, and "a square-side is a quarter of the
+    square-side". Reading 28.20 as 0;28 20 follows Robson's place values (the tablet writes none), and the question
+    "find the sides" is the implicit question of the Old Babylonian problem format, not written out.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P13Problem_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    With c2 = c1/4 the condition becomes (17/16) c1² = 17/36, so (3 c1 − 2)(3 c1 + 2) = 0 and the only positive
+    solution is c1 = 2/3, c2 = 1/6. The tablet's procedure reaches the same sides (bm-13901-13-steps). No print
+    edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P13Problem
+  resolution: OldestOpen.BM13901.P13Problem_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;28 20 = 17/36, 0;40 = 2/3, 0;10 = 1/6.
+
+  The text says only that one side is a quarter of the other. The pair is ordered with c1 the larger side, as in the
+  answer, which calls 0;40 the first side and 0;10 the second; the unordered reading gives the same two sides. The
+  positivity conditions matter: (−2/3, −1/6) also satisfies the equations. Lines obv. ii 36-37 are undamaged.

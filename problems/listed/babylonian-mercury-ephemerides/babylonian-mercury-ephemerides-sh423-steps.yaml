@@ -1,0 +1,32 @@
+id: "babylonian-mercury-ephemerides-sh423-steps"
+title: "Working: Computed dates and longitudes of Mercury's first and last visibility as evening star (A, B) and as …"
+statement: "Each of these steps, as the text states it, holds: (1) C 21 6 40 / D 9 6 40 / 18 [21 + 6/60 + 40/3600 + 18 = 30 + 9 + 6/60 + 40/3600] (rev. 10 (Kugler p. 197 table)); (2) C 18 50 / D 0 50 / 42 [18 + 50/60 + 42 = 60 + 50/60] (rev. 12); (3) C 6 46 40 / D 24 46 40 / 18 [6 + 46/60 + 40/3600 + 18 = 24 + 46/60 + 40/3600] (rev. 13); (4) C 5 40 / D 17 40 / 12 [5 + 40/60 + 12 = 17 + 40/60] (rev. 22)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-mercury-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-mercury-ephemerides"
+  author: null
+  work: "Babylonian Mercury ephemerides (ACT 300-315 and later additions)"
+  locus: "Kugler 1907 pp. 197-200, SH. 423 (81-7-6) reverse, cols. A-D, SE 145-153"
+  citation: "Babylonian Mercury ephemerides (ACT 300-315 and later additions), Kugler 1907 pp. 197-200, SH. 423 (81-7-6) reverse, cols. A-D, SE 145-153. Edition named in the catalog: Kugler, F. X. Sternkunde und Sterndienst in Babel. I. Buch. Münster: Aschendorff, 1907 (first edition of ACT 301 = BM 45980 and ACT 302 = BM 34585 + Sp. II 59). Read in kugler-1907-sternkunde-und-sterndienst-in-babel-1.pdf.txt."
+  witness: "About 20 tablets, Ossendrijver (2026) nos. 103-121 and 212 as cited in the eBL, among them BM 48147, BM 37179, BM 42736 and the early BM 36651+ (+) 37162; CDLI links about 15 records to ACT nos. 300-315."
+  original: "SH. 423 (81-7-6).\n\nFragment einer großen Tafel über berechnete heliakisehe Auf und Unter\n\nersten [Hilfte des 2. Jahrh. v. CI\n\ntaus dl\n\niickseite. Umschrift:\n\nnge des Merkur\n\nA: Heliakiseh B: Heliakı kischer An\nI\n\nam Ab\n\nse\nam Aben am Morgen\n\nUntergang CH\nd\n\nıkiseher I nterzung\n\nHel\n\nam Morgen\n\n9\n\nUG\n\nm.\n\n‘\n25.\n\n26.\n\n28.\n\nMM .. ... \"Be dR St 145 Dasa Dies | aa Sate’ Ahnu a 4°50\"\nane SE ane NU\ntrue. 1 545 40 nl Arahes, al nN Aurch-s. 26\nSubaty 21 2 26 40 X aldara ( APP) CP EN\n146 ol 1 a) he Il 146 Sine 116 Din ait? ai\nClad ee 2 2 20 Tisvit 3320 m Tisritn 20 4 22\nTobit tf Ge 20 2 Subatu 13 20 ( Sabatu 21 1 50\n147 Nisqunn 27 24 46 > 147 Slane 98 26 . DAT Sinmenmın 28 D 0\nChaba 13 a Ubu 2x 21 Tie …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianMercuryEphemerides.r003_steps_true)."
+  year: null
+  note: "Problem: Computed dates and longitudes of Mercury's first and last visibility as evening star (A, B) and as morning star (C, D), one row per event, for SE 145-153; last-visibility longitude = first-visibility longitude plus an amount set by the zodiacal sign."
+lean:
+  statement: "OldestOpen.Calc.BabylonianMercuryEphemerides.r003_steps"
+  resolution: "OldestOpen.Calc.BabylonianMercuryEphemerides.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Longitudes in degrees within signs; signs illegible in the OCR, values taken from Kugler's C/D comparison table (lines 12528-12541). Kugler's transcription is partly provisional and several dates and longitudes are corrupt; OCR of the scan is badly garbled. Obverse (from SE 133) illegible. Roughly 9 years x 4 columns of entries. Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

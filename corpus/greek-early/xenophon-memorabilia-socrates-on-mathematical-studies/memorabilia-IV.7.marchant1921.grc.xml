@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="grc">Ἀπομνημονεύματα</title>
+            <author>Xenophon</author>
+            <editor>Edgar Carew Marchant</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="1996">Perseus 2.0</date> 
+            <idno type="filename">tlg0032.tlg002.perseus-grc2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+               <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Xenophon</author>
+                  <title xml:lang="lat">Xenophontis opera omnia</title>
+                  <editor>Edgar Carew Marchant</editor>
+                  <edition>Editio Altera</edition>
+                  <imprint>
+                     <pubPlace>Oxford</pubPlace>
+                     <publisher>Clarendon Press</publisher>
+                     <date>1921</date>
+                     <date type="reprint">1971</date>
+                  </imprint>
+                  <biblScope unit="volume">2</biblScope>
+               </monogr>
+               <series>
+                  <title xml:lang="lat">Scriptorum classicorum bibliotheca Oxoniensis</title>
+               </series>
+               <ref target="https://archive.org/details/operaomniarecogn02xenouoft/page/7/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+               matchPattern="(\w+).(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter"
+               matchPattern="(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+               matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+         <refsDecl>
+            <refState unit="book" delim="."/>
+            <refState unit="chapter" delim="."/>
+            <refState unit="section"/>
+         </refsDecl>      
+       <!--  <refsDecl doctype="TEI.2">
+            <state unit="book"/>
+            <state unit="chapter"/>
+            <state unit="section"/>
+         </refsDecl>-->
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+     
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2016-03-08" who="Lisa Cerrato">bumped urn; CTS work</change>
+         <change when="2015-06-01" who="Thibault Clérice">initial CTS work</change>
+         <change when="1998-12-03" who="Lisa Cerrato">fixed pare/ras at 1.2.49 to pate/ras</change>
+         <change when="1992-08-11" who="das">changed chapters to div2's</change>
+         <change when="1992-07-01" who="das">inserted section and chapter tags and TEI header; CheckMarked</change>
+         <change when="1992-06-01" who="EM and WPM">chopped into files</change>
+      </revisionDesc>
+   </teiHeader>
+   
+   
+<!-- Excerpt for Oldest Open (xenophon-memorabilia-socrates-on-mathematical-studies): Xenophon, Memorabilia IV.7, the whole chapter (sections 1-10): Socrates on how far geometry (IV.7.2-3), astronomy (IV.7.4-7) and arithmetic (IV.7.8) should be studied, with the chapter's opening and close as context. Greek text of E. C. Marchant's Oxford Classical Text, vol. II, 2nd ed. (1921). Copied verbatim from PerseusDL canonical-greekLit data/tlg0032/tlg002/tlg0032.tlg002.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 111, 112 and 113; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0032.tlg002.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0032.tlg002.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source line 2190 -->
+         <div type="textpart" subtype="book" n="4">
+<!-- source lines 2677-2720 -->
+            <div type="textpart" subtype="chapter" n="7">
+               <div type="textpart" subtype="section" n="1">
+                  <p>
+                     <milestone ed="P" unit="para"/>ὅτι μὲν οὖν ἁπλῶς τὴν ἑαυτοῦ γνώμην ἀπεφαίνετο Σωκράτης πρὸς τοὺς ὁμιλοῦντας αὐτῷ, δοκεῖ μοι δῆλον ἐκ τῶν εἰρημένων εἶναι· ὅτι δὲ καὶ αὐτάρκεις ἐν ταῖς προσηκούσαις πράξεσιν αὐτοὺς εἶναι ἐπεμελεῖτο, νῦν τοῦτο λέξω. πάντων μὲν γὰρ ὧν ἐγὼ οἶδα μάλιστα ἔμελεν αὐτῷ εἰδέναι ὅτου τις ἐπιστήμων εἴη τῶν συνόντων αὐτῷ· ὧν δὲ προσήκει ἀνδρὶ καλῷ κἀγαθῷ εἰδέναι, ὅ τι μὲν αὐτὸς εἰδείη, πάντων προθυμότατα ἐδίδασκεν· ὅτου δὲ αὐτὸς ἀπειρότερος εἴη, πρὸς τοὺς ἐπισταμένους ἦγεν αὐτούς.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>ἐδίδασκε δὲ καὶ μέχρι ὅτου δέοι ἔμπειρον εἶναι ἑκάστου πράγματος τὸν ὀρθῶς πεπαιδευμένον. αὐτίκα γεωμετρίαν μέχρι μὲν τούτου ἔφη δεῖν μανθάνειν, ἕως ἱκανός τις γένοιτο, εἴ ποτε δεήσειε, γῆν μέτρῳ ὀρθῶς ἢ παραλαβεῖν ἢ παραδοῦναι ἢ διανεῖμαι ἢ ἔργον ἀποδείξασθαι· οὕτω δὲ τοῦτο ῥᾴδιον εἶναι μαθεῖν ὥστε τὸν προσέχοντα τὸν νοῦν τῇ μετρήσει ἅμα τήν τε γῆν ὁπόση ἐστὶν εἰδέναι καὶ ὡς μετρεῖται ἐπιστάμενον ἀπιέναι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>τὸ δὲ μέχρι τῶν δυσσυνέτων διαγραμμάτων γεωμετρίαν μανθάνειν ἀπεδοκίμαζεν. ὅ τι μὲν γὰρ ὠφελοίη ταῦτα, οὐκ ἔφη ὁρᾶν· καίτοι οὐκ ἄπειρός γε αὐτῶν ἦν· ἔφη δὲ ταῦτα ἱκανὰ εἶναι ἀνθρώπου βίον κατατρίβειν καὶ ἄλλων πολλῶν τε καὶ ὠφελίμων μαθημάτων ἀποκωλύειν.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="4">
+                  <p>ἐκέλευε δὲ καὶ ἀστρολογίας ἐμπείρους γίγνεσθαι, καὶ ταύτης μέντοι μέχρι τοῦ νυκτός τε ὥραν καὶ μηνὸς καὶ ἐνιαυτοῦ δύνασθαι γιγνώσκειν ἕνεκα πορείας τε καὶ πλοῦ καὶ φυλακῆς, καὶ ὅσα ἄλλα ἢ νυκτὸς ἢ μηνὸς ἢ ἐνιαυτοῦ πράττεται, πρὸς ταῦτʼ ἔχειν τεκμηρίοις χρῆσθαι, τὰς ὥρας τῶν εἰρημένων διαγιγνώσκοντας· καὶ ταῦτα δὲ ῥᾴδια εἶναι μαθεῖν παρά τε νυκτοθηρῶν καὶ κυβερνητῶν καὶ ἄλλων πολλῶν οἷς ἐπιμελὲς ταῦτα εἰδέναι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="5">
+                  <p>τὸ δὲ μέχρι τούτου ἀστρονομίαν μανθάνειν, μέχρι τοῦ καὶ τὰ μὴ ἐν τῇ αὐτῇ περιφορᾷ ὄντα, καὶ τοὺς πλάνητάς τε καὶ ἀσταθμήτους ἀστέρας γνῶναι, καὶ τὰς ἀποστάσεις αὐτῶν ἀπὸ τῆς γῆς καὶ τὰς περιόδους καὶ τὰς αἰτίας αὐτῶν ζητοῦντας κατατρίβεσθαι, ἰσχυρῶς ἀπέτρεπεν. ὠφέλειαν μὲν γὰρ οὐδεμίαν οὐδʼ ἐν τούτοις ἔφη ὁρᾶν· καίτοι οὐδὲ τούτων γε ἀνήκοος ἦν· ἔφη δὲ καὶ ταῦτα ἱκανὰ εἶναι κατατρίβειν ἀνθρώπου βίον καὶ πολλῶν καὶ ὠφελίμων ἀποκωλύειν.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="6">
+                  <p>ὅλως δὲ τῶν οὐρανίων, ᾗ ἕκαστα ὁ θεὸς μηχανᾶται, φροντιστὴν γίγνεσθαι ἀπέτρεπεν· οὔτε γὰρ εὑρετὰ ἀνθρώποις αὐτὰ ἐνόμιζεν εἶναι οὔτε χαρίζεσθαι θεοῖς ἂν ἡγεῖτο τὸν ζητοῦντα ἃ ἐκεῖνοι σαφηνίσαι οὐκ ἐβουλήθησαν. κινδυνεῦσαι δʼ ἂν ἔφη καὶ παραφρονῆσαι τὸν ταῦτα μεριμνῶντα οὐδὲν ἧττον ἢ Ἀναξαγόρας παρεφρόνησεν ὁ μέγιστον φρονήσας ἐπὶ τῷ τὰς τῶν θεῶν μηχανὰς ἐξηγεῖσθαι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="7">
+                  <p>ἐκεῖνος γὰρ λέγων μὲν τὸ αὐτὸ εἶναι πῦρ τε καὶ ἥλιον ἠγνόει ὅτι τὸ μὲν πῦρ οἱ ἄνθρωποι ῥᾳδίως καθορῶσιν, εἰς δὲ τὸν ἥλιον οὐ δύνανται ἀντιβλέπειν, καὶ ὑπὸ μὲν τοῦ ἡλίου καταλαμπόμενοι τὰ χρώματα μελάντερα ἔχουσιν, ὑπὸ δὲ τοῦ πυρὸς οὔ· ἠγνόει δὲ καὶ ὅτι τῶν ἐκ τῆς γῆς φυομένων ἄνευ μὲν ἡλίου αὐγῆς οὐδὲν δύναται καλῶς αὔξεσθαι, ὑπὸ δὲ τοῦ πυρὸς θερμαινόμενα πάντα ἀπόλλυται· φάσκων δὲ τὸν ἥλιον λίθον διάπυρον εἶναι καὶ τοῦτο ἠγνόει, ὅτι λίθος μὲν ἐν πυρὶ ὢν οὔτε λάμπει οὔτε πολὺν χρόνον ἀντέχει, ὁ δὲ ἥλιος πάντα τὸν χρόνον πάντων λαμπρότατος ὢν διαμένει.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="8">
+                  <p>ἐκέλευε δὲ καὶ λογισμοὺς μανθάνειν. καὶ τούτων δὲ ὁμοίως τοῖς ἄλλοις ἐκέλευε φυλάττεσθαι τὴν μάταιον πραγματείαν, μέχρι δὲ τοῦ ὠφελίμου πάντα καὶ αὐτὸς συνεσκόπει καὶ συνδιεξῄει τοῖς συνοῦσι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="9">
+                  <p>προέτρεπε δὲ σφόδρα καὶ ὑγιείας ἐπιμελεῖσθαι τοὺς συνόντας παρά τε τῶν εἰδότων μανθάνοντας ὅσα ἐνδέχοιτο, καὶ ἑαυτῷ ἕκαστον προσέχοντα διὰ παντὸς τοῦ βίου, τί βρῶμα ἢ τί πῶμα ἢ ποῖος πόνος συμφέροι αὐτῷ, καὶ πῶς τούτοις χρώμενος ὑγιεινότατʼ ἂν διάγοι· τοῦ γὰρ οὕτω προσέχοντος ἑαυτῷ ἔργον ἔφη εἶναι εὑρεῖν ἰατρὸν τὰ πρὸς ὑγίειαν συμφέροντα αὐτῷ μᾶλλον διαγιγνώσκοντα <del>αὑτοῦ</del>.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="10">
+                  <p>
+                     <milestone ed="P" unit="para"/>εἰ δέ τις μᾶλλον ἢ κατὰ τὴν ἀνθρωπίνην σοφίαν ὠφελεῖσθαι βούλοιτο, συνεβούλευε μαντικῆς ἐπιμελεῖσθαι. τὸν γὰρ εἰδότα διʼ ὧν οἱ θεοὶ τοῖς ἀνθρώποις περὶ τῶν πραγμάτων σημαίνουσιν οὐδέποτʼ ἔρημον ἔφη γίγνεσθαι συμβουλῆς θεῶν.
+</p>
+               </div>
+            </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

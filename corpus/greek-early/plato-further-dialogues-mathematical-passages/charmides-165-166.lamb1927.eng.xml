@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Charmides</title>
+<author>Plato</author>
+	<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1927</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">12</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/b2900049x_0012/page/n33/mode/2up?">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Chaerephon</persName></person>
+		<person><persName>Critias</persName></person>
+		<person><persName>Charmides</persName></person>
+	</particDesc>
+</profileDesc>
+		
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-06-07" who="Lisa Cerrato">EpiDoc and CTS conversion.</change>	
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): English translation of Plato, Charmides 165a-166e (W. R. M. Lamb, Plato in Twelve Volumes vol. XII, Loeb Classical Library, 1927), the Perseus sections 165-166, copied verbatim from canonical-greekLit data/tlg0059/tlg018/tlg0059.tlg018.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 108-110 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg018.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg018.perseus-eng2" type="translation" xml:lang="eng"> 
+<!-- source lines 432-482 -->
+<div type="textpart" subtype="section" resp="perseus" n="165">
+<said who="#Socrates" rend="merge"><p>But he says it in a rather riddling fashion, as a prophet would; for <q type="emph">Know thyself!</q> and <q type="emph">Be temperate!</q> are the same, as <milestone unit="page" resp="Stephanus" n="165"/><milestone unit="section" resp="Stephanus" n="165a"/> the inscription <note anchored="true" resp="Loeb">Throughout this passage there is allusion to the thought or wisdom implied in <foreign xml:lang="grc">σωφρονεῖν</foreign>, and here Critias seeks to identify <foreign xml:lang="grc">φρόνει</foreign> (<gloss>think well,</gloss> <gloss>be wise</gloss>) with <foreign xml:lang="grc">γνῶθι</foreign> (<gloss>know,</gloss> <gloss>understand</gloss>) in the inscription <foreign xml:lang="grc">γνῶθι σαυτόν</foreign> at <placeName key="perseus,Delphi" >Delphi</placeName>.</note> and I declare, though one is likely enough to think them different—an error into which I consider the dedicators of the later inscriptions fell when they put up <quote type="inscription">Nothing overmuch</quote> <note anchored="true" resp="Loeb"><foreign xml:lang="grc">μηδὲν ἄγαν</foreign>appears first in Theognis, 335.</note> and <quote type="inscription">A pledge, and thereupon perdition.</quote> <note anchored="true" resp="Loeb"><foreign xml:lang="grc">Ἐγγύα πάρα δ’ ἄτη</foreign>, an old saying on the rashness of giving a pledge, is quoted in a fragment of Cratinus, the elder rival of Aristophanes. Cf. Proverbs xi. 15—<quote>He that is surety for a stranger shall smart for it.</quote></note> For they supposed that <quote type="inscription">Know thyself!</quote> was a piece of advice, and not the god’s salutation of those who were entering; and so, in order that their dedications too might equally give pieces of useful advice, they wrote these words and dedicated them. Now my object in saying all this, Socrates, is to abandon to you all the previous argument— <milestone unit="section" resp="Stephanus" n="165b"/> for, though perhaps it was you who were more in the right, or perhaps it was I, yet nothing at all certain emerged from our statements—and to proceed instead to satisfy you of this truth, if you do not admit it, that temperance is knowing oneself.
+
+<milestone unit="para" ed="P"/>Why, Critias, I said, you treat me as though I professed to know the things on which I ask questions, and needed only the will to agree with you. But the fact of the matter is rather that I join you in the inquiry, each time that a proposition is made, because I myself do not know; I wish therefore to consider first, <milestone unit="section" resp="Stephanus" n="165c"/> before I tell you whether I agree or not. Now, give me a moment to consider.
+
+<milestone unit="para" ed="P"/>Consider then, he said.
+
+<milestone unit="para" ed="P"/>Yes, and I am considering, I said. For if temperance is knowing anything, obviously it must be a kind of science, and a science of something, must it not?
+
+<milestone unit="para" ed="P"/>It is, he replied, and of itself.
+
+<milestone unit="para" ed="P"/>And medicine, I said, is a science of health?
+
+<milestone unit="para" ed="P"/>Certainly.
+
+<milestone unit="para" ed="P"/>Then if you should ask me, I said, wherein medicine, as a science of health, is useful to us, and what it produces, <milestone unit="section" resp="Stephanus" n="165d"/> I should say it is of very great benefit, since it produces health; an excellent result, if you allow so much.
+
+<milestone unit="para" ed="P"/>I allow it.<milestone unit="para" ed="P"/>And so, if you should ask me what result I take to be produced by building, as the builder’s science, I should say houses; and it would be the same with the other arts. Now it is for you, in your turn, to find an answer to a question regarding temperance—since you say it is a science of self, Critias—and to tell me what excellent result it produces for us, <milestone unit="section" resp="Stephanus" n="165e"/> as science of self, and what it does that is worthy of its name. Come now, tell me.
+
+<milestone unit="para" ed="P"/>But, Socrates, he said, you are not inquiring rightly. For in its nature it is not like the other sciences, any more than any of them is like any other; whereas you are making your inquiry as though they were alike.</p></said></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="166">
+<said who="#Socrates" rend="merge"><p>For tell me, he said, what result is there of the arts of reckoning and geometry, in the way that a house is of building, or a coat of weaving, or other products of the sort that one might point to <milestone unit="page" resp="Stephanus" n="166"/><milestone unit="section" resp="Stephanus" n="166a"/> in various arts? Well, can you, for your part, point to any such product in those two cases? You cannot.
+
+<milestone unit="para" ed="P"/>To this I replied: What you say is true; but I can point out to you what is the peculiar subject of each of these sciences, distinct in each case from the science itself. Thus reckoning, I suppose, is concerned with the even and the odd in their numerical relations to themselves and to one another, is it not?<milestone unit="para" ed="P"/>Certainly, he said.
+
+<milestone unit="para" ed="P"/>And you grant that the odd and the even are different from the actual art of reckoning?
+
+<milestone unit="para" ed="P"/>Of course. <milestone unit="section" resp="Stephanus" n="166b"/> And once more, weighing is concerned with the heavier and the lighter weight; but the heavy and the light are different from the actual art of weighing: you agree?
+
+<milestone unit="para" ed="P"/>I do.
+
+<milestone unit="para" ed="P"/>Then tell me, what is that of which temperance is the science, differing from temperance itself?
+
+<milestone unit="para" ed="P"/>There you are, Socrates, he said: you push your investigation up to the real question at issue—in what temperance differs from all the other sciences—but you then proceed to seek some resemblance between it <milestone unit="section" resp="Stephanus" n="166c"/> and them; whereas there is no such thing, for while all the rest of the sciences have something other than themselves as their subject, this one alone is a science of the other sciences and of its own self. And of this you are far from being unconscious, since in fact, as I believe, you are doing the very thing you denied you were doing just now: for you are attempting to refute me, without troubling to follow the subject of our discussion.
+
+<milestone unit="para" ed="P"/>How can you think, I said, if my main effort is to refute you, that I do it with any other motive than that which <milestone unit="section" resp="Stephanus" n="166d"/> would impel me to investigate the meaning of my own words—from a fear of carelessly supposing, at any moment, that I knew something while I knew it not? And so it is now: that is what I am doing, I tell you. I am examining the argument mainly for my own sake, but also, perhaps, for that of my other intimates. Or do you not think it is for the common good, almost, of all men, that the truth about everything there is should be discovered?
+
+<milestone unit="para" ed="P"/>Yes indeed, he replied, I do, Socrates.
+
+<milestone unit="para" ed="P"/>Then take heart, I said, my admirable friend, and answer the question put to you as you deem the case to be, without caring a jot <milestone unit="section" resp="Stephanus" n="166e"/>whether it is Critias or Socrates who is being refuted: give the argument itself your attention, and observe what will become of it under the test of refutation.
+
+<milestone unit="para" ed="P"/>Well, he said, I will do so; for I think there is a good deal in what you say.
+
+<milestone unit="para" ed="P"/>Then tell me, I said, what you mean in regard to temperance.
+
+<milestone unit="para" ed="P"/>Why, I mean, he said, that it alone of all the sciences is the science both of itself and of the other sciences.<milestone unit="para" ed="P"/>So then, I said, it will be the science of the lack of science also, besides being the science of science? <note anchored="true" resp="Loeb">Science or exact knowledge must be able to measure not only the field of knowledge, but also that of its negation, ignorance.</note>
+
+	
+<milestone unit="para" ed="P"/>Certainly, he replied.</p></said></div> 
+				
+</div>
+</body>
+</text>
+</TEI>

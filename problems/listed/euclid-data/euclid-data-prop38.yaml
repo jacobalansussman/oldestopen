@@ -1,0 +1,38 @@
+id: euclid-data-prop38
+title: Is the parallel through the end of a line added to a line across parallels given in position?
+statement: For two distinct parallel lines, P, P' on the first and Q, Q' on the second, X beyond Q on PQ and X' beyond Q' on P'Q' with QX:PQ = Q'X':P'Q', the parallels through X and X' coincide.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 38 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 38 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν εἰς παραλλήλους τῇ θέσει δεδομένας εὐθείας
+    εὐθεῖα γραμμὴ ἀχθῇ καὶ προστεθῇ τις αὐτῇ εὐθεῖα
+
+     λόγον ἔχουσα πρὸς αὐτὴν δεδομένον, διὰ δὲ τοῦ πέρα-
+    τος παρὰ τὰς τῇ θέσει δεδομένας παράλληλος εὐθεῖα
+    γραμμὴ ἀχθῇ, δέδοται ἡ ἀχθεῖσα τῇ θέσει.
+  translation: If a straight line is drawn across parallel straight lines given in position, and a straight line having a given ratio to it is added to it, and through the end a parallel straight line is drawn to the lines given in position, the drawn line is given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 38 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c07_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c07
+  resolution: OldestOpen.Listed.r2u03.c07_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Menge, with earlier editors, wants 'of the added line' after 'the end'; the written words say only 'the end', read as the end of the added line. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main prolongs past the second parallel, blind past the first; the two parallels play the same part, so the statements are equivalent by swapping them (proved). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r2u03.c07_equiv)."

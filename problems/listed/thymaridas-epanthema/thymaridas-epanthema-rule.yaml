@@ -1,0 +1,32 @@
+id: thymaridas-epanthema-rule
+title: Is the compared quantity the excess of the pair-sums over the total, divided by (number of quantities - 2)?
+statement: "For n >= 3 positive whole numbers x0..x(n-1): x0 = (sum over i=1..n-1 of (x0 + xi) - total) / (n-2) in whole numbers, and each xi = (x0 + xi) - x0."
+kind: yes-no
+date:
+  earliest: -500
+  latest: -300
+  note: Composition date of the text (catalog thymaridas-epanthema). Iamblichus calls Thymaridas an ancient Pythagorean; Heath thought him probably not later than Plato, and the DSB gives 'first half (?) of fourth century BCE'. His date is genuinely uncertain, so the range is wide.
+source:
+  text: thymaridas-epanthema
+  author: Thymaridas of Paros
+  work: Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations
+  locus: Iamblichus In Nic. p. 62.18-63.2 (Pistelli pp. 88-89)
+  citation: "Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations, Iamblichus In Nic. p. 62.18-63.2 (Pistelli pp. 88-89). Edition named in the catalog: Pistelli, H. (ed.) Iamblichi in Nicomachi arithmeticam introductionem liber. Leipzig: Teubner, 1894."
+  witness: Iamblichus, Commentary on Nicomachus's Introduction to Arithmetic, p. 62.18 ff. Pistelli (c. 300 CE).
+  original: τῇ τῶν γνωμόνων περιθέσει αἰεὶ ἀλλασσόμεναι, μία μὲν ἐν τριγώνῳ δύο δὲ ἐν τετραγώνῳ καὶ τρεῖς ἐν πενταγώνῳ καὶ ὁμοίως ἐπ’ ἄπειρον, κατὰ δυάδος κἀνταῦθα διαφορὰν τῆς κλήσεως τῶν πολυγώνων πρὸς τὴν ποσότητα τῶν ἀλλασσομένων γινομένης. ἐντεῦθεν καὶ ἡ ἔφοδος τοῦ Θυμαριδείου ἐπανθήματος ἐλήφθη. ὡρισμένων γὰρ ἢ ἀορίστων μερισαμένων ὡρισμένον τι καὶ ἑνὸς οὑτινοσοῦν τοῖς λοιποῖς καθ’ ἕκαστον συντεθέντος, τὸ ἐκ πάντων ἀθροισθὲν πλῆθος ἐπὶ μὲν τριῶν μετὰ τὴν ἐξ ἀρχῆς ὁρισθεῖσαν ποσότητα ὅλον τῷ συγκριθέντι προσνέμει τ’ ἀφ’ οὗ τὸ λεῖπον καθ’ ἕκαστον τῶν λοιπῶν ἀφαιρεθήσεται, ἐπὶ δὲ τεσσάρων τὸ ἥμισυ καὶ ἐπὶ πέντε τὸ τρίτον καὶ ἐπὶ ἓξ τὸ τέταρτον καὶ ἀεὶ ἀκολούθως, δυάδος κἀνταῦθα διαφορᾶς ἐπιφαινομένης …
+  translation: When given or unknown (quantities) share out a given (total), and one of them, any one, is added to each of the rest, the amount gathered from all, after (subtracting) the quantity fixed at the start, for three assigns the whole to the one compared, from which what remains for each of the others is subtracted; for four the half, for five the third, for six the fourth, and so on.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary algebra: x = ((a1+...+a(n-1)) - S)/(n-2) Checked in Lean (OldestOpen.Listed.r1u09.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u09.c40
+  resolution: OldestOpen.Listed.r1u09.c40_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "page numbers in file are the edition's markers; text abridged to 40 words Listed by one reader in December 2026; the attribution and the status have not been checked independently. m + 1 quantities in all, so the divisor m - 1 is the number of quantities less two. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main used Q, blind all reals; Iamblichus's quantities are Greek arithmetical numbers, positive whole numbers (R2). A fresh independent statement is still needed."

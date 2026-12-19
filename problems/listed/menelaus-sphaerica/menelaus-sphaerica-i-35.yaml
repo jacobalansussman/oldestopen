@@ -1,0 +1,48 @@
+id: menelaus-sphaerica-i-35
+title: Do two arcs equal together to the sides make the greater angle and cut the greater piece at the smaller side?
+statement: In a spherical triangle ABΓ with AB < BΓ and AB + BΓ less than a semicircle, if Δ, E lie inside AΓ with AΔ < AE and BΔ + BE = AB + BΓ, then angle EBΓ < angle ABΔ and EΓ < AΔ.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.35, p.46-47
+  citation: "Menelaus of Alexandria, Sphaerica, I.35, p.46-47. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    In omni triangulo Spherico, cujus funt duo latera inequa-
+    ' lia € minora femicirculo, f acuta, ab angulo lateri-
+    bus iflis contento ad latus reliquum, duo arcus. qui fi-
+    mul fumpti equales int duobus trianguli lateribus fimul ;
+    conftituent bi arcus cum lateribus trianguli angulos ine-
+    quales abfcindent etiam 2 reliquo trianguli latere ar-
+    cus inequales; eritque tum angulus major, tum ar-
+
+    cus abferffus major, apud. latus trianguls minus.
+
+    In triangulo Sphzrico ABT fit arcus ΒΓ major quam B Ay
+    qui fimul fint minores femicirculo, & ducantur arcus B A, BE.
+    ipfis B A, BT fimul fumptis equales: dico quod arcus AA ma-
+    jor eft quam Er, angulufque ABA major angulo E BT.
+
+    Dividatur AE bifariam in Z, …
+  translation: In every spherical triangle whose two sides are unequal and less than a semicircle, if from the angle they contain two arcs are drawn to the remaining side which together equal the two sides together, they make unequal angles with the sides and cut off unequal arcs from the remaining side; both the greater angle and the greater arc cut off are at the smaller side.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, I.35, p.46-47).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u07.c32
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved in Lean. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main had no order of Δ, E and allowed Δ = E; the proof's figure takes two distinct arcs with Δ nearer A, which fixes 'cut off at the smaller side' (R1, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r4u07.Fid.c32_equiv)."

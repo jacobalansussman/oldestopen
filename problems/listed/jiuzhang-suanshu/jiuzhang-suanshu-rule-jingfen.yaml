@@ -1,0 +1,37 @@
+id: jiuzhang-suanshu-rule-jingfen
+title: Is the share the cash divided by the people, after converting fractions?
+statement: For a mixed-number dividend a+b/c and mixed-number divisor p+q/r (positive totals), the quotient equals ((a·c+b)·r)/((p·r+q)·c).
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 18
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 18. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰以人數爲法錢數爲實實如法而一
+    　　有分者通之〈母互乘子者齊其子母相乘者同其母以母通之者分母〉
+    　　〈乘全內子乘散全則爲積分積分則與分子相通故可令相從凡數相與者謂之率〉
+    　　〈率者自相與通有分則可散分重疊則約也等除法實相與率也故散分者必令兩〉
+    　　〈分母相乘法實也〉重有分者同而通之〈又以法分母乘實實〉
+  translation: "Rule: the number of people is the divisor, the cash the dividend; divide. Where there are fractions, convert them; where both have fractions, make them common and convert."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u43.c45_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c45
+  resolution: OldestOpen.Listed.r3u43.c45_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Main covers the case both have fractions that the text treats; blind splits into two narrower cases and allows zero dividends (R10, R2). A fresh independent statement is still needed.'

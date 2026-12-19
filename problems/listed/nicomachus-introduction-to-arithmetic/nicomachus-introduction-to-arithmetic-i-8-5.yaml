@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-i-8-5
+title: Is every part of an even-times-even number even-times-even both in name and in value?
+statement: For an even-times-even N and any divisor d>1, d is even-times-even and neither even-times-odd (twice an odd number from 3) nor odd-times-even; N/d is the unit or even-times-even, and also neither of the other kinds.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.8.5 (p.15-16)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.8.5 (p.15-16). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    τὸ ἥμισυ. παρακολουθεῖ δὲ αὐτῷ καί, ὅ τι ἂν ἐν
+
+    αὐτῷ μέρος ληφθῇ, πάντως ἀρτιάκις ἀρτιώνυμον
+    εἶναι τὴν προςηορίαν, τὸ δὲ αὐτὸ καὶ τῇ ποσότητι
+    τῶν ἐν αὐτῷ μονάδων ἀρτιάκις ἀρτιοδύναμον, μηδέποτε
+    δὲ ἑτέρῳ γένει κοινωνεῖν ἑκάτερον τούτων.
+
+     μήτοι δὲ ἄρα καὶ παρὰ τοῦτο ἀρτιάκις ἄρτιος
+
+    ὠνόμασται, ὅτι αὐτὸς ἄρτιος ὢν καὶ τὰ
+    μέρη καὶ τὰ τῶν μερῶν μέρη μέχρι μονάδος ἄρτια
+    1. καὶ τὸ] τὸ om. G — 3. περισσάρτιον] τοῦ τε ἀρτιά-
+    κις ἀρτίου καὶ ἀρτιοπερίσσου add. S
+    VIII, 4. Ὅρος τοῦ ἀρτιάκις ἀρτίου G in mrg. Περὶ
+    ἀρτιάκις ἀρτίου CH, cf. Eucl. VII, ὅρ. η; lambl. p. 37. 41;
+    lo. Phil. ξη, praef. p. V. — 5. διχασθῆναι] τμηθῆναι SH —
+    7. ἔχον GP, om. C — αἱρετὸν G1, δι add. G2 — 8. ἐν
+    om. G1P, add. G2SH — ἐκεί …
+  translation: It follows that whatever part is taken in it is wholly even-times-even in its name, and the same is even-times-even in the quantity of the units in it, never sharing in the other kind.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: divisors of 2^n are powers of 2 (Euclid IX.13) Checked in Lean (OldestOpen.Listed.r3u39.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c21
+  resolution: OldestOpen.Listed.r3u39.c21_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Even-times-even as Nicomachus defines it (halving down to the unit). The value of the N-th part is the unit, which Nicomachus himself counts as that part (I.8.7); stated with that exception (R8). Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main left out 'never sharing in the other kind' (R10); blind states it but its even-times-odd includes 2, which is even-times-even, so blind is false at d=2; Nicomachus' even-times-odd begin at 6 (R12). A fresh independent statement is still needed."

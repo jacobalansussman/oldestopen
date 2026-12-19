@@ -1,0 +1,32 @@
+id: archimedes-construction-of-the-regular-heptagon-p15-16
+title: Is 2R² = R·Ch(180° − α) + Ch(α/2)² for every arc 0 < α < 180°?
+statement: "For 0 < α < π and R > 0: 2R^2 = R·chord(R, π - α) + chord(R, α/2)^2, chord(R, γ) = 2R sin(γ/2)."
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-construction-of-the-regular-heptagon). Attributed to Archimedes in the Arabic tradition; no Greek text survives. Hogendijk regards the heptagon construction as of Greek origin. If the attribution is wrong the date is uncertain.
+source:
+  text: archimedes-construction-of-the-regular-heptagon
+  author: Attributed to Archimedes
+  work: Archimedes (attributed), On the Construction of the Circle Divided into Seven Equal Parts
+  locus: Props. 15-16 (reported, Hogendijk 2.1)
+  citation: "Archimedes (attributed), On the Construction of the Circle Divided into Seven Equal Parts, Props. 15-16 (reported, Hogendijk 2.1). Edition named in the catalog: Hogendijk, J. P. 'Greek and Arabic Constructions of the Regular Heptagon.' Archive for History of Exact Sciences 30 (1984), 197-330."
+  witness: Arabic manuscripts of Thabit ibn Qurra's (9th century) translation; the treatise was rediscovered in the 20th century. The Arabic bibliographers (Ibn al-Nadim) list a book on the heptagon in the circle among Archimedes's works.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Props. 15-16); trig identity 2R^2 cos(a/2) + 4R^2 sin^2(a/4) = 2R^2 Checked in Lean (OldestOpen.Listed.r4u01.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u01.c01
+  resolution: OldestOpen.Listed.r4u01.c01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "sign read as + from the OCR '-5'; the identity holds with + Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are. The OCR shows '-5' for the sign; read as +, with which the identity holds. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same claim; chord formula vs actual chords. Conversion needs the law of cosines with angle-prescribed points; left. A fresh independent statement is still needed."

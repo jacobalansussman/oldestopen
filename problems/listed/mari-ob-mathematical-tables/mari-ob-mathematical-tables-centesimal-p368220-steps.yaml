@@ -1,0 +1,32 @@
+id: "mari-ob-mathematical-tables-centesimal-p368220-steps"
+title: "Working: Numbers 99, 891, 8019, 72171, 649539 (each 9 times the previous) written in sexagesimal and in …"
+statement: "Each of these steps, as the text states it, holds: (1) 1.39 | 99 [1*60+39 = 99] (o 1); (2) 14.51 | 8 ME 1.31 [14*60+51 = 8*100+60+31] (o 2); (4) 20.02.51 | 7 GAL 2 li-im 1 ME 1.11 [20*3600+2*60+51 = 7*10000+2*1000+100+60+11] (o 4); (5) 3.00.25(28).39 | 1 šu-ši 4 GAL 9 li-im 5 ME 39 [3*216000+25*60+39 = (60+4)*10000+9*1000+5*100+39] (o 5-6); (6) 99 * 9 = 891 [99*9 = 891] (o 1-2); (7) 891 * 9 = 8019 [891*9 = 8019] (o 2-3); (8) 8019 * 9 = 72171 [8019*9 = 72171] (o 3-4); (9) 72171 * 9 = 649539 [72171*9 = 649539] (o 4-6); (10) 64.95.39 [64*10000+95*100+39 = 649539] (r 1); (11) 7.21.71 [7*10000+21*100+71 = 72171] (r 2); (12) 1 šu-ši] 13 GAL 7 ME 19 [649539+72171+8019+891+99 = (60+13)*10000+7*100+19] (r 1-6)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1761
+  note: "Composition date of the text (catalog mari-ob-mathematical-tables). Old Babylonian (CDLI). Mari was destroyed by Hammurabi of Babylon around 1761 BCE (middle chronology), which gives the latest date for palace-period material. The exact dating of individual school pieces was not checked."
+source:
+  text: "mari-ob-mathematical-tables"
+  author: null
+  work: "Mari (Tell Hariri), Old Babylonian mathematical tables and school texts"
+  locus: "Guichard 1997 MARI 8 / Proust 2002 / ORACC P368220"
+  citation: "Mari (Tell Hariri), Old Babylonian mathematical tables and school texts, Guichard 1997 MARI 8 / Proust 2002 / ORACC P368220. Edition named in the catalog: Soubeyran, D. Textes mathématiques de Mari. Revue d'Assyriologie 78 (1984) 19-48."
+  witness: "The tablets themselves."
+  original: "o 1. 1.39 | 99\no 2. 14.51 | 8 ME 1.31\no 3. 1.13.39 | 8 li-mi 19\no 4. 20.02.51 | 7 GAL 2 li-im 1 ME 1.11\no 5. 3.00.25(28).39\no 6. 1 šu-ši 4 GAL 9 [li-im 5 ME 39\n@reverse r\nr 1. 64.95.39 [(ŠE)]\nr 2. 7.21.71 šu-ub-la-tum\nr 3. 8 li]-⸢im⸣ 19 ku-ul-ba-bu\nr 4. 8 ME 1.31 MUŠEN-HI.A\nr 5. 1.39 NA\nr 6. 1 šu-ši] 13 GAL 7 ME 19"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.MariObMathematicalTables.r017_steps_true)."
+  year: null
+  note: "Problem: Numbers 99, 891, 8019, 72171, 649539 (each 9 times the previous) written in sexagesimal and in words; on the reverse as grain, ..., ants, birds, ..., with their total 730719."
+lean:
+  statement: "OldestOpen.Calc.MariObMathematicalTables.r017_steps"
+  resolution: "OldestOpen.Calc.MariObMathematicalTables.r017_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "GAL = 10000, šu-ši = 60 (so 1 šu-ši 4 GAL = 64 GAL); reverse r1-r2 in base-100 place notation (Proust); o 5 written 25(28) in the edition, eq uses 25; o 3 1.13.39 should be 2.13.39 for 8019; the chain *9 is implicit Listed by one reader in December 2026; the attribution and the status have not been checked independently."

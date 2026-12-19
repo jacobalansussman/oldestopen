@@ -1,0 +1,36 @@
+id: str-364-viii
+title: What are the lengths of the triangle's two strips?
+statement: "For all reals L1, L2: (L1>0, L2>0, L2 = L1+10, and the lower triangle with dividing line 30*L2/(L1+L2) has area (30*L2/(L1+L2))*L2/2 = 4,30 = 270) holds exactly when L1 = 20 and L2 = 30."
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: Composition date of the text (catalog str-364). No findspot; dated by script, orthography and terminology. Høyrup argues that the southern problem-text groups (Goetze's groups 1-4, Larsa and Uruk) were written after the adoption of 'algebra' in the south c. 1750 BCE and virtually certainly before c. 1720 BCE, after which the secession of the …
+source:
+  text: str-364
+  author: null
+  work: Str 364, Old Babylonian problem text in Strasbourg (group 3)
+  locus: rev. 14'-15'
+  citation: "Str 364, Old Babylonian problem text in Strasbourg (group 3), rev. 14'-15'. Edition named in the catalog: Frank, C. Straßburger Keilschrifttexte in sumerischer und babylonischer Sprache. Schriften der Straßburger Wissenschaftlichen Gesellschaft in Heidelberg, Neue Folge 9. Berlin & Leipzig: de Gruyter, 1928. No. 8."
+  witness: The tablet itself.
+  original: |-
+    14'.	 SAG.KAK i-na ŠA₃ 2 I₇ 30 SAG AN.<NA> 4.30 A.ŠA₃ KI.TA
+    #lem: santakkum[triangle]N; ina[in]PRP; libbi[interior]N; n; +nāru[river//(a geometrical figure)]N'N$nārātum +.; n; pūtum[width]N; elûm[upper]AJ +.; n; eqlum[area]N; šaplûm[lower]AJ +.
+
+    15'.	 US₂ KI.<TA> UGU US₂ AN.<NA> 10 DIRI
+  translation: A triangle; within it 2 strips; 30 the upper width; 4,30 the lower area; the lower length exceeds the upper length by 10.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: lengths 20 and 30 (first reader: statement only, no answer; depends on the diagram) Checked in Lean (OldestOpen.Listed.r1u01.c17_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u01.c17
+  resolution: OldestOpen.Listed.r1u01.c17_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main had no def; blind states only existence; per R5 the unique positive solution (upper length 20, lower length 30) is stated exactly and proved. A fresh independent statement is still needed.'

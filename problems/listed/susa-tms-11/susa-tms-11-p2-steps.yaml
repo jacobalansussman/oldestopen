@@ -1,0 +1,32 @@
+id: "susa-tms-11-p2-steps"
+title: "Working: 0;20 times the area, the length and 0;30 of the width added: 0;46,40; 0;20 of the length added to …"
+statement: "Each of these steps, as the text states it, holds: (1) [35 za]-e [3]5 a-na 3[0 i-ší 17,30] [(35/60)*(30/60) = 17/60+30/3600] (L11); (2) 17,30 i-na 46,40 zi 2[9,10] [46/60+40/3600-(17/60+30/3600) = 29/60+10/3600] (L12); (3) 20 [nigin] 6,40 [(20/60)^2 = 6/60+40/3600] (L14-15); (4) 6,40 a-[na 29,10 i-ší] 3,14,26,40 [(6/60+40/3600)*(29/60+10/3600) = 3/60+14/3600+26/216000+40/12960000] (L15-16); (5) 30 a-na [20 i-ší 10] [(30/60)*(20/60) = 10/60] (L16); (6) 35 a-na a-rá 20 i-ší 11,40 [(35/60)*(20/60) = 11/60+40/3600] (L17); (7) 10 i-na 11,40 zi [1,40] [11/60+40/3600-10/60 = 1/60+40/3600] (L18); (8) 1 ... a-na 1,[40] dah 1,1,40 [1+(1/60+40/3600) = 61/60+40/3600] (L19); (9) ½ 1,1,40 he-pe 3[0],50 [(1+1/60+40/3600)/2 = 30/60+50/3600] (L20); (10) 30,[50 nigin 15,50,41,40] [(30/60+50/3600)^2 = 15/60+50/3600+41/216000+40/12960000] (L20); (11) 3,14,26,40 i-[na] 15,50,4[1,40 zi] 12,36,15 [15/60+50/3600+41/216000+40/12960000-(3/60+14/3600+26/216000+40/12960000) = 12/60+36/3600+15/216000] (L21-22); (12) mi-n[a] í[b-si 27,30 íb-si] [sqrt(12/60+36/3600+15/216000) = 27/60+30/3600] (L22); (13) 27,30 i-na 30,[50] le-qé zi [3,20] [30/60+50/3600-(27/60+30/3600) = 3/60+20/3600] (L23); (14) igi-6,40 pu-ţú-[úr] 9 [1/(6/60+40/3600) = 9] (L24); (15) 9 a-na 3,[20 i-ší 30] [9*(3/60+20/3600) = 30/60] (L24); (16) 30 a-na 1 i-š[í] 30 [(30/60)*1 = 30/60] (L25); (17) 30 a-na 40 i-ší 20 [(30/60)*(40/60) = 20/60] (L26)."
+kind: "yes-no"
+date:
+  earliest: -1894
+  latest: -1595
+  note: "Composition date of the text (catalog susa-tms-11). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian."
+source:
+  text: "susa-tms-11"
+  author: null
+  work: "Susa mathematical text 11 (TMS XI): problems on area, length and width"
+  locus: "obv. 8 - rev. 26"
+  citation: "Susa mathematical text 11 (TMS XI): problems on area, length and width, obv. 8 - rev. 26. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 11, pp. 74-78, pl. XX."
+  witness: "The tablet itself, Louvre Sb 13921 (55 x 60 mm)."
+  original: "(L8) [a-šà 20] a-rá šà e-li-i[a ţ]à-bu a-n[a uš]\n(L9) [al-li-ik] a-šà ù uš ul-ga[r] 46,[40 20 šà uš]\n(L10) [a-na sag] dah 30 šà sag {šà sag}\n(L11) [35 za]-e [3]5 a-na 3[0 i-ší 17,30 ta-mar]\n\nBottom\n(L12) 17,30 i-na 46,40 zi 2[9,10 ta-mar]\n(L13) r[e-i]š-ka li-ki-il tu-úr-m[a]\n\nReverse\n(L14) mi-na dirig 20 dirig 20 dah gar 20 [nigin]\n(L15) 6,40 a-šà sà-ar-ru 6,40 a-[na 29,10 i-ší]\n(L16) 3,14,26,40 ta-mar 30 a-na [20 i-ší 10 ta-mar]\n(L17) 35 a-na a-rá 20 i-ší 11,40 t[a-mar]\n(L18) ú-ul ul-gar 10 i-na 11,40 zi [1,40 ta-mar 1]\n(L19) ka-aiia-ma-[n]a a-na 1,[40] dah 1,1,40 [ta-mar]\n(L20) ½ 1,1,40 he-pe 3[0],50 ta-<mar> 30,[50 nigin 15,50,41,40 ta-mar]\n(L21) 3,14,26,40 i-[na] 15,50,4[1,40 zi]\n(L22) 1 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SusaTms11.r002_steps_true)."
+  year: null
+  note: "Problem: 0;20 times the area, the length and 0;30 of the width added: 0;46,40; 0;20 of the length added to the width: 0;35. Solved by a quadratic: length 0;30, width 0;20."
+lean:
+  statement: "OldestOpen.Calc.SusaTms11.r002_steps"
+  resolution: "OldestOpen.Calc.SusaTms11.r002_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Conditions as the editors' translation; L = 0;30 gives W = 0;25 from the second condition, but the text derives the width as 0;30 x 0;40 = 0;20, which does not satisfy them. Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

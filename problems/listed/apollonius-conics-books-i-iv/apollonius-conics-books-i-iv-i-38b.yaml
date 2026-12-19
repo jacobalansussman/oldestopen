@@ -1,0 +1,40 @@
+id: apollonius-conics-books-i-iv-i-38b
+title: "In I.38's configuration, is ZΓ : ZΔ = ΔΘ : ΘΓ, Γ being the end of the second diameter on the ordinate's side?"
+statement: "For a tangent to a hyperbola, ellipse or circle meeting the second diameter (half-length g, g^2 = |A|p/4) at Z, with Theta the foot of the parallel from the contact point: (dist to Z's farther end) x (Theta's nearer distance) = (Theta's farther distance) x (Z's nearer distance), i.e. Z_far : Z_near = Theta_far : Theta_near."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-conics-books-i-iv). Apollonius lived c. 240-190 BCE by the usual modern dating (Heath preferred a birth c. 262 BCE); Eutocius, citing Heraclides, says he flourished under Ptolemy III Euergetes (246-222 BCE). Books I-III were sent to Eudemus of Pergamum as a revised second edition; Book IV and the later books went to …
+source:
+  text: apollonius-conics-books-i-iv
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Conics, Books I-IV (Greek)
+  locus: I.38 addendum
+  citation: "Apollonius of Perga, Conics, Books I-IV (Greek), I.38 addendum. Edition named in the catalog: Heiberg, J. L. (ed.) Apollonii Pergaei quae Graece exstant cum commentariis antiquis, 2 vols. Leipzig: Teubner, 1891-1893."
+  witness: The Greek text survives in Eutocius's edition (c. 500 CE) of Books I-IV; the best manuscript is Vatican, Vat. gr. 206 (12th-13th century), with Eutocius's commentary in Vat. gr. 204 (10th century). Books I-IV were also translated into Arabic by Hilal ibn Abi Hilal al-Himsi (died 883/4).
+  original: |-
+    lisdem suppositis demonstrandum, quam rationem
+    habeat recta inter contingentem et terminum diametri
+    ad easdem partes uersus posita, in quibus est recta
+    ordinate ducta, ad rectam inter contingentem et alteram
+    diametrum positam, eam habere rectam inter alterum
+    terminum et rectam ordinate ductam positam ad rectam
+    inter alterum terminum et rectam ordinate ductam
+    positam.
+  translation: With the same suppositions it is to be shown that, as the straight line between the tangent and the end of the diameter on the same side as the ordinate is to the line between the tangent and the other end, so is the line between the other end and the ordinate to the line between the [first] end and the ordinate.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Apollonius of Perga, Conics, Books I-IV (Greek), I.38 addendum). Checked in Lean (OldestOpen.Listed.r3u18.c38_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u18.c38
+  resolution: OldestOpen.Listed.r3u18.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. False for the ellipse and circle: unit circle (p = a = 2), contact (8/5, 4/5), gives ZΓ·ΘΓ = 1/20 but ZΔ·ΔΘ = 81/20 (there Z and Θ divide ΓΔ harmonically instead). The proof's steps fit only the hyperbola, for which the claim is true. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". The enunciation is garbled ('the other end' twice); main read it with an editor's '[first]' and refuted it for the ellipse. The proof (Gamma near Theta, Delta near Z) gives far:near for both points, true in every case (R7, R8, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u18.c38_equiv)."

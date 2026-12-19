@@ -1,0 +1,37 @@
+id: san-tong-li-e-conj
+title: Do days times 1539 plus 19 times the small remainder, and the midnight corrections, give the lodges of the conjunction?
+statement: For whole D and s<81, the Sun at day D+s/81, circuit 562120/1539 removed, is at ((1539D+19s) mod 562120)/1539 du; s/81 = 19s/1539 and (254/19)(s/81) = 254s/1539.
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: |-
+    推合晨所在星，置積日，以統法乘之，以十九乘小餘而并之。盈周天，除去之；不盈者，令盈統法得一度。數起牽牛，算外，則合晨所入星度也。
+
+    推其日夜半所在星，以章歲乘月小餘，以減合晨度。小餘不足者，破全度。
+
+    推其月夜半所在星，以月周乘月小餘，盈統法得一度，以減合晨度。
+  translation: Set the accumulated days, multiply by the tong divisor, multiply the small remainder by 19 and add. Remove the full circuits; the rest, each full tong divisor making one du, counted from Qianniu, is the lodge of the conjunction. For the Sun at midnight that day, multiply the small remainder by the zhang years (19) and subtract. For the Moon at midnight, multiply the small remainder by the moon circuit (254), each full tong divisor one du, subtract.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text: sun moves 1 du a day; moon 254/19 du a day (254 = 235+19) Checked in Lean (OldestOpen.Listed.r3u29.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c49
+  resolution: OldestOpen.Listed.r3u29.c49_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The speeds and the circuit are the text's constants. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main omitted the cited reduction by the circuit and took fractional days; blind keeps every clause (R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u29.c49_equiv)."

@@ -1,0 +1,36 @@
+id: hero-metrica-i-18a
+title: Is a square number ever five times a square number?
+statement: There are no positive whole numbers m, n with m^2 = 5 n^2.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.18
+  citation: "Hero of Alexandria, Metrica, I.18. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ΓΖ ΖΗ πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΖΗ. ἀλλ᾿
+    ἐπεὶ ἐν ἀριθμοῖς οὐκ ἔστιν εὑρεῖν τετράγωνον τετραγώνου
+
+    πενταπλάσιον, ὡς σύνεγγυς δεῖ λαβεῖν· ἔστι
+  translation: ... the square on CZ, ZH together is five times the square on ZH. But since in numbers it is not possible to find a square five times a square, one must take it approximately; it is 81 to 16.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: sqrt(5) is irrational (Elements X.9) Checked in Lean (OldestOpen.Listed.r3u35.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c32
+  resolution: OldestOpen.Listed.r3u35.c32_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The approximation 81 : 16 is not stated (too vague). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c32_equiv)."

@@ -1,0 +1,44 @@
+id: nicomachus-introduction-to-arithmetic-i-19-17
+title: Are the diagonal numbers squares flanked by heteromecic numbers, with two squares and twice the oblong making a square?
+statement: Diagonal entries k*k are squares, those beside them k(k+1) with sides differing by one; two consecutive squares plus twice the oblong between, and two adjacent oblongs plus twice the square between, are each a square.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.19.17-18 (p.50-51)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.19.17-18 (p.50-51). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    προχωρήσεις εἰς ἑκατοντάδα. καὶ οἱ μὲν διαγώνιοι οἱ
+    ἀπὸ μονάδος εἰς ἑκατοντάδα τετράγωνοι πάντως
+
+    ἀριθμοὶ ἰσάκις ἶσοι μηκυνθέντες, οἱ δὲ ἑκατέρωθεν
+    παρασπίζοντες αὐτοὺς ἑτερομήκεις πάντως ἄνισοι
+    καὶ μονάδι μείζοσιν ἀλλήλων πλευραῖς μηκυνθέντες·
+    ὥςτε ἐξ ἅπαξ δύο ἐφεξῆς τετραγώνων καὶ δὶς τοῦ
+    ἀνὰ μέσον αὐτῶν ἑτερομήκους τετράγωνον πάντως
+
+    ἀποτελεῖσθαι καὶ ἀνάπαλιν ἐξ ἅπαξ δύο παρακειμένων
+    ἑτερομηκῶν καὶ δὶς τοῦ ἀνὰ μέσον αὐτῶν
+    τετραγώνου τετράγωνον πάντως ἀποτελεῖσθαι.
+  translation: The diagonal numbers from the unit to the hundred are squares; those flanking them are heteromecic, with sides greater by one; so two successive squares and twice the heteromecic between make a square, and two adjacent heteromecic numbers and twice the square between make a square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^2+(n+1)^2+2n(n+1)=(2n+1)^2; (n-1)n+n(n+1)+2n^2=(2n)^2 Checked in Lean (OldestOpen.Listed.r3u39.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c49
+  resolution: OldestOpen.Listed.r3u39.c49_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main named the square ((2k+1)^2) where the text says only 'a square' (R3); blind leaves out that the diagonal numbers are squares and their neighbours heteromecic (R10). A fresh independent statement is still needed."

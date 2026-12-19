@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Παρμενίδης</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+		<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1910</date>
+			</imprint>
+			<biblScope unit="volume">2</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb02platuoft/page/n16/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+	
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Κέφαλος</persName></person>
+	</particDesc>
+</profileDesc>
+
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-13" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>	
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg009.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg009.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Parmenides, Stephanus pages 143-144 (143a-144e: from one and two all numbers arise, even times even, odd times odd, even times odd and odd times even, 143c-144a) and 154 (154a-e: equal times added to unequal ages, the ratio of greater to less diminishing, 154b-d), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="143">
+<p><said who="#Κέφαλος" rend="merge">				
+<said>πάλιν ἄρα καὶ τῶν μορίων ἑκάτερον τό τε ἓν ἴσχει καὶ τὸ ὄν, καὶ γίγνεται τὸ ἐλάχιστον ἐκ δυοῖν αὖ μορίοιν τὸ μόριον, καὶ κατὰ τὸν αὐτὸν λόγον οὕτως ἀεί, ὅτιπερ ἂν μόριον γένηται, τούτω τὼ μορίω ἀεὶ ἴσχει· τό τε γὰρ ἓν τὸ ὂν ἀεὶ ἴσχει καὶ τὸ ὂν τὸ ἕν· ὥστε ἀνάγκη
+
+<milestone n="143" unit="page"/><milestone unit="section" resp="Stephanus" n="143a"/>δύʼ ἀεὶ γιγνόμενον μηδέποτε ἓν εἶναι.</said>
+<said>παντάπασι μὲν οὖν.</said>
+<said>οὐκοῦν ἄπειρον ἂν τὸ πλῆθος οὕτω τὸ ἓν ὂν εἴη;</said>
+<said>ἔοικεν.<milestone unit="para" ed="P"/>ἴθι δὴ καὶ τῇδε ἔτι.</said>
+<said>πῇ;</said>
+<said>οὐσίας φαμὲν μετέχειν τὸ ἕν, διὸ ἔστιν;</said>
+<said>ναί.</said>
+<said>καὶ διὰ ταῦτα δὴ τὸ ἓν ὂν πολλὰ ἐφάνη.</said>
+<said>οὕτω.</said>
+<said>τί δέ; αὐτὸ τὸ ἕν, ὃ δή φαμεν οὐσίας μετέχειν, ἐὰν αὐτὸ τῇ διανοίᾳ μόνον καθʼ αὑτὸ λάβωμεν ἄνευ τούτου οὗ φαμεν μετέχειν, ἆρά γε ἓν μόνον φανήσεται ἢ καὶ πολλὰ τὸ αὐτὸ τοῦτο;</said>
+<said>ἕν, οἶμαι ἔγωγε.</said>
+<said>
+<milestone unit="section" resp="Stephanus" n="143b"/>ἴδωμεν δή· ἄλλο τι ἕτερον μὲν ἀνάγκη τὴν οὐσίαν αὐτοῦ εἶναι, ἕτερον δὲ αὐτό, εἴπερ μὴ οὐσία τὸ ἕν, ἀλλʼ ὡς ἓν οὐσίας μετέσχεν.</said>
+<said>ἀνάγκη.</said>
+<said>οὐκοῦν εἰ ἕτερον μὲν ἡ οὐσία, ἕτερον δὲ τὸ ἕν, οὔτε τῷ ἓν τὸ ἓν τῆς οὐσίας ἕτερον οὔτε τῷ οὐσία εἶναι ἡ οὐσία τοῦ ἑνὸς ἄλλο, ἀλλὰ τῷ ἑτέρῳ τε καὶ ἄλλῳ ἕτερα ἀλλήλων.</said>
+<said>πάνυ μὲν οὖν.</said>
+<said>ὥστε οὐ ταὐτόν ἐστιν οὔτε τῷ ἑνὶ οὔτε τῇ οὐσίᾳ τὸ ἕτερον.</said>
+<said>πῶς γάρ;
+<milestone unit="section" resp="Stephanus" n="143c"/><milestone unit="para" ed="P"/>τί οὖν; ἐὰν προελώμεθα αὐτῶν εἴτε βούλει τὴν οὐσίαν καὶ τὸ ἕτερον εἴτε τὴν οὐσίαν καὶ τὸ ἓν εἴτε τὸ ἓν καὶ τὸ ἕτερον, ἆρʼ οὐκ ἐν ἑκάστῃ τῇ προαιρέσει προαιρούμεθά τινε ὣ ὀρθῶς ἔχει καλεῖσθαι ἀμφοτέρω;</said>
+<said>πῶς;</said>
+<said>ὧδε· ἔστιν οὐσίαν εἰπεῖν;</said>
+<said>ἔστιν.</said>
+<said>καὶ αὖθις εἰπεῖν ἕν;</said>
+<said>καὶ τοῦτο.</said>
+<said>ἆρʼ οὖν οὐχ ἑκάτερον αὐτοῖν εἴρηται;</said>
+<said>ναί.</said>
+<said>τί δʼ ὅταν εἴπω οὐσία τε καὶ ἕν, ἆρα οὐκ ἀμφοτέρω;</said>
+<said>πάνυ γε.</said>
+<said>οὐκοῦν καὶ ἐὰν οὐσία τε καὶ ἕτερον ἢ ἕτερόν τε καὶ ἕν, καὶ οὕτω πανταχῶς ἐφʼ ἑκάστου ἄμφω λέγω;</said>
+<said>ναί.</said>
+<said>
+<milestone unit="section" resp="Stephanus" n="143d"/>ὣ δʼ ἂν ἄμφω ὀρθῶς προσαγορεύησθον, ἆρα οἷόν τε ἄμφω μὲν αὐτὼ εἶναι, δύο δὲ μή;</said>
+<said>οὐχ οἷόν τε.</said>
+<said>ὣ δʼ ἂν δύο ἦτον, ἔστι τις μηχανὴ μὴ οὐχ ἑκάτερον αὐτοῖν ἓν εἶναι;</said>
+<said>οὐδεμία.</said>
+<said>τούτων ἄρα ἐπείπερ σύνδυο ἕκαστα συμβαίνει εἶναι, καὶ ἓν ἂν εἴη ἕκαστον.</said>
+<said>φαίνεται.</said>
+<said>εἰ δὲ ἓν ἕκαστον αὐτῶν ἐστι, συντεθέντος ἑνὸς ὁποιουοῦν ᾑτινιοῦν συζυγίᾳ οὐ τρία γίγνεται τὰ πάντα;</said>
+<said>ναί.</said>
+<said>τρία δὲ οὐ περιττὰ καὶ δύο ἄρτια;</said>
+<said>πῶς δʼ οὔ;</said>
+<said>τί δέ; δυοῖν ὄντοιν οὐκ
+<milestone unit="section" resp="Stephanus" n="143e"/>ἀνάγκη εἶναι καὶ δίς, καὶ τριῶν ὄντων τρίς, εἴπερ ὑπάρχει τῷ τε δύο τὸ δὶς ἓν καὶ τῷ τρία τὸ τρὶς ἕν;</said>
+<said>ἀνάγκη.</said>
+<said>δυοῖν δὲ ὄντοιν καὶ δὶς οὐκ ἀνάγκη δύο δὶς εἶναι; καὶ τριῶν καὶ τρὶς οὐκ ἀνάγκη αὖ τρία τρὶς εἶναι;</said>
+<said>πῶς δʼ οὔ;</said>
+<said>τί δέ; τριῶν ὄντων καὶ δὶς ὄντων καὶ δυοῖν ὄντοιν καὶ τρὶς ὄντοιν οὐκ ἀνάγκη τε τρία δὶς εἶναι καὶ δύο τρίς;</said>
+<said>πολλή γε.</said></said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="144">
+					<p><said who="#Κέφαλος" rend="merge">				
+<said>ἄρτιά τε ἄρα ἀρτιάκις ἂν εἴη καὶ
+
+<milestone n="144" unit="page"/><milestone unit="section" resp="Stephanus" n="144a"/>περιττὰ περιττάκις καὶ ἄρτια περιττάκις καὶ περιττὰ ἀρτιάκις.</said>
+<said>ἔστιν οὕτω.</said>
+<said>εἰ οὖν ταῦτα οὕτως ἔχει, οἴει τινὰ ἀριθμὸν ὑπολείπεσθαι ὃν οὐκ ἀνάγκη εἶναι;</said>
+<said>οὐδαμῶς γε.</said>
+<said>εἰ ἄρα ἔστιν ἕν, ἀνάγκη καὶ ἀριθμὸν εἶναι.</said>
+<said>ἀνάγκη.</said>
+<said>ἀλλὰ μὴν ἀριθμοῦ γε ὄντος πολλὰ ἂν εἴη καὶ πλῆθος ἄπειρον τῶν ὄντων· ἢ οὐκ ἄπειρος ἀριθμὸς πλήθει καὶ μετέχων οὐσίας γίγνεται;</said>
+<said>καὶ πάνυ γε.</said>
+<said>οὐκοῦν εἰ πᾶς ἀριθμὸς οὐσίας μετέχει, καὶ τὸ μόριον ἕκαστον τοῦ ἀριθμοῦ μετέχοι ἂν αὐτῆς;</said>
+<said>ναί.
+<milestone unit="section" resp="Stephanus" n="144b"/><milestone unit="para" ed="P"/>ἐπὶ πάντα ἄρα πολλὰ ὄντα ἡ οὐσία νενέμηται καὶ οὐδενὸς ἀποστατεῖ τῶν ὄντων, οὔτε τοῦ σμικροτάτου οὔτε τοῦ μεγίστου; ἢ τοῦτο μὲν καὶ ἄλογον ἐρέσθαι; πῶς γὰρ ἂν δὴ οὐσία γε τῶν ὄντων του ἀποστατοῖ;</said>
+<said>οὐδαμῶς.</said>
+<said>κατακεκερμάτισται ἄρα ὡς οἷόν τε σμικρότατα καὶ μέγιστα καὶ πανταχῶς ὄντα, καὶ μεμέρισται πάντων μάλιστα, καὶ ἔστι
+<milestone unit="section" resp="Stephanus" n="144c"/>μέρη ἀπέραντα τῆς οὐσίας.</said>
+<said>ἔχει οὕτω.</said>
+<said>πλεῖστα ἄρα ἐστὶ τὰ μέρη αὐτῆς.</said>
+<said>πλεῖστα μέντοι.</said>
+<said>τί οὖν; ἔστι τι αὐτῶν ὃ ἔστι μὲν μέρος τῆς οὐσίας, οὐδὲν μέντοι μέρος;</said>
+<said>καὶ πῶς ἄν <del>τοι</del> τοῦτο γένοιτο;</said>
+<said>ἀλλʼ εἴπερ γε οἶμαι ἔστιν, ἀνάγκη αὐτὸ ἀεί, ἕωσπερ ἂν ᾖ, ἕν γέ τι εἶναι, μηδὲν δὲ ἀδύνατον.</said>
+<said>ἀνάγκη.</said>
+<said>πρὸς ἅπαντι ἄρα <del>ἑκάστῳ</del> τῷ τῆς οὐσίας μέρει πρόσεστιν τὸ ἕν, οὐκ ἀπολειπόμενον οὔτε σμικροτέρου οὔτε μείζονος μέρους οὔτε ἄλλου οὐδενός.</said>
+<said>οὕτω.</said>
+<said>ἆρα οὖν ἓν
+<milestone unit="section" resp="Stephanus" n="144d"/>ὂν πολλαχοῦ ἅμα ὅλον ἐστί; τοῦτο ἄθρει.</said>
+<said>ἀλλʼ ἀθρῶ καὶ ὁρῶ ὅτι ἀδύνατον.</said>
+<said>μεμερισμένον ἄρα, εἴπερ μὴ ὅλον· ἄλλως γάρ που οὐδαμῶς ἅμα ἅπασι τοῖς τῆς οὐσίας μέρεσιν παρέσται ἢ μεμερισμένον.</said>
+<said>ναί.</said>
+<said>καὶ μὴν τό γε μεριστὸν πολλὴ ἀνάγκη εἶναι τοσαῦτα ὅσαπερ μέρη.</said>
+<said>ἀνάγκη.</said>
+<said>οὐκ ἄρα ἀληθῆ ἄρτι ἐλέγομεν λέγοντες ὡς πλεῖστα μέρη ἡ οὐσία νενεμημένη εἴη. οὐδὲ γὰρ πλείω τοῦ ἑνὸς νενέμηται, ἀλλʼ
+<milestone unit="section" resp="Stephanus" n="144e"/>ἴσα, ὡς ἔοικε, τῷ ἑνί· οὔτε γὰρ τὸ ὂν τοῦ ἑνὸς ἀπολείπεται οὔτε τὸ ἓν τοῦ ὄντος, ἀλλʼ ἐξισοῦσθον δύο ὄντε ἀεὶ παρὰ πάντα.</said>
+<said>παντάπασιν οὕτω φαίνεται.</said>
+<said>τὸ ἓν ἄρα αὐτὸ κεκερματισμένον ὑπὸ τῆς οὐσίας πολλά τε καὶ ἄπειρα τὸ πλῆθός ἐστιν.</said>
+<said>φαίνεται.</said>
+<said>οὐ μόνον ἄρα τὸ ὂν ἓν πολλά ἐστιν, ἀλλὰ καὶ αὐτὸ τὸ ἓν ὑπὸ τοῦ ὄντος διανενεμημένον πολλὰ ἀνάγκη εἶναι.</said>
+<said>παντάπασι μὲν οὖν.</said></said></p></div>
+<!-- Oldest Open excerpt: the sections between these are omitted -->
+<div type="textpart" subtype="section" resp="perseus" n="154">
+					
+					<p><said who="#Κέφαλος" rend="merge">				
+<said>πᾶσιν ἄρα τοῖς ἄλλοις τὴν αὐτὴν ἡλικίαν ἴσχει τὸ ἕν· ὥστʼ εἰ μὴ παρὰ φύσιν πέφυκεν αὐτὸ τὸ ἕν, οὔτε πρότερον οὔτε ὕστερον τῶν ἄλλων γεγονὸς ἂν εἴη, ἀλλʼ ἅμα.
+
+<milestone n="154" unit="page"/><milestone unit="section" resp="Stephanus" n="154a"/>καὶ κατὰ τοῦτον τὸν λόγον τὸ ἓν τῶν ἄλλων οὔτε πρεσβύτερον οὔτε νεώτερον ἂν εἴη, οὐδὲ τἆλλα τοῦ ἑνός· κατὰ δὲ τὸν πρόσθεν πρεσβύτερόν τε καὶ νεώτερον, καὶ τἆλλα ἐκείνου ὡσαύτως.</said>
+<said>πάνυ μὲν οὖν.</said>
+<said>ἔστι μὲν δὴ οὕτως ἔχον τε καὶ γεγονός. ἀλλὰ τί αὖ περὶ τοῦ γίγνεσθαι αὐτὸ πρεσβύτερόν τε καὶ νεώτερον τῶν ἄλλων καὶ τἆλλα τοῦ ἑνός, καὶ μήτε νεώτερον μήτε πρεσβύτερον γίγνεσθαι; ἆρα ὥσπερ περὶ τοῦ εἶναι, οὕτω καὶ περὶ τοῦ γίγνεσθαι ἔχει, ἢ ἑτέρως;</said>
+<said>οὐκ
+<milestone unit="section" resp="Stephanus" n="154b"/>ἔχω λέγειν.</said>
+<said>ἀλλʼ ἐγὼ τοσόνδε γε· εἰ καὶ ἔστιν πρεσβύτερον ἕτερον ἑτέρου, γίγνεσθαί γε αὐτὸ πρεσβύτερον ἔτι ἢ ὡς τὸ πρῶτον εὐθὺς γενόμενον διήνεγκε τῇ ἡλικίᾳ οὐκ ἂν ἔτι δύναιτο, οὐδʼ αὖ τὸ νεώτερον ὂν ἔτι νεώτερον γίγνεσθαι· ἀνίσοις γὰρ ἴσα προστιθέμενα, χρόνῳ τε καὶ ἄλλῳ ὁτῳοῦν, ἴσῳ ποιεῖ διαφέρειν ἀεὶ ὅσῳπερ ἂν τὸ πρῶτον διενέγκῃ.</said>
+<said>πῶς γὰρ οὔ;</said>
+<said>οὐκ ἄρα τό γε ὂν τοῦ <del>ἑνὸς</del> ὄντος γίγνοιτʼ
+<milestone unit="section" resp="Stephanus" n="154c"/>ἄν ποτε πρεσβύτερον οὐδὲ νεώτερον, εἴπερ ἴσῳ διαφέρει ἀεὶ τὴν ἡλικίαν· ἀλλʼ ἔστι καὶ γέγονε πρεσβύτερον, τὸ δὲ νεώτερον, γίγνεται δʼ οὔ.</said>
+<said>ἀληθῆ.</said>
+<said>καὶ τὸ ἓν ἄρα ὂν τῶν ἄλλων ὄντων οὔτε πρεσβύτερόν ποτε οὔτε νεώτερον γίγνεται.</said>
+<said>οὐ γὰρ οὖν.</said>
+<said>ὅρα δὲ εἰ τῇδε πρεσβύτερα καὶ νεώτερα γίγνεται.</said>
+<said>πῇ δή;</said>
+<said>ἧι τό τε ἓν τῶν ἄλλων ἐφάνη πρεσβύτερον καὶ τἆλλα τοῦ ἑνός.</said>
+<said>τί οὖν;</said>
+<said>ὅταν τὸ ἓν τῶν ἄλλων πρεσβύτερον ᾖ, πλείω που χρόνον γέγονεν ἢ τὰ
+<milestone unit="section" resp="Stephanus" n="154d"/>ἄλλα.</said>
+<said>ναί.</said>
+<said>πάλιν δὴ σκόπει· ἐὰν πλέονι καὶ ἐλάττονι χρόνῳ προστιθῶμεν τὸν ἴσον χρόνον, ἆρα τῷ ἴσῳ μορίῳ διοίσει τὸ πλέον τοῦ ἐλάττονος ἢ σμικροτέρῳ;</said>
+<said>σμικροτέρῳ.</said>
+<said>οὐκ ἄρα ἔσται, ὅτιπερ τὸ πρῶτον ἦν πρὸς τἆλλα ἡλικίᾳ διαφέρον τὸ ἕν, τοῦτο καὶ εἰς τὸ ἔπειτα, ἀλλὰ ἴσον λαμβάνον χρόνον τοῖς ἄλλοις ἔλαττον ἀεὶ τῇ ἡλικίᾳ διοίσει αὐτῶν ἢ πρότερον· ἢ οὔ;</said>
+<said>ναί.</said>
+<said>οὐκοῦν τό γε ἔλαττον διαφέρον
+<milestone unit="section" resp="Stephanus" n="154e"/>ἡλικίᾳ πρός τι ἢ πρότερον νεώτερον γίγνοιτʼ ἂν ἢ ἐν τῷ πρόσθεν πρὸς ἐκεῖνα πρὸς ἃ ἦν πρεσβύτερον πρότερον;</said>
+<said>νεώτερον.</said>
+<said>εἰ δὲ ἐκεῖνο νεώτερον, οὐκ ἐκεῖνα αὖ τὰ ἄλλα πρὸς τὸ ἓν πρεσβύτερα ἢ πρότερον;</said>
+<said>πάνυ γε.</said></said></p></div>
+</div></body></text>
+
+</TEI>

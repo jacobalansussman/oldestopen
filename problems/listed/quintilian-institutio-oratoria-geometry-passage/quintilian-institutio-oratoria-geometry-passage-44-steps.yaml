@@ -1,0 +1,32 @@
+id: "quintilian-institutio-oratoria-geometry-passage-44-steps"
+title: "Working: A 19 by 1 rectangle encloses no more squares than its length, yet its perimeter equals that of the …"
+statement: "Each of these steps, as the text states it, holds: (1) undeviceni singulis ... non plures intus quadratos ... quam per quot longitudo [19*1 = 19] (I.10.44); (2) eiusdem spatii erit, cuius ea quae centum continet [2*(19+1) = 4*10] (I.10.44)."
+kind: "yes-no"
+date:
+  earliest: 92
+  latest: 96
+  note: "Composition date of the text (catalog quintilian-institutio-oratoria-geometry-passage). Written after Quintilian's retirement from teaching and published before the death of Domitian (96 CE)."
+source:
+  text: "quintilian-institutio-oratoria-geometry-passage"
+  author: "Marcus Fabius Quintilianus"
+  work: "Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy)"
+  locus: "I.10.44"
+  citation: "Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy), I.10.44. Edition named in the catalog: Radermacher, L. (ed.) M. Fabi Quintiliani Institutionis oratoriae libri XII. Leipzig: Teubner, 1907-1935 (only pars prior, 1907, books I-VI, which holds this passage, is public domain; pars secunda, 1935, is not)."
+  witness: "Carolingian manuscripts (9th century onward); a complete text was found by Poggio at St Gall in 1416."
+  original: "si vero porrecti utrinque undeviceni singulis distent, non\n plures intus quadratos habebunt, quam per quot longitudo ducetur; quae\n circumibit autem linea, eiusdem spatii erit, cuius ea quae centum\n continet. ita quidquid formae quadrati detraxeris,\n amplitudini quoque peribit."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.QuintilianInstitutioOratoriaGeometryPassage.r005_steps_true)."
+  year: null
+  note: "Problem: A 19 by 1 rectangle encloses no more squares than its length, yet its perimeter equals that of the figure containing 100; whatever is taken from the square form is lost in area."
+lean:
+  statement: "OldestOpen.Calc.QuintilianInstitutioOratoriaGeometryPassage.r005_steps"
+  resolution: "OldestOpen.Calc.QuintilianInstitutioOratoriaGeometryPassage.r005_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the general claim (area of a rectangle of fixed perimeter falls as it departs from the square) is true: (p/4)^2 - d^2 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

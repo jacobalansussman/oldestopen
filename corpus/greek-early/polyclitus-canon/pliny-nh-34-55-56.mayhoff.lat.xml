@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+<!-- Oldest Open excerpt: Pliny the Elder, Natural History XXXIV.55-56 (Polyclitus of Sicyon: the Diadumenos, the Doryphoros, and the statue artists call the canon, from which they take the lines of their art as from a law), the paragraph beginning 'Polyclitus Sicyonius' copied verbatim (header and markup, including Mayhoff's apparatus notes, unchanged) from canonical-latinLit data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml; the start tags of the book-34 and chapter-8 divs are copied and their closing tags added; the rest of the work is omitted. -->
+<div type="textpart" subtype="book" n="34">
+<div type="textpart" subtype="chapter" n="8">
+<p>Polyclitus Sicyonius<note place="unspecified">sicionib; <hi rend="bold">R.</hi></note>,<milestone unit="section" n="55?"/><note place="unspecified">Lucian. philopseud. 18. Cic. Brut. 86, 296. Lucian. de saltat. 75.</note> Hageladae<note place="unspecified">hegeladae <hi rend="bold">R.</hi> agelade <hi rend="bold">V.</hi> -dae <hi rend="bold">T</hi><hi rend="italics">H.</hi> -dis
+<hi rend="bold">h</hi><hi rend="italics">v. cfr. § 49.</hi></note> discipulus, diadumenum
+fecit molliter iuvenem<note place="unspecified">iuuenum <hi rend="bold">VRd.</hi></note>, centum talentis nobilitatum, idem
+et doryphorum<note place="unspecified">dorophorum <hi rend="bold">Vd.</hi>
+dorofo- <hi rend="bold">R.</hi><hi rend="italics">cfr. § 86.</hi></note> viriliter puerum. fecit et<note place="unspecified">et <hi rend="italics">del. U </hi>(<hi rend="italics">puncto ante</hi> fecit <hi rend="italics">sublato</hi>).</note> quem canona
+
+<pb xml:id="v.4b.p.182"/>
+
+artifices vocant liniamenta<note place="unspecified">lineamenta <hi rend="bold">Vd</hi><hi rend="italics">v. a. U.</hi> -tis <hi rend="bold">R.</hi></note> artis ex eo petentes veluti<note place="unspecified">uel. vii <hi rend="bold">V.</hi> uel vi <hi rend="bold">R.</hi> uelut
+<hi rend="bold">d</hi><hi rend="italics">v. a. S. om.</hi><hi rend="bold">h.</hi></note> a
+lege quadam, solusque hominum artem ipsam<note place="unspecified">ipse <hi rend="bold">d</hi>(?)<hi rend="bold">h</hi><hi rend="italics">v. a. S.</hi></note> fecisse artis
+opere iudicatur. fecit et destringentem<note place="unspecified">distringentem <hi rend="italics">B.</hi></note> se<note place="unspecified">se <hi rend="italics">ll. v</hi>(<hi rend="italics">S</hi>). <hi rend="italics">om. G.</hi></note> et nudum telo<note place="unspecified">telo <hi rend="italics">Benndorf. cfr. Wölfflin</hi> (<hi rend="italics">Archiv IX 109 sqq.</hi>). talo <hi rend="italics">ll.v. de mendo cfr. XXIX 87.</hi></note>
+incessentem duosque pueros item nudos, talis ludentes,
+qui vocantur astragalizontes<note place="unspecified">astragaligantes R.</note> et sunt in<note place="unspecified">in <hi rend="bold">Bh</hi><hi rend="italics">v. om. r.</hi></note> Titi<note place="unspecified">cliti <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> imperatoris<note place="unspecified">imperatores <hi rend="bold">V</hi><hi rend="sup">1</hi>. imp.////
+<hi rend="bold">B</hi><hi rend="sup">1</hi>. in p <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note>
+atrio—hoc<note place="unspecified">hoc <hi rend="italics">S</hi>(<hi rend="italics">J</hi>). duo.hoc <hi rend="bold">B.</hi><hi rend="italics">om. r.</hi> quo <hi rend="bold">h</hi><hi rend="italics">v</hi>(<hi rend="italics">U</hi>).</note> opere nullum absolutius plerique iudicant—;
+item Mercurium,<milestone unit="section" n="56?"/><note place="unspecified">Plutarch. Pericl. 27 p. 167.</note> qui fuit Lysimacheae<note place="unspecified">lysimacheae <hi rend="italics">S.</hi> -chaeae <hi rend="bold">B.</hi> -chiae <hi rend="bold">dh</hi><hi rend="italics">v.</hi> -chae <hi rend="italics">r.</hi></note>, Herculem, qui
+Romae, hagetera<note place="unspecified">hagetera <hi rend="bold">B</hi><hi rend="italics">S.</hi> age- <hi rend="italics">r.</hi> hace- <hi rend="bold">T.</hi> a terra <hi rend="bold">d</hi><hi rend="italics">in ras.</hi><hi rend="bold">h.</hi> alexe-
+tera <hi rend="italics">H.</hi> Anteum a terra (<hi rend="italics">om.</hi> arma) <hi rend="italics">v. dist. v. a. S.</hi></note> arma sumentem<note place="unspecified">sustinentem <hi rend="bold">h</hi><hi rend="italics">v. a. H.</hi></note>, Artemona, qui periphoretos
+<note place="unspecified">periphar&amp;of <hi rend="bold">B.</hi> pheriphor- <hi rend="bold">Vd.</hi></note> appellatus est. hic consummasse hanc scientiam
+iudicatur<note place="unspecified">iudicatuf <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> et toreuticen<note place="unspecified">eft toreuticen <hi rend="bold">B</hi><hi rend="sup">1</hi>. eft or- <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> sic erudisse, ut Phidias aperuisse<note place="unspecified">apparuisse <hi rend="bold">R.</hi></note>.
+proprium eius est, uno crure<note place="unspecified">uno crure ut <hi rend="bold">B</hi><hi rend="italics">S.</hi> ut (et <hi rend="bold">V</hi>) uno crure <hi rend="italics">rv.</hi></note> ut insisterent<note place="unspecified">infifter&amp; <hi rend="bold">B.</hi></note> signa, excogitasse
+, quadrata<note place="unspecified">quadrata (-tā <hi rend="bold">B</hi>) tamen (ea <hi rend="italics">add. G</hi>) effe <hi rend="bold">B</hi><hi rend="italics">G. om. rv.</hi></note> tamen esse ea<note place="unspecified">ea <hi rend="bold">B</hi><hi rend="sup">1</hi><hi rend="italics">S.</hi> eā <hi rend="bold">B</hi><hi rend="sup">2</hi>. <hi rend="italics">om. rv.</hi></note> ait<note place="unspecified">ait <hi rend="italics">ll. S.</hi> ut ait <hi rend="bold">h</hi><hi rend="italics">v.</hi> tradit <hi rend="italics">G.</hi></note> Varro et paene
+ad exemplum<note place="unspecified">exemplum <hi rend="bold">B</hi><hi rend="italics">S.</hi> unum ex- <hi rend="italics">rv</hi>(<hi rend="italics">D</hi>). <hi rend="italics">cfr. § 65.</hi></note>.</p>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>  
+    
+    
+    </body>
+  </text>
+</TEI>

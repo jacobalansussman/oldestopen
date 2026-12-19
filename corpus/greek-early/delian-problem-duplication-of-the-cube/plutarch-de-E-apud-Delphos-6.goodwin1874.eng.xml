@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Of the word <foreign xml:lang="grc">ΕΙ</foreign> engraven over
+					the gate of Apollo's temple at Delphi.</title>
+				<author>Plutarch</author>
+				<editor>William W. Goodwin</editor>
+				<editor role="translator">R. Kippax</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>Rashmi Singhal</name>
+					<name>Bridget Almas</name>
+					<name>Angelia Hanhardt</name>
+				</respStmt>
+				<funder n="org:NEH">The National Endowment for the Humanities</funder>
+				<respStmt>
+					<persName>Lucy Parr</persName>
+					<orgName>Center for Hellenic Studies</orgName>
+					<resp>CTS conversion</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="2010-12-13">Perseus 4.0</date>
+				<idno type="filename">tlg0007.tlg090.perseus-eng4.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Plutarch</author>
+						<title>Plutarch's Morals.</title>
+						<editor>William W. Goodwin</editor>
+						<imprint>
+							<pubPlace>Boston</pubPlace>
+							<publisher>Little, Brown, and Company</publisher>
+							<pubPlace>Cambridge</pubPlace>
+							<publisher>Press of John Wilson and Son</publisher>
+							<date>1874</date>
+						</imprint>
+						<biblScope unit="volume">4</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/plutarchsmoralst04plutuoft/page/479"
+						>The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="high" method="silent">
+					<p>optical character recognition</p>
+				</correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+				CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts section.</p>
+				</cRefPattern>
+				<!-- <refsDecl doctype="TEI.2">
+				<state unit="section"/> -->
+			</refsDecl>
+			<!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-09">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Of the word EI engraven over the gate of Apollo s temple at Delphi, section 6, in the translation of R. Kippax revised by W. W. Goodwin (Plutarch s Morals, 1874-1878). Source line 106 copied verbatim from canonical-greekLit tlg0007.tlg090.perseus-eng4.xml, inside the source teiHeader and wrapper tags. -->
+	<text xml:lang="eng"> <body xml:base="urn:cts:greekLit:tlg0007.tlg090.perseus-eng4"> 
+<div n="urn:cts:greekLit:tlg0007.tlg090.perseus-eng4" type="translation" xml:lang="eng"> <head>Of the word <foreign xml:lang="grc">ΕΙ</foreign> engraven over the gate of Apollo’s temple at Delphi. <lb/> Ammonius, Lamprias, Plutarch, Theon, Eustrophus, Nicander.</head> <pb xml:id="v.4.p.478"/> 
+<!-- source lines 106-106 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg090.perseus-eng4" n="6"> <p rend="indent">Nicander having delivered these words, our friend Theon, whom you know, asked Ammonius if he might have liberty to plead for logic, which was so highly injured. And Ammonius bidding him speak and defend it, he said: Now that this God is a most expert logician many of his oracles show; for it is, to wit, the part of the same artist to dissolve and frame ambiguities. Moreover, as Plato said, when an oracle was given to the Greeks that they should double the altar in Delos, which is a work of the utmost perfection in geometry, that the God did not order the doing of that very thing, but commanded the Greeks to apply themselves to geometry; so the same God, by giving ambiguous oracles, honors and recommends logic, <pb xml:id="v.4.p.483"/> as necessary to those who desire to understand him aright. Now this conjunction <foreign xml:lang="grc">El,</foreign> or <foreign>if,</foreign> has a very great efficacy in logic, as forming the most rational proposition; for how can it be otherwise, since the very brutes have indeed the knowledge of the substance of things, but to man only has Nature given the consideration and judgment of consequence? For that there is both day and light, wolves and dogs and birds are sensible. But that if it is day there must be light, no other animal understands but man, who only has the conception of antecedent and consequent, of the significance and connection of these things with one another, and of their habitude and difference, from which demonstrations take their principal beginnings. Now since philosophy is conversant about truth, since the light of truth is demonstration, and the beginning of demonstration this connection of propositions; the faculty which contains and effects this was by wise men, with good reason, consecrated to the God who most of all loves truth. Now the God indeed is a prophet, and the art of prophesying is a divination concerning the future from things that are present and past. For neither is the original of any thing without a cause, nor the foreknowledge of any thing without reason. But since all things that are done follow and are connected to those that have been done, and those that shall be done to those that are done, according to the progress proceeding from the beginning to the end; he who knows how to look into the causes of this together, and naturally connect them one with another, knows also and divines <quote rend="blockquote">What things now are, shall be, or e’er have been.<note resp="editor" place="inline" anchored="true"><title>Il</title>. I. 70.</note> </quote> And Homer indeed excellently well places first things that are present, and afterwards what is future and past. For by the very nature of the connection the argument is based on that which now is. Thus, <q>if this is, that preceded;</q> <pb xml:id="v.4.p.484"/> and again, <q>if this is, that shall be.</q> For the knowledge of the consequence is, as has been said, an artificial and rational thing; but sense gives the assumption to reason. Whence (though it may seem indecent to say it) I will not be afraid to aver this, that the tripod of truth is reason, which recognizes the dependence of the consequent on the antecedent, and then, assuming the reality of the antecedent, infers the conclusion of the demonstration. If then the Pythian Apollo delights in music, and is pleased with the singing of swans and the harmony of the lute, what wonder is it that, for the sake of logic, he embraces and loves this argumentative particle, which he sees the philosophers so much and so frequently to use? Hercules indeed, not having yet unbound Prometheus, nor conversed with the sophisters that were with Chiron and Atlas, but being still a young man and a plain Boeotian, at first abolished logic and derided this word <foreign xml:lang="grc">EI;</foreign> but afterwards he seemed by force to have seized on the tripod, and contended with our God himself for the pre-eminence in this art; for being grown up in age, he appeared to be the most expert both in divination and logic.</p> </div> 
+</div></body></text>
+</TEI>

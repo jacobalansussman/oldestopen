@@ -1,0 +1,46 @@
+id: euclid-i-post-2
+title: "Can a finite straight line be produced continuously in a straight line?"
+statement: |
+  Any finite straight line AB can be produced continuously in a straight line: there is a point C, constructible
+  with straightedge and compass from A and B, such that B lies strictly between A and C.
+caveat: |
+  The postulate names no length and does not say how far. Producing past a given length is Postulate 2 together with
+  I.2 and I.3; it is proved in Lean as produce_by_length and is not this entry.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Postulate 2"
+  citation: "Euclid, Elements I, Postulate 2. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Postulate 2, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 154."
+  witness: null
+  original: |
+    καὶ πεπερασμένην εὐθεῖαν κατὰ τὸ συνεχὲς ἐπʼ εὐθείας ἐκβαλεῖν.
+  translation: |
+    To produce a finite straight line continuously in a straight line.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The request ἐκβαλεῖν under Ἠιτήσθω is read as 'can be produced', and the bare 'a finite straight line' as any
+    finite straight line; that is the natural reading of the idiom, not a literal translation. 'To any length' and
+    'indefinitely' are later translators' wording, not in the Greek: Euclid says ἐπʼ ἄπειρον only where he means it
+    (Post. 5), and takes a line ἄπειρος when he needs room (I.12, I.22).
+status: "true"
+proof:
+  citation: "Euclid gives no proof (a postulate). Settled by direct proof in the Euclidean plane ℝ², checked in Lean: C = 2B - A, where the line AB meets the circle with centre B through A."
+  year: null
+  note: |
+    From two points the straightedge alone gives no new point, so the formal proof needs one compass step.
+lean:
+  statement: OldestOpen.Euclid.BookI.Post2
+  resolution: OldestOpen.Euclid.BookI.Post2_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The other end of AB is the case with A and B swapped. Where Euclid needs a produced part of a given length he gets
+  it in a separate step (I.5, I.16, I.20; I.3 in Heath's references).

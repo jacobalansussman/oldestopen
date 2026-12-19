@@ -1,0 +1,45 @@
+id: euclid-i-prop-02
+title: "Can a straight line equal to a given straight line be placed at a given point?"
+statement: |
+  At any given point A a straight line equal to a given straight line BC (B ≠ C) can be placed: there is a point L,
+  constructible with straightedge and compass from A, B and C, such that AL = BC.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.2"
+  citation: "Euclid, Elements I.2, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 2, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 244."
+  witness: null
+  original: |
+    πρὸς τῷ δοθέντι σημείῳ τῇ δοθείσῃ εὐθείᾳ ἴσην εὐθεῖαν θέσθαι.
+  translation: |
+    To place at a given point (as an extremity) a straight line equal to a given straight line.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The Greek says only 'at (πρός) the given point to place a straight line equal to the given straight line'.
+    Heath's '(as an extremity)' is not in the Greek, but it spells out Euclid's idiom, as his proof shows (πρὸς τῷ Α
+    σημείῳ ... κεῖται ἡ ΑΛ): the new line ends at the point. Natural reading, not a literal translation.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.2 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, p. 244)."
+  year: null
+  note: |
+    Euclid builds on I.1 and assumes that the circle with centre B through C meets DB produced and the circle with
+    centre D through G meets DA produced; in ℝ² these meetings exist. The Lean proof follows his construction, with
+    the case A = B handled separately (L = C).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop02
+  resolution: OldestOpen.Euclid.BookI.Prop02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Not trivial in the formal plane: its compass draws only circles centred at an obtained point through an obtained
+  point, as Euclid's does, so carrying the length BC to A is exactly what I.2 shows. A is unrestricted, as in
+  Euclid.

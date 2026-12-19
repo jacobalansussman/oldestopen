@@ -1,0 +1,63 @@
+id: archimedes-on-semiregular-polyhedra
+status: testimonia
+summary: The main testimonium, Pappus, Collection V.33-38 (Hultsch 1876, pp. 350-360), with the list of Archimedes's thirteen solids and the counts of their angles and edges, as an excerpt of the Open Greek and Latin encoding (CC BY-SA 4.0) of a public-domain edition. A second testimonium, Heron, Definitiones 104 (Heiberg 1912, pp. 64-66), is kept only as a public-domain scan in the store.
+files:
+  - path: pappus-collection-v-33-38.hultsch.grc.xml
+    content: testimonium
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Hultsch's sections 33-38 of Book V: the preface on solids (33), the thirteen solids found by Archimedes with their faces (34), the rule for counting solid angles (35) and edges (36), the counts for each solid, and the turn to comparing the five regular solids with the sphere (37-38). Greek text with Hultsch's apparatus as footnotes; Hultsch's facing Latin translation is not in the OGL file."
+    edition: "Hultsch, F. (ed.) Pappi Alexandrini collectionis quae supersunt, vol. I. Berlin: Weidmann, 1876, Book V, sections 33-38, pp. 350-360; TEI by the Open Greek and Latin Project (First1KGreek), urn:cts:greekLit:tlg2032.tlg001.1st1K-grc1, book 4 (= Book V), chapters 33-36"
+    edition_year: 1876
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg2032/tlg001/tlg2032.tlg001.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License (teiHeader); printed edition 1876, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg2032/tlg001/tlg2032.tlg001.1st1K-grc1.xml
+    note: Source lines 5795-5966 copied verbatim, inside the source's own teiHeader and wrapper tags (see the XML comment in the file).
+    sha256: 880e3ed4b3dd7d067fadc8f0f12641f615267b91beaa70b7e40c6f397ccd5cd2
+    bytes: 28523
+store:
+  - path: scans/greek-hellenistic/archimedes-on-semiregular-polyhedra/heiberg-1912-heronis-opera-vol4-definitiones.pdf
+    content: scan
+    language: Ancient Greek, with German translation
+    script: Greek
+    coverage: complete
+    coverage_note: "The whole volume (page images with an OCR text layer). The testimonium is Definitiones 104, pp. 64-66: Archimedes says there are thirteen solids in all that can be inscribed in a sphere, adding eight to the five (regular ones), and that Plato knew one of them, the fourteen-faced solid of eight triangles and six squares."
+    edition: "Heiberg, J. L. (ed.) Heronis Alexandrini opera quae supersunt omnia, vol. IV: Heronis definitiones cum variis collectionibus, Heronis quae feruntur geometrica. Leipzig: Teubner, 1912"
+    edition_year: 1912
+    source_url: https://archive.org/details/heronisalexandri0004hero
+    license: public domain in the US (published 1912); the Internet Archive item carries no licence statement
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: https://archive.org/download/heronisalexandri0004hero/heronisalexandri0004hero.pdf
+    note: Stored as a scan because no machine-readable open text of Heron's Definitiones was found (the project mirror has no OGL file for it, and the Internet Archive OCR of the Greek is unreliable). MD5 807e8cd1860777dee3a82905b070ceab matches the Internet Archive file list.
+    sha256: b8f2d06515f7d7064555dcef9af0930ef8361465cb10044cb5d441cb48af5f4b
+    bytes: 21379216
+links:
+  - citation: "Hultsch, F. (ed.) Pappi Alexandrini collectionis quae supersunt, vol. I. Berlin: Weidmann, 1876 (page images; Greek with Latin translation and apparatus), pp. 350-358."
+    url: https://archive.org/details/pappialexandrin02pappgoog
+    content: edition+translation
+    license: public domain (1876)
+    reason: duplicate
+    note: The edition behind the stored text; read the numerals here (see notes).
+  - citation: Ver Eecke, P. (trans.) Pappus d'Alexandrie, La collection mathématique. Paris and Bruges, 1933.
+    url: null
+    content: translation
+    license: copyright (French publication 1933)
+    reason: copyright
+notes: |
+  The work is lost; Pappus's list is the only full account of the thirteen solids, and he attributes their discovery to
+  Archimedes without naming a treatise. Heron, Definitiones 104, adds that Archimedes counted thirteen solids
+  inscribable in a sphere, "adding eight to the five", and credited Plato with knowing the cuboctahedron; the
+  catalog entry does not list this witness (the Definitiones as transmitted are a later compilation under Heron's
+  name). The Heron passage was read from the OCR text layer of the stored scan and should be checked on the page.
+
+  The OGL text of Pappus is uncorrected OCR. In this passage: "τριγμνοις", "πολυγμώνων", "ἀεόλουθον", "κὐτῶν",
+  "περιὑπὸ" (for περιεχόμενον ὑπὸ), "τελευῖόν ... δυοκατενενηκοντάεδρον"; the numerals are partly garbled: in section
+  34 the second 26-faced solid has "τετραγώνοις β΄" (for ιβ΄, as section 36 has it), in section 36 the first
+  14-faced solid has "στερεάς μέν γωνίας β΄" (for ιβ΄), and "ç΄" stands for ϙ΄ (90). Check every numeral against the
+  scan. In the OGL file Book V is book n="4" (Book I is lost, so the numbering starts with Book II).
+checked: false

@@ -1,0 +1,41 @@
+id: plato-mathematical-testimonia-triples-rule
+title: Does Plato's rule from a given even number always give a right triangle in numbers?
+statement: "For every positive whole number m: (2m)^2 + (m^2 - 1)^2 = (m^2 + 1)^2."
+kind: yes-no
+date:
+  earliest: -390
+  latest: -347
+  note: Composition date of the text (catalog plato-mathematical-testimonia). Plato founded the Academy c. 387 BCE and died in 347 BCE.
+source:
+  text: plato-mathematical-testimonia
+  author: Plato
+  work: Plato, mathematical testimonia (analysis, the 'section', Pythagorean triples, mechanical solutions)
+  locus: Proclus, In Eucl. 428.21-429.2 Friedlein
+  citation: "Plato, mathematical testimonia (analysis, the 'section', Pythagorean triples, mechanical solutions), Proclus, In Eucl. 428.21-429.2 Friedlein. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873."
+  witness: Plutarch, Table Talk VIII.2.1, 718e-f and Life of Marcellus 14 (c. 100 CE), on Plato's objection to mechanical solutions of the duplication; Diogenes Laertius III.24 (3rd century CE) and Proclus, Commentary on Euclid I (5th century CE), 66.8-67.1, 67.6, 211.19-23 and 428.21-429.8 Friedlein; Eutocius on Archimedes, Sphere and Cylinder II.1, for a mechanical solution ascribed to Plato.
+  original: |-
+    21	μὲν τριῶν, τὴν δὲ τεσσάρων, τὴν δὲ πέντε. ἡ δὲ Πλα-
+    22	τωνικὴ ἀπὸ τῶν ἀρτίων ἐπιχειρεῖ. λαβοῦσα γὰρ τὸν
+    23	δοθέντα ἄρτιον τίθησιν αὐτὸν ὡς μίαν πλευρὰν τῶν
+    24	περὶ τὴν ὀρθήν, καὶ τοῦτον διελοῦσα δίχα καὶ τετρα-
+    25	γωνίσασα τὸ ἥμισυ, μονάδα μὲν τῷ τετραγώνῳ προσ-
+
+    [Friedlein p. 429]
+    1	θεῖσα ποιεῖ τὴν ὑποτείνουσαν, μονάδα δὲ ἀφελοῦσα
+    2	τοῦ τετραγώνου ποιεῖ τὴν ἑτέραν τῶν περὶ τὴν ὀρ-
+  translation: "The Platonic method starts from even numbers: taking the given even number it sets it as one of the sides about the right angle, divides it in two and squares the half; adding a unit to the square it makes the hypotenuse, subtracting a unit from the square it makes the other side about the right angle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: algebraic identity (m^2+1)^2 = (m^2-1)^2 + (2m)^2; Elements I.47 converse (I.48) Checked in Lean (OldestOpen.Listed.r1u05.c34_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c34
+  resolution: OldestOpen.Listed.r1u05.c34_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fails only for the even number 2 (the other leg is 0); for every even n >= 4 the rule gives a right triangle. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main demanded the other leg (n/2)^2 - 1 be positive and was refuted at n = 2; that refutes the classical Platonic rule on a technicality (R8), so the rule is stated as its Pythagorean identity. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c34_equiv).'

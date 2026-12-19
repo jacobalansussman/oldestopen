@@ -1,0 +1,48 @@
+id: menelaus-sphaerica-ii-9
+title: With both base angles acute and legs under a quadrant, do equal arcs on a leg cut the greater base piece next to the undivided side?
+statement: "Base angles at A and Γ acute, AB and BΓ under a quadrant, BΓ ≤ AB; BΔ = EZ on BΓ, arcs ΔI, EΘ, ZK to the base at angle A: AI > ΘK."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: II.9, p.66-68
+  citation: "Menelaus of Alexandria, Sphaerica, II.9, p.66-68. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    δὲ trianguli Spherici uterque angelerum ad ‘bain funi
+    acutus, & uterque arcuuni eofdam fultendeniqum. wine
+    quartá circult; & sn eorundem. nem majere capiantar
+    arcus aquales, à quorum extremitatibus ducantur arcet
+    ad bafim, continentes cum ea angulos equales content
+    Jub bafi 8 arcu indsvifo: abfeindent bi arcus 2 bafi por-
+    tiones inequales, quarum que propior eff arcui ändscife
+    triangult major erit remotiore ΜΝ |
+    ‚In triangulo Spherico ABT, fit-ytepque angaloram-E AR,
+    ATB acutus, & utruroque crus AB, BT minns quadrante ; ia
+    gture BT, quod inen fit majus altero, capiantur, duo acne 2
+    ales ΒΔ, ΒΖ, & | . . B, I
+    . eulorum; magnos . .— on NY
+    rum AI, ΕΘ, ZK, EE
+    T A fub angulis 2-
+    ualibus angulo A: …
+  translation: "If each angle of a spherical triangle at the base is acute and each arc subtending them less than a quadrant, and on [one] of them equal arcs are taken, from whose ends arcs are drawn to the base making angles equal to that under the base and the undivided arc: they cut unequal portions from the base, the one nearer the undivided arc greater."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, II.9, p.66-68).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u07.c43
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The proof takes the equal arcs on BΓ 'which is not greater than the other' (OCR of the enunciation reads 'majore'); numerically the claim fails if the divided side is the greater and B obtuse. Not proved in Lean. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". The proof divides BΓ, 'quod non sit majus altero'; main follows it, blind divides the greater side and adds a feet order (R17). A fresh independent statement is still needed."

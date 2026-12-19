@@ -1,0 +1,35 @@
+id: diophantus-arithmetica-v-11c
+title: To divide unity into three numbers each of which plus a given number is a square, must the given number be neither 2 nor 2 plus a multiple of 8?
+statement: For positive rational a, if 1 = x + y + z with positive rationals x, y, z such that x + a, y + a, z + a are rational squares, then a is not 2 + 8k for any natural k.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica V.11 (Tannery I, Latin)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica V.11 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Oportet nempe datum numerum neque esse bi-
+    narium neque aliquem progredientium a binario se-
+    eundum octonarii additionem.
+  translation: To divide unity into three numbers and to add to each of them the same given number so that it becomes a square. The given number must be neither 2 nor any of those proceeding from 2 by the addition of 8.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: necessary by squares modulo 8 (first reader: condition partly corrupt; it is a necessary condition for 3a+1 to be a sum of three squares, not stated as sufficient) Checked in Lean (OldestOpen.Listed.r4u09.c34_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c34
+  resolution: OldestOpen.Listed.r4u09.c34_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved: 3a + 1 would be 8(3k) + 7, which is not a sum of three rational squares (2-adic descent). The condition is necessary, not sufficient. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c34_equiv)."

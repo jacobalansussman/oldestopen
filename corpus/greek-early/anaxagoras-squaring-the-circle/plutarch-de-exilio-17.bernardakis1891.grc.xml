@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ φυγῆς</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name>
+    <name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Lucy Parr</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg110.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1891</date>
+</imprint>
+<biblScope unit="volume">3</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia03plut/page/550">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (anaxagoras-squaring-the-circle): Plutarch, De exilio, the whole of section 17 (Stephanus 607a-f; G. N. Bernardakis, Plutarchi Chaeronensis Moralia vol. III, Teubner 1891, pp. 571-574), copied verbatim from canonical-greekLit data/tlg0007/tlg110/tlg0007.tlg110.perseus-grc2.xml. The testimonium is the sentence after the milestone 607f: 'ἀλλʼ Ἀναξαγόρας μὲν ἐν τῷ δεσμωτηρίῳ τὸν τοῦ κύκλου τετραγωνισμὸν ἔγραφε'; the rest of the section is context. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 89, 90, 91, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg110.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg110.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 109-109 -->
+<div n="17" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg110.perseus-grc2" type="textpart"><p rend="indent">ἀλλʼ ἐπονείδιστον ὁ φυγάς ἐστι; παρά γε τοῖς ἄφροσιν, οἳ καὶ τὸν πτωχὸν λοιδόρημα ποιοῦνται καὶ τὸν φαλακρὸν καὶ τὸν μικρόν, καὶ νὴ Δία τὸν ξένον καὶ τὸν μέτοικον. ἀλλὰ μὴν οἱ μὴ τούτοις ὑποφερόμενοι θαυμάζουσι τοὺς ἀγαθούς, κἂν <milestone n="20" unit="tlnum"/> πένητες ὦσι κἂν ξένοι κἂν φυγάδες. ἀλλʼ οὐχ ὁρῶμεν, ὥσπερ τὸν Παρθενῶνα καὶ τὸ Ἐλευσίνιον, οὕτω καὶ τὸ Θησεῖον ἅπαντας προσκυνοῦντας; καὶ μὴν ἔφυγε Θησεὺς ἐξ Ἀθηνῶν, διʼ ὃν ἥκουσι<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἥκουσι</foreign> *: <foreign xml:lang="grc">οἰκοῦσι</foreign>. quam coniecturam nunc video ab Emperio occupatam</note> νῦν εἰς Ἀθήνας ἄνθρωποι, καὶ πόλιν ἀπέβαλεν ἣν οὐκ <milestone n="25" unit="tlnum"/> <milestone n="607b" unit="stephpage" xml:id="stephpage-607b"/> ἔσχεν ἀλλʼ αὐτὸς ἐποίησε. τῇ δʼ Ἐλευσῖνι τί <pb xml:id="v.3.p.572"/> λείπεται καλόν, ἂν αἰσχυνώμεθα τὸν Εὔμολπον, ὃς ἐκ Θρᾴκης μεταστὰς ἐμύησε καὶ μυεῖ τοὺς Ἕλληνας; Κόδρος δὲ τίνος ὢν ἐβασίλευσεν; οὐ Μελάνθου φυγάδος ἐκ Μεσσήνης; τὸ δὲ τοῦ Ἀντισθένους οὐκ <milestone n="5" unit="tlnum"/> ἐπαινεῖς πρὸς τὸν εἰπόντα ὅτι <q>Φρυγία σού ἐστιν ἡ μήτηρ;</q> <q>καὶ γὰρ ἡ τῶν θεῶν</q> τί οὖν οὐ καὶ σὺ λοιδορούμενος φυγὰς ἀποκρίνῃ <q>καὶ γὰρ ὁ τοῦ Ἡρακλέους τοῦ καλλινίκου πατὴρ φυγὰς ἦν, καὶ ὁ τοῦ Διονύσου πάππος, ὡς ἐξεπέμφθη τὴν Εὐρώπην ἀνευρεῖν, <milestone n="10" unit="tlnum"/> οὐδʼ αὐτὸς ἐπανῆλθε <quote rend="blockquote" >Φοίνιξ πεφυκώς, ἐκ· δʼ ὁρίζεται<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἐκ δ’ ὁρίζεται</foreign> ex <foreign xml:lang="grc">ἐκ δ’ ἀμείβεται</foreign> (vid. Nauck. p. 627) consulto effecit Plutarchus, ut ad <foreign xml:lang="grc">γένος</foreign> apposite subiungeret: <foreign xml:lang="grc">εὔιον ὀρσιγύναικα κἑ.</foreign> cf. Paus. 3, 24, 3</note> γένος,ʼ </quote> <milestone n="607c" unit="stephpage" xml:id="stephpage-607c"/> εἰς τὰς Θήβας παραγενόμενος, <q>εὔιον ὀρσιγύναικα<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">εὐήνορσι γυναῖκα - θύοντα</foreign> mei codd. correxi ex p. 389 b</note> Διόνυσον μαινομέναις ἀνθέοντα τιμαῖς;</q></q> καὶ περὶ μὲν ὧν Αἰσχύλος<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">Αἰσχύλος</foreign>] Suppl. 214</note> ᾐνίξατο καὶ ὑπεδήλωσεν εἰπών <milestone n="15" unit="tlnum"/> <quote rend="blockquote"> ἁγνόν τʼ Ἀπόλλω<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">Ἀπόλλω</foreign> M: <foreign xml:lang="grc">ἀπόλλωνος</foreign> </note> φυγάδʼ ἀπʼ οὐρανοῦ θεόν </quote> <q>εὔστομά μοι κείσθω</q> καθʼ Ἡρόδοτον· ὁ δʼ Ἐμπεδοκλῆς<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">Ἐμπεδοκλῆς</foreign>] Mullach. 1 p. 1</note> ἐν ἀρχῇ τῆς φιλοσοφίας προαναφωνήσας <quote rend="blockquote"> <l> ἔστιν<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἔστιν</foreign> R: <foreign xml:lang="grc">ἔστι τί</foreign> </note> ἀνάγκης χρῆμα, θεῶν ψήφισμα παλαιόν, </l> <l>εὖτὲ τις ἀμπλακίῃσι φόνῳ φίλα γυῖα μιήνῃ<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">μιήνῃ</foreign>] <foreign xml:lang="grc">μιν</foreign> codd. mei</note>, <milestone n="20" unit="tlnum"/> </l> <l> δαίμονες<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">δαίμονες κἑ</foreign>] <foreign xml:lang="grc">δαίμων οἵτε βίοιο λελόγχασι μακραίωνος</foreign> Mullachius</note> οἵ τε μακραίωνος<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">μακραίωνος</foreign> Karstenius: <foreign xml:lang="grc">μακραίωνες</foreign> </note> λελόγχασι βίοιο· <pb xml:id="v.3.p.573"/> </l> <l> τρίς μιν μυρίας ὥρας ἀπὸ μακάρων ἀλάλησθαι. <milestone n="607d" unit="stephpage" xml:id="stephpage-607d"/> </l> <l> τὴν<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">τὴν</foreign>] intellegit <foreign xml:lang="grc">ὁδὸν</foreign> Karstenius. <foreign xml:lang="grc">ὡς</foreign> dat Philoponus</note> καὶ ἐγὼ νῦν εἶμι<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">εἶμι</foreign> Philoponus: <foreign xml:lang="grc">εἰμὶ</foreign> </note> φυγὰς θεόθεν καὶ ἀλήτης· </l> </quote> οὐχ ἑαυτόν, ἀλλʼ ἀφʼ ἑαυτοῦ πάντας ἀποδείκνυσι μετανάστας ἐνταῦθα καὶ ξένους καὶ φυγάδας ἡμᾶς <milestone n="5" unit="tlnum"/> ὄντας. οὐ γὰρ αἷμα, φησίν, ἡμῖν οὐδὲ πνεῦμα συγκραθέν, ὦ ἄνθρωποι, ψυχῆς οὐσίαν καὶ ἀρχὴν παρέσχεν, ἀλλʼ ἐκ τούτων τὸ σῶμα συμπέπλασται γηγενὲς καὶ θνητόν· τῆς δὲ ψυχῆς ἀλλαχόθεν ἡκούσης δεῦρο, τὴν γένεσιν ἀποδημίαν ὑποκορίζεται τῷ <milestone n="10" unit="tlnum"/> πραοτάτῳ τῶν ὀνομάτων· τὸ δʼ ἀληθέστατον, φεύγει καὶ πλανᾶται θείοις ἐλαυνομένη δόγμασι καὶ νόμοις· εἶθʼ, ὥσπερ ἐν νήσῳ σάλον ἐχούσῃ πολύν, καθάπερ <milestone n="607e" unit="stephpage" xml:id="stephpage-607e"/> φησὶν ὁ Πλάτων<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">Πλάτων</foreign>] <title>Phaedr</title>. p. 250 c</note>, <q>ὀστρέου τρόπον</q> ἐνδεδεμένη τῷ σώματι διὰ τὸ μὴ ἀναφέρειν μηδὲ μνημονεύειν<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">μὴ ἀναφέρειν μηδὲ μνημονεύειν</foreign> Stobaeus 40, 5: <foreign xml:lang="grc">μὴ μνημονεύειν μηδὲ ἀναφέρειν</foreign> </note> <milestone n="15" unit="tlnum"/> <quote rend="blockquote">ἐξ οἵης τιμῆς τε καὶ ὅσσου<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ὄσσου</foreign> Stobaeus: <foreign xml:lang="grc">ὅσου</foreign> </note> μήκεος ὄλβου</quote><note anchored="true" place="inline" resp="editor" xml:lang="lat">vid. Mullach. 1. 1.</note> μεθέστηκεν, οὐ Σάρδεων Ἀθήνας οὐδὲ Κορίνθου Λῆμνον ἢ Σκῦρον ἀλλʼ οὐρανοῦ καὶ σελήνης γῆν ἀμειψαμένη καὶ τὸν ἐπὶ γῆς βίον, ἐὰν<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἐὰν</foreign> idem: <foreign xml:lang="grc">ἵνα</foreign> </note> μικρὸν ἐνταῦθα τόπον ἐκ τόπου παραλλάξῃ, δυσανασχετεῖ καὶ <milestone n="20" unit="tlnum"/> ξενοπαθεῖ, καθάπερ φυτὸν ἀγεννὲς<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἀγεννὲς</foreign>] <foreign xml:lang="grc">εὐγενὲς</foreign> R</note> ἀπομαραινομένη. καίτοι φυτῷ μὲν ἔστι τις χώρα μᾶλλον ἑτέρας ἑτέρα πρόσφορος, ἐν ᾗ τρέφεται καὶ βλαστάνει βέλτιον· <milestone n="607f" unit="stephpage" xml:id="stephpage-607f"/> ἀνθρώπου δʼ οὐδεὶς ἀφαιρεῖται τόπος εὐδαιμονίαν, ὥσπερ οὐδʼ ἀρετὴν οὐδὲ φρόνησιν, ἀλλʼ Ἀναξαγόρας <pb xml:id="v.3.p.574"/> μὲν ἐν τῷ δεσμωτηρίῳ τὸν τοῦ κύκλου τετραγωνισμὸν ἔγραφε, Σωκράτης δὲ φάρμακον πίνων ἐφιλοσόφει καὶ παρεκάλει φιλοσοφεῖν τοὺς συνήθεις, εὐδαιμονιζόμενος ὑπʼ αὐτῶν· τὸν δὲ Φαέθοντα καὶ τὸν Τάνταλον <milestone n="5" unit="tlnum"/> εἰς τὸν οὐρανὸν ἀναβάντας οἱ ποιηταὶ λέγουσι ταῖς μεγίσταις συμφοραῖς περιπεσεῖν διὰ τὴν ἀφροσύνην.</p> </div>
+</div>
+</body>
+</text>
+</TEI>

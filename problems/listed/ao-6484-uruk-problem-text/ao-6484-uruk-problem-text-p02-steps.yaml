@@ -1,0 +1,32 @@
+id: "ao-6484-uruk-problem-text-p02-steps"
+title: "Working: Sum of the squares from 1x1 to 10x10: multiply 1 by 1/3 and 10 by 2/3, add (7), multiply by 55 …"
+statement: "Each of these steps, as the text states it, holds: (1) 10 GAM 10 : 1.40 [10 * 10 = 100] (obv. 3); (2) 1 GAM 20 : [1/3] [1 * 1/3 = 1/3] (obv. 3-4); (3) 10 GAM 40 ... 6.40 [10 * 2/3 = 20/3] (obv. 4); (4) 6.40 u3 20 7 [20/3 + 1/3 = 7] (obv. 4); (5) 7 GAM 55 DU-ma 6.25 [7 * 55 = 385] (obv. 5)."
+kind: "yes-no"
+date:
+  earliest: -305
+  latest: -64
+  note: "Composition date of the text (catalog ao-6484-uruk-problem-text). Seleucid period; the Louvre dates the tablet to the first half of the 2nd century BCE. The problems may have been copied or adapted from older material, but no older witness is known."
+source:
+  text: "ao-6484-uruk-problem-text"
+  author: null
+  work: "AO 6484, Seleucid problem text from Uruk"
+  locus: "obv. 3-5"
+  citation: "AO 6484, Seleucid problem text from Uruk, obv. 3-5. Edition named in the catalog: Thureau-Dangin, F. Tablettes d'Uruk à l'usage des prêtres du temple d'Anu au temps des Séleucides. Textes cunéiformes du Louvre 6. Paris: Geuthner, 1922, no. 33 (copy)."
+  witness: "The tablet itself."
+  original: "o 3. tam-ḫir₂-tu₄ ša₂ TA 1 GAM 1 : 1 EN 10 GAM 10 : 1.40 ki-i EN ŠID{tu₂} 1 GAM 20 : [1/3]\no 4. DU-ma 20 : 10 GAM 40 : 2-TA ŠU-MIN-MEŠ DU-ma 6.40 : 6.40 u₃ 20 7\no 5. 7 GAM 55 DU-ma 6.25 : 6.25 ŠID{tu₂}"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ao6484UrukProblemText.r002_steps_true)."
+  year: null
+  note: "Problem: Sum of the squares from 1x1 to 10x10: multiply 1 by 1/3 and 10 by 2/3, add (7), multiply by 55, giving 6,25."
+lean:
+  statement: "OldestOpen.Calc.Ao6484UrukProblemText.r002_steps"
+  resolution: "OldestOpen.Calc.Ao6484UrukProblemText.r002_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "rule: (1/3 + 2/3*10) * (1+...+10) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,58 @@
+id: euclid-i-prop-22
+title: "Can a triangle be constructed out of three straight lines equal to three given ones, if and only if any two are greater than the remaining one?"
+statement: |
+  For three given straight lines A₁A₂, B₁B₂ and C₁C₂, a triangle KFG with KF = A₁A₂, FG = B₁B₂ and GK = C₁C₂, whose
+  vertices do not lie in a straight line and are constructible with straightedge and compass from the six given
+  ends, exists if and only if any two of the given straight lines taken together are greater than the remaining one.
+caveat: |
+  Stated as an equivalence: the construction shows that the condition suffices, and the enunciation says it is
+  necessary; the necessity is I.20, which the gloss in all the manuscripts (bracketed by Heiberg) gives as the
+  reason. The necessity is formalized for triangles constructible from the given points; for every triangle it is
+  I.20.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.22"
+  citation: "Euclid, Elements I.22, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 22, Perseus digital text. English: our translation of Heiberg's text, after T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐκ τριῶν εὐθειῶν, αἵ εἰσιν ἴσαι τρισὶ ταῖς δοθείσαις [εὐθείαις], τρίγωνον συστήσασθαι· δεῖ δὲ τὰς δύο τῆς λοιπῆς μείζονας εἶναι πάντῃ μεταλαμβανομένας [διὰ τὸ καὶ παντὸς τριγώνου τὰς δύο πλευρὰς τῆς λοιπῆς μείζονας εἶναι πάντῃ μεταλαμβανομένας].
+  translation: |
+    Out of three straight lines, which are equal to three given [straight lines], to construct a triangle; but it is necessary that two taken together in any manner be greater than the remaining one [because in any triangle two sides taken together in any manner are greater than the remaining one].
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Both halves are in the enunciation: the problem, and the διορισμός ('but it is necessary that two taken together
+    in any manner be greater than the remaining one'), which claims that the condition is necessary. Only the gloss
+    that Heiberg deletes is left out of the statement.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.22 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), with I.20 for the necessity; the meeting of the two circles is shown in the direct proof in ℝ² checked in Lean."
+  year: null
+  note: |
+    Euclid does not show that the two circles meet (the gap of I.1, here exactly where the condition is needed), nor
+    that K lies off the line FG; in ℝ² both follow from the strict inequalities. The Lean proof builds the triangle
+    on the given line B₁B₂, carries the other two lengths there by I.2, and takes K where two circles meet.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop22
+  resolution: OldestOpen.Euclid.BookI.Prop22_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg brackets εὐθείαις and the closing gloss. Heath also judges the gloss spurious (Proclus and Campanus omit
+  it) and prints '[I. 20]' in its place. Heath translates 'thus it is necessary' and says the Greek is δεῖ δή, not
+  δεῖ δέ; Heiberg's printed text has δεῖ δὲ. Either reading gives the same mathematics. Heath's rendering of the
+  enunciation: 'Out of three straight lines, which are equal to three given straight lines, to construct a triangle:
+  thus it is necessary that two of the straight lines taken together in any manner should be greater than the
+  remaining one. [I. 20]'
+
+  The second formalization (OldestOpen.Euclid.BookI.Alt.Prop22) was written blind from the passage alone. It states
+  the construction and the necessity as two claims rather than one iff; Prop22_equiv proves the two statements
+  equivalent.

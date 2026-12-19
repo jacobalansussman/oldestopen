@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+   <title xml:lang="grc">Περὶ τοῦ Σωκράτους δαιμονίου</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+   <name>Angelia Hanhardt</name>
+   <name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+ <respStmt>
+  <persName>Sophia Elzie</persName>
+  <orgName>Center for Hellenic Studies</orgName>
+  <resp>CTS conversion</resp>
+ </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+ <idno type="filename">tlg0007.tlg109.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1891</date>
+</imprint>
+<biblScope unit="volume">3</biblScope>
+</monogr>
+   <ref target="https://archive.org/details/moralia03plut/page/485">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+   <refsDecl n="CTS">
+
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+   <p>This pointer pattern extracts section.</p>
+</cRefPattern>
+   </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+   <language ident="lat">Latin</language>
+   <language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+   <change who="RS" when="2010-05">tagged and parsed</change>
+   <change who="Sophia Elzie" when="2010-07-17">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, De genio Socratis, section 7 (Stephanus 578e-579d; the Delians consult Plato on doubling the altar at 579b-d), source lines 368-447 copied verbatim from canonical-greekLit tlg0007.tlg109.perseus-grc2.xml, inside the source teiHeader and wrapper tags. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg109.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg109.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 368-447 -->
+<div n="7" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg109.perseus-grc2" type="textpart">
+<p rend="indent"><q>οὐ γὰρ οὖν</q> εἶπεν ὁ Φειδόλαος· <q>ἀλλὰ τοῦτον
+<milestone n="25" unit="tlnum"/> μέν, ὅταν ἥκῃ πρὸς ἡμᾶς, δεξόμεθα· νυνὶ δʼ
+ ὑπὲρ ὧν ἀρτίως ἠποροῦμεν, ὦ Σιμμία, γραμμάτων, εἴ τι γιγνώσκεις
+ πλεῖον<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">πλέον</foreign>?</note> ἐξάγγειλον ἡμῖν· λέγονται <pb xml:id="v.3.p.496"/>
+<milestone n="578f" unit="stephpage" xml:id="stephpage-578f"/> γὰρ οἱ κατʼ
+ Αἴγυπτον ἱερεῖς<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">ἱερεῖς</foreign> Turnebus: <foreign xml:lang="grc">ἱερέες</foreign></note> τὰ γράμματα συμβαλεῖν τοῦ πίνακος, ἃ<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">ἃ</foreign>] <foreign xml:lang="grc">ὃν</foreign> R</note> παρʼ ἡμῶν
+ ἔλαβεν Ἀγησίλαος; τὸν Ἀλκμήνης τάφον ἀνασκευασάμενος.</q> καὶ ὁ
+ Σιμμίας εὐθὺς ἀναμνησθεὶς <q>οὐκ οἶδʼ<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">οἷδα</foreign>] <foreign xml:lang="grc">εἶδον</foreign> Amyotus</note></q> ἔφη <q>τὸν πίνακα τοῦτον,
+<milestone n="5" unit="tlnum"/> ὦ Φειδόλαε· γράμματα δὲ πολλὰ παρʼ
+ Ἀγησιλάου κομίζων Ἀγητορίδας ὁ Σπαρτιάτης ἧκεν εἰς Μέμφιν ὡς
+ Χόνουφιν τὸν προφήτην, <gap reason="lost"/>
+<note anchored="true" place="inline" resp="editor" xml:lang="lat">lac. 8 litt. <foreign xml:lang="grc">παρ’ ᾧ ποτε</foreign>?</note> ποτὲ συμφιλοσοφοῦντες
+ διετρίβομεν ἐγὼ καὶ Πλάτων καὶ Ἐλλοπίων ὁ Πεπαρήθιος. ἧκε δέ,
+ πέμψαντος βασιλέως
+<milestone n="10" unit="tlnum"/> καὶ κελεύσαντος τὸν
+ Χόνουφιν, εἴ τι συμβάλλοι τῶν γεγραμμένων, ἑρμηνεύσαντα ταχέως
+ ἀποστεῖλαι πρὸς ἑαυτὸν δὲ τρεῖς ἡμέρας ἀναλεξάμενος βιβλίων
+<milestone n="579a" unit="stephpage" xml:id="stephpage-579a"/> τῶν<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">τῶν</foreign>]
+ <foreign xml:lang="grc">τινῶν</foreign>?</note> παλαιῶν παντοδαποὺς
+ χαρακτῆρας, ἀντέγραψε τῷ βασιλεῖ καὶ· πρὸς ἡμᾶς ἔφρασεν, ὡς
+ Μούσαις
+<milestone n="15" unit="tlnum"/> ἀγῶνα συντελεῖσθαι κελεύει τὰ
+ γράμματα τοὺς δὲ τύπους εἶναι τῆς ἐπὶ Πρωτεῖ βασιλεύοντι γραμματικῆς,
+ ἣν<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">ἢν</foreign> Cobetus</note> Ἡρακλέα τὸν Ἀμφιτρύωνος ἐκμαθεῖν
+ ὑφηγεῖσθαι μέντοι καὶ παραινεῖν τοῖς Ἕλλησι διὰ τῶν γραμμάτων τὸν
+ θεὸν ἄγειν σχολὴν καὶ εἰρήνην, διὰ
+<milestone n="20" unit="tlnum"/>
+ φιλοσοφίας ἀγωνιζομένους ἀεί, Μούσαις καὶ λόγῳ διακρινομένους περὶ
+ τῶν δικαίων, τὰ ὅπλα καταθέντας. ἡμεῖς δὲ καὶ τότε λέγειν καλῶς
+ ἡγούμεθα τὸν Χόνουφιν, καὶ μᾶλλον ὁπηνίκα κομιζομένοις
+<milestone n="579b" unit="stephpage" xml:id="stephpage-579b"/> ἡμῖν ἀπʼ Αἰγύπτου περὶ
+ Καρίαν Δηλίων τινὲς ἀπήντησαν,
+<milestone n="25" unit="tlnum"/> δεόμενοι
+ Πλάτωνος ὡς γεωμετρικοῦ λῦσαι χρησμὸν αὐτοῖς; ἄτοπον ὑπὸ τοῦ θεοῦ
+ προβεβλημένον. <pb xml:id="v.3.p.497"/> ἦν δὲ<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">δὲ</foreign>] <foreign xml:lang="grc">δὴ</foreign> Turnebus</note> χρησμὸς, Δηλίοις καὶ τοῖς ἄλλοις
+ Ἕλλησι παῦλαν τῶν παρόντων κακῶν ἔσεσθαι διπλασιάσασι τὸν ἐν Δήλῳ
+ βωμόν. οὔτε δὲ τὴν διάνοιαν ἐκεῖνοι συμβάλλειν δυνάμενοι καὶ περὶ τὴν
+ τοῦ βωμοῦ κατασκευὴν
+<milestone n="5" unit="tlnum"/> γελοῖα πάσχοντες
+ ʽἑκάστης γὰρ τῶν τεσσάρων πλευρῶν διπλασιαζομένης, ἔλαθον τῇ αὐξήσει
+ τόπον στερεὸν ὀκταπλάσιον ἀπεργασάμενοι, διʼ ἀπειρίαν
+<milestone n="579c" unit="stephpage" xml:id="stephpage-579c"/> ἀναλογίας ἣ τῷ μήκει
+ διπλάσιον παρέχεταἰ,<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">ἣ - παρέχεται</foreign>] <foreign xml:lang="grc">ᾗ τὸ μήκει διπλάσιον ὀκταπλάσιον παρέχεται κατὰ τὸ
+ στερεὸν</foreign> Holwerda</note> Πλάτωνα τῆς ἀπορίας ἐπεκαλοῦντο
+ βοηθόν. ὁ δὲ
+<milestone n="10" unit="tlnum"/> τοῦ Αἰγυπτίου μνησθεὶς
+ προσπαίζειν ἔφη τὸν θεὸν Ἕλλησιν ὀλιγωροῦσι παιδείας, οἷον
+ ἐφυβρίζοντα τὴν ἀμαθίαν ἡμῶν καὶ κελεύοντα γεωμετρίας ἅπτεσθαι μὴ
+ παρέργως· οὐ γάρ τοι<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">τοι</foreign>] <foreign xml:lang="grc">τι</foreign>
+ BE</note> φαύλης οὐδʼ ἀμβλὺ διανοίας ὁρώσης ἄκρως δὲ τὰς<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">τὰς</foreign>] <foreign xml:lang="grc">περὶ τὰς</foreign> Turnebus</note>
+ γραμμὰς ἠσκημένης ἔργον
+<milestone n="15" unit="tlnum"/> εἶναι<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">εἶναι</foreign> W: <foreign xml:lang="grc">εἶναι καὶ</foreign></note>
+ δυεῖν μέσων<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">μέσων</foreign> Leonicus: <foreign xml:lang="grc">μέσον</foreign></note> ἀνάλογον<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">ἀνάλογον</foreign>] <foreign xml:lang="grc">ἀνὰ λόγον</foreign> Holwerda</note> λῆψιν· μόνῃ
+ διπλασιάζεται σχῆμα κυβικοῦ σώματος ἐκ πάσης ὁμοίως αὐξόμενον
+ διαστάσεως. τοῦτο μὲν οὖν Εὔδοξον αὐτοῖς τὸν Κνίδιον ἢ τὸν
+ Κυζικηνὸν Ἑλίκωνα<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">Ἑλίκωνα</foreign> p. 463 c: <foreign xml:lang="grc">ἑλικῶνα</foreign></note> συντελέσειν· μὴ τοῦτο δʼ οἴεσθαι<note anchored="true" place="inline" resp="editor" xml:lang="lat">
+<foreign xml:lang="grc">δʼ
+ οἴεσθαι</foreign> R: <foreign xml:lang="grc">δεῖσθαι</foreign></note>
+ χρῆναι ποθεῖν τὸν
+<milestone n="20" unit="tlnum"/>
+<milestone n="579d" unit="stephpage" xml:id="stephpage-579d"/> θεὸν ἀλλὰ
+ προστάσσειν Ἕλλησι πᾶσι πολέμου καὶ κακῶν μεθεμένους Μούσαις ὁμιλεῖν,
+ καὶ διὰ λόγων καὶ μαθημάτων τὰ πάθη καταπραΰνοντας ἀβλαβῶς καὶ
+ ὠφελίμως ἀλλήλοις συμφέρεσθαι.</q> </p>
+</div>
+</div></body></text>
+</TEI>

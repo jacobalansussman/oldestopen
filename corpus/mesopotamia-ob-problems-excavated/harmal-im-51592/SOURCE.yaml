@@ -1,0 +1,63 @@
+id: harmal-im-51592
+status: collected
+summary: ORACC DCCMT transliteration of the whole tablet (CC0), from photographs, with its English translation (CC BY-SA). This online edition is the only one; the tablet has no printed publication.
+files:
+  - path: X112233.oracc-dccmt.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: "cuneiform, in Latin transliteration (ORACC ATF conventions: sign indices as subscript digits, logograms in capitals)"
+    coverage: complete
+    coverage_note: "Obverse 1-7 and reverse 1-5: the whole problem. Obv. 1 holds only the excised <<ṣu₂-pa-am>>."
+    edition: 'DCCMT (Oracc) edition of X112233 (IM 51592), online 29 March 2023, from photographs; catalogue: author "unpublished", photo "Laith", primary publication "Laith and Eleanor"'
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/X112233
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/X112233.json
+    note: 'Rendered from the ORACC open-data JSON (extracted 2024-06-28) with work/progress/collect/mesopotamia-ob-problems-excavated-01/tools/render2.py (in the store), not copied from raw/oracc/dccmt/X112233.txt: scripts/oracc-extract.mjs builds that file from the JSON "frag" strings, which lose the brackets and half-brackets on numbers and the flags ! and ?, and the script also drops excised <<...>> words and repeats a written word once per lemma. For this text it restores three lines: the excised <<ṣu₂-pa-am>> in obv. 1 (empty in the old extraction) and the corrections a!(E) and ti! in rev. 1 and 4. Every line was compared with the transliteration on the ORACC HTML page (store: raw/mesopotamia-ob-problems-excavated/harmal-im-51592/X112233.oracc-dccmt.html) after normalising accented sign indices (u2 = ú): all lines agree.'
+    sha256: 81cccd62ac8e98f4b8ff866ed9aaeaf400921fcd4c6b13561a1af76c986362f6
+    bytes: 1006
+  - path: X112233.oracc-dccmt.translation.en.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The whole English translation on the ORACC page, one paragraph per translated passage, each labelled with the ORACC line where it starts; the page's footnotes follow under "Notes:".
+    edition: DCCMT (E. Robson), English translation on the ORACC DCCMT edition page of X112233
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/X112233/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014" (https://oracc.museum.upenn.edu/dccmt/); the Oracc licensing page also states CC BY-SA'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/harmal-im-51592/X112233.oracc-dccmt.html
+    note: Text of the <p class="tr"> paragraphs of the HTML page, tags removed; footnote markers written ^1, ^2.
+    sha256: b47cecebb1432315f232fb26236bd6ed18a32e2308492815b69b67af10b81157
+    bytes: 1070
+store:
+  - path: raw/mesopotamia-ob-problems-excavated/harmal-im-51592/X112233.oracc-dccmt.html
+    content: raw
+    language: Akkadian (Old Babylonian), with Sumerian logograms; English
+    coverage: complete
+    coverage_note: "The ORACC p4 HTML edition page as fetched: lemmatised transliteration with the English translation."
+    edition: ORACC DCCMT HTML edition page of X112233
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/X112233/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014"'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: c268ca36dd18228f638772267736623053da66657e39acee8175c9518909c5fe
+    bytes: 24650
+links:
+  - citation: ORACC DCCMT HTML edition of X112233 (lemmatised transliteration with English translation)
+    url: https://oracc.museum.upenn.edu/dccmt/X112233/html
+    content: transliteration+translation
+    license: CC BY-SA 3.0 (DCCMT website footer)
+    reason: duplicate
+    note: The transliteration is stored from the CC0 JSON and the translation from this page (see files:); a copy of the page is in the store (see store:).
+notes: "ORACC gives the text an X-number because CDLI has no record of it. DCCMT catalogue: excavation no. H2/305, findspot R143, Level 2, accession 1945-10-08. The tablet is not in the CDLI 2022 catalogue."
+checked: false

@@ -1,0 +1,41 @@
+id: euclid-optics-26
+title: With the eyes farther apart than the diameter, is more than a hemisphere seen?
+statement: For eyes O+v±s·b (b unit, v ≠ 0 perpendicular to b) with s > r, the union of the parts of the sphere seen has surface measure greater than half the sphere's.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 26
+  citation: "Euclid, Optics, Prop. 26. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Ἐὰν τὸ τῶν ὀμμάτων διάστημα μεῖζον ᾖ τῆς ἐν τῇ σφαίρᾳ διαμέτρου,
+     μεῖζον τοῦ ἡμισφαιρίου ὀφθήσεται τῆς σφαίρας.
+  translation: If the distance between the eyes is greater than the diameter in the sphere, more than the hemisphere of the sphere will be seen.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Proved in the text itself (Euclid, Optics, Prop. 26).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u04.c43
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: unit sphere, eyes (2,1,0), (-2,1,0); (0,0,+-1) unseen. Each eye sees a cap within an open hemisphere, and two such caps never contain a hemisphere. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". 'More than the hemisphere' compares magnitudes (R11); main used strict containment of a hemisphere and refuted it at a boundary point; measure form stated, likely false (small v gives two small caps) but not refuted here. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u04.Fid.c43_equiv)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

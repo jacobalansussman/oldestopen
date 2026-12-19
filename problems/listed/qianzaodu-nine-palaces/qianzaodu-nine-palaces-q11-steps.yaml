@@ -1,0 +1,32 @@
+id: "qianzaodu-nine-palaces-q11-steps"
+title: "Working: One ji times 64 gives 1,776,576 days; times 60 gives 192 bu, 3,840 ji, 291,840 years: divided by 32 …"
+statement: "Each of these steps, as the text states it, holds: (1) 更置一紀以六十四乗之得積日百七十七萬六千五百七十六 [27759*64 = 1776576] (3508b); (2) 又以六十乘之得積部首百九十二 [64*60/20 = 192] (3509a); (3) 得積紀三千八百四十紀 [64*60 = 3840] (3509a); (4) 得積嵗二十九萬一千八百四十 [3840*76 = 291840] (3509a); (5) 以三十二除之得九千一百二十周 [291840/32 = 9120] (3509a); (6) 得積月三百六十萬九千六百月 [291840*(12 + 7/19) = 3609600] (3509a); (7) 其十萬七千五百二十月者閏也 [291840*7/19 = 107520] (3509a); (8) 即三百八十四爻除之得九千四百 [3609600/384 = 9400] (3509a); (9) 得積日萬六百五十九萬四千五百六十 [1776576*60 = 106594560] (3509a); (10) 萬一千五百二十析除之得九千二百五十三周 [106594560/11520 = 9253] (3509a)."
+kind: "yes-no"
+date:
+  earliest: -50
+  latest: 150
+  note: "Composition date of the text (catalog qianzaodu-nine-palaces). The Yi apocrypha (Yiwei) belong to the weishu literature of the late Western Han and Eastern Han, which was made official under Emperor Guangwu; Zheng Xuan (127-200) wrote the commentary transmitted with it. The range is approximate."
+source:
+  text: "qianzaodu-nine-palaces"
+  author: null
+  work: "Yiwei Qianzaodu, Taiyi's circuit of the nine palaces and calendrical numbers"
+  locus: "Qianzaodu xia, leaves 3508b-3509a"
+  citation: "Yiwei Qianzaodu, Taiyi's circuit of the nine palaces and calendrical numbers, Qianzaodu xia, leaves 3508b-3509a. Edition named in the catalog: Zhouyi Qianzaodu 周易乾鑿度, 2 juan, with Zheng Xuan's commentary, Siku quanshu (Wenyuange) edition, 18th century."
+  witness: "Text with Zheng Xuan's commentary, transmitted in later manuscripts and prints and edited for the Siku quanshu (18th century)."
+  original: "〈此法三部首而一元一元而太嵗復於甲寅〉更置一紀以六十四乗之得積\n日百七十七萬六千五百七十六〈元不與卦當嵗爻當月析當日之數相得〉\n〈生之欲求其盡餘合之時故言更以起之又不與元用合嵗月晷記月數而已也〉又以六十乘\n\n[葉3509a]\n\n之得積部首百九十二得積紀三千八百四十紀〈再言紀者〉\n〈又不用於所求但紀其數而殊之〉得積嵗二十九萬一千八百四十以\n三十二除之得九千一百二十周此謂卦當嵗者得積\n月三百六十萬九千六百月其十萬七千五百二十月\n者閏也即三百八十四爻除之得九千四百日之二十\n周此謂爻當月者得積日萬六百五十九萬四千五百\n六十八萬一千五百二十析除之得九千二百五十三\n周此謂析當日者而易一大周律歴相得焉〈易一大周者數備盡〉"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.QianzaoduNinePalaces.r011_steps_true)."
+  year: null
+  note: "Problem: One ji times 64 gives 1,776,576 days; times 60 gives 192 bu, 3,840 ji, 291,840 years: divided by 32, 9,120 cycles (hexagram as year); 3,609,600 months, 107,520 intercalary, divided by 384, 9,400 cycles; 106,594,560 days divided by 11,520, 9,253 cycles."
+lean:
+  statement: "OldestOpen.Calc.QianzaoduNinePalaces.r011_steps"
+  resolution: "OldestOpen.Calc.QianzaoduNinePalaces.r011_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "units: days, months, years; 九千四百日之二十周 read as 9,400 cycles Listed by one reader in December 2026; the attribution and the status have not been checked independently."

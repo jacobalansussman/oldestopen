@@ -1,0 +1,60 @@
+id: bmapt-no-8-bm-42799
+status: partial
+summary: "Only part of the reverse is stored: the eBL edition (CC BY-NC-SA 4.0) of reverse 7' and of lines 8-12 of two columns, with Ossendrijver's English translation; the raw eBL record is in the store. The rest of the tablet, including its Venus data for SE 183-242, has no open transliteration; ACT 421a, BMAPT No. 8 and Ossendrijver's 2026 Planetary Tables No. 125 are copyrighted and linked."
+files:
+  - path: BM.42799.ebl.atf
+    content: transliteration
+    language: Akkadian (Late Babylonian astronomical procedure text, written largely in logograms and numbers)
+    script: cuneiform, in Latin transliteration (eBL-ATF), with interlinear English translation lines (#tr.en)
+    coverage: partial
+    coverage_note: "eBL transliterates only part of the reverse: line 7' (between two rulings) and below it the beginnings of two columns, column 1' lines 8-11 and column 2' lines 8-12 (a few signs: 'ša₂ ŠU₂', western; 'TAB', you add). The obverse and reverse 1'-6' are not transliterated, nor the Venus data for (at least) SE 183 to 242 named in the British Museum description."
+    edition: "eBL (electronic Babylonian Library) edition of BM 42799 + BM 45777, partial: transliteration and English translation entered by M. Ossendrijver (eBL user 'Ossendrijver'), 2026-06-17 (eBL edit record). Ossendrijver edited the tablet as BMAPT No. 8 (2012) and, according to eBL, as No. 125 of Babylonian Mathematical Astronomy: Planetary Tables (2026); first published by Neugebauer as ACT 421a"
+    edition_year: 2026
+    source_url: https://www.ebl.lmu.de/fragmentarium/BM.42799
+    license: The editions in the Library are published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (eBL 'About the Library' page; text in the official ebl-frontend repository, src/about/ui/fragmentarium.tsx)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-late/bmapt-no-8-bm-42799/BM.42799.ebl-api.json
+    note: "The 'atf' field of the eBL API record (https://www.ebl.lmu.de/api/fragments/BM.42799), copied verbatim; a final newline was added. eBL writes sexagesimal numbers with '.' between places (e.g. 3.22.30 for 3;22,30) and keeps Ossendrijver's English translation as #tr.en lines under each transliterated line."
+    sha256: a331d13336bf57b6a6cf289684827caa369a9a45c157ae95459c4e679c0d113c
+    bytes: 633
+store:
+  - path: raw/mesopotamia-late/bmapt-no-8-bm-42799/BM.42799.ebl-api.json
+    content: raw
+    coverage: complete
+    coverage_note: "The full eBL API record of BM 42799 (1881,0701.563): British Museum catalogue data, joins, references, edit record, and the partial edition as ATF and as parsed lines."
+    edition: eBL API record for BM 42799
+    source_url: https://www.ebl.lmu.de/api/fragments/BM.42799
+    license: The editions in the Library are published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (eBL 'About the Library' page; text in the official ebl-frontend repository, src/about/ui/fragmentarium.tsx)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    sha256: 583cf6f7ce5bc4637aaa93d39f76a3e5a5c8d10cd13afe028fb617746ce440ba
+    bytes: 57636
+links:
+  - citation: "Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 8, pp. 222-223, Fig. F.7."
+    url: https://doi.org/10.1007/978-1-4614-3782-6
+    content: edition+translation+commentary
+    license: copyright (2012); Springer e-book behind a paywall
+    reason: copyright
+  - citation: "Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries (for the Institute for Advanced Study), 1955; reprint New York: Springer, 1983, No. 421a (pp. 332-333, Pl. 172, as cited in the eBL record)."
+    url: https://doi.org/10.1007/978-1-4612-5507-9
+    content: edition+translation
+    license: copyright (1955, reprinted 1983); public-domain status not verified
+    reason: copyright
+  - citation: "Ossendrijver, M. Babylonian Mathematical Astronomy: Planetary Tables. Springer, 2026, No. 125 (as cited in the eBL record)."
+    url: null
+    content: edition
+    license: copyright (2026)
+    reason: copyright
+    note: Not seen; title, year and number from the eBL bibliography entry ossendrijver2026planetary.
+notes: |
+  BM 42799 + BM 45777 is CDLI P481628 (ACT 421a), which has catalogue data only; ORACC has nothing. eBL records the
+  join BM 42799 (1881,0701.563) + BM 45777 (1881,0706.193) and quotes the British Museum catalogue: 'Astronomical
+  procedure text; Venus, evening and morning star for (at least) SE 183 to 242. + 45777. ACT 421a; Ossendrijver, BMAPT,
+  no. 8.' SE 183-242 is 129/8-70/69 BCE, and eBL dates the script to the Parthian period. eBL also cites Ossendrijver's
+  Babylonian Mathematical Astronomy: Planetary Tables (Springer, 2026), No. 125, which suggests that the tablet carries
+  tabulated Venus data besides the procedure; that part is not transliterated in eBL, so the status is partial. BMAPT
+  edits No. 8 on pp. 222-223, sharing p. 222 with No. 7.
+checked: false

@@ -1,0 +1,57 @@
+id: bm-13901-01-steps
+title: "Are the computations in the procedure of problem 1 right?"
+statement: |
+  Each value stated in the procedure of problem 1 is right: (1) half of 1 is 0;30 (1/2 × 1 = 1/2); (2) 0;30 × 0;30 =
+  0;15 (1/2 × 1/2 = 1/4); (3) 0;15 + 0;45 = 1 (1/4 + 3/4 = 1); (4) 1 is the square-side of 1 (1² = 1 and 1 ≥ 0); (5)
+  1 − 0;30 = 0;30 (1 − 1/2 = 1/2).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 1, obv. i 1-4"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 1-4 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 1. … 1 wa-ṣi-tam
+    o i 2. ta-ša-ka-an ba-ma-at 1 te-he-pe [30] ⸢u₃⸣ 30 tu-uš-ta-kal
+    o i 3. 15 a-na 45 tu-ṣa-ab-ma 1-⸢E⸣ 1 IB₂.SI₈ 30 ša tu-uš-ta-ki-lu
+    o i 4. ŠA₃-BA 1 ta-na-sa₃-ah-ma 30 ⸢mi⸣-it-har-tum
+  translation: |
+    … You put down 1, the projection. You break off half of 1. You combine 0;30 and 0;30. You add 0;15 to 0;45. 1
+    squares 1. You take away 0;30 which you combined from inside 1 so that the square-side is 0;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Steps 3-5 are written out. The half in step 1 is the restored [30], and the product 0;15 of step 2 appears only
+    as the number added next. 'a squares b' is read as b² = a with b ≥ 0.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P01Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    1/2 × 1 = 1/2; 1/2 × 1/2 = 1/4; 1/4 + 3/4 = 1; 1² = 1; 1 − 1/2 = 1/2. No print edition was consulted, so no year
+    is given.
+lean:
+  statement: OldestOpen.BM13901.P01Steps
+  resolution: OldestOpen.BM13901.P01Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 'You put down 1, the projection' only sets up a number and states no
+  result.
+
+  Damage: the first factor [30] of obv. i 2, the result of step 1, is restored by the editor (Høyrup, Algebra in
+  Cuneiform, 2017, App. B, reads [3]0); ⸢u₃⸣ (obv. i 2) and ⸢E⸣ (obv. i 3) are half-damaged. All other numbers are
+  preserved.

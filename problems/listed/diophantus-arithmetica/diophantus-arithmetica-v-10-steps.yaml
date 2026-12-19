@@ -1,0 +1,32 @@
+id: "diophantus-arithmetica-v-10-steps"
+title: "Working: Divide 1 into two parts and add different given numbers (2 and 6) so that each becomes a square."
+statement: "Each of these steps, as the text states it, holds: (1) 1296 - 289 = 1007, radix not greater than 31 [36^2-17^2 = 1007] (V.10); (2) 31 + 36 = 67; 67/17 [31+36 = 67] (V.10); (3) (3 - 3 1/2 x)^2 = 9 - x^2, x = 84/53 [(3-(7/2)*(84/53))^2 = 9-(84/53)^2] (V.10); (4) 7056/2809 - 2 [7056/2809-2 = 1438/2809] (V.10)."
+kind: "yes-no"
+date:
+  earliest: -150
+  latest: 350
+  note: "Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …"
+source:
+  text: "diophantus-arithmetica"
+  author: "Diophantus of Alexandria"
+  work: "Diophantus of Alexandria, Arithmetica"
+  locus: "Arithmetica V.10 (Tannery I, Latin)"
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica V.10 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: "Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s."
+  original: "Unitatem partiri in duas fractiones et utrique ad-\ndere alium et alium datum numerum ita ut fiat qua-\ndratus.\n\nProponatur iam unitatem secare et alteri (seg-\nmento) addere 2, alteri 6, ita ut utrimque fiat qua-\ndratus.\n\nExponatur unitas 4B, seceturque in I, et ad 4r\naddatur binarius 44, ad ΓΒ senarius BE; ergo\nuterque ΓΖ, TE est D. Et quoniam\n\nAB=1, et A4--BE—8,\n\ntotus JE fit 9, quem oportet partiri in duos qua-\ndratos ΓΖ, ΓΕ. Sed quoniam alter quadratorum est\n\n1) Quum sit 2° + 3! — 13, coefficientes deducuntur ex\naequationibus:\n61 9 51\nsoc 8 86 30°\nDıorHantus, ed. Tanne ry. b\n\n13\n=== page 356 ===\n888 APIOMHTIKQN E.\n\nἀλλὰ ἐπεὶ εἷς τῶν DW τοῦ μὲν AA ἔστιν μείξων,\nτουτέστιν δυάδος, τοῦ δὲ AB ἔ …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.DiophantusArithmetica.r216_steps_true)."
+  year: null
+  note: "Problem: Divide 1 into two parts and add different given numbers (2 and 6) so that each becomes a square."
+lean:
+  statement: "OldestOpen.Calc.DiophantusArithmetica.r216_steps"
+  resolution: "OldestOpen.Calc.DiophantusArithmetica.r216_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "9 split into two squares, one between 2 and 3; multiplier between 66/19 and 67/17, chosen 3 1/2 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

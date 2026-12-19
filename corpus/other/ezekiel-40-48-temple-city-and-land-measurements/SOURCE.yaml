@@ -1,0 +1,84 @@
+id: ezekiel-40-48-temple-city-and-land-measurements
+status: collected
+summary: Masoretic text (Leningrad Codex, from tanach.us via the Sefaria API; public domain) of Ezekiel 40:1-5, 42:15-20, 45:1-8 and 48:8-35, the verses that give the catalogued measurements, with the JPS 1917 English of the same verses from the same source. The rest of chapters 40-48 (the detailed measurements of gates, chambers and altar) is not stored.
+files:
+  - path: ezekiel-40.1-5-42.15-20-45.1-8-48.8-35.wlc.hbo.txt
+    content: text
+    language: Biblical Hebrew
+    script: Hebrew square script, with vowel points and accents (Tiberian)
+    coverage: complete
+    coverage_note: "Complete for the catalogued passages: 40:1 (the date) and 40:5 (the reed of six cubits, each a cubit and a handbreadth), 42:15-20 (the precinct measured as 500 on each side; at 42:16 the ketiv has אמות 'cubits' and the qere מאות 'hundreds'), 45:1-8 (the holy offering of 25,000 by 10,000, the sanctuary of 500 by 500 with 50 cubits of open land, the Levites' 25,000 by 10,000, the city's 5,000 by 25,000 and the prince's portion), and 48:8-35 (the offering of 25,000 square, the priests' and Levites' strips, the city of 4,500 on each side with 250 of open land, the 10,000 on either side, the tribal portions and the twelve gates, and the circumference of 18,000). At 48:16 the second חמש is written without vowels (written but not read), as the catalog says."
+    edition: Leningrad Codex (Firkovich B 19 A, 1008-1009 CE), digital transcription distributed by tanach.us (Unicode/XML Leningrad Codex, derived from the Westminster Leningrad Codex), as published by Sefaria under the title 'Tanach with Ta'amei Hamikra' (release not stated)
+    edition_year: null
+    source_url: https://www.sefaria.org/api/v3/texts/Ezekiel.48.8-35?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain'. The upstream host tanach.us states: 'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (https://tanach.us/License.html)."
+    license_class: pd
+    license_url: https://tanach.us/License.html
+    retrieved: 2026-12-13
+    derived_from: raw/other/ezekiel-40-48-temple-city-and-land-measurements/
+    note: Converted from four Sefaria API v3 responses (refs Ezekiel.40.1-5, Ezekiel.42.15-20, Ezekiel.45.1-8, Ezekiel.48.8-35; the source_url shows one of them, the others differ only in the ref). Each verse string is copied verbatim; only a '#' header, a heading line per passage and the chapter:verse numbers were added.
+    sha256: 4e6a24bedc30cd9bf48703fef74baa8118517f7bdf72145f275b9052cd47eb33
+    bytes: 15851
+  - path: ezekiel-40.1-5-42.15-20-45.1-8-48.8-35.jps1917.eng.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same verses as the Hebrew file. JPS 1917 supplies 'reeds' where the Hebrew gives no unit (for example 48:35, 'eighteen thousand reeds').
+    edition: "The Holy Scriptures According to the Masoretic Text: A New Translation. Philadelphia: Jewish Publication Society of America, 1917, as published by Sefaria ('The Holy Scriptures: A New Translation (JPS 1917)', via Open Siddur)"
+    edition_year: 1917
+    source_url: https://www.sefaria.org/api/v3/texts/Ezekiel.48.8-35?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain' (published 1917)"
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: raw/other/ezekiel-40-48-temple-city-and-land-measurements/
+    sha256: bcbf71839779ad84fc0e2afa582775eddd45998ac36438f68695480e1ab58153
+    bytes: 9638
+store:
+  - path: raw/other/ezekiel-40-48-temple-city-and-land-measurements/
+    content: raw
+    language: Biblical Hebrew and English
+    coverage: complete
+    coverage_note: The four Sefaria API v3 JSON responses as downloaded (sefaria-v3-Ezekiel.40.1-5.json, sefaria-v3-Ezekiel.42.15-20.json, sefaria-v3-Ezekiel.45.1-8.json, sefaria-v3-Ezekiel.48.8-35.json), each with the Hebrew and the JPS 1917 versions.
+    edition: "Sefaria API v3, versions 'Tanach with Ta'amei Hamikra' and 'The Holy Scriptures: A New Translation (JPS 1917)'"
+    source_url: https://www.sefaria.org/api/v3/texts/
+    license: Public Domain (both versions, per Sefaria)
+    license_class: pd
+    retrieved: 2026-12-13
+links:
+  - citation: "Kittel, R. (ed.) Biblia Hebraica, vol. 2. Leipzig: Hinrichs, 1906."
+    url: https://archive.org/details/torahneviimukhet02kitt
+    content: edition
+    license: public domain (1906)
+    reason: other
+    note: The edition named in the catalog (its text follows the Second Rabbinic Bible of 1524-1525, not the Leningrad Codex). Not stored because a machine-readable Masoretic text is stored; the scan was not opened to find the pages.
+  - citation: Mechon Mamre, Ezekiel 40, 42, 45 and 48 (Hebrew and JPS 1917).
+    url: https://www.mechon-mamre.org/p/pt/pt1240.htm
+    content: edition+translation
+    license: no open licence; the pages carry the notice 'Copyright 2002 Mechon Mamre' in their source
+    reason: terms
+    note: The digital text named in the catalog; chapters 42, 45 and 48 are pt1242.htm, pt1245.htm and pt1248.htm.
+  - citation: Unicode/XML Leningrad Codex (UXLC), Tanach.us, Ezekiel.
+    url: https://tanach.us/Books/Ezekiel.xml
+    content: edition
+    license: "'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (tanach.us)"
+    reason: duplicate
+    note: The current release of the upstream text of the stored Hebrew file; Sefaria's import may be an older release.
+  - citation: Miqra according to the Masorah (MAM), Ezekiel 40-48, critical text after the Aleppo Codex, on Sefaria and Hebrew Wikisource.
+    url: https://www.sefaria.org/Ezekiel.48?ven=hebrew|Miqra_according_to_the_Masorah
+    content: edition
+    license: CC BY-SA (as stated by Sefaria)
+    reason: duplicate
+    note: An alternative open Masoretic text, based on the Aleppo Codex, which is extant for Ezekiel; not stored to avoid a second copy of the same passages.
+  - citation: "Swete, H. B. (ed.) The Old Testament in Greek according to the Septuagint, vol. III. Cambridge: Cambridge University Press (the encoded copy is dated 1905): Ezekiel 40-48."
+    url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg053/tlg0527.tlg053.1st1K-grc1.xml
+    content: edition
+    license: CC BY-SA 4.0 (First1KGreek); printed edition public domain
+    reason: other
+    note: The Septuagint, an ancient translation whose figures differ in places; not stored, since the entry concerns the Hebrew. In the store's mirror at mirror/First1KGreek/data/tlg0527/tlg053/.
+notes: |
+  The Hebrew gives no unit for most of the land measures; 42:16-19 name reeds (קנים), and 45:2 names cubits for the
+  50 of open land. The catalog's sums (10,000 + 10,000 + 5,000 = 25,000; 4,500 + 2 x 250 = 5,000; 2 x 10,000 +
+  5,000 = 25,000; 4 x 4,500 = 18,000) can be checked against 45:1-6 and 48:8-35 here. The Dead Sea Scrolls
+  fragments of Ezekiel were not looked for.
+checked: false

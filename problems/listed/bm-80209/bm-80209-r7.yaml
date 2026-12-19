@@ -1,0 +1,32 @@
+id: bm-80209-r7
+title: "The areas of 2 circles added make 3,28,20 and one circle exceeds the other by 10: what are the circles?"
+statement: With a circle's area taken as (circumference)^2/12, the only pair of positive rational circumferences (x, y) with x^2/12 + y^2/12 = 3,28;20 and x - y = 10 is (40, 30).
+kind: find
+date:
+  earliest: -1700
+  latest: -1595
+  note: Composition date of the text (catalog bm-80209). Attributed to Sippar by CDLI; Friberg and Al-Rawi (2016, ch. 9) treat it among the Group 6 texts from late Old Babylonian Sippar. Goetze's 'group 6', which Høyrup locates in all probability at Sippar and dates later than the southern groups; Høyrup places the Sippar texts in the late 17th century …
+source:
+  text: bm-80209
+  author: null
+  work: BM 80209, Old Babylonian catalogue text with problems on squares and circles
+  locus: rev. 7
+  citation: "BM 80209, Old Babylonian catalogue text with problems on squares and circles, rev. 7. Edition named in the catalog: Pinches, T. G. (copies). Cuneiform Texts from Babylonian Tablets in the British Museum 44. London: British Museum, 1963, no. 39."
+  witness: The tablet itself.
+  original: r 7. A.ŠA₃ 2 GUR₂ UL.GAR 3.28.20 GUR₂ UGU GUR₂ 10 DIRI
+  translation: "The areas of 2 circles I added: 3,28,20; circle exceeds circle by 10."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: circumferences 20,10 and 40,30 (first reader: catalogue problem without solution) Checked in Lean (OldestOpen.Listed.r1u02.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u02.c50
+  resolution: OldestOpen.Listed.r1u02.c50_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Place value 3,28;20. Fidelity: the independent statement differs. main: positive-solution set at a fixed place value equals {r} (uniqueness + specific side); blind: only exists positive rational solution at some scale 60^k. Blind does not imply main. Coefficients and digits agree. Source line poses a question with no answer; blind is closer to the words, main adds the section's side and place value. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r1u02.c50_equiv)."

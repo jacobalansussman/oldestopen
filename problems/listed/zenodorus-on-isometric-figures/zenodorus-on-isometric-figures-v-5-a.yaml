@@ -1,0 +1,37 @@
+id: zenodorus-on-isometric-figures-v-5-a
+title: Is the perimeter of a polygon circumscribed about a circle greater than its circumference?
+statement: A polygon whose sides touch a circle at contact points in order (consecutive contacts less than a semicircle apart) has perimeter greater than 2πr.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.5 (p. 312)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.5 (p. 312). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    κάθε ἀπὸ τοῦ Η ἐπὶ τὴν ΑΓ ἤχθω ἡ ΗΚ. ἐπεὶ οὖν μείζ ἐστὶν ἡ τοῦ ΛΜΝΞΟ
+     πολυγόνου περίμετρος τῆς τοῦ ∠.
+     κύκλου περιφερείας,
+     ὡς ἐν τῷ περὶ σφαίρας καὶ κυλίνδρ Ἀρχιμήδει ὑπόκειται διὰ τὸ
+     περιέχειν αὐτήν, ἡ δὲ τ κύκλου περιφέρεια ἴση ἐστὶν τῇ τοῦ ΑΒΓ
+  translation: Since the perimeter of the polygon ΛMNΞO is greater than the circumference of the circle ΔEZ, as Archimedes assumes in On the Sphere and Cylinder, because it encloses it, ...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Sphere and Cylinder I, assumption 2 Checked in Lean (OldestOpen.Listed.r3u24.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c16
+  resolution: OldestOpen.Listed.r3u24.c16_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Same statement and proof as Sphere and Cylinder I.1 in unit r3u10. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". same content; main measures circle lengths by 2πr/rθ, blind by μH[1]; no Mathlib bridge, left not proved A fresh independent statement is still needed.'

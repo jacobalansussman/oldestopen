@@ -1,0 +1,97 @@
+id: pseudo-hyginus-de-munitionibus-castrorum
+status: collected
+summary: No text in the repo. The store (local-only) holds the whole surviving treatise (chapters 1-58) in Latin, the digilibLT TEI edition dlt000288 (2015), which reproduces the constituted text of Grillone's 2012 edition (in copyright) without apparatus; digilibLT's Creative Commons non-commercial licence cannot be relied on for that text, since no permission from the publisher is shown. The public-domain editions of Gemoll (1879) and Domaszewski (1887) are linked as scans.
+files: []
+store:
+  - path: local-only/other/pseudo-hyginus-de-munitionibus-castrorum/de-munitionibus-castrorum.grillone2012.digiliblt-dlt000288.lat.xml
+    content: text
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Chapters 1-58, the whole text as transmitted (the beginning is lost; chapter 1 opens 'Nunc papilionum tensionem cohortium supra scriptarum ostendimus'). Text only: the reference edition's apparatus, introduction and notes are not included. Editorial signs are encoded as TEI (supplied = editors' additions, del = deletions, unclear = loci desperati, gap = lacunae); numerals with multiplier bars are encoded as num elements whose value attribute gives the number (for example <num value=\"13640\">XIIIDCXL</num>). The diagrams (formae) that the text refers to are not reproduced."
+    edition: "Grillone, A. (ed.) Gromatica militare: lo ps. Igino. Collection Latomus. Brussels: Éditions Latomus, 2012 (constituted text), as digitized by digilibLT, Biblioteca digitale di testi latini tardoantichi (Università del Piemonte Orientale, Vercelli), file dlt000288, 'De metatione (uel munitionibus) castrorum', 2015 (linguistic correction Beatrice Strona, XML encoding Nadia Rosso)"
+    edition_year: 2012
+    source_url: https://dspace-clarin-it.ilc.cnr.it/server/api/core/bitstreams/2f529612-1bac-44ca-979a-f5f7a55bc1c9/content
+    license: "TEI availability: http://creativecommons.org/licenses/by-nc-sa/3.0/it/; CLARIN-IT license.txt: 'All material is licensed licensed under Creative Commons Attribution - Non commercial - ShareAlike 3.0 Unported License'; item record (dc.rights): CC BY-NC 3.0. But the text is the constituted text of Grillone's 2012 edition (Brussels: Latomus), which is in copyright, and digilibLT's right to license it is not shown"
+    license_class: restricted
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: https://dspace-clarin-it.ilc.cnr.it/server/api/core/bitstreams/2f529612-1bac-44ca-979a-f5f7a55bc1c9/content (byte-for-byte; the earlier raw/ copy was removed as a duplicate)
+    note: "Byte-for-byte copy of the downloaded file (MD5 3fc703e6687b29d909ceca9a32cffa33, as listed in the repository record). Item page http://hdl.handle.net/20.500.11752/OPEN-737. Moved from the repo to local-only in the licence check of 2026-12-14, under the rule against copying a text out of a copyrighted edition: digilibLT reproduces the constituted text of Grillone's 2012 Latomus edition and documents no permission from the publisher, so its CC licence cannot be relied on for that text."
+    sha256: 7f27ac27951be24fd501f9ada66cdbdb871bf7f9f182e55eac87348317aa56f3
+    bytes: 30753
+  - path: raw/other/pseudo-hyginus-de-munitionibus-castrorum/digiliblt/license.txt
+    content: raw
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The license.txt bitstream of the CLARIN-IT item, kept as the licence record.
+    edition: CLARIN-IT DSpace item OPEN-737, LICENSE bundle
+    source_url: https://dspace-clarin-it.ilc.cnr.it/server/api/core/bitstreams/ada3e5fd-1ccb-4f41-951e-d9a6f0e52439/content
+    license: Creative Commons BY-NC-SA 3.0
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/3.0/it/
+    retrieved: 2026-12-13
+    sha256: ce861dcce001519470006411d09855f11960fb5297dd68fdc1bdecc562ee334c
+    bytes: 174
+  - path: raw/other/pseudo-hyginus-de-munitionibus-castrorum/digiliblt/dspace-item-0b80808c.json
+    content: raw
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The DSpace REST record of the item (metadata, including dc.rights), kept as the licence record.
+    edition: CLARIN-IT DSpace item 0b80808c-2d95-45ad-806f-52834bf82d70
+    source_url: https://dspace-clarin-it.ilc.cnr.it/server/api/core/items/0b80808c-2d95-45ad-806f-52834bf82d70
+    license: metadata record (states CC BY-NC 3.0 for the item)
+    license_class: cc-by-nc
+    license_url: http://creativecommons.org/licenses/by-nc/3.0/
+    retrieved: 2026-12-13
+    sha256: 0c4b535a76b2c2f8121067b1606f212b130ca2ce520afa97c686d24ca12059a3
+    bytes: 7658
+links:
+  - citation: "Domaszewski, A. von (ed.) Hygini Gromatici Liber de munitionibus castrorum. Leipzig: S. Hirzel, 1887 (Latin text with German translation and commentary)."
+    url: https://archive.org/details/bub_gb_ucUUAAAAQAAJ
+    content: edition+translation
+    license: public domain (1887)
+    reason: other
+    note: The public-domain edition named in the catalog (Google Books scan on archive.org, 95 images; identified from its metadata, not opened page by page). Not stored as a scan because a machine-readable text is stored.
+  - citation: "Gemoll, W. (ed.) Hygini Gromatici Liber de munitionibus castrorum. Leipzig: Teubner, 1879."
+    url: https://archive.org/details/liberdemunitioni00hygiuoft
+    content: edition
+    license: public domain (1879)
+    reason: other
+    note: Earlier Teubner edition (University of Toronto copy); a Teubner issue dated 1897 is at https://archive.org/details/hyginigromaticil00hygi. Not stored.
+  - citation: Lange, C. C. L. (ed.) Hygini Gromatici liber de munitionibus castrorum. Göttingen, 1848.
+    url: https://archive.org/details/liberdemunition00hygigoog
+    content: edition+commentary
+    license: public domain (1848)
+    reason: other
+    note: The first critical edition; not stored.
+  - citation: "Grillone, A. (ed.) Hygini qui dicitur De metatione castrorum liber. Leipzig: Teubner, 1977."
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+    note: Its text is the one at The Latin Library (https://www.thelatinlibrary.com/hyginus/hyginus6.shtml, according to the Wikipedia article on the work), which Latin Wikisource copied in 2022 (https://la.wikisource.org/wiki/De_munitionibus_castrorum); neither page states a licence for the text, so neither is stored.
+  - citation: "Lenoir, M. (ed. and trans.) Pseudo-Hygin, Des fortifications du camp. Paris: Les Belles Lettres (Collection des Universités de France), 1979."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+  - citation: "Campbell, D. B. Fortifying a Roman Camp: The Liber de munitionibus castrorum of Hyginus. Glasgow: Bocca della Verità, 2018 (new Latin text with facing English translation and apparatus criticus)."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+notes: |
+  The stored text is the most recent critical text (Grillone 2012). The host, digilibLT, releases its digital texts
+  under a Creative Commons non-commercial licence, but the source edition itself is in copyright and no statement of
+  the publisher's permission was found (the digilibLT site did not respond when checked; its TEI header says only
+  that apparatus, introductions and notes were left out). In the licence check of 2026-12-14 the file was therefore
+  moved from the repo to local-only (rule against copying a text out of a copyrighted edition), and the identical
+  raw/ download was removed; status collected rests on that local-only copy. An open text would have to be
+  transcribed from the public-domain editions of Gemoll (1879) or Domaszewski (1887), linked above as archive.org
+  scans. Chapter numbers follow the reference
+  edition (1-58). The text measures the camp in feet (pedes) and uses overlined numerals for thousands, which
+  digilibLT resolves in the value attribute of num elements.
+checked: false

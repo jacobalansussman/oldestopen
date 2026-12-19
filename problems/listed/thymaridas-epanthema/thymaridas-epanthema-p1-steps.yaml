@@ -1,0 +1,32 @@
+id: "thymaridas-epanthema-p1-steps"
+title: "Working: Find four numbers such that first+second is twice third+fourth, first+third three times …"
+statement: "Each of these steps, as the text states it, holds: (1) τρὶς ποιῶ τὰ δύο ... ϛʹ [3*2 = 6] (p.90); (2) τετράκι τὰ ϛʹ [4*6 = 24] (p.90); (3) τὰ κδʹ πεντάκις, ἅπερ γίνεται ρκʹ [24*5 = 120] (p.90); (4) δὶς ποιῶ τὸν ρκʹ ... σμʹ [2*120 = 240] (p.90); (5) τὸν σμʹ μερίζω παρὰ τὸν τρίτον ... πʹ [240/3 = 80] (p.90); (6) τεσσαράκοντα [120-80 = 40] (p.91); (7) τρὶς τὸν αὐτὸν ρκʹ καὶ γίνεται τξʹ [3*120 = 360] (p.91); (8) μερίζω παρὰ τὸ τέταρτον ... ҁʹ [360/4 = 90] (p.91); (9) λʹ [120-90 = 30] (p.91); (10) τετράκις ποιῶ τὰ ρκʹ, γίνεται υπʹ [4*120 = 480] (p.91); (11) μερίζω παρὰ τὸν εʹ ... ҁϛʹ [480/5 = 96] (p.91); (12) κδʹ [120-96 = 24] (p.91); (13) πʹ καὶ ҁʹ καὶ ҁϛʹ ... σξϛʹ [80+90+96 = 266] (p.91); (14) ἀφαιρῶ ... ρκʹ ... λείπεταί μοι ρμϛʹ [266-120 = 146] (p.92); (15) ἥμισυ ὁ ογʹ [146/2 = 73] (p.92); (16) ἀπὸ τῶν πʹ τὰ ζʹ [80-73 = 7] (p.92); (17) ἀπὸ τῶν ҁʹ τὸν ογʹ ... ιζʹ [90-73 = 17] (p.92); (18) ҁϛʹ ... ογʹ ... κγʹ [96-73 = 23] (p.92); (19) ογʹ ζʹ ιζʹ κγʹ ... ὁμοῦ ρκʹ [73+7+17+23 = 120] (p.92)."
+kind: "yes-no"
+date:
+  earliest: -500
+  latest: -300
+  note: "Composition date of the text (catalog thymaridas-epanthema). Iamblichus calls Thymaridas an ancient Pythagorean; Heath thought him probably not later than Plato, and the DSB gives 'first half (?) of fourth century BCE'. His date is genuinely uncertain, so the range is wide."
+source:
+  text: "thymaridas-epanthema"
+  author: "Thymaridas of Paros"
+  work: "Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations"
+  locus: "pp. 89-92"
+  citation: "Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations, pp. 89-92. Edition named in the catalog: Pistelli, H. (ed.) Iamblichi in Nicomachi arithmeticam introductionem liber. Leipzig: Teubner, 1894."
+  witness: "Iamblichus, Commentary on Nicomachus's Introduction to Arithmetic, p. 62.18 ff. Pistelli (c. 300 CE)."
+  original: "καὶ τρεῖς πενταγώνων καὶ ἑξῆς ἀκολούθως ἐνταῦθα δὲ τῷ ἐπανθήματι εἰ μὲν τρεῖς εἶεν οἱ μεριζόμενοι μετὰ τὴν ἀφαίρεσιν τοῦ ὁρισθέντος ὁρισμοῦ, ὅλον τὸ ληφθὲν προσνεμοῦμεν τῷ συγκριθέντι πρὸς τοὺς λοιπούς, ὡς ἀναλόγως ἔχειν ἐνταῦθα τὸ ὅλον πρὸς τὴν ἐν τοῖς τριγώνοις ἀλλασσομένην μίαν πλευράν. καὶ ἐπεὶ ἐκεῖ δύο ἔσονται ἐπὶ τετραγώνων αἱ ἀλλασσόμεναι πλευραί, ἐνταῦθα, εἰ τέσσ̣αρες εἶεν οἱ μεριζόμενοι, τὸ ἥμισυ προσνεμοῦμεν, εἴτε τρίτον ἐπιτρεῖς, καὶ ἀεὶ ἀναλόγως ποιοῦντες οὐ διαπεσούμεθα. ὅτι δὲ οὐ παρέλκει τὸ ἐπάνθημα τοῦτο, ἀλλὰ καὶ πρὸς θεώρημα ἀριθμητικὸν ἔχει τὴν ἀναφορὰν καὶ ἐφόδου γλαφυρωτάτης πρὸς ἀνεύρεσιν αἴτιον ἡμῖν γίνεται, οὕτως ἂν θεωρήσαιμεν. προστετάχθω γὰρ ἡμῖν λόγου χάριν ἀριθμο …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ThymaridasEpanthema.r002_steps_true)."
+  year: null
+  note: "Problem: Find four numbers such that first+second is twice third+fourth, first+third three times second+fourth, first+fourth four times second+third. Answer 73, 7, 17, 23 (sum 120)."
+lean:
+  statement: "OldestOpen.Calc.ThymaridasEpanthema.r002_steps"
+  resolution: "OldestOpen.Calc.ThymaridasEpanthema.r002_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Iamblichus's worked example of the bloom; first fixes the total 120 = 2*3*4*5 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

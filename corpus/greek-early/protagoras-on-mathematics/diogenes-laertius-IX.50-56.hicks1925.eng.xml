@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Lives of Eminent Philosophers</title>
+				<author xml:lang="lat">Diogenes Laertius</author>
+				<editor>R. D. Hicks</editor>
+				
+			<principal>Gregory Crane</principal>
+			<respStmt>
+				<resp>Prepared under the supervision of</resp>
+				<name>Bridget Almas</name>
+				<name>Lisa Cerrato</name>
+				<name>Rashmi Singhal</name>
+			</respStmt>
+			<funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+			<publicationStmt>
+				<publisher>Cultural Heritage Langauge Technologies</publisher>
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date when="2005-11-01">November 1, 2005</date>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date cert="medium">2009</date>
+				<idno type="filename">tlg0004.tlg001.perseus-eng2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Diogenes Laertius</author>
+						<title rend="italic">Lives of Eminent Philosophers</title>
+						<editor role="translator">R. D. Hicks</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+						</imprint>
+						<extent>Two volumes</extent>
+					</monogr>
+					<ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="low"> <p>Data Entry</p> </correction>
+			</editorialDecl>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+					<p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p></cRefPattern>
+			</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="fre">French</language>
+			</langUsage>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change> 
+<change who="gcrane" when="2013-06-30">file tagging modified to bring it into easier conformance with CTS</change> 
+<change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+<change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+<change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+<change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+<change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+	</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Diogenes Laertius IX.50-56 only (Perseus book 9, chapter 8, the Life of Protagoras), Hicks's English translation, copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml. The rest of the work is omitted; the closing tags at the end were added. -->
+	
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2">
+
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<pb n="V1_3"/>
+<!-- Oldest Open excerpt: opening tag and heading of book 9; source lines 4513-4514; last page break before this point: <pb n="V2_409"/> -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" n="9">
+<head rend="align(center)">BOOK IX</head> 
+<!-- Oldest Open excerpt: book=9/chapter=8, sections 50-56; source lines 4768-4809; last page break before this point: <pb n="V2_463"/> -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9" n="8">
+<head rend="align(center)">Chapter 8. PROTAGORAS (481-411 b.c.)</head> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="50"> 
+	<p rend="align(indent)">Protagoras, son of Artemon or, according to Apollodorus and Dinon in the fifth book of his <title rend="italic">History of Persia</title>, of Maeandrius, was born at Abdera (so says Heraclides of Pontus in his treatise <title rend="italic">On Laws</title>, and also that he made laws for Thurii) or, according to Eupolis in his <title rend="italic">Flatterers</title>, at Teos; for the latter says: 
+<quote rend="blockquote">Inside we’ve got Protagoras of Teos.</quote> 
+		He and Prodicus of Ceos gave public readings for which fees were charged, and Plato in the <title rend="italic">Protagoras</title><note resp="editor">316 a.</note> calls Prodicus deep-voiced. Protagoras studied under Democritus. The latter<note resp="editor"><foreign xml:lang="lat">Cf.</foreign> Clem. <title rend="italic">Strom.</title> vi. 32, and Suidas, <foreign xml:lang="lat">s.v.</foreign> <foreign xml:lang="grc">Δημόκριτος.</foreign></note> was nicknamed <q>Wisdom,</q> according to Favorinus in his <title rend="italic">Miscellaneous History.</title> </p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="51">  
+<p rend="align(indent)">Protagoras was the first to maintain that there are two sides to every question, opposed to each other, and he even argued in this fashion, being the first to do so. Furthermore he began a work thus: <q>Man is the measure of all things, of things that are that they are, and of things that are not that they <pb n="V2_465"/> are not.</q> He used to say that soul was nothing apart from the senses, as we learn from Plato in the <title rend="italic">Theaetetus</title>,<note resp="editor">152 a <foreign xml:lang="lat">sq.</foreign></note> and that everything is true. In another work he began thus: <q>As to the gods, I have no means of knowing either that they exist or that they do not exist. For many are the obstacles that impede knowledge, both the obscurity of the question and the shortness of human life.</q> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="52">  
+<p>For this introduction to his book the Athenians expelled him; and they burnt his works in the market-place, after sending round a herald to collect them from all who had copies in their possession. </p> 
+<p rend="align(indent)">He was the first to exact a fee of a hundred minae and the first to distinguish the tenses of verbs, to emphasize the importance of seizing the right moment, to institute contests in debating, and to teach rival pleaders the tricks of their trade. Furthermore, in his dialectic he neglected the meaning in favour of verbal quibbling, and he was the father of the whole tribe of eristical disputants now so much in evidence; insomuch that Timon<note resp="editor">Fr. 47 D.</note> too speaks of him as<note resp="editor"><foreign xml:lang="lat">Cf.</foreign> <title rend="italic">Il.</title> xv. 679.</note>
+<quote rend="blockquote">Protagoras, all mankind’s epitome, 
+<l/>Cunning, I trow, to war with words.</quote> </p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="53">  
+<p>He too first introduced the method of discussion which is called Socratic. Again, as we learn from Plato in the <title rend="italic">Euthydemus</title>,<note resp="editor">286 c.</note> he was the first to use in discussion the argument of Antisthenes which strives to prove that contradiction is impossible, and the first to point out how to attack and refute any proposition laid down: so Artemidorus the dialectician in his treatise <title rend="italic">In Reply to Chrysippus.</title> He too invented the shoulder-pad on which porters carry their burdens, so we are told by Aristotle in his treatise <title rend="italic">On Education</title>; for he himself had been a porter, <pb n="V2_467"/> says Epicurus somewhere.<note resp="editor"><title rend="italic">Sc.</title> in an epistle, <foreign xml:lang="grc">Περὶ ἐπιτηδευμάτων,</foreign> <foreign xml:lang="lat">cf.</foreign> Athen. viii. 354 c.</note> This was how he was taken up by Democritus, who saw how skilfully his bundles of wood were tied. He was the first to mark off the parts of discourse into four, namely, wish, question, answer, command<note resp="editor">This answers roughly to the optative, the indicative, and the imperative.</note>; </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="54">  
+<p>others divide into seven parts, narration, question, answer, command, rehearsal, wish, summoning; these he called the basic forms of speech. Alcidamas made discourse fourfold, affirmation, negation, question, address. </p> 
+<p rend="align(indent)">The first of his books he read in public was that <title rend="italic">On the Gods</title>, the introduction to which we quoted above; he read it at Athens in Euripides’ house, or, as some say, in Megaclides’; others again make the place the Lyceum and the reader his disciple Archagoras, Theodotus’s son, who gave him the benefit of his voice. His accuser was Pythodorus, son of Polyzelus, one of the four hundred; Aristotle, however, says it was Euathlus. </p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="55">  
+<p rend="align(indent)">The works of his which survive are these: 
+<l/>* * The Art of Controversy.  
+<l/>Of Wrestling.  
+<l/>On Mathematics.  
+<l/>Of the State.  
+<l/>Of Ambition.  
+<l/>Of Virtues.  
+<l/>Of the Ancient Order of Things.  
+<l/>On the Dwellers in Hades.  
+<l/>Of the Misdeeds of Mankind.  
+<l/>A Book of Precepts.  
+<l/>Of Forensic Speech for a Fee, two books of opposing arguments.  
+<l/>This is the list of his works.<note resp="editor">That the list is defective is evident from the fact that the two works by which Protagoras is best known (<foreign xml:lang="lat">supra</foreign>, §§ 51, 54) are not here named.</note> Moreover there is a dialogue which Plato wrote upon him. </p> <pb n="V2_469"/> 
+	<p rend="align(indent)">Philochorus says that, when he was on a voyage to Sicily, his ship went down, and that Euripides hints at this in his <title rend="italic">Ixion.</title> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.8" n="56">  
+<p>According to some his death occurred, when he was on a journey, at nearly ninety years of age, though Apollodorus makes his age seventy, assigns forty years for his career as a sophist, and puts his <foreign xml:lang="lat">floruit</foreign> in the 84th Olympiad.<note resp="editor">444-441 b.c.</note> </p> 
+<p rend="align(indent)">There is an epigram of my own on him as follows<note resp="editor"><title rend="italic">Anth. Pal.</title> vii. 130.</note>:  
+<quote rend="blockquote">Protagoras, I hear it told of thee  
+<l/>Thou died’st in eld when Athens thou didst flee;  
+<l/>Cecrops’ town chose to banish thee; but though  	
+<l/>Thou ’scap’dst Athene, not so Hell below.  </quote></p>
+<p rend="align(indent)">The story is told that once, when he asked Euathlus his disciple for his fee, the latter replied, <q>But I have not won a case yet.</q> <q>Nay,</q> said Protagoras, <q>if I win this case against you I must have the fee, for winning it; if you win, I must have it, because <emph rend="italic">you</emph> win it.</q>  </p>
+<p rend="align(indent)">There was another Protagoras, an astronomer, for whom Euphorion wrote a dirge; and a third who was a Stoic philosopher. </p></div></div> 
+</div></div></body></text></TEI>

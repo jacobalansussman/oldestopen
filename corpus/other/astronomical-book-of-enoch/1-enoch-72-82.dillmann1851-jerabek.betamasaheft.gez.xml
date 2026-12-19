@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/BetaMasaheft/Schema/master/tei-betamesaheft.rng"
+schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/BetaMasaheft/Schema/master/tei-betamesaheft.rng"
+type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT1340EnochE">
+   <teiHeader xml:base="https://betamasaheft.eu/">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="gez" xml:id="t1">ሄኖክ፡</title>
+            <title xml:lang="gez" corresp="#t1" type="normalized">Henok</title>
+            <title corresp="#t1" type="short">Hen.</title>
+            <title xml:lang="en" corresp="#t1">(Ethiopic Book of) Enoch</title>
+            <title xml:id="t2" xml:lang="en">1 Enoch</title>
+            <title corresp="#t2" type="short">1 En.</title>
+            <title xml:id="t3" xml:lang="en" type="main">Book of Enoch</title>
+            <!--titles of work in foreign languages written in English-->
+            
+            <title xml:id="t4aramaic">Aramaic Version of Enoch</title>
+            <title xml:id="t5greek">Greek Version of Enoch</title>
+            
+            <editor role="generalEditor" key="AB"/>
+            <editor key="RHC"/>
+            <editor key="DR"/>
+            <editor key="NV"/>
+            <respStmt>
+               <resp>Digitization and encoded by</resp>
+               <persName>Michal Jerabek</persName>
+               <persName ref="RHC"/>
+            </respStmt>
+            <funder>Akademie der Wissenschaften in Hamburg</funder>
+         </titleStmt>
+         <editionStmt>
+            <p><ref target="#ed1">Text in Edition 1</ref> follows August Dillmann’s 1851 critical edition, digitized in 1995 by Michal Jerabek, Prague, in the “Library of Ethiopic Texts”.  It was converted to Unicode by Rah HaCohen for <ref target="https://www.tau.ac.il/~hacohen/Biblia.html">https://www.tau.ac.il/~hacohen/Biblia.html</ref>. </p>
+            <p><ref target="#EOTCed">Text in Edition 2</ref> has been digitized by partner projects from modern Vulgata printed editions and converted to XML by the Bm team.</p>
+         </editionStmt>
+         <publicationStmt>
+            <authority>Hiob-Ludolf-Zentrum für Äthiopistik</authority>
+            <publisher>Die Schriftkultur des christlichen Äthiopiens und Eritreas: Eine multimediale
+               Forschungsumgebung / Beta maṣāḥǝft</publisher>
+            <pubPlace>Hamburg</pubPlace>
+            <availability>
+               <licence target="http://creativecommons.org/licenses/by-sa/4.0/">
+                  <p> This file is licensed under the Creative Commons Attribution-ShareAlike 4.0. </p>
+                  <p>The text in <ref target="#ed1">edition 1</ref> has the following copyright. 1995 Library of Ethiopian Texts,
+                     created and maintained by Michal Jerabek, Prague. Permission to use, copy, and
+                     distribute this text, for any NONCOMMERCIAL purpose is hereby granted without
+                     fee, provided that the copyright notice and this permission notice appear in
+                     all copies of this text. This text cannot be sold under any circumstances.</p>
+               </licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Work of the literatures of Ethiopia and Eritrea</p>
+            <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
+         </sourceDesc>
+         <sourceDesc>
+            <listWit>
+               <witness corresp="BAVcerulli75"/>
+               <witness corresp="BAVcerulli110"/>
+               <witness corresp="BAVcerulli131"/>
+               <witness corresp="BAVet71" xml:id="bavet71"/>
+               <witness corresp="BNFabb16" xml:id="bnfabb16"/>
+               <witness corresp="BNFabb30" xml:id="bnfabb30"/>
+               <witness corresp="BNFabb35" xml:id="bnfabb35"/>
+               <witness corresp="BNFabb55" xml:id="bnfabb55"/>
+               <witness corresp="BNFabb99" xml:id="bnfabb99"/>
+               <witness corresp="BNFabb197" xml:id="bnfabb197"/>
+               <witness corresp="BNFet49" xml:id="bnfet49"/>
+               <witness corresp="BNFet50" xml:id="bnfet50"/>
+               <witness corresp="BDLbruce74" xml:id="bdlbruce74"/>
+               <witness corresp="BDLor531" xml:id="bdlor531"/>
+               <witness corresp="BSLet187"/>
+               <witness corresp="BLadd24185" xml:id="bladd24185"/>
+               <witness corresp="BLadd24990" xml:id="bladd24990"/>
+               <witness corresp="BLorient484" xml:id="blorient484"/>
+               <witness corresp="BLorient485" xml:id="blorient485"/>
+               <witness corresp="BLorient486" xml:id="blorient486"/>
+               <witness corresp="BLorient490" xml:id="blorient490"/>
+               <witness corresp="BLorient491" xml:id="blorient491"/>
+               <witness corresp="BLorient492" xml:id="blorient492"/>
+               <witness corresp="BLorient499" xml:id="blorient499"/>
+               <witness corresp="BLorient8822" xml:id="blorient8822"/>
+               <witness corresp="BLorient8823" xml:id="blorient8823"/>
+               <witness corresp="CamAdd1570" xml:id="camadd1570"/>
+               <witness corresp="EMML36" xml:id="emml36"/>
+               <witness corresp="EMML179" xml:id="emml179"/>
+               <witness corresp="EMML201" xml:id="emml201"/>
+               <witness corresp="EMML629" xml:id="emml629"/>
+               <witness corresp="EMML1279" xml:id="emml1279"/>
+               <witness corresp="EMML1531" xml:id="emml1531"/>
+               <witness corresp="EMML1768" xml:id="emml1768"/>
+               <witness corresp="EMML1950" xml:id="emml1950"/>
+               <witness corresp="EMML2080" xml:id="emml2080"/>
+               <witness corresp="EMML2440" xml:id="emml2440"/>
+               <witness corresp="EMML3407" xml:id="emml3407"/>
+               <witness corresp="EMML4437" xml:id="emml4437"/>
+               <witness corresp="EMML4750" xml:id="emml4750"/>
+               <witness corresp="EMML5589" xml:id="emml5589"/>
+               <witness corresp="EMML6281" xml:id="emml6281"/>
+               <witness corresp="EMML6686" xml:id="emml6686"/>
+               <witness corresp="EMML6706"/>
+               <witness corresp="EMML6930"/>
+               <witness corresp="EMML6974" xml:id="emml6974"/>
+               <witness corresp="EMML7103"/>
+               <witness corresp="EMML7584"/>
+               <witness corresp="FSUrueppII1" xml:id="fsurueppII1"/>
+               <witness corresp="SHOr271a" xml:id="shor271a"/>
+               <witness corresp="JRyl23" xml:id="jryl23"/>
+               <witness corresp="BSBaeth30"/>
+               <!-- Pontificio Istituto Biblico, Banco A2, II - Bausi  -->
+               <witness corresp="PULgarrettEth042"/>
+               <witness corresp="PetermannIINachtrag29" xml:id="petermannIInachtrag29"/>
+               <witness corresp="Tanasee9" xml:id="tanasee9"/>
+               <witness corresp="BDLeu5" xml:id="bdleu5"/>
+               <!-- Zion, Macomber-->
+               <witness corresp="BDLaethd18"/>
+               <witness corresp="EMIP00741"/>
+               <witness corresp="EMIP00743"/>
+               <witness corresp="EMIP00746"/>
+               <witness corresp="EMIP00937"/>
+               <witness corresp="EMIP00949"/>
+               <witness corresp="EMML207"/>
+               <witness corresp="EMML2436"/>
+               <witness corresp="EMML4648"/>
+               <witness corresp="EMML5003"/>
+               <witness corresp="EMML5591"/>
+               <witness corresp="EMML6252"/>
+               <witness corresp="Je5e"/>
+               <witness corresp="TAfait013"/>
+               <witness corresp="GG00151"/>
+               <witness corresp="IES392"/>
+               <witness corresp="IES1736"/>
+               <witness corresp="EMDA106"/>
+               <witness corresp="Parm3843"/>
+               <witness corresp="EMDA202"/>
+               <!--  Remnant Trust -->
+               <witness corresp="Schoyen2657"/>
+               <!--   <witness corresp="EStny008"=TNY-008 (C2–IV–348)/> -->
+               <witness corresp="NLA3"/>
+               <witness corresp="NLA23"/>
+               <witness corresp="NLA24"/>
+               <witness corresp="DimmaUnesco1004"/>
+               <witness corresp="DimmaUnesco1043"/>
+               <witness corresp="DW01"/>
+               <witness corresp="EMML7942"/>
+               <witness corresp="EMML8098"/>
+               <witness corresp="EMML8234"/>
+               <witness corresp="EMML8347"/>
+               <witness corresp="EMML8400"/>
+               <witness corresp="EMML8433"/>
+               <witness corresp="EMML8544"/>
+               <witness corresp="EMML8546"/>
+               <witness corresp="EMML8548"/>
+               <witness corresp="EMML8560"/>
+               <witness corresp="EMML8608"/>
+               <witness corresp="EMML8703"/>
+               <witness corresp="EMML8768"/>
+               <witness corresp="EMML8775"/>
+               <witness corresp="EMML8846"/>
+               <witness corresp="EMML8943"/>
+               <witness corresp="EMML9009"/>
+            </listWit>
+            <listBibl type="clavis">
+               <bibl type="CAVT">
+                  <ptr target="bm:CAVT"/>
+                  <citedRange unit="item">61</citedRange>
+               </bibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>Re-encoded from a stub.</p>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>
+               The Book of Enoch is a Jewish apocalypse ascribed by tradition to the biblical patriarch <persName ref="PRS3814Enoch"></persName>, fully preserved only in
+               Gǝʿǝz. The original language of the work seems to have been Aramaic. There are
+               fragments of a Greek version, which have been used by the Ethiopic translator as a
+               Vorlage.  The book consists of five quite distinct major sections: 
+               The Book of the Watchers (1 Enoch 1–36), 
+               The Book of Parables of Enoch (1 Enoch 37–71) (also called the Similitudes of Enoch), 
+               The Astronomical Book (1 Enoch 72–82) (also called the Book of the Heavenly Luminaries or Book of Luminaries), 
+               The Book of Dream Visions (1 Enoch 83–90) (also called the Book of Dreams), 
+               The Epistle of Enoch (1 Enoch 91–108). While not canonical for most Christian denomination, it is part of biblical canon in Ethiopian and Eritrean church, and was one of the sources for the <ref target="https://corpuscoranicum.de/de/intertexts#language_5">Koran</ref>.<bibl>
+                  <ptr target="bm:Uhlig2005EAEEnoch"/>
+               </bibl>
+            </p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="gez">Gǝʿǝz</language>
+         </langUsage>
+         <textClass>
+            <keywords>
+               <term key="ChristianLiterature"/>
+               <term key="Apocrypha"/>
+               <term key="Translation"/>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change who="PL" when="2016-03-21"> Created file from google spreadsheet </change>
+         <change who="ES" when="2016-02-09">CREATED: text record</change>
+         <change who="DR" when="2017-01-24">Updated title, added abstract, bibliography and
+            textparts</change>
+         <change who="DR" when="2017-03-07">Added keywords</change>
+         <change who="RHC" when="2017-07-18">Sent word file with unicode encoded text.</change>
+         <change who="PL" when="2017-07-21">Marked up minimally the text provided.</change>
+         <change who="DR" when="2018-11-28">Added TUK IDs</change>
+         <change who="NV" when="2024-11-25">changed the title, added lists of witnesses, associated witnesses with bibliography</change>
+         <change who="JK" when="2026-07-31">Updated main title</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:base="https://betamasaheft.eu/">
+      <body>
+         <div type="bibliography">
+            <listBibl type="secondary">
+               <bibl>
+                  <ptr target="bm:Uhlig2005EAEEnoch"/>
+               </bibl>
+               <bibl>
+                  <ptr target="bm:Ullendorff1967EthiopiaBible"/>
+                  <citedRange>34</citedRange>
+               </bibl>
+            </listBibl>
+            <listBibl type="editions">
+               <bibl><ptr target="bm:Bassano1922BiluyKidan"/></bibl>
+               <bibl corresp="#bdlbruce74">
+                  <ptr target="bm:Laurence1839Enoch"/>
+               </bibl>
+               <bibl corresp="#bdlbruce74 #bdlor531 #blorient8822 #blorient8823 #fsurueppII1">
+                  <ptr target="bm:Dillmann1851Henoch"/>
+               </bibl>
+               <bibl
+                  corresp="#bavet71 #bnfabb16 #bnfabb30 #bnfabb35 #bnfabb55 #bnfabb99 #bnfabb197 #bnfet49 #bnfet50 #bdlbruce74 #bdlor531 #bladd24185 #bladd24990 #blorient484 #blorient485 #blorient486 #blorient490 #blorient491 #blorient492 #blorient499
+                  #blorient8822 #blorient8823 #shor271a #fsurueppII1 #jryl23 #petermannIInachtrag29  #tanasee9 #bdleu5">
+                  <ptr target="bm:KnibbUllendorff1978Enoch1"/>
+               </bibl>
+            </listBibl>
+            <listBibl type="translation">
+               <bibl
+                  corresp="#bavet71 #bnfabb16 #bnfabb30 #bnfabb35 #bnfabb55 #bnfabb99 #bnfabb197 #bnfet49 #bnfet50 #bdlbruce74 #bdlor531 #bladd24185 #bladd24990 #blorient484 #blorient485 #blorient486 #blorient490 #blorient491 #blorient492 #blorient499
+                  #blorient8822 #blorient8823 #fsurueppII1 #jryl23 #petermannIInachtrag29">
+                  <ptr target="bm:Flemming1902Henok"/>
+               </bibl>
+               <bibl
+                  corresp="#bavet71 #bnfabb16 #bnfabb30 #bnfabb35 #bnfabb55 #bnfabb99 #bnfabb197 #bnfet49 #bnfet50 #bdlbruce74 #bdlor531 #bladd24185 #bladd24990 #blorient484 #blorient485 #blorient486 #blorient490 #blorient491 #blorient492 #blorient499
+                  #blorient8822 #blorient8823 #shor271a #fsurueppII1 #jryl23 #petermannIInachtrag29">
+                  <ptr target="bm:Charles1912Enoch"/>
+               </bibl>
+               <bibl>
+                  <ptr target="bm:KnibbUllendorff1978Enoch2"/>
+               </bibl>
+               <bibl
+                  corresp="#bavet71 #bnfabb16 #bnfabb30 #bnfabb35 #bnfabb55 #bnfabb99 #bnfabb197 #bnfet49 #bnfet50 #bdlbruce74 #bdlor531 #bladd24185 #bladd24990 #blorient484 #blorient485 #blorient486 #blorient490 #blorient491 #blorient492 #blorient499
+                  #blorient8822 #blorient8823 #shor271a #fsurueppII1 #jryl23 #petermannIInachtrag29  #tanasee9 #bdleu5 #camadd1570 #emml36 #emml179 #emml201 #emml629 #emml1279 #emml1531 #emml1768 #emml1950 #emml2080 #emml2440 #emml3407 #emml4437 #emml6281 #emml6974 #petermannIInachtrag29 #tanasee9 #bdleu5">
+                  <ptr target="bm:Uhlig1984Henochbuch"/>
+               </bibl>
+            </listBibl>
+            <listBibl type="secondary">
+               <bibl>
+                  <ptr target="bm:Stuckenbruck2007Enoch"/>
+               </bibl>
+               <bibl>
+                  <ptr target="bm:ErhoStuckenbruck2013Enoch"/>
+               </bibl>
+               <bibl>
+                  <ptr target="bm:Erho2023Bruce"/>
+               </bibl>
+               <bibl>
+                  <ptr target="bm:Erho2024Peter"/>
+               </bibl>
+            </listBibl>
+            <listRelation>
+               <relation name="saws:isVersionInAnotherLanguageOf" active="LIT1340EnochE#t5greek"
+                  passive="LIT1340EnochE#t4aramaic"/>
+               <relation name="saws:isVersionInAnotherLanguageOf" active="LIT1340EnochE#t1"
+                  passive="LIT1340EnochE#t5greek"/>
+               <relation name="ecrm:P129_is_about" active="LIT1340EnochE" passive="PRS3814Enoch"></relation>
+            </listRelation>
+         </div>
+         <div type="edition" xml:lang="gez" xml:id="ed1">
+            <!-- Excerpt for Oldest Open: the Book of the Luminaries (1 Enoch 72-82) from edition 1 (Dillmann 1851, digitized by M. Jerabek). Lines copied verbatim from the Beta masaheft file LIT1340EnochE.xml (teiHeader, bibliography div and the opening of the edition div; then the whole Luminaries book div); only this comment and the closing tags were added. Edition 2 (EOTCed) is left out. -->
+            <div type="textpart" subtype="book" xml:lang="gez" xml:id="Luminaries" n="3">
+               <label>Book of the Luminaries</label>
+               <note>Chapters 72-82</note>
+               <div type="textpart" subtype="chapter" n="72">
+                  <ab>መጽሐፈ ፡ ሚጠተ ፡ ብርሃናተ ፡ ሰማይ ፡ ፩፩ ፡ ዘከመ ፡ ሀለዉ ፡ በበሕዘቢሆሙ ፡ ፩፩ ፡ በበሥልጣኖሙ ፡ ወበበዘመኖሙ ፡
+                     ፩፩ ፡ በበስሞሙ ፡ ወሙላዳቲሆሙ ፡ ወበበአውራኂሆሙ ፡ እለ ፡ አርአየኒ ፡ ኡርኤል ፡ መልአክ ፡ ቅዱስ ፡ ዘሀሎ ፡ ምስሌየ
+                     ፡ ዘውእቱ ፡ መራሒሆሙ ፡ ወኲሎ ፡ መጽሐፎሙ ፡ በከመ ፡ ውእቱ ፡ አርአየኒ ፡ ወበከመ ፡ ኲሉ ፡ ዓመተ ፡ ዓለም ፡ ወእስከ
+                     ፡ ለዓለም ፡ እስከ ፡ ይትገበር ፡ ግብር ፡ ሐዲስ ፡ ዘይነብር ፡ እስከ ፡ ለዓለም ። ወዝንቱ ፡ ውእቱ ፡ ትእዛዝ ፡
+                     ቀዳማዊ ፡ ዘብርሃናት ፡ ፀሐይ ፡ ብርሃን ፡ ሙፃኡ ፡ በኀዋኅው ፡ ሰማይ ፡ እለ ፡ መንገለ ፡ ጽባሕ ፡ ወምዕራቢሁ ፡
+                     በኀዋኅው ፡ ሰማይ ፡ ዘምዕራብ ። ወርኢኩ ፡ ስሱ ፡ ኀዋኅው ፡ እለ ፡ እምኀበ ፡ ይወፅእ ፡ ፀሐይ ፡ ወስሱ ፡ ኀዋኅው ፡
+                     ኀበ ፡ የዐርብ ፡ ፀሐይ ፡ ወወርኅ ፡ በውእቶን ፡ ኀዋኅው ፡ ይሠርቅ ፡ ወየዐርብ ፡ ወመራሒሆሙ ፡ ለከዋክብት ፡ ምስለ ፡
+                     እለ ፡ ይመርሕዎሙ ፡ ፮በጽባሕ ፡ ወ፯በምዕራበ ፡ ፀሐይ ፡ ወኩሎሙ ፡ ፩፩እምድኅረ ፡ ካልኡ ፡ ርቱዕ ፡ ወመሳክው ፡ ብዙኃት
+                     ፡ እምየማኑ ፡ ወእምፀጋሙ ፡ ለዝኩ ፡ ኆኅት ። ወቀዳሚ ፡ ይወፅእ ፡ ብርሃን ፡ ዘየዐቢ ፡ ዘስሙ ፡ ፀሐይ ፡ ወክበቡ ፡
+                     ከመ ፡ ክበበ ፡ ሰማይ ፡ ወኲለንታሁ ፡ ምሉእ ፡ እሳተ ፡ ዘያበርህ ፡ ወያውዒ ። ሰረገላተ ፡ በኀበ ፡ የዐርግ ፡ ነፋስ ፡
+                     ይነፍሕ ፤ ወየዐርብ ፡ ፀሐይ ፡ እምሰማይ ፡ ወይገብእ ፡ እንተ ፡ መስዕ ፡ ከመ ፡ ይሑር ፡ ምሥራቀ ፡ ወይትመራሕ ፡ ከመ
+                     ፡ ይባእ ፡ ኀበ ፡ ዝኩ ፡ ኆኅት ፡ ወያበርህ ፡ በገጸ ፡ ሰማይ ። ከመዝ ፡ ይወፅእ ፡ በወርኅ ፡ ቀዳማዊ ፡ በኆኅት ፡
+                     ዐባይ ፡ ወይወፅእ ፡ እንተ ፡ ይእቲ ፡ ራብዕት ፡ እምእልኩ ፡ ኀዋኅው ፡ ፷እለ ፡ መንገለ ፡ ምሥራቀ ፡ ፀሐይ ። ወበይእቲ
+                     ፡ ራብዕት ፡ ኆኅት ፡ እንተ ፡ እምኔሃ ፡ ይወፅእ ፡ ፀሐይ ፡ በወርኅ ፡ ቀዳማዊ ፡ ባቲ ፡ ዐሥሩ ፡ ወክልኤ ፡ መሳክው ፡
+                     ርኋት ፡ ዘእምኔሆን ፡ ይወፅእ ፡ ላህብ ፡ ሶበ ፡ ይትረኀዉ ፡ እምዘመነ ፡ ዚአሆሙ ። ሶበ ፡ ይሠርቅ ፡ ፀሐይ ፡ እምሰማይ
+                     ፡ ይወፅእ ፡ እንተ ፡ ይእቲ ፡ ራብዕት ፡ ኆኅት ፡ ፴ጽባሐ ፡ ወበራብዕት ፡ ኆኅት ፡ እንተ ፡ ምዕራበ ፡ ሰማይ ፡ ርቱዐ
+                     ፡ ይወርድ ። ወበእማንቱ ፡ መዋዕል ፡ ትነውኅ ፡ ዕለት ፡ እምዕለት ፡ ወተኀጽር ፡ ሌሊት ፡ እምሌሊት ፡ እስከ ፡ ፴ጽባሕ
+                     ። ወበይእቲ ፡ ዕለት ፡ ትነውኅ ፡ ካዕበተ ፡ ዕለት ፡ እምሌሊት ፡ ወትከውን ፡ ዕለት ፡ ጥንቁቀ ፡ ፲ክፍለ ፡ ወትከውን ፡
+                     ሌሊት ፡ ፰ክፍለ ። ወይወፅእ ፡ ፀሐይ ፡ እምዝኩ ፡ ራብዕ ፡ ኆኅት ፡ ወየዐርብ ፡ በራብዕት ፡ ወይገብእ ፡ ውስተ ፡
+                     ኃምስት ፡ ኆኅት ፡ እንተ ፡ ጽባሕ ፡ ፴ጽባሐ ፡ ወይወፅእ ፡ እምኔሃ ፡ ወየዐርብ ፡ ውስተ ፡ ኃምስት ፡ ኆኅት ። አሜሃ ፡
+                     ይነውኅ ፡ ዕለት ፡ ፳እደ ፡ ወትከውን ፡ ዕለት ፡ ፲ወ፩ክፍለ ፡ ወተኀጽር ፡ ሌሊት ፡ ወትከውን ፡ ፯ክፍለ ። ወይገብእ ፡
+                     ፀሐይ ፡ ለጽባሕ ፡ ወይበውእ ፡ ውስተ ፡ ሳድስት ፡ ኆኅት ፡ ወይወፅእ ፡ ወየዐርብ ፡ በሳድስት ፡ ኆኅት ፡ ፴ወ፩ጽባሐ ፡
+                     በእንተ ፡ ትእምርተ ፡ ዚአሃ ። ወበይእቲ ፡ ዕለት ፡ ትነውኅ ፡ ዕለት ፡ እምሌሊት ፡ ወትከውን ፡ ዕለት ፡ ካዕበተ ፡
+                     ሌሊት ፡ ወትከውን ፡ ዕለት ፡ ፲ወ፪ክፍለ ፡ ወተኀጽር ፡ ሌሊት ፡ ወትከውን ፡ ፷ክፍለ ። ወይትነሣእ ፡ ፀሐይ ፡ ከመ ፡
+                     ትኅጽር ፡ ዕለት ፡ ወትኑኅ ፡ ሌሊት ፡ ወይገብእ ፡ ፀሐይ ፡ ለጽባሕ ፡ ወይበውእ ፡ ውስተ ፡ ሳድስት ፡ ኆኅት ፡ ወይሠርቅ
+                     ፡ እምኔሃ ፡ ወየዐርብ ፡ ፴ጽባሐ ። ወሶበ ፡ ተፈጸመ ፡ ፴ጽባሕ ፡ ተሐፅፅ ፡ መዓልት ፡ ፩ክፍለ ፡ ጥንቁቀ ፡ ወትከውን ፡
+                     ዕለት ፡ ፲ወ፩ክፍለ ፡ ወሌሊት ፡ ፯ክፍለ ። ወይወፅእ ፡ ፀሐይ ፡ እምነ ፡ ምዕራብ ፡ እምይእቲ ፡ ሳድስት ፡ ኆኅት ፡
+                     ወየሐውር ፡ ምሥራቀ ፡ ወይሠርቅ ፡ በኃምስ ፡ ኆኅት ፡ ፴ጽባሐ ፡ ወየዐርብ ፡ በምዕራብ ፡ ካዕበ ፡ በኃምስ ፡ ኆኅት ፡
+                     እንተ ፡ ምዕራብ ። በይእቲ ፡ ዕለት ፡ ተሐፅፅ ፡ ዕለት ፡ ፪ክፍለ ፡ ወትከውን ፡ ዕለት ፡ ፲ክፍለ ፡ ወሌሊት ፡ ፰ክፍለ
+                     ። ወይወጽእ ፡ ፀሐይ ፡ እምይእቲ ፡ ኃምስ ፡ ኆኅት ፡ ወየዐርብ ፡ በኃምስ ፡ ኆኅት ፡ እንተ ፡ ምዕራብ ፡ ወይሠርቅ ፡
+                     በራብዕት ፡ ኆኅት ፡ በእንተ ፡ ትእምርተ ፡ ዚአሃ ፡ ፴ወ፩ጽባሐ ፡ ወየዐርብ ፡ በምዕራብ ። በይእቲ ፡ ዕለት ፡ ይትዔረይ
+                     ፡ መዓልት ፡ ምስለ ፡ ሌሊት ፡ ወይከውን ፡ ዕሩየ ፡ ወትከውን ፡ ሌሊት ፡ ፱ክፍለ ፡ ወመዓልት ፡ ፱ክፍለ ። ወይወፅእ ፡
+                     ፀሐይ ፡ እምይእቲ ፡ ኆኅት ፡ ወየዐርብ ፡ በምዕራብ ፡ ወይገብእ ፡ በጽባሕ ፡ ወይወፅእ ፡ በሣልስት ፡ ኆኅት ፡ ፴ጽባሐ ፡
+                     ወየዐርብ ፡ በምዕራብ ፡ በሣልስት ፡ ኆኅት ። ወበይእቲ ፡ ዕለት ፡ ትነውኅ ፡ ሌሊት ፡ እምዕለት ፡ እስከ ፡ ፴ጽባሕ ፡
+                     ወተኀጽር ፡ ዕለት ፡ እምዕለት ፡ እስከ ፡ ፴ዕለት ፡ ወትከውን ፡ ሌሊት ፡ ፲ክፍለ ፡ ጥንቁቀ ፡ ወመዓልት ፡ ፰ክፍለ ።
+                     ወይወፅእ ፡ ፀሐይ ፡ እምይእቲ ፡ ሣልስት ፡ ኆኅት ፡ ወየዐርብ ፡ በሣልስት ፡ ኆኅት ፡ በዐረብ ፡ ወይገብእ ፡ ውስተ ፡
+                     ምሥራቅ ፡ ወይወፅእ ፡ ፀሐይ ፡ ውስተ ፡ ካልእ ፡ ኆኅተ ፡ ምሥራቅ ፡ ፴ጽባሐ ፡ ወከመዝ ፡ የዐርብ ፡ በካልእ ፡ ኆኅት ፡
+                     በምዕራበ ፡ ሰማይ ። ወበይእቲ ፡ ዕለት ፡ ትከውን ፡ ሌሊት ፡ ፲ወ፩ክፍለ ፡ ወዕለት ፡ ፯ክፍለ ። ወይወፅእ ፡ ፀሐይ ፡
+                     በይእቲ ፡ ዕለት ፡ እምይእቲ ፡ ካልእት ፡ ኆኅት ፡ ወየዐርብ ፡ በምዕራብ ፡ በካልእ ፡ ኆኅት ፡ ወይገብእ ፡ በምሥራቅ ፡
+                     በአሐቲ ፡ ኆኅት ፡ ፴ወ፩ጽባሐ ፡ ወየዐርብ ፡ በምዕራብ ፡ በአሐቲ ፡ ኆኅት ። ወበይእቲ ፡ ዕለት ፡ ትነውኅ ፡ ሌሊት ፡
+                     ወትከውን ፡ ካዕበታ ፡ ለመዓልት ፡ ወትከውን ፡ ሌሊት ፡ ፲ወ፪ ፡ ክፍለ ፡ ጥንቁቀ ፡ ወመዓት ፡ ፯ክፍለ ። ወፈጸመ ፡
+                     ፀሐይ ፡ አርእስቲሁ ፡ ወዳግመ ፡ የዐውድ ፡ ዲበ ፡ እሉ ፡ አርእስቲሁ ፡ ወይበውእ ፡ በውእቱ ፡ ኆኅት ፡ ፴ጽባሐ ፡
+                     ወበምዕራብኒ ፡ በአንጻሪሁ ፡ የዐርብ ። ወበይእቲ ፡ ዕለት ፡ ተኀጽር ፡ ሌሊት ፡ እምኑኃ ፡ ፩እደ ፡ ዝውእቱ ፡ ክፍል ፡
+                     ፩ወትከውን ፡ ፲ወ፩ክፍለ ፡ ወመዓልት ፡ ፯ክፍለ ። ወገብአ ፡ ፀሐይ ፡ ወቦአ ፡ ውስተ ፡ ካልእ ፡ ኆኅት ፡ እንተ ፡
+                     ምሥራቅ ፡ ወይገብእ ፡ ዲበ ፡ ዝኩ ፡ አርእስቲሁ ፡ ፴ጽባሐ ፡ ይሠርቅ ፡ ወየዐርብ ። ወበይእቲ ፡ ዕለት ፡ ተኀጽር ፡
+                     ሌሊት ፡ እምኑኃ ፡ ወትከውን ፡ ሌሊት ፡ ፲ክፍለ ፡ ወመዓልት ፡ ፰ክፍለ ። ወበይእቲ ፡ ዕለት ፡ ይወፅእ ፡ ፀሐይ ፡
+                     እምይእቲ ፡ ካልእት ፡ ኆኅት ፡ ወየዐርብ ፡ በምዕራብ ፡ ወይገብእ ፡ ምሥራቀ ፡ ወይሠርቅ ፡ በሣልስ ፡ ኆኅት ፡ ፴ወ፩ጽባሐ
+                     ፡ ወየዐርብ ፡ በምዕራበ ፡ ሰማይ ። ወበይእቲ ፡ ዕለት ፡ ተሐፅፅ ፡ ሌሊት ፡ ወትከውን ፡ ፱ክፍለ ፡ ወዕለት ፡ ትከውን ፡
+                     ፱ክፍለ ፡ ወይትዔረይ ፡ ሌሊት ፡ ምስለ ፡ መዓልት ፡ ወይከውን ፡ ዓመት ፡ ጥንቁቀ ፡ መዋዕለ ፡ ፫፻ወ፷ወረብዐ ። ወኑኃ ፡
+                     ለዕለት ፡ ወለሌሊት ፡ ወኅጸራ ፡ ለዕለት ፡ ወለሌሊት ፡ በምኋረ ፡ ፀሐይ ፡ ውእቱ ፡ ይትሌለይ ። በእንቲአሁ ፡ ይነውኅ ፡
+                     ምኋሪሁ ፡ ዕለት ፡ እምዕለት ፡ ወሌሊት ፡ እምሌሊት ፡ ይቀርብ ። ወዝውእቱ ፡ ትእዛዙ ፡ ወምኋሩ ፡ ለፀሐይ ፡ ወምግባኡ ፡
+                     ሶበ ፡ ይገብእ ፡ ለእንተ ፡ ፷ይገብእ ፡ ወይወፅእ ፡ ዘውእቱ ፡ ብርሃን ፡ ዐቢይ ፡ ዘለዓለም ፡ ዘይሰመይ ፡ ፀሐየ ፡
+                     ለዓለመ ፡ ዓለም ። ወዝንቱ ፡ ውእቱ ፡ ዘይወፅእ ፡ ብርሃን ፡ ዐቢይ ፡ ዘይሰመይ ፡ በአርአያ ፡ ዚአሁ ፡ በከመ ፡ አዘዘ
+                     ፡ እግዚእ ። ወከመዝ ፡ ይወፅእ ፡ ወይበውእ ፡ ወኢየሐፅፅ ፡ ወኢየዐርፍ ፡ አላ ፡ ይረውጽ ፡ መዓልተ ፡ ወሌሊተ ፡
+                     በሰረገላ ፡ ወብርሃነ ፡ ዚአሁ ፡ ፯እደ ፡ ያበርህ ፡ እምዘወርኅ ፡ ወአምጣኒሆሙ ፡ ለ፪ኤሆሙ ፡ ዘውግ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="73">
+                  <ab>ወድኅሬሁ ፡ ለዝ ፡ ትእዛዝ ፡ ርኢኩ ፡ ካልአ ፡ ትእዛዘ ፡ ለብርሃን ፡ ንኡስ ፡ ዘስሙ ፡ ወርኅ ። ወክበቡ ፡ ከመ ፡
+                     ክበበ ፡ ሰማይ ፡ ወሰረገላ ፡ ዚአሁ ፡ በኀበ ፡ ይጼአን ፡ ነፋስ ፡ ይነፍኅ ፡ ወበመስፈርት ፡ ይትወሀብ ፡ ሎቱ ፡ ብርሃን
+                     ። ወበኲሉ ፡ ወርኅ ፡ ሙጻኢሁ ፡ ወሙባኢሁ ፡ ይትዌለጥ ፡ ወመዋዕሊሁ ፡ ከመ ፡ መዋዕለ ፡ ፀሐይ ፡ ወሶበ ፡ ይኤሪ ፡
+                     ከዊነ ፡ ብርሃኑ ፡ ይከውን ፡ ብርሃኑ ፡ ሳብዓየ ፡ እደ ፡ እምብርሃነ ፡ ፀሐይ ፡ ወከመዝ ፡ ይሠርቅ ። ወርእሱ ፡
+                     ዘመንገለ ፡ ጽባሕ ፡ ይወጽእ ፡ በ፴ጽባሕ ፡ ወበይእቲ ፡ ዕለት ፡ ያስተርኢ ፡ ወይከውን ፡ ለክሙ ፡ ርእሰ ፡ ወርኅ ፡
+                     ፴ጽባሐ ፡ ምስለ ፡ ጸሐይ ፡ በኆኅት ፡ እንተ ፡ ይወጽእ ፡ ፀሐይ ። ወመንፈቁ ፡ ርኁቅ ፡ ፯እደ፩ ፡ ወኲሉ ፡ ክበበ ፡
+                     ዚአሁ ፡ በክ ፡ ዘአልቦ ፡ ብርሃን ፡ ዘእንበለ ፡ ሳብዒት ፡ እደ ፡ ዚአሁ ፡ እም ፡ ፲ወ፬እደ ፡ ብርሃኑ ። ወበዕለተ ፡
+                     ይነሥእ ፡ ሳብዓየ ፡ እደ ፡ ወመንፈቀ ፡ ብርሃኑ ፡ ይከውን ፡ ብርሃኑ ፡ ፯ወ፯እደ ፡ አሐቲ ፡ ወመንፈቃ ፡ የዐርብ ፡
+                     ምስለ ፡ ጸሐይ ። ወሶበ ፡ ይሠርቅ ፡ ጸሐይ ፡ ይሠርቅ ፡ ወርኅ ፡ ምስሌሁ ፡ ወይነሥእ ፡ መንፈቀ ፡ እደ ፡ ብርሃን ፡
+                     ወበይእቲ ፡ ሌሊት ፡ በርእሰ ፡ ጽባሐ ፡ ዚአሁ ፡ በቅድመ ፡ ዕለቱ ፡ ለወርኅ ፡ የዐርብ ፡ ወርኅ ፡ ምስለ ፡ ጸሐይ ፡
+                     ወይጸልም ፡ በይእቲ ፡ ሌሊት ፡ ፯ወ፯እደ ፡ ወንፍቃ ። ወይሠርቅ ፡ በይእቲ ፡ ዕለት ፡ ሳብዓየ ፡ እደ ፡ ጥንቁቀ ፡
+                     ወይወጽእ ፡ ወይጸንን ፡ እምሥራቀ ፡ ጸሐይ ፡ ወያበርህ ፡ በተረፈ ፡ ዕለቱ ፡ ፯ወ፯እደ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="74">
+                  <ab>ወካልአ ፡ ምኋረ ፡ ወትእዛዘ ፡ ርኢኩ ፡ ሎቱ ፡ እንተ ፡ በውእቱ ፡ ትእዛዝ ፡ ይገብር ፡ ምኋሮ ፡ ዘአውራኅ ። ወኲሎ ፡
+                     አርአየኒ ፡ ኡርኤል ፡ መልአክ ፡ ቅዱስ ፡ ዘውእቱ ፡ መራኂሆሙ ፡ ለኲሎሙ ፡ ወምንባሪሆሙ ፡ ጸሐፍኩ ፡ በከመ ፡ አርአየኒ
+                     ፡ ወጸሐፍኩ ፡ አውራኂሆሙ ፡ በከመ ፡ ሀለዉ ፡ ወርእየ ፡ ብርሃኖሙ ፡ እስከ ፡ ተፈጸመ ፡ ፲ወ፭መዋዕል ። በ፩ ፡ ፯፯እድ
+                     ፡ ይፌጽም ፡ ኲሎ ፡ ብርሃኖ ፡ በምሥራቅ ፡ ወበበ ፡ ፯፯እድ ፡ ይፌጽም ፡ ኲሎ ፡ ጽልመቶ ፡ በምዕራብ ። ወበአውራኅ ፡
+                     እሙራት ፡ ይዌልጥ ፡ ምዕራባተ ፡ ወበአውራኅ ፡ እሙራት ፡ የሐውር ፡ ምኋሪሁ ፡ ፩፩ ። ወበ፪ወርኅ ፡ የዐርብ ፡ ምስለ ፡
+                     ጸሐይ ፡ በእሉ ፡ ፪ኀዋኅው ፡ እለ ፡ በማእከል ፡ በሣልስ ፡ ወበራብዕ ፡ ኆኅት ። ይወጽእ ፡ ፯መዋዕለ ፡ ወየአውድ ፡
+                     ወይገብእ ፡ ካዕበ ፡ በኆኅት ፡ እንተ ፡ ይወጽእ ፡ ፀሐይ ፤ ወበውእቱ ፡ ይፌጽም ፡ ኲሎ ፡ ብርሃኖ ፡ ወይጸንን ፡
+                     እምጸሐይ ፡ ወይበውእ ፡ ሰሙነ ፡ መዋዕለ ፡ በሳድስት ፡ ኆኅት ፡ እንተ ፡ እምኔሃ ፡ ይወጽእ ፡ ጸሐይ ። ወሶበ ፡ ይወጽእ
+                     ፡ ጸሐይ ፡ እምራብዕት ፡ ኆኅት ፡ ይወጽእ ፡ ሰቡዐ ፡ መዋዕለ ፡ እስከ ፡ ይወጽእ ፡ እምነ ፡ ኃምስት ፡ ወካዕበ ፡
+                     ይገብእ ፡ ሰብዐ ፡ መዋዕለ ፡ በኆኅት ፡ ራብዕ ፡ ወይፌጽም ፡ ኲሎ ፡ ብርሃኖ ፡ ወይጸንን ፡ ወይበውእ ፡ በቀዳሚት ፡
+                     ኆኅት ፡ ሰሙነ ፡ መዋዕለ ። ወካዕበ ፡ ይገብእ ፡ ሰቡዐ ፡ መዋዕለ ፡ በራብዕት ፡ ኆኅት ፡ እንተ ፡ እምኔሃ ፡ ይወጽእ ፡
+                     ጸሐይ ። ከመዝ ፡ ርኢኩ ፡ ምንባሮሙ ፡ በከመ ፡ ሥርዐተ ፡ አውራኂሆሙ ፡ ይሠርቅ ፡ ወየዐርብ ፡ ጸሐይ ። ወበእማንቱ ፡
+                     መዋዕል ፡ ይትዌሰክ ፡ ፭ዓመት ፡ ወይበጽሖ ፡ ለጸሐይ ፡ ፴መዋዕል ፡ ወኲሎሙ ፡ መዋዕላት ፡ ይበጽሕዎ ፡ ለ፩ዓመት ፡
+                     እምእልኩ ፡ ፭ዓመት ፡ ተመሊኦሙ ፡ ይከውኑ ፡ ፫፻ወ፷ወ፬መዋዕለ ። ወይበጽሕ ፡ ምብጻሒሆሙ ፡ ለጸሐይ ፡ ወለከዋክብት ፡ ስሱ
+                     ፡ መዋዕል ፡ እም፭ዓመታት ፡ በበስሱ ፡ ይበጽሖሙ ፡ ፴ዕለት ፡ ወየሐጽጽ ፡ እምፀሐይ ፡ ወእምከዋክብት ፡ ወርኅ ፡ ፴መዋዕለ
+                     ። ወወርኅ ፡ ያመጽኦሙ ፡ ለዓመታት ፡ ጥንቁቀ ፡ ኲሎሙ ፡ ከመ ፡ ምንባሮሙ ፡ ለዓለም ፡ ኢይበድሩ ፡ ወኢይዴኀሩ ፡ አሐተ
+                     ፡ ዕለተ ፡ አላ ፡ ይዌልጡ ፡ ዓመተ ፡ በጽድቅ ፡ ጥንቁቀ ፡ በበ ፡ ፫፻ወ፮ወ፬መዋዕል ። ለ፫ዓም ፡ መዋዕሊሁ ፡ ፲፻ወ፺ወ፪
+                     ፡ ወለ፭ዓመት ፡ ፲ወ፰፻ወ፳መዋዕል ፡ ከመ ፡ ይኩን ፡ ለ፰ዓመት ፡ ፳ወ፱፻ወ፲ወ፪መዋዕል ። ለወርኅ ፡ ለባሕቲቱ ፡ ይበጽሕ ፡
+                     መዋዕሊሁ ፡ ለ፫ዓም ፡ ፲፻ወ፰ወ፪መዋዕል ፡ ወለ፭ዓመት ፡ የሐፅፅ ፡ ፶መዋዕለ ፡ እስመ ፡ በጸአቱ ፡ ይትዌሰክ ፡ ዲበ ፡
+                     ፰ወ፪መዋዕል ። ወይከውን ፡ ለ፭ዓም ፡ ፲ወ፯፻ወ፸መዋዕል ፡ ከመ ፡ ይኩን ፡ ለወርኅ ፡ ለ፰ዓመት ፡ መዋዕሊሁ ፡
+                     ፳፻ወ፰፻ወ፴ወ፪መዋዕል ። እስመ ፡ ሕፀፅ ፡ ለ፰ዓመት ፡ መዋዕሊሁ ፡ ፹ ፡ ወኲሎሙ ፡ መዋዕል ፡ ዘሐፀፀ ፡ እም፰ዓም ፡
+                     መዋዕለ ፡ ፹ ። ወይትፌጸም ፡ ዓመት ፡ በጽድቅ ፡ በከመ ፡ መንበረ ፡ ዚአሆሙ ፡ ወመንበረ ፡ ጸሐይ ፡ እለ ፡ ይሠርቁ ፡
+                     እምነ ፡ ኆኅት ፡ እለ ፡ እምኔሆሙ ፡ ይሠርቅ ፡ ወየዐርብ ፡ መዋዕለ ፡ ፴ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="75">
+                  <ab>ወመራኅያኒሆሙ ፡ ለአርእስተ ፡ አእላፍ ፡ እለ ፡ ዲበ ፡ ኲሉ ፡ ፍጥረት ፡ ወዲበ ፡ ኲሉ ፡ ከዋክብት ፡ ወምስለ ፡ ፬እለ
+                     ፡ ይትዌሰኩ ፡ ወኢይትሌለዩ ፡ እምንባሮሙ ፡ በከመ ፡ ኲሉ ፡ ሐሳበ ፡ ዓመት ፡ ወእሉ ፡ ይትቀነዩ ፡ ፬መዋዕለ ፡ እለ ፡
+                     እይትሐሰቡ ፡ በሐሳበ ፡ ዓመት ። ወበእንቲአሆሙ ፡ ይጌግዩ ፡ ቦሙ ፡ ሰብእ ፡ እስመ ፡ እሙንቱ ፡ ብርሃናት ፡ ይትቀነዩ ፡
+                     በጽድቅ ፡ በምንባረ ፡ ዓለም ፡ ፩በቀዳሚ ፡ ኆኅት ፡ ወ፩በሣልስ ፡ ኆኅት ፡ ወ፩በራብዕ ፡ ኆኅት ፡ ወ፩በሳድስ ፡ ኆኅት ፡
+                     ወይትፌጸም ፡ ጥንቃዌ ፡ ዓለም ፡ በበ ፡ ፫፻ወ፰ወ፬መንበረ ፡ ዓለም ። እስመ ፡ ለትእምርት ፡ ወለአዝማን ፡ ወለዓመታት ፡
+                     ወለመዋዕል ፡ አርአየኒ ፡ ኡርኤል ፡ መልአክ ፡ ዘአንበሮ ፡ እግዚአ ፡ ስብሐት ፡ ዘለዓለም ፡ ዲበ ፡ ኲሎሙ ፡ ብርሃናተ ፡
+                     ሰማይ ፡ በሰማይ ፡ ወበዓለም ፡ ከመ ፡ ይምልኩ ፡ በገጸ ፡ ሰማይ ፡ ወይትረአዩ ፡ ዲበ ፡ ምድር ፡ ወይኩኑ ፡ መራኅያነ ፡
+                     ለመዓልት ፡ ወለሌሊት ፡ ፀሐይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወኲሉ ፡ ቅንየታት ፡ እለ ፡ የአውዱ ፡ በኲሎሙ ፡ ሰረገላተ ፡
+                     ሰማይ ። ከመዝ ፡ ፲ወ፪ኀዋኅው ፡ ርኋተ ፡ አርአየኒ ፡ ኡርኤል ፡ በክበበ ፡ ሰረገላት ፡ ዘጸሐይ ፡ በሰማይ ፡ እለ ፡
+                     እምኔሆሙ ፡ ይወጽኡ ፡ እገሪሃ ፡ ለጸሐይ ፡ ወእምኔሆሙ ፡ ይወጽእ ፡ ሞቅ ፡ ዲበ ፡ ምድር ፡ ሶበ ፡ ይትረኀዉ ፡ በአዝማን
+                     ፡ እለ ፡ እሙራን ፡ ቦሙ ። ወለነፋሳት ፡ ወለመንፈሰ ፡ ጠል ፡ ሶበ ፡ ይትረኀዉ ፡ በአዝማን ፡ ርኋተ ፡ በሰማያት ፡ ዲበ
+                     ፡ አጽናፍ ። ፲ወ፪ኀዋኅው ፡ ርኢኩ ፡ በሰማይ ፡ በአጽናፈ ፡ ምድር ፡ እለ ፡ እምኔሆሙ ፡ ይወጽኡ ፡ ፀሐይ ፡ ወወርኅ ፡
+                     ወከዋክብት ፡ ወኲሉ ፡ ግብራተ ፡ ሰማይ ፡ እምነ ፡ ምሥራቅ ፡ ወእምነ ፡ ምዕራብ ። ወመሳክው ፡ ርኋት ፡ ብዙኃት ፡
+                     እምፀጋሙ ፡ ወእምየማኑ ፡ ወአሐቲ ፡ መስኮት ፡ በዘመነ ፡ ዚአሃ ፡ ታመውቅ ፡ ሞቀ ፡ ዘከመ ፡ እልኩ ፡ ኀዋኅው ፡ እለ ፡
+                     ይወጽኡ ፡ እምኔሆሙ ፡ ከዋክብት ፡ በከመ ፡ አዘዞሙ ፡ ወእለ ፡ ቦሙ ፡ የዐርቡ ፡ በከመ ፡ ኊልቆሙ ። ወርኢኩ ፡ ሰረገላተ
+                     ፡ በሰማይ ፡ እንዘ ፡ ይረውፁ ፡ በዓለም ፡ እመልዕልቶሙ ፡ ወእመትሕቶሙ ፡ ለእልኩ ፡ ኀዋኅው ፡ እለ ፡ ቦሙ ፡ ይትመየጡ
+                     ፡ ከዋክብት ፡ እለ ፡ ኢየዐርቡ ። ወ፩የዐብዮሙ ፡ ለኲሎሙ ፡ ወውእቱ ፡ የአውድ ፡ ለኲሉ ፡ ዓለም ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="76">
+                  <ab>ወበአጽናፈ ፡ ምድር ፡ ርኢኩ ፡ ፲ወ፪ኀዋኅው ፡ ርኋተ ፡ ለኲሎሙ ፡ ነፋሳት ፡ እለ ፡ እምኔሆሙ ፡ ይወጽኡ ፡ ነፋሳት ፡
+                     ወይነፍሱ ፡ ዲበ ፡ ምድር ። ፫እምኔሆሙ ፡ ርኋት ፡ በገጸ ፡ ሰማይ ፡ ወ፫በምዕራብ ፡ ወ፫በየማነ ፡ ሰማይ ፡ ወ፫በፀጋም ።
+                     ወ፫ቀዳምያት ፡ እለ ፡ መንገለ ፡ ጽባሕ ፡ ወ፫መንገለ ፡ መስዕ ፡ ወ፫በድኅር ፡ እለ ፡ በጸጋም ፡ ለመንገለ ፡ አዜብ ፡
+                     ወ፫በዓረብ ። በ፬እምኔሆሙ ፡ ይወጽኡ ፡ ነፋሳተ ፡ በረከት ፡ ወሰላም ፡ ወእምእልኩ ፡ ፰ይወጽኡ ፡ ነፋሳተ ፡ መቅሠፍት ፡
+                     ሶበ ፡ ይትፌነዉ ፡ ይደመስስዋ ፡ ለኲላ ፡ ምድር ፡ ወለማይ ፡ ዘዲቤሃ ፡ ወለኲሎሙ ፡ እለ ፡ የኀድፉ ፡ ዲቤሃ ፡ ወኲሉ ፡
+                     ዘሀሎ ፡ ውስተ ፡ ማይ ፡ ወዲበ ፡ የብስ ። ወይወጽእ ፡ ቀዳማይ ፡ ነፋስ ፡ እምእልኩ ፡ ኀዋኅው ፡ ዘስሙ ፡ ጽባሓይ ፡
+                     በቀዳሚት ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ ጽባሕ ፡ እንተ ፡ ታጸንን ፡ ለአዜብ ፡ ይወጽእ ፡ እምኔሃ ፡ ድምሳሴ ፡ የብስ ፡
+                     ወሞቅ ፡ ወሐጒል ። ወበካልእት ፡ ኆኅት ፡ ማእከላይት ፡ ይወጽእ ፡ ርትዕ ፡ ወይወጽእ ፡ እምኔሃ ፡ ዝናም ፡ ወፍሬ ፡
+                     ወሰላም ፡ ወጠል ፤ ወበሣልስት ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ መስዕ ፡ ይወጽእ ፡ ቊር ፡ ወየብስ ። ወእምድኅረ ፡ እሉ ፡
+                     ነፋሳት ፡ በመንገለ ፡ አዜብ ፡ ይወጽእ ፡ በ፫ኆኅት ፤ ቀዳምያት ፡ በቀዳሚት ፡ ኆኅት ፡ እምኔሆን ፡ እንተ ፡ ትጸንን ፡
+                     ለመንገለ ፡ ምሥራቅ ፡ ይወጽእ ፡ ነፋሰ ፡ ሞቅ ። ወበኆኅት ፡ እንተ ፡ ኀቤሃ ፡ ማእከላይት ፡ ይወጽእ ፡ እምኔሃ ፡ መዐዛ
+                     ፡ ሠናይ ፡ ወጠል ፡ ወዝናም ፡ ወሰላም ፡ ወሕይወት ። ወበሣልስት ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ ምዕራብ ፡ ይወጽእ ፡
+                     እምኔሃ ፡ ጠል ፡ ወዝናም ፡ ወአናኲዕ ፡ ወድምሳሴ ። ወእምድኅረ ፡ እሉ ፡ ነፋሳት ፡ ዘመንገለ ፡ መስዕ ፡ [ ፡ ዘስሙ ፡
+                     ባሕር ፡ ] ፡ እም ፡ [ ፡ ፫ ፡ ] ፡ ሳብዓይ ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ ምሥራቅ ፡ ዘታጸንን ፡ መንገለ ፡ አዜብ
+                     ፡ ይወጽእ ፡ እምኔሃ ፡ ጠል ፡ ወዝናም ፡ አናኲዕ ፡ ወድምሳሴ ። ወእማእከላይት ፡ ኆኅት ፡ ርትዕት ፡ ይወጽእ ፡ እምኔሃ
+                     ፡ ዝናም ፡ ወጠል ፡ ወሕይወት ፡ ወሰላም ፡ ወበሣልስት ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ ምዕራብ ፡ እንተ ፡ ታጸንን ፡
+                     ለመስዕ ፡ ይወጽእ ፡ እምኔሃ ፡ ጊሜ ፡ ወአስሐትያ ፡ ወሐመዳ ፡ ወዝናም ፡ ወጠል ፡ ወአናኲዕ ። ወእምድኅረ ፡ እሉ ፡ [
+                     ፬ ፡ ] ፡ ነፋሳት ፡ እለ ፡ መንገለ ፡ ምዕራብ ፡ በቀዳሚት ፡ ኆኅት ፡ እንት ፡ ታጸንን ፡ ለመንገለ ፡ መስዕ ፡
+                     ወእምኔሃ ፡ ይወጽእ ፡ ጠል ፡ ወዝናም ፡ ወአስሐትያ ፡ ወቊር ፡ ወሐመዳ ፡ ወደደክ ። ወእምነ ፡ ኆኅት ፡ ማእከላይት ፡
+                     ይወጽእ ፡ ጠል ፡ ወዝናም ፡ ሰላም ፡ ወበረከት ፡ ወበደኃሪት ፡ ኆኅት ፡ እንተ ፡ መንገለ ፡ አዜብ ፡ ይወጽእ ፡ እምኔሃ
+                     ፡ የብስ ፡ ወድምሳሴ ፡ ዋዕይ ፡ ወሐጒል ። ወተፈጸማ ፡ ፲ወ፪ኀዋኅው ፡ ዘ፬ኀዋኅው ፡ ሰማይ ፡ ወኩሎ ፡ ትእዛዞሙ ፡ ወኲሎ
+                     ፡ መቅሠፍቶሙ ፡ ወሰላሞሙ ፡ አርአይኩከ ፡ ወልድየ ፡ ማቱሳላ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="77">
+                  <ab>ይጼውዕዎ ፡ ለነፋስ ፡ ቀዳማዊ ፡ ጽባሓዊ ፡ እስመ ፡ ቀዳማዊ ፡ ውእቱ ፡ ወይጼውዕዎ ፡ ለካልእ ፡ አዜብ ፡ እስመ ፡
+                     ልዑል ፡ ህየ ፡ ይወርድ ፡ ወፈድፋደ ፡ ህየ ፡ ይወርድ ፡ ቡሩክ ፡ ለዓለም ። ወለነፋስ ፡ ዘእምዕራብ ፡ ስሙ ፡ ንቱግ ፡
+                     እስመ ፡ በህየ ፡ የሐፅፅ ፡ ኲሉ ፡ ብርሃናተ ፡ ሰማይ ፡ ወይወርዱ ። ወራብዕ ፡ ነፋስ ፡ ዘስሙ ፡ መስዕ ፡ ይትከፈል ፡
+                     ፫ክፍለ ፡ ፩እምኔሆሙ ፡ ማኅደር ፡ ለሰብእ ፡ ወካልእ ፡ ለአብሕርተ ፡ ማያት ፡ ወበቀላያት ፡ ወበኦም ፡ ወበአፍላግ ፡
+                     ወበጽልመት ፡ ወበጊሜ ፡ ወሣልስ ፡ ክፍል ፡ በገነተ ፡ ጽድቅ ። ፯አድባረ ፡ ነዋኃነ ፡ ርኢኩ ፡ እለ ፡ ይነውኁ ፡ እምኲሉ
+                     ፡ አድባር ፡ እለ ፡ ውስተ ፡ ምድር ፡ ወእምኔሆሙ ፡ ይወጽእ ፡ አስሐትያ ፡ ወየኀልፍ ፡ ወየሐውር ፡ መዋዕል ፡ ወዘመን ፡
+                     ወዓመት ። ፯አፍላገ ፡ ዲበ ፡ ምድር ፡ ርኢኩ ፡ ዐበይተ ፡ እምኲሎሙ ፡ አፍላግ ፡ ፩እምኔሆሙ ፡ ይመጽእ ፡ እምዓረብ ፡
+                     ውስተ ፡ ባሕር ፡ ዐቢይ ፡ ይክዑ ፡ ማዮ ። ወእልክቱ ፡ ፪ይመጽኡ ፡ እመስዕ ፡ እስከ ፡ ባሕር ፡ ወይክዕዉ ፡ ማዮሙ ፡
+                     በባሕረ ፡ ኤርትራ ፡ እምሥራቅ ። ወእለ ፡ ተርፉ ፡ ፬ይወጽኡ ፡ በገቦ ፡ መስዕ ፡ እስከ ፡ ባሕረ ፡ ዚአሆሙ ፡ ባሕረ ፡
+                     ኤርትራ ፡ ወ፪በባሕር ፡ ዐቢይ ፡ ይሰወጡ ፡ በህየ ፡ ወይቤሉ ፡ መድበራ ። ሰቡዐ ፡ ደሰያተ ፡ ዐበይተ ፡ ርኢኩ ፡ በባሕር
+                     ፡ ወበምድር ፡ ፪በምድር ፡ ወ፭በባሕር ፡ ዐቢይ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="78">
+                  <ab>አስማቱ ፡ ለፀሐይ ፡ ከመዝ ፡ ፩ኦርያሬስ ፡ ወካልኡ ፡ ቶማስ ። ወለወርኅ ፡ ፬አስማት ፡ ቦቱ ፡ ፩ስሙ ፡ አሶንያ ፡
+                     ወካልእ ፡ እብላ ፡ ወሣልስ ፡ ብናሴ ፡ ወራብዕ ፡ ኤራዕ ። እሉ ፡ እሙንቱ ፡ ፪ብርሃናት ፡ ዐበይት ፡ ክበቦሙ ፡ ከመ ፡
+                     ክበበ ፡ ሰማይ ፡ ወአምጣኒሆሙ ፡ ለክልኤሆሙ ፡ ዕሩያን ። በክበበ ፡ ፀሐይ ፡ ፯ክፍለ ፡ ብርሃን ፡ ዘይትዌሰክ ፡ ቦቱ ፡
+                     እምወርኅ ፡ ወበመስፈርት ፡ ትትወደይ ፡ እስከ ፡ የኀልፍ ፡ ሳብዕ ፡ ክፍለ ፡ ፀሐይ ። ወየዐርቡ ፡ ወይበውኡ ፡ ውስተ ፡
+                     ኀዋኅው ፡ ምዕራብ ፡ ወየዐውዱ ፡ እንተ ፡ መስዕ ፡ ወእንተ ፡ ኀዋኅው ፡ ምሥራቅ ፡ ይወጽኡ ፡ ዲበ ፡ ገጸ ፡ ሰማይ ።
+                     ወሶበ ፡ ይትነሣእ ፡ ወርኅ ፡ ያስተርኢ ፡ በሰማይ ፡ ወመንፈቀ ፡ ሳብዕ ፡ እደ ፡ ብርሃን ፡ ይከውን ፡ ቦቱ ፡ ወበዐሡር
+                     ፡ ወረቡዕ ፡ ይፌጽም ፡ ኲሎ ፡ ብርሃኖ ። ወ፫ትኅምስተ ፡ ብርሃን ፡ ይትወደይ ፡ ውስቴታ ፡ እስከ ፡ ዐሡር ፡ ወኃምስ ፡
+                     ይትፌጸም ፡ ብርሃነ ፡ ዚአሁ ፡ ለትእምርተ ፡ ዓመት ፡ ወይከውን ፡ ፫ትኅምስተ ፡ ወይከውን ፡ ወርኅ ፡ በመንፈቀ ፡ ሳብዕት
+                     ፡ እድ ። ወበሕፀፀ ፡ ዚአሁ ፡ በቀዳሚት ፡ ዕለት ፡ የሐፅፅ ፡ ፲ወ፬እደ ፡ ብርሃነ ፡ ዚአሁ ፡ ወበሳኒታ ፡ የሐፅፅ ፡
+                     ፲ወ፫እደ ፡ ወበሣልስ ፡ የሐፅፅ ፡ ፲ወ፪እደ ፡ ወበራብዕ ፡ የሐፅፅ ፡ ፲ወ፩ክፍለ ፡ ወበኃምስ ፡ የሐፅፅ ፡ ፲ክፍለ ፡
+                     ወበሳድስ ፡ የሐፅፅ ፡ ፱ክፍለ ፡ ወበሳብዕ ፡ የሐፅፅ ፡ ፰ክፍለ ፡ ወበሳምን ፡ የሐፅፅ ፡ ፯ክፍለ ፡ ወበታስዕ ፡ የሐፅፅ
+                     ፡ ፮ክፍለ ፡ ወበዓሥር ፡ የሐፅፅ ፡ ፭ክፍለ ፡ ወበ ፡ ፲ወ፩የሐፅፅ ፡ ፬ክፍለ ፡ ወበ ፡ ፲ወ፪የሐ ፡ ፅፅ ፡ ፫ክፍለ ፡
+                     ወበ ፡ ፲ወ፫የሐ ፡ ፅፅ ፡ ፪ወበ ፡ ፲ወ፬የሐፅፅ ፡ መንፈቀ ፡ ፯እድ ፡ ወኲሉ ፡ ብርሃኑ ፡ በ፲ወ፭ዕለት ፡ ይትዌዳዕ ፡
+                     ዘተርፈ ፡ እምኲሉ ። ወበአውራኅ ፡ እሙራት ፡ ይከውን ፡ በበ ፡ ፳ወ፱መዋዕል ፡ ለወርኅ ፡ ወቦ ፡ ጊዜ ፡ ፳ወ፰ ።
+                     ወካልእተ ፡ ሥርዐተ ፡ አርአየኒ ፡ ኡርኤል ፡ ሶበ ፡ ይትወደይ ፡ ብርሃን ፡ ውስተ ፡ ወርኅ ፡ ወእምኀበ ፡ ይትወደይ ፡
+                     እምፀሐይ ። ኲሎ ፡ ዘመነ ፡ ዘተሐውር ፡ ወርኅ ፡ በብርሃነ ፡ ዚአሃ ፡ ትወዲ ፡ በቅድመ ፡ ፀሐይ ፡ እስከ ፡ ፲ወ፬መዋዕል
+                     ፡ ይትፌጸም ፡ ብርሃና ፡ ውስተ ፡ ሰማይ ፡ ወሶበ ፡ ይውዒ ፡ ኲሉ ፡ ይትፌጸም ፡ ብርሃኑ ፡ ውስተ ፡ ሰማይ ። ወቀዳሚት
+                     ፡ ዕለት ፡ ሠርቀ ፡ ትሰመይ ፡ እስመ ፡ በይእቲ ፡ ዕለት ፡ ይትነሣእ ፡ ላዕሌሃ ፡ ብርሃን ። ወይትፌጸም ፡ ጥንቁቀ ፡
+                     በዕለተ ፡ ይወርድ ፡ ፀሐይ ፡ ውስተ ፡ ዓረብ ፡ ወእምነ ፡ ምሥራቅ ፡ የዐርግ ፡ በሌሊት ፡ ወያበርህ ፡ ወርኅ ፡ በኲሉ ፡
+                     ሌሊት ፡ እስከ ፡ ይሠርቅ ፡ ፀሓይ ፡ በቅድሜሁ ፡ ወይትረአይ ፡ ወርኅ ፡ በቅድመ ፡ ጸሐይ ። እምኀበ ፡ ይወጽእ ፡ ብርሃኑ
+                     ፡ ለወርኅ ፡ እምህየ ፡ ካዕበ ፡ የሐፅፅ ፡ እስከ ፡ ይትዌዳዕ ፡ ኲሉ ፡ ብርሃኑ ፡ ወየኀልፍ ፡ መዋዕለ ፡ ወርኅ ፡
+                     ወይነብር ፡ ክበቡ ፡ በከ ፡ ዘእንበለ ፡ ብርሃን ። ወ፫ወርኀ ፡ ይገብር ፡ ፴መዋዕለ ፡ በዘመነ ፡ ዚአሁ ፡ ወ፫ወርኀ ፡
+                     ይገብር ፡ በበ ፡ ፳ወ፱መዋዕል ፡ እለ ፡ ቦሙ ፡ ይገብር ፡ ታሕፃፂተ ፡ ዚአሁ ፡ በዘመን ፡ ቀዳማዊ ፡ ወበኆኅት ፡ ቀዳማዊ
+                     ፡ በመዋዕል ፡ ፻ወ፸ወ፯ ። ወበዘመነ ፡ ሙፃኡ ፡ ፫ወርኀ ፡ ያስተርኢ ፡ በበ ፡ ፴መዋዕል ፡ ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ
+                     ፡ ፳ወ፱መዋዕል ። በሌሊት ፡ ያስተርኢ ፡ በበ ፡ ፳ ፡ ከመ ፡ ብእሲ ፡ ወመዓልተ ፡ ከመ ፡ ሰማይ ፡ እስመ ፡ ካልእ ፡
+                     ምንትኒ ፡ አልባቲ ፡ ዘእንበለ ፡ ብርሃነ ፡ ዚአሃ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="79">
+                  <ab>ወይእዜኒ ፡ ወልድየ ፡ ማቱሳላ ፡ አርአይኩከ ፡ ኲሎ ፡ ወተፈጸመ ፡ ኲሉ ፡ ሥርዐተ ፡ ከዋክብት ፡ ዘሰማይ ። ወአርአየኒ
+                     ፡ ኲሎ ፡ ሥርዐቶሙ ፡ ለእሉ ፡ እንተ ፡ በኲሉ ፡ መዋዕል ፡ ወበኲሉ ፡ ዘመን ፡ ዘበኲሉ ፡ ሥልጣን ፡ ወበኲሉ ፡ ዓመት ፡
+                     ወበሙፃኡ ፡ ወበትእዛዙ ፡ በኲሉ ፡ ወርኅ ፡ ወበኲሉ ፡ ሰንበታት ። ወኅፀፀ ፡ ወርኅ ፡ ዘይትገበር ፡ በሳድስት ፡ ኆኅት ፡
+                     እስመ ፡ በዛቲ ፡ ኆኅት ፡ ሳድስት ፡ ይትፌጸም ፡ ብርሃነ ፡ ዚአሁ ፡ ወእምኔሁ ፡ ይከውን ፡ ርእሰ ፡ ወርኅ ። ወታኅፃፂት
+                     ፡ ዘይትገበር ፡ በኆኅት ፡ ቀዳሚት ፡ በዘመነ ፡ ዚአሁ ፡ እስከ ፡ ይትፌጸም ፡ መዋዕል ፡ ፻ወ፸ወ፯ወበሥርዐተ ፡ ሰንበት ፡
+                     ፳ወ፭ወ፪መዋዕል ። ወዘየሐፅፅ ፡ እምፀሐይ ፡ ወበሥርዐተ ፡ ከዋክብት ፡ ኀሙሰ ፡ መዋዕለ ፡ በዘመን ፡ ፩ጥንቁቀ ፡ ወሶበ ፡
+                     ይትፌጸም ፡ ዝመካን ፡ ዘትሬኢ ። ከመዝ ፡ አርአያ ፡ ወአምሳል ፡ እምኲሉ ፡ ብርሃን ፡ ዘአርአየኒ ፡ ኡርኤል ፡ መልአክ ፡
+                     ዐቢይ ፡ ዘውእቱ ፡ መራኂሆሙ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="80">
+                  <ab>ወበውእቱ ፡ መዋዕል ፡ አውሥአኒ ፡ ኡርኤል ፡ ወይቤለኒ ፡ ነዋ ፡ አርአይኩከ ፡ ኲሎ ፡ ኦሄኖክ ፡ ወኲሎ ፡ ከሠትኩ ፡
+                     ለከ ፡ ትርአዮ ፡ ለዝ ፡ ፀሐይ ፡ ወለዝ ፡ ወርኅ ፡ ወለእለ ፡ ይመርሕዎሙ ፡ ለከዋክብተ ፡ ሰማይ ፡ ወለኲሎሙ ፡ እለ ፡
+                     ይመይጥዎሙ ፡ ግብሮሙ ፡ ወአዝማኖሙ ፡ ወሙፃኢሆሙ ። ወበመዋዕለ ፡ ኃጥአን ፡ ክራማት ፡ የሐፅራ ፡ ወዘርአ ፡ ዚአሆሙ ፡
+                     ይከውን ፡ ደኀራዌ ፡ በምድሮሙ ፡ ወበሙፋሮሙ ፡ ወኲሉ ፡ ግብር ፡ ዘዲበ ፡ ምድር ፡ ይትመየጥ ፡ ወኢያስተርኢ ፡ በዘመኑ ፡
+                     ወዝናም ፡ ይትከላእ ፡ ወሰማይ ፡ ታቀውም ። ወበውእቱ ፡ አዝማን ፡ ፍሬ ፡ ምድር ፡ ደኃራዌ ፡ ይከውን ፡ ወኢይበቊል ፡
+                     በዘመኑ ፡ ወፍሬ ፡ ዕፅ ፡ ይትከላእ ፡ በዘመነ ፡ ዚአሁ ። ወወርኅ ፡ ይዌልጥ ፡ ሥርአቶ ፡ ወኢይትረአይ ፡ በዘመነ ፡
+                     ዚአሁ ። ወበእማንቱ ፡ መዋዕል ፡ ይትረአይ ፡ ሰማይ ፡ ወይበጽሕ ፡ ዐባር ፡ በጽንፈ ፡ ሰረገላት ፡ ዐቢይ ፡ በምዕራብ ፡
+                     ወይበርህ ፡ ፈድፋደ ፡ እምሥርዐተ ፡ ብርሃን ። ወይስሕቱ ፡ ብዙኃን ፡ አርእስቲሆሙ ፡ ለከዋክብተ ፡ ትእዛዝ ፡ ወእሉ ፡
+                     ይመይጡ ፡ ፍናዊሆሙ ፡ ወግብሮሙ ፡ ወኢይትረአዩ ፡ በአዝማነ ፡ ዚአሆሙ ፡ እለ ፡ ተአዘዙ ፡ ሎሙ ። ወኲሉ ፡ ሥርዐተ ፡
+                     ከዋክብት ፡ ይትዐፀዉ ፡ ላዕለ ፡ ኃጥኣን ፡ ወሕሊናሆሙ ፡ ለእለ ፡ ይነብሩ ፡ ዲበ ፡ ምድር ፡ ይስሕቱ ፡ ዲቤሆሙ ፡
+                     ወይትመየጡ ፡ እምኲሉ ፡ ፍናዊሆሙ ፡ ወይስሕቱ ፡ ወይመስዎሙ ፡ አማልክተ ። ወይበዝኅ ፡ ላዕሌሆሙ ፡ እከይ ፡ ወመቅሠፍት ፡
+                     ይመጽእ ፡ ዲቤሆሙ ፡ ከመ ፡ ያኅጒሎሙ ፡ ለኲሎሙ ። </ab>
+               </div>
+               <div type="textpart" subtype="chapter" n="81">
+                  <ab>ወይቤለኒ ፡ ኦሄኖክ ፡ ነጽር ፡ መጽሐፈ ፡ ዘጸፍጸፈ ፡ ሰማይ ፡ ወአንብብ ፡ ዘጽሑፍ ፡ ዲቤሆሙ ፡ ወአእምር ፡ ኲሎ ፡
+                     ፩፩ ። ወነጸርኩ ፡ ኲሎ ፡ ዘጸፍጸፈ ፡ ሰማይ ፡ ወአንበብኩ ፡ ኲሎ ፡ ዘጽሑፍ ፡ ወአእመርኩ ፡ ኲሎ ፡ ወአንበብክዋ ፡
+                     ለመጽሐፍ ፡ ወኲሎ ፡ ዘጽሑፍ ፡ ውስቴታ ፡ ኲሎ ፡ ምግባሮሙ ፡ ለሰብእ ፡ ወኲሎ ፡ ውሉደ ፡ ሥጋ ፡ ዘዲበ ፡ ምድር ፡
+                     እስከ ፡ ትውልደ ፡ ዓለም ። ወእምዝ ፡ ሶቤሃ ፡ ባረክዎ ፡ ለእግዚእ ፡ ለንጉሠ ፡ ስብሐት ፡ ዘለዓለም ፡ በከመ ፡ ገብረ
+                     ፡ ኲሎ ፡ ግብረ ፡ ዓለም ፡ ወሰባሕክዎ ፡ ለእግዚእ ፡ በእንተ ፡ ትእግሥቱ ፡ ወባረኩ ፡ ዲበ ፡ ውሉደ ፡ ዓለም ። ወይእተ
+                     ፡ ጊዜ ፡ እቤ ፡ ብፁዕ ፡ ብእሲ ፡ ዘይመውት ፡ እንዘ ፡ ጻድቅ ፡ ወኄር ፡ ወኲሉ ፡ መጽሐፈ ፡ ዐመፃ ፡ ዘኢተጽሕፈ ፡
+                     ዲቤሁ ፡ ወኢተረክበ ፡ ጌጋይ ፡ ላዕሌሁ ። ወእሙንቱ ፡ ፫ቅዱሳን ፡ አቅረቡኒ ፡ ወአንበሩኒ ፡ ውስተ ፡ ምድር ፡ በቅድመ ፡
+                     ኆኅተ ፡ ቤትየ ፡ ወይቤሉኒ ፡ አይድዕ ፡ ኲሎ ፡ ለማቱሳላ ፡ ወልድከ ፡ ወአርኢ ፡ ለኲሎሙ ፡ ውሉድከ ፡ ከመ ፡ ኢይጸድቅ
+                     ፡ ኲሉ ፡ ዘሥጋ ፡ በቅድመ ፡ እግዚእ ፡ እስመ ፡ ውእቱ ፡ ፈጠሮሙ ። ፩ዓመተ ፡ ነኀድገከ ፡ በኀበ ፡ ውሉድከ ፡ እስከ ፡
+                     ካዕበ ፡ ትዔዝዝ ፡ ከመ ፡ ትምሀሮሙ ፡ ለውሉድከ ፡ ወትጽሐፍ ፡ ሎሙ ፡ ወታስምዕ ፡ ሎሙ ፡ ለኲሎሙ ፡ ውሉድከ ፤ ወበካልእ
+                     ፡ ዓም ፡ ይነሥኡከ ፡ እማእከሎሙ ። ይጽናዕ ፡ ልብከ ፡ እስመ ፡ ኄራን ፡ ለኄራን ፡ ያየድዑ ፡ ጽድቀ ፡ ጻድቅ ፡ ምስለ
+                     ፡ ጻድቅ ፡ ይትፌሣሕ ፡ ወይትአምኁ ፡ በበይናቲሆሙ ። ወኃጥእ ፡ ምስለ ፡ ኃጥእ ፡ ይመውት ፡ ወምዩጥ ፡ ምስለ ፡ ምዩጥ ፡
+                     ይሠጠም ። ወእለ ፡ ይገብሩ ፡ ጽድቀ ፡ ይመውቱ ፡ በእንተ ፡ ምግባረ ፡ ሰብእ ፡ ወይትጋብኡ ፡ በእንተ ፡ ምግባሮሙ ፡
+                     ለረሲዓን ። ወበእማንቱ ፡ መዋዕል ፡ ፈጸሙ ፡ እንዘ ፡ ይትናገሩ ፡ ምስሌየ ፡ ወቦእኩ ፡ ኀበ ፡ ሰብእየ ፡ እንዘ ፡
+                     እባርኮ ፡ ለእግዚአ ፡ ዓለማት ። </ab>
+                  <listRelation>
+                     <relation name="skos:broadMatch"
+                        active="https://corpuscoranicum.de/kontexte/index/sure/85/vers/22/intertext/905"
+                        passive="betmas:LIT1340EnochE.3.81"><desc>Coranic sura 85 depends on 1 Enoch  3:81</desc></relation>
+                  </listRelation>
+               </div>
+               <div type="textpart" subtype="chapter" n="82">
+                  <ab>ወይእዜኒ ፡ ወልድየ ፡ ማቱሳላ ፡ ኲሎ ፡ እላንተ ፡ ለከ ፡ እነግር ፡ ወእጽሕፍ ፡ ለከ ፡ ወኲሎ ፡ ከሠትኩ ፡ ለከ ፡
+                     ወወሀብኩከ ፡ መጻሕፍቲሆሙ ፡ ለእሉ ፡ ኲሎሙ ፤ ዕቀብ ፡ ወልድየ ፡ ማቱሳላ ፡ መጻሕፍተ ፡ እዴሁ ፡ ለአቡከ ፡ ወከመ ፡
+                     ተሀብ ፡ ለትውልደ ፡ ዓለም ። ጥበበ ፡ ወሀብኩ ፡ ለከ ፡ ወለውሉድከ ፡ ወለእለ ፡ ይከውኑ ፡ ለከ ፡ ውሉደ ፡ ከመ ፡
+                     የሀቡ ፡ ለውሉዶሙ ፡ ለትውልዳት ፡ እስከ ፡ ለዓለም ፡ ለዛ ፡ ጥበብ ፡ ዲበ ፡ ሕሊናሆሙ ። ወኢይነውሙ ፡ እለ ፡ ይሌብውዋ
+                     ፡ ወያፀምኡ ፡ በእዝኖሙ ፡ ከመ ፡ ይትመሀርዋ ፡ ለዛ ፡ ጥበብ ፡ ወትደልዎሙ ፡ እመባልዕት ፡ ሠናያት ፡ ለእለ ፡ ይበልዑ
+                     ። ብፁዓን ፡ ጻድቃን ፡ ኲሎሙ ፡ ብፁዓን ፡ ኲሎሙ ፡ እለ ፡ የሐውሩ ፡ በፍኖተ ፡ ጽድቅ ፡ ወአልቦሙ ፡ ኀጢአት ፡ ከመ ፡
+                     ኃጥኣን ፡ በኊልቈ ፡ ኲሉ ፡ መዋዕሊሆሙ ፡ ለዘየሐውር ፡ ፀሐይ ፡ በሰማይ ፡ በአናቅጽ ፡ ይበውእ ፡ ወይወጽእ ፡ ፴ዕለተ ፡
+                     ምስለ ፡ አርእስተ ፡ ፲፻ ፡ ዝሥርዐቶሙ ፡ ለከዋክብት ፡ ምስለ ፡ ፬እለ ፡ ይትዌሰኩ ፡ ወይሌልዩ ፡ ማእከለ ፡ ፬ክፍለ ፡
+                     ዓመት ፡ እለ ፡ ይመርሕዎሙ ፡ ወምስሌሆሙ ፡ ይበውኡ ፡ ፬መዋዕለ ። በእንቲአሆሙ ፡ ይጌግዩ ፡ ሰብእ ፡ ወኢየሐስብዎሙ ፡
+                     በሐሳበ ፡ ኵሉ ፡ ዓለም ፡ እስመ ፡ ይጌግይዎሙ ፡ ወኢየአምርዎሙ ፡ ሰብእ ፡ ጥንቁቀ ። እስመ ፡ ሀለዉ ፡ በሐሳበ ፡ ዓመት
+                     ፡ ወአማን ፡ ልኩዓን ፡ እሙንቱ ፡ ለዓለም ፡ ፩በቀዳሚት ፡ ኆኅት ፡ ወ፩በሣልሲት ፡ ወ፩በራብዕት ፡ ወ፩በሳድስት ፡
+                     ወይትፌጸም ፡ ዓመት ፡ በመዋዕል ፡ ፫፻ወ፰ወ፬ ። ወአማን ፡ ነገሩ ፡ ወጥንቁቅ ፡ ሐሳብ ፡ ዘልኩዕ ፡ እስመ ፡ ለብርሃናት
+                     ፡ ወለአውራኅ ፡ ወለበዓላት ፡ ወለክራማት ፡ ወለመዋዕል ፡ አርአየኒ ፡ ወነፍሐ ፡ ዲቤየ ፡ ኡርኤል ፡ ዘአዘዞ ፡ ሊተ ፡
+                     እግዚአ ፡ ኲሉ ፡ ፍጥረተ ፡ ዓለም ፡ በኀይለ ፡ ሰማይ ። ወሥልጣን ፡ ቦቱ ፡ በሌሊት ፡ ወበመዓልት ፡ ውስተ ፡ ሰማይ ፡
+                     ከመ ፡ ያርኢ ፡ ብርሃነ ፡ ዲበ ፡ ሰብእ ፡ ፀሐየ ፡ ወወርኀ ፡ ወከዋክብተ ፡ ወኲሎሙ ፡ ሥልጣናተ ፡ ሰማይ ፡ እለ ፡
+                     ይትመየጡ ፡ በክበቦሙ ። ወዛቲ ፡ ይእቲ ፡ ሥርዐተ ፡ ከዋክብት ፡ እለ ፡ የዐርብ ፡ በመካናቲሆሙ ፡ ወበአዝማኒሆሙ ፡
+                     ወበበዓላቲሆሙ ፡ ወበአውራኂሆሙ ። ወእሉ ፡ አስማቲሆሙ ፡ ለእለ ፡ ይመርሕዎሙ ፡ ለእለ ፡ የዐቅብ ፡ ወይበውኡ ፡ በአዝማነ
+                     ፡ ዚአሆሙ ፡ ወበሥርዐታቲሆሙ ፡ ወበጊዜያቲሆሙ ፡ ወበአውራኂሆሙ ፡ ወበሥልጣናቲሆሙ ፡ ወበምቅዋማቲሆሙ ። ፬መራኅያኒሆሙ ፡
+                     ይበውኡ ፡ ቀዳሚ ፡ እለ ፡ ይሌልዩ ፡ ፬ክፍለ ፡ ዓመት ፡ ወእምድኅሬሆሙ ፡ ፲ወ፪መራኅያን ፡ ዘሥርዐታት ፡ እለ ፡
+                     ይሌልይዎሙ ፡ ለአውራኅ ፡ ወለዓመት ፡ ፫፻ወ፷ወ፬ምስለ ፡ አርእስተ ፡ ፲፻እለ ፡ ይፈልጥዎሙ ፡ ለመዋዕል ፡ ወለ ፡ ፬እለ ፡
+                     ይትዌሰኩ ፡ ዲቤሆሙ ፡ እለ ፡ ይፈልጡ ፡ መራኅያን ፡ ፬መክፈልተ ፡ ዓመታት ። ወእሙንቱ ፡ አርእስተ ፡ ፲፻ማእከለ ፡ መራሒ
+                     ፡ ወተመራሒ ፡ ይትዌሰክ ፡ ፩በድኅረ ፡ ምቅዋም ፡ ወመራህያኒሆሙ ፡ ይፈልጡ ። ወእሉ ፡ አስማቲሆሙ ፡ ለመራኅያን ፡ እለ ፡
+                     ይፈልጡ ፡ ፬መክፈልተ ፡ ዓመት ፡ እለ ፡ ሥሩዓን ፡ ምልክኤል ፡ ወህልእምሜሌክ ፡ ወሜልኤየል ፡ ወናሬል ። ወአስማቲሆሙ ፡
+                     ለእለ ፡ ይመርሕዎሙ ፡ አድናርኤል ፡ ወኢየሱሳኤል ፡ ወኢይሉሚኤል ፡ እሉ ፡ ፫እለ ፡ ይተልዉ ፡ ድኅሬሆሙ ፡ ለመራሕያነ ፡
+                     ሥርዐታት ፡ ወ፩ዘይተሉ ፡ ድኅረ ፡ ፫መራኅያነ ፡ ሥርዐታት ፡ እለ ፡ ይተልዉ ፡ ድኅረ ፡ እልክቱ ፡ መራሕያነ ፡ ምቅዋማት
+                     ፡ እለ ፡ ይፈልጡ ፡ ፬ክፍለ ፡ ዓመት ። በቅድመ ፡ ዓመት ፡ ቀዳማዊ ፡ ይሠርቅ ፡ ወይመልክ ፡ ምልክያል ፡ ዘይሰመይ ፡
+                     ስሙ ፡ ተመዓኒ ፡ ወፀሐየ ፡ ወኲሎሙ ፡ መዋዕላት ፡ ዘበሥልጣነ ፡ ዚአሁ ፡ እለ ፡ ይመልክ ፡ ፺ወ፩ዕለት ። ወእሉ ፡
+                     ትእምርተ ፡ መዋዕል ፡ እለ ፡ ሀለዉ ፡ ያስተርእዩ ፡ ዲበ ፡ ምድር ፡ በመዋዕለ ፡ ሥልጣነ ፡ ዚአሁ ፡ ሐፍ ፡ ወሞቅ ፡
+                     ወሐዘን ፡ ወኲሎሙ ፡ ዕፀው ፡ ይፈርዩ ፡ ወቈጽል ፡ ይወጽእ ፡ በኲሉ ፡ ዕፀው ፡ ወማእረረ ፡ ሥርናይ ፡ ወጽጌ ፡ ረዳ ፡
+                     ወኲሉ ፡ ጽጌያት ፡ ይጸግዩ ፡ በገዳም ፡ ወዕፀወ ፡ ክረምት ፡ ይየብሱ ። ወእሉ ፡ አስማቲሆሙ ፡ ለመራኅያን ፡ እለ ፡
+                     መትሕቴሆሙ ፡ ብርክኤል ፡ ዘልብሳኤል ፡ ወካልእ ፡ ዘይትዌሰክ ፡ ርእሰ ፡ ፲፻ስሙ ፡ ሄሎያሴፍ ፡ ወተፈጸመ ፡ መዋዕለ ፡
+                     ሥልጣኑ ፡ ለዝ ። ካልእ ፡ መራኂ ፡ ዘድኅረሆሙ ፡ ህልዕምሜሌክ ፡ ዘይጼውዕዎ ፡ ስሞ ፡ ፀሐየ ፡ ብሩሐ ፡ ወኲሉ ፡ መዋዕለ
+                     ፡ ብርሃኑ ፡ ፺ወ፩ዕለት ። ወእሉ ፡ ትእምርተ ፡ መዋዕ ፡ በዲበ ፡ ምድር ፡ ሐሩር ፡ ወየብስ ፡ ወዕፀው ፡ ያወጽኡ ፡
+                     ፍሬሆሙ ፡ ርሱነ ፡ ወብሱለ ፡ ወይሁብ ፡ ፍሬሆሙ ፡ ይየብስ ፡ ወአባግዕ ፡ ይታለዋ ፡ ወይጸንሳ ፡ ወያስተጋብኡ ፡ ኲሎ ፡
+                     ፍሬ ፡ ምድር ፡ ወኲሎ ፡ ዘሀሎ ፡ ውስተ ፡ ገራውህ ፡ ወምክያደ ፡ ወይን ፡ ወይከውን ፡ በመዋዕለ ፡ ሥልጣኑ ። ወእሉ ፡
+                     እሙንቱ ፡ ስሞሙ ፡ ወሥርዐቶሙ ፡ ወመራኅያኒሆሙ ፡ እለ ፡ መትሕቴሆሙ ፡ ለእሉ ፡ አርእስተ ፡ ፲፻ጌዳኤል ፡ ወኬኤል ፡
+                     ወሄኤል ፡ ወስሙ ፡ ለዘይትዌሰክ ፡ ምስሌሆሙ ፡ ርእሰ ፡ ፲፻አስፋኤል ፡ ወተፈጸመ ፡ መዋዕለ ፡ ሥልጣነ ፡ ዚአሁ ።
+                  </ab>
+               </div>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>

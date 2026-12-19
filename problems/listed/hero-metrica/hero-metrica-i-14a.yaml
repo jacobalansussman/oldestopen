@@ -1,0 +1,46 @@
+id: hero-metrica-i-14a
+title: Is a rhombus or rhomboid measured from its sides and one diagonal, as two isosceles or two acute or obtuse triangles?
+statement: "A parallelogram's area is fixed by two sides and a diagonal; a rhombus splits into isosceles triangles; and in a non-rectangular rhomboid both triangles cut off by a diagonal are acute or obtuse (false: one can be right-angled)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.14
+  citation: "Hero of Alexandria, Metrica, I.14. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιδ· Ὁ δὲ ῥόμβος καὶ τὸ ῥομβοειδὲς τὴν μέτρησιν
+
+    φανερὰν ἔχουσιν. δεῖ γὰρ ἑκατέρου αὐτῶν τὰς πλευρὰς
+    δοθείσας εἶναι καὶ μίαν διάμετρον. ὧν δοθέντων ὁ
+    μὲν ῥόμβος ἔσται ἐκ δύο ἰσοσκελῶν τριγώνων συγκείμενος,
+    τὸ δὲ ῥομβοειδὲς ἐκ δύο τριγώνων ἤτοι ὀξυγωνίων
+    fol. 74v |ἢ ἀμβλυγωνίων, καὶ διὰ τοῦτο δοθήσεται
+  translation: The rhombus and the rhomboid have an evident measurement. The sides of each must be given and one diagonal; these being given, the rhombus will be composed of two isosceles triangles, the rhomboid of two triangles either acute-angled or obtuse-angled, and therefore their area will be given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: area of two triangles; I.3-6 Checked in Lean (OldestOpen.Listed.r3u35.c29_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c29
+  resolution: OldestOpen.Listed.r3u35.c29_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by clause (3): the rhomboid A=(0,0), B=(2,0), C=(1,1), D=(-1,1) has AB=2, BC=sqrt 2, angle B = 45 degrees, and its diagonal AC gives triangle ABC right-angled at C, which is neither acute nor obtuse. Clauses (1), (2) hold. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main states Hero's \"two triangles either acute or obtuse\" literally and refutes it; blind turned it into a tautology about the rhomboid's own angle (R7, a real mistake under R8). A fresh independent statement is still needed."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

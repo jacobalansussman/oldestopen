@@ -1,0 +1,40 @@
+id: eratosthenes-sieve-s3
+title: Which numbers does 5 measure, and how many times?
+statement: For j >= 1, the row number at index 1+5j equals 5 times the j-th row number, and successive such indices differ by 5.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.3 (Hoche p. 32)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.3 (Hoche p. 32). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    εἶτα μετὰ τοῦτον ἀπʼ ἄλλης ἀρχῆς ἐπὶ τὸν δεύτερον
+    ἐλθὼν σκοπῶ, τίνας οἷός τέ ἐστι μετρεῖν, καὶ εὑρίσκω
+    πάντας τοὺς τετράδα διαλείποντας, ἀλλὰ τὸν μὲν
+    πρῶτον κατὰ τὴν τοῦ ἐν τῷ στίχῳ πρώτου τεταγμένου
+    ποσότητα· τρὶς γάρ· τὸν δὲ δεύτερον κατὰ
+
+    τὴν τοῦ δευτέρου· πεντάκις γάρ· τὸν δὲ τρίτον
+    κατὰ τὴν τοῦ τρίτου· ἑπτάκις γάρ· καὶ τοῦτο ἐφεξῆς
+  translation: "Then, beginning anew with the second, I see which it can measure, and find all those leaving four between: the first by the quantity of the first in the row, three times; the second by that of the second, five times; the third by that of the third, seven times; and so on always."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: every fifth odd number from 15 is 5*(2k+1) Checked in Lean (OldestOpen.Listed.r3u16.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c32
+  resolution: OldestOpen.Listed.r3u16.c32_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main added the "only those" direction, not asserted (R4). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c32_equiv).'

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt><title xml:lang="lat">In Aristotelis Physica Paraphrasis</title>
+        <author xml:lang="lat">Themistius</author>
+ <editor>Maxmilian Wallies</editor>
+ <sponsor>University of Leipzig</sponsor>
+ <funder>European Social Fund Saxony</funder>
+ <principal>Gregory Crane</principal>
+ <principal>Monica Berti</principal>
+ <meeting/>
+ <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+ <authority>University of Leipzig</authority>
+ <idno type="filename">tlg2001.tlg039.1st1K-grc1.xml</idno>
+ <availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+ License</licence>
+ </availability>
+ <date>2014</date>
+ <publisher>University of Leipzig</publisher>
+ <pubPlace>Germany</pubPlace>
+ </publicationStmt>
+ <sourceDesc>
+ <listBibl>
+ <biblStruct>
+ <monogr>
+   <title xml:lang="lat">Themistii in Aristotelis physica paraphrasis</title>
+ <editor>
+ <persName>
+ <name>Maximilian Wallies</name>
+ </persName>
+ </editor>
+  <author ref="urn:cts:greekLit:tlg2001">Themistius</author>
+ <imprint>
+   <publisher>Reimer</publisher>
+ <pubPlace>Berlin</pubPlace>
+ <date>1900</date>
+ </imprint>
+ </monogr>
+   <series>
+     <title xml:lang="lat">Commentaria in Aristotelem Graeca</title>
+     <biblScope unit="volume">5</biblScope>
+     <biblScope unit="part">2</biblScope>
+   </series>
+   <ref target="http://www.archive.org/stream/commentariaina05pt13akaduoft#page/n111/mode/2up">Internet Archive</ref>
+ </biblStruct>
+ </listBibl>
+ </sourceDesc>
+ </fileDesc>
+ <encodingDesc>
+ <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+     <refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+ <profileDesc>
+ <langUsage>
+ <language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (antiphon-quadrature-of-the-circle): Themistius, In Aristotelis Physica paraphrasis, the whole paragraph that paraphrases Physics I.2 (CAG V.2, Berlin: Reimer, 1900, pp. 2-4; the OGL header names Maximilian Wallies as editor, but the volume was edited by Heinrich Schenkl), copied verbatim from OGL First1KGreek data/tlg2001/tlg039/tlg2001.tlg039.1st1K-grc1.xml. Antiphon is named with Hippocrates of Chios at the foot of p. 3, and his construction is described at the top of p. 4 (Diels-Kranz cite it as 'Themist. phys. 4, 2'): he inscribed an equilateral triangle, erected isosceles triangles on its sides, and so on, thinking that the side of the last triangle would at last coincide with the circumference, which denies infinite divisibility. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 106, 107, 107, 112, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+  <text>
+    <body><div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2001.tlg039.1st1K-grc1">
+<div type="textpart" subtype="chapter" n="1">
+<!-- source lines 178-269 -->
+<p>2. Ἀνάγκη τὴν ἀρχὴν ἡ μίαν ἢ πλείους εἶναι· ἀλλ’ εἴτε μίαν, ἢ κινουμένην <lb n="20"/>
+ἢ ἀκίνητον, ἢ πεπερασμένην ἢ ἄπειρον· εἴτε πλείους, καὶ ταύτας γε
+αὖ ἢ κινουμένας γε ἢ ἀκινήτους, ἡ πεπερασμένας κατ’ ἀριθμὸν ἢ πάλιν
+<lb n="30"/> ἀπείρους. εἰσὶ γάρ τινες καὶ οἱ ἀπείρους θέμενοι τὰς ἀρχὰς ὥσπερ Ἀνα-
+ξαγόρας τε καὶ Δημόκριτος· ἀλλὰ Δημόκριτος μὲν μίαν οὐσίαν ταῖς ἀτόμοις <lb n="25"/>
+<note type="footnote">1 ὑποδείξομεν L 4. 5 οὐ ταρακτέον ΜWBL2a: οὕτως ἀρκτέον L1 (ἀρκτέον commate
+post λόγου posito Spengel; exspectes οὐ θορυβητέον vel simile quid; cf. Simpl. 18,32)
+6 οἷον γὰρ MWB: εἴ γε L 7 προσίοι Spengel (at cf. Ind. i. v. εἰ) 8 εἴποι ἄν
+τάχιον W 9 ἢ M: ἡ ὅτι WBL 10 11 καίτοι] καίτοι γε L1: ὥς γε L2a 11 ὅλον
+μέν τι WL: ὅλον μέντοι M: μὲν ὅλον τι B 13 καὶ M: oin. WBL περὶ (post οὕτως)
+om. L 14 δὲ M: om. WBL 15 τοῦ om. W προτάττεται B τάττε in ras.
+man. 2): προτέταται Vind. 188 text.: προτέτακται Vind 110 et mig. (γρ.) 188 16
+ἴδια ἑκάστου W 17 τὰ om. L 18 προσαγορεύει] sic F Aristot. 184b13: ὑπολαμβάνει
+Ι: utrumque E 19 καὶ μητέρας MBL: μητέρας δὲ W τὰς om. a
+ἡ] καὶ L 20 κοινὸν L post πρὶν add. ἡ W γονοῖν L 21 τοὺς
+ὁρισμοὺς L 22 ἀνθρώπου L 23 τέ] τί M 27 εἴτε] εἰ (cf. Aristot. 184 b 15)
+post κινουμένην] add. γε BL 28 ἡ pr.—(30) ἀπείρους exscr. Simpl. 42,12 (ὁ
+εὐφραδὴς Θεμίστιος παραφράζων—φησὶν) 29 γε om. B, Simpl. post πεπερασμένας
+add. καὶ Simpl. 30 καὶ οἱ MW: οἱ καὶ BL 31 τε om. W</note>
+
+<pb n="3"/>
+
+ὁμοιομερείαις | ἐναντιότητας, θερμότητας ψυχρότητας, λευκότητας μελανίας. <note type="marginal">108</note>
+διῃρέθησαν δὲ καὶ εἰς τὰς ἄλλας δόξας οἱ περὶ τῶν ὄντων πάλαι φιλοσοφήσαντες·
+ὄντα γὰρ ἐνόμιζον τὰς ἀρχὰς ἐκεῖνοι καὶ ζητοῦντες, πόσα τὰ
+<lb n="5"/> ὄντα, τὰς ἀρχὰς ἐζήτουν ὁπόσας θετέον ἐστίν, εἰ μὴ τάχα Παρμενίδης καὶ <lb n="5"/>
+Μέλισσος ἓν τὸ ὂν καὶ ἀκίνητον λέγοντες οὐ μίαν τὴν ἀρχὴν ἔλεγον καὶ
+ἀκίνητον· ἡ γὰρ ἀρχὴ πλείω δήπουθεν ἑαυτῇ συνεισάγει, καὶ τοσαῦτά γε
+ὅσων ἔστιν ἀρχή· πρός τι γὰρ ἡ ἀρχὴ καὶ τινῶν. ἀλλὰ καὶ τὸ ἀκίνητον <lb n="10"/>
+λέγειν τὸ ὂν φανεροὺς ποιεῖ μὴ λαμβάνοντας τὸ ὂν ἀντὶ τῆς ἀρχῆς· πῶς
+<lb n="10"/> γὰρ ἄν ἕτερόν τι γένοιτο ἐξ ἀρχῆς μὴ κινουμένης; ἔστι μὲν οὖν ὁ πρὸς
+τούτους λόγος οὐ τῷ φυσικῷ προσήκων· τί δήποτε; ἀναιροῦσι γὰρ τὰς
+φυσικὰς ἀρχάς, ὥσπερ ἔφην, μᾶλλον δὲ τὴν φύσιν αὐτήν, κίνησιν μὴ τιθέμενοι. <lb n="15"/>
+συστῆσαι δὲ τὰς οἰκείας ἀρχὰς οὐδεμιᾶς ἐστιν ἐπιστήμης, ὥσπερ
+οὐδὲ γεωμετρίας γραμμὰς καὶ σημεῖα, οὐδὲ ἀριθμητικῆς μονάδας, ἀλλ’ ἐπὶ
+<lb n="15"/> ταύταις ὑποκειμέναις περαίνουσι τὰ ἐφεξῆς, ἐπεὶ ὅτι γέ ἐστι φύσις πόθεν <lb n="20"/>
+ἂν ὁ φυσικὸς ἀποδείξειεν; πότερον ἔκ τινων φυσικῶν; ἀλλ’ αἰτήσεται τὸ
+ζητούμενον. ἀλλ’ ἐξ ἑτέρων; ἀλλ’ οὐχ ᾗ φυσικὸς ἀποδείξει. εἰ μὲν οὖν
+ἔχει τινὰ προτέραν ἑαυτῆς ἐπιστήμην ἡ φυσική, παρ’ ἐκείνης λήψεται τὰς
+ἀρχὰς ὥσπερ καὶ παρὰ ταύτης ἡ ἰατρικὴ καὶ παρὰ γεωμετρίας ἡ ὀπτική· <lb n="25"/>
+<lb n="20"/> εἰ δὲ μή, χρήσεται τῇ κοινῇ πασῶν τῶν τεχνῶν μεθόδῳ τῇ δι’ ἐνδόξων·
+ἀλλ’ εἴτε οὕτως εἴτ’ ἐκείνως, οὐχ ᾗ φυσικὸς δώσει λόγον ἀλλ’ ᾗ διαλεκτικὸς
+ἢ φιλόσοφος. τὸ μὲν οὖν πόσαι καὶ τίνες | αἱ τῆς φύσεως εἰσιν <note type="marginal">109</note>
+ἀρχαὶ διδάσκειν ἀναγκαῖον τῷ φυσικῷ, τὸ δὲ ὡς ἔστιν ὅλως ἡ φύσις, οὐκ
+ἔστι φυσικοῦ. ἀλλ’ οὐδὲ φανερῶς ἀναιροῦσι τὴν φύσιν, ἀλλὰ καὶ εἰ μὴ
+<lb n="25"/> λέγουσι φανερῶς, ἀλλ’ ἐξ ὧν λέγουσι τοῦτο συμβαίνει. ὁ γὰρ κίνησιν μὴ <lb n="5"/>
+διδοὺς οὐ δώσει δήπου καὶ τὴν ἀρχὴν τῆς κινήσεως, αὕτη δέ ἐστιν ἡ
+φύσις. εἰ μὲν οὖν τηροῦντες τὰς ἀρχὰς ἐν τοῖς ἑξῆς τι παρελογίζοντο,
+ἀκόλουθον ἦν ἐπιδεικνύναι τῷ φυσικῷ, πῇ φενακίζουσιν· εἰ δὲ δι’ ὧν
+παρακρούονται, τὰς ἀρχὰς αὐτὰς ἀναιροῦσιν, οὐκ οἰκεῖον τὸ λύειν τοὺς <lb n="10"/>
+<lb n="30"/> λόγους αὐτῶν τοῦ μετιόντος τὴν ἐπιστήμην, ἐπεὶ καὶ τὰ ψευδογραφήματα
+ὅσα μὲν σῴζει τὰς γεωμετρικὰς ὑποθέσεις λυτέον τῷ γεωμέτρῃ, ὅσα δὲ
+μάχεται πρὸς ἐκείνας, παραιτητέον, οἷον δύο τινὲς κύκλον ἐπιχειρήσαντες <lb n="15"/>
+τετραγωνίζειν Ἱπποκράτης τε ὁ Χῖος καὶ ὁ Ἀντιφῶν. τὸν μὲν οὖν Ἱπποκράτους
+λυτέον· τὰς γὰρ ἀρχὰς φυλάττων παραλογίζεται τῷ μόνον μὲν
+<note type="footnote">1 αὑτοῖς M: αὐτὰ WB: αὐτὰς L 2 ὁμοιομερίαις L ἐναντιότητες, θερμότητες
+ψυχρότητες, λευκότητες μελανίαι Β1W1 4 ὁπόσα L 7 συνεισάγει κτλ.] ex
+Alexandro; cf. Simpl. 46,15 13 οὐδεμία a (compendium scripturae in L)
+14 ἀριθμητικὸν L μονάδα L 15 ταύταις W2L: ταύταις ταῖς MW1B
+ἡ ante φύσις add. Β 10 ἄν om. W 17 φυσικῶς B ᾗ φυσικὸς] cf.
+Simpl. 47,11 18 ἑαυτῷ W 19 περὶ bis Β ἡ pr. om. BL
+ἡ alt. om. L 22 ὁπόσαι L 24 καὶ εἰ MW: εἰ καὶ BL 25 συμβαίνει]
+ποιοῦσι W 28 δεικνύναι W 29 τὰς αὐτὰς ἀρχὰς L 31 μὲν om. W
+32 ἐκείνας W2L: ἐκείνους MW1: ἐκεῖνα Β 32. 33 τετραγωνίζειν ἐπιχειρήσαντες W: ἐπεχείρησαν
+τετραγωνίζειν L 33 τε] δὲ Β1 ὁ alt. om Β2L 34 τῷ L: τὸ MWB
+1*</note>
+
+<pb n="4"/>
+
+ἐκεῖνον τὸν μηνίσκον τετραγωνίσαι ὃς γράφεται περὶ τὴν τοῦ τετραγώνου <note type="marginal">109</note>
+πλευρὰν τοῦ εἰς τὸν κύκλον ἐγγραφομένου, * * * ἀπόδειξιν πρὸς Ἀντιφῶντα <lb n="20"/>
+δὲ οὐκέτ’ ἄν ἔχοι λέγειν ὁ γεωμέτρης, ὃς ἐγγράφων τρίγωνον ἰσόπλευρον
+εἰς τὸν κύκλον καὶ ἐφ’ ἑκάστης τῶν πλευρῶν ἕτερον ἰσοσκελὲς
+<lb n="5"/> συνιστὰς πρὸς τῆ περιφερείᾳ τοῦ κύκλου καὶ τοῦτο ἐφεξῆς ποιῶν ᾤετό <lb n="25"/>
+ποτε ἐφαρμόσειν τοῦ τελευταίου τριγώνου τὴν πλευρὰν εὐθεῖαν οὖσαν τῇ
+περιφερείᾳ. τοῦτο δὲ τὴν ἐπ’ ἄπειρον τομὴν ἀναιροῦντος ἣν ὑπόθεσιν ὁ
+γεωμέτρης λαμβάνει. πρῶτον μὲν οὖν διὰ τοῦτο 1 ἄξιον ἦν παραιτήσασθαι <note type="marginal">110</note>
+τὸν Παρμενίδου καὶ Μελίσσου λόγον, ἔπειτα ὅτι καὶ ἀπίθανος καὶ παράδοξος
+<lb n="10"/> τῶν ἀνδρῶν ἡ δόξα. τί γὰρ διαφέρει τὸ λέγειν ἓν τὸ ὂν τοῦ λέγειν
+Δίωνα τὸ ὂν εἶναι, ἢ πρὸς ἄλλην θέσιν τινὰ διαλέγεσθαι τῶν λόγου ἕνεκα <lb n="5"/>
+λεγομένων, ὡς Ἡράκλειτος ἔλεγε ταὐτὸν εἶναι τὰ ἐναντία; καὶ οἱ λόγοι δὲ
+ἀμφοτέρων οἷς κέχρηνται, ἄντικρύς εἰσιν ἐριστικοί· καὶ γὰρ τὰς προτάσεις
+ψευδεῖς καὶ τὸ σχῆ μὰ φέρουσιν ἀσυλλόγιστον, φορτικώτερος δὲ ὁ Μελίσσου· <lb n="10"/>
+<lb n="15"/> ποιεῖ γὰρ οὐδ’ ἡντιναοῦν ἀπορίαν. οὐ μὴν ἀλλ’ ἐπειδὴ περὶ φύσεως μὲν
+οὐδὲν λέγουσιν (πῶς γὰρ οἵ γε ἀναιροῦντες τὴν φύσιν;), φυσικὰς δὲ
+συμβαίνει λέγειν αὐτοῖς, τὰς ἐκ τοῦ κενοῦ καὶ τοῦ ἀπείρου καὶ τῆς κινήσεως,
+ἴσως ἔχει καλῶς ἐπὶ μικρὸν διαλεχθῆναι περὶ αὐτῶν· εἰ γὰρ καὶ <lb n="15"/>
+φυσικῷ μὴ προσήκων ὁ λόγος, ἀλλὰ φιλοσόφῳ γε οὐκ ἀλλότριος. ἐροῦμεν
+<lb n="20"/> δὲ πρὸς τοὺς ἄνδρας οὐχ ἵνα κινήσαντες αὐτῶν τὴν δόξαν θώμεθα οὕτως
+φύσιν καὶ κίνησιν· ταῦτα γὰρ ἡμῖν διὰ τὸ ἐναργὲς ὑποκείσθω, ἄλλως δὲ <lb n="20"/>
+ἐκ περιόντος ἃ λέγουσιν ἐξεταστέον καὶ πρῶτόν γε αὐτὴν τὴν δόξαν καθ’
+ἑαυτὴν χωρὶς τῶν λόγων οἷς ἐπιχειροῦσιν αὐτὴν κατασκευάζειν.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

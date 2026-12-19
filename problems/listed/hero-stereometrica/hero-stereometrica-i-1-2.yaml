@@ -1,0 +1,45 @@
+id: hero-stereometrica-i-1-2
+title: Are 11 cubes on the diameter of a sphere equal to 21 spheres?
+statement: Eleven cubes on a sphere's diameter equal 21 spheres (refuted).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. I 1.2
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. I 1.2. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    κατὰ τὸν αὐτὸν λόγον
+    δείκνυται, ὡς ια κύβοι ἀπὸ τῆς διαμέτρου τῆς σφαίρας
+    ἴσοι γίνονται κα σφαίραις· ὥστε δεήσει τὰ ῑ κυβίσαντα·
+
+    ἔστι δὲ ,ᾱ· τούτων λαβεῖν τὸ ἐνδεκάκις κα΄·
+    καὶ τοσοῦτον γίνεται τὸ στερεὸν τῆς σφαίρας.
+  translation: By the same ratio it is shown that 11 cubes on the diameter of the sphere are equal to 21 spheres; so one must cube the 10, it is 1000, and take eleven twenty-firsts of these; and so much becomes the solid of the sphere.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: exact ratio is 21 spheres = 3.5*pi cubes ~ 10.996 cubes; holds only with pi = 22/7 Checked in Lean (OldestOpen.Listed.r3u52.c39_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c39
+  resolution: OldestOpen.Listed.r3u52.c39_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. False: holds only with π = 22/7. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same claim, solids in R x Pt vs E3; bridged via both ball-volume formulas. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c39_equiv).'

@@ -1,0 +1,44 @@
+id: plato-republic-mathematical-passages
+status: collected
+summary: Greek text of Republic VI 509a-511e (the divided line), VII 521a-531e (the mathematical curriculum) and IX 587a-588e (the tyrant's 729), a verbatim TEI excerpt of the Perseus encoding of Burnet's Oxford text (CC BY-SA; printed edition public domain). Shorey's Loeb translation in the same source is linked, not stored (Books VI-X published 1935, renewal not checked).
+files:
+  - path: republic-509-511-521-531-587-588.burnet.grc.xml
+    content: text
+    language: Ancient Greek (Attic)
+    script: Greek
+    coverage: complete
+    coverage_note: "Complete for all the passages the catalog names. Book VI: Stephanus pages 509-511 whole (509a-511e, to the end of the book; the divided line begins at 509d). Book VII: pages 521-531 whole (521a-531e; the catalog's range is 522c-531c: arithmetic and logistic 522c-526c, including the Palamedes joke at 522d, plane geometry 526c-527c, solid geometry 528a-d, astronomy 528e-530c, harmonics 530d-531c). Book IX: pages 587-588 whole (587a-588e; the 729 is at 587e). Stephanus section milestones are kept."
+    edition: "Burnet, J. (ed.) Platonis Opera, vol. IV. Oxford: Clarendon Press (Oxford Classical Texts), first published 1902; the Perseus header names the 1905 printing. TEI by the Perseus Digital Library, urn:cts:greekLit:tlg0059.tlg030.perseus-grc2"
+    edition_year: 1905
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. (teiHeader); printed edition public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml
+    note: "The Perseus section divs are copied verbatim inside the source's own teiHeader and wrapper; the start tags of the book divs (6, 7, 9) are copied and their closing tags added (marked by XML comments). Mirror snapshot: canonical-greekLit commit daa9bbe."
+    sha256: 13ab4760162225e3e8e2c9248e042a17efa31f4d8213cb6fdf08b2b92167632d
+    bytes: 81299
+links:
+  - citation: "Shorey, P. (trans.) Plato, The Republic, vol. II (Books VI-X). Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1935; Perseus Digital Library, tlg0059.tlg030.perseus-eng2."
+    url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-eng2.xml
+    content: translation
+    license: Perseus encoding under CC BY-SA; the translation of Books VI-X was first published in 1935 (US), and its copyright renewal was not checked
+    reason: copyright
+    note: Not stored, since a 1935 US publication counts as copyrighted unless non-renewal is verified.
+  - citation: "Adam, J. (ed.) The Republic of Plato, edited with critical notes, commentary and appendices, 2 vols. Cambridge: Cambridge University Press, 1902."
+    url: null
+    content: edition+commentary
+    license: public domain (published 1902)
+    reason: duplicate
+    note: Public-domain edition with commentary (vol. II covers Books VI-X); no scan was looked for, since Burnet's text is stored.
+  - citation: Slings, S. R. (ed.) Platonis Rempublicam. Oxford Classical Texts. Oxford, 2003.
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+    note: The current standard critical edition.
+notes: |
+  Context beyond the catalog's ranges is kept by giving whole Stephanus pages. Republic VII 522c-d (Palamedes as the
+  inventor of number) is also excerpted separately under prometheus-and-palamedes-inventors-of-number.
+checked: false

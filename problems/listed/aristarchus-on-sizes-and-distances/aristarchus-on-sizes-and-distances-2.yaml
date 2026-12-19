@@ -1,0 +1,34 @@
+id: aristarchus-on-sizes-and-distances-2
+title: Is more than a hemisphere lit when a sphere is lit by a greater sphere?
+statement: If a ball of radius R illuminates a separate smaller ball of radius r, the lit part of the smaller sphere (points reached by a segment from the luminous ball not meeting the lit ball elsewhere) has surface measure greater than half the sphere's.
+kind: yes-no
+date:
+  earliest: -290
+  latest: -230
+  note: Composition date of the text (catalog aristarchus-on-sizes-and-distances). Aristarchus lived c. 310-230 BCE; Ptolemy (Almagest III.1) reports his observation of the summer solstice of 280 BCE. The treatise does not use the heliocentric hypothesis and assumes an apparent lunar diameter of 2 degrees, whereas Archimedes reports that Aristarchus later found half a degree …
+source:
+  text: aristarchus-on-sizes-and-distances
+  author: Aristarchus of Samos
+  work: Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon
+  locus: Prop. 2 (p.358)
+  citation: "Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon, Prop. 2 (p.358). Edition named in the catalog: Heath, T. L. Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913 (Greek text, translation and notes)."
+  witness: Byzantine manuscripts of the 'Little Astronomy' collection, notably Vatican, Vat. gr. 204 (10th century); the work also circulated in Arabic (Nasir al-Din al-Tusi's recension). Pappus (Collection VI) comments on it.
+  original: |-
+    Ἐὰν σφαῖρα ὑπὸ μείζονος ἑαυτῆς σφαίρας φωτίζηται,
+    μεῖζον ἡ μισφαιρίου φωτισθήσεται.
+  translation: If a sphere be illuminated by a sphere greater than itself, the illuminated portion of the former sphere will be greater than a hemisphere.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon, Prop. 2 (p.358)).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u07.c10
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Greater than a hemisphere' read as strictly containing a closed hemisphere. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main read 'greater than a hemisphere' as strict containment of a closed hemisphere; R11 compares portions by measure. Adopted blind's form; the old containment proof no longer applies and the measure version (needs finite, positive μH2 of caps) is unproved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u07.c10_equiv)."

@@ -1,0 +1,52 @@
+id: hero-commentary-on-euclid-n-i-1-isos
+title: Can an isosceles triangle always be constructed on a given straight line?
+statement: For every segment ab there are points g, d, z constructible from a, b with g, d on ab produced beyond a and b (ga = ab = bd), za = ad and zb = bg (z on the two circles), abz a triangle, za = zb and za ≠ ab.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 42.24-44.8
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 42.24-44.8. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Dixit Yrmus: Si quis quesierit a nobis, quare
+
+    25 EucLrpES voluit ostendere, quomodo fieret triangulus equi-
+    laterus, et non ostendit, quomodo alii trianguli fierent,
+    cum sufficeret ei in suis operibus triangulus duorum
+    equalium laterum absque illo, dicemus, quod non ideo
+    fecit, quin ipse sciret facere triangulum duorum equalium
+
+    30 laterum, sed quia opus equilateri est discipulo ad discen-
+    dum facilius, et etiam, quia ipso habito habetur alius,
+
+    7 et 9. corolarium. — 13. oppositiones.
+
+    1) Intelligit, latera trianguli equilateri esse equales, qua
+    proprietate in secundo theoremati utitur.
+
+    2) Eucnmpzs I, 1: Triangulum eguilaterum supra datam
+    lineam. rectam. collocare. — Yaınus = o.
+
+    === page …
+  translation: "Hero said: if anyone asks us why Euclid wanted to show how an equilateral triangle is made and did not show how other triangles are made ... we say he did not do so because he did not know how to make a triangle of two equal sides, but because the equilateral is easier for the learner to learn ... It is possible, however, that a triangle of two equal sides be always constructed on a given straight line in this way. Let the given line be ab ... [circles about a and b of radius ad = bg, ab produced both ways]; the line az is equal to the line bz."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 42.24-44.8). Checked in Lean (OldestOpen.Listed.r4u05.c33_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u05.c33
+  resolution: OldestOpen.Listed.r4u05.c33_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The remark on why Euclid chose the equilateral triangle is not mathematical and is not stated. Isosceles is read as two sides alone equal (Euclid Def. I.20), as Hero's contrast with the equilateral and his construction (legs 2ab) show. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Hero claims the isosceles triangle is 'always constructed in this way'; main only asserted that some constructible isosceles triangle exists, so main now states his construction and its result (R10, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r4u05.c33_equiv)."

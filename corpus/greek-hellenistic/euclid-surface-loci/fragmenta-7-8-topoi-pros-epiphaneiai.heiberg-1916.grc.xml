@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Fragmenta</title>
+                <author>Euclid</author>
+                <editor>Heinrich Menge</editor>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg1799.tlg016.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2017</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref
+                            target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/n3/mode/2up"
+                            >Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1">
+                <!-- Oldest Open excerpt (euclid-surface-loci): fragments 7-8 (Τόποι πρὸς ἐπιφανείᾳ: Pappus VII 3, p. 636,23 Hultsch, the title in the Treasury of Analysis; Pappus VII 312 sqq., p. 1004,16 sqq. Hultsch, the lemmas 'Εἰς τοὺς πρὸς ἐπιφανείᾳ'), Heiberg pp. 274-281; lines copied verbatim from OGL First1KGreek tlg1799.tlg016.1st1K-grc1.xml (Euclid, Fragmenta, ed. Heiberg in Euclidis opera omnia VIII, 1916); all other chapters omitted. The page break to p. 274 falls inside the omitted chapter 6. -->
+                <div type="textpart" subtype="chapter" n="7">
+                    <head>Τόποι πρὸς ἐπιφανείᾳ.</head>
+                    <div type="textpart" subtype="section" n="1">
+                        <p>7. Pappus Συναγ. VII 3 p. 636, 23 (inter opera ad τόπον ἀναλυόμενον
+                            pertinentia loco undecimo, cfr. fr. 5): Κὐκλείδου Τόπων πρὸς 1)
+                            ἐπιφανείᾳ δύο. cfr. Studien <lb n="15"/> über Euklid p. 79 sqq., Zeuthen
+                            Die Lehre von den Κegelschnitten in Altertum p. 423 sqq.</p>
+                    </div>
+                </div>
+                <div type="textpart" subtype="chapter" n="8">
+                    <p>8. Pappus Συναγ. VII 312 p.1004,16 sqq.:</p>
+                    <div type="textpart" subtype="section" n="1">
+                        <head>Εἰς τοὺς πρὸς ἐπιφανείᾳ.</head>
+                        <p>α΄. Ἐὰν ᾖ εὐθεῖα ἡ ΑΒ καὶ <lb n="20"/> παρὰ θέσει ἡ Γ&#8736;, καὶ ᾖ λόγος
+                            τοῦ ὑπὸ Α&#8736;Β πρὸς τὸ ἀπὸ &#8736;Γ, τὸ Γ ἅπτεται κωνικῆς γραμμῆς.
+                            ἐὰν οὖν ἡ μὲν ΑΒ στερηθῇ τῆς θέσεως, καὶ τὰ Α, Β στερηθῇ τοῦ <lb n="25"
+                            /> δοθέντα εἶναι, γένηται δὲ πρὸς θέσει εὐθείαις ταῖς ΑΕ, <note
+                                type="footnote">1) πρὸς] τῶν πρὸς Hultsch.</note>
+                            <note type="footnote">1. εἰς (alt.)] ἡ ΕΖ εἰς Hultsch cum Commandino. 5.
+                                ΖΓΗ] ΖΓ Γ&#8736; Hultsch cum Commandino. 6. τὸ] τὸ ὑπὸ cod.,
+                                Hultsch. 7. τοῦ] τοῦ ὑπὸ cod., Hultsch. 19. α΄] hoc lemma explicauit
+                                Tannery Bulletin des sciences mathém. 2° série VI p. 149, figuram
+                                dedit Ζeuthen Kegelsch. p. 424. 25. δοθέντα] δοθέντος cod., Hultsch.
+                                εὐθείαις] Tannery, εὐθεῖα cod., Hultsch.</note>
+                            <pb n="275"/> ΕΒ, τὸ Γ μετεωρισθὲν γίνεται πρὸς θέσει ἐπιφανείᾳ. τοῦτο
+                            δὲ ἐδείχθη.</p>
+                    </div>
+                    <div type="textpart" subtype="section" n="2">
+                        <p>β΄. Ἐὰν ᾖ θέσει εὐθεῖα ἡ ΑΒ καὶ δοθὲν τὸ Γ ἐν τῷ αὐτῷ ἐπιπέδῳ, καὶ διαχθῇ
+                            ἡ &#8736;Γ, καὶ παρὰ θέσει ἀχθῇ ἡ &#8736;Ε, λόγος δὲ ᾖ τῆς <lb n="5"/>
+                            Γ&#8736; πρὸς &#8736;Ε, τὸ &#8736; ἅπτεται θέσει κωνικῆς τομῆς·
+                            δείκνυται δέ, ὅτι γραμμῆς· δειχθήσεται δὲ οὕτως προγραφέντος τόπου
+                            τοῦδε·</p>
+                        <p>Δύο δοθέντων τῶν Α, Β καὶ ὀρθῆς <lb n="10"/> τῆς Γ&#8736; λόγος ἔστω τοῦ
+                            ἀπὸ Α&#8736; πρὸς τὰ ἀπὸ Γ&#8736;, &#8736;Β. λέγω, ὅτι τὸ Γ ἄπτεται
+                            κώνου τομῆς, ἐάν τε ᾖ λόγος ἴσος πρὸς ἴσον ἢ μείζων πρὸς ἐλάσσονα ἢ
+                            ἐλάσσων πρὸς μείζονα.</p>
+                        <p>ἔστω γὰρ πρότερον ὁ λόγος ἴσος <lb n="15"/> πρὸς ἴσον. καὶ ἐπεὶ ἴσον
+                            ἐστὶν τὸ ἀπὸ Α&#8736; τοῖς ἀπὸ Γ&#8736;, &#8736;Β, κείσθω τῇ Β&#8736;
+                            ἴση ἡ &#8736;Ε ἴσον ἄρα ἐστὶ τὸ ὑπὸ ΒΑΕ τῷ ἀπὸ &#8736;Γ. τετμήσθω δίχα ἡ
+                            ΑΒ τῷ Ζ· δοθὲν ἄρα τὸ Ζ. <lb n="20"/> καὶ ἔσται διπλῆ ἡ ΑΕ τῆς ΖΔ· ὥστε
+                            τὸ ὑπὸ ΒΑΕ τὸ δίς ἐστιν ὑπὸ τῶν ΑΒ, Ζ&#8736;. καί ἐστιν ἡ διπλῆ τῆς ΑΒ
+                            δοθεῖσα· τὸ ἄρα ὑπὸ δοθείσης καὶ τῆς Ζ&#8736; ἴσον ἐστὶν τῷ ἀπὸ τῆς
+                            &#8736;Γ. τὸ Γ ἄρα ἅπτεται θέσει παραβολῆς <lb n="25"/> ἐρχομένης διὰ
+                            τοῦ Ζ.</p>
+                        <p>συντεθήσεται δὴ ὁ τόπος οὕτως·</p>
+                        <p>ἔστω τὰ δοθέντα Α, Β, ὁ δὲ λόγος ἔστω ἴσος πρὸς <note type="footnote">1.
+                                ἐπιφανείᾳ] Hultsch in indice, ἐπιφανείας cod. 5. παρὰ θέσει] πρὸς
+                                ὀρθὰς Hultsch. 7. δείκνυται] δεικτέον susp. Hultsch. γραμμῆς]
+                                γραμμῆς μέρος ποιεῖ τὸν τόπον Gerhardt, Hultsch. 8. τόπου] „immo τοῦ
+                                λήμματος Hultsch. 10. γ΄ praeposuit Hultsch cum aliis 21. ἔσται]
+                                ἔστιν Hultsch cum Commandino. 27. δ΄ add Hultsch, alii.</note>
+                            <pb n="276"/> ἴσον, καὶ τετμήσθω ἡ ΑΒ δίχα τῷ Ζ, τῆς δὲ ΑΒ διπλῆ ἔστω ἡ
+                            Ρ, καὶ θέσει οὔσης εὐθείας τῆς ΖΒ πεπερασμένης κατὰ τὸ Ζ, τῆς δὲ P
+                            δεδομένης τῷ μεγέθει, γεγράφθω περὶ ἄξονα τὸν ΖΒ παραβολὴ ἡ ΗΖ, ὥστε,
+                                <lb n="5"/> οἷον ἐὰν ἐπ᾿ αὐτῆς σημεῖον ληφθῇ ὡς τὸ Γ, κάθετος δὲ
+                            ἀχθῇ ἡ ΓΔ, ἴσον εἶναι τὸ ὑπὸ Ρ Ζ&#8736; τῷ ἀπὸ &#8736;. καὶ ἤχθω ὀρθὴ
+                            ΒΗ. λέγω, ὅτι τὸ ΓΗ. μέρος τῆς παραβολῆς ἐστιν.</p>
+                        <p>ἤχθω γὰρ κάθετος ἡ Γ&#8736;, καὶ τῇ Β&#8736; ἴση κείσθω <lb n="10"/> ἡ
+                            &#8736;Ε. ἐπεὶ οὖν διπλῆ ἐστιν ἡ μὲν ΑΒ τῆς ΒΖ, ἡ δὲ ΕΒ τῆς Β&#8736;,
+                            διπλῆ ἄρα καὶ ἡ ΑΕ τῆς Ζ&#8736;· τὸ ἄρα ὑπὸ ΒΑΕ ἴσον ἐστὶν τῷ δὶς ὑπὸ
+                            τῶν ΑΒ, Ζ&#8736;, τουτέστιν τῷ ἀπὸ &#8736;Γ. κοινὸν προσκείσθω τὸ ἀπὸ
+                            Ε&#8736; ἴσον ὄν τῷ ἀπὸ &#8736;Β· ὅλον ἄρα τὸ ἀπὸ Α&#8736; ἴσον ἐστὶν
+                                <lb n="15"/> τοῖς ἀπὸ τῶν Γ&#8736;, &#8736;Β. ἡ ΖΓΗ ἄρα γραμμὴ ποιεῖ
+                            τὸν τόπον.</p>
+                        <p>Ἔστω δὴ πάλιν τὰ δύο δοθέντα σημεῖα τὰ Α, Β καὶ εὐθεῖά τε ἡ &#8736;Γ καὶ
+                            ὀρθή, λόγος δὲ ἔστω τοῦ ἀπὸ Α&#8736; <note type="footnote">17. ε΄
+                                praemisit Hultsch cum aliis. 18. εὐθεῖά τε ἡ &#8736;Γ καὶ ὀρθή]
+                                ἐφάπτεται ἡ &#8736;Γ καὶ ὀρθή cod., κατήχθω ὀρθὴ ἡ &#8736;Γ Hultsch
+                                cum Commandino.</note>
+                            <pb n="277"/> πρὸς τὰ ἀπὸ B&#8736;, &#8736;Γ ἐπὶ μὲν τῆς πρώτης πτώσεως
+                            ἐλάσσων πρὸς μείζονα, ἐπὶ δὲ τῆς δευτέρας μείζων πρὸς ἐλάσσονα. λέγω,
+                            ὅτι τὸ ἅπτεται κώνου τομῆς, ἐπὶ μὲν τῆς πρώτης πτώσεως ἐλλείψεως, ἐπὶ δὲ
+                            τῆς δευτέρας ὑπερβολῆς.</p>
+                        <lb n="5"/>
+                        <p>ἐπεὶ γὰρ λόγος ἐστὶν τοῦ ἀπὸ Α&#8736; πρὸς τὰ ἀπὸ Β&#8736;, &#8736;Γ, ὁ
+                            αὐτὸς αὐτῷ γεγονέτω ὁ τοῦ ἀπὸ Β&#8736; πρὸς τὸ ἀπὸ ΔΕ· ἐπὶ μὲν οὖν τῆς
+                            πρώτης πτώσεως ἐλάσσων ἐστὶν ἡ Β&#8736; τῆς &#8736;Ε, ἐπὶ δὲ τῆς
+                            δευτέρας μείζων ἐστὶν ἡ Β  τῆς &#8736;Ε. κείσθω οὖν τῇ Ε&#8736; ἴση ἡ
+                            &#8736;Ζ. ἐπεῖ λόγος <lb n="10"/> ἐστὶν τοῦ ἀπὸ Α&#8736; πρὸς τὰ ἀπὸ
+                            Γ&#8736;, &#8736;Β, καί ἐστιν αὐτῷ ὁ αὐτὸς ὁ τοῦ ἀπὸ Ε&#8736; πρὸς τὸ
+                            ἀπὸ &#8736;Β, καὶ λοιπὸς <note type="footnote">2. ἐλάσσων πρὸς μείζονα]
+                                μείζων πρὸς ἐλάσσονα Hultsch cum Commandino. μείζων πρὸς ἐλάσσονα]
+                                ἐλάσσων πρὸς μείζονα Hultsch cum Commandino. 7. Β&#8736;] Ε&#8736;
+                                Hultsch cum Commandino. 8. &#8736;Ε] &#8736;Β Hultsch cum
+                                Commandino. 10. οὖν] ὅτι cod., om Hultsch cum Commandino. 12
+                                Permutanda erant ΕΔ et ΔΒ; sed hic error, quoniam cum ulla
+                                probabilitate corrigi non potest, Pappo ipsi trbuendus est totam
+                                demonstrationem pessumdat.</note>
+                            <pb n="278"/> ἄρα τοῦ ὑπὸ ΖΑΕ πρὸς τὸ ἀπὸ &#8736;Γ λόγος ἐστὶν δοθείς.
+                            ἐπεὶ δὲ λόγος ἐστὶν τῆς Ε&#8736; πρὸς &#8736;Β καὶ τῆς Ζ&#8736; πρὸς
+                            &#8736;Β καὶ τῆς ΖΒ πρὸς Β&#8736;, ὁ αὐτὸς αὐτῷ γεγονέτω ὁ τῆς ΑΒ πρὸς
+                            ΒΗ· καὶ ὅλης ἄρα τῆς ΑΖ <lb n="5"/> πρὸς &#8736;Η λόγος ἐστὶν δοθείς.
+                            πάλιν, ἐπεὶ λόγος ἐστὶν τῆς Ε&#8736; πρὸς &#8736;Β δοθείς, καὶ τῆς ΕΒ
+                            ἄρα πρὸς Β&#8736; λόγος ἐστὶν δοθείς. ὁ αὐτὸς αὐτῷ γεγονέτω ὁ τῆς ΑΒ
+                            πρὸς ΒΘ· λόγος ἄρα καὶ τῆς ΑΒ πρὸς ΒΘ ἐστιν δοθείς· δοθὲν ἄρα τὸ Θ. καὶ
+                            λοιπὸς τῆς ΑΕ πρὸς Θ&#8736; λόγος <lb n="10"/> ἐστὶν δοθείς· καὶ τοῦ ὑπὸ
+                            ΖΑΕ ἄρα πρὸς τὸ ὑπὸ Θ&#8736;Η λόγος ἐστὶ δοθείς. τοῦ δὲ ὑπὸ ΖΑΕ πρὸς τὸ
+                            ἀπὸ Γ&#8736; λόγος ἐστὶν δοθείς· καὶ τοῦ ὑπὸ Η&#8736;Θ ἄρα πρὸς τὸ ἀπὸ
+                            &#8736;Γ λόγος ἐστὶν δοθείς. καί ἐστιν δύο δοθέντα τὰ Θ, Η· ἐπὶ μὲν ἄρα
+                            τῆς πρώτης πτώσεως τὸ Γ ἅπτεται <lb n="15"/> ἐλλείψψεως, ἐπὶ δὲ τῆς
+                            δευτέρας ὑπερβολῆς.</p>
+                        <p>συντεθήσεται δὲ ὁ τόπος οὕτως·</p>
+                        <p>ἔστω τὰ μὲν δύο δοθέντα σημεῖα τὰ Α, Β, ὁ δὲ δοθεὶς λόγος ὁ τῆς ΡΤ πρὸς
+                            ΤΣ, ἐπὶ μὲν τῆς πρώτης πτώσεως ἐλάσσων πρὸς μείζονα, ἐπὶ δὲ τῆς δευτέρας
+                            μείζων <note type="footnote">2. καὶ τῆς Ζ&#8736; πρὸς &#8736;Β] om.
+                                Hultsch cum Commandino. 6. καὶ τῆς — 7. δοθείς] cod., nisi quod
+                                δοθέντα habet (sicut etiam post &#8736;Β lin. 6); om Hultsch cum
+                                Commandino. 7. ΑΒ] ΑΘ Hultsch cum Commandino. 9 δοθὲν ἄρα τὸ Θ]
+                                uncis inclusit Hultsch. λοιπὸς] λοιπὸς ἄρα Hultsch. 15. Post
+                                ὑπερβολῆς add. μείζων πρὸς ἐλάσσονα ἐλάσσων πρὸς μείζονα cod. 16. Ϛ΄
+                                praemisit Hultsch cum aliis. 18. τῆς ΡΤ πρὸς ΤΣ] τοῦ ἀπὸ PΤ πρὸς τὸ
+                                ἀπὸ ΤΣ Bultsch cum Commandino. 19. μείζων πρὸς ἐλάσσονα et ἐλάσσων
+                                πρὸς μείζονα Hultsch cum Commandino.</note>
+                            <pb n="279"/> πρὸς ἐλάσσονα, καὶ τῇ ΡΤ ἴση κείσθω ἡ ΤΥ. καὶ πεποιήσθω,
+                            ὡς ἡ ΥΣ πρὸς τὴν ΣΤ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΗ, πεποιήσθω δὲ καί, ὡς ἡ ΡΤ
+                            πρὸς τὴν ΤΣ, οὕτως ἡ ΑΘ πρὸς τὴν ΘΒ, καὶ γεγράφθω περὶ ἄξονα τον ΘΗ ἐπὶ
+                            μὲν τῆς πρώτης πτώσεως ἔλλειψις, ἐπὶ <lb n="5"/> δὲ τῆς δευτέρας
+                            ὑπερβολή, ὥστε, οἷον ἐὰν ἐπ᾿ αὐτῆς ληφθῇ σημεῖον ὡς τὸ Γ, καὶ κάθετος
+                            ἀχθῇ ἡ Γ&#8736;, λόγον εἶναι τοῦ ὑπὸ τῶν Θ&#8736;Η πρὸς τὸ ἀπὸ &#8736;Γ
+                            τὸν συνημμένον ἔκ τε τοῦ, ὄν ἔχει ἡ ΤΣ πρὸς ΣΥ, καὶ ἐξ οὗ ὅν ἔχει ἡ ΤΣ
+                            πρὸς ΣΡ καὶ ἐξ οὗ ὄν ἔχει ὁ δοθεὶς <lb n="10"/> λόγος, ὅς ἐστιν ὁ τοῦ
+                            ἀπὸ ΡΤ πρὸς τὸ ἀπὸ ΤΣ, καὶ ἤχθω ὀρθὴ ἡ ΒΚ. λέγω, ὅτι ἡ Θ Κ ποιεῖ τὸ
+                            ἐπίταγμα.</p>
+                        <p>ἤχθω γὰρ κάθετος ἡ Γ&#8736;, καὶ πεποιήσθω, ὡς μὲν ἡ ΑΒ πρὸς τὴν ΒΗ,
+                            οὕτως ἡ ΖΒ πρὸς τὴν Β&#8736;, ὡς δὲ ἡ ΑΘ πρὸς τὴν ΘΒ, οὕτως ἡ Ε&#8736;
+                            πρὸς τὴν &#8736;Β ὥστε <lb n="15"/> ἔσται ὁ μὲν τῆς &#8736;Η πρὸς τὴν ΑΖ
+                            λόγος ὁ αὐτὸς τῷ τῆς ΗΒ πρὸς τὴν ΒΑ, τουτέστιν τῷ τῆς ΤΣ πρὸς ΣΥ ὁ δὲ
+                            τῆς Θ&#8736; πρὸς ΑΕ λόγος ὁ αὐτός ἐστιν τῷ τῆς ΤΣ πρὸς ΣΡ τὸ αὐτὸ γὰρ
+                            ἐν τῇ ἀναλύσει ἀπεδείχθη· ὥστε τοῦ ὑπὸ Θ&#8736;Η πρὸς τὸ ὑπὸ ΖΑΕ λόγος
+                            συνῆπται ἐξ οὗ <lb n="20"/>
+                            <note type="footnote">11. καὶ ἤχθω] κατήχθω cod., Hultsch. 18. ἐστιν]
+                                del. Hultsch. 19 τὸ αὐτὸ] τοῦτο susp. Hultsch.</note>
+                            <pb n="280"/> ὃν ἔχει ἡ ΤΣ πρὸς ΣΥ καὶ ἡ ΤΣ πρὸς ΣΡ. ἀλλʼ ἐπεὶ τὸ ὑπὸ
+                            Θ&#8736;Η πρὸς τὸ ἀπὸ &#8736;Γ τὸν συνημμένον ἔχει λόγον ἐξ οὗ ὃν ἔχει ἡ
+                            ΤΣ πρὸς Σ καὶ ἡ ΤΣ πρὸς ΣΡ καὶ ἔτι ὁ δοθεὶς λόγος ὁ τοῦ ἀπὸ ΡΤ πρὸς τὸ
+                            ἀπὸ ΤΣ. <lb n="5"/> καὶ τὸ ὑπὸ Θ&#8736;Η πρὸς τὸ ἀπὸ &#8736;Γ συνῆπται
+                            ἐξ οὗ ὃν ἔχει τὸ ὑπὸ Θ&#8736; πρὸς τὸ ὑπὸ ΖΑΕ καὶ τὸ ὑπὸ ΖΑΕ πρὸς τὸ ἀπὸ
+                            ΔΓ, καί ἐστιν ὁ τοῦ ὑπὸ τῶν Θ&#8736;Η πρὸς τὸ ὑπὸ ΖΑΕ λόγος ὁ αὐτὸς τῷ
+                            συνημμένῳ ἐξ οὗ ὃν ἔχει ἡ ΤΣ πρὸς ΣΥ καὶ ἡ ΤΣ πρὸς ΣΡ λοιπὸς ἄρα <lb
+                                n="10"/> τοῦ ὑπὸ ΖΑΕ πρὸς τὸ ἀπὸ &#8736;Γ λόγος ὁ αὐτός ἐστιν τῷ τοῦ
+                            ἀπὸ ΡΤ πρὸς τὸ ἀπὸ ΤΣ, τουτέστι τῷ τοῦ ἀπὸ Ε&#8736; πρὸς τὸ ἀπὸ
+                            &#8736;Β. καὶ πάντα πρὸς πάντα· ὡς ἄρα τὸ ἀπὸ Α&#8736; πρὸς τὰ ἀπὸ
+                            Γ&#8736;, &#8736;Β, οὕτως ἐστὶν τὸ ἀπὸ ΡΤ πρὸς τὸ ἀπὸ ΤΣ, τουτέστιν ὁ
+                            δοθεὶς <lb n="15"/> λόγος· ὥστε τὸ ΘΚ μέρος τῆς τομῆς ποιεῖ τὸν
+                            τόπον.</p>
+                        <p>Τούτων οὕτως ἐχόντων ἐλευσόμεθα ἐπὶ τὸ ἐξ ἀρχῆς.</p>
+                        <p>ἔστω θέσει εὐθεῖα ἡ ΑΒ καὶ δοθὲν τὸ Γ ἐν τῷ αὐτῷ ἐπιπέδῳ, καὶ διήχθω ἡ
+                            &#8736;Γ καὶ κάθετος ἡ &#8736;Ε, λόγος δὲ <lb n="20"/> ἔστω τῆς Γ&#8736;
+                            πρὸς &#8736;Ε. λέγω, ὅτι τὸ &#8736; ἅπτεται κώνου τομῆς, καὶ ἐὰν μὲν ὁ
+                            λόγος ᾖ ἴσος πρὸς ἴσον, παραβολῆς, ἐὰν δὲ ἐλάσσων πρὸς μείζονα,
+                            ἐλλείψεως,\ ἐὰν δὲ μείζων πρὸς ἐλάσσονα, ὑπερβολῆς.</p>
+                        <p>ἔστω πρότερον ὁ λόγος ἴσος πρὸς ἴσον, τουτέστιν ἔστω <lb n="25"/>
+                            πρότερον ἴση ἡ Γ&#8736; τῇ &#8736;Ε. δεῖξαι, ὅτι τὸ &#8736; ἅπτεται
+                            παραβολῆς.</p>
+                        <p>ἤχθω κάθετος ἡ ΓΖ θέσει ἄρα ἐστί· τῇ δὲ ΑΒ παράλληλος ἡ &#8736;Η. καὶ
+                            ἐπεὶ τὸ ἀπὸ Ε&#8736; ἴσον τῷ ἀπὸ <note type="footnote">4. καὶ ἔτι] καὶ
+                                ἔστιν cod., καὶ ἐξ οὗ ὃν ἔχει ὁ δοθεὶς λόγος καὶ ἔστιν Hultsch cum
+                                Commandino. Post ΤΣ add. ἐλάσσων πρὸς μείζονα cod. 10. ΖΑΕ] Θ cod.
+                                13. Γ&#8736;, &#8736;Β ΒΗ cod. 17. ζ΄ praemisit Hultsch cum aliis.
+                                19 καὶ (alt.)] om. cod., Hultsch. 24. ἔστω] ἔστω τῶν cod., ἔστω γὰρ
+                                Hultsch.</note>
+                            <pb n="281"/> ΔΓ. ἴση δὲ ἡ μὲν Ε&#8736; τῇ ΖΗ, το δὲ ἀπὸ &#8736;Γ ἴσον
+                            τοῖς ἀπὸ &#8736;Η, ΗΓ, τὸ ἄρα ἀπὸ ΖΗ ἴσον ἐστὶ τοῖς ἀπὸ &#8736;Η, ΗΓ.
+                            καὶ ἔστιν θέσει ἡ ΖΓ, καὶ δύο δοθέντα τὰ Ζ, Γ· τὸ &#8736; ἄρα ἅπτεται
+                            παραβολῆς· τοῦτο γὰρ προδέδεικται.</p>
+                        <lb n="5"/>
+                        <p>συντεθήσεται δὴ οὕτως·</p>
+                        <p>ἔστω ἡ τῇ θέσει ἡ ΑΒ, τὸ δὲ δοθὲν τὸ Γ, καὶ ἤχθω κάθετος ἡ ΓΖ, καὶ θέσει
+                            οὔσης τῆς ΓΖ καὶ δύο δοθέντων των τῶν Ζ, Γ εὑρήσθω παραβολὴ ἡ ΔΘ, ὥστε,
+                            οἷον ἐὰν ληφθῇ σημεῖον ὡς τὸ &#8736;, ἀχθῇ δὲ κάθετος ἡ &#8736;Η, <lb
+                                n="10"/> ἴσον ἐστὶν τὸ ἀπὸ ΖΗ τοῖς ἀπὸ &#8736;Η, ΗΓ. λέγω, ὅτι ἡ
+                            &#8736;Θ γραμμὴ τὸν τόπον ποιεῖ, τουτέστιν ὅτι, οἵα τις ἐὰν διαχθῇ ὡς ἡ
+                            Γ&#8736; καὶ κάθετος ἡ &#8736;Ε, ἴση ἐστὶν ἡ Γ&#8736; τῇ &#8736;Ε.</p>
+                        <p>ἤχθω κάθετος ἡ &#8736;Η· διὰ ἄρα τῆς παραβολῆς ἴσον <lb n="15"/> ἐστὶν τὸ
+                            ἀπὸ ΖΗ τοῖς ἀπὸ &#8736;Η, ΗΓ. καί ἐστιν τῇ μὲν ΖΗ ἴση ἡ Ε&#8736;, τοῖς
+                            δὲ ἀπὸ &#8736;Η, ΗΓ ἴσον τὸ ἀπὸ &#8736;Γ· τὸ ἄρα ἀπὸ &#8736;Γ ἴσον ἐστὶν
+                            τῷ ἀπὸ &#8736;Ε. ἴση ἄρα ἐστὶν ἡ Γ&#8736; τῇ &#8736;Ε· ἡ ἄρα &#8736;Θ
+                            γραμμὴ ποιεῖ τὸν τόπον.</p>
+                        <note type="footnote">6. η΄ praemisit Hultsch cum aliis. 11. ἐστὶν] fort.
+                            εἶναι. 12. τὸν τόπον ποιεῖ] τὸν τόπον cod., ποιεῖ τὸν τόπον Hultsch cum
+                            aliis. ὅτι] om. cod., Hultsch 13. ἐὰν] ἂν Hultsch. 19. Deniderantur
+                            praeter finom huius lemmatis sine dubio alia lemmata libri
+                            Euclidis.</note>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

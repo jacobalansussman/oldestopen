@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">De Natura Deorum</title>
+            <author>M. Tullius Cicero</author>
+            <editor>Otto Plasberg</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi050.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <title xml:lang="lat">Scripta Quae Manserunt Omnia, Fasc. 45</title>
+                  <title xml:lang="lat" type="subtitle">De Natura Deorum</title>
+                  <author>M. Tullius Cicero</author>
+                  <editor>Otto Plasberg</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1917</date>
+                     <biblScope unit="volume"/>
+                     <biblScope n="contents"/>
+                  </imprint>
+               </monogr>
+               <series xml:lang="lat">Scripta Quae Manserunt Omnia</series>
+<ref target="https://www.google.com/books/edition/Scripta_quae_manserunt_omnia_De_natura_d/nXZQ6GcE_icC?hl=en&amp;gbpv=1&amp;pg=PA1&amp;printsec=frontcover">Google Books</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><p>Indentation and milestones appear not to have been captured. Quotation marks were sporadically tagged.</p></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section.</p>
+            </cRefPattern>
+           <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+   <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      
+<revisionDesc>
+<change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+<change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>       
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change who="gcrane" when="2013-06-08">TEI XML converted to facilitate CTS compatibility</change>
+<change who="gcrane" when="2011-01-15">base SDL file</change>
+<change who="rsingh04" when="2009-10-09">more reorganizing of texts module by collection</change>
+<change who="rsingh04" when="2009-09-15">added a bunch of cicero texts, removed old cicero files that aren't used</change>
+<change who="ajones06" when="2009-09-10">Fixed some of the metadata for the Cicero philosophical works.</change>
+<change who="gcrane" when="2009-09-09">base files</change>
+<change who="gcrane" when="2006-04-28">this now includes the fragments</change>
+<change who="gcrane" when="2006-04-28">base file added to repository NB: this does not have the fragments and should have them added</change>
+<change who="gcrane" when="2006-04-26">added to repository</change>
+</revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (archimedes-on-sphere-making): Cicero, De natura deorum II.87-88 (O. Plasberg, Teubner 1917), copied verbatim from canonical-latinLit data/phi0474/phi050/phi0474.phi050.perseus-lat2.xml: section 88 (Posidonius's sphere, and Archimedes's imitation of the heavenly revolutions in a sphere) with section 87 as context. The wrapper opening tags (text, body, edition div, book 2 div) are copied from source lines 100, 101, 102 and 387, and the closing tags added, so the excerpt is well-formed. The teiHeader above is the source's, unchanged. -->
+<text xml:lang="lat">
+<body xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+ <div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2" n="2"> 
+<!-- source lines 575-577 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="87"> 
+<p rend="align(indent)"><q rend="single; merge">doceat ergo aliquis potuisse melius; sed nemo umquam docebit, et si quis corrigere aliquid volet aut deterius faciet aut id quod fieri <add>non</add> potuerit desiderabit.</q></p> 
+<p><q rend="single; merge">Quod si omnes mundi partes ita constitutae sunt ut neque ad usum meliores potuerint esse neque ad speciem pulchriores, videamus utrum ea fortuitane sint an eo statu quo cohaerere nullo modo potuerint nisi sensu moderante divinaque providentia. Si igitur meliora sunt ea quae natura quam illa quae arte perfecta <pb n="p.84"/> sunt nec ars efficit quicquam sine ratione, ne natura quidem rationis expers est habenda. Qui igitur convenit, signum aut tabulam pictam cum aspexeris, scire adhibitam esse artem, cumque procul cursum navigii videris, non dubitare quin id ratione atque arte moveatur, aut cum solarium vel descriptum vel ex aqua contemplere, intellegere declarari horas arte non casu, mundum autem, qui et has ipsas artes et earum artifices et cuncta conplectatur, consilii et rationis esse expertem putare. </q></p> </div>
+<!-- source lines 578-579 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="88"> 
+<p><q rend="single; merge">quod si in Scythiam aut in Brittanniam sphaeram aliquis tulerit hanc quam nuper familiaris noster effecit Posidonius, cuius singulae conversiones idem efficiunt in sole et in luna et in quinque stellis errantibus quod efficitur in caelo singulis diebus et noctibus, quis in illa barbaria dubitet quin ea sphaera sit perfecta ratione; hi autem dubitant de mundo, ex quo et oriuntur et fiunt omnia, casune ipse sit effectus aut necessitate aliqua an ratione ac mente divina, et Archimedem arbitrantur plus valuisse in imitandis sphaerae conversionibus quam naturam in efficiendis; praesertim cum multis partibus sint illa perfecta quam haec simulata sollertius. </q></p> </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

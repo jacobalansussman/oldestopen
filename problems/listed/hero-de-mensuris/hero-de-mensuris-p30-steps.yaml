@@ -1,0 +1,32 @@
+id: "hero-de-mensuris-p30-steps"
+title: "Working: A segment less than a semicircle, base 12, perpendicular 4: half of base plus perpendicular, 8 …"
+statement: "Each of these steps, as the text states it, holds: (1) ιβ καὶ δ ιϛ [12 + 4 = 16] (ch. 30); (2) ὧν τὸ ∠΄ η [16/2 = 8] (ch. 30); (3) η ἐπὶ δ λβ [8*4 = 32] (ch. 30); (4) ἑξάκις ϛ λϛ [6*6 = 36] (ch. 30); (5) τὸ ιδ΄ β ∠΄ ιδ΄ [36/14 = 2 + 1/2 + 1/14] (ch. 30); (6) λδ ∠΄ ιδ΄ [32 + 2 + 1/2 + 1/14 = 34 + 1/2 + 1/14] (ch. 30)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 850
+  note: "Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript."
+source:
+  text: "hero-de-mensuris"
+  author: "Attributed to Hero (Heron) of Alexandria"
+  work: "Hero of Alexandria (attributed), De mensuris (Metreseis)"
+  locus: "ch. 30, p. 186 Heiberg"
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 30, p. 186 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: "A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here)."
+  original: "Μέτρησις τμήματος ἐλάσσονος ἡμικυκλίου,\nοὗ ἡ βάσις ποδῶν ῑβ, ἡ δὲ κάθετος ποδῶν δ.\nποίει οὕτως· σύνθες βάσιν καὶ κάθετον· γίνονται πόδες\nῑϛ· ὧν τὸ U+2220΄· γίνονται η· ταῦτα τὰ η ἐπὶ τὴν\nκάθετον· γίνονται πόδες λβ. καὶ πάλιν λαβὲ τὸ U+2220΄ τῆς\n\nβάσεως· γίνονται πόδες ϛ· ἐφʼ ἑαυτά· γίνονται ἑξάκις\nϛ λϛ· ὧν τὸ ιδ΄· γίνονται πόδες β U+2220΄ ιδ΄· ταῦτα πρόσθες\nτοῖς λβ· γίνονται πόδες λδ U+2220΄ ιδ΄. τοσούτου τὸ\nἐμβαδόν."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroDeMensuris.r032_steps_true)."
+  year: null
+  note: "Problem: A segment less than a semicircle, base 12, perpendicular 4: half of base plus perpendicular, 8, times 4 is 32; half base 6 squared 36, its 1/14 is 2 1/2 1/14; area 34 1/2 1/14 ft."
+lean:
+  statement: "OldestOpen.Calc.HeroDeMensuris.r032_steps"
+  resolution: "OldestOpen.Calc.HeroDeMensuris.r032_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: foot; rule (b+h)/2*h + (b/2)^2/14, as Metrica I.31 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

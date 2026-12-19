@@ -1,0 +1,32 @@
+id: "susa-tms-19-obv-steps"
+title: "Working: The width is less than the length by a quarter of the length; the diagonal is 40. Find length and …"
+statement: "Each of these steps, as the text states it, holds: (1) 15 re-ba-ti i-na 1 zi 45 [1 - 15/60 = 45/60] (obv. 3); (2) 1 uš nigin 1 [1*1 = 1] (obv. 4); (3) 45 sag nigin 33,45 [(45/60)^2 = 33/60 + 45/3600] (obv. 5); (4) 1 ù 33,45 ul-gar 1,33,45 [1 + (33/60 + 45/3600) = (60*60 + 33*60 + 45)/3600] (obv. 5-6); (5) 1,33,45 ... 1,15 íb-si [sqrt(1 + 33/60 + 45/3600) = 1 + 15/60] (obv. 6); (6) igi-1,15 ... 48 [1/(1 + 15/60) = 48/60] (obv. 7-8); (7) 48 a-na 40 ... 32 [48/60*40 = 32] (obv. 8-9); (8) 32 a-na 1 uš ... 32 [32*1 = 32] (obv. 9-10); (9) 32 a-na 45 sag ... 24 [32*45/60 = 24] (obv. 10-11)."
+kind: "yes-no"
+date:
+  earliest: -1894
+  latest: -1595
+  note: "Composition date of the text (catalog susa-tms-19). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian."
+source:
+  text: "susa-tms-19"
+  author: null
+  work: "Susa mathematical text 19 (TMS XIX): two problems on rectangles and diagonals"
+  locus: "obv. 1-11"
+  citation: "Susa mathematical text 19 (TMS XIX): two problems on rectangles and diagonals, obv. 1-11. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 19, pp. 101-105, pl. XXVIII-XXIX."
+  witness: "The tablet itself, Louvre Sb 13929 (60 x 84 mm)."
+  original: "(L1) sag a-na uš re-ba-ti <uš> li-im-ţì 40 šà (text: RU) tab bar-dá\n(L2) uš ù sag mi-nu za-e 1 uš gar 1 gaba gar\n(L3) 15 re-ba-ti i-na 1 zi 45 ta-mar\n(L4) 1 ki-ma uš gar 45 ki-ma sag gar 1 uš nigin 1 ta-mar\n(L5) 45 sag nigin 33,45 ta-mar 1 ù 33,45\n(L6) ul-gar 1,33,45 ta-mar mi-na íb-si 1,15 íb-si\n(L7) aš-šum 40 bar-dá qa-bu-ku igi-1,15 bar-dá pu-ţú-<úr>\n(L8) 48 <ta-mar> 48 a-na 40 bar-dá šà qa-bu-ku i-ší\n(L9) 32 ta-mar 32 a-na 1 uš šà gar i-ší\n(L10) 32 ta-mar 32 uš 32 a-na 45 sag šà gar\n(L11) i-ší 24 ta-mar 24 sag"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SusaTms19.r001_steps_true)."
+  year: null
+  note: "Problem: The width is less than the length by a quarter of the length; the diagonal is 40. Find length and width. Answer: length 32, width 24."
+lean:
+  statement: "OldestOpen.Calc.SusaTms19.r001_steps"
+  resolution: "OldestOpen.Calc.SusaTms19.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Absolute values from Heydari-Muroi translation; lengths in the text's units (nindan implied). Uses the diagonal rule d^2 = l^2 + w^2 via a false-position rectangle 1 by 0;45. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

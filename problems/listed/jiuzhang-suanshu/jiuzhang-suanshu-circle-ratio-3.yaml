@@ -1,0 +1,49 @@
+id: jiuzhang-suanshu-circle-ratio-3
+title: Does a circle of circumference 30 have diameter 10?
+statement: "For every positive r: a circle of circumference 2πr = 30 has diameter 2r = 10, and one of circumference 181 has diameter 60 1/3."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I.31-32 data
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I.31-32 data. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    今有圓田周三十步徑十步〈臣淳風等謹按術意以周三徑一爲〉
+    [Page 0390/30]
+    〈率周三十步合徑十步今依密率合徑九步十一分步之六〉問爲田幾何
+    　　　　荅曰七十五步〈此於徽術當爲田七十一步一百五十七〉
+    　　　　〈分步之一百三　臣淳風等謹依密率爲田七十一步二十二分步之一〉
+    　　　　〈十三〉
+    又有圓田周一百八十一步徑六十步三分步
+    之一〈臣淳風等謹按周三徑一周一百八十一步徑六十步三分步之一依密率徑五十〉
+    〈七步二十二分步之一十三〉問爲田幾何
+    　　　　荅曰十一畝九十步十二分步之一
+  translation: Now there is a circular field, circumference 30 bu, diameter 10 bu ... Again a circular field, circumference 181 bu, diameter 60 1/3 bu.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: pi is not 3 (Liu Hui's commentary; Archimedes) Checked in Lean (OldestOpen.Listed.r3u44.c01_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c01
+  resolution: OldestOpen.Listed.r3u44.c01_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The problem data take circumference = 3 × diameter; false since π ≠ 3 (Li Chunfeng's note in the text says so). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u44.c01_equiv)."

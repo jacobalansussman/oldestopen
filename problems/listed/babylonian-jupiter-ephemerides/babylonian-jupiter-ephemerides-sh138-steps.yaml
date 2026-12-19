@@ -1,0 +1,32 @@
+id: "babylonian-jupiter-ephemerides-sh138-steps"
+title: "Working: Second-kind Jupiter table for 151-185 SE: dates and longitudes of the second station and dates of …"
+statement: "Each of these steps, as the text states it, holds: (1) 16 55 -> 16 55 ny (rows 27-28) [136+55/60 + 30 = 166+55/60] (D 27-28); (2) 16 55 ny -> 16 55 (rows 28-29) [166+55/60 + 30 = 196+55/60] (D 28-29); (3) 16 55 -> 17 54 22 30 M (rows 29-30) [196+55/60 + (219-196-55/60) + (30-(219-196-55/60))*9/8 = 227+54/60+22/3600+30/216000] (D 29-30); (4) 17 54 22 30 -> 21 39 22 30 (rows 30-31) [227+54/60+22/3600+30/216000 + 33+45/60 = 261+39/60+22/3600+30/216000] (D 30-31)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-jupiter-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-jupiter-ephemerides"
+  author: null
+  work: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions)"
+  locus: "SH. 138 (81-7-6) (Kugler p. 135), cols D and E, 32 rows"
+  citation: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions), SH. 138 (81-7-6) (Kugler p. 135), cols D and E, 32 rows. Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 600-655. Read in kugler-1907-sternkunde-und-sterndienst-i.ia-sternkundeundste01kugl.pdf.txt."
+  witness: "About 43 tablets linked to ACT nos. 600-655 in CDLI, one of which, AO 6481 (P363699), is a Mars table (ACT 501) that CDLI's publication field files as ACT 620; about 42 Jupiter tablets remain."
+  original: "2 D: Zweiter Kehrpunkt (US) BK Heliak. Untergang ST,\n& Jahr Monat u m Jahr Monat\n& SA und Tag Länge des Jupiter SA und Tag\n\n(Hier abgebrochen.)\n\n1. 151$ Tisritu 2 23\" 5x aut ye rs\n\na, 153 Kislimu 15 23 58 aie us\n\n3. 153* Sabatu 2 Ze Mile Tas\n\n4, 154 Sabdtu 17 S 51 32 8) te US\n\n5. 155 Adaru 308 35 CR Wi\n\n6. — 157 Nisannu 12 SDS np US ete. =\n\n1. £ 158 Airu 241 8 35 E 25 8\n\n8. 8 159* Duzu 6 S 55 Mm US 2\n\nga EME OT 22 12 16 52 30 7 US 3\n\n10. À 160 Ulin so mo = LS &\nDEE ee Paume 7 Le: RUE =\n\n12. 2 163 Arah-s. 15 28 58 H LS\n\n13. 7 164* Tebitu 3 4 58 M à\n\n14. 163 Tebitn 20 9 28 7 30 1 los\n\n15 166  Adaru 4 12 4 u US\n\n16. 167 Adam Hos 12 45 : US\n\n17. 154 Nisannu 28 12 45 Ny US\n\nRückseite.\n\n18. nur Si …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianJupiterEphemerides.r007_steps_true)."
+  year: null
+  note: "Problem: Second-kind Jupiter table for 151-185 SE: dates and longitudes of the second station and dates of heliacal setting, with the four-zone scheme."
+lean:
+  statement: "OldestOpen.Calc.BabylonianJupiterEphemerides.r007_steps"
+  resolution: "OldestOpen.Calc.BabylonianJupiterEphemerides.r007_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "absolute longitude in degrees; editor corrects month Simannu to Duzu in D 8 and D 30; dates in D 1, 13-22 restored by editor Flags on this record: damaged, restored by the editor, corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently."

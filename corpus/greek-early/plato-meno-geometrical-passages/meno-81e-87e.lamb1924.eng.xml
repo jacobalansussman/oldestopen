@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Meno</title>
+<author>Plato</author>
+	<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1924</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">2</biblScope>
+		</monogr>
+		
+		<ref target="https://archive.org/details/L165PlatoIILachesProtagorasMenoEuthydemus/page/n287/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+					<p>This pointer pattern extracts section</p>
+				</cRefPattern>
+			</refsDecl>
+			
+			<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+			</langUsage>
+			<particDesc>
+				<person>
+					<persName>Meno</persName>
+				</person>
+				<person>
+					<persName>Socrates</persName>
+				</person>
+				<person>
+					<persName>Meno's Boy</persName>
+				</person>
+				<person>
+					<persName>Anytus</persName>
+				</person>
+			</particDesc>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-07-10" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-meno-geometrical-passages): English translation of Plato, Meno 81e-87e (W. R. M. Lamb, Plato in Twelve Volumes vol. II, Loeb Classical Library, 1924), the Perseus sections 82-87, copied verbatim from canonical-greekLit data/tlg0059/tlg024/tlg0059.tlg024.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 114-116 and the matching closing tags were added; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg024.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg024.perseus-eng2" type="translation" xml:lang="eng"> 
+<!-- source lines 537-906 -->
+<div type="textpart" subtype="section" resp="perseus" n="82">
+<said who="#Socrates"><label>Soc.</label> <p>I remarked just now, Meno, that you are a rogue and so here you are asking if I can instruct you, when I say there is no teaching <milestone unit="page" resp="Stephanus" n="82"/><milestone unit="section" resp="Stephanus" n="82a"/> but only recollection: you hope that I may be caught contradicting myself forthwith.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I assure you, Socrates; that was not my intention I only spoke from habit. But if you can somehow prove to me that it is as you say, pray do so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>It is no easy matter, but still I am willing to try my best for your sake. Just call one of your own troop of attendants there, <milestone unit="section" resp="Stephanus" n="82b"/> whichever one you please, that he may serve for my demonstration.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Certainly. You, I say, come here.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>He is a Greek, I suppose, and speaks Greek?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Oh yes, to be sure—born in the house.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now observe closely whether he strikes you as recollecting or as learning from me.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I will.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Tell me, boy, do you know that a square figure is like this?<note resp="Loeb" anchored="true">Socrates draws in the sand.</note></p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>I do. </p></said> <milestone unit="section" resp="Stephanus" n="82c"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now, a square figure has these lines, four in number, all equal?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And these, drawn through the middle,<note resp="Loeb" anchored="true">i.e., the middle of each side of the square.</note> are equal too, are they not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And a figure of this sort may be larger or smaller?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>To be sure.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now if this side were two feet and that also two, how many feet would the whole be? Or let me put it thus: if one way it were two feet, and only one foot the other, of course the space would be two feet taken once ?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes. </p></said> <milestone unit="section" resp="Stephanus" n="82d"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>But as it is two feet also on that side, it must be twice two feet?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>It is.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then the space is twice two feet?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, how many are twice two feet? Count and tell me.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Four, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And might there not be another figure twice the size of this, but of the same sort, with all its sides equal like this one?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then how many feet will it be?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Eight.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Come now, try and tell me how long will each side <milestone unit="section" resp="Stephanus" n="82e"/> of that figure be. This one is two feet long: what will be the side of the other, which is double in size?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Clearly, Socrates, double.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Do you observe, Meno, that I am not teaching the boy anything, but merely asking him each time? And now he supposes that he knows about the line required to make a figure of eight square feet; or do you not think he does?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, does he know?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Certainly not.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>He just supposes it, from the double size required?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said></div>
+
+<div type="textpart" subtype="section" resp="perseus" n="83">
+	<said who="#Socrates"><label>Soc.</label> <p>Now watch his progress in recollecting, by the proper use of memory. Tell me, boy, <milestone unit="page" resp="Stephanus" n="83"/><milestone unit="section" resp="Stephanus" n="83a"/> do you say we get the double space from the double line? The space I speak of is not long one way and short the other, but must be equal each way like this one, while being double its size—eight square feet. Now see if you still think we get this from a double length of line.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>I do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well, this line is doubled, if we add here another of the same length?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And you say we shall get our eight-foot space from four lines of this length?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes. </p></said> <milestone unit="section" resp="Stephanus" n="83b"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then let us describe the square, drawing four equal lines of that length. This will be what you say is the eight-foot figure, will it not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And here, contained in it, have we not four squares, each of which is equal to this space of four feet?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then how large is the whole? Four times that space, is it not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>It must be.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And is four times equal to double?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>No, to be sure.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But how much is it?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Fourfold. </p></said> <milestone unit="section" resp="Stephanus" n="83c"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Thus, from the double-sized line, boy, we get a space, not of double, but of fourfold size.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>That is true.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And if it is four times four it is sixteen, is it not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>What line will give us a space of eight feet? This one gives us a fourfold space, does it not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>It does.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And a space of four feet is made from this line of half the length?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Very well; and is not a space of eight feet double the size of this one, <milestone unit="section" resp="Stephanus" n="83d"/> and half the size of this other?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Will it not be made from a line longer than the one of these, and shorter than the other?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>I think so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Excellent: always answer just what you think. Now tell me, did we not draw this line two feet, and that four?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then the line on the side of the eight-foot figure should be more than this of two feet, and less than the other of four?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>It should. </p></said> <milestone unit="section" resp="Stephanus" n="83e"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Try and tell me how much you would say it is.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Three feet.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then if it is to be three feet, we shall add on a half to this one, and so make it three feet? For here we have two, and here one more, and so again on that side there are two, and another one; and that makes the figure of which you speak.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now if it be three this way and three that way, the whole space will be thrice three feet, will it not?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>So it seems.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And thrice three feet are how many?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Nine.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And how many feet was that double one to be?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Eight.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So we fail to get our eight-foot figure from this three-foot line.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes, indeed.</p></said></div>
+	
+<div type="textpart" subtype="section" resp="perseus" n="84">
+<said who="#Socrates"><label>Soc.</label> <p>But from what line shall we get it? Try and tell us exactly; <milestone unit="page" resp="Stephanus" n="84"/><milestone unit="section" resp="Stephanus" n="84a"/> and if you would rather not reckon it out, just show what line it is.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Well, on my word, Socrates, I for one do not know.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>There now, Meno, do you observe who progress he has already made in his recollection? At first he did not know what is the line that forms the figure of eight feet, and he does not know even now: but at any rate he thought he knew then, and confidently answered as though he knew, and was aware of no difficulty; whereas now he feels the difficulty he is in, and besides not knowing does not think <milestone unit="section" resp="Stephanus" n="84b"/> he knows.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>That is true.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And is he not better off in respect of the matter which he did not know?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I think that too is so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now, by causing him to doubt and giving him the torpedo’s shock, have we done him any harm?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I think not.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And we have certainly given him some assistance, it would seem, towards finding out the truth of the matter: for now he will push on in the search gladly, as lacking knowledge; whereas then he would have been only too ready to suppose he was right in saying, before any number of people any number of times, <milestone unit="section" resp="Stephanus" n="84c"/> that the double space must have a line of double the length for its side.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>It seems so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now do you imagine he would have attempted to inquire or learn what he thought he knew, when he did not know it, until he had been reduced to the perplexity of realizing that he did not know, and had felt a craving to know?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I think not, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then the torpedo’s shock was of advantage to him?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I think so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now you should note how, as a result of this perplexity, he will go on and discover something by joint inquiry with me, while I merely ask questions <milestone unit="section" resp="Stephanus" n="84d"/> and do not teach him; and be on the watch to see if at any point you find me teaching him or expounding to him, instead of questioning him on his opinions. Tell me, boy: here we have a square of four feet,<note resp="Loeb" anchored="true">ABCD.</note> have we not? You understand?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And here we add another square<note resp="Loeb" anchored="true">DCFE.</note> equal to it?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And here a third,<note resp="Loeb" anchored="true">CHGF.</note> equal to either of them?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now shall we fill up this vacant space<note resp="Loeb" anchored="true">BIHC.</note> in the corner?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>By all means.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So here we must have four equal spaces? <milestone unit="section" resp="Stephanus" n="84e"/> BOY. Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well now, how many times larger is this whole space than this other?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Four times.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But it was to have been only twice, you remember?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>To be sure.</p></said></div>
+	
+<div type="textpart" subtype="section" resp="perseus" n="85">
+<said who="#Socrates"><label>Soc.</label> <p>And does this line,<note resp="Loeb" anchored="true">BD.</note> drawn from corner to corner, <milestone unit="page" resp="Stephanus" n="85"/><milestone unit="section" resp="Stephanus" n="85a"/> cut in two each of these spaces?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And have we here four equal lines<note resp="Loeb" anchored="true">BD, DF, FH, HB.</note> containing this space<note resp="Loeb" anchored="true">BDFH.</note>?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>We have.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now consider how large this space<note resp="Loeb" anchored="true">BDFH.</note> is.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>I do not understand.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Has not each of the inside lines cut off half of each of these four spaces?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And how many spaces of that size are there in this part?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Four.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And how many in this<note resp="Loeb" anchored="true">ABCD.</note>?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Two.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And four is how many times two?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Twice. </p></said> <milestone unit="section" resp="Stephanus" n="85b"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>And how many feet is this space<note resp="Loeb" anchored="true">BDFH.</note>?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Eight feet.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>From what line do we get this figure?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>From this.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>From the line drawn corner-wise across the (our-foot figure?</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>The professors call it the diagonal: so if the diagonal is its name, then according to you, Meno’s boy, the double space is the square of the diagonal.</p></said>
+
+<said who="#Meno's Boy"><label>Boy.</label> <p>Yes, certainly it is, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>What do you think, Meno? Was there any opinion that he did not give as an answer of his own thought? </p></said> <milestone unit="section" resp="Stephanus" n="85c"/>
+
+<said who="#Meno"><label>Men.</label> <p> No, they were all his own.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But you see, he did not know, as we were saying a while since.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>That is true.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Yet he had in him these opinions, had he not?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So that he who does not know about any matters, whatever they be, may have true opinions on such matters, about which he knows nothing?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Apparently.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And at this moment those opinions have just been stirred up in him, like a dream; but if he were repeatedly asked these same questions in a variety of forms, you know he will have in the end as exact an understanding <milestone unit="section" resp="Stephanus" n="85d"/> of them as anyone.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>So it seems.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Without anyone having taught him, and only through questions put to him, he will understand, recovering the knowledge out of himself?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And is not this recovery of knowledge, in himself and by himself, recollection?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And must he not have either once acquired or always had the knowledge he now has?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now if he always had it, he was always in a state of knowing; and if he acquired it all some time, he could not have acquired it in this life. <milestone unit="section" resp="Stephanus" n="85e"/> Or has someone taught him geometry? You see, he can do the same as this with all geometry and every branch of knowledge. Now, can anyone have taught him all this? You ought surely to know, especially as he was born and bred in your house.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Well, I know that no one has ever taught him.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And has he these opinions, or has he not?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>He must have them, Socrates, evidently.</p></said></div>
+	
+<div type="textpart" subtype="section" resp="perseus" n="86">
+
+<said who="#Socrates"><label>Soc.</label> <p>And if he did not acquire them in this present life, is it not obvious at once <milestone unit="page" resp="Stephanus" n="86"/><milestone unit="section" resp="Stephanus" n="86a"/> that he had them and learnt them during some other time?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Apparently.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And this must have been the time when he was not a human being?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So if in both of these periods—when he was and was not a human being—he has had true opinions in him which have only to be awakened by questioning to become knowledge, his soul must have had this cognizance throughout all time? For clearly he has always either been or not been a human being.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Evidently.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And if the truth of all things that are is always <milestone unit="section" resp="Stephanus" n="86b"/> in our soul, then the soul must be immortal; so that you should take heart and, whatever you do not happen to know at present—that is, what you do not remember—you must endeavor to search out and recollect?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>What you say commends itself to me, Socrates, I know not how.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And so it does to me, Meno. Most of the points I have made in support of my argument are not such as I can confidently assert; but that the belief in the duty of inquiring after what we do not know will make us better and braver and less helpless than the notion that there is not even a possibility of discovering what we do not know, <milestone unit="section" resp="Stephanus" n="86c"/> nor any duty of inquiring after it—this is a point for which I am determined to do battle, so far as I am able, both in word and deed.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>There also I consider that you speak aright, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then since we are of one mind as to the duty of inquiring into what one does not know, do you agree to our attempting a joint inquiry into the nature of virtue?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>By all means. But still, Socrates, for my part I would like best of all to examine that question I asked at first, and hear your view as to whether in pursuing it we are to regard it as a thing to be taught, or as a gift of nature to mankind, <milestone unit="section" resp="Stephanus" n="86d"/> or as arriving to them in some other way which I should be glad to know.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Had I control over you, Meno, as over myself, we should not have begun considering whether virtue can or cannot be taught until we had first inquired into the main question of what it is. But as you do not so much as attempt to control yourself—you are so fond of your liberty— and both attempt and hold control over me,<note resp="Loeb" anchored="true">Socrates characteristically pretends to be at the mercy of the wayward young man.</note> I will yield to your request—what else am I to do? <milestone unit="section" resp="Stephanus" n="86e"/> So it seems we are to consider what sort of thing it is of which we do not yet know what it is! Well, the least you can do is to relax just a little of your authority, and allow the question—whether virtue comes by teaching or some other way—to be examined by means of hypothesis.</p></said></div>
+	
+	<div type="textpart" subtype="section" resp="perseus" n="87">
+		<said who="#Socrates" rend="merge"><label>Soc.</label> <p>I mean by hypothesis what the geometricians often do in dealing with a question put to them; for example, <milestone unit="page" resp="Stephanus" n="87"/><milestone unit="section" resp="Stephanus" n="87a"/> whether a certain area is capable of being inscribed as a triangular space in a given circle: they reply—<q type="spoken">I cannot yet tell whether it has that capability; but I think, if I may put it so, that I have a certain helpful hypothesis for the problem, and it is as follows: If this area <note resp="Loeb" anchored="true">The problem seems to be that of inscribing in a circle a triangle (BDG) equal in area to a given rectangle (ABCD).</note> is such that when you apply it to the given line<note resp="Loeb" anchored="true">i.e., the diameter (BF).</note> of the circle you find it falls short<note resp="Loeb" anchored="true">i.e., falls short of the rectangle on the diameter (ABFE).</note> by a space similar to that which you have just applied, then I take it you have one consequence, and if it is impossible for it to fall so, then some other. Accordingly I wish to put a hypothesis, before I state our conclusion as regards inscribing this figure <milestone unit="section" resp="Stephanus" n="87b"/> in the circle by saying whether it is impossible or not.</q> In the same way with regard to our question about virtue, since we do not know either what it is or what kind of thing it may be, we had best make use of a hypothesis in considering whether it can be taught or not, as thus: what kind of thing must virtue be in the class of mental properties, so as to be teachable or not? In the first place, if it is something dissimilar or similar to knowledge, is it taught or not—or, as we were saying just now, remembered? Let us have no disputing about the choice of a name: <milestone unit="section" resp="Stephanus" n="87c"/> is it taught? Or is not this fact plain to everyone—that the one and only thing taught to men is knowledge?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>I agree to that.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then if virtue is a kind of knowledge, clearly it must be taught?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So you see we have made short work of this question—if virtue belongs to one class of things it is teachable, and if to another, it is not.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>To be sure.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>The next question, it would seem, that we have to consider is whether virtue is knowledge, or of another kind than knowledge. </p></said> <milestone unit="section" resp="Stephanus" n="87d"/>
+
+<said who="#Meno"><label>Men.</label> <p> I should say that is the next thing we have to consider.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Well now, surely we call virtue a good thing, do we not, and our hypothesis stands, that it is good?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Certainly we do.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then if there is some good apart and separable from knowledge, it may be that virtue is not a kind of knowledge; but if there is nothing good that is not embraced by knowledge, our suspicion that virtue is a kind of knowledge would be well founded.</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Quite so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now it is by virtue that we are good?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes. </p></said> <milestone unit="section" resp="Stephanus" n="87e"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>And if good, profitable; for all good things are profitable, are they not?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>So virtue is profitable?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>That must follow from what has been admitted.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then let us see, in particular instances, what sort of things they are that profit us. Health, let us say, and strength, and beauty, and wealth—these and their like we call profitable, do we not?</p></said>
+
+<said who="#Meno"><label>Men.</label> <p>Yes.</p></said></div>
+</div>
+</body>
+</text>
+</TEI>

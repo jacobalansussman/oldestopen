@@ -1,0 +1,48 @@
+id: euclid-i-cn-1
+title: "Are things equal to the same thing equal to one another?"
+statement: |
+  Things which are equal to the same thing are also equal to one another, for each kind of magnitude in Book I: two
+  straight lines each equal to a third are equal to each other, and likewise straight lines taken together,
+  rectilineal angles, angles taken together, and rectilineal figures (by area). Here a straight line has two
+  distinct ends; an angle is rectilineal (its arms do not lie in a straight line) and is measured in radians;
+  straight lines or angles 'taken together' are a nonempty list of them, whose magnitude is the sum of their lengths
+  or angles; a rectilineal figure is a nonempty finite union of triangles, measured by its area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Common Notion 1"
+  citation: "Euclid, Elements I, Common Notion 1. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 1, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155."
+  witness: null
+  original: |
+    τὰ τῷ αὐτῷ ἴσα καὶ ἀλλήλοις ἐστὶν ἴσα.
+  translation: |
+    Things which are equal to the same thing are also equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    τὰ τῷ αὐτῷ ἴσα καὶ ἀλλήλοις ἐστὶν ἴσα translates to the statement: τά ('things') is generic, ἴσα is plain
+    equality, and καί ('also') adds no condition.
+status: "true"
+proof:
+  citation: "Euclid gives no proof: the common notions are his axioms. Settled directly in the Euclidean plane ℝ², where lengths, angles and areas are real numbers and each clause is the transitivity of equality; checked in Lean. In Hilbert's system it is an axiom for segments and for angles and a theorem for polygons: D. Hilbert, Grundlagen der Geometrie (1899), trans. E. J. Townsend, The Foundations of Geometry (Chicago: Open Court, 1902), §6, axioms IV 2 and IV 5, and §18, Theorem 24."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion1
+  resolution: OldestOpen.Euclid.BookI.CommonNotion1_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The common notions speak of magnitudes of any one kind, so the Lean statement has one clause for each kind Book I
+  uses. Book I quotes this notion word for word only in I.13, where the things equal to the same are sums of angles.
+
+  The second formalization's clauses for magnitudes taken together were added at the fix step, after its author had
+  seen the main statement, so for those clauses the proved equivalence is not independent evidence; the adversarial
+  review checked them directly against the text.

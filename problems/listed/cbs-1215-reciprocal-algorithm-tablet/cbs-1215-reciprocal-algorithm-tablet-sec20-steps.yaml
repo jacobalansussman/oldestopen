@@ -1,0 +1,32 @@
+id: "cbs-1215-reciprocal-algorithm-tablet-sec20-steps"
+title: "Working: Find the reciprocal of 5:3:24:26:40 by splitting off regular trailing parts (6:40, 40, 16, 16, 16) …"
+statement: "Each of these steps, as the text states it, holds: (1) 5:3:24:26:40 [9] 45:30:40 [65536000*9 = 163840*3600] (l.22-23); (2) 45:30:40 1:30 1:8:16 [163840*90 = 4096*3600] (l.23-24); (3) 1:8:16 3:45 4:16 [4096*225 = 256*3600] (l.24-25); (4) 4:16 3:45 16 [256*225 = 16*3600] (l.25-26); (5) 16 3:45 [16*225 = 3600] (l.26); (6) 14:3:45 [225*225 = 50625] (l.27); (7) 5[2:44]:3:45 [50625*225 = 11390625] (l.28); (8) 1:19:6:5:37:30 [11390625*90 = 1025156250] (l.29); (9) 11:51:54:50:37:30 [1025156250*9 = 9226406250] (l.30); (10) 11:51:54:50:37:30 2 23:43:49:41:15 [9226406250*2 = 307546875*60] (l.30-31); (11) 23:43:49:41:15 4 1:34:55:18:45 [307546875*4 = 20503125*60] (l.31-32); (12) 1:34:55:18:45 16 25:18:45 [20503125*16 = 91125*3600] (l.32-33); (13) 25:18:45 16 6:45 [91125*16 = 405*3600] (l.33-34); (14) 6:45 1:20 9 [405*80 = 9*3600] (l.34-35); (15) 9 6:[40] [9*400 = 3600] (l.35); (16) 8:53:20 [405*32000 = 12960000] (l.36); (17) 2:2:22:2:13: 20 [91125*512000 = 46656000000] (l.37); (18) 37:55:33:20 [20503125*8192000 = 167961600000000] (l.38); (19) 2:31:42:13:20 [307546875*32768000 = 10077696000000000] (l.39); (20) 5:3:24:26:40 [9226406250*65536000 = 604661760000000000] (l.40)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog cbs-1215-reciprocal-algorithm-tablet). Old Babylonian (CDLI; Proust 2016)."
+source:
+  text: "cbs-1215-reciprocal-algorithm-tablet"
+  author: null
+  work: "CBS 1215, computations of reciprocals by factorisation"
+  locus: "CBS 1215 section 20 (Proust 2016, table 2)"
+  citation: "CBS 1215, computations of reciprocals by factorisation, CBS 1215 section 20 (Proust 2016, table 2). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. AOS 29. New Haven, 1945, p. 36 (brief description). Read in cbs-1215-section-20.proust-2016-cdlp5.txt."
+  witness: "The tablet itself."
+  original: "5:3:24:26:40\t[9]\n45:30:40\t1:30\n1:8:16\t3:45\n4:16\t3:45\n16\t3:45\n  14:3:45\n  5[2:44]:3:45\n  1:19:6:5:37:30\n11:51:54:50:37:30\t2\n23:43:49:41:15\t4\n1:34:55:18:45\t16\n25:18:45\t16\n6:45\t1:20\n9\t6:[40]\n  8:53:20\n  2:2:22:2:13: 20\n  37:55:33:20\n  2:31:42:13:20\n  5:3:24:26:40"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_steps_true)."
+  year: null
+  note: "Problem: Find the reciprocal of 5:3:24:26:40 by splitting off regular trailing parts (6:40, 40, 16, 16, 16) and multiplying their reciprocals; the result is then inverted again by the same method to recover the start."
+lean:
+  statement: "OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_steps"
+  resolution: "OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating: each eq uses digit strings read as base-60 integers with power-of-60 shifts. Packet line 37 reads '2:2:22:2:13: 20' (garbled copy); eq uses 2:22:13:20 as in Proust 2012 appendix and Sachs. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

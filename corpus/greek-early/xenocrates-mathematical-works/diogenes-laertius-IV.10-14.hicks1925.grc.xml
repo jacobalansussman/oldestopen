@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Βίοι καὶ γνῶμαι τῶν ἐν φιλοσοφίᾳ εὐδοκιμησάντων</title>
+                <author xml:lang="lat">Diogenes Laertius</author>
+                <editor>R. D. Hicks</editor>
+                
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Bridget Almas</name>
+                    <name>Lisa Cerrato</name>
+                    <name>Rashmi Singhal</name>
+                </respStmt>
+                <funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+            <publicationStmt>
+                <publisher>Cultural Heritage Langauge Technologies</publisher>
+                <pubPlace>Kansas City Missouri</pubPlace>
+                <date when="2005-11-01">November 1, 2005</date>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Digital Library Project</authority>
+                <date cert="medium" type="release">2009</date>
+                <idno type="filename">tlg0004.tlg001.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Diogenes Laertius</author>
+                        <title rend="italic">Lives of Eminent Philosophers</title>
+                        <editor role="translator">R. D. Hicks</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, MA</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <date>1925</date>
+                        </imprint>
+                        <extent>Two volumes</extent>
+                    </monogr>
+                    <ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <editorialDecl>
+                <quotation marks="none"/>
+                <correction status="low"> <p>Data Entry</p> </correction>
+            </editorialDecl>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+                <cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+                <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book.</p></cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+                <language ident="lat">Latin</language>
+                <language ident="fre">French</language>
+            </langUsage>
+        </profileDesc>
+ 
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+            <change when="2016-10-03" who="Lisa Cerrato">removed superfluous note empty tags that actually represented sections; fixed Roman numerals in 10.139ff</change>
+            <change when="2010-06-24" who="gcrane">edits to improve named entities</change>
+             <change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+            <change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+            <change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+            <change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+            <change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+        </revisionDesc>
+    </teiHeader>
+    
+<!-- Excerpt for Oldest Open (xenocrates-mathematical-works): Diogenes Laertius, Lives IV.10-14, from the life of Xenocrates: his refusal of a pupil who knew no music, geometry or astronomy (IV.10), and the catalogue of his writings (IV.11-14), which lists among others Λογιστικῶν βιβλία θ′, Τῶν περὶ τὰ μαθήματα βιβλία ς′, Περὶ γεωμετρῶν βιβλία ε′, Περὶ ἀριθμῶν α′, Ἀριθμῶν θεωρία α′, Περὶ διαστημάτων α′, Τῶν περὶ ἀστρολογίαν ς′ (IV.13) and Περὶ γεωμετρίας α′ β′ (IV.14). Greek text of R. D. Hicks's Loeb edition (1925). Copied verbatim from PerseusDL canonical-greekLit data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 107, 108 and 109; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source line 2235 -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2" n="4">
+<!-- source line 2294 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4" n="2"> 
+<!-- source lines 2312-2313 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4.2" n="10">
+<p rend="align(indent)">Στρουθίου δέ ποτε διωκομένου ὑπὸ ἱέρακος καὶ εἰσπηδήσαντος εἰς τοὺς κόλπους αὐτοῦ, καταψήσας μεθῆκεν, εἰπὼν τὸν ἱκέτην δεῖν μὴ ἐκδιδόναι. σκωπτόμενος ὑπὸ Βίωνος οὐκ ἔφη αὐτῷ ἀποκρινεῖσθαι· μηδὲ γὰρ τὴν τραγῳδίαν ὑπὸ τῆς κωμῳδίας σκωπτομένην ἀποκρίσεως ἀξιοῦν. πρὸς δὲ τὸν μήτε μουσικὴν μήτε γεωμετρίαν μήτε ἀστρονομίαν μεμαθηκότα, βουλόμενον δὲ παρʼ αὐτὸν φοιτᾶν, <q>πορεύου,</q> ἔφη· <q>λαβὰς γὰρ οὐκ ἔχεις φιλοσοφίας.</q> οἱ δὲ τοῦτό φασιν εἰπεῖν, <q>παρʼ ἐμοὶ γὰρ πόκος οὐ κνάπτεται.</q></p></div>
+<!-- source lines 2315-2322 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4.2" n="11">
+<p rend="align(indent)">Εἰπόντος δὲ Διονυσίου πρὸς Πλάτωνα ὡς ἀφαιρήσεται αὐτοῦ τὸν τράχηλον, παρὼν οὗτος καὶ δείξας τὸν ἴδιον, <q>οὐκ ἄν γε,</q> ἔφη, <q>τὶς πρότερον τούτου.</q> φασὶ καὶ Ἀντιπάτρου ποτὲ ἐλθόντος εἰς Ἀθήνας καὶ ἀσπασαμένου αὐτόν, μὴ πρότερον ἀντιπροσαγορεῦσαι πρὶν ἢ τὸν λόγον ὃν ἔλεγε διαπεράνασθαι. ἀτυφότατος δὲ ὢν πολλάκις τῆς <pb n="V1_386"/> ἡμέρας ἑαυτῷ ἐμελέτα, καὶ ὥραν μίαν, φασὶν, ἀπένεμε σιωπῇ.</p>
+<p rend="align(indent)">Καὶ πλεῖστα ὅσα καταλέλοιπε συγγράμματα καὶ ἔπη καὶ παραινέσεις, ἅ ἐστι ταῦτα·
+    <l rend="align(indent)">Περὶ φύσεως α′ β′ γ′ δ′ ε′ ς′.</l>
+    <l rend="align(indent)">Περὶ σοφίας ς′.</l>
+<l rend="align(indent)">Περὶ πλούτου α′.</l>
+<l rend="align(indent)">Ἀρκὰς α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ἀορίστου α′.</l></p></div>
+<!-- source lines 2324-2360 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4.2" n="12">
+<p><l rend="align(indent)">Περὶ τοῦ παιδίου α′.</l>
+<l rend="align(indent)">Περὶ ἐγκρατείας α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ὠφελίμου α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ἐλευθέρου α′.</l>
+<l rend="align(indent)">Περὶ θανάτου α′.</l>
+<l rend="align(indent)">Περὶ ἑκουσίου α′.</l>
+<l rend="align(indent)">Περὶ φιλίας α′ β′.</l>
+<l rend="align(indent)">Περὶ ἐπιεικείας α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ἐναντίου α′ β′.</l>
+<l rend="align(indent)">Περὶ εὐδαιμονίας α′ β′.</l>
+<l rend="align(indent)">Περὶ τοῦ γράφειν α′.</l>
+<l rend="align(indent)">Περὶ μνήμης α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ψεύδους α′.</l>
+<l rend="align(indent)">Καλλικλῆς α′.</l>
+<l rend="align(indent)">Περὶ φρονήσεως α′ β′.</l>
+<l rend="align(indent)">Οἰκονομικὸς α′.</l>
+<l rend="align(indent)">Περὶ σωφροσύνης α′.</l>
+<l rend="align(indent)">Περὶ δυνάμεως νόμου α′.</l>
+<l rend="align(indent)">Περὶ πολιτείας α′.</l>
+<l rend="align(indent)">Περὶ ὁσιότητος α′.</l>
+<l rend="align(indent)">Ὅτι παραδοτὴ ἡ ἀρετὴ α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ὄντος α′.</l>
+<l rend="align(indent)">Περὶ εἱμαρμένης α′.</l>
+<pb n="V1_388"/>
+<l rend="align(indent)">Περὶ παθῶν α.</l>
+<l rend="align(indent)">Περὶ βίων α′.</l>
+<l rend="align(indent)">Περὶ ὁμονοίας α′</l>
+<l rend="align(indent)">Περὶ μαθητῶν α′ β′.</l>
+<l rend="align(indent)">Περὶ δικαιοσύνης α′.</l>
+<l rend="align(indent)">Περὶ ἀρετῆς α′ β′.</l>
+<l rend="align(indent)">Περὶ εἰδῶν α′.</l>
+<l rend="align(indent)">Περὶ ἡδονῆς α′ β′.</l>
+<l rend="align(indent)">Περὶ βίου α′.</l>
+<l rend="align(indent)">Περὶ ἀνδρείας α′.</l>
+<l rend="align(indent)">Περὶ τοῦ ἑνὸς α′.</l>
+<l rend="align(indent)">Περὶ ἰδεῶν α′.</l></p></div>
+<!-- source lines 2362-2394 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4.2" n="13">
+<p><l rend="align(indent)">Περὶ τέχνης α′.</l>
+<l rend="align(indent)">Περὶ θεῶν α′ β′.</l>
+<l rend="align(indent)">Περὶ ψυχῆς α′ β′.</l>
+<l rend="align(indent)">Περὶ ἐπιστήμης α′.</l>
+<l rend="align(indent)">Πολιτικὸς α′.</l>
+<l rend="align(indent)">Περὶ ἐπιστημοσύνης α′.</l>
+<l rend="align(indent)">Περὶ φιλοσοφίας α′.</l>
+<l rend="align(indent)">Περὶ τῶν Παρμενίδου α′.</l>
+<l rend="align(indent)">Ἀρχέδημος ἢ περὶ δικαιοσύνης α′.</l>
+<l rend="align(indent)">Περὶ τἀγαθοῦ α′.</l>
+<l rend="align(indent)">Τῶν περὶ τὴν διάνοιαν α′ β′ γ′ δ′ ε′ ς′ ζ′ η′.</l>
+<l rend="align(indent)">Λύσις τῶν περὶ τοὺς λόγους ι′.</l>
+<l rend="align(indent)">Φυσικῆς ἀκροάσεως α′ β′ γ′ δ′ ε′ ς′.</l>
+<l rend="align(indent)">Κεφάλαιον α′.</l>
+<l rend="align(indent)">Περὶ γενῶν καὶ εἰδῶν α′.</l>
+<l rend="align(indent)">Πυθαγόρεια α′.</l>
+<l rend="align(indent)">Λύσεις α′ β′.</l>
+<l rend="align(indent)">Διαιρέσεις η′.</l>
+<l rend="align(indent)">Θέσεων βιβλία κμγ′.</l>
+ <l rend="align(indent)">Τῆς περὶ τὸ διαλέγεσθαι πραγματείας βιβλία ιδμαβψμ′.</l>
+<pb n="V1_390"/>
+<l rend="align(indent)">Μετὰ τοῦτο βιβλία ιε′ καὶ ἄλλα βιβλία ις′ περὶ μαθημάτων τῶν περὶ τὴν λέξιν.</l>
+<l rend="align(indent)">Λογιστικῶν βιβλία θ′.</l>
+<l rend="align(indent)">Τῶν περὶ τὰ μαθήματα βιβλία ς′.</l>
+<l rend="align(indent)">Τῶν περὶ τὴν διάνοιαν ἄλλα βιβλία δύο.</l>
+<l rend="align(indent)">Περὶ γεωμετρῶν βιβλία ε′.</l>
+<l rend="align(indent)">Ὑπομνημάτων α′.</l>
+<l rend="align(indent)">Ἐναντίων α′.</l>
+<l rend="align(indent)">Περὶ ἀριθμῶν α′.</l>
+<l rend="align(indent)">Ἀριθμῶν θεωρία α′.</l>
+<l rend="align(indent)">Περὶ διαστημάτων α′.</l>
+<l rend="align(indent)">Τῶν περὶ ἀστρολογίαν ς′.</l></p></div>
+<!-- source lines 2396-2402 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:4.2" n="14">
+<p><l rend="align(indent)">Στοιχεῖα πρὸς Ἀλέξανδρον περὶ βασιλείας δ.</l>
+<l rend="align(indent)">Πρὸς Ἀρύβαν.</l>
+<l rend="align(indent)">Πρὸς Ἡφαιστίωνα.</l>
+<l rend="align(indent)">Περὶ γεωμετρίας α′ β′.</l></p>
+<p rend="align(indent)">Στίχοι μκβδσλθ′.</p>
+<p rend="align(indent)">Ἀθηναῖοι δ′ ὅμως αὐτὸν ὄντα τοιοῦτον ἐπίπρασκόν ποτε, τὸ μετοίκιον ἀτονοῦντα θεῖναι. καὶ αὐτὸν ὠνεῖται Δημήτριος ὁ Φαληρεὺς καὶ ἑκάτερον ἀποκατέστησε· Ξενοκράτει μὲν τὴν ἐλευθερίαν, Ἀθηναίοις δὲ τὸ μετοίκιον. τοῦτό φησι Μυρωνιανὸς ὁ Ἀμαστριανὸς ἐν τῷ πρώτῳ τῶν Ἱστορικῶν Ὁμοίων κεφαλαίων. διεδέξατο δὲ Σπεύσιππον καὶ ἀφηγήσατο τῆς σχολῆς πέντε καὶ εἴκοσιν ἔτη ἐπὶ Λυσιμαχίδου ἀρξάμενος κατὰ τὸ δεύτερον ἔτος τῆς δεκάτης καὶ ἑκατοστῆς Ὀλυμπιάδος. ἐτελεύτα δὲ νυκτὸς λεκάνῃ προσπταίσας, ἔτος ἤδη γεγονὼς δεύτερον καὶ ὀγδοηκοστόν.</p></div>
+<!-- added -->
+      </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

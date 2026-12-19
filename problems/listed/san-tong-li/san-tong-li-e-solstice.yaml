@@ -1,0 +1,32 @@
+id: san-tong-li-e-solstice
+title: Does multiplying the tong years by 8080 and dividing by 1539 give the winter solstice day?
+statement: "For every Y, (8080Y div 1539) mod 60 = (562120Y div 1539) mod 60 and 8080Y mod 1539 = 562120Y mod 1539: the rule gives the sexagenary day and remainder of Y years of 562120/1539 days."
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 推冬至，以算餘乘人統歲數，盈統法得一，名曰大餘，不盈者名曰小餘。除數如法，則所求冬至日也。
+  translation: "Multiply the years of the Human tong by the ce remainder (8080); each full tong divisor (1539) gives one, called the great remainder; the rest is the small remainder. Reduce by the rule (sixty): this is the winter solstice day sought."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: year = 365 385/1539 days and 365 = 6*60+5, so 5*1539+385 = 8080 Checked in Lean (OldestOpen.Listed.r3u29.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c48
+  resolution: OldestOpen.Listed.r3u29.c48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u29.c48_equiv)."

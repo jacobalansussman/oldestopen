@@ -1,0 +1,56 @@
+id: bm-106425-intermediate-reciprocal-table
+status: collected
+summary: "ORACC DCCMT transliteration (CC0) of the whole reciprocal table BM 106425 (P357329): obverse 13 lines from 'geš2-da igi 2-bi 30', reverse 14 lines to 'igi 1-bi 1', and two lines on the top edge (igi 1.04, igi 1.21). CDLI has no transliteration. Robson's edition (AfO 50) and Friberg's discussions are in copyright and linked."
+files:
+  - path: P357329.oracc-dccmt.txt
+    content: transliteration
+    language: Sumerian (igi n-bi m formulae with sexagesimal place-value numbers)
+    script: cuneiform, in Latin transliteration (ORACC conventions)
+    coverage: complete
+    coverage_note: Obverse 1-13 (igi 2 ... igi 15, with the non-integers 7.12 and 7.30; line 9 repeats line 7 and is marked as excised, <<...>>), reverse 1-14 (igi 16 ... igi 1, no entry for 48), top edge 1-2 (igi 1.04, igi 1.21). Sexagesimal numbers are in parentheses, e.g. '(8.20)', as in ORACC's JSON 'frag' fields. Obv. 9 and the damage/correction flags of rev. 4, 5, 6, 8 and 12 were restored by the verifier from ORACC's own display, because the JSON 'frag' fields omit them (see notes).
+    edition: ORACC DCCMT (Digital Corpus of Cuneiform Mathematical Texts, E. Robson), P357329 (designation BM 106425; primary publication AfO 50, 356)
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P357329
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P357329.json (frag fields), corrected against https://oracc.museum.upenn.edu/dccmt/P357329/html
+    sha256: 0406c648ecb9078e27f6440a02ba6370596569c2efac29d42e80b95966e25777
+    bytes: 1138
+links:
+  - citation: "Robson, E. Review of J. Høyrup and P. Damerow (eds), Changing Views on Ancient Near Eastern Mathematics. Archiv für Orientforschung 50 (2003/2004): 356-361."
+    url: null
+    content: edition (first publication of BM 106425 and BM 106444)
+    license: copyright (2004)
+    reason: copyright
+    note: The ORACC DCCMT text is by the same scholar and presumably follows this edition.
+  - citation: Friberg, J. "A Geometric Algorithm with Solutions to Quadratic Equations in a Sumerian Juridical Document from Ur III Umma." Cuneiform Digital Library Journal 2009:3, §4.2.1, §4.2.5 and fig. 9.
+    url: https://cdli.earth/articles/cdlj/2009-3.pdf
+    content: study (describes the table and compares its format in fig. 9; no transliteration)
+    license: © Cuneiform Digital Library Initiative; free to read, no open licence
+    reason: copyright
+    note: "Checked 2026-12-13: §4.2.5 describes BM 106425 (no subtractive numbers, non-integers 7 12 and 7 30, entry for 48 missing, only 1 04 and 1 21 after 1) and fig. 9 tabulates the incipit format; no line-by-line text, so it was not kept."
+  - citation: "Friberg, J. and Al-Rawi, F. N. H. New Mathematical Cuneiform Texts. Cham: Springer, 2016, §13.5."
+    url: https://doi.org/10.1007/978-3-319-44597-7
+    content: study
+    license: copyright (2016)
+    reason: copyright
+  - citation: "CDLI artifact record P357329 (AfO 50, 356, BM 106425): catalogue data only."
+    url: https://cdli.earth/P357329
+    content: metadata
+    license: CDLI terms of use
+    reason: other
+    note: No transliteration in CDLI (checked 2026-12-13). CDLI dates the tablet 'Old Babylonian ?' and gives no provenience; ORACC DCCMT says Ur III, Umma.
+notes: |
+  The text was first rendered from the 'frag' fields of ORACC's corpusjson, which drop the 'nonw' node of obv. 9
+  and several flags. The verifier (2026-12-13) restored them from ORACC's own display and the JSON 'gdl' data:
+  obv. 9 '<<igi (7.30-)bi 8>>' (a repetition of line 7, marked as excised); rev. 4 '⸢24-bi⸣'; rev. 5 '25!';
+  rev. 6 '⸢27-bi⸣ (2.13.⸢20⸣)'; rev. 8 '(1!.52.⸢30⸣)'; rev. 12 '12!(15)'.
+  Rev. 12 'igi 50-bi 1 12!(15)': the tablet has 1 15, which the editor corrects to 1 12 (the reciprocal of 50);
+  ORACC's translation explains 1;15 as probably conflated with the omitted entry for 48 (whose reciprocal is
+  1.15). Top edge 2 'igi (1.21-)bi (44.26)  ; 40' (44.26.40, the reciprocal of 1.21) has the ';' in ORACC's
+  own display too.
+  The companion table BM 106444 (P357330) has its own entry (bm-106444-intermediate-reciprocal-table), as does
+  Erm 14645 (erm-14645-intermediate-reciprocal-table).
+checked: true

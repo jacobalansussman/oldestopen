@@ -1,0 +1,35 @@
+id: menelaus-sphaerica-p2
+title: Are two arcs constructed within a trilateral on one side less than the other two sides?
+statement: For a trilateral ABC on the unit sphere (A, B, C linearly independent) and a point D of the sphere within it (D = aA + bB + cC with a, b, c > 0), arc BD + arc DC < arc BA + arc AC, arcs measured by central angles.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: Pappus, Collection VI 3 (Hultsch p.476,18-20)
+  citation: "Menelaus of Alexandria, Sphaerica, Pappus, Collection VI 3 (Hultsch p.476,18-20). Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    18	β΄. Ἐὰν τριπλεύρου ἐπὶ μιᾶς πλευρᾶς δύο κύκλων με-
+    19	γίστων περιφέρειαι συσταθῶσιν ἐντός, αἱ συσταθεῖσαι τῶν
+    20	λοιπῶν τοῦ τριπλεύρου δύο πλευρῶν ἐλάττονες ἔσονται.
+  translation: If on one side of a trilateral two arcs of great circles are constructed within, the constructed arcs will be less than the remaining two sides of the trilateral.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: spherical analogue of Elements I.21; proof in Hultsch p.476-478 (OCR bd8fb2b9d8) Checked in Lean (OldestOpen.Listed.r3u38.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u38.c49
+  resolution: OldestOpen.Listed.r3u38.c49_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Pappus's proposition using Menelaus's term Listed by one reader in December 2026; the attribution and the status have not been checked independently. Spherical analogue of Elements I.21; proved by extending BD to meet AC. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u38.c49_equiv)."

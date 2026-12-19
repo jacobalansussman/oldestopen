@@ -1,0 +1,39 @@
+id: edfu-donation-text-rule
+title: Is the area of a four-sided field the mean of opposite sides times the mean of the other pair?
+statement: "For every convex quadrilateral ABCD, its area equals ((AB+CD)/2)((BC+DA)/2); and for every triangle ABC (a four-sided field with one side nothing), its area equals ((AB+CA)/2)((BC+0)/2). Refuted: the right triangle with legs 1, 1 has area 1/2, but the rule gives (1+√2)/4."
+kind: yes-no
+date:
+  earliest: -343
+  latest: -88
+  note: 'Composition date of the text (catalog edfu-donation-text). The inscription was carved under Ptolemy X Alexander I (107-88 BCE; "Ptolemy XI Alexander I" in older numbering, as in Heath). The survey it records is older: it lists land donated to Horus of Edfu under Darius I, Darius II and Nectanebo II (521-344 BCE) and possibly reflects a survey made shortly …'
+source:
+  text: edfu-donation-text
+  author: null
+  work: Edfu Donation Text (land areas by the surveyors' rule)
+  locus: Brugsch Thesaurus III, Edfu donation, Tafeln I-VIII, passim
+  citation: "Edfu Donation Text (land areas by the surveyors' rule), Brugsch Thesaurus III, Edfu donation, Tafeln I-VIII, passim. Edition named in the catalog: Lepsius, R. 'Über eine hieroglyphische Inschrift am Tempel von Edfu.' Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin, 1855, pp. 69-114 (only 66 of the 164 columns). Read in brugsch-1883-1884-thesaurus-abt1-3.bub_gb_m5wGAAAAQAAJ.pdf.txt."
+  witness: The inscription on the temple wall.
+  original: folgenden) send... 1 +1 30 + 30 oder 30
+  translation: The area of a four-sided field is found by taking half the sum of one pair of opposite sides times half the sum of the other pair; a triangle is reckoned as such a field with one side "nothing".
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: exact only for rectangles; counterexample any non-rectangular parallelogram or trapezium Checked in Lean (OldestOpen.Listed.r3u26.c01_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u26.c01
+  resolution: OldestOpen.Listed.r3u26.c01_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Rule is implicit in every field entry; OCR of the whole section is badly garbled, so only three entries were legible enough to list Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently. Cited line in the packet is unreadable OCR; the rule is taken from the record summary. Exact only for rectangles. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u26.c01_equiv)."

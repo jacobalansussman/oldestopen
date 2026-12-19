@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τῆς ἐν Τιμαίῳ ψυχογονίας</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name> 
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Sophia Elzie</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg134.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/154">The Internet Archive</ref></biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+    <normalization>
+        <p>Notes are not included.</p>
+    </normalization>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Sophia Elzie" when="2019-07-24">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2">
+<pb xml:id="v.6.p.154" /><div n="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: sections 2-3 (1012E-1013E) and 15-16 (1019C-1020E) of De animae procreatione in Timaeo, copied line for line from canonical-greekLit data/tlg0007/tlg134/tlg0007.tlg134.perseus-grc2.xml with its teiHeader; only closing tags were added. -->
+<div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">ἔστι δὲ βραχὺς ὑπὲρ ἀμφοῖν ὁ λόγος. οἱ μὲν γὰρ οὐδὲν ἢ γένεσιν ἀριθμοῦ δηλοῦσθαι νομίζουσι <milestone n="1012e" unit="stephpage" xml:id="stephpage-1012e" /> τῇ μίξει τῆς ἀμερίστου καὶ μεριστῆς οὐσίας· <milestone n="20" unit="tlnum" /> ἀμέριστον μὲν γὰρ εἶναι τὸ ἓν μεριστὸν δὲ τὸ πλῆθος, ἐκ δὲ τούτων γίγνεσθαι τὸν ἀριθμὸν τοῦ ἑνὸς ὁρίζοντος τὸ πλῆθος καὶ τῇ ἀπειρίᾳ πέρας ἐπιτιθέντος, ἣν καὶ δυάδα καλοῦσιν ἀόριστον. καὶ Ζαράτας ὁ Πυθαγόρου διδάσκαλος ταύτην μὲν <milestone n="25" unit="tlnum" /> ἐκάλει τοῦ ἀριθμοῦ μητέρα τὸ δʼ ἓν πατέρα· διὸ καὶ βελτίονας εἶναι τῶν ἀριθμῶν ὅσοι τῇ μονάδι <pb xml:id="v.6.p.156" /> <milestone n="1012f" unit="stephpage" xml:id="stephpage-1012f" /> προσεοίκασι, τοῦτον δὲ μήπω ψυχὴν τὸν ἀριθμὸν εἶναι· τὸ γὰρ κινητικὸν καὶ τὸ κινητὸν ἐνδεῖν αὐτῷ. τοῦ δὲ ταὐτοῦ καὶ τοῦ ἑτέρου συμμιγέντων, ὧν τὸ μέν ἐστι κινήσεως ἀρχὴ καὶ μεταβολῆς τὸ <milestone n="5" unit="tlnum" /> δὲ μονῆς, ψυχὴν γεγονέναι, μηδὲν ἧττον τοῦ ἱστάναι καὶ ἵστασθαι δύναμιν ἢ τοῦ κινεῖσθαι καὶ κινεῖν οὖσαν. οἱ δὲ περὶ τὸν Κράντορα μάλιστα τῆς ψυχῆς ἴδιον ὑπολαμβάνοντες ἔργον εἶναι τὸ κρίνειν τά τε νοητὰ καὶ τὰ αἰσθητὰ τάς τε τούτων ἐν <milestone n="10" unit="tlnum" /> αὑτοῖς καὶ πρὸς ἄλληλα γιγνομένας διαφορὰς καὶ ὁμοιότητας, ἐκ πάντων φασίν, ἵνα πάντα γιγνώσκῃ, <milestone n="1013a" unit="stephpage" xml:id="stephpage-1013a" /> συγκεκρᾶσθαι τὴν ψυχήν· ταῦτα δʼ εἶναι τέτταρα, τὴν νοητὴν φύσιν ἀεὶ κατὰ ταὐτὰ καὶ ὡσαύτως ἔχουσαν καὶ τὴν περὶ τὰ σώματα παθητικὴν καὶ <milestone n="15" unit="tlnum" /> μεταβλητήν, ἔτι δὲ τὴν ταὐτοῦ καὶ τοῦ ἑτέρου διὰ τὸ κἀκείνων ἑκατέραν μετέχειν ἑτερότητος καὶ ταὐτότητος. </p> </div>
+<div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">ὁμαλῶς δὲ πάντες οὗτοι χρόνῳ μὲν οἴονται τὴν ψυχὴν μὴ γεγονέναι μηδʼ εἶναι γενητήν, πλείονας <milestone n="20" unit="tlnum" /> δὲ δυνάμεις ἔχειν, εἰς ἃς ἀναλύοντα θεωρίας ἕνεκα τὴν οὐσίαν αὐτῆς λόγῳ τὸν Πλάτωνα γιγνομένην ὑποτίθεσθαι καὶ συγκεραννυμένην τὰ δʼ <milestone n="1013b" unit="stephpage" xml:id="stephpage-1013b" /> αὐτὰ καὶ περὶ τοῦ κόσμου διανοούμενον ἐπίστασθαι μὲν ἀίδιον ὄντα καὶ ἀγένητον, τὸ δʼ ᾧ τρόπῳ <milestone n="25" unit="tlnum" /> συντέτακται καὶ διοικεῖται καταμαθεῖν οὐ ῥᾴδιον ὁρῶντα τοῖς μήτε γένεσιν αὐτοῦ μήτε τῶν γενητικῶν σύνοδον ἐξ ἀρχῆς προϋποθεμένοις ταύτην τὴν ὁδὸν <pb xml:id="v.6.p.157" /> Ἰν τιμαεο πλατονις. τραπέσθαι. τοιούτων δὲ τῶν καθόλου λεγομένων, ὁ μὲν Εὔδωρος οὐδετέρους ἀμοιρεῖν οἴεται τοῦ εἰκότος· ἐμοὶ δὲ δοκοῦσι τῆς Πλάτωνος ἀμφότεροι διαμαρτάνειν δόξης, εἰ κανόνι τῷ πιθανῷ χρηστέον, <milestone n="5" unit="tlnum" /> οὐκ ἴδια δόγματα περαίνοντας ἀλλʼ ἐκείνῳ τι βουλομένους λέγειν ὁμολογούμενον. ἡ μὲν γὰρ ἐκ τῆς νοητῆς καὶ τῆς αἰσθητῆς οὐσίας λεγομένη μῖξις οὐ <milestone n="1013c" unit="stephpage" xml:id="stephpage-1013c" /> διασαφεῖται πῆ ποτε ψυχῆς μᾶλλον ἢ τῶν ἄλλων, ὅ τι ἄν τις εἴπῃ, γένεσίς ἐστιν. αὐτός τε γὰρ ὁ <milestone n="10" unit="tlnum" /> κόσμος οὗτος καὶ τῶν μερῶν ἕκαστον αὐτοῦ συνέστηκεν ἔκ τε σωματικῆς οὐσίας καὶ νοητῆς, ὧν ἡ μὲν ὕλην καὶ ὑποκείμενον ἡ δὲ μορφὴν καὶ εἶδος τῷ γενομένῳ παρέσχε· καὶ τῆς μὲν ὕλης τὸ μετοχῇ καὶ εἰκασίᾳ τοῦ νοητοῦ μορφωθὲν εὐθὺς; ἁπτὸν καὶ <milestone n="15" unit="tlnum" /> ὁρατόν ἐστιν, ἡ ψυχὴ δὲ πᾶσαν αἴσθησιν ἐκπέφευγεν. ἀριθμὸν γε μὴν ὁ Πλάτων οὐδέποτε τὴν ψυχὴν προσεῖπεν, ἀλλὰ κίνησιν αὐτοκίνητον ἀεὶ καὶ <q>κινήσεως πηγὴν καὶ ἀρχήν·</q> ἀριθμῷ δὲ καὶ λόγῳ <milestone n="1013d" unit="stephpage" xml:id="stephpage-1013d" /> καὶ ἁρμονίᾳ διακεκόσμηκε τὴν οὐσίαν αὐτῆς ὑποκειμένην <milestone n="20" unit="tlnum" /> καὶ δεχομένην τὸ κάλλιστον εἶδος ὑπὸ τούτων ἐγγιγνόμενον. οἶμαι δὲ μὴ ταὐτὸν εἶναι τῷ κατʼ ἀριθμὸν συνεστάναι τὴν ψυχὴν τὸ τὴν οὐσίαν αὐτῆς ἀριθμὸν ὑπάρχειν· ἐπεὶ καθʼ ἁρμονίαν συνέστηκεν, ἁρμονία δʼ οὔκ ἐστιν, ὡς αὐτὸς <milestone n="25" unit="tlnum" /> ἐν τῷ περὶ Ψυχῆς ἀπέδειξεν. ἐκφανῶς δὲ τούτοις ἠγνόηται τὸ περὶ τοῦ ταὐτοῦ καὶ τοῦ ἑτέρου· <pb xml:id="v.6.p.158" /> λέγουσι γὰρ ὡς τὸ μὲν στάσεως τὸ δὲ κινήσεως συμβάλλεται δύναμιν εἰς τὴν τῆς ψυχῆς γένεσιν, αὐτοῦ Πλάτωνος ἐν τῷ Σοφιστῇ τὸ ὂν καὶ τὸ ταὐτὸν καὶ τὸ ἕτερον, πρὸς δὲ τούτοις στάσιν καὶ <milestone n="5" unit="tlnum" /> <milestone n="1013e" unit="stephpage" xml:id="stephpage-1013e" /> κίνησιν, ὡς ἕκαστον ἑκάστου διαφέρον καὶ πέντε ὄντα χωρὶς ἀλλήλων τιθεμένου καὶ διορίζοντος </p> </div>
+<div n="15" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">ἀλλὰ ταῖς εἰσαγομέναις μεσότησι τῶν ὑποκειμένων <milestone n="5" unit="tlnum" /> <milestone n="1019c" unit="stephpage" xml:id="stephpage-1019c" /> ἀριθμῶν χώρας οὐ διδόντων, ἐδέησε μείζονας ὅρους λαβεῖν ἐν τοῖς αὐτοῖς λόγοις· καὶ λεκτέον τίνες εἰσὶν οὗτοι. πρότερον δὲ περὶ τῶν μεσοτήτων· ὧν τὴν μὲν ἴσῳ κατʼ ἀριθμὸν ὑπερέχουσαν ἴσῳ δʼ ὑπερεχομένην ἀριθμητικὴν οἱ νῦν <milestone n="10" unit="tlnum" /> καλοῦσι, τὴν δὲ ταὐτῷ μέρει τῶν ἄκρων αὐτῶν ὑπερέχουσαν καὶ ὑπερεχομένην ὑπεναντίαν. ὅροι δʼ εἰσὶ τῆς μὲν ἀριθμητικῆς σʼ καὶ θʼ καὶ ιβʼ· τὰ γὰρ ἐννέα τῷ ἴσῳ κατʼ ἀριθμὸν τῶν ἓξ ὑπερέχει καὶ τῶν ιβʼ λείπεται· τῆς δʼ ὑπεναντίας <milestone n="15" unit="tlnum" /> σʼ ηʼ ιβʼ· τὰ γὰρ ὀκτὼ δυσὶ μὲν τῶν σʼ ὑπερέχει <milestone n="1019d" unit="stephpage" xml:id="stephpage-1019d" /> τέτταρσι δὲ τῶν ιβʼ λείπεται, ὧν τὰ μὲν δύο τῶν ἓξ τὰ δὲ τέσσαρα τῶν δώδεκα τριτημόριόν ἐστι. συμβέβηκεν οὖν ἐν μὲν τῇ ἀριθμητικῇ ταὐτῷ μέρει τῶν ἄκρων τὸ μέσον ὑπερέχεσθαι καὶ ὑπερέχειν, <milestone n="20" unit="tlnum" /> ἐν δὲ τῇ ὑπεναντίᾳ ταὐτῷ μέρει τῶν ἄκρων τοῦ μὲν ἀποδεῖν τὸ δʼ ὑπερβάλλειν ἐκεῖ μὲν γὰρ τὰ τρία τοῦ μέσου τρίτον ἐστὶ μέρος, ἐνταῦθα δὲ τὰ δʼ καὶ τὰ βʼ τῶν ἄκρων ἑκάτερον ἑκατέρου· ὅθεν ὑπεναντία κέκληται. ταύτην δʼ ἁρμονικὴν <pb xml:id="v.6.p.190" /> ὀνομάζουσιν, ὅτι τοῖς ὅροις τὰ πρῶτα σύμφωνα <milestone n="1019e" unit="stephpage" xml:id="stephpage-1019e" /> παρέχεται, τῷ μὲν μεγίστῳ πρὸς τὸν ἐλάχιστον τὸ <figure /> διὰ πασῶν τῷ δὲ μεγίστῳ πρὸς τὸν μέσον τὸ διὰ πέντε, τῷ δὲ μέσῳ πρὸς τὸν ἐλάχιστον τὸ διὰ τεσσάρων <milestone n="5" unit="tlnum" /> ὅτι τοῦ μεγίστου τῶν ὅρων κατὰ νήτην <pb xml:id="v.6.p.191" /> τιθεμένου τοῦ δʼ ἐλαχίστου καθʼ ὑπάτην, ὁ μέσος γίγνεται ὁ κατὰ μέσην, πρὸς μὲν τὸν μέγιστον τὸ διὰ πέντε ποιοῦσαν πρὸς δὲ τὸν ἐλάχιστον τὸ διὰ τεσσάρων ὥστε γίγνεσθαι τὰ ὀκτὼ κατὰ τὴν <milestone n="5" unit="tlnum" /> μέσην τὰ δὲ δώδεκα κατὰ νήτην τὰ δʼ ἓξ καθʼ ὑπάτην. </p> </div>
+<div n="16" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">τὸν δὲ τρόπον, ᾧ λαμβάνουσι τὰς εἰρημένας μεσότητας, ἁπλῶς καὶ σαφῶς Εὔδωρος ἀποδείκνυσι. σκόπει δὲ πρότερον ἐπὶ τῆς ἀριθμητικῆς. ἂν γὰρ <milestone n="10" unit="tlnum" /> ἐκθεὶς τοὺς ἄκρους λάβῃς ἑκατέρου τὸ ἥμισυ μέρος καὶ συνθῇς, ὁ συντεθεὶς ἔσται μέσος ἔν τε τοῖς <milestone n="1019f" unit="stephpage" xml:id="stephpage-1019f" /> διπλασίοις καὶ τοῖς τριπλασίοις ὁμοίως. ἐπὶ δὲ τῆς ὑπεναντίας, ἐν μὲν τοῖς διπλασίοις ἂν τοὺς ἄκρους ἐκθεὶς τοῦ μὲν ἐλάττονος τὸ τρίτον τοῦ δὲ μείζονος <milestone n="15" unit="tlnum" /> τὸ ἥμισυ λάβῃς, ὁ συντεθεὶς γίγνεται μέσος· ἐν δὲ τοῖς τριπλασίοις ἀνάπαλιν, τοῦ μὲν ἐλάττονος ἥμισυ δεῖ λαβεῖν τοῦ δὲ μείζονος τρίτον· ὁ γὰρ συντεθεὶς οὕτω γίγνεται μέσος. ἔστω γὰρ ἐν τριπλασίῳ λόγῳ τὰ σʼ ἐλάχιστος ὅρος τὰ δʼ ιηʼ μέγιστος· ὁὲν οὖν <milestone n="20" unit="tlnum" /> τῶν σʼ τὸ ἥμισυ λαβὼν τὰ τρία καὶ τῶν ὀκτὼ καὶ δέκα τὸ τρίτον τὰ σʼ συνθῇς, ἕξεις τὸν ἐννέα ταὐτῷ μέρει τῶν ἄκρων ὑπερέχοντα καὶ ὑπερεχόμενον. <milestone n="1020a" unit="stephpage" xml:id="stephpage-1020a" /> οὓτω μὲν αἱ μεσότητες λαμβάνονται. δεῖ δʼ αὐτὰς ἐκεῖ παρεντάξαι καὶ ἀναπληρῶσαι τὰ διπλάσια καὶ <milestone n="25" unit="tlnum" /> τριπλάσια διαστήματα. τῶν δʼ ἐκκειμένων ἀριθμῶν οἱ μὲν οὐδʼ ὅλως μεταξὺ χώραν ἔχουσιν οἱ δʼ οὐχ <pb xml:id="v.6.p.192" /> ἱκανὴν αὔξοντες οὖν αὐτούς, τῶν αὐτῶν λόγων διαμενόντων, ὑποδοχὰς ποιοῦσιν ἀρκούσας ταῖς εἰρημέναις μεσότησι. καὶ πρῶτον μὲν ἐλάχιστον ἀντὶ τοῦ ἑνὸς τὰ ἓξ θέντες, ἐπεὶ πρῶτος ἥμισύ τε καὶ <milestone n="5" unit="tlnum" /> τρίτον ἔχει μέρος, ἅπαντας ἑξαπλασίους τοὺς ὑποτεταγμένους ἐποίησαν, ὡς ὑπογέγραπται, δεχομένους <figure /> τὰς μεσότητας ἀμφοτέρας καὶ τοῖς διπλασίοις καὶ τοῖς τριπλασίους διαστήμασιν. εἰρηκότος δὲ τοῦ Πλάτωνος ἡμιολίων δὲ διαστάσεων καὶ ἐπιτρίτων <milestone n="10" unit="tlnum" /> καὶ ἐπογδόων γενομένων, ἐκ τούτων τῶν δεσμῶν <milestone n="1020b" unit="stephpage" xml:id="stephpage-1020b" /> ἐν ταῖς πρόσθεν διαστάσεσι τῷ τοῦ ἐπογδόου <pb xml:id="v.6.p.193" /> διαστήματι τὰ ἐπίτριτα πάντα συνεπληροῦτο, λείπων αὐτῶν ἑκάστου μόριον, τῆς δὲ τοῦ μορίου ταύτης διαστάσεως λειφθείσης ἀριθμοῦ πρὸς ἀριθμὸν ἐχούσης τοὺς ὅρους σʼ καὶ νʼ καὶ σʼ πρὸς γʼ καὶ μʼ <milestone n="5" unit="tlnum" /> καὶ σʼ διὰ ταύτην τὴν λέξιν ἠναγκάζοντο πάλιν τοὺς ἀριθμοὺς ἐπανάγειν καὶ μείζονας ποιεῖν. ἔδει μὲν γὰρ ἐφεξῆς ἐπόγδοα γίγνεσθαι δύο· τῆς δʼ ἑξάδος οὔτʼ αὐτόθεν ἐπόγδοον ἐχούσης, εἴ τε <milestone n="1020c" unit="stephpage" xml:id="stephpage-1020c" /> τέμνοιτο, κερματιζομένων εἰς μόρια τῶν μονάδων, <milestone n="10" unit="tlnum" /> δυσθεωρήτου τῆς μαθήσεως ἐσομένης, αὐτὸ τὸ πρᾶγμα τὸν πολλαπλασιασμὸν ὑπηγόρευσεν, ὥσπερ ἐν ἁρμονικῇ μεταβολῇ τοῦ διαγράμματος ὅλου συνεπιτεινομένου τῷ πρώτῳ τῶν ἀριθμῶν. ὁ μὲν οὖν Εὔδωρος ἐπακολουθήσας Κράντορι πρῶτον ἔλαβε τὸν <milestone n="15" unit="tlnum" /> τπδʼ, ὃς γίγνεται τοῦ ἓξ ἐπὶ τὰ ξδʼ πολλαπλασιασθέντος ἐπηγάγετο δʼ αὐτοὺς ὁ τῶν ξδʼ ἀριθμὸς ἐπόγδοον ἔχων τὸν οβʼ. τοῖς δʼ ὑπὸ τοῦ Πλάτωνος λεγομένοις συμφωνότερόν ἐστιν ὑποθέσθαι τὸ ἥμισυ <milestone n="1020d" unit="stephpage" xml:id="stephpage-1020d" /> τούτου γὰρ τὸ λεῖμμα τὸ τῶν ἐπογδόων ἕξει λόγον <milestone n="20" unit="tlnum" /> ἐν ἀριθμοῖς, οὓς ὁ Πλάτων εἴρηκεν σʼ καὶ νʼ καὶ σʼ πρὸς τρία καὶ μʼ καὶ σʼ, τῶν ἑκατὸν ἐνενήκοντα δύο πρώτων τιθεμένων. ἂν δʼ ὁ τούτου διπλάσιος τεθῇ πρῶτος, ἔσται τὸ λεῖμμα λόγον μὲν ἔχον τὸν αὐτὸν ἀριθμὸν δὲ τὸν διπλάσιον, ὃν ἔχει τὰ φιβʼ <pb xml:id="v.6.p.194" /> πρὸς υπσʼ· γίγνεται γὰρ ἐπίτριτα τῶν μὲν ἑκατὸν ἐνενήκοντα δύο τὰ σνσʼ, τῶν δὲ τπδʼ τὰ φιβʼ. καὶ οὐκ ἄλογος ἡ ἐπὶ τοῦτον ἀναγωγὴ τὸν ἀριθμόν, ἀλλὰ καὶ τοῖς περὶ τὸν Κράντορα παρασχοῦσα τὸ <milestone n="5" unit="tlnum" /> εὔλογον τὰ γὰρ ξδʼ καὶ κύβος ἐστὶν ἀπὸ πρώτου <milestone n="1020e" unit="stephpage" xml:id="stephpage-1020e" /> τετραγώνου καὶ τετράγωνος ἀπὸ πρώτου κύβου· γενόμενος δʼ ἐπὶ τὸν γʼ, πρῶτον ὄντα περισσὸν καὶ πρῶτον τρίγωνον καὶ πρῶτον τέλειον ὄντα καὶ ἡμιόλιον, ἑκατὸν ἐνενήκοντα δύο πεποίηκεν, ἔχοντα <milestone n="10" unit="tlnum" /> καὶ αὐτὸν ἐπόγδοον, ὡς δείξομεν. </p> </div>
+</div>
+</body>
+</text>
+</TEI>

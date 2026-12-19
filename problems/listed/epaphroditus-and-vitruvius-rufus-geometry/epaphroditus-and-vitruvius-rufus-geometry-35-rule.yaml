@@ -1,0 +1,35 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-35-rule
+title: Is the sum of the squares from one up to n the number by itself doubled, with the number added, times one more, the sixth part?
+statement: For every n ≥ 1, 1² + 2² + ... + n² = (2·n·n + n)(n + 1)/6.
+kind: yes-no
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §35
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §35. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    erit X ab asse in se. Aliter ab asse X in se. numerum datum in se
+    fit C. ducis bis, adicis ipsum, fit CCX. hoc ducis per unum plus, et
+    dicis semper partem sexta, fit CCCLXXXV.
+  translation: "Otherwise, from one to ten squared: the given number by itself makes 100; you double it, add the number itself, it makes 210; this you multiply by one more, and always take the sixth part, it makes 385."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard: 1^2 + ... + n^2 = n(n+1)(2n+1)/6 Checked in Lean (OldestOpen.Listed.r4u10.c25_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c25
+  resolution: OldestOpen.Listed.r4u10.c25_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c25_equiv)."

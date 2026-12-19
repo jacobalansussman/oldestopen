@@ -1,0 +1,49 @@
+id: hero-dioptra-c26
+title: How to divide a field into given parts by lines through a given point (a well)?
+statement: For every bounded measurable plane region F of positive area, every point M, every n >= 1 and positive weights w, there are angles a_0<...<a_n=a_0+2pi such that the part of F in the angular sector from M between a_i and a_{i+1} has area w_i/(sum w) times the area of F.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-dioptra). Chapter 35 computes the distance from Alexandria to Rome from the times of a lunar eclipse observed at both places; Neugebauer (1938) identified it with the eclipse of 62 CE, which is the basis for the modern dating of Hero. If chapter 35 is Hero's own, the treatise was written after 62 CE; but …
+source:
+  text: hero-dioptra
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, On the Dioptra
+  locus: ch. 26 (p. 276-278)
+  citation: "Hero of Alexandria, On the Dioptra, ch. 26 (p. 276-278). Edition named in the catalog: Venturi, G. B. Commentari sopra la storia e le teorie dell'ottica. Bologna, 1814 (Italian version). Read in dioptra.schoene-1903.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    κς. Τὸ δοθὲν χωρίον διελεῖν διὰ τοῦ δοθέντος
+    σημείου εἰς τὰ δοθέντα μέρη. ἔστω δὲ τὸ δοθὲν
+    σημεῖον ὥσπερ ὕδρευμα, ἢ ὡς πάντες οἱ τὰς διαιρέσεις
+    λαβόντες τῷ αὐτῷ χρῶνται ὕδατι. ἔστω τὸ δοθὲν
+    χωρίον περιεχόμενον ὑπὸ εὐθειῶν τῶν ΑΒ, ΒΓ Γ∠,
+
+    ∠Ε, ΕΖ, ΖΗ, ΗΘ, ΘΚ, ΚΛ, ΛΑ· ἐὰν γὰρ μὴ
+    ὦσιν αἱ τὸ χωρίον περιέχουσαι εὐθεῖαι, ἀλλʼ ἄτακτός
+    τις γραμμή, ληψόμεθα ἐπʼ αὐτῆς συνεχῆ σημεῖα,
+    ὥστε τὰς μεταξὺ αὐτῶν σύνεγγυς εὐθείας εἶναι. τὸ
+    δὲ δοθὲν σημεῖον ἔστω τὸ Μ, καὶ δέον ἔστω διελεῖν
+
+    εἰς ἑπτὰ ἴσα μέρη τὸ χωρίον διὰ τοῦ Μ σημείου.
+    ἤχθω ἐπὶ τὴν ΑΒ κάθετος ἡ ΜΝ διὰ τῆς διόπτρας,
+    2 suppl. Vi 5—6 πρὸς τὸ Β 6 τοῦ Χ 7 ἐκτείνομεν
+    8 τὸ Υ 9 θησωμεν 10 τῆς ΒΚΘ ὑπάρχει: corr. Vi
+    14 ἐπαυτὰσ: correxi 18 [ἢ] delevi dubi …
+  translation: "Ch. 26: To divide the given field through the given point into given parts; let the point be like a well, so that all who take the divisions use the same water. Let the field be bounded by straight lines AB, ..., ΛA (if by an irregular line, take points on it close enough that the lines between are nearly straight); to divide it into seven equal parts through the point M."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, using ch. 29 Checked in Lean (OldestOpen.Listed.r3u34.c09_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c09
+  resolution: OldestOpen.Listed.r3u34.c09_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted this statable division by lines through a given point (R13); added the blind statement as main def (given parts general, seven the example, R3) and proved it. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u34.c09_equiv).'

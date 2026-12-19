@@ -1,0 +1,38 @@
+id: euclid-elements-x-112
+title: What breadth does the square on a rational line make when applied to a binomial?
+statement: For a rational line r and a binomial with terms a > b (rational, commensurable in square only), r²/(a+b) = a' − b' where a', b' are apotome terms, a' commensurable in length with a, b' with b, a'/b' = a/b, and the apotome a' − b' has order k exactly when the binomial a + b has order k.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg X.112
+  citation: "Euclid, Elements (Books I-XIII), Heiberg X.112. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    τὸ ἀπὸ ῥητῆς παρὰ τὴν ἐκ δύο ὀνομάτων παραβαλλόμενον
+    πλάτος ποιεῖ ἀποτομήν, ἧς τὰ ὀνόματα σύμμετρά
+    ἐστι τοῖς τῆς ἐκ δύο ὀνομάτων ὀνόμασι καὶ ἔτι ἐν τῷ
+    αὐτῷ λόγῳ, καὶ ἔτι ἡ γινομένη ἀποτομὴ τὴν αὐτὴν ἕξει
+
+    τάξιν τῇ ἐκ δύο ὀνομάτων.
+  translation: The square on a rational straight line, applied to the binomial, produces as breadth an apotome whose terms are commensurable with the terms of the binomial and moreover in the same ratio; and moreover the apotome so arising will have the same order as the binomial.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg X.112). Checked in Lean (OldestOpen.Listed.r3u01.c27_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u01.c27
+  resolution: OldestOpen.Listed.r3u01.c27_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. a' = c·a, b' = c·b with c = r²/(a²−b²) rational. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u01.c27_equiv)."

@@ -1,0 +1,43 @@
+id: jiuzhang-suanshu-rule-hefen
+title: Is the sum of fractions the cross-multiplied numerators added over the product of the denominators?
+statement: For n ≥ 2 fractions with positive numerators, the sum equals (sum of cross products)/(product of denominators), which equals quotient plus remainder over the divisor; with equal denominators the numerators add directly.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 9
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 9. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰母互乘子并以爲實母相乘爲法〈母互〉
+    　　〈乘子約而言之者其分麄繁而言之者其分細雖則麄細有殊然其實一也衆分錯〉
+    　　〈雜非細不㑹乗而散之所以通之通之則可并也凡母互乘子謂之齊羣母相乘謂〉
+    　　〈之同同者相與通同共一母也齊者子與母齊勢不可失本數也方以類聚物以羣〉
+    [Page 0390/16]
+    　　〈分數同類者無遠數異類者無近遠而通體者雖異位而相從也近而殊形者雖同〉
+    　　〈列而相違也然則齊同之術要矣錯綜度數動之則諧其猶佩觽解結無往而不理〉
+    　　〈焉乘以散之約以聚之齊同以通之此其算之綱紀乎其一術者可令母除爲率率〉
+    　　〈乘子爲齊〉實如法而一不滿法者以法命之〈今欲〉
+    　　〈求其實故齊其子又同其母令如母而一其餘以等數約之卽得所謂同法爲母實〉
+    　　〈餘爲子皆從此例〉其母同者直相從之
+  translation: "Rule: the denominators multiply the numerators crosswise; add for the dividend; the denominators multiplied together are the divisor; divide; what does not fill the divisor is named by the divisor. Where the denominators are equal, add them directly."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u43.c41_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c41
+  resolution: OldestOpen.Listed.r3u43.c41_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Main includes the asserted remainder clause and the equal-denominator rule for any number of fractions with positive numerators; blind omits the remainder clause and allows zero numerators (R10, R2). A fresh independent statement is still needed.'

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title>Busiris</title>        
+        <author>Isocrates</author>
+        <editor role="translator">Larue Van Hook</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>Elli Mylonas</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="1996">Perseus 2.0</date>
+        <idno type="filename">tlg0010.tlg010.perseus-eng2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Isocrates</author>
+            <title>Isocrates</title>
+            <editor role="translator">Larue Van Hook</editor>
+            <imprint>             
+              <pubPlace>Cambridge, MA</pubPlace>
+              <pubPlace>London, UK</pubPlace>
+              <publisher>Harvard University Press</publisher>
+              <publisher>William Heinemann Ltd.</publisher>
+              <biblScope unit="volume">3</biblScope>
+              <date type="printing">1945</date>
+            </imprint>
+          </monogr><series><title>Loeb Classical Library</title></series>  
+          <ref target="https://archive.org/details/isocrateswitheng03isocuoft/page/102/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+      </refsDecl>
+      <refsDecl>
+        <refState n="chunk context" unit="section"/>
+      </refsDecl>
+        <refsDecl xml:id="CTS">
+      <citeStructure match="/TEI/text/body" use="@xml:base">
+        <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </refsDecl>
+</encodingDesc>
+    
+    <profileDesc>
+      <langUsage>
+        <language ident="eng">English </language>
+        <language ident="grc">Greek </language>
+      </langUsage>
+
+      <textClass xml:id="gen.epideictic">
+        <keywords>
+          <term>Epideictic</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.prosecution">
+        <keywords>
+          <term>Forensic Prosecution</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.defense">
+        <keywords>
+          <term>Forensic Defense</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.estate.claim">
+        <keywords>
+          <term>Claim against an Estate</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2025-10-31" who="Lisa Cerrato">fixes to header such as titles, pub statement, refs decl and change log; fixes to lang attributes and notes</change>
+      <change when="2014-10-01" who="Stella Dee">edited markup</change>
+      <change when="2014-07" who="Stella Dee">split speeches and converted to unicode</change>  
+      <change when="2011-09-22" who="lcerrato"> fixed bibl to Aesch. Seven 1</change>
+      <change when="2010-06-16" who="lcerrato"> fixed bibls for Plut. Mor. to correct work title</change>
+      <change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+      <change when="2009-08-03" who="student">fixed Aristot. Nic. Eth. reference - zr</change>
+      <change when="2009-07-23" who="student">fixed section numbers - zr</change>
+      <change when="2009-06-26" who="student">fixed bibl errors - zr</change>
+      <change when="2009-06-24" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-19" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-11" who="student">fixed bibl errors - zr</change>
+      <change when="2009-06-11" who="rsingh04">fixed section error</change>
+      <change when="2009-05-19" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-04-29" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-04-17" who="lcerrato">fixing bad bibls</change>
+      <change when="2009-04-03" who="lcerrato">fixing bad bibl refs</change>
+      <change when="2009-03-02" who="rsingh04">fixed date, dateRange and dateStruct tags</change>
+      <change when="2009-02-05" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-01-07" who="lcerrato">fixed bibl refs to Bacchylides</change>
+      <change when="2008-12-18" who="lcerrato">fixing typos</change>
+      <change when="2008-11-19" who="lcerrato">fixed bad refs to Aristot. Nic. Eth. and Solon</change>
+      <change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+      <change when="2005-08-01" who="packel">split up letters and speeches</change>
+      <change when="2005-07-25" who="packel">Converted to XML</change>	
+      <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+      <change when="2001-10-09" who="dasmith">Fixed instances of zero for capital O.</change>
+      <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+      <change when="2000-03-01" who="dasmith">Only look up speeches in the orat. subdoc.</change>
+      <change when="2000-03-01" who="dasmith">Converted to TEI P3. Wrap letters in DIV1 so we can cite them as "L. 4.3" within document.</change>
+      <change when="2000-03" who="David Smith"/>
+      <change when="1992-10" who="David Smith">Fixed the notes, mostly citations</change>
+      <change when="1992-06" who="W. Merrill">put speeches in numerical order. Consolidated files.</change>
+      <change when="1992-04" who="W. Merrill">Put bios and intros to speeches into separate files. Change markup in accordance with orator dtd</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (isocrates-on-mathematical-education): Isocrates, Busiris (Or. 11) 21-24, in L. Van Hook's English translation (Loeb Classical Library, Isocrates vol. III, 1945), as encoded by the Perseus Digital Library (canonical-greekLit tlg0010.tlg010.perseus-eng2). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition or translation div are copied from source lines 136-138, and the matching closing tags were added, so the excerpt is well-formed; the section divs are copied verbatim from the source lines marked below. -->
+  <text xml:lang="eng">
+    <body xml:base="urn:cts:greekLit:tlg0010.tlg010.perseus-eng2">
+      <div n="urn:cts:greekLit:tlg0010.tlg010.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 328-360 -->
+      <div n="21" subtype="section" type="textpart">
+        <p> Furthermore, the cultivation of practical wisdom may also reasonably be attributed to
+          Busiris. For example, he saw to it that from the revenues of the sacrifices the priests
+          should acquire affluence, but self-control through the purifications prescribed by the
+          laws, and leisure by exemption from the hazards of fighting and from all work. </p>
+      </div>
+      <div n="22" subtype="section" type="textpart">
+        <p>And the priests, because they enjoyed such conditions of life, discovered for the body
+          the aid which the medical art affords<note resp="editor">Cf. <bibl
+              n="Hdt. 2.84">Hdt. 2.84</bibl> and <bibl n="Hdt. 3.129">Hdt. 3.129</bibl>.</note>, not
+          that which uses dangerous drugs, but drugs of such a nature that they are as harmless as
+          daily food, yet in their effects are so beneficial that all men agree the Egyptians are
+          the healthiest and most long of life among men; and then for the soul they introduced
+          philosophy’s training, a pursuit which has the power, not only to establish laws, but also
+          to investigate the nature of the universe. </p>
+      </div>
+      <div n="23" subtype="section" type="textpart">
+        <p>The older men Busiris appointed to have charge of the most important matters, but the
+          younger he persuaded to forgo all pleasures and devote themselves to the study of the
+          stars, to arithmetic, and to geometry; the value of these sciences<note resp="editor">For the views of Isocrates in regard to the sciences see <bibl n="Isoc. 12.26"
+              >Isoc. 12.26-27</bibl>.</note> some praise for their utility in certain ways, while
+          others attempt to demonstrate that they are conducive in the highest measure to the
+          attainment of virtue. </p>
+      </div>
+      <div n="24" subtype="section" type="textpart">
+        <p> The piety of the Egyptians and their worship of the gods are especially deserving of
+          praise and admiration. For all persons who have so bedizened themselves as to create the
+          impression that they possess greater wisdom, or some other excellence, than they can
+          rightly claim, certainly do harm to their dupes; but those persons who have so championed
+          the cause of religion that divine rewards and punishments are made to appear more certain
+          than they prove to be, such men, I say, benefit in the greatest measure the lives of men.
+        </p>
+      </div>
+</div>
+</body>
+</text>
+</TEI>

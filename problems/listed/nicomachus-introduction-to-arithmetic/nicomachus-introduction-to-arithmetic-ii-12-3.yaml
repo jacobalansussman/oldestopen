@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-12-3
+title: What does a triangle added to a square make?
+statement: For every k >= 4 and n >= 2, the (k+1)-gonal number of side n is the k-gonal of side n plus the triangle of side n-1.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.12.3-4 (p.82-83)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.12.3-4 (p.82-83). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    τριγώνους ποιῆσαι· καὶ πάλιν παντὶ τετραγώνῳ
+    σχήματι τρίγωνον προςζευχθὲν ὁθενοῦν πεντάγωνον
+    ποιεῖ, οἷον τῷ δ τετραγώνῳ ὁ α τρίγωνος προςζευχθεὶς
+
+    τὸν ε πεντάγωνον ποιεῖ καὶ τῷ θ τῷ ἑξῆς ὁ
+    ἑξῆς προςτεθείς, δηλονότι ὁ γ, πεντάγωνον τὸν ιβ
+    ποιεῖ, τῷ δὲ ιϛ ὄντι ἀκολούθῳ ὁ Ϛ ἀκόλουθος ἐπισυντεθεὶς
+    τὸν κβ ἀκόλουθον ἀποδίδωσιν καὶ τῷ κε
+    3. Ηocce sclema codicis G:
+    τετράγωνον εἰς δύο
+    δια- λυόμενον
+    τρί- γωνα.
+    — 5. συνέστη H — 7. με, νε om. H — 9. πα, ρ om.
+    — 10. ἐθέλοις C — 12. αὐτοῦ S — 14. τρίγωνον σχῆμα
+    συζευχθέν — πρωτάγωνον G1 — 15. δ] τετάρτῳ G —
+    προςζευχθεὶς] προςτεθεὶς S συντεθεὶς — 16. ε om.
+    — 16 17. ὁ ἑξῆς om. P τῷ ἑξ. τῶ θ ὁ ἑξ. τρίτος προςτε
+    θεὶς τὸν ἑξῆς πενταγ. ιβ S τῷ ἑξῆς τρίγωνος ὁ γ …
+  translation: "A triangle joined to any square figure makes a pentagon: 1 joined to 4 makes 5, 3 to 9 makes 12, 6 to 16 makes 22, 10 to 25 makes 35, and always so; triangles added likewise to pentagons give hexagons, to these heptagons, then octagons, forever."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: P(k+1,n) = P(k,n) + T(n-1) Checked in Lean (OldestOpen.Listed.r3u40.c22_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c22
+  resolution: OldestOpen.Listed.r3u40.c22_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c22_equiv)."

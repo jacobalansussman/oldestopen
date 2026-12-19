@@ -1,0 +1,48 @@
+id: euclid-i-prop-05
+title: "In isosceles triangles, are the angles at the base, and those under the base, equal?"
+statement: |
+  In a triangle ABC with AB = AC (two sides equal, the third unrestricted), the angles at the base are equal, ∠ABC =
+  ∠ACB; and if the equal sides AB and AC are produced beyond B and C to any points D and E, the angles under the
+  base are equal, ∠CBD = ∠BCE.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.5"
+  citation: "Euclid, Elements I.5, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 5, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), pp. 251-252."
+  witness: null
+  original: |
+    τῶν ἰσοσκελῶν τριγώνων αἱ πρὸς τῇ βάσει γωνίαι ἴσαι ἀλλήλαις εἰσίν, καὶ προσεκβληθεισῶν τῶν ἴσων εὐθειῶν αἱ ὑπὸ τὴν βάσιν γωνίαι ἴσαι ἀλλήλαις ἔσονται.
+  translation: |
+    In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The words translate directly, but the domain of τῶν ἰσοσκελῶν τριγώνων has two readings. (A) Def. 20 defines the
+    isosceles triangle as 'that which has two of its sides alone equal' (τὸ τὰς δύο μόνας ἴσας ἔχον πλευράς), which
+    excludes the equilateral triangle; this is the Lean statement Prop05_def20, which follows from the entry's
+    statement. (B) Euclid's own use, which the entry follows: the setting-out of I.5 asks only that AB = AC; in
+    IV.15 Euclid applies this enunciation, word for word, to a triangle he has just proved equilateral; and Proclus
+    (262.17-20 Friedlein) calls the triangle ACD of I.7 isosceles from AC = AD alone. The two independent
+    formalizers split on exactly this point.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.5 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, pp. 251-252); it uses only AB = AC, so it proves the entry under either reading."
+  year: null
+  note: |
+    Euclid's proof rests on I.4 (superposition). The Lean proof uses Mathlib's pons asinorum, and each angle under
+    the base is supplementary to a base angle (I.13).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop05
+  resolution: OldestOpen.Euclid.BookI.Prop05_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Both parts of the enunciation are one sentence about one triangle, so they are one entry. The reading with Def.
+  20's 'alone' (BC ≠ AB added) is proved in Lean as Prop05_def20_true.

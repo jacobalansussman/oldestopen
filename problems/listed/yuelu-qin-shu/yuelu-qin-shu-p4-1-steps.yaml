@@ -1,0 +1,32 @@
+id: "yuelu-qin-shu-p4-1-steps"
+title: "Working: Weight units: 24 zhu = 1 liang, 384 zhu = 1 jin, 11520 zhu = 1 jun, 480 liang = 1 jun, 16 liang = 1 …"
+statement: "Each of these steps, as the text states it, holds: (1) 三百八十四朱一斤 [24*16 = 384]; (2) 萬一千五百廿朱一鈞 [384*30 = 11520]; (3) 四百八十兩一鈞 [16*30 = 480]; (4) 四萬六千八十朱一石 [11520*4 = 46080]; (5) 千九百廿兩一石 [480*4 = 1920]; (6) 百廿斤一石 [30*4 = 120]."
+kind: "yes-no"
+date:
+  earliest: -250
+  latest: -206
+  note: "Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …"
+source:
+  text: "yuelu-qin-shu"
+  author: null
+  work: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers)"
+  locus: "Zhou-Dauben 2025 Problem 4.1, slip 79(0646)-81(0303)"
+  citation: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers), Zhou-Dauben 2025 Problem 4.1, slip 79(0646)-81(0303). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011."
+  witness: "The bamboo slips themselves."
+  original: "廿四朱(銖)一兩，79(0646)壹三百八十四朱(銖)一斤，79(0646)貳 萬一千五百廿朱(銖)一鈞，79(0646)叁四\n  百八十兩一鈞,79(0646)肆 十六兩一斤 ，80(0458)壹丗斤一鈞，80(0458)貳四鈞一石。80(0458)叁四萬六千八十\n  朱(銖)一石，81(0303)壹千九百廿兩一石，81(0303)貳百廿斤一石。81(0303)叁"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YueluQinShu.r026_steps_true)."
+  year: null
+  note: "Problem: Weight units: 24 zhu = 1 liang, 384 zhu = 1 jin, 11520 zhu = 1 jun, 480 liang = 1 jun, 16 liang = 1 jin, 30 jin = 1 jun, 4 jun = 1 shi, 46080 zhu, 1920 liang, 120 jin = 1 shi."
+lean:
+  statement: "OldestOpen.Calc.YueluQinShu.r026_steps"
+  resolution: "OldestOpen.Calc.YueluQinShu.r026_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "10 equivalences; steps check them against 24 zhu/liang, 16 liang/jin, 30 jin/jun, 4 jun/shi Listed by one reader in December 2026; the attribution and the status have not been checked independently."

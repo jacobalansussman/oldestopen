@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">τὰ Μετὰ τὰ Φυσικά</title>
+				<author>Aristotle</author>
+				<editor>William David Ross</editor>
+				
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>William Merrill</name>
+					<name>Elli Mylonas</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+			</titleStmt>
+			
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date type="release" when="1996" cert="high">Perseus 2.0</date>
+				<idno type="filename">tlg0086.tlg025.perseus-grc2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title>Aristotle's Metaphysics</title>
+						<author>Aristotle</author>
+						<editor>William David Ross</editor>
+						<imprint>
+							<publisher>Clarendon Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<date type="printing">1924</date>
+						</imprint>
+						<biblScope unit="volume">1-2</biblScope>
+					</monogr>
+					<series>
+						<title>Oxford Classical Texts</title>
+					</series>
+					<ref target="https://archive.org/details/aristotlesmetaph0001aris/page/n171/mode/2up">Internet Archive</ref>
+					<ref target="https://archive.org/details/aristotlesmetaph0002aris/page/n13/mode/2up">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<!--<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book and chapter and section.</p>
+</cRefPattern>-->
+				<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and section.</p>
+				</cRefPattern>
+				<cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p>
+				</cRefPattern>
+			</refsDecl>
+			
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek </language>
+				<language ident="eng">English </language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2024-03-20" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+			<change when="2011-01-01" who="gcrane">QUOTE tags added; DEL tags added; ADD tags added; GAP entities added</change>
+			<change when="2010-06-16" who="rsingh04">cleaned up bad place tags in a few texts and cleaned up the document format</change>
+			<change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+			<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+			<change when="2009-05-27" who="rsingh04">added cvs log keyword</change>
+			<change when="1993" who="wpm">Tagged in conformance with Prose.g dtd.</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Aristotle, Metaphysics B.2 only (Perseus book 3, section 2 = Bekker 996a18-998a19), the whole chapter copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml; it contains Protagoras's objection to the geometers at 997b35-998a4. The rest of the work is omitted; the closing tags at the end were added. -->
+	
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: opening tag of book 3 (B); source lines 143-143; last page/section milestone before this point: <milestone unit="page" resp="Bekker" n="995a"/>; last milestone before this point: <milestone resp="Bekker" unit="line" n="20"/> -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" n="3">
+<!-- Oldest Open excerpt: book=3/section=2 (B.2); source lines 146-148; last page/section milestone before this point: <milestone unit="page" resp="Bekker" n="996a"/>; last milestone before this point: <milestone resp="Bekker" unit="line" n="15"/> -->
+	
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2:3" n="2">
+<p rend="align(indent)">πρῶτον μὲν οὖν περὶ ὧν πρῶτον εἴπομεν, πότερον μιᾶς ἢ πλειόνων ἐστὶν ἐπιστημῶν θεωρῆσαι πάντα τὰ γένη τῶν <milestone resp="Bekker" unit="line" n="20"/>αἰτίων. μιᾶς μὲν γὰρ ἐπιστήμης πῶς ἂν εἴη μὴ ἐναντίας οὔσας τὰς ἀρχὰς γνωρίζειν; ἔτι δὲ πολλοῖς τῶν ὄντων οὐχ ὑπάρχουσι πᾶσαι· τίνα γὰρ τρόπον οἷόν τε κινήσεως ἀρχὴν εἶναι τοῖς ἀκινήτοις ἢ τὴν τἀγαθοῦ φύσιν, εἴπερ ἅπαν ὃ ἂν ᾖ ἀγαθὸν καθʼ αὑτὸ καὶ διὰ τὴν αὑτοῦ φύσιν τέλος ἐστὶν <milestone resp="Bekker" unit="line" n="25"/>καὶ οὕτως αἴτιον ὅτι ἐκείνου ἕνεκα καὶ γίγνεται καὶ ἔστι τἆλλα, τὸ δὲ τέλος καὶ τὸ οὗ ἕνεκα πράξεώς τινός ἐστι τέλος, αἱ δὲ πράξεις πᾶσαι μετὰ κινήσεως; ὥστʼ ἐν τοῖς ἀκινήτοις οὐκ ἂν ἐνδέχοιτο ταύτην εἶναι τὴν ἀρχὴν οὐδʼ εἶναί τι αὐτοαγαθόν. διὸ καὶ ἐν τοῖς μαθήμασιν οὐθὲν δείκνυται διὰ <milestone resp="Bekker" unit="line" n="30"/>ταύτης τῆς αἰτίας, οὐδʼ ἔστιν ἀπόδειξις οὐδεμία διότι βέλτιον ἢ χεῖρον, ἀλλʼ οὐδὲ τὸ παράπαν μέμνηται οὐθεὶς οὐθενὸς τῶν τοιούτων, ὥστε διὰ ταῦτα τῶν σοφιστῶν τινὲς οἷον Ἀρίστιππος προεπηλάκιζεν αὐτάς· ἐν μὲν γὰρ ταῖς ἄλλαις τέχναις, καὶ ταῖς βαναύσοις, οἷον ἐν τεκτονικῇ καὶ σκυτικῇ, διότι <milestone resp="Bekker" unit="line" n="35"/>βέλτιον ἢ χεῖρον λέγεσθαι πάντα, τὰς δὲ μαθηματικὰς οὐθένα ποιεῖσθαι λόγον περὶ ἀγαθῶν καὶ κακῶν. <milestone unit="page" resp="Bekker" n="996b"/> <milestone resp="Bekker" unit="line" n="1"/>—ἀλλὰ μὴν εἴ γε πλείους ἐπιστῆμαι τῶν αἰτίων εἰσὶ καὶ ἑτέρα ἑτέρας ἀρχῆς, τίνα τούτων φατέον εἶναι τὴν ζητουμένην, ἢ τίνα μάλιστα τοῦ πράγματος τοῦ ζητουμένου ἐπιστήμονα τῶν ἐχόντων <milestone resp="Bekker" unit="line" n="5" />αὐτάς; ἐνδέχεται γὰρ τῷ αὐτῷ πάντας τοὺς τρόπους τοὺς τῶν αἰτίων ὑπάρχειν, οἷον οἰκίας ὅθεν μὲν ἡ κίνησις ἡ τέχνη καὶ ὁ οἰκοδόμος, οὗ δʼ ἕνεκα τὸ ἔργον, ὕλη δὲ γῆ καὶ λίθοι, τὸ δʼ εἶδος ὁ λόγος. ἐκ μὲν οὖν τῶν πάλαι διωρισμένων τίνα χρὴ καλεῖν τῶν ἐπιστημῶν σοφίαν ἔχει λόγον ἑκάστην <milestone resp="Bekker" unit="line" n="10"/>προσαγορεύειν· ᾗ μὲν γὰρ ἀρχικωτάτη καὶ ἡγεμονικωτάτη καὶ ᾗ ὥσπερ δούλας οὐδʼ ἀντειπεῖν τὰς ἄλλας ἐπιστήμας δίκαιον, ἡ τοῦ τέλους καὶ τἀγαθοῦ τοιαύτη (τούτου γὰρ ἕνεκα τἆλλα), ᾗ δὲ τῶν πρώτων αἰτίων καὶ τοῦ μάλιστα ἐπιστητοῦ διωρίσθη εἶναι, ἡ τῆς οὐσίας ἂν εἴη τοιαύτη· πολλαχῶς γὰρ <milestone resp="Bekker" unit="line" n="15"/>ἐπισταμένων τὸ αὐτὸ μᾶλλον μὲν εἰδέναι φαμὲν τὸν τῷ εἶναι γνωρίζοντα τί τὸ πρᾶγμα ἢ τῷ μὴ εἶναι, αὐτῶν δὲ τούτων ἕτερον ἑτέρου μᾶλλον, καὶ μάλιστα τὸν τί ἐστιν ἀλλʼ οὐ τὸν πόσον ἢ ποῖον ἢ τί ποιεῖν ἢ πάσχειν πέφυκεν. ἔτι δὲ καὶ ἐν τοῖς ἄλλοις τὸ εἰδέναι ἕκαστον καὶ ὧν ἀποδείξεις <milestone resp="Bekker" unit="line" n="20"/>εἰσί, τότʼ οἰόμεθα ὑπάρχειν ὅταν εἰδῶμεν τί ἐστιν (οἷον τί ἐστι τὸ τετραγωνίζειν, ὅτι μέσης εὕρεσις· ὁμοίως δὲ καὶ ἐπὶ τῶν ἄλλων), περὶ δὲ τὰς γενέσεις καὶ τὰς πράξεις καὶ περὶ πᾶσαν μεταβολὴν ὅταν εἰδῶμεν τὴν ἀρχὴν τῆς κινήσεως· τοῦτο δʼ ἕτερον καὶ ἀντικείμενον τῷ τέλει, ὥστʼ ἄλλης ἂν <milestone resp="Bekker" unit="line" n="25"/>δόξειεν ἐπιστήμης εἶναι τὸ θεωρῆσαι τῶν αἰτίων τούτων ἕκαστον.—ἀλλὰ μὴν καὶ περὶ τῶν ἀποδεικτικῶν ἀρχῶν, πότερον μιᾶς ἐστὶν ἐπιστήμης ἢ πλειόνων, ἀμφισβητήσιμόν ἐστιν (λέγω <milestone resp="Bekker" unit="line" n="28"/>δὲ ἀποδεικτικὰς τὰς κοινὰς δόξας ἐξ ὧν ἅπαντες δεικνύουσιν) οἷον ὅτι πᾶν ἀναγκαῖον ἢ φάναι ἢ ἀποφάναι, καὶ <milestone resp="Bekker" unit="line" n="30"/>ἀδύνατον ἅμα εἶναι καὶ μὴ εἶναι, καὶ ὅσαι ἄλλαι τοιαῦται προτάσεις, πότερον μία τούτων ἐπιστήμη καὶ τῆς οὐσίας ἢ ἑτέρα, κἂν εἰ μὴ μία, ποτέραν χρὴ προσαγορεύειν τὴν ζητουμένην νῦν. μιᾶς μὲν οὖν οὐκ εὔλογον εἶναι· τί γὰρ μᾶλλον γεωμετρίας ἢ ὁποιασοῦν περὶ τούτων ἐστὶν ἴδιον τὸ ἐπαΐειν; <milestone resp="Bekker" unit="line" n="35"/>εἴπερ οὖν ὁμοίως μὲν ὁποιασοῦν ἐστίν, ἁπασῶν δὲ μὴ ἐνδέχεται, <milestone unit="page" resp="Bekker" n="997a"/> <milestone resp="Bekker" unit="line" n="1"/>ὥσπερ οὐδὲ τῶν ἄλλων οὕτως οὐδὲ τῆς γνωριζούσης τὰς οὐσίας ἴδιόν ἐστι τὸ γιγνώσκειν περὶ αὐτῶν. ἅμα δὲ καὶ τίνα τρόπον ἔσται αὐτῶν ἐπιστήμη; τί μὲν γὰρ ἕκαστον τούτων τυγχάνει ὂν καὶ νῦν γνωρίζομεν (χρῶνται γοῦν ὡς γιγνωσκομένοις <milestone resp="Bekker" unit="line" n="5"/>αὐτοῖς καὶ ἄλλαι τέχναι)· εἰ δὲ ἀποδεικτικὴ περὶ αὐτῶν ἐστί, δεήσει τι γένος εἶναι ὑποκείμενον καὶ τὰ μὲν πάθη τὰ δʼ ἀξιώματʼ αὐτῶν (περὶ πάντων γὰρ ἀδύνατον ἀπόδειξιν εἶναι), ἀνάγκη γὰρ ἔκ τινων εἶναι καὶ περί τι καὶ τινῶν τὴν ἀπόδειξιν· ὥστε συμβαίνει πάντων εἶναι γένος ἕν <milestone resp="Bekker" unit="line" n="10"/>τι τῶν δεικνυμένων, πᾶσαι γὰρ αἱ ἀποδεικτικαὶ χρῶνται τοῖς ἀξιώμασιν.—ἀλλὰ μὴν εἰ ἑτέρα ἡ τῆς οὐσίας καὶ ἡ περὶ τούτων, ποτέρα κυριωτέρα καὶ προτέρα πέφυκεν αὐτῶν; καθόλου γὰρ μάλιστα καὶ πάντων ἀρχαὶ τὰ ἀξιώματά ἐστιν, εἴ τʼ ἐστὶ μὴ τοῦ φιλοσόφου, τίνος ἔσται περὶ αὐτῶν ἄλλου τὸ <milestone resp="Bekker" unit="line" n="15"/>θεωρῆσαι τὸ ἀληθὲς καὶ ψεῦδος;—ὅλως τε τῶν οὐσιῶν πότερον μία πασῶν ἐστὶν ἢ πλείους ἐπιστῆμαι; εἰ μὲν οὖν μὴ μία, ποίας οὐσίας θετέον τὴν ἐπιστήμην ταύτην; τὸ δὲ μίαν πασῶν οὐκ εὔλογον· καὶ γὰρ ἂν ἀποδεικτικὴ μία περὶ πάντων εἴη τῶν συμβεβηκότων, εἴπερ πᾶσα ἀποδεικτικὴ περί <milestone resp="Bekker" unit="line" n="20"/>τι ὑποκείμενον θεωρεῖ τὰ καθʼ αὑτὰ συμβεβηκότα ἐκ τῶν κοινῶν δοξῶν. περὶ οὖν τὸ αὐτὸ γένος τὰ συμβεβηκότα καθʼ αὑτὰ τῆς αὐτῆς ἐστὶ θεωρῆσαι ἐκ τῶν αὐτῶν δοξῶν. περί τε γὰρ ὃ μιᾶς καὶ ἐξ ὧν μιᾶς, εἴτε τῆς αὐτῆς εἴτε ἄλλης, ὥστε καὶ τὰ συμβεβηκότα, εἴθʼ αὗται θεωροῦσιν εἴτʼ <milestone resp="Bekker" unit="line" n="25"/>ἐκ τούτων μία.—ἔτι δὲ πότερον περὶ τὰς οὐσίας μόνον ἡ θεωρία ἐστὶν ἢ καὶ περὶ τὰ συμβεβηκότα ταύταις; λέγω δʼ οἷον, εἰ τὸ στερεὸν οὐσία τίς ἐστι καὶ γραμμαὶ καὶ ἐπίπεδα, πότερον τῆς αὐτῆς ταῦτα γνωρίζειν ἐστὶν ἐπιστήμης καὶ τὰ συμβεβηκότα περὶ ἕκαστον γένος περὶ ὧν αἱ μαθηματικαὶ <milestone resp="Bekker" unit="line" n="30"/> δεικνύουσιν, ἢ ἄλλης. εἰ μὲν γὰρ τῆς αὐτῆς, ἀποδεικτική τις ἂν εἴη καὶ ἡ τῆς οὐσίας, οὐ δοκεῖ δὲ τοῦ τί ἐστιν ἀπόδειξις εἶναι· εἰ δʼ ἑτέρας, τίς ἔσται ἡ θεωροῦσα περὶ τὴν οὐσίαν τὰ συμβεβηκότα; τοῦτο γὰρ ἀποδοῦναι παγχάλεπον.—ἔτι δὲ πότερον τὰς αἰσθητὰς οὐσίας μόνας εἶναι <milestone resp="Bekker" unit="line" n="35"/>φατέον ἢ καὶ παρὰ ταύτας ἄλλας, καὶ πότερον μοναχῶς ἢ πλείω γένη τετύχηκεν ὄντα τῶν οὐσιῶν, <milestone unit="page" resp="Bekker" n="997b"/> <milestone resp="Bekker" unit="line" n="1"/>οἷον οἱ λέγοντες τά τε εἴδη καὶ τὰ μεταξύ, περὶ ἃ τὰς μαθηματικὰς εἶναί φασιν ἐπιστήμας; ὡς μὲν οὖν λέγομεν τὰ εἴδη αἴτιά τε καὶ οὐσίας εἶναι καθʼ ἑαυτὰς εἴρηται ἐν τοῖς πρώτοις λόγοις περὶ <milestone resp="Bekker" unit="line" n="5"/>αὐτῶν· πολλαχῇ δὲ ἐχόντων δυσκολίαν, οὐθενὸς ἧττον ἄτοπον τὸ φάναι μὲν εἶναί τινας φύσεις παρὰ τὰς ἐν τῷ οὐρανῷ, ταύτας δὲ τὰς αὐτὰς φάναι τοῖς αἰσθητοῖς πλὴν ὅτι τὰ μὲν ἀΐδια τὰ δὲ φθαρτά. αὐτὸ γὰρ ἄνθρωπόν φασιν εἶναι καὶ ἵππον καὶ ὑγίειαν, ἄλλο δʼ οὐδέν, παραπλήσιον <milestone resp="Bekker" unit="line" n="10"/>ποιοῦντες τοῖς θεοὺς μὲν εἶναι φάσκουσιν ἀνθρωποειδεῖς δέ· οὔτε γὰρ ἐκεῖνοι οὐδὲν ἄλλο ἐποίουν ἢ ἀνθρώπους ἀϊδίους, οὔθʼ οὗτοι τὰ εἴδη ἄλλʼ ἢ αἰσθητὰ ἀΐδια. ἔτι δὲ εἴ τις παρὰ τὰ εἴδη καὶ τὰ αἰσθητὰ τὰ μεταξὺ θήσεται, πολλὰς ἀπορίας ἕξει· δῆλον γὰρ ὡς ὁμοίως γραμμαί τε παρά τʼ αὐτὰς καὶ <milestone resp="Bekker" unit="line" n="15"/>τὰς αἰσθητὰς ἔσονται καὶ ἕκαστον τῶν ἄλλων γενῶν· ὥστʼ ἐπείπερ ἡ ἀστρολογία μία τούτων ἐστίν, ἔσται τις καὶ οὐρανὸς παρὰ τὸν αἰσθητὸν οὐρανὸν καὶ ἥλιός τε καὶ σελήνη καὶ τἆλλα ὁμοίως τὰ κατὰ τὸν οὐρανόν. καίτοι πῶς δεῖ πιστεῦσαι τούτοις; οὐδὲ γὰρ ἀκίνητον εὔλογον εἶναι, κινούμενον δὲ <milestone resp="Bekker" unit="line" n="20"/>καὶ παντελῶς ἀδύνατον· ὁμοίως δὲ καὶ περὶ ὧν ἡ ὀπτικὴ πραγματεύεται καὶ ἡ ἐν τοῖς μαθήμασιν ἁρμονική· καὶ γὰρ ταῦτα ἀδύνατον εἶναι παρὰ τὰ αἰσθητὰ διὰ τὰς αὐτὰς αἰτίας· εἰ γὰρ ἔστιν αἰσθητὰ μεταξὺ καὶ αἰσθήσεις, δῆλον ὅτι καὶ ζῷα ἔσονται μεταξὺ αὐτῶν τε καὶ τῶν φθαρτῶν. <milestone resp="Bekker" unit="line" n="25"/>ἀπορήσειε δʼ ἄν τις καὶ περὶ ποῖα τῶν ὄντων δεῖ ζητεῖν ταύτας τὰς ἐπιστήμας. εἰ γὰρ τούτῳ διοίσει τῆς γεωδαισίας ἡ γεωμετρία μόνον, ὅτι ἡ μὲν τούτων ἐστὶν ὧν αἰσθανόμεθα ἡ δʼ οὐκ αἰσθητῶν, δῆλον ὅτι καὶ παρʼ ἰατρικὴν ἔσται τις ἐπιστήμη καὶ παρʼ ἑκάστην τῶν ἄλλων μεταξὺ αὐτῆς τε ἰατρικῆς <milestone resp="Bekker" unit="line" n="30"/>καὶ τῆσδε τῆς ἰατρικῆς· καίτοι πῶς τοῦτο δυνατόν; καὶ γὰρ ἂν ὑγιείνʼ ἄττα εἴη παρὰ τὰ αἰσθητὰ καὶ αὐτὸ τὸ ὑγιεινόν. ἅμα δὲ οὐδὲ τοῦτο ἀληθές, ὡς ἡ γεωδαισία τῶν αἰσθητῶν ἐστὶ μεγεθῶν καὶ φθαρτῶν· ἐφθείρετο γὰρ ἂν φθειρομένων.—ἀλλὰ μὴν οὐδὲ τῶν αἰσθητῶν ἂν εἴη μεγεθῶν <milestone resp="Bekker" unit="line" n="35"/>οὐδὲ περὶ τὸν οὐρανὸν ἡ ἀστρολογία τόνδε. <milestone unit="page" resp="Bekker" n="998a"/> <milestone resp="Bekker" unit="line" n="1"/>οὔτε γὰρ αἱ αἰσθηταὶ γραμμαὶ τοιαῦταί εἰσιν οἵας λέγει ὁ γεωμέτρης (οὐθὲν γὰρ εὐθὺ τῶν αἰσθητῶν οὕτως οὐδὲ στρογγύλον· ἅπτεται γὰρ τοῦ κανόνος οὐ κατὰ στιγμὴν ὁ κύκλος ἀλλʼ ὥσπερ Πρωταγόρας ἔλεγεν ἐλέγχων τοὺς γεωμέτρας) , οὔθʼ αἱ κινήσεις καὶ <milestone resp="Bekker" unit="line" n="5"/>ἕλικες τοῦ οὐρανοῦ ὅμοιαι περὶ ὧν ἡ ἀστρολογία ποιεῖται τοὺς λόγους, οὔτε τὰ σημεῖα τοῖς ἄστροις τὴν αὐτὴν ἔχει φύσιν. εἰσὶ δέ τινες οἵ φασιν εἶναι μὲν τὰ μεταξὺ ταῦτα λεγόμενα τῶν τε εἰδῶν καὶ τῶν αἰσθητῶν, οὐ μὴν χωρίς γε τῶν αἰσθητῶν ἀλλʼ ἐν τούτοις· οἷς τὰ συμβαίνοντα ἀδύνατα πάντα <milestone resp="Bekker" unit="line" n="10"/>μὲν πλείονος λόγου διελθεῖν, ἱκανὸν δὲ καὶ τὰ τοιαῦτα θεωρῆσαι. οὔτε γὰρ ἐπὶ τούτων εὔλογον ἔχειν οὕτω μόνον, ἀλλὰ δῆλον ὅτι καὶ τὰ εἴδη ἐνδέχοιτʼ ἂν ἐν τοῖς αἰσθητοῖς εἶναι (τοῦ γὰρ αὐτοῦ λόγου ἀμφότερα ταῦτά ἐστιν), ἔτι δὲ δύο στερεὰ ἐν τῷ αὐτῷ ἀναγκαῖον εἶναι τόπῳ, καὶ μὴ εἶναι ἀκίνητα <milestone resp="Bekker" unit="line" n="15"/>ἐν κινουμένοις γε ὄντα τοῖς αἰσθητοῖς. ὅλως δὲ τίνος ἕνεκʼ ἄν τις θείη εἶναι μὲν αὐτά, εἶναι δʼ ἐν τοῖς αἰσθητοῖς; ταὐτὰ γὰρ συμβήσεται ἄτοπα τοῖς προειρημένοις· ἔσται γὰρ οὐρανός τις παρὰ τὸν οὐρανόν, πλήν γʼ οὐ χωρὶς ἀλλʼ ἐν τῷ αὐτῷ τόπῳ· ὅπερ ἐστὶν ἀδυνατώτερον.  </p></div>
+</div></div></body></text></TEI>

@@ -1,0 +1,44 @@
+id: euclid-i-prop-11
+title: "Can a straight line be drawn at right angles to a given straight line from a given point on it?"
+statement: |
+  From a given point C on a given straight line AB (A ≠ B), a straight line can be drawn at right angles to it:
+  there is a point F ≠ C, constructible with straightedge and compass from A, B and C, such that CF is perpendicular
+  to AB.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.11"
+  citation: "Euclid, Elements I.11, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 11, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 269."
+  witness: null
+  original: |
+    τῇ δοθείσῃ εὐθείᾳ ἀπὸ τοῦ πρὸς αὐτῇ δοθέντος σημείου πρὸς ὀρθὰς γωνίας εὐθεῖαν γραμμὴν ἀγαγεῖν.
+  translation: |
+    To draw a straight line at right angles to a given straight line from a given point on it.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The Greek means 'to the given straight line, from the point given on it, to draw a straight line at right
+    angles'; the statement is that sentence in English order.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.11 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, p. 269)."
+  year: null
+  note: |
+    Euclid uses I.3, I.1, I.8 and Def. 10, inheriting I.1's gap (the circles meet) and I.8's (superposition, and
+    Proclus's case of I.7). He takes D at random on AC, which presumes C ≠ A; the Lean statement includes C = A and
+    C beyond either end, handled by taking D on the other side and producing the line (Post. 2).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop11
+  resolution: OldestOpen.Euclid.BookI.Prop11_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  C may be any point of the line AB. Perpendicularity is stated with the inner product, which in the plane is the
+  same as equal adjacent angles (Def. 10) and avoids Mathlib's convention that an angle with a zero arm is π/2.

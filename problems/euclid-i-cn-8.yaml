@@ -1,0 +1,54 @@
+id: euclid-i-cn-8
+title: "Is the whole greater than the part?"
+statement: |
+  The whole is greater than the part, for each kind of magnitude in Book I. (1) A straight line PQ lying on the
+  straight line AC and other than it is less than AC. (2) Straight lines taken together are less than the same lines
+  together with further straight lines. (3) An angle PBQ whose arms pass through two distinct points P and Q of the
+  segment AD, other than the angle ABD itself, is less than ABD. (4) Angles taken together, as for straight lines.
+  (5) A rectilineal figure contained in a rectilineal figure and other than it has smaller area. Here a straight
+  line has two distinct ends; an angle is rectilineal (its arms do not lie in a straight line) and is measured in
+  radians; straight lines or angles 'taken together' are a nonempty list of them, whose magnitude is the sum of
+  their lengths or angles; a rectilineal figure is a nonempty finite union of triangles, measured by its area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Common Notion 8 (Heath's 5)"
+  citation: "Euclid, Elements I, Common Notion 8. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 8, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155 (Heath's 5)."
+  witness: null
+  original: |
+    καὶ τὸ ὅλον τοῦ μέρους μεῖζον [ἐστιν].
+  translation: |
+    The whole is greater than the part.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ τὸ ὅλον τοῦ μέρους μεῖζον [ἐστιν] is literally 'the whole is greater than the part'. The bracketed word is
+    only the copula. μέρος here means a part in general, not the technical 'part' (submultiple) of Book V.
+status: "true"
+proof:
+  citation: "Euclid gives no proof: the common notions are his axioms. Settled by direct proof in the Euclidean plane ℝ², checked in Lean. For polygons: D. Hilbert, Grundlagen der Geometrie (1899), trans. E. J. Townsend, The Foundations of Geometry (Chicago: Open Court, 1902), §21, Theorem 31 and the remark after it that 'a polygon, which lies wholly within another polygon, must always be of smaller content than the exterior one'."
+  year: null
+  note: |
+    Lean: a proper piece of a segment has length |s - t|·AC < AC; along AD the angle ABD is the sum of the angles
+    cut off, and an end piece has positive angle; a point of the figure X outside the closed figure Y lies in a
+    triangle of X, so X minus Y contains an open set and has positive area.
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion8
+  resolution: OldestOpen.Euclid.BookI.CommonNotion8_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg's 8, Heath's 5. Heiberg brackets only the verb ἐστιν, which does not change the sense. For arbitrary sets
+  a smaller set can have the same area (a disc without a diameter), which is why the statement is about rectilineal
+  figures, Euclid's figures; for them a proper part always has smaller area.
+
+  The second formalization's clauses for magnitudes taken together were added at the fix step, after its author had
+  seen the main statement, so for those clauses the proved equivalence is not independent evidence; the adversarial
+  review checked them directly against the text.

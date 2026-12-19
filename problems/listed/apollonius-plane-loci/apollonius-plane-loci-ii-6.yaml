@@ -1,0 +1,38 @@
+id: apollonius-plane-loci-ii-6
+title: If the figures on the inflected lines equal a given line times the segment cut off by a parallel, does the point lie on a circle?
+statement: "For constructible A ≠ B, given lines P1Q1, P2Q2 (not parallel), a given point D on P2Q2 with sense E, given ratios c1, c2 and a given length g: one given circle contains every X for which the parallel to P1Q1 through X meets P2Q2 at F on the ray DE and c1·XA² + c2·XB² = g·DF."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 668.7-12 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 668.7-12 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    7 ἐὰν ἀπὸ δύο δοθέντων σημείων κλασθῶσιν εὐθεῖαι,
+    8 ἀπὸ δὲ τοῦ σημείου παρὰ θέσει ἀχθεῖσα εὐθεῖα ἀπολαμ-
+    9 βάνῃ ἀπὸ θέσει δεδομένης εὐθείας πρὸς δοθέντι σημείῳ,
+    10 καὶ ᾖ τὰ ἀπὸ τῶν κεκλασμένων εἴδη ἴσα τῷ ὑπὸ δοθείσης
+    11 καὶ τῆς ἀπολαμβανομένης, τὸ πρὸς τῇ κλάσει σημεῖον ἅψε-
+    12 ται θέσει δεδομένης περιφερείας·
+  translation: If from two given points straight lines are inflected, and from the point a straight line drawn parallel to one given in position cuts off from a straight line given in position a part towards a given point, and the figures on the inflected lines are together equal to the rectangle contained by a given line and the cut-off, the point at the inflection will touch a circumference given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: quadratic sum of squares equal to a linear function gives a circle"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c29
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Cut-off signed (R8). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main only said some circle (no data set) contains the locus; 'touch a circumference given in position' needs a constructible centre and given radius (R14). Main's signed cut-off replaced by a cut-off in a given sense (R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c29_equiv)."

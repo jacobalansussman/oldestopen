@@ -1,0 +1,34 @@
+id: archimedes-lost-mechanical-works-heron-arc-double
+title: If one diameter is double another, is the arc swept in the same turning double?
+statement: For concentric circles turned through the same angle θ (0<θ≤2π), the arc of the circle of diameter 2d is twice the arc of the circle of diameter d (arc length = radius × angle).
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-lost-mechanical-works). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-lost-mechanical-works
+  author: Archimedes of Syracuse
+  work: Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports)
+  locus: Heron Mech. I (Nix-Schmidt p. 26)
+  citation: "Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports), Heron Mech. I (Nix-Schmidt p. 26). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878. Read in nix-schmidt-1900-heron-opera-vol2-1.pdf.txt."
+  witness: "Archimedes's own citations (Method, Lemma 10; On Floating Bodies II.2: 'proved in the Equilibriums'); Heron, Mechanics I.24, I.25, I.32 (1st century CE, Arabic version; I.24 cites Archimedes on centres of gravity and his 'Schriften über das Gleichgewicht', Nix pp. 62-64); Pappus, Collection VIII (c. 320 CE, p. 1068 Hultsch); Simplicius on Aristotle's De caelo (6th century)."
+  original: |-
+    messer δ, so wird der Bogen efy das Doppelte des Bogens
+    ξηδ sein, denn das hat bereits Archimedes bewiesen. Dann
+  translation: Let us take two points which we let revolve about point e and, to give an example, make the diameter γe double the diameter δ; then the arc eζγ will be double the arc ξηδ, for Archimedes has already proved this.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: circumferences are proportional to diameters (Measurement of the Circle) Checked in Lean (OldestOpen.Listed.r3u08.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c30
+  resolution: OldestOpen.Listed.r3u08.c30_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "which Archimedean work is meant is not said Listed by one reader in December 2026; the attribution and the status have not been checked independently. Arc length taken as radius times angle (radian measure), so the statement is immediate. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u08.Fid.c30_equiv)."

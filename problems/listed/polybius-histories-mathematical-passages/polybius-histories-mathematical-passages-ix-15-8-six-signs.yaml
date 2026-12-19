@@ -1,0 +1,35 @@
+id: polybius-histories-mathematical-passages-ix-15-8-six-signs
+title: Do six of the twelve signs rise in every night?
+statement: For latitude 0 ≤ φ, ε > 0, φ+ε < π/2, in every night (sun's point sets at t1 and next rises at t2) the set of longitudes in [0,2π) whose points rise during (t1,t2] has Lebesgue measure π.
+kind: yes-no
+date:
+  earliest: -167
+  latest: -118
+  note: Composition date of the text (catalog polybius-histories-mathematical-passages). Polybius (c. 200 to c. 118 BCE) wrote the Histories after he was taken to Rome as one of the Achaean hostages in 167 BCE; the books were composed and revised over the following decades.
+source:
+  text: polybius-histories-mathematical-passages
+  author: Polybius of Megalopolis
+  work: Polybius, Histories, mathematical passages (astronomy and geometry for generals, isoperimetry, fire-signal code)
+  locus: IX.15.8
+  citation: "Polybius, Histories, mathematical passages (astronomy and geometry for generals, isoperimetry, fire-signal code), IX.15.8. Edition named in the catalog: Büttner-Wobst, T. (ed.) Polybii Historiae. Leipzig: Teubner, 1882-1904."
+  witness: Medieval Byzantine manuscripts. Only Books I-V survive complete; Books IX and X, which contain these passages, survive in excerpts (including the 10th-century Constantinian collections). The earliest manuscript of each passage was not checked.
+  original: |-
+    ἐπεὶ γὰρ ἀνίσων οὐσῶν τῶν
+    νυκτῶν ὅμως ἐν πάσῃ τῇ νυκτὶ τῶν δώδεκα ζῳδίων
+    ἓξ ἀναφέρεσθαι συμβαίνει, φανερὸν ὡς ἀναγκαῖον
+  translation: For since, though the nights are unequal, in every night six of the twelve signs rise...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: the horizon bisects the ecliptic (Euclid, Phaenomena); approximately, ignoring the sun's own motion in a night"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u25.c38
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The sun is held fixed during the night, as in the source. The step from 'rising point at sunset and sunrise' to 'arc risen' assumes the rising point advances monotonically. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main only said the point opposite the sun rises at sunset and the sun's point at some sunrise (no night, no domain), not that six signs rise in the night; rewritten to the measure statement, left unproved (needs the rising-time map) (R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u25.Fid.c38_equiv)."

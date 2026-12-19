@@ -1,0 +1,35 @@
+id: aristarchus-on-sizes-and-distances-7
+title: Is the sun's distance from the earth between 18 and 20 times the moon's?
+statement: If the angle eye-moon-sun is right and the angle moon-eye-sun is 29/30 of a right angle, then 18 EM < ES < 20 EM.
+kind: yes-no
+date:
+  earliest: -290
+  latest: -230
+  note: Composition date of the text (catalog aristarchus-on-sizes-and-distances). Aristarchus lived c. 310-230 BCE; Ptolemy (Almagest III.1) reports his observation of the summer solstice of 280 BCE. The treatise does not use the heliocentric hypothesis and assumes an apparent lunar diameter of 2 degrees, whereas Archimedes reports that Aristarchus later found half a degree …
+source:
+  text: aristarchus-on-sizes-and-distances
+  author: Aristarchus of Samos
+  work: Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon
+  locus: Prop. 7 (p.376)
+  citation: "Aristarchus of Samos, On the Sizes and Distances of the Sun and Moon, Prop. 7 (p.376). Edition named in the catalog: Heath, T. L. Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913 (Greek text, translation and notes)."
+  witness: Byzantine manuscripts of the 'Little Astronomy' collection, notably Vatican, Vat. gr. 204 (10th century); the work also circulated in Arabic (Nasir al-Din al-Tusi's recension). Pappus (Collection VI) comments on it.
+  original: |-
+    Τὸ ἀπόστημα ὃ ἀπέχει ὁ ἥλιος ἀπὸ τῆς γῆς τοῦ ἀποστήματος
+    οὗ ἀπέχει ἡ σελήνη ἀπὸ τῆς γῆς μεῖζον μέν
+    ἐστιν ἢ ὀ κτωκαιδεκαπλάσιον, ἔλασσον δὲ ἢ εἰκοσαπλάσιον.
+  translation: The distance of the sun from the earth is greater than eighteen times, but less than twenty times, the distance of the moon from the earth.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, from hypothesis 4, using tan a/tan b > a/b without proof Checked in Lean (OldestOpen.Listed.r3u07.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u07.c15
+  resolution: OldestOpen.Listed.r3u07.c15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Implication from hyps. 3-4; ES/EM = 1/sin 3deg, about 19.1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u07.c15_equiv)."

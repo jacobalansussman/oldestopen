@@ -1,0 +1,42 @@
+id: diophantus-on-polygonal-numbers-intro
+title: Is every polygonal number, times a number fixed by its angles, plus a square fixed by its angles, a square?
+statement: For whole a>=3 and side N>=2, 8(a-2)P(a,N)+(a-4)^2 is a perfect square, P the a-gonal number of side N.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, preface (Tannery I p. 450)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, preface (Tannery I p. 450). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Quum quadratos manifestum sit constitui quadratos
+    quia fiunt ex aliquo numero in seipsum multiplicato,
+    compertum est unumquemque polygonum, multiplica-
+    ium in quendam numerum in ratione quoti angulo-
+    rum, si producto addatur quidam quadratus in ratione
+    quoti angulorum, apparere quadratum. Quod stabilie-
+    mus, monstrato insuper quo modo a dato latere pro-
+    positus polygonus invenitur et quo modo dati poly-
+    goni latus sumitur; prius autem demonstrabimus quae
+    ad haec assumuntur.
+  translation: Since it is evident that squares are formed as squares because they come from some number multiplied into itself, it is known that every polygonal number, multiplied into a certain number depending on the number of its angles, with a certain square depending on the number of its angles added to the product, appears as a square. This we shall establish, showing besides how from a given side the polygon proposed is found, and how the side of a given polygon is taken; but first we shall prove what is assumed for these.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: proved later in the text (proposition after IV); 8P(a-2)+(a-4)^2 is a square Checked in Lean (OldestOpen.Listed.r4u09.c42_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c42
+  resolution: OldestOpen.Listed.r4u09.c42_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Multiplier 8(a-2) and square (a-4)^2 taken from the author's own proof (R17); the promised rules for side and polygon are not claims. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main counted unity (side 1) as a polygonal; the preface calls 3,4,5 the first polygonals after unity (R12). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r4u09.c42_equiv)."

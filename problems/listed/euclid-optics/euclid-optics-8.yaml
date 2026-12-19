@@ -1,0 +1,34 @@
+id: euclid-optics-8
+title: Are equal parallel magnitudes at unequal distances seen in proportion to their distances?
+statement: "If D lies strictly between the eye E and B, AB and CD stand at right angles to the line EB at B and D, and AB = CD > 0, then the ratio of the visual angles CED : AEB is not equal to BE : ED."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 8
+  citation: "Euclid, Optics, Prop. 8. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Τὰ ἴση μεγέθη καὶ παράλληλα ἄνισον διεστηκότα ἀπὸ τοῦ ὄμματος οὐκ
+     ἀναλόγως τοῖς διαστήμασιν ὁρᾶται.
+  translation: Equal and parallel magnitudes standing at unequal distances from the eye are not seen in proportion to their distances.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (triangle/sector comparison) Checked in Lean (OldestOpen.Listed.r3u04.c26_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u04.c26
+  resolution: OldestOpen.Listed.r3u04.c26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Magnitudes taken at right angles to the line from the eye, as in Euclid's figure. Proof: arctan is strictly concave on [0,inf), so the angle ratio is in fact less than BE:ED, as Euclid shows. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u04.Fid.c26_equiv)."

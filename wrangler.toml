@@ -1,0 +1,15 @@
+# Cloudflare Workers static assets: serves _site/ (built by `npm run build`) at the domains below.
+# Deploy with `npm run deploy`. No Worker script runs, so every request is a free static-asset request.
+name = "oldestopen"
+compatibility_date = "2026-11-20"
+workers_dev = false
+preview_urls = false
+routes = [
+  { pattern = "oldestopenmathproblem.com", custom_domain = true },
+  { pattern = "www.oldestopenmathproblem.com", custom_domain = true },
+]
+
+[assets]
+directory = "./_site"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"

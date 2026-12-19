@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-29-steps"
+title: "Working: Inscribed and circumscribed circles: isosceles 15, 15, 18 (in 432/48 = 9, out 225/12 = 18 3/4) …"
+statement: "Each of these steps, as the text states it, holds: (1) 108 x 4 = 432 [108*4 = 432] (24.29); (2) 1/48 x 432 = 9 [432/(15 + 15 + 18) = 9] (24.29); (3) 15 x 15 = 225, 1/12 = 18 3/4 [225/12 = 18 + 3/4] (24.30); (4) 390 x 4 = 1560 [390*4 = 1560] (24.31); (5) 1560 : 90 = 17 1/3 [1560/90 = 17 + 1/3] (24.31); (6) 30 x 30 = 900, 900 : 26 = 34 8/13 [900/26 = 34 + 8/13] (24.32); (7) 84 x 4 = 336, 336 : 42 = 8 [84*4/42 = 8] (24.33); (8) 13 x 15 = 195, 195 : 12 = 16 1/4 [13*15/12 = 16 + 1/4] (24.34); (9) 36 x 4 = 144, 144 : 36 = 4 [36*4/36 = 4] (24.35); (10) 10 x 17 = 170, 170 : 8 = 21 1/4 [10*17/8 = 21 + 1/4] (24.36)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.29-38 (p. 434-440)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.29-38 (p. 434-440). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichschenkliges Dreieck,  29\n  dessen Schenkel je = 15 Fuß, die  5\n  Grundlinie = 18 Fuß, und es sei\n  ein Kreis darin eingeschrieben; zu fin-\n  19 den  dessen Durchmesser.\n  Ich mache so: der Flächen-\n  inhalt des Dreiecks = 108\n  Fuß, 108 »« 4 = 432 Fuß.\n  Addiere dann die 3 Seiten\n  15 des Dreiecks; gibt 48 Fuß;\n  dann 4, ><432=9Fuß;\n  es sel der Durchmesser des  in\n  Kreises = 9 Fuß.  Bunde\n  Ein gleichschenkliges Dreieck, dessen Schenkel je = 15 30\n  ?0 Fuß, die Grundlinie — 18 Fuß, und es sei ein Kreis umge-\n  schrieben; zu finden dessen Durch-\n  messer. Ich mache so: der erste\n  Schenkel mit sich selbst multipli-*\n  ziert, d.h. 15 2« 15 = 225 Fuß.\n  25 Es ist klar, daß die Höhe …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r170_steps_true)."
+  year: null
+  note: "Problem: Inscribed and circumscribed circles: isosceles 15, 15, 18 (in 432/48 = 9, out 225/12 = 18 3/4); equilateral 30 (in 1560/90 = 17 1/3, out 900/26 = 34 8/13); 13, 14, 15 (in 336/42 = 8, out 195/12 = 16 1/4); obtuse 10, 9, 17 (in 144/36 = 4, out 170/8 = 21 1/4)."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r170_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r170_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "circumdiameter as product of two sides over the height on the third; 24.37-38 repeat the 13, 14, 15 case Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,55 @@
+id: euclid-i-cn-2
+title: "If equals are added to equals, are the wholes equal?"
+statement: |
+  If equals are added to equals, the wholes are equal, for each kind of magnitude in Book I. (1) Straight lines: if
+  B lies strictly between A and C and E strictly between D and F, with AB = DE and BC = EF, then AC = DF. (2)
+  Straight lines taken together: if L₁ = M₁ and L₂ = M₂, then L₁ and L₂ together equal M₁ and M₂ together. (3)
+  Angles: if X lies strictly between A and C (so that BX falls inside the angle ABC) and Y strictly between D and F,
+  with ∠ABX = ∠DEY and ∠XBC = ∠YEF, then ∠ABC = ∠DEF. (4) Angles taken together, as for straight lines. (5)
+  Rectilineal figures: if S₁ and S₂ have equal areas and T₁ and T₂ have equal areas, where S₁ and T₁ do not overlap
+  (their common part has zero area) and neither do S₂ and T₂, then S₁ ∪ T₁ and S₂ ∪ T₂ have equal areas. Here a
+  straight line has two distinct ends; an angle is rectilineal (its arms do not lie in a straight line) and is
+  measured in radians; straight lines or angles 'taken together' are a nonempty list of them, whose magnitude is the
+  sum of their lengths or angles; a rectilineal figure is a nonempty finite union of triangles, measured by its
+  area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Common Notion 2"
+  citation: "Euclid, Elements I, Common Notion 2. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 2, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155."
+  witness: null
+  original: |
+    καὶ ἐὰν ἴσοις ἴσα προστεθῇ, τὰ ὅλα ἐστὶν ἴσα.
+  translation: |
+    If equals be added to equals, the wholes are equal.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ ἐὰν ἴσοις ἴσα προστεθῇ, τὰ ὅλα ἐστὶν ἴσα is literally 'if equals are added to equals, the wholes are equal'.
+    Euclid's own use (κοινὴ προσκείσθω in I.13) shows that the verb covers adding to sums, which bears on the Lean
+    domain, not on the grade.
+status: "true"
+proof:
+  citation: "Euclid gives no proof: the common notions are his axioms. Settled directly in the Euclidean plane ℝ² by additivity of length, angle and area; checked in Lean. In Hilbert's system segment addition is an axiom and angle addition and the addition of polygons of equal area are theorems: D. Hilbert, Grundlagen der Geometrie (1899), trans. E. J. Townsend, The Foundations of Geometry (Chicago: Open Court, 1902), §6 axiom IV 3, §7 Theorem 14, and §18."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion2
+  resolution: OldestOpen.Euclid.BookI.CommonNotion2_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Euclid's additions in I.13, I.29 and I.45 have wholes that are sums of angles, and I.20 adds straight lines that
+  do not lie in one straight line; the clauses for magnitudes taken together cover them. Figures are added only
+  where they do not overlap, as in every addition of figures in Book I (I.35, I.43, I.47).
+
+  The second formalization's clauses for magnitudes taken together were added at the fix step, after its author had
+  seen the main statement, so for those clauses the proved equivalence is not independent evidence; the adversarial
+  review checked them directly against the text.

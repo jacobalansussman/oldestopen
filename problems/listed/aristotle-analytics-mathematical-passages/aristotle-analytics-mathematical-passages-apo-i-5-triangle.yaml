@@ -1,0 +1,55 @@
+id: aristotle-analytics-mathematical-passages-apo-i-5-triangle
+title: Does every triangle have its angles equal to two right angles?
+statement: The three angles of every non-degenerate triangle sum to two right angles.
+kind: yes-no
+date:
+  earliest: -360
+  latest: -322
+  note: Composition date of the text (catalog aristotle-analytics-mathematical-passages). Aristotle (384-322 BCE) taught logic in the Academy (367-347 BCE) and later in the Lyceum; the Analytics are usually placed in his earlier or middle period.
+source:
+  text: aristotle-analytics-mathematical-passages
+  author: Aristotle
+  work: Aristotle, Prior and Posterior Analytics, mathematical examples and theory of demonstration
+  locus: Posterior Analytics I.5, 74a25-b4
+  citation: "Aristotle, Prior and Posterior Analytics, mathematical examples and theory of demonstration, Posterior Analytics I.5, 74a25-b4. Edition named in the catalog: Bekker, I. (ed.) Aristotelis Opera, vols. I-II. Berlin: Academia Regia Borussica, 1831."
+  witness: Byzantine manuscripts of the Organon, the oldest from about the 9th-10th century CE; also the ancient commentaries of Alexander of Aphrodisias, Themistius and Philoponus.
+  original: |-
+    τὸ τρίγωνον
+     ἀποδείξει ἢ μιᾷ ἢ ἑτέρᾳ ὅτι δύο ὀρθὰς ἔχει
+    ἕκαστον, τὸ ἰσόπλευρον χωρὶς καὶ τὸ
+     σκαληνὲς καὶ τὸ ἰσοσκελές,
+    οὔπω οἶδε τὸ τρίγωνον ὅτι δύο ὀρθαῖς, εἰ μὴ τὸν
+     σοφιστικὸν
+    τρόπον, οὐδὲ καθόλου τρίγωνον, οὐδ᾿ εἰ μηδέν ἐστι
+    παρὰ ταῦτα
+     τρίγωνον ἕτερον. Οὐ γὰρ ᾗ τρίγωνον οἶδεν,
+    οὐδὲ πᾶν τρίγωνον, ἀλλ᾿ ἢ κατ᾿
+     ἀριθμόν· κατ᾿ εἶδος δ᾿ οὐ
+    πᾶν, καὶ εἰ μηδέν ἐστιν ὃ οὐκ οἶδεν. Πότ᾿ οὖν οὐκ
+     οἶδε καθόλου,
+    καὶ πότ᾿ οἶδεν ἁπλῶς; δῆλον δὴ ὅτι εἰ ταὐτὸν ἦν
+    τριγώνῳ
+     εἶναι καὶ ἰσοπλεύρῳ ἢ ἑκάστῳ ἢ πᾶσιν. Εἰ δὲ μὴ
+    ταὐτὸν ἀλλ᾿ ἕτερον, ὑπάρχει δ᾿ ᾗ
+     τρίγωνον, οὐκ οἶδεν. Πότερον
+    δ᾿ ᾗ τρίγωνον ἢ ᾗ ἰσοσκελές, ὑπάρχει; καὶ πότε
+
+    κατὰ τοῦθ᾿ ὑπάρχει πρῶτον; καὶ καθόλου τίνος ἡ ἀπόδειξις;
+    δῆλον ὅτι ὅταν
+     ἀφαι …
+  translation: "[If one proved of each triangle, equilateral, scalene and isosceles] separately that each has two right angles... [it belongs to it qua triangle]."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements I.32 Checked in Lean (OldestOpen.Listed.r1u06.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u06.c32
+  resolution: OldestOpen.Listed.r1u06.c32_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Degenerate triples are allowed; Mathlib's unoriented angles still sum to π. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main allowed collinear triples; source says every triangle; R1. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u06.c32_equiv)."

@@ -1,0 +1,35 @@
+id: diophantus-on-polygonal-numbers-def
+title: Does every polygonal number, times eight times (angles less two), plus the square of (angles less four), make a square?
+statement: For every number of angles a >= 3 and side n >= 1, with P the polygonal number (sum of n terms of the progression from 1 with difference a-2, Hypsicles' definition), 8(a-2)P + (a-4)^2 is a perfect square (in the integers).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, new definition (Tannery I p. 472)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, new definition (Tannery I p. 472). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Omnis polygonus multiplicatus in 8?" binario mi-
+    noris quam quoti angulorum, addito quadrato minoris
+    quaternario quam quoti angulorum, facit. quadratum.
+  translation: Every polygonal number multiplied by eight times the number less by two than the number of its angles, with the square of the number less by four than the number of its angles added, makes a square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; 8P(a-2)+(a-4)^2 = ((a-2)(2n-1)+2)^2 Checked in Lean (OldestOpen.Listed.r4u10.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c01
+  resolution: OldestOpen.Listed.r4u10.c01_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The square is ((a-2)(2n-1)+2)^2. For a = 3 the added square is of -1, for a = 4 of 0. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c01_equiv)."

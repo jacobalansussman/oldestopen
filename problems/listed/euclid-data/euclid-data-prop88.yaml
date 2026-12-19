@@ -1,0 +1,35 @@
+id: euclid-data-prop88
+title: "A line of given magnitude in a circle given in magnitude: does it cut off a segment containing a given angle?"
+statement: In two circles of equal radius, equal chords AC, A'C' with points B, B' of the circles (distinct from the chord ends) lying on the centre's side in both or in neither have equal angles ABC, A'B'C'.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 88 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 88 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν εἰς κύκλον δεδομένον τῷ μεγέθει εὐθεῖα γραμμὴ
+    ἀχθῇ δεδομένη τῷ μεγέθει, ἀπολήψεται τμῆμα δεχόμε-
+    νον γωνίαν δοθεῖσαν.
+  translation: If in a circle given in magnitude a straight line given in magnitude is drawn, it will cut off a segment containing a given angle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 88 (Menge 1896)).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r2u04.c07
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. A chord cuts off two segments with supplementary angles; the angle is compared in corresponding segments (R8). Left unproved: needs the link between the side of the chord and acuteness of the inscribed angle. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content (side of the centre fixes the segment; the two forms differ only for a diameter, where both angles are right); conversion needs chord = diameter iff the centre is on it, left; main still unproved (R13). A fresh independent statement is still needed.'

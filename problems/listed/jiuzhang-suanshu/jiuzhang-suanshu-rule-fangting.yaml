@@ -1,0 +1,34 @@
+id: jiuzhang-suanshu-rule-fangting
+title: Is a square frustum's volume (product of the sides plus each side squared) times the height, over 3?
+statement: For any frame and a≠b, h positive, the square frustum with lower side a, upper side b centred above, height h has volume (ab+a²+b²)h/3.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: V, after 10
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), V, after 10. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰上下方相乘又各自乘并之以高乘
+    　　之三而一〈此章有壍堵陽馬皆合而成立方蓋說算者乃立棊三品以效〉
+  translation: "The rule: multiply the upper and lower squares' sides together, and each by itself; add them; multiply by the height; divide by 3."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Liu Hui's dissection into cubes, qiandu and yangma Checked in Lean (OldestOpen.Listed.r3u44.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c27
+  resolution: OldestOpen.Listed.r3u44.c27_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Frustum has distinct top and bottom (R1); blind allows a prism (a=b). A fresh independent statement is still needed.'

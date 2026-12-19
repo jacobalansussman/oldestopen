@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Ἐπινομίς</title>
+	<author>Plato</author>   
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1915</date>
+			</imprint>
+			<biblScope unit="volume">5.2</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/p2operarecognovitb05platuoft/page/n158/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Κλεινίας Κρής</persName></person>
+		<person><persName>Ἀθηναῖος Ξένος</persName></person>
+		<person><persName>Μέγιλλος Λακεδαιμόνιος</persName></person>
+	</particDesc>
+</profileDesc>
+		
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-09-25" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Oldest Open excerpt: Epinomis, Perseus sections 990 and 991 (Stephanus 989e-991e; the mathematical passage is 990c-991b, the rest is context), source lines 232-241 copied verbatim from canonical-greekLit tlg0059.tlg035.perseus-grc2.xml, inside the source teiHeader and wrapper tags. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg035.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg035.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 232-241 -->
+<div type="textpart" subtype="section" resp="perseus" n="990">
+<p><said who="#Ἀθηναῖος" rend="merge"><label>ΑΘ.</label> σχεδὸν μὲν οὖν ἐστιν ἄτοπον ἀκούσαντι, τὸ δʼ ὄνομα αὐτοῦ λέγομεν ἡμεῖς γε, ὅ τις οὐκ ἄν ποτε δόξειεν διʼ ἀπειρίαν τοῦ πράγματος—ἀστρονομίαν—ἀγνοεῖ τε ὅτι σοφώτατον ἀνάγκη τὸν ἀληθῶς ἀστρονόμον εἶναι, μὴ τὸν καθʼ Ἡσίοδον ἀστρονομοῦντα καὶ πάντας τοὺς τοιούτους, οἷον δυσμάς τε καὶ ἀνατολὰς ἐπεσκεμμένον, ἀλλὰ τὸν τῶν ὀκτὼ περιόδων τὰς ἑπτὰ περιόδους, διεξιούσης τὸν αὑτῶν κύκλον <milestone unit="section" resp="Stephanus" n="990b"/> ἑκάστης οὕτως ὡς οὐκ ἂν ῥᾳδίως ποτὲ πᾶσα φύσις ἱκανὴ γένοιτο θεωρῆσαι, μὴ θαυμαστῆς μετέχουσα φύσεως. ὃ νῦν εἰρήκαμεν ἐροῦμέν τε, ὥς φαμεν, ὅπῃ δεῖ τε καὶ ὅπως χρεὼν μανθάνειν· πρῶτον δʼ ἡμῖν τόδε λεγέσθω.
+
+	<milestone ed="P" unit="para"/>σελήνη μὲν περίοδον τὴν αὑτῆς τάχιστα διέξεισιν, ἄγουσα μῆνα καὶ πανσέληνον πρώτην· δεύτερον δὲ κατανοεῖν δεῖ τὸν ἥλιον, τροπὰς ἄγοντα διὰ πάσης τῆς αὑτοῦ περιόδου, καὶ τούτῳ τοὺς συνδρόμους. ἵνα δὲ μὴ πολλάκις ταὐτὰ περὶ <milestone unit="section" resp="Stephanus" n="990c"/> τῶν αὐτῶν διαλεγώμεθα, τὰς ἄλλας ὅσας ἐν τῷ πρόσθεν διεξήλθομεν ὁδοὺς τούτων οὐ ῥᾴδιον συννοεῖν, ἐπὶ δὲ ταῦτα παρασκευάζοντας φύσεις οἵας δυνατὸν εἶναι, χρεὼν πολλὰ προδιδάσκοντα καὶ ἐθίζοντα ἀεὶ διαπονήσασθαι παῖδα ὄντα καὶ νεανίσκον. διὸ μαθημάτων δέον ἂν εἴη· τὸ δὲ μέγιστόν τε καὶ πρῶτον καὶ ἀριθμῶν αὐτῶν ἀλλʼ οὐ σώματα ἐχόντων, ἀλλὰ ὅλης τῆς τοῦ περιττοῦ τε καὶ ἀρτίου γενέσεώς τε καὶ δυνάμεως, ὅσην παρέχεται πρὸς τὴν τῶν ὄντων φύσιν. <milestone unit="section" resp="Stephanus" n="990d"/> ταῦτα δὲ μαθόντι τούτοις ἐφεξῆς ἐστιν ὃ καλοῦσι μὲν σφόδρα γελοῖον ὄνομα γεωμετρίαν, τῶν οὐκ ὄντων δὲ ὁμοίων ἀλλήλοις φύσει ἀριθμῶν ὁμοίωσις πρὸς τὴν τῶν ἐπιπέδων μοῖραν γεγονυῖά ἐστιν διαφανής· ὃ δὴ θαῦμα οὐκ ἀνθρώπινον ἀλλὰ γεγονὸς θεῖον φανερὸν ἂν γίγνοιτο τῷ δυναμένῳ συννοεῖν. μετὰ δὲ ταύτην τοὺς τρὶς ηὐξημένους καὶ τῇ στερεᾷ φύσει ὁμοίους· τοὺς δὲ ἀνομοίους αὖ γεγονότας ἑτέρᾳ τέχνῃ ὁμοιοῖ, ταύτῃ ἣν δὴ στερεομετρίαν ἐκάλεσαν <milestone unit="section" resp="Stephanus" n="990e"/> οἱ προστυχεῖς αὐτῇ γεγονότες· ὃ δὲ θεῖόν τʼ ἐστὶν καὶ θαυμαστὸν τοῖς ἐγκαθορῶσί τε καὶ διανοουμένοις ὡς περὶ τὸ διπλάσιον ἀεὶ στρεφομένης τῆς δυνάμεως καὶ τῆς ἐξ ἐναντίας ταύτῃ καθʼ ἑκάστην ἀναλογίαν εἶδος καὶ γένος ἀποτυποῦται <milestone n="991" unit="page"/><milestone unit="section" resp="Stephanus" n="991a"/> πᾶσα ἡ φύσις.</said></p></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="991">
+<p><said who="#Ἀθηναῖος" rend="merge"><label>ΑΘ.</label>  ἡ μὲν δὴ πρώτη τοῦ διπλασίου κατʼ ἀριθμὸν ἓν πρὸς δύο κατὰ λόγον φερομένη, διπλάσιον δὲ ἡ κατὰ δύναμιν οὖσα· ἡ δʼ εἰς τὸ στερεόν τε καὶ ἁπτὸν πάλιν αὖ διπλάσιον, ἀφʼ ἑνὸς εἰς ὀκτὼ διαπορευθεῖσα· ἡ δὲ διπλασίου μὲν εἰς μέσον, ἴσως δὲ τοῦ ἐλάττονος πλέον ἔλαττόν τε τοῦ μείζονος, τὸ δʼ ἕτερον τῷ αὐτῷ μέρει τῶν ἄκρων αὐτῶν ὑπερέχον τε καὶ ὑπερεχόμενον—ἐν μέσῳ δὲ τοῦ ἓξ πρὸς τὰ <milestone unit="section" resp="Stephanus" n="991b"/> δώδεκα συνέβη τό τε ἡμιόλιον καὶ ἐπίτριτον—τούτων αὐτῶν ἐν τῷ μέσῳ ἐπʼ ἀμφότερα στρεφομένη τοῖς ἀνθρώποις σύμφωνον χρείαν καὶ σύμμετρον ἀπενείματο παιδιᾶς ῥυθμοῦ τε καὶ ἁρμονίας χάριν, εὐδαίμονι χορείᾳ Μουσῶν δεδομένη.
+
+	<milestone ed="P" unit="para"/>ταῦτα μὲν οὖν δὴ ταύτῃ γιγνέσθω τε καὶ ἐχέτω σύμπαντα· τὸ δʼ ἐπὶ τούτοις τέλος, εἰς θείαν γένεσιν ἅμα καὶ τὴν τῶν ὁρατῶν καλλίστην τε καὶ θειοτάτην φύσιν ἰτέον, ὅσην ἀνθρώποις θεὸς ἔδωκεν κατιδεῖν, ἣν οὔποτε ἄνευ τῶν νῦν <milestone unit="section" resp="Stephanus" n="991c"/> διειρημένων μὴ κατιδὼν ἐπεύξηταί τις ῥᾳστώνῃ παραλαβεῖν. πρὸς τούτοις δὲ τὸ καθʼ ἓν τῷ κατʼ εἴδη προσακτέον ἐν ἑκάσταις ταῖς συνουσίαις, ἐρωτῶντά τε καὶ ἐλέγχοντα τὰ μὴ καλῶς ῥηθέντα· πάντως γὰρ καλλίστη καὶ πρώτη βάσανος ἀνθρώποις ὀρθῶς γίγνεται, ὅσαι δὲ οὐκ οὖσαι προσποιοῦνται, ματαιότατος πόνος ἁπάντων. ἔτι δὲ τὴν ἀκρίβειαν τοῦ χρόνου ἡμῖν ληπτέον, ὡς ἀκριβῶς ἀποτελεῖ πάντα τὰ κατʼ <milestone unit="section" resp="Stephanus" n="991d"/> οὐρανὸν γιγνόμενα, ἵνʼ ὁ πιστεύσας ὡς ὁ λόγος ἀληθὴς γέγονεν ὅτι πρεσβύτερόν τʼ ἐστὶν ἅμα καὶ θειότερον ψυχὴ σώματος, ἡγήσαιτʼ ἂν παγκάλως τε καὶ ἱκανῶς εἰρῆσθαι τὸ θεῶν εἶναι πάντα πλέα καὶ μηδέποτε λήθῃ μηδὲ ἀμελείᾳ τῶν κρειττόνων ἡμᾶς παρωλιγωρῆσθαι. νοητέον δʼ ἐστὶν περὶ πάντα τὰ τοιαῦτα τόδε, ὡς, ἐὰν μέν τις ἕκαστα τούτων ὀρθῶς λαμβάνῃ, μέγʼ ὄφελος γίγνεται τῷ παραλαμβάνοντι κατὰ τρόπον, εἰ δὲ μή, θεὸν ἄμεινον ἀεὶ καλεῖν· ὁ δὲ τρόπος ὅδε <milestone unit="section" resp="Stephanus" n="991e"/> —ἀνάγκη γὰρ τό γε τοσοῦτον φράζειν—πᾶν διάγραμμα ἀριθμοῦ τε σύστημα καὶ ἁρμονίας σύστασιν ἅπασαν τῆς τε τῶν ἄστρων περιφορᾶς τὴν ὁμολογίαν οὖσαν μίαν ἁπάντων ἀναφανῆναι δεῖ τῷ κατὰ τρόπον μανθάνοντι, φανήσεται δέ, ἄν, ὃ λέγομεν, ὀρθῶς τις εἰς ἓν βλέπων μανθάνῃ—</said></p></div>
+				
+</div></body></text>
+</TEI>

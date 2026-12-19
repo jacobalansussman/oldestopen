@@ -1,0 +1,57 @@
+id: pliny-natural-history-mathematical-passages
+status: collected
+summary: Latin text of all the catalogued passages, a TEI excerpt from Perseus canonical-latinLit (Mayhoff's Teubner text, vol. 1, 1906, with his apparatus as notes; repository licence CC BY-SA 4.0) covering Natural History II.49-64, II.83-88, II.181-187, II.243-248 and VI.207-220. No translation is stored.
+files:
+  - path: pliny-nh-2.49-64-83-88-181-187-243-248-6.207-220.mayhoff.lat.xml
+    content: text
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Passage entry: every section the catalog cites, with context. II.49-64: eclipses, II.53 Sulpicius Gallus ('Et rationem quidem defectus utriusque primus Romani genesis [sic, for generis] in vulgum extulit Sulpicius Gallus'), II.57 Hipparchus on eclipses 'quinto mense ... solis vero septimo', II.58 the moon shining 'dodrantes semuncias horarum' more each day, II.59-61 the planetary stations and risings in degrees, with II.62-64 as context. II.83-88: II.83-84 Pythagoras's distances (moon 126,000 stades, 'CXXVI' in the text) and the musical intervals of the planets, II.85 the stade ('Stadium XXV nostros efficit passus, hoc est pedes DCXXV', as Mayhoff prints it; see notes), with II.86-88. II.181-187: II.182 equinoctial noon shadows (Egypt, Rome 'nona pars gnomonis deest umbrae', Ancona 'superest quinta tricesima') and Syene, II.186 longest days (Meroe 12 8/9 hours, Alexandria 14, Italy 15, Britain 17). II.243-248 to the end of book II: II.247 Eratosthenes' 252,000 stades and Hipparchus's addition of a little under 26,000, II.248 Dionysodorus's letter (42,000 stades) and the 'harmonica ratio' that adds 12,000 stades. VI.207-220 to the end of book VI: the division of the inhabited world into parallels by day length and shadow (VI.211-220), with VI.207-210 as context. The Perseus file divides the books into chapter divs that do not follow the usual chapter numbering (the excerpt is chapter divs II.11-15, 21-23, 71-75, 108-109 and VI.33-34); the standard section numbers are milestones. Large numbers carry an overline (hi rend='overline'). Mayhoff's apparatus is encoded as inline notes."
+    edition: "Mayhoff, C. (ed.) C. Plini Secundi Naturalis historiae libri XXXVII, vol. 1 (libri I-VI). Leipzig: Teubner, 1906; TEI encoding by the Perseus Digital Library (digital editor Annette Gessner, Universität Leipzig), canonical-latinLit urn:cts:latinLit:phi0978.phi001.perseus-lat2"
+    edition_year: 1906
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/dec4cd4eacc2fb15239e769bb45e8cc4770ee2412/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml
+    license: "Repository licence (license.md and README of PerseusDL/canonical-latinLit): 'Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License'. The teiHeader of this file states no licence of its own ('Unpublished electronic edition'). Printed edition 1906, public domain."
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml
+    note: Source lines 1-75 (the XML declaration, teiHeader and the opening of text, body and edition div), 4895-4899 (the opening of book II), 5353-5554, 5769-5838, 7128-7221, 8164-8313 (to the end of book II), 14915-14918 (the opening of book VI) and 17811-18014 (to the end of book VI) copied unchanged; an XML comment after the TEI start tag, omission comments ([...]) and the closing tags of the edition div, body, text and TEI were added.
+    sha256: 2bf5b2948307612804e0c10bfca1844a2b254820380d421c622499bb2ad3692c
+    bytes: 124811
+store: []
+links:
+  - citation: "Mayhoff, C. (ed.) C. Plini Secundi Naturalis historiae libri XXXVII, vol. 1. Leipzig: Teubner, 1906 (printed source of the stored text; the catalog cites the whole Teubner series, Jan and Mayhoff, 1892-1909)."
+    content: edition
+    license: public domain (1906)
+    url: https://archive.org/details/cplinisecvndinat0001caro
+    reason: duplicate
+    note: Scan of the 1906 volume (University of Arizona Libraries copy), used to check the readings named in the notes; not stored, since the Perseus encoding reproduces its text and apparatus.
+  - citation: "Rackham, H. (ed. and trans.) Pliny: Natural History, vol. I (Books I-II). Loeb Classical Library 330. London and Cambridge, MA, 1938."
+    url: null
+    content: edition+translation
+    license: copyright (1938; renewal not checked)
+    reason: copyright
+  - citation: "Beaujeu, J. (ed. and trans.) Pline l'Ancien, Histoire naturelle, livre II. Paris: Les Belles Lettres (Collection des Universités de France), 1950."
+    url: null
+    content: edition+translation+commentary
+    license: copyright
+    reason: copyright
+  - citation: The Latin Library, Pliny, Naturalis Historia II (Latin text; the catalog's digital link).
+    url: https://www.thelatinlibrary.com/pliny.nh2.html
+    content: edition
+    license: no licence stated; source edition not named
+    reason: other
+    note: Not stored; the openly licensed Perseus text of Mayhoff is used instead.
+notes: |
+  The section numbers used in the catalog (II.53, II.57-61, II.83-85, II.182, II.186, II.247-248, VI.211-220) are
+  the standard ones and match the section milestones of the stored file. Book I (Pliny's table of contents and
+  list of authorities) and the other books with scattered numerical matter (for example the geographical distances
+  of books III-VI) are not included.
+  Checked against the scan of Mayhoff's vol. 1 (1906) at archive.org (cplinisecvndinat0001caro, p. 154): II.85
+  is printed 'Stadium XXV nostros efficit passus, hoc est pedes DCXXV', so the stored reading XXV is Mayhoff's and
+  not a digitization slip, although the sense (625 feet at 5 feet to the pace) requires 125 paces; other editions
+  were not compared. One digitization error was found: II.53 reads 'primus Romani genesis' where the 1906 print
+  (in the scan's OCR) and The Latin Library read 'generis'. The stored file is a verbatim copy and keeps it; other
+  slips are possible, so figures should be checked against the scan before use.
+checked: false

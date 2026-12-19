@@ -1,0 +1,32 @@
+id: archimedes-quadrature-of-the-parabola-21
+title: Is the triangle inscribed in the whole segment eight times each triangle inscribed in the remaining segments?
+statement: "For every parabola and chord s < t: if pt r is a point of the arc whose distance to the base equals the height, and pt w is likewise the apex of the same-base, same-height inscribed triangle in one of the two remaining segments (on chord s-r or chord r-t), then the area of triangle (pt s, pt t, pt r) is 8 times the area of that smaller triangle."
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-quadrature-of-the-parabola). The preface to Dositheus reports the recent death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-quadrature-of-the-parabola
+  author: Archimedes of Syracuse
+  work: Archimedes, Quadrature of the Parabola
+  locus: 21, p.189-190
+  citation: "Archimedes, Quadrature of the Parabola, 21, p.189-190. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913."
+  witness: Moerbeke's Latin translation (1269), made from Codex A and a second, lost manuscript of mechanical and optical works; Greek copies of Codex A from Marc. gr. 305 (1449-1472).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Archimedes, Quadrature of the Parabola, 21, p.189-190). Checked in Lean (OldestOpen.Archimedes.QP.Prop21_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Archimedes.QP.Prop21
+  resolution: OldestOpen.Archimedes.QP.Prop21_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Conventions: a parabola is a rigid motion of y = a x^2 (a > 0); the segment is the closed region between the chord from pt s to pt t and the arc; its base is the line through pt s and pt t; its height is the greatest perpendicular from the arc to the base; area is Lebesgue measure. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

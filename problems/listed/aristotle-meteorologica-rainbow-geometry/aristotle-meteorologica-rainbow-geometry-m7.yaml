@@ -1,0 +1,39 @@
+id: aristotle-meteorologica-rainbow-geometry-m7
+title: How much of the rainbow circle does the horizon cut off?
+statement: "Model: rainbow circle with centre at distance c > 0 beyond K on the sun axis, radius rho > 0, sun elevation theta; the arc above the horizon has angular measure exactly pi when theta = 0 and less than pi when 0 < theta <= pi/2."
+kind: yes-no
+date:
+  earliest: -360
+  latest: -322
+  note: Composition date of the text (catalog aristotle-meteorologica-rainbow-geometry). Book IV of the Meteorologica may not be Aristotle's, but Book III is accepted as his.
+source:
+  text: aristotle-meteorologica-rainbow-geometry
+  author: Aristotle
+  work: Aristotle, Meteorologica III.5 (geometry of the rainbow and the halo)
+  locus: Meteor. III.5, 375b22-27
+  citation: "Aristotle, Meteorologica III.5 (geometry of the rainbow and the halo), Meteor. III.5, 375b22-27. Edition named in the catalog: Bekker, I. (ed.) Aristotelis Opera, vols. I-II. Berlin: Academia Regia Borussica, 1831."
+  witness: Byzantine manuscripts, the oldest from the 9th-10th century CE; commentaries of Alexander of Aphrodisias and Olympiodorus.
+  original: |-
+    ἐὰν
+    μὲν ἐπ’ ἀνατολῆς ἢ ἐπὶ δύσεως τοῦ ἄστρου ἡ ἀνάκλασις γένηται,
+    ἡμικύκλιον
+     ἀποληφθήσεται τοῦ κύκλου ὑπὸ τοῦ ὁρίζοντος
+    τὸ ὑπὲρ γῆν γιγνόμενον, ἐὰν δ’ ἐπάνω,
+     ἔλαττον ἀεὶ
+    ἡμικυκλίου. Ἐλάχιστον δ’, ὅταν ἐπὶ τοῦ μεσημβρινοῦ γένηται
+  translation: If the reflection occurs when the star is rising or setting, a semicircle of the circle will be cut off above the earth by the horizon; if it is higher, always less than a semicircle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (center O lies on the horizon when sun is on it, below it otherwise) Checked in Lean (OldestOpen.Listed.r1u07.c07_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u07.c07
+  resolution: OldestOpen.Listed.r1u07.c07_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Only blind had it; the geometric claim about the horizon cutting the circle is statable in Aristotle's model; main def added identical to blind. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u07.Fidelity.c07_equiv)."

@@ -1,0 +1,79 @@
+id: pentateuch-census-and-redemption-arithmetic
+status: collected
+summary: Masoretic text (Leningrad Codex, from tanach.us via the Sefaria API; public domain) of Exodus 38:21-31, Leviticus 27:14-25, Numbers 1:1-47, Numbers 2:1-34 and Numbers 3:14-51, which hold all the catalogued computations (Exod 38:25-26, Lev 27:16-18, Num 1:20-46, Num 3:22-51) with their context and the camp subtotals of Numbers 2, and the JPS 1917 English of the same verses from the same source.
+files:
+  - path: exod-38.21-31-lev-27.14-25-num-1.1-47-2.1-34-3.14-51.wlc.hbo.txt
+    content: text
+    language: Biblical Hebrew
+    script: Hebrew square script, with vowel points and accents (Tiberian)
+    coverage: complete
+    coverage_note: "Complete for the catalogued passages, with context. Exodus 38:21-31: the gold (29 talents 730 shekels, 38:24), the silver of the census, 100 talents and 1,775 shekels, a beka or half-shekel a head for 603,550 men (38:25-26), 100 sockets from 100 talents, a talent a socket (38:27), the 1,775 shekels made into hooks (38:28) and the bronze (70 talents 2,400 shekels, 38:29). Leviticus 27:14-25: the house (27:14-15), the field valued by its seed at 50 shekels of silver per homer of barley and reduced by the years remaining to the jubilee (27:16-18), redemption with a fifth added (27:19), the jubilee reckoning for a bought field (27:22-24) and the shekel of 20 gerahs (27:25). Numbers 1:1-47: the census command (1:2-3), the twelve tribal counts (1:20-43) and the total 603,550 (1:46), with the Levites excluded (1:47). Numbers 2:1-34 (whole chapter): the same counts grouped in four camps with subtotals 186,400 (2:9), 151,450 (2:16), 108,100 (2:24) and 157,600 (2:31) and the total 603,550 (2:32). Numbers 3:14-51: the Levite clans 7,500 (3:22), 8,600 (3:28) and 6,200 (3:34), the stated total 22,000 (3:39, with the extraordinary points over ואהרן preserved), the 22,273 first-born (3:43), and the 273 redeemed at five shekels each, 1,365 shekels (3:46-50)."
+    edition: Leningrad Codex (Firkovich B 19 A, 1008-1009 CE), digital transcription distributed by tanach.us (Unicode/XML Leningrad Codex, derived from the Westminster Leningrad Codex), as published by Sefaria under the title 'Tanach with Ta'amei Hamikra' (release not stated)
+    edition_year: null
+    source_url: https://www.sefaria.org/api/v3/texts/Numbers.1.1-47?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain'. The upstream host tanach.us states: 'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (https://tanach.us/License.html)."
+    license_class: pd
+    license_url: https://tanach.us/License.html
+    retrieved: 2026-12-13
+    derived_from: raw/other/pentateuch-census-and-redemption-arithmetic/
+    note: Converted from five Sefaria API v3 responses (refs Exodus.38.21-31, Leviticus.27.14-25, Numbers.1.1-47, Numbers.2.1-34, Numbers.3.14-51; the source_url shows one of them, the others differ only in the ref). Each verse string is copied verbatim; only a '#' header, a heading line per passage and the chapter:verse numbers were added.
+    sha256: b28ae7d3c88e85fb78bfc9f767408459264cfdb526d3b14adecf1a6cfff30e6c
+    bytes: 32557
+  - path: exod-38.21-31-lev-27.14-25-num-1.1-47-2.1-34-3.14-51.jps1917.eng.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same verses as the Hebrew file.
+    edition: "The Holy Scriptures According to the Masoretic Text: A New Translation. Philadelphia: Jewish Publication Society of America, 1917, as published by Sefaria ('The Holy Scriptures: A New Translation (JPS 1917)', via Open Siddur)"
+    edition_year: 1917
+    source_url: https://www.sefaria.org/api/v3/texts/Numbers.1.1-47?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain' (version note: 'This 1917 translation by the Jewish Publication Society is in the public domain')"
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: raw/other/pentateuch-census-and-redemption-arithmetic/
+    sha256: 32fa0f0ce695cf8962f29e11042cf4ce8ee1f737d500a7e573bb13a1f6c6cd39
+    bytes: 21255
+store:
+  - path: raw/other/pentateuch-census-and-redemption-arithmetic/
+    content: raw
+    language: Biblical Hebrew and English
+    coverage: complete
+    coverage_note: The five Sefaria API v3 JSON responses as downloaded (sefaria-v3-Exodus.38.21-31.json, sefaria-v3-Leviticus.27.14-25.json, sefaria-v3-Numbers.1.1-47.json, sefaria-v3-Numbers.2.1-34.json, sefaria-v3-Numbers.3.14-51.json), each with the Hebrew and the JPS 1917 versions.
+    edition: "Sefaria API v3, versions 'Tanach with Ta'amei Hamikra' and 'The Holy Scriptures: A New Translation (JPS 1917)'"
+    source_url: https://www.sefaria.org/api/v3/texts/
+    license: Public Domain (both versions, per Sefaria)
+    license_class: pd
+    retrieved: 2026-12-13
+links:
+  - citation: "Kittel, R. (ed.) Biblia Hebraica, vol. 1. Leipzig: J. C. Hinrichs, 1905-1906."
+    url: https://archive.org/details/torahneviimukhet01kitt
+    content: edition
+    license: public domain (1905-1906)
+    reason: other
+    note: The edition named first in the catalog (its text follows the Second Rabbinic Bible of Jacob ben Hayyim, 1524-1525, not the Leningrad Codex). Not stored because a machine-readable Masoretic text is stored; the scan was not opened to find the pages.
+  - citation: "Elliger, K. and W. Rudolph (eds.) Biblia Hebraica Stuttgartensia. Stuttgart: Deutsche Bibelgesellschaft, 1967-1977 (the standard critical edition, based on the Leningrad Codex)."
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+  - citation: Mechon Mamre, Numbers 1, Numbers 3, Exodus 38 and Leviticus 27 (Hebrew and JPS 1917); the catalog's digital links.
+    url: https://www.mechon-mamre.org/p/pt/pt0401.htm
+    content: edition+translation
+    license: no open licence stated (the site's pages carry a Mechon Mamre copyright notice)
+    reason: terms
+    note: Numbers 3 is pt0403.htm, Exodus 38 pt0238.htm, Leviticus 27 pt0327.htm. Mechon Mamre's Hebrew follows the Aleppo Codex tradition; not stored, the public-domain Leningrad Codex text is used instead.
+  - citation: "Unicode/XML Leningrad Codex (UXLC), Tanach.us Inc.: Exodus.xml, Leviticus.xml, Numbers.xml."
+    url: https://tanach.us/Books/Numbers.xml
+    content: edition
+    license: "'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (tanach.us)"
+    reason: duplicate
+    note: The current release of the upstream text of the stored Hebrew file; Sefaria's import may be an older release.
+notes: |
+  The Leningrad Codex (1008-1009 CE) is the oldest complete manuscript of the Hebrew Bible. Numbers 2 is included
+  although the catalog summary does not list it: it repeats the twelve tribal counts of Numbers 1 grouped into four
+  camps with stated subtotals (186,400; 151,450; 108,100; 157,600) and the same total of 603,550 (2:32). In Numbers
+  3:39 the Masoretic text marks the word ואהרן with extraordinary points (puncta extraordinaria), which rabbinic
+  tradition discusses in connection with the total; they are kept in the stored text. The older witnesses (Qumran
+  Pentateuch fragments, the Samaritan Pentateuch, the Greek Septuagint, a translation) were not collected.
+checked: false

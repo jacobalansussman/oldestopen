@@ -1,0 +1,38 @@
+id: euclid-data-prop72
+title: If the bases of two triangles, and the lines drawn from the vertices to the bases at equal or given angles, are in given ratios, do the triangles have a given ratio?
+statement: Triangles ABC, DEF with lines AG, DH to the base lines (G on line BC, H on line EF), the angle at the base measured against the base direction; in the equal-angle case and in the given-angle case, the same ratios BC:EF and AG:DH give the same area ratio.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 72 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 72 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δύο τριγώνων αἵ τε βάσεις ἐν δεδομένῳ λόγῳ
+    ὦσι καὶ αἰ ἐπʼ αὐτὰς ἠγμέναι ἀπὸ τῶν γωνιῶν ἤτοι
+
+     ἴσας γωνίας ποιοῦσαι ἢ ἀνίσους μέν, δεδομένας δέ, τὰς
+    πρὸς ταῖς βάσεσιν, καὶ αὐτὰ τὰ τρίγωνα πρὸς ἄλληλα
+    λόγον ἕξει δεδομένον.
+  translation: If the bases of two triangles are in a given ratio, and the straight lines drawn to them from the angles, making either equal angles or unequal but given angles with the bases, [are in a given ratio], the triangles themselves will also have to one another a given ratio.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 72 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c41_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c41
+  resolution: OldestOpen.Listed.r2u03.c41_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. The ratio of the drawn lines is read from the coordination 'both the bases ... and the lines drawn' governed by 'are in a given ratio'. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u03.c41_equiv)."

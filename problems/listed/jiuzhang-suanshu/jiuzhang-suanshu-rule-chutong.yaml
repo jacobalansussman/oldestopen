@@ -1,0 +1,36 @@
+id: jiuzhang-suanshu-rule-chutong
+title: Is a chutong's volume [(2·upper length+lower length)·upper width+(2·lower length+upper length)·lower width]·height/6?
+statement: For any frame and top position, the solid with lower rectangle L₀×W₀, upper L₁×W₁ at height h has volume ((2L₁+L₀)W₁+(2L₀+L₁)W₀)h/6.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: V, after 18
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), V, after 18. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    芻童曲池盤池⿱冝八谷皆同術
+    　　術曰倍上袤下袤從之亦倍下袤上袤從
+    　　之各以其廣乘之并以高若深乘之皆六
+    　　而一〈按此術假令芻童上廣一尺袤二尺下廣三尺袤四尺高一尺其用棊也〉
+  translation: "The chutong, the curved pond, the basin pond and the dark valley all have the same rule. The rule: double the upper length, add the lower length; also double the lower length, add the upper length; multiply each by its width; add; multiply by the height or depth; divide each by 6."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Liu Hui's dissection (prismatoid formula) Checked in Lean (OldestOpen.Listed.r3u44.c36_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c36
+  resolution: OldestOpen.Listed.r3u44.c36_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The basin pond and dark valley are chutong shapes (height read as depth). The curved pond's lengths are defined only in the following, uncited lines (mean of the inner and outer circumferences), so it is not included; with that definition the rule is also exact for it. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main centred the top; the words leave it free (R3). Curved-pond clause omitted on both sides (shape not fixed). A fresh independent statement is still needed."

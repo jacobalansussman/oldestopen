@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-29-steps"
+title: "Working: Acute trapezium with base 6, sides 5 and 12, top 13, diagonal 5: two right triangles 3-4-5 make 12 …"
+statement: "Each of these steps, as the text states it, holds: (1) 12 + 13 + 5 = 30 [12 + 13 + 5 = 30] (16.32); (2) 1/2 x 30 = 15 [30/2 = 15] (16.32); (3) 3 + 2 + 10 = 15 [(15 - 12) + (15 - 13) + (15 - 5) = 15] (16.32); (4) 15 x 2 = 30, 30 x 3 = 90 [15*2*3 = 90] (16.32); (5) V900 = 30 [sqrt(90*10) = 30] (16.32); (6) 12 + 30 = 42 [12 + 30 = 42] (16.32); (7) 1/2 x 42 = 21 [42/2 = 21] (16.32)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.29-32 (p. 318-320)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.29-32 (p. 318-320). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein spitzwinkliges Trapez, dessen Grundlinie — 6 Schoi-\n\n\n  4 oyoıwiwov] comp. A, oyoıwia C. de] A, om. C.  9 0p-\n  9oyovíov]O, om.A. 7 vo?|O, vot 01ov A.  8[7], Auov A.\n  Desin. fol. 41\" C, seq. p. 304, 31— 312, 11.  15 4e] C, Ae 0xo1-\n  viov ı$ A.  16 dıavsus] Hultsch, dıavsıus AC. vàv] C, vàv\n  övo A.  23 og] CO, «cl Eorı To Eußadov vo) vsvooyovov 6X0L-\n  viov r060)TO?», cg A.  27 ['] C, ro ucov A.  29 Eorı] C,\n  Eorıv Ó vómog Tod navrög roanediov A.\n\f=== page 352 ===\n  320  |  HERONIS\n\n  j 68 uuxgoréoe zÀsvgà oyoıvlav €, 7 Ó& ueífov Gyor-\n  víov wj, Xj; 68 xogvgn] Gyowtov vy, xci m Óteyovioc\n  oyoıvioav &' ebgseiv abrod ro Eußaddv. moleı ovrog:\n  jy9co naderog ixi mv écw: x«i Eyevovro Óv …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r104_steps_true)."
+  year: null
+  note: "Problem: Acute trapezium with base 6, sides 5 and 12, top 13, diagonal 5: two right triangles 3-4-5 make 12; the other triangle 12, 13, 5 by the half-sum method (15; remainders 3, 2, 10) gives 30; total 42 = 21 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r104_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r104_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Heiberg notes the sides 12 and 13 should probably be swapped Listed by one reader in December 2026; the attribution and the status have not been checked independently."

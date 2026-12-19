@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Critias</title>
+<author>Plato</author>
+	<editor role="translator">Robert Gregg Bury</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Robert Gregg Bury</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1929</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">9</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/b2900049x_0009/page/258/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+	
+	<!--  <refsDecl doctype="TEI.2">
+            <state unit="text"/>
+            <state unit="section"/>
+         </refsDecl>
+         <refsDecl doctype="TEI.2">
+            <state unit="text"/>
+            <state unit="page"/>
+         </refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Timaeus</persName></person>
+		<person><persName>Critias</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Hermocrates</persName></person>
+	</particDesc>
+</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2017-08-15" who="Lisa Cerrato">EpiDoc and CTS conversion.</change>
+			<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-critias-dimensions-of-atlantis): English translation of Plato, Critias 113a-119e (R. G. Bury, Plato in Twelve Volumes vol. IX, Loeb Classical Library, 1929), the Perseus sections 113-119, copied verbatim from canonical-greekLit data/tlg0059/tlg032/tlg0059.tlg032.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 105, 106 and 108 and the matching closing tags were added; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg032.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg032.perseus-eng2" type="translation" xml:lang="eng"> 
+<!-- source lines 175-240 -->
+				<div type="textpart" subtype="section" resp="perseus" n="113">
+					<milestone n="113" unit="page"/><milestone unit="section" resp="Stephanus" n="113a"/>
+					<said who="#Critias" rend="merge"><label>Crit.</label> <p>But before I begin my account, there is still a small point which I ought to explain, lest you should be surprised at frequently hearing Greek names given to barbarians.  The reason of this you shall now learn.  Since Solon was planning to make use of the story for his own poetry, he had found, on investigating the meaning of the names, that those Egyptians who had first written them down had translated them into their own tongue.  So he himself in turn recovered the original sense of each name and, rendering it into our tongue,
+<milestone unit="section" resp="Stephanus" n="113b"/> wrote it down so.  And these very writings were in the possession of my grandfather and are actually now in mine, and when I was a child I learnt them all by heart.  Therefore if the names you hear are just like our local names, do not be at all astonished;  for now you know the reason for them.  The story then told was a long one, and it began something like this.
+	
+	<milestone ed="P" unit="para"/>Like as we previously stated <note anchored="true" resp="Loeb">Cf. 109 B.</note> concerning the allotments of the Gods, that they portioned out the whole earth, here into larger allotments and there into smaller, and provided for themselves
+<milestone unit="section" resp="Stephanus" n="113c"/> shrines and sacrifices, even so Poseidon took for his allotment the island of Atlantis and settled therein the children whom he had begotten of a mortal woman in a region of the island of the following description.  Bordering on the sea and extending through the center of the whole island there was a plain, which is said to have been the fairest of all plains and highly fertile;  and, moreover, near the plain, over against its center, at a distance of about 50 stades, there stood a mountain that was low on all sides.  Thereon dwelt one of the natives originally sprung from the earth,<note resp="Loeb" anchored="true">i.e. <q type="emph">autochthons,</q> cf. 109c, <title>Menex.</title>. 237 B.</note> Evenor by name,
+<milestone unit="section" resp="Stephanus" n="113d"/> with his wife Leucippe;  and they had for offspring an only-begotten daughter, Cleito.  And when this damsel was now come to marriageable age, her mother died and also her father;  and Poseidon, being smitten with desire for her, wedded her;  and to make the hill whereon she dwelt impregnable he broke it off all round about;  and he made circular belts of sea and land enclosing one another alternately, some greater, some smaller, two being of land and three of sea, which he carved as it were out of the midst of the island;  and these belts were at even distances on all sides, so as to be impassable for man;
+		<milestone unit="section" resp="Stephanus" n="113e"/> for at that time neither ships nor sailing were as yet in existence.  And Poseidon himself set in order with ease, as a god would, the central island, bringing up from beneath the earth two springs of waters, the one flowing warm from its source, the other cold, and producing out of the earth all kinds of food in plenty.</p></said></div>
+				
+	<div type="textpart" subtype="section" resp="perseus" n="114">
+	<said who="#Critias" rend="merge"><label>Crit.</label> <p>And he begat five pairs of twin sons and reared them up;  and when he had divided all the island of Atlantis into ten portions, he assigned to the first-born of the eldest sons
+<milestone unit="page" resp="Stephanus" n="114"/><milestone unit="section" resp="Stephanus" n="114a"/> his mother's dwelling and the allotment surrounding it, which was the largest and best;  and him he appointed to be king over the rest, and the others to be rulers, granting to each the rule over many men and a large tract of country.  And to all of them he gave names, giving to him that was eldest and king the name after which the whole island was called and the sea spoken of as the Atlantic, because the first king who then reigned had the name of Atlas.  And the name of his younger twin-brother,
+<milestone unit="section" resp="Stephanus" n="114b"/> who had for his portion the extremity of the island near the pillars of Heracles up to the part of the country now called Gadeira after the name of that region, was Eumelus in Greek, but in the native tongue Gadeirus,—which fact may have given its title to the country.  And of the pair that were born next he called the one Ampheres and the other Evaemon;  and of the third pair the elder was named Mneseus
+<milestone unit="section" resp="Stephanus" n="114c"/> and the younger Autochthon;  and of the fourth pair, he called the first Elasippus and the second Mestor;  and of the fifth pair, Azaes was the name given to the elder, and Diaprepes to the second.  So all these, themselves and their descendants, dwelt for many generations bearing rule over many other islands throughout the sea, and holding sway besides, as was previously stated, <note anchored="true" resp="Loeb">Cf. <title>Tim</title>. 25 A, B.</note> over the Mediterranean peoples as far as <placeName key="tgn,7016833">Egypt</placeName> and <placeName key="tgn,7009760">Tuscany</placeName>.
+		
+<milestone ed="P" unit="para"/>Now a large family of distinguished sons sprang from Atlas; <milestone unit="section" resp="Stephanus" n="114d"/> but it was the eldest, who, as king, always passed on the scepter to the eldest of his sons, and thus they preserved the sovereignty for many generations;  and the wealth they possessed was so immense that the like had never been seen before in any royal house nor will ever easily be seen again;  and they were provided with everything of which provision was needed either in the city or throughout the rest of the country.  For because of their headship they had a large supply of imports from abroad,
+<milestone unit="section" resp="Stephanus" n="114e"/> and the island itself furnished most of the requirements of daily life,—metals, to begin with, both the hard kind and the fusible kind, which are extracted by mining, and also that kind which is now known only by name but was more than a name then, there being mines of it in many places of the island,—I mean <q type="emph">orichalcum,</q> <note anchored="true" resp="Loeb">i.e. <gloss>mountain-copper</gloss>;  a <q type="emph">sparkling</q> metal (116 C) hard to identify (cf. Hesiod, <title>Shield</title>. 122).</note> which was the most precious of the metals then known, except gold.  It brought forth also in abundance all the timbers that a forest provides for the labors of carpenters;  and of animals it produced a sufficiency, both of tame and wild.</p></said></div>
+				
+				<div type="textpart" subtype="section" resp="perseus" n="115">
+					<said who="#Critias" rend="merge"><label>Crit.</label> <p>Moreover, it contained a very large stock of elephants;  for there was an ample food-supply not only for all the other animals which haunt the marshes and lakes and rivers,
+<milestone unit="page" resp="Stephanus" n="115"/><milestone unit="section" resp="Stephanus" n="115a"/> or the mountains or the plains, but likewise also for this animal, which of its nature is the largest and most voracious.  And in addition to all this, it produced and brought to perfection all those sweet-scented stuffs which the earth produces now, whether made of roots or herbs or trees, or of liquid gums derived from flowers or fruits. The cultivated fruit<note anchored="true" resp="Loeb">i.e. the vine (cf. Hom. <title>Od.</title> 5.69).</note> also, and the dry, <note anchored="true" resp="Loeb">i.e., corn.</note> which serves us for nutriment, and all the other kinds that we use for our meals—the various species of which are comprehended under the name <q type="emph">vegetables</q>—
+<milestone unit="section" resp="Stephanus" n="115b"/> and all the produce of trees which affords liquid and solid food and unguents, <note anchored="true" resp="Loeb">Perhaps the olive, or coco-palm.</note> and the fruit of the orchard-trees, so hard to store, which is grown for the sake of amusement and pleasure, <note anchored="true" resp="Loeb">Perhaps the pomegranate, or apple (cf. <title>Laws</title>. 819 A, B).</note> and all the after-dinner fruits <note anchored="true" resp="Loeb">Perhaps the citron.</note> that we serve up as welcome remedies for the sufferer from repletion,—all these that hallowed island, as it lay then beneath the sun, produced in marvellous beauty and endless abundance.  And thus, receiving from the earth all these products, they furnished forth
+<milestone unit="section" resp="Stephanus" n="115c"/> their temples and royal dwellings, their harbors and their docks, and all the rest of their country, ordering all in the fashion following. <note anchored="true" resp="Loeb">See Illustration facing p. 286.</note><milestone ed="P" unit="para"/>First of all they bridged over the circles of sea which surrounded the ancient metropolis, making thereby a road towards and from the royal palace.  And they had built the palace at the very beginning where the settlement was first made by their God <note anchored="true" resp="Loeb">i.e., Poseiden.</note> and their ancestors;  and as each king received it from his predecessor, he added to its adornment
+<milestone unit="section" resp="Stephanus" n="115d"/> and did all he could to surpass the king before him, until finally they made of it an abode amazing to behold for the magnitude and beauty of its workmanship.  For, beginning at the sea, they bored a channel right through to the outermost circle, which was three plethra in breadth, one hundred feet in depth, and fifty stades <note anchored="true" resp="Loeb">The plethron was about 100 ft.;  the stade (=6 plethra) about 600 ft.</note> in length;  and thus they made the entrance to it from the sea like that to a harbor by opening out a mouth large enough for the greatest ships to sail through. <note anchored="true" resp="Loeb">See Illustration facing this page.</note> Moreover, through the circles of land,
+						<milestone unit="section" resp="Stephanus" n="115e"/> which divided those of sea, over against the bridges they opened out a channel leading from circle to circle, large enough to give passage to a single trireme;  and this they roofed over above so that the sea-way was subterranean;  for the lips of the landcircles were raised a sufficient height above the level of the sea.  The greatest of the circles into which a boring was made for the sea was three stades in breadth, and the circle of land next to it was of equal breadth;  and of the second pair of circles that of water was two stades in breadth and that of dry land equal again to the preceding one of water;  and the circle which ran round the central island itself was of a stade's breadth.</p></said></div>
+				
+				<div type="textpart" subtype="section" resp="perseus" n="116">
+					<said who="#Critias" rend="merge"><label>Crit.</label> <p>And this island,
+<milestone unit="page" resp="Stephanus" n="116"/><milestone unit="section" resp="Stephanus" n="116a"/> wherein stood the royal palace, was of five stades in diameter.  Now the island and the circles and the bridge, which was a plethrum in breadth, they encompassed round about, on this side and on that, with a wall of stone;  and upon the bridges on each side, over against the passages for the sea, they erected towers and gates.  And the stone they quarried beneath the central island all round, and from beneath the outer and inner circles, some of it being white, some black
+<milestone unit="section" resp="Stephanus" n="116b"/> and some red;  and while quarrying it they constructed two inner docks, hollowed out and roofed over by the native rock.  And of the buildings some they framed of one simple color, in others they wove a pattern of many colors by blending the stones for the sake of ornament so as to confer upon the buildings a natural charm.  And they covered with brass, as though with plaster, all the circumference of the wall which surrounded the outermost circle;  and that of the inner one they coated with tin;  and that which encompassed the acropolis itself
+<milestone unit="section" resp="Stephanus" n="116c"/> with orichalcum which sparkled like fire.
+	
+<milestone ed="P" unit="para"/>The royal palace within the acropolis was arranged in this manner.  In the center there stood a temple sacred to Cleito and Poseidon, which was reserved as holy ground, and encircled with a wall of gold;  this being the very spot where at the beginning they had generated and brought to birth the family of the ten royal lines.  Thither also they brought year by year from all the ten allotments their seasonable offerings to do sacrifice to each of those princes.
+<milestone unit="section" resp="Stephanus" n="116d"/> And the temple of Poseidon himself was a stade in length, three plethra in breadth, and of a height which appeared symmetrical therewith;  and there was something of the barbaric in its appearance.  All the exterior of the temple they coated with silver, save only the pinnacles, and these they coated with gold.  As to the interior, they made the roof all of ivory in appearance, variegated with gold and silver and orichalcum, and all the rest of the walls and pillars and floors they covered with orichalcum.  And they placed therein golden statues, one being that of the God standing on a chariot and driving six
+						<milestone unit="section" resp="Stephanus" n="116e"/> winged steeds, his own figure so tall as to touch the ridge of the roof, and round about him a hundred Nereids on dolphins (for that was the number of them as men then believed) <note anchored="true" resp="Loeb">The usual tradition made them 50 in number;  cf. Hes. <title>Theog</title>. 240 ff.;  Pind.<title>Isthm</title>. 5.6.</note>;  and it contained also many other images, the votive offerings of private men.  And outside, round about the temple, there stood images in gold of all the princes, both themselves and their wives, as many as were descended from the ten kings, together with many other votive offerings both of the kings and of private persons not only from the State itself but also from all the foreign peoples over whom they ruled.</p></said></div>
+				
+		<div type="textpart" subtype="section" resp="perseus" n="117">
+		<said who="#Critias" rend="merge"><label>Crit.</label> <p>  And the altar,
+<milestone unit="page" resp="Stephanus" n="117"/><milestone unit="section" resp="Stephanus" n="117a"/>in respect of its size and its workmanship, harmonized with its surroundings;  and the royal palace likewise was such as befitted the greatness of the kingdom, and equally befitted the splendor of the temples.
+<milestone ed="P" unit="para"/>The springs they made use of, one kind being of cold, another of warm water, <note anchored="true" resp="Loeb">Cf. 113 E.</note> were of abundant volume, and each kind was wonderfully well adapted for use because of the natural taste and excellence of its waters;  and these they surrounded with buildings and with plantations of trees such as suited the waters;
+<milestone unit="section" resp="Stephanus" n="117b"/> and, moreover, they set reservoirs round about, some under the open sky, and others under cover to supply hot baths in the winter;  they put separate baths for the kings and for the private citizens, besides others for women, and others again for horses and all other beasts of burden, fitting out each in an appropriate manner. <note anchored="true" resp="Loeb">Cf. <title>Laws</title> 761 A ff. for the importance attached to water supplies.</note> And the outflowing water they conducted to the sacred grove of Poseidon, which contained trees of all kinds that were of marvellous beauty and height because of the richness of the soil;  and by means of channels they led the water to the outer circles over against the bridges.
+<milestone unit="section" resp="Stephanus" n="117c"/> And there they had constructed many temples for gods, and many gardens and many exercising grounds, some for men and some set apart for horses, in each of the circular belts of island;  and besides the rest they had in the center of the large island <note anchored="true" resp="Loeb">i.e., the larger circular belts of land (cf. 113 D).</note> a racecourse laid out for horses, which was a stade in width, while as to length, a strip which ran round the whole circumference was reserved for equestrian contests.  And round about it, on this side and on that, were barracks for the greater part of the spearmen <note anchored="true" resp="Loeb">The technical term for the body-guard of a tyrant (cf. <title>Rep</title>. 567 D, 575 B).</note>;  but the guard-house of the more trusty
+<milestone unit="section" resp="Stephanus" n="117d"/> of them was posted in the smaller circle, which was nearer the acropolis;  while those who were the most trustworthy of all had dwellings granted to them within the acropolis round about the persons of the kings.
+<milestone ed="P" unit="para"/>And the shipyards were full of triremes and all the tackling that belongs to triremes, and they were all amply equipped.
+<milestone ed="P" unit="para"/>Such then was the state of things round about the abode of the kings.  And after crossing the three outer harbors,
+<milestone unit="section" resp="Stephanus" n="117e"/> one found a wall which began at the sea and ran round in a circle, at a uniform distance of fifty stades from the largest circle and harbor, and its ends converged at the seaward mouth of the channel.  The whole of this wall had numerous houses built on to it, set close together;  while the sea-way and the largest harbor were filled with ships and merchants coming from all quarters, which by reason of their multitude caused clamor and tumult of every description and an unceasing din night and day.</p></said></div>
+				
+	<div type="textpart" subtype="section" resp="perseus" n="118">
+	<said who="#Critias" rend="merge"><label>Crit.</label> <p>
+	<milestone ed="P" unit="para"/>Now as regards the city and the environs of the ancient dwelling we have now wellnigh completed the description as it was originally given.  We must endeavor next to repeat the account of the rest of the country,
+<milestone unit="page" resp="Stephanus" n="118"/><milestone unit="section" resp="Stephanus" n="118a"/>what its natural character was, and in what fashion it was ordered.  In the first place, then, according to the account, the whole region rose sheer out of the sea to a great height, but the part about the city was all a smooth plain, enclosing it round about, and being itself encircled by mountains which stretched as far as to the sea;  and this plain had a level surface and was as a whole rectangular in shape, being 3000 stades long on either side and 2000 stades wide at its center, reckoning upwards from the sea.  And this region,
+<milestone unit="section" resp="Stephanus" n="118b"/>all along the island, faced towards the South and was sheltered from the Northern blasts.  And the mountains which surrounded it were at that time celebrated as surpassing all that now exist in number, magnitude and beauty;  for they had upon them many rich villages of country folk, and streams and lakes and meadows which furnished ample nutriment to all the animals both tame and wild, and timber of various sizes and descriptions, abundantly sufficient for the needs of all and every craft.
+<milestone unit="section" resp="Stephanus" n="118c"/> Now as a result of natural forces, together with the labors of many kings which extended over many ages, the condition of the plain was this.  It was originally a quadrangle, rectilinear for the most part, and elongated;  and what it lacked of this shape they made right by means of a trench dug round about it.  Now, as regards the depth of this trench and its breadth and length, it seems incredible that it should be so large as the account states, considering that it was made by hand, and in addition to all the other operations, but none the less we must report what we heard:  it was dug out to the depth of a plethrum and to a uniform breadth of a stade, and since it was dug round the whole plain
+<milestone unit="section" resp="Stephanus" n="118d"/> its consequent length was 10,000 stades. <note anchored="true" resp="Loeb">The sides of the plain being 2000 and 3000 stades (118 A above).  See Frontispiece.</note> It received the streams which came down from the mountains and after circling round the plain, and coming towards the city on this side and on that, it discharged them thereabouts into the sea.  And on the inland side of the city channels were cut in straight lines, of about 100 feet in width, across the plain, and these discharged themselves into the trench on the seaward side, the distance between each being 100 stades.  It was in this way that they conveyed to the city
+<milestone unit="section" resp="Stephanus" n="118e"/> the timber from the mountains and transported also on boats the seasons' products, by cutting transverse passages from one channel to the next and also to the city.  And they cropped the land twice a year, making use of the rains from Heaven in the winter, and the waters that issue from the earth in summer, by conducting the streams from the trenches.</p></said></div>
+				
+				
+<div type="textpart" subtype="section" resp="perseus" n="119">
+<said who="#Critias" rend="merge"><label>Crit.</label> <p><milestone ed="P" unit="para"/>As regards their manpower, it was ordained that each allotment should furnish one man as leader of all the men in the plain who were fit to bear arms;
+<milestone unit="page" resp="Stephanus" n="119"/><milestone unit="section" resp="Stephanus" n="119a"/> and the size of the allotment was about ten times ten stades, and the total number of all the allotments was 60,000;  and the number of the men in the mountains and in the rest of the country was countless, according to the report, and according to their districts and villages they were all assigned to these allotments under their leaders.  So it was ordained that each such leader should provide for war the sixth part of a war-chariots equipment, so as to make up 10,000 chariots in all, together with two horses and mounted men;
+<milestone unit="section" resp="Stephanus" n="119b"/> also a pair of horses without a car, and attached thereto a combatant <note anchored="true" resp="Loeb">This <q type="mentioned">combatant</q> (<q type="foreign">desultor</q>) jumped off the chariot to fight on foot.</note> with a small shield and for charioteer the rider who springs from horse to horse;  and two hoplites;  and archers and slingers, two of each;  and light-armed slingers and javelin-men, three of each;  and four sailors towards the manning of twelve hundred ships.  Such then were the military dispositions of the royal City;  and those of the other nine varied in various ways, which it would take a long time to tell.
+<milestone unit="section" resp="Stephanus" n="119c"/> Of the magistracies and posts of honor the disposition, ever since the beginning, was this.  Each of the ten kings ruled over the men and most of the laws in his own particular portion and throughout his own city, punishing and putting to death whomsoever he willed.  But their authority over one another and their mutual relations were governed by the precepts of Poseidon, as handed down to them by the law and by the records inscribed by the first princes on a pillar of orichalcum, which was placed within the temple of Poseidon in the center of the island;
+	<milestone unit="section" resp="Stephanus" n="119d"/> and thither they assembled every fifth year, and then alternately every sixth year—giving equal honor to both the even and the odd—and when thus assembled they took counsel about public affairs and inquired if any had in any way transgressed and gave judgement.  And when they were about to give judgement they first gave pledges one to another of the following description.  In the sacred precincts of Poseidon there were bulls at large <note anchored="true" resp="Loeb">For the sacrifice of bulls to Poseidon cf. Hom.<title>Od.</title>. 3.6.<foreign xml:lang="grc">Ταύρεος</foreign>was also a local epithet of the Sea-god (Hes.<title>Shield.</title> 104).</note>;  and the ten princes, being alone by themselves, after praying to the God that they might capture a victim well-pleasing unto him,
+<milestone unit="section" resp="Stephanus" n="119e"/> hunted after the bulls with staves and nooses but with no weapon of iron;  and whatsoever bull they captured they led up to the pillar and cut its throat over the top of the pillar, raining down blood on the inscription.  And inscribed upon the pillar, besides the laws, was an oath which invoked mighty curses upon them that disobeyed.</p></said></div>
+				
+</div>
+</body>
+</text>
+</TEI>

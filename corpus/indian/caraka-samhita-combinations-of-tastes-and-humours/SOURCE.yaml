@@ -1,0 +1,139 @@
+id: caraka-samhita-combinations-of-tastes-and-humours
+status: link-only
+summary: "Nothing is stored in the repo: both open e-texts of the passages, the Digital Corpus of Sanskrit (CC BY) for Sūtrasthāna 17.1-7 and 17.40-62 (the 62 combinations of the humours) and GRETIL (CC BY-NC-SA) for Sūtrasthāna 26.9 and 26.14-27 (the 63 combinations of the six tastes) with Cakrapāṇidatta's Āyurvedadīpikā, reproduce Trikamji's copyrighted edition, so their hosts' licences cannot cover them; both excerpts are kept in local-only (licence pass, 2026-12-14). The printed editions (Trikamji and later) are in copyright and only linked; Wujastyk's preprint is kept in local-only. A public-domain text would need a pre-1931 edition."
+files: []
+store:
+  - path: local-only/indian/caraka-samhita-combinations-of-tastes-and-humours/carakasamhita-su-17.1-7-17.40-62.dcs.sa.txt
+    content: text
+    language: Sanskrit
+    script: Latin transliteration (IAST)
+    coverage: complete
+    coverage_note: "Complete for the passage Ca.Sū.17.41-44, with context: 17.1-7 (the questions, including 'how many diseases arise from the varieties of measure of the humours', and the answer 'sixty-two', vyādhīnāṃ dvyadhikā ṣaṣṭiḥ, 17.6) and 17.40-62 (the 13 + 9 + 3 = 25 combinations of increase, 25 of decrease, and the twelve combinations of increase and decrease, 17.44, described in 17.45-61). No commentary. DCS text has no daṇḍas."
+    edition: Digital Corpus of Sanskrit (DCS), Oliver Hellwig, 2010-2024, CoNLL-U dump on GitHub (OliverHellwig/sanskrit), Carakasaṃhitā chapter 'Ca, Sū., 17' (chapter id 3617), commit 8aeed5a1343d0e48b64eb32af8c00e8c6eb29359; the dump does not name its printed source
+    edition_year: null
+    source_url: https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Carakasa%E1%B9%83hit%C4%81
+    license: "DCS readme: 'The data of the DCS and any data in child directories are licensed under the Creative Common BY 4.0 (CC BY 4.0) license.' But the DCS names no printed source, and its Carakasamhita text is Hellwig's e-text of Trikamji's edition (3rd ed. Bombay 1941; the DCS root text of Su. 26 is letter for letter that of the GRETIL e-text, which reproduces it), an Indian edition in copyright in the US; no permission from its rights holder is shown, so the CC BY statement cannot cover it. Moved out of the repo in the licence pass of 2026-12-14."
+    license_class: restricted
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/indian/caraka-samhita-combinations-of-tastes-and-humours/dcs/ca-su-17-3617.conllu
+    note: One line per DCS sentence, prefixed with the verse and half-verse numbers taken from the file's sent_counter and sent_subcounter fields; the '# text =' lines are copied unchanged. The DCS verse numbers agree with Wujastyk's citation of the Trikamji edition (17.41-44 = Ācārya 1981, pp. 100-101), and the wording of 17.41-44 agrees with the Sanskrit quoted in his preprint apart from word division.
+    sha256: b4aad96f632826d7ad8a6fcfaf3f3ad1e428d59c051ac23a9d9afab4151667f8
+    bytes: 5392
+  - path: local-only/indian/caraka-samhita-combinations-of-tastes-and-humours/carakasamhita-su-26.9-26.27-with-ayurvedadipika.gretil-trikamji.sa.txt
+    content: text
+    language: Sanskrit, with the Sanskrit commentary (Āyurvedadīpikā) of Cakrapāṇidatta
+    script: Latin transliteration (IAST)
+    coverage: complete
+    coverage_note: "Complete for the passage Ca.Sū.26.14-22, with context: the chapter heading, 26.9 (Ātreya's six tastes, root text only), and 26.14-26.27 with the commentary. 26.1-8, the commentary on 26.9, and 26.10-13 are omitted and marked. GRETIL places some commentary blocks between the two halves of a verse (e.g. inside 26.17 and 26.21); that layout is kept."
+    edition: "Carakasaṃhitā with the Āyurvedadīpikā of Cakrapāṇidatta, ed. Yādavaśarman Trivikrama Ācārya (J. Trikamji), reprint Varanasi: Chaukhambha Sanskrit Sansthan, 1994 (Kashi Sanskrit Series 228); GRETIL e-text of selected parts, data entry Oliver Hellwig, TEI version 2020-07-31"
+    edition_year: 1994
+    source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_agniveza-carakasaMhitA-parts-comm.xml
+    license: "GRETIL TEI header: 'Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.', but GRETIL adds only that the e-text 'was provided to GRETIL in good faith that no copyright rights have been infringed' and shows no permission from the rights holder of the printed edition it reproduces (Trikamji's edition, 3rd ed. Bombay 1941, reprinted Varanasi 1994: an Indian edition still in copyright in the US). Not to be committed (licence pass, 2026-12-14)."
+    license_class: restricted
+    retrieved: 2026-12-13
+    derived_from: local-only/indian/caraka-samhita-combinations-of-tastes-and-humours/gretil/sa_agniveza-carakasaMhitA-parts-comm.xml
+    note: TEI source lines 808, 867-870 and 973-1070, with the XML tags removed and blank lines dropped; the text is otherwise unchanged. Made from the TEI file because GRETIL's plain-text transformation of the same file (transformations/plaintext/sa_agniveza-carakasaMhitA-parts-comm.txt) drops the half-verses 26.17b and 26.21b. Lines beginning with '#' are ours.
+    sha256: 30b426149490e7ead75ba75e63eac1b5428ed564b26e0445ee586356b7111341
+    bytes: 9533
+  - path: local-only/indian/caraka-samhita-combinations-of-tastes-and-humours/gretil/sa_agniveza-carakasaMhitA-parts-comm.xml
+    content: raw
+    language: Sanskrit
+    coverage: partial
+    coverage_note: GRETIL's whole e-text of selected parts (Sū. 1.1-43, 12.1-17, 26-28; Vi. 7.1-14; Śā. 1; Indr. 1.1-30; Ci. 1, 1.3-2.4, 22) with the Āyurvedadīpikā, as downloaded.
+    edition: Carakasaṃhitā-parts with the Āyurvedadīpikā, GRETIL TEI file (data entry Oliver Hellwig), after Trikamji, Varanasi 1994
+    source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_agniveza-carakasaMhitA-parts-comm.xml
+    license: "GRETIL states CC BY-NC-SA 4.0 'in good faith', but the e-text reproduces Trikamji's copyrighted edition (1941, reprint 1994) without shown permission; kept local-only (licence pass, 2026-12-14)."
+    license_class: restricted
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: 8172c6586244ebb97f62c96fe5fd74ed76f45a42fa51aa2aaa01433eade771b0
+    bytes: 441651
+  - path: raw/indian/caraka-samhita-combinations-of-tastes-and-humours/dcs/ca-su-17-3617.conllu
+    content: raw
+    language: Sanskrit
+    coverage: complete
+    coverage_note: DCS CoNLL-U file for the whole of Sūtrasthāna 17 (121 verses), with morphological annotation, as downloaded (original file name 'Carakasaṃhitā-0016-Ca, Sū., 17-3617.conllu').
+    edition: Digital Corpus of Sanskrit, commit 8aeed5a1343d0e48b64eb32af8c00e8c6eb29359
+    source_url: https://raw.githubusercontent.com/OliverHellwig/sanskrit/master/dcs/data/conllu/files/Carakasa%E1%B9%83hit%C4%81/Carakasa%E1%B9%83hit%C4%81-0016-Ca%2C%20S%C5%AB.%2C%2017-3617.conllu
+    license: "CC BY 4.0 as stated in dcs/data/readme.md, but the text reproduces Trikamji's copyrighted edition; not to be committed"
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: dfdebff139c7d529743f938df1169b456efe5387242962d92b2483c251bf5302
+    bytes: 276203
+  - path: raw/indian/caraka-samhita-combinations-of-tastes-and-humours/dcs/ca-su-26-1551.conllu
+    content: raw
+    language: Sanskrit
+    coverage: complete
+    coverage_note: DCS CoNLL-U file for the whole of Sūtrasthāna 26, as downloaded (original file name 'Carakasaṃhitā-0025-Ca, Sū., 26-1551.conllu'). A second witness of 26.14-22 without commentary; its root text agrees with the GRETIL excerpt except for word division (e.g. 26.23 'syāt tv asaṃkhyeyā' for GRETIL 'syāttvasaṃkhyeyā').
+    edition: Digital Corpus of Sanskrit, commit 8aeed5a1343d0e48b64eb32af8c00e8c6eb29359
+    source_url: https://raw.githubusercontent.com/OliverHellwig/sanskrit/master/dcs/data/conllu/files/Carakasa%E1%B9%83hit%C4%81/Carakasa%E1%B9%83hit%C4%81-0025-Ca%2C%20S%C5%AB.%2C%2026-1551.conllu
+    license: "CC BY 4.0 as stated in dcs/data/readme.md, but the text reproduces Trikamji's copyrighted edition; not to be committed"
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: 23061bb8f29905050268a67d44bdc5256998cf7a5eabaa99c1dd2e786e8d1ce1
+    bytes: 458587
+  - path: local-only/indian/caraka-samhita-combinations-of-tastes-and-humours/wujastyk-2000-combinatorics-tastes-humours.preprint.pdf
+    content: text
+    language: English, with the Sanskrit of Ca.Sū.26.14-22 and 17.41-44 (and parallels) in the notes
+    script: Latin transliteration (IAST)
+    coverage: partial
+    coverage_note: Author's preprint (20 pp., dated 20 June 2000, typeset 27/09/2005) of the Journal of Indian Philosophy article; Sanskrit of both Caraka passages in footnotes, quoted from Ācārya (Trikamji), 4th ed. 1981, pp. 100-101 and 139-140.
+    edition: Wujastyk, D. 'The combinatorics of tastes and humours in classical Indian medicine and mathematics', Journal of Indian Philosophy 28 (2000), 479-495; preprint deposited in UCL Discovery (eprint 400)
+    edition_year: 2000
+    source_url: https://discovery.ucl.ac.uk/id/eprint/400/1/triv-jip.pdf
+    license: no licence stated; copyright of the author/publisher (open-access repository copy)
+    license_class: restricted
+    retrieved: 2026-12-13
+    derived_from: null
+    note: Kept for the project's research only; never copied into the repo. MD5 88df75dd151c643a17bb7385de97af89.
+    sha256: 782e37ecd2438568d78f59fad45aec5cd290e11a114f8faba5265b0ad13f266c
+    bytes: 151215
+links:
+  - citation: "Digital Corpus of Sanskrit (O. Hellwig), CoNLL-U files of the Carakasaṃhitā on GitHub (OliverHellwig/sanskrit), Sūtrasthāna 17 (chapter id 3617) and 26 (chapter id 1551); no printed source named."
+    url: https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Carakasa%E1%B9%83hit%C4%81
+    content: text
+    license: CC BY 4.0 as stated by the DCS, but the text reproduces Trikamji's copyrighted edition (see the local-only excerpt)
+    reason: copyright
+  - citation: "Ācārya, Yādavaśarman Trivikrama [Yadavji Trikamji] (ed.) Carakasaṃhitā, with the Āyurvedadīpikā of Cakrapāṇidatta. 3rd ed. Bombay: Nirnaya Sagar Press, 1941; 4th ed. New Delhi: Munshiram Manoharlal, 1981; Varanasi: Chaukhambha Sanskrit Sansthan, 1994 (Kashi Sanskrit Series 228)."
+    url: null
+    content: edition+commentary
+    license: copyright (India, 1941 and later; not public domain in the US)
+    reason: copyright
+    note: The standard edition, and the base of both stored e-texts. Passages at pp. 100-101 (Sū. 17.41-44) and 139-140 (Sū. 26.14-22) of the 1981 printing.
+  - citation: "Sharma, R. K. and Dash, Bhagwan (trans.) Agniveśa's Caraka Saṃhitā, text with English translation and critical exposition. Varanasi: Chowkhamba Sanskrit Series Office, 1976 onwards."
+    url: null
+    content: text+translation
+    license: copyright
+    reason: copyright
+  - citation: "Sharma, P. V. (ed. and trans.) Caraka-Saṃhitā. 4 vols. Varanasi: Chaukhambha Orientalia, 1981-1994."
+    url: null
+    content: text+translation
+    license: copyright
+    reason: copyright
+  - citation: GRETIL, plain-text transformation of the same e-text (the digital text cited by the catalog entry).
+    url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_agniveza-carakasaMhitA-parts-comm.txt
+    content: text
+    license: CC BY-NC-SA 4.0 as stated by GRETIL, but the e-text reproduces Trikamji's copyrighted edition (see the local-only copy under store)
+    reason: copyright
+    note: Not used because it loses half-verses (26.17b 'vakṣyante tu catuṣkeṇa dravyāṇi daśa pañca ca' and 26.21b 'ṣaṭ tu pañcarasānyāhurekaikasyāpavarjanāt' are missing); the stored excerpt is made from the TEI file. GRETIL's e-text does not contain Sūtrasthāna 17.
+notes: |
+  Sūtrasthāna 26.14 says only that the varieties are 'of sixty-three kinds' (triṣaṣṭividhavikalpo); Cakrapāṇidatta's
+  gloss ('vikṛtānāṃ rasānām eva bhedam āha') supplies the tastes, as Wujastyk notes. The counts 15, 20, 15, 6, 6, 1 are
+  in 26.15, 26.17a, 26.17b, 26.21b and 26.22a, and the commentary on 26.16-17 and 26.18-21 spells out the ordered
+  generation. Verse 26.24 adds that 57 combinations (saṃyogāḥ saptapañcāśat, i.e. 63 minus the 6 single tastes) are
+  distinguished, though the scheme is 63-fold. For the humours, 17.6 gives the total (62), 17.41-42 the 25 by
+  increase (13 + 9 + 3), 17.43 the 25 by decrease, and 17.44 the twelve mixed combinations of increase and decrease;
+  the arithmetic 25 + 25 + 12 = 62 is not stated in one place. The two stored e-texts come from the same scholar
+  (Hellwig), both apparently from the Trikamji edition; the DCS file for Sū. 26 (kept in the store) has the same
+  root text as GRETIL for 26.9 and 26.14-27, letter for letter apart from spacing. The Wujastyk preprint (local-only) has the Sanskrit of both passages and of the Suśruta and
+  Vāgbhaṭa parallels.
+  Licence pass (2026-12-14): the GRETIL excerpt of Sū. 26 was moved to local-only. It reproduces Trikamji's edition
+  (Indian, 3rd ed. 1941, reprinted 1994), which is in copyright in the US, and GRETIL's header claims no permission
+  ('provided to GRETIL in good faith'). The DCS excerpt of Sū. 17 follows the same edition; the licence pass of the
+  DCS source group (2026-12-14) moved it to local-only as well, and the entry became link-only.
+checked: false

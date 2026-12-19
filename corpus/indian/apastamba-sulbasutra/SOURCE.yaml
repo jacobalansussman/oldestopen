@@ -1,0 +1,62 @@
+id: apastamba-sulbasutra
+status: collected
+summary: The whole sutra text (21 patalas, 300 sutra units in Bürk's numbering) extracted from GRETIL's TEI file (CC BY-NC-SA 4.0), whose sutra text was checked against Bürk's public-domain edition (ZDMG 55, 1901). The full GRETIL file with the commentaries of Kapardin, Karavinda and Sundararaja is kept in local-only, because the commentaries were evidently typed from the 1931 Mysore edition.
+files:
+  - path: apastamba-sulbasutra.sutras.gretil-buerk.sa-Latn.txt
+    content: text
+    language: Sanskrit (late Vedic sutra prose)
+    script: Latin (IAST romanization, GRETIL normalization; word boundaries often unmarked)
+    coverage: complete
+    coverage_note: "All sutras, ĀpŚus 1.1 to 21.10, one sutra unit per line with GRETIL's reference ('|| ĀpŚus_3.3 ||'); sutras split for the commentary are kept as GRETIL splits them (1.2a-e etc.). Blank lines separate the chapters. A short header (lines beginning '#') states the source and licence. Check: the units match GRETIL's separate legacy sutra-only file (apsulb_u.htm) line for line. Key rules are present, e.g. 1.6 'pramāṇaṃ tṛtīyena vardhayet tac caturthenātmacatustriṃśonena saviśeṣaḥ' (sqrt 2) and 3.3 (circle to square, 13/15 of the diameter)."
+    edition: Sutra text as in A. Bürk, 'Das Āpastamba-Śulba-Sūtra', ZDMG 55 (1901), pp. 578-591 (checked against it by GRETIL); digital text input by members of the Sansknet project, GRETIL TEI version by M. Mehner (2020)
+    edition_year: 1901
+    source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ApastambazulbasUtra.xml
+    license: 'GRETIL TEI header: "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."'
+    license_class: cc-by-nc-sa
+    license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ApastambazulbasUtra.xml (copy in local-only/indian/apastamba-sulbasutra/)
+    note: Made by taking every <l>, <lg> or <p> unit of the TEI body that carries an ĀpŚus reference (all of them end with it), resolving <choice> to its <reg> reading and collapsing whitespace. No word was changed.
+    sha256: f20f565741773f3498e3c3bdb6615e08f1a32fabf544157b81cac95c32e80c2f
+    bytes: 32092
+store:
+  - path: local-only/indian/apastamba-sulbasutra/sa_ApastambazulbasUtra.xml
+    content: text
+    language: Sanskrit (sutras and medieval commentaries)
+    script: Latin (IAST romanization)
+    coverage: complete
+    coverage_note: "The whole GRETIL TEI file: the sutras with the commentaries of Kapardin (Kapardisvamin), Karavinda and Sundararaja. The commentaries are not proof-read (GRETIL: 'THE TEXT IS NOT PROOF-READ!'; 'the text of the commentaries is in urgent need of proof-reading')."
+    edition: GRETIL, Āpastambaśulbasūtra with the commentaries of Kapardin, Karavinda and Sundararāja (input by the Sansknet project; sutras checked against Bürk 1901). No printed source is named; the only edition with all three commentaries is Srinivasachar and Narasimhachar, Mysore Sanskrit Series 73 (1931)
+    edition_year: 1931
+    source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ApastambazulbasUtra.xml
+    license: "GRETIL: CC BY-NC-SA 4.0; but the commentary text evidently reproduces the Mysore edition of 1931, which is not public domain under the rules used here"
+    license_class: restricted
+    retrieved: 2026-12-13
+    derived_from: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ApastambazulbasUtra.xml
+    note: Byte-for-byte copy of the GRETIL file. Kept out of the repo because of the commentary text.
+    sha256: c84259691da4dea45f4a39c5ebc06f6497b0d9d90880a53f7866dee703f1cdaf
+    bytes: 490138
+links:
+  - citation: Bürk, A. 'Das Āpastamba-Śulba-Sūtra, herausgegeben, übersetzt und mit einer Einleitung versehen', ZDMG 55 (1901), 543-591 (text pp. 578-591 according to GRETIL) and 56 (1902), 227-291 (pages as given in the catalog).
+    url: https://archive.org/details/india.history.resource.53240
+    content: edition+translation (scan of ZDMG vol. LV)
+    license: public domain (1901-1902)
+    reason: duplicate
+    note: The printed edition behind the stored sutra text; the scan also has Bürk's introduction and, in vol. 56 (https://archive.org/details/zeitschriftderde0056prof), his German translation. Page ranges as given in the catalog and GRETIL; the scans were not opened.
+  - citation: Srinivasachar, D. and Narasimhachar, S. (eds.) Apastamba Sulba-sutra with the commentaries of Kapardisvamin, Karavinda and Sundararaja. Mysore Sanskrit Series 73. Mysore, 1931.
+    url: null
+    content: edition+commentaries
+    license: copyright status not established (published 1931); treated as copyrighted
+    reason: copyright
+  - citation: "Sen, S. N. and Bag, A. K. The Sulbasutras of Baudhayana, Apastamba, Katyayana and Manava. New Delhi: INSA, 1983."
+    url: https://vishvasa.github.io/vedAH_yajuH/meta/articles/sen-bAg_on_shulba-sUtras/0/introduction
+    content: edition+translation+commentary
+    license: copyright (1983)
+    reason: copyright
+notes: |
+  The page range of the second part of Bürk's article (ZDMG 56, 227-291 in the catalog) was not checked against the
+  scan.
+  The GRETIL sutra text was converted from a custom Devanagari encoding, so many words are run together and there are
+  occasional slips (e.g. 1.4a 'pṛthagbhute' for pṛthagbhūte, 1.3a 'tiryaṅbhānī'); it was checked against Bürk but is
+  not a diplomatic copy of his edition. Bürk's numbering (21 patalas) is the reference system of the stored text.
+checked: false

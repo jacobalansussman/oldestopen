@@ -1,0 +1,32 @@
+id: "hero-metrica-iii-22-steps"
+title: "Working: Frustum of a cone with base diameters 28 and 21, height 12, cut parallel so the upper part is four …"
+statement: "Each of these steps, as the text states it, holds: (1) εχ𝔮η [((28+21)/2)^2*11/14*12+((28-21)/2)^2/3*11/14*12 = 5698] (III.22); (2) μ βψ𝔮β [5698*4 = 22792] (III.22); (3) δφνη β [22792/5 = 4558+2/5] (III.22); (4) ζ [28-21 = 7] (III.22); (5) γ∠ [7/2 = 3+1/2] (III.22); (6) μη [14*12/(3+1/2) = 48] (III.22); (7) λϛ [48-12 = 36] (III.22); (8) δρνη [21^2*11/14*36/3 = 4158] (III.22); (9) θωνϛ [5698+4158 = 9856] (III.22); (10) μϛ [46-36 = 10] (III.22); (11) ρμδ [12^2 = 144] (III.22); (12) ιβ δ΄ [(3+1/2)^2 = 12+1/4] (III.22); (13) ρνϛ δ΄ [144+12+1/4 = 156+1/4] (III.22); (14) ιβ∠ [sqrt(156+1/4) = 12+1/2] (III.22); (15) ι ε [10*(12+1/2)/12 = 10+5/12] (III.22)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 100
+  note: "Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …"
+source:
+  text: "hero-metrica"
+  author: "Hero (Heron) of Alexandria"
+  work: "Hero of Alexandria, Metrica"
+  locus: "III.22"
+  citation: "Hero of Alexandria, Metrica, III.22. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: "κβ. | Ἔστω δὴ ὁ δοθεὶς κόλουρος κῶνος, ὃν\nδεῖ διελεῖν ἐν τῷ δοθέντι λόγῳ. ἔστω βάσις μὲν ὁ ΑΒ\nκύκλος, κορυφὴ δὲ ὁ ∠Ε. καὶ ἐπιτετάχθω διελεῖν\nαὐτὸν ἐπιπέδῳ παραλλήλῳ τῇ βάσει, ὥστε τὸ πρὸς τῇ\nκορυφῇ τμῆμα τετραπλάσιον εἶναι τοῦ καταλειπομένου·\n\nδεδόσθω δʼ ἡ μὲν τοῦ ΑΒ κύκλου διάμετρος\nμονάδων κη, ἡ δὲ τοῦ ΑΕ μονάδων κα, τὸ δὲ ὕψος\nμονάδων ιβ· καὶ διῃρήσθω, ὡς εἴρηται, τῷ ΖΗ κύκλῳ,\nὥστε τὸν ∠ΕΖΗ κῶνον κόλουρον τετραπλασίονα\nεἶναι τοῦ ΖΗΑΒ κολούρου κώνου· ὁ ἄρα ΑΒ∠Ε\n\nκωνοκόλουρος πρὸς τὸν ∠ΕΖΗ λόγον ἔχει, ὃν ε\nπρὸς δ. καὶ ἔστιν ὁ ΑΒ∠Ε κωνοκόλουρος δοθείς·\nαἱ γὰρ διάμετροι τῶν βάσεων αὐτοῦ δοθεῖσαί εἰσιν\nκαὶ ἔτι τὸ ὕψος δοθέν· δοθεὶς ἄρα καὶ ὁ ∠ΕΖΗ\nκωνοκόλουρος. ἤχθω δὴ κάθετος ἡ ∠Θ καὶ προσηυξή …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroMetrica.r107_steps_true)."
+  year: null
+  note: "Problem: Frustum of a cone with base diameters 28 and 21, height 12, cut parallel so the upper part is four times the lower: volume 5698, upper part 4558 2/5, cone axis 36, cut 10 5/12 along the side."
+lean:
+  statement: "OldestOpen.Calc.HeroMetrica.r107_steps"
+  resolution: "OldestOpen.Calc.HeroMetrica.r107_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "several sums and the cube of CM are garbled in the transmission; cube root taken about 46 Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

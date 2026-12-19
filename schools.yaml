@@ -1,0 +1,656 @@
+# Mathematical schools and traditions across three eras, rendered on /schools.
+# Ancient schools (era: ancient) partition the catalog/ inventory via match rules.
+# Later eras provide broad context and link any tracked backup entries from problems/.
+
+eras:
+  - id: ancient
+    kicker: Through Nicomachus
+    title: Antiquity (to c. 100 CE)
+    subtitle_mode: catalog
+    intro: >-
+      <strong>Active survey (1,119 source texts cataloged).</strong> Every known mathematical tradition up to and
+      including Nicomachus of Gerasa (c.&nbsp;100&nbsp;CE). Each school below tracks its cataloged texts, extracted
+      entries, Lean verification progress, and open claims.
+    timeline_heading: Chronological span (through c. 120 CE)
+    show_counts: true
+    axis:
+      - { year: -3500, pct: 0, label: 3500 BCE }
+      - { year: -2000, pct: 24, label: 2000 BCE }
+      - { year: -1000, pct: 46, label: 1000 BCE }
+      - { year: -500, pct: 64, label: 500 BCE }
+      - { year: -100, pct: 84, label: 100 BCE }
+      - { year: 120, pct: 100, label: 120 CE }
+
+  - id: middle
+    kicker: Nicomachus to Goldbach
+    title: c. 100 – 1742 CE
+    subtitle: Brief backup search · 7 traditions
+    intro: >-
+      <strong>Not yet systematically cataloged.</strong> This 1,600-year stretch bridges Nicomachus (c.&nbsp;100&nbsp;CE)
+      and Euler's letter to Goldbach (1742). Only a brief backup search has been done so far—turning up Ibn
+      al-Khawwām's contested rational-cube problems (1277) and Goldbach's conjecture (1742).
+    timeline_heading: Chronological span (100–1742 CE)
+    show_counts: false
+    axis:
+      - { year: 100, pct: 0, label: 100 CE }
+      - { year: 500, pct: 22, label: "500" }
+      - { year: 1000, pct: 48, label: "1000" }
+      - { year: 1300, pct: 66, label: "1300" }
+      - { year: 1600, pct: 86, label: "1600" }
+      - { year: 1742, pct: 100, label: "1742" }
+
+  - id: modern
+    kicker: After Goldbach
+    title: 1742 – Present
+    subtitle: Broad modern overview · 4 arcs
+    intro: >-
+      <strong>Broad historical context (outside the catalog).</strong> After 1742, mathematics rapidly shifted toward
+      abstract structures, impossibility theorems, formal logic, and AI-assisted machine-checked proofs—explaining both
+      why so many ancient problems were finally settled and why open problems exploded in number.
+    timeline_heading: Modern trajectory (1742–Present)
+    show_counts: false
+    axis:
+      - { year: 1742, pct: 0, label: "1742" }
+      - { year: 1850, pct: 32, label: "1850" }
+      - { year: 1900, pct: 50, label: "1900" }
+      - { year: 1960, pct: 74, label: "1960" }
+      - { year: 2026, pct: 100, label: "2026" }
+
+schools:
+  # ── ERA 1: Antiquity (through Nicomachus, c. 100 CE) ──
+  - id: mesopotamia-early-ob
+    era: ancient
+    name: Sumerian & Old Babylonian Scribal Schools
+    short_name: Sumerian & Old Babylonian
+    span: c. 3350–1595 BCE
+    bar: [-3350, -1595]
+    medium: Clay tablets · Sumerian & Old Babylonian Akkadian
+    tags: [problem-texts, algebra-geometry]
+    match:
+      slices:
+        - mesopotamia-early
+        - mesopotamia-ob-problems-europe
+        - mesopotamia-ob-problems-excavated
+        - mesopotamia-ob-problems-us
+        - mesopotamia-ob-tables
+    overview: >-
+      Trained in scribal schools (edubba) across Uruk, Nippur, Larsa, Ur, and Sippar, Mesopotamian scribes invented
+      sexagesimal place-value arithmetic and built an enormous curriculum of reciprocal tables, metrological
+      conversions, and cut-and-paste "algebra." Problems are framed around fields, canals, bricks, and labor quotas,
+      but many are pure quadratic challenges designed to display scribal mastery.
+    problem_types:
+      - Quadratic cut-and-paste
+      - Sexagesimal reciprocals
+      - Pythagorean triples
+      - Field & trapezoid partitions
+      - Brick & excavation norms
+    example:
+      source: BM 13901, Problem 1 (c. 1800–1600 BCE)
+      text: >-
+        "I added the surface and the side of my square: 0;45." Solved by halving the coefficient, squaring, adding,
+        and taking the square root—completing the square in geometric disguise.
+    featured_ids: [plimpton-322, bm-13901, ybc-7289, ao-8862, bm-15285]
+
+  - id: egypt
+    era: ancient
+    name: Egyptian Scribal & Temple Mathematics
+    short_name: Egyptian Scribal & Temple
+    span: c. 3320 BCE–100 CE
+    bar: [-3320, 100]
+    medium: Papyrus, ostraca & wooden tablets · Middle & Demotic Egyptian
+    tags: [problem-texts, algebra-geometry]
+    match:
+      slices: [egypt]
+    overview: >-
+      Preserved from Middle Kingdom administrative manuals (Rhind, Moscow, Lahun) through Ptolemaic and Roman Demotic
+      papyri, Egyptian mathematics centers on doubling-and-halving arithmetic and additive unit fractions (sums of
+      distinct 1/n). Problems are deeply practical—bread and beer rations, granary volumes, pyramid slopes (seked),
+      and land surveying—with late Demotic texts incorporating quadratic and Pythagorean-type rules.
+    problem_types:
+      - Unit-fraction tables (2/n)
+      - Linear "heap" (aha) problems
+      - Pyramid slopes (seked)
+      - Frustum & granary volumes
+      - Star clocks & calendars
+    example:
+      source: Moscow Mathematical Papyrus, Problem 14 (c. 1850 BCE)
+      text: >-
+        Computes the exact volume of a truncated square pyramid of height 6 and bases 4 and 2 using
+        V = (h/3)(a² + ab + b²)—one of the sharpest geometric formulas of the Bronze Age.
+    featured_ids:
+      - rhind-mathematical-papyrus
+      - moscow-mathematical-papyrus
+      - cairo-demotic-mathematical-papyrus
+      - berlin-papyrus-6619
+      - diagonal-star-tables
+
+  - id: mesopotamia-late
+    era: ancient
+    name: Late Babylonian & Seleucid Mathematical Astronomy
+    short_name: Late Babylonian Astronomy
+    span: c. 750–50 BCE
+    bar: [-750, -50]
+    medium: Clay tablets · Late Babylonian Akkadian
+    tags: [astronomy, problem-texts]
+    match:
+      slices: [mesopotamia-late]
+    overview: >-
+      Working in the temples of Babylon and Uruk, scholar-astronomers created the earliest predictive mathematical
+      physics—entirely arithmetic, without geometric spheres. They modeled the Sun, Moon, and five planets using
+      piecewise-constant step functions (System A) and linear zigzag functions (System B), alongside remarkable late
+      geometric-integration schemes for Jupiter.
+    problem_types:
+      - Step functions (System A)
+      - Linear zigzag functions (System B)
+      - Lunar & planetary ephemerides
+      - Eclipse prediction
+      - Trapezoid integration (Jupiter)
+    example:
+      source: BM 40054 & BM 35915 (c. 350–50 BCE)
+      text: >-
+        Computes Jupiter's displacement along the ecliptic over 60 days as the area of a trapezoid in a velocity–time
+        graph, then bisects the trapezoid to find when Jupiter reaches half that distance.
+    featured_ids:
+      - bm-40054-jupiter-scheme-x-s1
+      - bm-35915-jupiter-trapezoid-procedure
+      - babylonian-jupiter-ephemerides
+      - ao-6484-uruk-problem-text
+      - bm-34568-problem-text
+
+  - id: indian
+    era: ancient
+    name: Vedic, Śulbasūtra & Jaina Traditions
+    short_name: Indian (Vedic & Jaina)
+    span: c. 1000 BCE–120 CE
+    bar: [-1000, 120]
+    medium: Oral sūtras & manuscripts · Sanskrit & Prakrit
+    tags: [algebra-geometry, number-theory, astronomy]
+    match:
+      slices: [indian]
+    overview: >-
+      Three distinct streams flourish before 120 CE: the Śulbasūtras give cord-and-peg constructions for sacrificial
+      fire altars (stating the Pythagorean relation and area-preserving shape transformations); Piṅgala's prosody
+      treatise pioneers binary enumeration and binomial combinatorics; and Jaina canonical texts explore vast powers
+      of ten, base-2 logarithms, and multiple tiers of infinity.
+    problem_types:
+      - Altar area transformations
+      - √2 approximations
+      - Binary prosody combinatorics
+      - Vast numbers & infinities
+      - Five-year yuga calendars
+    example:
+      source: Baudhāyana Śulbasūtra (c. 800–500 BCE)
+      text: >-
+        States that the diagonal of a rectangle produces both areas produced separately by its length and breadth,
+        and gives √2 ≈ 1 + 1/3 + 1/(3·4) − 1/(3·4·34) = 577/408 (accurate to five decimal places).
+    featured_ids:
+      - baudhayana-sulbasutra
+      - apastamba-sulbasutra
+      - pingala-chandahsastra
+      - suryaprajnapti
+      - anuyogadvara-sutra
+
+  - id: chinese
+    era: ancient
+    name: Pre-Imperial & Han Chinese Suanshu
+    short_name: Early & Han Chinese
+    span: c. 1250 BCE–120 CE
+    bar: [-1250, 120]
+    medium: Bamboo slips, silk & manuscripts · Old & Classical Chinese
+    tags: [problem-texts, algebra-geometry, astronomy]
+    match:
+      slices: [chinese]
+    overview: >-
+      Built around counting-rod decimal place value and systematic procedures (shu), excavated Qin and Han
+      bamboo-slip collections (Suanshu shu, Yuelu Shu) and the canonical Nine Chapters on Mathematical Procedures turn
+      administration, taxation, grain transport, and astronomy into general algorithms—including matrix elimination
+      with negative numbers centuries before Europe.
+    problem_types:
+      - Linear systems (fangcheng)
+      - Positive & negative numbers
+      - Right-triangle surveying (gougu)
+      - Excess-and-deficit (yingbuzu)
+      - Square/cube roots & calendars
+    example:
+      source: Jiuzhang suanshu (Nine Chapters), Ch. 8 (c. 200 BCE–100 CE)
+      text: >-
+        Solves systems of up to five linear equations by laying coefficients out on a counting board and performing
+        column-by-column Gaussian elimination, using explicit sign rules for negative entries.
+    featured_ids:
+      - jiuzhang-suanshu
+      - zhangjiashan-suan-shu-shu
+      - zhoubi-suanjing
+      - yuelu-qin-shu
+      - san-tong-li
+
+  - id: greek-classical
+    era: ancient
+    name: Classical & Hellenistic Greek Geometry
+    short_name: Classical & Hellenistic Greek
+    span: c. 600–100 BCE
+    bar: [-600, -100]
+    medium: Papyrus rolls & manuscript tradition · Ancient Greek
+    tags: [algebra-geometry, number-theory, astronomy]
+    match:
+      slices: [greek-early, greek-hellenistic]
+    overview: >-
+      Starting with Thales, the Pythagoreans, and Hippocrates of Chios and peaking in Euclid, Archimedes, Apollonius,
+      and Hipparchus, Greek mathematics transformed math into an axiomatic, proof-driven discipline. Alongside rigorous
+      deductive treatises, Hellenistic authors posed famous construction challenges, studied conic sections, invented
+      the method of exhaustion, and created chord trigonometry.
+    problem_types:
+      - Axiomatic proof
+      - Incommensurability
+      - Conic sections & loci
+      - Method of exhaustion
+      - Classical construction problems
+      - Spherical astronomy
+    example:
+      source: Euclid, Elements IX.20 & IX.36; Archimedes, Cattle Problem (c. 300–212 BCE)
+      text: >-
+        Proves infinitely many primes exist and constructs even perfect numbers from primes of the form 2ⁿ − 1;
+        Archimedes' Cattle Problem encodes a Pell equation whose smallest solution has 206,545 digits (settled in
+        1880).
+    featured_ids:
+      - euclid-elements
+      - hippocrates-of-chios-quadrature-of-lunes
+      - apollonius-conics-books-i-iv
+      - archimedes-cattle-problem
+      - antikythera-mechanism
+
+  - id: greco-roman
+    era: ancient
+    name: Greco-Roman Mensuration & Neopythagorean Arithmetic
+    short_name: Greco-Roman & Neopythagorean
+    span: c. 100 BCE–120 CE
+    bar: [-100, 120]
+    medium: Manuscripts & papyri · Ancient Greek & Latin
+    tags: [headline, number-theory, algebra-geometry]
+    match:
+      slices: [greek-roman]
+      regions: [roman]
+    overview: >-
+      By the early Roman Empire, Greek and Latin mathematical writing branched into two vivid styles: practical
+      mensuration and engineering (Hero of Alexandria's Metrica, Vitruvius, and the Roman land surveyors /
+      agrimensores) and philosophical arithmetic classifying polygonal, figurate, abundant, deficient, and perfect
+      numbers—the tradition of Nicomachus of Gerasa, where our current provisional headline lives.
+    problem_types:
+      - Perfect & figurate numbers
+      - Mensuration & surveying
+      - Iterative root extraction
+      - Harmonic ratios
+      - Roman land division
+    example:
+      source: Nicomachus of Gerasa, Introduction to Arithmetic I.16 (c. 100 CE)
+      text: >-
+        States that perfect numbers are "always even" and that Euclid's rule generates all of them "to infinity"—two
+        claims that remain unsolved nearly two millennia later.
+    featured_ids:
+      - nicomachus-introduction-to-arithmetic
+      - hero-metrica
+      - theon-of-smyrna-expositio
+      - vitruvius-de-architectura-mathematical-passages
+      - epaphroditus-and-vitruvius-rufus-geometry
+
+  - id: other
+    era: ancient
+    name: Other Traditions & Early Numeracy
+    short_name: Other & Early Numeracy
+    span: Prehistoric–120 CE
+    bar: [-3350, 120]
+    medium: Bone, stone, bronze & parchment · Diverse scripts
+    tags: [astronomy]
+    match:
+      slices: [other]
+      exclude_regions: [roman]
+    overview: >-
+      Tracks early mathematical artifacts and numerical texts outside the major manuscript corpora: Paleolithic
+      notched bones (Lebombo, Ishango), Mesoamerican Long Count stelae, Minoan/Mycenaean accounting, Qumran and
+      Biblical 364-day calendar computations, and the Gaulish Coligny bronze lunisolar calendar.
+    problem_types:
+      - Tally & numeral systems
+      - Long Count calendars
+      - Lunisolar intercalation
+      - 364-day calendar arithmetic
+      - Metrological inventories
+    example:
+      source: Coligny Calendar (Gaul, c. 1st–2nd c. CE) & Tres Zapotes Stela C (32 BCE)
+      text: >-
+        Inscribes a 5-year lunisolar intercalation table in bronze across 62 months, while early Mesoamerican stelae
+        encode positional vigesimal Long Count dates.
+    featured_ids: [ishango-bone, coligny-calendar, tres-zapotes-stela-c]
+
+  # ── ERA 2: Nicomachus to Goldbach (c. 100–1742 CE) ──
+  - id: late-antique-greek
+    era: middle
+    name: Late Antique Greek Algebra & Commentators
+    short_name: Late Antique Greek
+    span: c. 100–600 CE
+    bar: [100, 600]
+    medium: Codices & manuscripts · Ancient Greek (and Arabic translations)
+    overview: >-
+      Alexandria's final mathematical flowering bridged deductive geometry and symbolic algebra. Diophantus introduced
+      syncopated notation for unknowns and powers to solve hundreds of indeterminate rational-number equations, while
+      Pappus, Theon, Hypatia, Proclus, and Eutocius wrote foundational commentaries—preserving lost classical works
+      and probing Euclid's parallel postulate.
+    problem_types:
+      - Rational Diophantine equations
+      - Syncopated algebra
+      - Projective & locus geometry
+      - Parallel-postulate critiques
+      - Polygonal & perfect numbers
+    example:
+      source: Diophantus, Arithmetica II.8 & V.9 (c. 250 CE)
+      text: >-
+        Divides a given square into a sum of two rational squares (inspiring Fermat's margin note 1,400 years later)
+        and states conditions for when a given number can be split into two squares.
+    key_figures:
+      - Diophantus of Alexandria (Arithmetica, c. 250)
+      - Pappus of Alexandria (Collection, c. 340)
+      - Iamblichus (c. 300)
+      - Theon & Hypatia of Alexandria (c. 370–415)
+      - Proclus & Eutocius (5th–6th c.)
+
+  - id: classical-indian
+    era: middle
+    name: Classical Indian Algebra & the Kerala School
+    short_name: Classical Indian & Kerala
+    span: c. 400–1600 CE
+    bar: [400, 1600]
+    medium: Palm-leaf manuscripts · Sanskrit verse & prose
+    overview: >-
+      Mathematician-astronomers from Āryabhaṭa and Brahmagupta to Mahāvīra and Bhāskara II perfected decimal
+      place-value arithmetic with zero and negative numbers, solved linear Diophantine equations (kuṭṭaka), and
+      invented the chakravala algorithm for Pell's equation (x² − Dy² = 1). From the 14th century, Mādhava and the
+      Kerala school discovered infinite power series for π, sine, cosine, and arctangent.
+    problem_types:
+      - Decimal zero & negative arithmetic
+      - Kuṭṭaka (linear congruences)
+      - Chakravala (Pell's equation)
+      - Cyclic quadrilaterals
+      - Infinite trigonometric series
+    example:
+      source: Brahmagupta, Brāhmasphuṭasiddhānta (628 CE); Bhāskara II, Bījagaṇita (1150 CE)
+      text: >-
+        Solves 61x² + 1 = y² in integers—whose smallest positive solution is x = 226,153,980, y = 1,766,319,049—five
+        centuries before Fermat posed the same number as a challenge to European mathematicians.
+    key_figures:
+      - Āryabhaṭa (Āryabhaṭīya, 499)
+      - Brahmagupta (Brāhmasphuṭasiddhānta, 628)
+      - Mahāvīra (Gaṇitasārasaṅgraha, c. 850)
+      - Bhāskara II (Līlāvatī & Bījagaṇita, 1150)
+      - Mādhava & Nīlakaṇṭha (Kerala school, c. 1350–1550)
+
+  - id: classical-chinese
+    era: middle
+    name: Classical & Song–Yuan Chinese Mathematics
+    short_name: Classical & Song–Yuan Chinese
+    span: c. 200–1600 CE
+    bar: [200, 1600]
+    medium: Woodblock prints & manuscripts · Classical Chinese
+    overview: >-
+      Running from Liu Hui's rigorous commentary on the Nine Chapters and Zu Chongzhi's 7-digit π through the
+      Song–Yuan golden age (Shen Kuo, Qin Jiushao, Li Ye, Yang Hui, Zhu Shijie), Chinese mathematicians developed
+      general Chinese Remainder Theorem algorithms (Dayan), high-degree polynomial root-finding (Horner-type),
+      multivariate polynomial algebra (tianyuan & siyuan), finite-difference interpolation, and higher-order magic
+      squares.
+    problem_types:
+      - Method of exhaustion & Cavalieri volumes
+      - Chinese Remainder Theorem
+      - High-degree polynomial equations
+      - Multivariate rod algebra (siyuan)
+      - Finite-difference sums & magic squares
+    example:
+      source: Liu Hui (263 CE) & Zu Geng (c. 500 CE); Qin Jiushao, Shushu jiuzhang (1247 CE)
+      text: >-
+        Liu Hui famously left the volume of the bicylinder (mouhe fanggai) as an explicit open problem, solved two
+        centuries later by Zu Geng; Qin Jiushao solves degree-10 equations and general simultaneous congruences.
+    key_figures:
+      - Liu Hui (263)
+      - Sunzi & Zhang Qiujian (3rd–5th c.)
+      - Zu Chongzhi & Zu Geng (5th c.)
+      - Shen Kuo (Mengxi bitan, 1088)
+      - Qin Jiushao (1247), Li Ye (1248), Yang Hui (1275), Zhu Shijie (1303)
+
+  - id: islamic-algebra
+    era: middle
+    name: Islamic Golden Age & Post-Classical Algebra
+    short_name: Islamic World
+    span: c. 800–1600 CE
+    bar: [800, 1600]
+    medium: Paper manuscripts · Arabic & Persian
+    overview: >-
+      Synthesizing Greek geometry, Indian numerals, and Babylonian computation, Islamic mathematicians established
+      algebra (al-jabr) as an independent discipline. From al-Khwārizmī and Thābit ibn Qurra through al-Karajī, Ibn
+      al-Haytham, Omar Khayyām, and al-Kāshī, they tackled amicable numbers, polynomial arithmetic, geometric
+      solutions of cubics, parallel-postulate theorems, and challenging rational Diophantine equations—including Ibn
+      al-Khawwām's 1277 catalog of 33 unsolved problems.
+    problem_types:
+      - Systematic algebra (al-jabr)
+      - Rational Diophantine challenges
+      - Amicable & perfect numbers
+      - Cubic equations via conics
+      - Trigonometry & decimal fractions
+    example:
+      source: Ibn al-Khawwām, al-Fawāʾid al-Bahāʾiyya (1277 CE)
+      text: >-
+        Closes with 33 problems "for which not a single answer can be given," including Fermat's Last Theorem for
+        n = 3 and 4, congruent-number cases, and splitting a given number into two rational cubes (still open under the
+        classification reading).
+    key_figures:
+      - al-Khwārizmī (c. 820) & Thābit ibn Qurra (c. 860)
+      - Abū Kāmil (c. 900) & al-Karajī (c. 1000)
+      - Ibn al-Haytham (c. 1020) & Omar Khayyām (c. 1070)
+      - Ibn al-Khawwām (1277)
+      - Jamshīd al-Kāshī (1427) & Bahāʾ al-Dīn al-ʿĀmilī (c. 1600)
+    problem_ids: [ibn-al-khawwam-cube-and-square, ibn-al-khawwam-two-cubes]
+
+  - id: medieval-renaissance-europe
+    era: middle
+    name: Medieval & Renaissance European Algebra
+    short_name: Medieval & Renaissance Europe
+    span: c. 1200–1600 CE
+    bar: [1200, 1600]
+    medium: Manuscripts & early printed books · Latin & Italian
+    overview: >-
+      Triggered by Fibonacci's transmission of Hindu–Arabic arithmetic and Islamic algebra (Liber abaci, 1202; Liber
+      quadratorum, 1225), Italian abacus schools and Renaissance algebraists cracked the general cubic and quartic
+      equations (del Ferro, Tartaglia, Cardano, Ferrari), forced imaginary numbers into view (Bombelli), and moved
+      toward fully symbolic algebraic notation (Viète).
+    problem_types:
+      - Abacus algebra & commercial math
+      - Quadratic number theory
+      - Cubic & quartic radical formulas
+      - Complex numbers
+      - Symbolic notation (specious logistics)
+    example:
+      source: Fibonacci, Liber quadratorum (1225); Cardano, Ars Magna (1545)
+      text: >-
+        Fibonacci proves no square is a congruent number and solves x² ± 5 = □; Cardano publishes the general
+        algebraic formulas for degree-3 and degree-4 polynomials.
+    key_figures:
+      - Fibonacci / Leonardo of Pisa (1202, 1225)
+      - Nicole Oresme (c. 1360)
+      - Luca Pacioli (1494)
+      - Scipione del Ferro, Tartaglia, Cardano & Ferrari (1515–1545)
+      - Rafael Bombelli (1572) & François Viète (1591)
+
+  - id: edo-wasan
+    era: middle
+    name: Edo-Period Japanese Wasan (Idai & Sangaku)
+    short_name: Edo Japan (Wasan)
+    span: c. 1627–1868 CE
+    bar: [1627, 1742]
+    medium: Woodblock books & wooden temple tablets · Classical Japanese
+    overview: >-
+      Launched by Yoshida Mitsuyoshi's 1641 edition of the Jinkōki—which ended with 12 unsolved "bequeathed problems"
+      (idai)—Edo Japan developed a fiercely competitive native mathematical tradition during sakoku isolation. Wasan
+      scholars independently discovered determinants, resultants, and infinite series (enri), and hung painted
+      geometric problem tablets (sangaku) in Shinto shrines and Buddhist temples.
+    problem_types:
+      - Bequeathed-problem rivalries (idai)
+      - Temple circle geometry (sangaku)
+      - Determinants & elimination
+      - Circle-principle series (enri)
+      - High-degree numerical equations
+    example:
+      source: Yoshida Mitsuyoshi, Jinkōki (1641); Seki Takakazu, Hatsubi sanpō (1674)
+      text: >-
+        Seki solves 15 open idai problems left by Sawaguchi Kazuyuki using a new written algebraic notation (bōshohō)
+        and polynomial elimination theory.
+    key_figures:
+      - Yoshida Mitsuyoshi (Jinkōki, 1627 / 1641)
+      - Sawaguchi Kazuyuki (1671)
+      - Seki Takakazu (1674–1708)
+      - Takebe Katahiro (1722)
+
+  - id: early-modern-europe
+    era: middle
+    name: Early Modern European Number Theory & Calculus
+    short_name: Early Modern Europe
+    span: c. 1600–1742 CE
+    bar: [1600, 1742]
+    medium: Printed treatises, journals & scientific correspondence · Latin, French & German
+    overview: >-
+      Analytic geometry (Descartes, Fermat), probability (Pascal, Fermat), and calculus (Newton, Leibniz) transformed
+      mathematics, while scientific academies and correspondence networks made informal conjectures part of
+      mathematical life. Fermat revived pure Diophantine number theory—proving infinite descent and leaving famous
+      margin claims—and Euler's correspondence with Goldbach produced the earliest word-for-word open backup after
+      Nicomachus.
+    problem_types:
+      - Analytic geometry & calculus
+      - Infinite descent & primes
+      - Fermat & Mersenne numbers
+      - Infinite series & analysis
+      - Conjectures in correspondence
+    example:
+      source: Leonhard Euler to Christian Goldbach, Letter XLIV (June 30, 1742)
+      text: >-
+        "However, I regard it as a completely certain theorem that every even number is a sum of two primes, even
+        though I cannot prove it"—still open nearly three centuries later.
+    key_figures:
+      - Pierre de Fermat (1630s–1665)
+      - René Descartes & Marin Mersenne (1630s–1640s)
+      - Blaise Pascal & Christiaan Huygens (1650s)
+      - Isaac Newton & Gottfried Wilhelm Leibniz (1660s–1680s)
+      - Leonhard Euler & Christian Goldbach (1730s–1742)
+    problem_ids: [goldbach-euler-1742]
+
+  # ── ERA 3: After Goldbach (1742–Present) ──
+  - id: classical-modern
+    era: modern
+    name: 18th–19th Century Analysis, Algebra & Non-Euclidean Geometry
+    short_name: Analysis, Algebra & Geometry
+    span: 1742–1900
+    bar: [1742, 1900]
+    medium: Journals & monographs · Europe & globalizing academies
+    overview: >-
+      Mathematics shifted from solving individual equations to classifying structures and proving impossibilities.
+      Galois theory settled the quintic and classical ruler-and-compass problems; Lobachevsky, Bolyai, and Riemann
+      overturned two millennia of Euclidean assumptions; Cantor formalized infinity; and complex analysis connected
+      prime numbers to zeros of the zeta function.
+    problem_types:
+      - Galois theory & impossibility proofs
+      - Non-Euclidean geometry
+      - Analytic number theory
+      - Elliptic functions & modular forms
+      - Set theory & rigor
+    example:
+      source: Bernhard Riemann (1859); Genocchi & Collins (c. 1855)
+      text: >-
+        Riemann states his hypothesis on the nontrivial zeros of ζ(s) in an eight-page paper on primes; around the
+        same decade, Genocchi and Collins formulate the general congruent-number classification problem.
+    key_figures:
+      - Euler, Lagrange & Gauss
+      - Abel, Galois & Jacobi
+      - Cauchy, Riemann & Weierstrass
+      - Lobachevsky, Bolyai & Poincaré
+      - Dedekind & Cantor
+
+  - id: foundations-logic
+    era: modern
+    name: Foundations, Logic & Computability
+    short_name: Foundations & Computability
+    span: 1900–1960s
+    bar: [1900, 1970]
+    medium: Research journals · International
+    overview: >-
+      Hilbert's 1900 list of 23 problems crystallized the modern idea of grand open problems—and sparked the
+      foundational revolution. Gödel proved that consistent formal systems cannot prove all truths within themselves;
+      Turing and Church formalized what an algorithm is (making "which n?" classification problems mathematically
+      precise); and Cohen proved the Continuum Hypothesis independent of ZFC.
+    problem_types:
+      - Axiomatic set theory (ZFC)
+      - Incompleteness & undecidability
+      - Computability & Turing machines
+      - Independence proofs (forcing)
+      - Decision problems
+    example:
+      source: Kurt Gödel (1931), Alan Turing (1936), Paul Cohen (1963)
+      text: >-
+        Establishes the third possible outcome for a mathematical statement—independence—and shows why Hilbert's tenth
+        problem (deciding arbitrary Diophantine equations) has no general algorithm (MRDP theorem, 1970).
+    key_figures:
+      - David Hilbert (1900)
+      - Kurt Gödel (1931, 1940)
+      - Alonzo Church & Alan Turing (1936)
+      - Paul Cohen (1963)
+      - Matiyasevich, Robinson, Davis & Putnam (1970)
+
+  - id: structural-modern
+    era: modern
+    name: Modern Structural Math & Complexity
+    short_name: Structural Math & Complexity
+    span: 1950s–2020s
+    bar: [1950, 2024]
+    medium: Journals, arXiv & collaborative networks · Global
+    overview: >-
+      Abstract frameworks—schemes, cohomology, category theory, the Langlands program, and computational
+      complexity—unified vast areas of mathematics and revealed why deceptively simple ancient questions are so hard.
+      Fermat's Last Theorem fell to modularity of elliptic curves (Wiles, 1995), while Birch and Swinnerton-Dyer sits
+      directly behind Ibn al-Khawwām's 1277 rational-cube problems and the congruent number problem.
+    problem_types:
+      - Arithmetic geometry & elliptic curves
+      - Langlands program
+      - Computational complexity (P vs. NP)
+      - Low-dimensional topology
+      - Additive combinatorics
+    example:
+      source: Birch & Swinnerton-Dyer (1960s); Cook & Levin (1971); Clay Millennium Problems (2000)
+      text: >-
+        Links rational points on elliptic curves to L-functions, formalizes P vs. NP, and defines the flagship
+        challenges entering the 21st century.
+    key_figures:
+      - Alexander Grothendieck & Jean-Pierre Serre
+      - Bryan Birch, Peter Swinnerton-Dyer & Robert Langlands
+      - Stephen Cook & Leonid Levin
+      - Andrew Wiles (1995) & Grigori Perelman (2003)
+
+  - id: ai-formalized-math
+    era: modern
+    name: AI & Machine-Checked Mathematics
+    short_name: AI & Formalized Math
+    span: 2020s–Present
+    bar: [2020, 2026]
+    medium: AI theorem provers, proof assistants & code · Lean 4 & Mathlib
+    overview: >-
+      Building on computer-assisted proofs (the Four Color Theorem, Flyspeck) and proof assistants like Lean 4 and
+      Mathlib, frontier AI systems have transformed how mathematics is discovered and checked. Long-standing
+      giants—including the Riemann Hypothesis—have fallen, and entire centuries of historical proofs and claims can
+      now be verified by machine down to their axioms.
+    problem_types:
+      - AI-assisted proof discovery
+      - Interactive theorem proving (Lean 4)
+      - Automated formalization
+      - Machine-checked libraries (Mathlib)
+      - Historical proof auditing
+    example:
+      source: Lean 4 & Mathlib (2026)
+      text: >-
+        Both directions of the Euclid–Euler theorem on even perfect numbers are machine-checked in Mathlib, while AI
+        agents and Lean audit centuries of historical sources—leaving Nicomachus's two claims still standing.
+    key_figures:
+      - Four Color Theorem (1976) & Flyspeck (2014)
+      - Lean 4 & Mathlib community
+      - AI theorem-proving & research agents (2025–2026)
+      - Resolution of the Riemann Hypothesis & rapid wave of newly settled problems

@@ -1,0 +1,40 @@
+id: apollonius-general-treatise-axiom1
+title: Are things equal to the same thing equal to each other?
+statement: "For positive magnitudes a, b, c: if a = b and b = c then a = c."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-general-treatise). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-general-treatise
+  author: Apollonius of Perga
+  work: Apollonius of Perga, General Treatise (on the foundations of mathematics; lost)
+  locus: Proclus in Eucl. p. 183.13-20, 194.20-195.5 Friedlein
+  citation: "Apollonius of Perga, General Treatise (on the foundations of mathematics; lost), Proclus in Eucl. p. 183.13-20, 194.20-195.5 Friedlein. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873."
+  witness: Marinus, commentary on Euclid's Data (5th century CE), naming the work; Proclus, In Euclidem, reporting Apollonius's remarks on the definitions and axioms.
+  original: |-
+    25 αὐτὴν καὶ σμικρόν. „ἔστω γάρ, φησὶ, τὸ α̅ τῷ β̅ ἴσον,
+
+    [p. 195]
+    1 τοῦτο δὲ τῷ γ̅, λέγω ὅτι καὶ τὸ α̅ τῷ γ̅ ἴσον· ἐπεὶ
+    2 γὰρ τὸ α̅ τῷ β̅ ἴσον τὸν αὐτὸν αὐτῷ κατέχει τόπον,
+    3 καὶ ἐπεὶ τὸ β̅ τῷ γ̅ ἴσον, τὸν αὐτὸν καὶ
+    4 τούτῳ κατέχει τόπον. καὶ τὸ α̅ ἄρα τῷ γ̅
+    5 τὸν αὐτὸν κατέχει τόπον. ἴσα ἄρα ἐστίν.“
+  translation: Let A be equal to B and this to C; I say that A is also equal to C. For since A is equal to B it occupies the same place as it, and since B is equal to C it occupies the same place as it too; so A occupies the same place as C. Therefore they are equal.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: common notion 1 (transitivity of equality) (first reader: the axiom is true (common notion 1); the proof rests on unstated assumptions about place, as Proclus objects) Checked in Lean (OldestOpen.Listed.r3u22.c47_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u22.c47
+  resolution: OldestOpen.Listed.r3u22.c47_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The common notion is stated; the argument about 'place' is not. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u22.c47_equiv)."

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἐπιστολαί</title>
+<author>Plato</author>
+ <editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+ <authority>Perseus Project</authority>
+ <date type="release">1996</date>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt> 
+ <notesStmt>
+  <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+  <note>Perseus 2.0</note>
+ </notesStmt>
+<sourceDesc>
+ <biblStruct>
+  <monogr>
+   <author>Plato</author>
+   <title xml:lang="lat">Platonis Opera</title>
+   <editor>John Burnet</editor>                       
+   <imprint>
+    <pubPlace>Oxford</pubPlace>
+    <publisher>Clarendon Press</publisher>
+    <date>1915</date>
+   </imprint>
+   <biblScope unit="volume">5.2</biblScope>
+  </monogr> 
+  <ref target="https://archive.org/details/p2operarecognovitb05platuoft/page/n183/mode/1up">Internet Archive</ref>
+ </biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+ <refsDecl n="CTS">
+  <cRefPattern n="section"
+   matchPattern="(\w+).(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+   <p>This pointer pattern extracts letter and section</p>
+  </cRefPattern>
+  <cRefPattern n="letter"
+   matchPattern="(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+   <p>This pointer pattern extracts letter</p>
+  </cRefPattern>
+ </refsDecl>
+ <refsDecl>
+  <refState unit="letter"/>
+  <refState unit="section"/>
+ </refsDecl>
+ 
+<!--<refsDecl doctype="TEI.2">
+<state unit="letter"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="letter"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure match="div/div[@subtype='letter']" use="@n" unit="letter" delim=":">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+ 
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+ <change when="2017-10-16" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+<change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+</teiHeader>
+ 
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0059.tlg036.perseus-grc2">
+ <div n="urn:cts:greekLit:tlg0059.tlg036.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato (attributed), Letter VII, Stephanus pages 342-343 (342a-343e: the five things involved in knowing, illustrated by the circle: name, definition, image, knowledge and the circle itself), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml; the rest of the Letters is omitted. -->
+<div type="textpart" subtype="letter" n="7">
+<div type="textpart" subtype="section" resp="perseus" n="342">
+<p>ἀλλʼ οὔτε ἀνθρώποις ἡγοῦμαι τὴν ἐπιχείρησιν περὶ αὐτῶν λεγομένην ἀγαθόν, εἰ μή τισιν ὀλίγοις ὁπόσοι δυνατοὶ ἀνευρεῖν αὐτοὶ διὰ σμικρᾶς ἐνδείξεως, τῶν τε δὴ ἄλλων τοὺς μὲν καταφρονήσεως οὐκ ὀρθῆς ἐμπλήσειεν ἂν οὐδαμῇ ἐμμελῶς, τοὺς δὲ ὑψηλῆς καὶ χαύνης ἐλπίδος, ὡς
+<milestone unit="page" resp="Stephanus" n="342"/>
+<milestone unit="section" resp="Stephanus" n="342a"/> σέμνʼ ἄττα μεμαθηκότας. ἔτι δὲ μακρότερα περὶ αὐτῶν ἐν νῷ μοι γέγονεν εἰπεῖν· τάχα γὰρ ἂν περὶ ὧν λέγω σαφέστερον ἂν εἴη λεχθέντων αὐτῶν. ἔστι γάρ τις λόγος ἀληθής, ἐναντίος τῷ τολμήσαντι γράφειν τῶν τοιούτων καὶ ὁτιοῦν, πολλάκις μὲν ὑπʼ ἐμοῦ καὶ πρόσθεν ῥηθείς, ἔοικεν δʼ οὖν εἶναι καὶ νῦν λεκτέος.<milestone ed="P" unit="para"/>ἔστιν τῶν ὄντων ἑκάστῳ, διʼ ὧν τὴν ἐπιστήμην ἀνάγκη παραγίγνεσθαι, τρία, τέταρτον δʼ αὐτή—πέμπτον δʼ αὐτὸ
+ <milestone unit="section" resp="Stephanus" n="342b"/> τιθέναι δεῖ ὃ δὴ γνωστόν τε καὶ ἀληθῶς ἐστιν ὄν—ἓν μὲν ὄνομα, δεύτερον δὲ λόγος, τὸ δὲ τρίτον εἴδωλον, τέταρτον δὲ ἐπιστήμη. περὶ ἓν οὖν λαβὲ βουλόμενος μαθεῖν τὸ νῦν λεγόμενον, καὶ πάντων οὕτω πέρι νόησον. κύκλος ἐστίν τι λεγόμενον, ᾧ τοῦτʼ αὐτό ἐστιν ὄνομα ὃ νῦν ἐφθέγμεθα. λόγος δʼ αὐτοῦ τὸ δεύτερον, ἐξ ὀνομάτων καὶ ῥημάτων συγκείμενος· τὸ γὰρ ἐκ τῶν ἐσχάτων ἐπὶ τὸ μέσον ἴσον ἀπέχον πάντῃ, λόγος ἂν εἴη ἐκείνου ᾧπερ στρογγύλον καὶ περιφερὲς
+ <milestone unit="section" resp="Stephanus" n="342c"/> ὄνομα καὶ κύκλος. τρίτον δὲ τὸ ζωγραφούμενόν τε καὶ ἐξαλειφόμενον καὶ τορνευόμενον καὶ ἀπολλύμενον· ὧν αὐτὸς ὁ κύκλος, ὃν πέρι πάντʼ ἐστὶν ταῦτα, οὐδὲν πάσχει, τούτων ὡς ἕτερον ὄν. τέταρτον δὲ ἐπιστήμη καὶ νοῦς ἀληθής τε δόξα περὶ ταῦτʼ ἐστίν· ὡς δὲ ἓν τοῦτο αὖ πᾶν θετέον, οὐκ ἐν φωναῖς οὐδʼ ἐν σωμάτων σχήμασιν ἀλλʼ ἐν ψυχαῖς ἐνόν, ᾧ δῆλον ἕτερόν τε ὂν αὐτοῦ τοῦ κύκλου τῆς φύσεως τῶν
+ <milestone unit="section" resp="Stephanus" n="342d"/> τε ἔμπροσθεν λεχθέντων τριῶν. τούτων δὲ ἐγγύτατα μὲν συγγενείᾳ καὶ ὁμοιότητι τοῦ πέμπτου νοῦς πεπλησίακεν, τἆλλα δὲ πλέον ἀπέχει. ταὐτὸν δὴ περί τε εὐθέος ἅμα καὶ περιφεροῦς σχήματος καὶ χρόας, περί τε ἀγαθοῦ καὶ καλοῦ καὶ δικαίου, καὶ περὶ σώματος ἅπαντος σκευαστοῦ τε καὶ κατὰ φύσιν γεγονότος, πυρὸς ὕδατός τε καὶ τῶν τοιούτων πάντων, καὶ ζῴου σύμπαντος πέρι καὶ ἐν ψυχαῖς ἤθους, καὶ περὶ ποιήματα καὶ παθήματα σύμπαντα· οὐ γὰρ ἂν τούτων
+  <milestone unit="section" resp="Stephanus" n="342e"/> μή τις τὰ τέτταρα λάβῃ ἁμῶς γέ πως, οὔποτε τελέως ἐπιστήμης τοῦ πέμπτου μέτοχος ἔσται.</p></div>
+<div type="textpart" subtype="section" resp="perseus" n="343">
+<p>πρὸς γὰρ τούτοις ταῦτα οὐχ ἧττον ἐπιχειρεῖ τὸ ποῖόν τι περὶ ἕκαστον δηλοῦν
+<milestone unit="page" resp="Stephanus" n="343"/>
+<milestone unit="section" resp="Stephanus" n="343a"/> ἢ τὸ ὂν ἑκάστου διὰ τὸ τῶν λόγων ἀσθενές· ὧν ἕνεκα νοῦν ἔχων οὐδεὶς τολμήσει ποτὲ εἰς αὐτὸ τιθέναι τὰ νενοημένα ὑπʼ αὐτοῦ, καὶ ταῦτα εἰς ἀμετακίνητον, ὃ δὴ πάσχει τὰ γεγραμμένα τύποις. τοῦτο δὲ πάλιν αὖ τὸ νῦν λεγόμενον δεῖ μαθεῖν. κύκλος ἕκαστος τῶν ἐν ταῖς πράξεσι γραφομένων ἢ καὶ τορνευθέντων μεστὸς τοῦ ἐναντίου ἐστὶν τῷ πέμπτῳ—τοῦ γὰρ εὐθέος ἐφάπτεται πάντῃ—αὐτὸς δέ, φαμέν, ὁ κύκλος οὔτε τι σμικρότερον οὔτε μεῖζον τῆς ἐναντίας ἔχει ἐν αὑτῷ φύσεως. ὄνομά τε αὐτῶν φαμεν οὐδὲν οὐδενὶ
+ <milestone unit="section" resp="Stephanus" n="343b"/> βέβαιον εἶναι, κωλύειν δʼ οὐδὲν τὰ νῦν στρογγύλα καλούμενα εὐθέα κεκλῆσθαι τά τε εὐθέα δὴ στρογγύλα, καὶ οὐδὲν ἧττον βεβαίως ἕξειν τοῖς μεταθεμένοις καὶ ἐναντίως καλοῦσιν. καὶ μὴν περὶ λόγου γε ὁ αὐτὸς λόγος, εἴπερ ἐξ ὀνομάτων καὶ ῥημάτων σύγκειται, μηδὲν ἱκανῶς βεβαίως εἶναι βέβαιον· μυρίος δὲ λόγος αὖ περὶ ἑκάστου τῶν τεττάρων ὡς ἀσαφές, τὸ δὲ μέγιστον, ὅπερ εἴπομεν ὀλίγον ἔμπροσθεν, ὅτι δυοῖν ὄντοιν, τοῦ τε ὄντος καὶ τοῦ ποιοῦ τινος, οὐ τὸ
+ <milestone unit="section" resp="Stephanus" n="343c"/> ποιόν τι, τὸ δὲ τί, ζητούσης εἰδέναι τῆς ψυχῆς, τὸ μὴ ζητούμενον ἕκαστον τῶν τεττάρων προτεῖνον τῇ ψυχῇ λόγῳ τε καὶ κατʼ ἔργα, αἰσθήσεσιν εὐέλεγκτον τό τε λεγόμενον καὶ δεικνύμενον ἀεὶ παρεχόμενον ἕκαστον, ἀπορίας τε καὶ ἀσαφείας ἐμπίμπλησι πάσης ὡς ἔπος εἰπεῖν πάντʼ ἄνδρα. ἐν οἷσι μὲν οὖν μηδʼ εἰθισμένοι τὸ ἀληθὲς ζητεῖν ἐσμεν ὑπὸ πονηρᾶς τροφῆς, ἐξαρκεῖ δὲ τὸ προταθὲν τῶν εἰδώλων, οὐ καταγέλαστοι γιγνόμεθα ὑπʼ ἀλλήλων, οἱ ἐρωτώμενοι ὑπὸ
+ <milestone unit="section" resp="Stephanus" n="343d"/> τῶν ἐρωτώντων, δυναμένων δὲ τὰ τέτταρα διαρρίπτειν τε καὶ ἐλέγχειν· ἐν οἷς δʼ ἂν τὸ πέμπτον ἀποκρίνασθαι καὶ δηλοῦν ἀναγκάζωμεν, ὁ βουλόμενος τῶν δυναμένων ἀνατρέπειν κρατεῖ. καὶ ποιεῖ τὸν ἐξηγούμενον ἐν λόγοις ἢ γράμμασιν ἢ ἀποκρίσεσιν τοῖς πολλοῖς τῶν ἀκουόντων δοκεῖν μηδὲν γιγνώσκειν ὧν ἂν ἐπιχειρῇ γράφειν ἢ λέγειν, ἀγνοούντων ἐνίοτε ὡς οὐχ ἡ ψυχὴ τοῦ γράψαντος ἢ λέξαντος ἐλέγχεται, ἀλλʼ ἡ τῶν τεττάρων φύσις ἑκάστου, πεφυκυῖα
+ <milestone unit="section" resp="Stephanus" n="343e"/> φαύλως. ἡ δὲ διὰ πάντων αὐτῶν διαγωγή, ἄνω καὶ κάτω μεταβαίνουσα ἐφʼ ἕκαστον, μόγις ἐπιστήμην ἐνέτεκεν εὖ πεφυκότος εὖ πεφυκότι· </p></div>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+</body>
+</text>
+</TEI>

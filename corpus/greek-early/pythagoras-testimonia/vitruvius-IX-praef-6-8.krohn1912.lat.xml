@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypencode="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+     <teiHeader>
+    <fileDesc>
+    <titleStmt>
+     <title xml:lang="lat">De Architectura</title>
+     <author>Vitruvius Pollio</author>
+     <editor>Fritz Krohn</editor>
+     <sponsor>Perseus Project, Tufts University</sponsor>
+     <principal>Gregory Crane</principal><respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Bridget Almas</name>
+          <name>Lisa Cerrato</name>
+          <name>David Smith</name>
+     </respStmt>
+     <respStmt>
+          <persName>Zach Himes</persName>
+          <orgName>Tufts University</orgName>
+          <resp>CTS and EpiDoc conversion</resp></respStmt>
+         <funder n="org:FIPSE">The Fund for the Improvement of Postsecondary Education (FIPSE)</funder>
+     </titleStmt>
+      <publicationStmt>
+           <publisher>Trustees of Tufts Universities</publisher>
+           <pubPlace>Medford, MA</pubPlace>
+           <authority>Perseus Project</authority>
+           <date type="release">2000-08-01</date>
+           <idno type="filename">phi1056.phi001.perseus-lat2.xml</idno>
+           <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike
+     4.0 International License</licence></availability>
+      </publicationStmt>
+         <sourceDesc>
+              <biblStruct>
+                   <monogr>
+                    <author>Vitruvius Pollio</author>
+                    <title xml:lang="lat">Vitruvii De Architectura</title>
+                    <editor>Fritz Krohn</editor>
+                        <imprint>
+                         <pubPlace>Leipzig</pubPlace>
+                         <publisher>B.G. Teubner</publisher>
+                         <date>1912</date>
+                        </imprint>
+                   </monogr>
+                   <ref target="https://archive.org/details/vitruviidearchit00vitr/page/n17/mode/2up">Intenet Archive</ref>
+              </biblStruct>
+         </sourceDesc>
+    </fileDesc>
+          <encodingDesc>
+     <refsDecl n="CTS">
+          <cRefPattern n="section"
+               matchPattern="(\w+).(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts book and chapter and section</p></cRefPattern>
+          <cRefPattern n="chapter" 
+               matchPattern="(\w+).(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">               
+               <p>This pointer pattern extracts book and chapter</p></cRefPattern>
+          <cRefPattern n="book" 
+               matchPattern="(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p></cRefPattern></refsDecl>
+               <refsDecl>
+                    <refState unit="book" delim="."/>
+                    <refState unit="chapter" delim="."/>
+                    <refState unit="section"/>
+               </refsDecl>
+          </encodingDesc>
+          <profileDesc>
+               <langUsage><language ident="lat">Latin</language>
+               <language ident="eng">English</language>
+                    <language ident="grc">Greek</language>
+               </langUsage>
+          </profileDesc>
+          <revisionDesc>
+               <change who="Alison Babeu" when="2026-07-16">Updated header and other info. Bumped URN and added xml:base.</change>
+               <change who="Zach Himes" when="2015-11-13">Converted to TEI P5/EpiDoc</change>
+          </revisionDesc>
+     </teiHeader>
+<!-- Oldest Open excerpt: Vitruvius, De architectura IX, preface sections 6-8 only (Perseus book 9, chapter pr), Pythagoras's set square from the 3-4-5 triangle and his sacrifice, copied verbatim (header and markup unchanged) from canonical-latinLit data/phi1056/phi001/phi1056.phi001.perseus-lat2.xml. The rest of the work is omitted; the closing tags at the end were added. -->
+     <text xml:lang="lat">
+          <body>
+<div type="edition" xml:lang="lat" n="urn:cts:latinLit:phi1056.phi001.perseus-lat2">
+<!-- Oldest Open excerpt: opening tags and heading of book 9 and of the preface; source lines 1329-1331 -->
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2" n="9"><!-- 9,t,1,1 -->
+<head rend="align(indent)">LIBER NONUS</head>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:9" n="pr">
+<!-- Oldest Open excerpt: book=9/chapter=pr, sections 6-8; source lines 1343-1348 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:9.pr" n="6">
+<p>Item Pythagoras normam sine artificis fabricationibus inventam ostendit, et quod magno labore fabri normam facientes vix ad verum perducere possunt, id rationibus et methodis emendatum ex eius praeceptis explicatur. namque si sumantur regulae tres, e quibus una sit pedes <hi rend="smallcaps">III</hi>, altera pedes <hi rend="smallcaps">IIII</hi>, tertia pedes <hi rend="smallcaps">V</hi>, eaeque regulae inter se compositae tangant alia aliam suis cacuminibus extremis schema habentes trigoni, deformabunt normam emendatam. ad eas autem regularum singularum longitudines si singula quadrata paribus lateribus describantur, quod erit trium latus, areae habebit pedes <hi rend="smallcaps">VIIII</hi>, quod <hi rend="smallcaps">IIII</hi>,<hi rend="smallcaps">XVI</hi>, quod <hi rend="smallcaps">V</hi> erit,<hi rend="smallcaps">XXV</hi>.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:9.pr" n="7">
+<p>Ita quantum areae pedum numerum duo quadrata ex tribus pedibus longitudinis laterum et quattuor efficiunt, aeque tantum numerum reddit id unum ex quinque descriptum. id Pythagoras cum invenisset, non dubitans a Musis se in ea inventione monitum, maximas gratias agens hostias dicitur his immolavisse. ea autem ratio, quemadmodum in multis rebus et mensuris est utilis, etiam in aedificiis scalarum aedificationibus, uti temperatas habeant graduum librationes, est expedita.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:9.pr" n="8">
+<p>Si enim altitudo contignationis ab summa coaxatione ad imum libramentum divisa fuerit in partes tres, erit earum quinque in scalis scaporum iusta longitudine inclinatio. <add>quare</add> quam magnae fuerint inter contignationem et imum libramentum altitudinis partes tres, quattuor a perpendiculo recedant et ibi conlocentur inferiores calces scaporum. ita si erunt temperatae, <add>libratae</add> et graduum ipsarum scalarum erunt conlocationes. item eius rei erit subscripta forma.</p></div>
+</div></div></div></body></text></TEI>

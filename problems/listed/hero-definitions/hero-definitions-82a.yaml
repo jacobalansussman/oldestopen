@@ -1,0 +1,34 @@
+id: hero-definitions-82a
+title: Is the circle greater than every plane figure of equal perimeter?
+statement: Every compact plane figure equal to the closure of its interior whose boundary has 1-dim Hausdorff measure 2πr, if it is not a disc of radius r, has smaller area than a disc of radius r.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: Def. 82 (p. 54)
+  citation: "Hero of Alexandria, Definitions (Definitiones), Def. 82 (p. 54). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: |-
+    Wie aber der Kreis größer ist als die ebenen Figuren
+      gleichen Umfangs, so ist die Figur der Kugel die größte von
+  translation: As the circle is greater than the plane figures of equal perimeter ...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: isoperimetric theorem in the plane (Zenodorus for polygons; Steiner, Weierstrass)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u46.c19
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Isoperimetric inequality: left unproved (not in Mathlib). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main restricted to figures bounded by one closed curve; Hero's figures may have several boundaries (R3, R15). Not proved (isoperimetric inequality). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u46.c19_equiv)."

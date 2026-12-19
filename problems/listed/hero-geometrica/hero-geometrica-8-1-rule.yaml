@@ -1,0 +1,39 @@
+id: hero-geometrica-8-1-rule
+title: Does Pythagoras' rule from an odd number give a right triangle?
+statement: "For every odd n > 1: n² + ((n²−1)/2)² = ((n²−1)/2 + 1)²."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 8.1 (p. 218)
+  citation: "Hero of Alexandria (attributed), Geometrica, 8.1 (p. 218). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    ‚16 Die Methode des Pythagoras vom rechtwinkligen Dreieck. 8
+      Wenn verlangt wird, daß du ein rechtwinkliges Dreieck 1
+      konstruieren sollst nach der Methode des Pythagoras von
+      einer ungeraden Zahl aus, wirst du so machen: es sei der
+      Kathete die Zahl 5 gegeben; 5 »« 5 — 25, 25 —— 1 = 24,
+      $ 7« 24 — 12; das ist die Grundlinie. 12 J- 1 — 13; so
+      viel die Hypotenuse.
+  translation: "If you are asked to construct a right-angled triangle by the method of Pythagoras from an odd number, do thus: let the leg be given as 5; 5 × 5 = 25, less 1 = 24, half = 12; that is the base; 12 + 1 = 13, so much the hypotenuse."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: ((n^2-1)/2)^2 + n^2 = ((n^2+1)/2)^2, algebraic identity Checked in Lean (OldestOpen.Listed.r3u52.c09_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c09
+  resolution: OldestOpen.Listed.r3u52.c09_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. General rule stated; 5 is the source's example. n = 1 excluded (it gives a zero leg). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u52.c09_equiv)."

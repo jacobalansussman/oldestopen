@@ -1,0 +1,32 @@
+id: lahun-uc-32160-granary-and-rations-p2-rations-steps
+title: "Working: Ten shares falling by a constant 5/6: 13 2/3 1/12, 12 2/3 1/6 1/12, ... 6 1/6 1/12; the auxiliary …"
+statement: "Each of these steps, as the text states it, holds: (1) \\ . 1/3 1/12 [1 * (1/3 + 1/12) = 1/3 + 1/12] (col.4 r.1); (2) 2 2/3 1/6 [2 * (1/3 + 1/12) = 2/3 + 1/6] (col.4 r.2); (3) 4 1 2/3 [4 * (1/3 + 1/12) = 1 + 2/3] (col.4 r.3); (4) \\8 3 1/3 [8 * (1/3 + 1/12) = 3 + 1/3] (col.4 r.4); (5) dmḏ 3 2/3 1/12 [1/3 + 1/12 + 3 + 1/3 = 3 + 2/3 + 1/12] (col.4 r.5); (6) 13 2/3 1/12 -> 12 2/3 1/6 1/12 [13 + 2/3 + 1/12 - (2/3 + 1/6) = 12 + 2/3 + 1/6 + 1/12] (col.3 r.2-3); (7) 12 2/3 1/6 1/12 -> 12 1/12 [12 + 2/3 + 1/6 + 1/12 - (2/3 + 1/6) = 12 + 1/12] (col.3 r.3-4); (8) 12 1/12 -> 11 1/6 1/12 [12 + 1/12 - (2/3 + 1/6) = 11 + 1/6 + 1/12] (col.3 r.4-5); (9) 11 1/6 1/12 -> 10 1/3 1/12 [11 + 1/6 + 1/12 - (2/3 + 1/6) = 10 + 1/3 + 1/12] (col.3 r.5-6); (10) 10 1/3 1/12 -> 9 1/3 1/6 1/12 [10 + 1/3 + 1/12 - (2/3 + 1/6) = 9 + 1/3 + 1/6 + 1/12] (col.3 r.6-7); (11) 9 1/3 1/6 1/12 -> 8 2/3 1/12 [9 + 1/3 + 1/6 + 1/12 - (2/3 + 1/6) = 8 + 2/3 + 1/12] (col.3 r.7-8); (12) 8 2/3 1/12 -> 7 2/3 1/6 1/12 [8 + 2/3 + 1/12 - (2/3 + 1/6) = 7 + 2/3 + 1/6 + 1/12] (col.3 r.8-9); (13) 7 2/3 1/6 1/12 -> 7 1/12 [7 + 2/3 + 1/6 + 1/12 - (2/3 + 1/6) = 7 + 1/12] (col.3 r.9-10); (14) 7 1/12 -> 6 1/6 1/12 [7 + 1/12 - (2/3 + 1/6) = 6 + 1/6 + 1/12] (col.3 r.10-11); (15) ten shares [13 + 2/3 + 1/12 + 12 + 2/3 + 1/6 + 1/12 + 12 + 1/12 + 11 + 1/6 + 1/12 + 10 + 1/3 + 1/12 + 9 + 1/3 + 1/6 + 1/12 + 8 + 2/3 + 1/12 + 7 + 2/3 + 1/6 + 1/12 + 7 + 1/12 + 6 + 1/6 + 1/12 = 100] (col.3)."
+kind: yes-no
+date:
+  earliest: -1890
+  latest: -1700
+  note: Composition date of the text (catalog lahun-uc-32160-granary-and-rations). Late Middle Kingdom, the span of the Lahun town archive.
+source:
+  text: lahun-uc-32160-granary-and-rations
+  author: null
+  work: Lahun mathematical fragment UC 32160 (granary volume and graded rations)
+  locus: columns 3-4
+  citation: "Lahun mathematical fragment UC 32160 (granary volume and graded rations), columns 3-4. Edition named in the catalog: Griffith, F. Ll. Hieratic Papyri from Kahun and Gurob. London: Quaritch, 1898 (as IV.3). The url is the plates volume only (pl. VIII); the text volume (pp. 15-18) is a separate item: https://archive.org/details/the-petrie-papyri.-hieratic-papyri-from-kahun-and-gurob-principally-of-the-middle-kingdom-text"
+  witness: The fragment itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.LahunUc32160GranaryAndRations.r002_steps_true).
+  year: null
+  note: "Problem: Ten shares falling by a constant 5/6: 13 2/3 1/12, 12 2/3 1/6 1/12, ... 6 1/6 1/12; the auxiliary column multiplies 1/3 1/12 by 9 to get 3 2/3 1/12 (interpreted as 100 loaves for 10 men)."
+lean:
+  statement: OldestOpen.Calc.LahunUc32160GranaryAndRations.r002_steps
+  resolution: OldestOpen.Calc.LahunUc32160GranaryAndRations.r002_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Column 3 is headed 'dmḏ 110' (hieroglyphs 100-10); the ten shares actually total 100; Griffith read 110 / 8 = 13 3/4. Difference 5/6 not written; it is twice the 1/3 1/12 of column 4. Interpretation (Couchoud): 100 loaves, 10 men. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

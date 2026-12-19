@@ -1,0 +1,32 @@
+id: "w-23291-seed-measure-problems-p-steps"
+title: "Working: A square with sides 50 rods each: what is the area and seed? 50 times 50 is 41 40, 10 bur 1 eblu 1 …"
+statement: "Each of these steps, as the text states it, holds: (1) ⸢50⸣ [50 NINDA 50 A.RA₂] 50 [50*50 = 41*60+40] (rev. i 30); (2) ŠE.NUMUN 41.40 A!.RA₂ 18 DU⸢{ak} 12⸣.30 [(41/60+40/3600)*18 = 12+30/60] (rev. i 33); (3) [10 A.RA₂ 10 1.40 A.RA₂ 7.30] DU-ma 12.[30] [600^2*(7+30/60)/216000 = 12+30/60] (rev. i 34-35)."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23291-seed-measure-problems). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both."
+source:
+  text: "w-23291-seed-measure-problems"
+  author: null
+  work: "W 23291 (SpTU 4 175), Late Babylonian problem text on seed measures from Uruk"
+  locus: "rev. i 29-35"
+  citation: "W 23291 (SpTU 4 175), Late Babylonian problem text on seed measures from Uruk, rev. i 29-35. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 175."
+  witness: "The tablet itself."
+  original: "r i 29. 50 NINDA-<AM₃> <<A.RA₂>> UR.A ⸢EN⸣ GANA₂ [...] MU la₃ ZU[{u₂}]\nr i 30. šum-ma 5 am-mat-ka ⸢50⸣ [50 NINDA 50 A.RA₂] 50 DU-ma\nr i 31. x 1(BURʾU) 1(EŠE₃) u₃ 1(IKU)⸢{gana₂}⸣ [...]\nr i 32. 1(BURʾU) 1(EŠE₃) u₃ 1(IKU)⸢{gana₂}⸣ 1(IKU){gana₂} [...]\nr i 33. ŠE.NUMUN 41.40 A!.RA₂ 18 DU⸢{ak} 12⸣.30 [...]\nr i 34. šum-ma 1 am-mat-ka 10.<<1>>.50!(10) KUŠ₃ [10 A.RA₂ 10 1.40 A.RA₂ 7.30]\nr i 35. DU-ma 12.[30] ŠE.[NUMUN]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23291SeedMeasureProblems.r016_steps_true)."
+  year: null
+  note: "Problem: A square with sides 50 rods each: what is the area and seed? 50 times 50 is 41 40, 10 bur 1 eblu 1 iku; seed 0;41 40 times 18 is 12;30; with cubit 1, 10 00 squared times 0;00 00 07 30 is 12;30."
+lean:
+  statement: "OldestOpen.Calc.W23291SeedMeasureProblems.r016_steps"
+  resolution: "OldestOpen.Calc.W23291SeedMeasureProblems.r016_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "The area conversion to 10 bur 1 eblu 1 iku is not checked (2500 sar = 1 bur 1 eblu 1 iku in standard units). The second variant is largely restored and the tablet writes 10.1.50!(10). Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

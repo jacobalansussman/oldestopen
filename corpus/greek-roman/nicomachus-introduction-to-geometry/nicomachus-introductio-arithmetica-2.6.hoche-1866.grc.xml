@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">    
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἀριθμητικὴ εἰσαγωγή</title>
+	<author>Nicomachus of Gerasa</author>
+<editor>Richard Hoche</editor>
+ <funder>Harvard Library Arcadia Fund</funder>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <persName xml:id="DDD">Digital Divide Data</persName>
+  <resp>Corrected and encoded the text</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Gregory Crane</persName>
+  <resp>Editor-in-Chief, Perseus Digital Library</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Matt Munson</persName>
+  <resp>Project Manager (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Annette Gessner</persName>
+  <resp>Project Assistant (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Thibault Clérice</persName>
+  <resp>Lead Developer (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Bruce Robertson</persName>
+  <resp>Technical Advisor</resp>
+ </respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>Harvard College Library</authority>
+<idno type="filename">tlg0358.tlg001.1st1K-grc1.xml</idno>
+<availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+</availability>
+<date>2016</date>
+<publisher>Harvard College Library</publisher>
+<pubPlace>United States</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Introductio arithmetica</title>
+  <editor>
+	<persName>
+	 <name>Richard Hoche</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0358">Nicomachus of Gerasa</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1866</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/details/autolycidesphaer00autouoft">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+ <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+   <refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+  <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+ </refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+	<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Nicomachus, Introductio arithmetica II.6 (CTS 2.6; Hoche pp. 82-86), copied verbatim from First1KGreek data/tlg0358/tlg001/tlg0358.tlg001.1st1K-grc1.xml with its teiHeader; only the book div open tag was repeated and closing tags supplied for well-formedness. The reference to the geometrical introduction is on Hoche p. 83 line 4. -->
+<text>
+<body>
+ <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0358.tlg001.1st1K-grc1">
+<div type="textpart" subtype="chapter" n="2">
+<div type="textpart" subtype="section" n="6"> <p>ϛ. Μέχρι μὲν οὖν τοῦδε ἱκανῶς περὶ τοῦ πρὸς <lb n="10"/>
+ἕτερόν πως ἔχοντος ποσοῦ διειλέγμεθα συμμετρησάμενοι
+κατʼ ἐκλογην τὰ προςήκοντα καὶ εὐπερίληπτα
+τῇ τῶν ἄρτι εἰςαγομένων ἕξει· τὰ γὰρ εἰς τὸν
+τόπον τοῦτον ὑπόλοιπα προςπληρωθήσεται διαλιπόντων
+πάλιν ἡμῶν καὶ προτεχνολογησάντων ἕτερά <lb n="15"/>
+τινα προὐργιατέραν τὴν σκέψιν ἔχοντα ἐκ τῶν
+συμβεβηκότων τῷ καθʼ αὑτὸ ποσῷ καὶ μὴ τῷ πρὸς,
+ἕτερόν πως ἔχοντι, αἰεὶ γὰρ δἰ ἀλλήλων φιλεῖ πως
+διαρθροῦσθαι καὶ σαφηνίζεσθαι τὰ ἐν τοῖς μαθήμασι
+θεωρήματα· ἃ δὲ χρὴ προεπισκοπῆσαι καὶ <lb n="20"/>
+προθεάσασθαι, ἔστι περί τε γραμμικῶν ἀριθμῶν καὶ
+<note type="footnote">VI. Io. PhiI rec. I, κα—κη; rec. ll, ιη—κα. — lambl.
+p. 80 — 82. — Boëth. II. 4.</note>
+<note type="footnote">3. εὑρίσκονται P — 8. ἕως ἂν . . θέλῃς SH — 9. σοι]
+μοι C, om. P — συμβαῖνοι P — φανήσεται H — codices
+Nicomachi uerba sclematibus inlustrant huncce in modum
+compositis: o
+β γ δ
+ἡμιόλ. ἐπίτρ.
+cet.
+διπλάσ.</note>
+<note type="footnote">VI. 10. οὖν om. C — 14. προςπληρωθήσονται C —
+20. θεωρούμενα H — 20 21. ἐπισκοπ. καὶ θεάσασθαι S —
+21. γραμμι////κῶν G</note>
+
+<pb n="83"/>
+ἐπιπέδων καὶ στερεῶν, κυβικῶν τε καὶ σφαιρικῶν,
+καὶ ἰσοπλεύρων καὶ σκαληνῶν, πλινθίδων τε καὶ
+δοκίδων καὶ σφηνίσκων καὶ τῶν ὁμοίων, ἃ δὴ ἰδίως
+μὲν ἐν τῇ γεωμετρικῇ παραδίδοται εἰςαγωγῇ τοῦ
+<lb n="5"/> πηλίκου οἰκειότερα ὄντα, σπερματικώτερον δὲ προςπαραλαμβάνεται
+ἐν τῇ ἀριθμητικῇ ὡςὰν μητρὶ καὶ
+ἀρχεγονωτέρᾳ ἐκείνης· μεμνήμεθα γάρ, ὅτι πρὸ
+βραχέος τοιαύτη ἡμῖν ἐφάνη συναναιροῦσα μὲν τὰς
+ἄλλας ἐπιστήμας ἑαυτῇ, οὐ συναναιρουμένη δὲ
+<lb n="10"/> ἐκείναις, καὶ ἔμπαλιν συνεπιφερομένη μὲν ἐκείναις
+ἀναγκαίως, οὐ συνεπιφέρουσα δὲ αὐτὰς ἑαυτῇ.</p>
+<p>Πρότερον δὲ ἐπιγνωστέον, ὅτι ἕκαστον γράμμα, <lb n="2"/>
+ᾧ σημειούμεθα ἀριθμόν, οἷον τὸ ι, ᾧ τὰ δέκα, τὸ κ,
+τὰ εἴκοσι, τὸ ω, ᾧ τὰ ὀκτακόσια, νόμῳ καὶ συνθήματι
+<lb n="15"/> ἀνθρωπίνῳ, ἀλλʼ οὐ φύσει σημαντικόν ἐστι
+τοῦ ἀριθμοῦ, ἡ δὲ φυσικὴ καὶ ἀμέθοδος καὶ διὰ
+τοῦτο ἁπλουστάτη σημείωσις τῶν ἀριθμῶν εἴη ἂν ἡ
+τῶν μονάδων τῶν ἐν ἑκάστῳ οὐσῶν παράλληλος
+ἔκθεσις· οἷον μιᾶς μὲν μονάδος γραφὴ διὰ τοῦ
+<lb n="20"/> ἑνὸς ἄλφα σημεῖον ἔσται τοῦ ἑνός, δυεῖν δὲ μονάδων
+παραλλήλων, τουτέστι δυεῖν ἄλφα ἔκθεσις σημεῖον
+ἔσται τῆς δυάδος, τριῶν δὲ ἐπʼ εὐθείας ἀλλήλοις
+κειμένων τριάδος ἔσται χαρακτήρ καὶ τεσσάρων
+ἐπʼ εὐθὺ τεταγμένων τετράδος καὶ πέντε πεντάδος
+<lb n="25"/> καὶ ἀεὶ οὕτως· διὰ γὰρ τῆς τοιαύτης γραφῆς καὶ
+σημάνσεως ἡ τῶν φρασθησομένων ἐπιπέδων τε καὶ
+<note type="footnote">1. κύβων H — τε] φημί add. C — 2. σκαλινῶν P cf.
+Eucl. l, ὅρ. κϚ — 3. σφηνίκων GP σφ. καὶ σφηκί-
+σκων H — 7. ἀρχαιγονωτέρα S — 11. ἀναγκαίως om.
+C — 14. ᾧ τὰ εἴκ. om. P — 17. εἴη ἂν] ὀρθῶς add.
+SH — 20. ἄλφα] ἔκθεσις add. C — 22. ἀλλήλοις] παρ-
+αλλήλοιν S</note>
+
+<pb n="84"/>
+στερεῶν σχηματογραφία τρανωθῆναι δύναιτʼ ἂν
+μόνως καὶ σαφηνισθῆναι, οἷον
+<lg>
+<l rend="indent">μονὰς μὲν α,</l>
+<l rend="indent">δυὰς δὲ αα,</l>
+<l rend="indent">τριὰς δὲ ααα,</l> <lb n="5"/>
+<l rend="indent">τετρὰς δὲ αααα,</l> <note type="marginal">P</note>
+<l rend="indent">πεντὰς δὲ ααααα,</l> <lb n="45"/>
+</lg>
+<lb n="3"/> καὶ εἰς πλείονα ἀεὶ ἀναλόγως. ἔσται οὖν ἡ μὲν μονὰς
+σημείου τόπον ἐπέχουσα καὶ τρόπον ἀρχή μὲν
+διαστημάτων καὶ ἀριθμῶν, οὔπω δὲ διάστημα οὐδὲ <lb n="10"/>
+ἀριθμός, ὡς τὸ σημεῖον ἀρχὴ μὲν γραμμῆς καὶ διαστήματος,
+οὔπω δὲ γραμμὴ οὐδὲ διάστημα· ἀμέλει
+οὔτε σημείῳ σημεῖον συντεθὲν πλεῖόν τι ποιεῖ,
+ἀδιάστατον γὰρ ἀδιαστάτῳ συντεθὲν διάστημα οὐχ
+ἕξει, ὥςπερ εἴ τις τὸ οὐδὲν οὐδενὶ συντεθὲν σκέπτοιτο, <lb n="15"/>
+οὐδὲν γὰρ ποιεῖ· κατὰ ταυτὰ γὰρ ἐφαίνετο
+καὶ ἐπὶ τῆς ἰσότητος ἡμῖν ἐν ταῖς σχέσεσι, σώζεται
+μὲν γὰρ ἀναλογία, ὡς ὁ πρῶτος πρὸς τὸν δεύτερον,
+οὕτως ὁ δεύτερος πρὸς τὸν τρίτον, οὐ μὴν διάστημα
+γεννᾶταί τι τοῖς ἄκροις πρὸς ἀλλήλους, ὥςπερ ἐπὶ <lb n="20"/>
+τῶν ἄλλων τῶν χωρὶς ἰσότητος σχέσεων πασῶν·
+τὸν αὐτὸν δὴ τρόπον καὶ μονὰς ἐκ παντὸς μόνη τοῦ
+ἀριθμοῦ ἑαυτὴν πολλαπλασιάσασα οὐδὲν πλέον ἑαυτῆς
+γεννᾷ· ἀδιάστατος ἄρα ἡ μονὰς καὶ ἀρχοειδής,
+πρῶτον δὲ διάστημα εὑρίσκεται καὶ φαίνεται <lb n="25"/>
+<note type="footnote">8. καὶ εἰ πλείονα εἴη ἀναλ. C καὶ εἰ ἐπὶ πλέον εἴη
+ἀναλ. S καὶ ἐπὶ πλεῖον ἀεὶ ἀν. H — οὖν] ἡμῖν add.
+— 9. τόπον . . . τρόπον] λόγον . . . τόπον S — 10. διαστή-
+ματα οὐδὲ P — 13. 14. πλεῖον . . . συντεθὲν om. P — 14.
+ἀδιαστάτῳ] ἤτοι ἀμερὲς ἀμερεῖ add. S — 15. σκέψοιτο
+ἐπισκέπτοιτο — 16 κατὰ ταυτὰ γὰρ] καὶ τ. γ. Ast τὰ
+αὐτὰ δὲ — 19. οὕτως sol. — 21. ἄλλων τῶν om.
+H — 23. πολυπλασιάσασα S πλεονάσασα C</note>
+
+<pb n="85"/>
+ἐν δυάδι, εἶτʼ ἐν τριάδι, εἶτα ἐν τετράδι καὶ ἑξῆς ἐν
+τοῖς ἀκολούθοις· διάστημα γάρ ἐστι δυεῖν ὅρων τὸ
+μεταξὺ θεωρούμενον. πρῶτον δὲ διάστημα γραμμὴ <lb n="4"/>
+λέγεται, γραμμὴ γάρ ἐστι τὸ ἐφʼ ἓν διαστατόν· δύο
+<lb n="5"/> δὲ διαστήματα ἐπιφάνεια, ἐπιφάνεια γάρ ἐστι τὸ
+διχῆ διαστατόν· τρία δὲ διαστήματα στερεόν, στερεὸν
+γάρ ἐστι τὸ τριχῆ διαστατὸν καὶ οὐκ ἔστιν
+οὐδαμῶς ἐπινοεῖν στερεόν, ὃ πλεόνων τέτευχε διαστημάτων
+ἢ τριῶν, βάθους, πλάτους, μήκους· τούτοις
+<lb n="10"/> γὰρ αἱ λεγόμεναι περὶ πᾶν σῶμα ὑπάρχειν ἓξ
+περιστάσεις ὁρίζονται, καθʼ ἃς αἱ κατὰ τόπον κινήσεις
+διακρίνονται, πρόσω, ὀπίσω, ἄνω, κάτω, δεξιά,
+ἀριστερά· ἑκάστῳ γὰρ διαστήματι δύο ἐξ ἀνάγκης
+περιστάσεις παρέπονται ἀλλήλαις ἀντίθετοι, ἑνὶ μὲν
+<lb n="15"/> αἱ ἄνω καὶ κάτω, ἑτέρῳ δὲ αἱ πρόσω καὶ ὀπίσω, τῷ
+τρίτῳ δὲ αἱ ἐπὶ δεξιὰ καὶ ἀριστερά. καὶ συμβαίνει <lb n="5"/>
+πως οὕτως ἀναστρέφειν τὸν λόγον· εἴ τι γὰρ στερεόν
+ἐστιν, ἐκεῖνο τὰς τρεῖς διαστάσεις πάντως ἔχει,
+μῆκος, βάθος, πλάτος καὶ ἔμπαλιν, εἴ τι ἔχει τὰς
+<lb n="20"/> τρεῖς διαστάσεις, ἐκεῖνο πάντως στερεόν ἔστιν, ἄλλο
+δʼ οὐδέν. οὐκ ἄρα τὸ δύο μόνον ἔχον διαστάσεις <lb n="6"/>
+ἔσται στερεόν, ἀλλʼ ἐπιφάνεια, αὕτη γὰρ διαστημάτων
+ἐπιδεκτικὴ δυεῖν ἐστι μόνων· καὶ ἐπʼ αὐτῆς
+<note type="marginal">P</note> δυνατὸν ὁμοιοτρόπως ἀντιστρέφειν τὸν λόγον, ἐπι-
+<lb n="46"/> φάνειά τε γὰρ ὀρθῶς τὸ διχῆ διαστατὸν καὶ πάλιν
+<note type="footnote">1. ἐν δυάδι, εἶτ᾿ οm. P — 2. δύο H — 3. δὲ] γὰρ G
+— 4—6. δύο . . . διαστατὸν om. C — 7. 8. καὶ οὔτι ἔστιν
+οὐδαμοῦ S — 8, στερεόν om. — 10. αἱ λεγ.] ἐκλεγόμε-
+ναι P — 15. ἑτέρῳ] ἑκατέρῳ P — 16. αἱ om. GP —
+δεξιᾷ καὶ ἀριστερᾷ P — 17. ἀντιστρ. in mrg. — 19.
+μῆκ., βάθ., πλ. om. H — 21. μόνον] μόνας — 22.
+ἐστίν H — 23. δεκτική — 24. ὁμοιοτρόπος G ὁμοίως S
+ἀναστρ. H (in mrg. ἀντιστρ.) — 25. ὀρθῶς] ὑγιῶς CH —
+ἔμπαλιν S</note>
+
+<pb n="86"/>
+<lb n="7"/> τὸ διχῆ διαστατὸν πάντως ἐπιφάνεια ἔσται. ἑνὶ ἄρα
+διαστήματι ἠλάττωται ἐπιφάνεια στερεοῦ, ἑνὶ δὲ καὶ
+γραμμὴ ἐπιφανείας οὖσα τὸ ἐφ᾿ ἓν διαστατὸν καὶ
+ἑνὸς μόνου τετευχυῖα δικστήματος, λειπομένη δὲ
+στερεοῦ δυσὶ διαστήμασι· ταύτης δʼ αὐτῆς λείπεται <lb n="5"/>
+ἑνὶ διαστήματι τὸ σημεῖον· διὰ τοῦτο προελέχθη
+εἶναι ἀδιάστατον στερεοῦ μὲν τρισὶ διαστήμασι λειπόμενον,
+ἐπιφανείας δὲ δυσί, γραμμῆς δὲ ἑνί.</p>
+</div>
+</div>
+
+ </div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>The Ten Books on Architecture</title>
+            <author>Vitruvius Pollio</author>
+            <editor role="translator">Morris Hicky Morgan</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>David Smith</name>
+            </respStmt>
+            <respStmt>
+               <persName>Zach Himes</persName>
+               <orgName>Tufts University</orgName>
+               <resp>CTS and EpiDoc conversion</resp>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts Universities</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">2000-08-01</date>
+            <idno type="filename">phi1056.phi001.perseus-eng2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike
+   4.0 International License</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <title>Vitruvius: The Ten Books on Architecture</title>
+                  <author>Vitruvius</author>
+                  <editor role="translator">Morris Hicky Morgan</editor>
+                  <imprint>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Humphrey Milford</publisher>
+                     <publisher>Oxford University Press</publisher>
+                     <date>1914</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://archive.org/details/vitruviusthetenbooksonarchitecture/Vitruvius-The-Ten-Books-On-Architecture">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl>
+            <refState unit="book" delim="."/>
+            <refState unit="chapter" delim="."/>
+            <refState unit="section"/>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+            <language ident="lat">Latin</language>
+            <language ident="fre">French</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change who="Alison Babeu" when="2026-07-16">Updated header and other info. Bumped URN and added XML-base.</change>
+         <change who="Zach Himes" when="2015-11-11">Converted to TEI P5 and EpiDoc</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt: Vitruvius, Ten Books on Architecture IX, introduction 13-14, in the translation of M. H. Morgan (Harvard, 1914). Source lines 836-837 copied verbatim from canonical-latinLit phi1056.phi001.perseus-eng2.xml, inside the source teiHeader and wrapper tags. -->
+   <text>
+ <body>
+ <div type="translation" xml:lang="eng" n="urn:cts:latinLit:phi1056.phi001.perseus-eng2">
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2" n="9">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:9" n="pr">
+<!-- source lines 836-837 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:9.pr" n="13"><p>13. Now let us turn our thoughts to the researches of Archytas of Tarentum and Eratosthenes of Cyrene. They made many discoveries from mathematics which are welcome to men, and so, though they deserve our thanks for other discoveries, they are particularly worthy of admiration for their ideas in that field. For example, each in a different way solved the problem enjoined upon <placeName type="island" key="perseus,Delos">Delos</placeName> by Apollo in an oracle, the doubling of the number of cubic feet in his altars; this done, he said, he inhabitants of the island would be delivered from an offence against religion.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:9.pr" n="14"><p>14. Archytas solved it by his figure of the semicylinders; Eratosthenes, by means of the instrument called the mesolabe. </p><p>Noting all these things with the great delight which learning gives, we cannot but be stirred by these discoveries when we reflect upon the influence of them one by one. I find also much for admiration in the books of Democritus on nature, and in his commentary entitled <foreign xml:lang="grc">Χειρόκμητα</foreign>, in which he made use of his ring to seal with soft wax the principles which he had himself put to the test.</p></div>
+</div></div></div></body></text>
+</TEI>

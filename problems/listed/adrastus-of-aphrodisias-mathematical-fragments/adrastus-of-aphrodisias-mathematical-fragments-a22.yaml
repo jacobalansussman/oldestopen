@@ -1,0 +1,46 @@
+id: adrastus-of-aphrodisias-mathematical-fragments-a22
+title: Does the 10-stadia spherical mountain bear a smaller ratio to the earth than 1/64000 of a millet grain to the foot sphere?
+statement: "For any balls in space: vol(ball of diameter 10)/vol(ball of diameter 80182) < ((1/64000) × vol(ball of diameter g))/vol(ball of diameter 16·12·g), for every grain-diameter g > 0."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 160
+  note: Composition date of the text (catalog adrastus-of-aphrodisias-mathematical-fragments). Adrastus is placed in the first half of the 2nd century CE (Wikipedia) or its middle (Heath). Since Theon of Smyrna, who wrote probably c. 115-140, quotes him at length, the earlier part of the range is more likely.
+source:
+  text: adrastus-of-aphrodisias-mathematical-fragments
+  author: Adrastus of Aphrodisias
+  work: Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments)
+  locus: Theon, Expositio p. 127 Hiller
+  citation: "Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments), Theon, Expositio p. 127 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (source text). Read in theon-smyrnaeus-expositio-119-198-adrastus-astronomy.hiller.grc.xml."
+  witness: Long quotations in Theon of Smyrna's Expositio (especially the astronomy section, pp. 120 ff. Hiller); further quotations in Porphyry's commentary on Ptolemy's Harmonics (3rd century).
+  original: |-
+    μένων ἀριθμῶν. τὸ ἄρα δεκασταδιαίαν ἔχον τὴν κάθε-
+    τον σφαιρικὸν ὄρος πρὸς τὴν ὅλην γῆν πολλῷ ἐλάτ.
+    τονα λόγον ἔχει ἤπερ τὸ ἑξακισμυριοτετρακισχιλιοστὸν
+
+    μέρος τῆς κέγχρου πρὸς τὴν ἀπὸ τῆς ποδιαίας διαμέ-
+    τρου σφαῖραν· τὸ δὲ μὴ σφαιρικὸν ὄρος, ἄλλʼ οἷον
+    βλέπεται, πολὺ ἔτι ἐλάττονα. τὸ δὲ τοιοῦτον μέρος τῆς
+    κέγχρου προστιθέμενον ἔξωθεν τῇ ποδιαίᾳ σφαίρᾳ ἢ
+    ἰδίᾳ ἀφαιρούμενον αὐτῆς καὶ κοιλαινόμενον οὐδʼ ἡντιν-
+
+    οῦν ποιήσει διαφοράν. οὐδʼ ἄρα τῶν ι΄ σταδίων ἔχον
+    τὴν κάθετον ὑψηλότατον ὄρος ἐστὶ πρὸς λόγον τοῦ μὴ
+    σφαιρικὴν εἶναι τὴν πᾶσαν τῆς γῆς καὶ θαλάττης ἐπι-
+    φάνειαν. [ἡ περίμετρος τῆς γῆς ἐστι σταδίων μ κε΄ β,
+  translation: Therefore the spherical mountain with a ten-stadia perpendicular has to the whole earth a much smaller ratio than the 64000th part of the millet grain to the sphere on the foot-diameter; and a mountain not spherical but as it is seen, much smaller still.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: follows from a11-a17: (10/80182)^3 < (1/8000)^3 Checked in Lean (OldestOpen.Listed.r3u42.c43_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c43
+  resolution: OldestOpen.Listed.r3u42.c43_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the margin is slight (about 1.94e-12 against 1.95e-12), not \"much\" Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Much smaller' is stated as strictly smaller. The clause about real, non-spherical mountains is too vague to state and is left out. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u42.Fidelity.c43_equiv)."

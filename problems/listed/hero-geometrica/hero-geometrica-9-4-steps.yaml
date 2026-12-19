@@ -1,0 +1,32 @@
+id: "hero-geometrica-9-4-steps"
+title: "Working: Two right triangles put together, bases 5 each, hypotenuses 13, height 12: area 10 x 12 / 2 = 60 …"
+statement: "Each of these steps, as the text states it, holds: (1) 10 x 12 = 120 [10*12 = 120] (9.4); (2) 1/2 x 120 = 60 [120/2 = 60] (9.4); (3) 1/2 x 60 = 30 [60/2 = 30] (9.4); (4) 169 - 25 = 144 [169 - 25 = 144] (9.5); (5) V144 = 12 [sqrt(144) = 12] (9.5)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "9.4-5 (p. 222)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 9.4-5 (p. 222). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Zwei zusammengelegte rechtwinklige Dreiecke, deren 4\n  Grundlinien je — 5 Schoinien, die Hypotenusen je — 13\n  Schoinien, die Senkrechte = 12 Schoinien; zu finden ihren\n  Rauminhalt. Mache so: 10 der Grundlinie »« 12 der Senk-\n  rechten = 120, 3 x 120 = 60; so viel Schoinien ist der\n  Rauminhalt. 1 >< 60 = 30; und er ist 30 Modien Land.\n  Wenn du aber aus der Grundlinie die Kathete finden 5\n  willst, mache so: 2 2« 10 der Grundlinie — 5, 5 »« 5 — 925,\n  13 der Hypotenuse > 13 = 169, 169 — 25 — 144, V144\n  — 12; so viel Schoinien ist die Kathete."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r042_steps_true)."
+  year: null
+  note: "Problem: Two right triangles put together, bases 5 each, hypotenuses 13, height 12: area 10 x 12 / 2 = 60 schoinia = 30 modii; height from 169 - 25 = 144."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r042_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r042_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

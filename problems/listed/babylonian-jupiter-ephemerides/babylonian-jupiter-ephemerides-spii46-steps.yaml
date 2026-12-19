@@ -1,0 +1,32 @@
+id: "babylonian-jupiter-ephemerides-spii46-steps"
+title: "Working: Third-kind Jupiter table (System B) for 190-231 SE: second station and heliacal setting; day-excess …"
+statement: "Each of these steps, as the text states it, holds: (1) Ia 48 43 30 -> 46 55 30 (rows 9-10) [48+43/60+30/3600 - (1+48/60) = 46+55/60+30/3600] (D Ia 9-10); (2) Tisritu 25 + 48 43 30 = Kislimu 13 43 30 (rows 8-9) [25 + 48+43/60+30/3600 = 60+13+43/60+30/3600] (D Ib,c 8-9); (3) Kislimu 13 43 30 + 46 55 30 = Kislimu 30 39 (rows 9-10) [13+43/60+30/3600 + 46+55/60+30/3600 = 30+30+39/60] (D Ib,c 9-10); (4) 44 34 -> 46 22 (rows 16-17) [44+34/60 + 1+48/60 = 46+22/60] (D Ia 16-17); (5) 48 28 30 -> 46 40 30 (rows 20-21) [48+28/60+30/3600 - (1+48/60) = 46+40/60+30/3600] (D Ia 20-21)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-jupiter-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-jupiter-ephemerides"
+  author: null
+  work: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions)"
+  locus: "Sp. II 46 (Kugler pp. 150-153), cols D and E, rows 1-31"
+  citation: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions), Sp. II 46 (Kugler pp. 150-153), cols D and E, rows 1-31. Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 600-655. Read in kugler-1907-sternkunde-und-sterndienst-i.ia-sternkundeundste01kugl.pdf.txt."
+  witness: "About 43 tablets linked to ACT nos. 600-655 in CDLI, one of which, AO 6481 (P363699), is a Mars table (ACT 501) that CDLI's publication field files as ACT 620; about 42 Jupiter tablets remain."
+  original: "Jede der beiden Hauptkolumnen D (= Il. Kehrpunkt) und E (= helia-\nkischer Untergang) zerlällt in zwei Teile: I bezieht sich auf das Datum,\nII auf die Position. Jeder dieser Teile umfaßt wieder drei Reihen a, b und c.\n\nReihe I,a enthält die Zeit (ausgedrückt in Tagen und in sexagesimalen\nBruchteilen des Tages), die einem Mondjahr ( - zwölf svnodischen Monaten)\nhinzugefügt werden, um das Intervall zwischen je zwei gleichnamigen Posi-\ntionen (US oder SU) zu bilden. Reihe I, b bietet das Jalır der SA; I, c Monat\nund Tag. I,a dient demnach zur Bildung von I, b.c und zwar so, daß je\nein Wert von I,a zum Datum der vorausgehenden Zeile addiert wird.\n\nÄhnliches haben wir in Il: IL, a ist die Differen …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianJupiterEphemerides.r008_steps_true)."
+  year: null
+  note: "Problem: Third-kind Jupiter table (System B) for 190-231 SE: second station and heliacal setting; day-excess and longitude-difference columns follow linear zigzag functions with step 1;48, added to give dates and longitudes."
+lean:
+  statement: "OldestOpen.Calc.BabylonianJupiterEphemerides.r008_steps"
+  resolution: "OldestOpen.Calc.BabylonianJupiterEphemerides.r008_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "days; months counted as 30 days in the date steps; transliteration table (pp. 152-153) rotated and unreadable in OCR, steps from Kugler's discussion Flags on this record: damaged, restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

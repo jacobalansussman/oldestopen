@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="mul">Ἀνθολογία, Volume V</title>
+                <editor>William Roger Paton</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>Rashmi Singhal</name>
+                    <name>Bridget Almas</name>
+                </respStmt>
+                <funder n="org:NEH">The National Endowment for the Humanities</funder>
+                <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Digital Library Project</authority>
+                <date cert="medium" when="2010-12-13" type="release">Perseus 4.0</date>
+                <idno type="filename">tlg7000.tlg001.perseus-grc10.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <title>The Greek Anthology</title>
+                        <editor>William Roger Paton</editor>
+                        <imprint>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <pubPlace>New York, NY</pubPlace>
+                            <publisher>G. P. Putnam's Sons</publisher>
+                            <date>1918</date>
+                        </imprint>
+                        <biblScope unit="volume">5</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/greekanthology05newyuoft/page/2/mode/2up">The Internet Archive</ref>
+                </biblStruct>
+                
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+            <editorialDecl>
+                <correction method="silent">
+                    <p>optical character recognition</p>
+                </correction>
+            </editorialDecl>
+            <refsDecl n="CTS">
+                <!--<cRefPattern n="number"
+   matchPattern="(\w+).(\w+).(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+   <p>This pointer pattern extracts book and type and number.</p>
+  </cRefPattern>-->
+                <cRefPattern n="epigram"
+                    matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and epigram.</p>
+                </cRefPattern>
+                <cRefPattern n="book"
+                    matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book.</p>
+                </cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure use="@n" match="div[@subtype='epigram']" n="chunk" delim="." unit="epigram">
+                <citeStructure unit="line" delim="." match="l" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+                <language ident="eng">English</language>
+            </langUsage>
+        </profileDesc>
+        
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2025-01-14" who="Lisa Cerrato">Epidoc and CTS conversion and header review for best practices</change>
+            <change when="2010-06" who="RS">tagged and parsed</change>
+        </revisionDesc>
+    </teiHeader>
+<text>
+<body>
+<div n="urn:cts:greekLit:tlg7000.tlg001.perseus-grc10" type="edition" xml:lang="grc">
+<!-- EXCERPT. Greek Anthology XIV.138-140 (book 14; Paton, Loeb vol. V, 1918, pp. 100-102). XIV.139 is the arithmetical epigram addressed to Diodorus, the great glory of gnomon-makers (gnomonikon Diodore mega kleos); 138 and 140 are context. Text copied verbatim; only enclosing tags were added where a range starts or ends inside an element. -->
+<!-- source lines 2249-2284 -->
+<div type="textpart" subtype="epigram" xml:base="urn:cts:greekLit:tlg7000.tlg001.perseus-grc10:14" n="138">
+<docAuthor xml:lang="lat">
+<persName xml:lang="lat" key="tlg-0138">
+<foreign xml:lang="lat">Anonymi Epigrammatici</foreign>
+</persName>
+</docAuthor>
+<l n="1">Νικαρέτη παίζουσα σὺν ἡλικιώτισι πέντε,</l>
+<l n="2">ὧν εἶχεν καρύων Κλεῖτʼ ἔπορεν τὸ τρίτον,</l>
+<l n="3">καὶ Σαπφοῖ τὸ τέταρτον, Ἀριστοδίκᾐ δὲ τὸ πέμπτον,</l>
+<l n="4">εἰκοστὸν Θεανοῖ καὶ πάλι δωδέκατον,</l>
+<l n="5">εἰκοστὸν τέτρατον δὲ Φιλιννίδι· καὶ περιῆν δὲ</l>
+<l n="6">πεντήκοντʼ αὐτῇ Νικαρέτῃ κάρυα.</l>
+</div>
+<div type="textpart" subtype="epigram" xml:base="urn:cts:greekLit:tlg7000.tlg001.perseus-grc10:14" n="139">
+<docAuthor xml:lang="lat">
+<persName xml:lang="lat" key="tlg-0138">
+<foreign xml:lang="lat">Anonymi Epigrammatici</foreign>
+</persName>
+</docAuthor>
+<l n="1">γνωμονικῶν Διόδωρε μέγα κλέος, εἰπέ μοι ὥρην,</l>
+<l n="2">ἡνίκʼ ἀπʼ ἀντολίης πόλον ἥλατο χρύσεα κύκλα</l>
+<l n="3">ἠελίου. “τοῦ δῆτοι ὅσον τρία πέμπτα δρόμοιο,</l>
+<l n="4">τετράκι τόσσον ἔπειτα μεθʼ Ἑσπερίην ἅλα λείπει.” </l>
+<pb n="v.5.p.102"/>
+</div>
+<div type="textpart" subtype="epigram" xml:base="urn:cts:greekLit:tlg7000.tlg001.perseus-grc10:14" n="140">
+<docAuthor xml:lang="lat">
+<persName xml:lang="lat" key="tlg-0138">
+<foreign xml:lang="lat">Anonymi Epigrammatici</foreign>
+</persName>
+</docAuthor>
+<l n="1">Ζεῦ μάκαρ, ἦ ῥά τοι ἔργα τάδʼ εὔαδεν, οἷα γυναῖκες</l>
+<l n="2">Θεσσαλικαὶ παίζουσι; μαραίνεται ὄμμα Σελήνης</l>
+<l n="3">ἐκ μερόπων ἴδον αὐτός· ἔην δʼ ἔτι νυκτὸς ἐπʼ ἠῶ</l>
+<l n="4">δὶς τόσον ὅσσα δύʼ ἕκτα καὶ ἕβδομον οἰχομένοιο.</l>
+</div>
+</div>
+</body>
+</text>
+</TEI>

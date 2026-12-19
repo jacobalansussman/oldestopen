@@ -1,0 +1,51 @@
+id: hero-metrica-iii-13
+title: Can a line through a point on no side of a quadrilateral be drawn to divide it in a given ratio?
+statement: "For a convex quadrilateral ABCD (diagonals crossing), a point E on none of its sides and a given ratio of two lengths: if some line through E divides the quadrilateral into closed parts with areas in that ratio (both positive), then such a line passes through E and a point constructible from the data."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.13
+  citation: "Hero of Alexandria, Metrica, III.13. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιγ. Τῶν αὐτῶν ὑποκειμένων τὸ διδόμενον σημεῖον
+
+    ἐπὶ μηδεμιᾶς ἔστω πλευρᾶς τοῦ τετραπλεύρου. καὶ
+    ἔστω τὸ μὲν δοθὲν τετράπλευρον τὸ ΑΒΓ∠, τὸ δὲ
+    δοθὲν σημεῖον τὸ Ε· καὶ ἔστω διαγαγεῖν τὴν ΕΖ
+    8 τὸ ΗΘ: correxi 14 ἔστω: correxi
+
+     [pb 166]
+    ποιοῦσαν λόγον τοῦ ΑΒΖΗ πρὸς τὸ ΖΗΓ∠ δοθέντα·
+    καὶ ἀνάπαλιν καὶ συνθέντι λόγος ἄρα τοῦ ΑΒΓ∠
+    πρὸς τὸ ΑΒΖΗ δοθείς. δοθὲν δὲ τὸ ΑΒΓ∠ τετράπλευρον·
+    δοθὲν ἄρα καὶ τὸ ΑΒ ΖΗ. καὶ εἰ μὲν παράλληλός
+    ἐστιν ἡ Α∠ τῇ ΒΓ, ἔσται τὸ ΑΒΖΗ ἴσον
+
+    τῷ ὑπὸ συναμφοτέρου τῆς ΑΗ ΒΖ καὶ τῆς ἡμισείας
+    τῆς ἀπὸ τοῦ Α καθέτου ἀγομένης ἐπὶ τὴν ΒΓ. καὶ
+    ἔστι δοθεῖσα ἡ κάθετος· δοθεῖσα ἄρα καὶ συναμφότερος
+    ἡ ΑΒ ΖΗ· θέσει ἄρα ἡ ΖΕ. τοῦτο γὰρ ἑξῆς.
+    εἰ δὲ μή εἰσι παράλληλοι, συμπιπτέτωσαν κατὰ τὸ Θ· …
+  translation: The same being supposed, let the given point be on no side of the quadrilateral; let the quadrilateral be ABΓΔ and the point E, and let EZ be drawn making the ratio of ABZH to ZHΓΔ given ... the ratio of ABΓΔ to ABZH is given ... if AΔ is parallel to BΓ ... ZE is given in position; if not, let them meet at Θ ... the triangle HZΘ is given and the angle Θ is given, so the rectangle ΘH·ΘZ is given; it is reduced to the cutting off of an area; EZ is therefore given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, via Apollonius"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u36.c01
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. The parts are the two closed half-planes of the line; general position of the line (not tied to the sides AΔ, BΓ of Hero's figure). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main asserted unconditional existence, false for interior points and extreme ratios; Hero's analysis presupposes the line ('let EZ be drawn'), so the conditional reading is stated (R8, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u36.Fidelity.c01_equiv)."

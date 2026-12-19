@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+<!-- Oldest Open excerpt: Pliny the Elder, Naturalis historia XXXVI.78-82 only (the paragraph of Perseus book 36, chapter 12, on the three great pyramids; at XXXVI.82 Thales of Miletus found their height by measuring the shadow at the hour when it equals the body), copied verbatim (header and markup unchanged) from canonical-latinLit data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml. The rest of the work is omitted; the closing tags at the end were added. -->
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+<!-- Oldest Open excerpt: opening tag and headings of book 36; source lines 79381-79384; last page break before this point: <pb xml:id="v.4b.p.306"/>; last page/section milestone before this point: <milestone unit="section" n="202"/>; last milestone before this point: <milestone unit="paragraph" n="59" /> -->
+        <div type="textpart" subtype="book" n="36">
+          <head>C. PLINI SECUNDI</head>
+          <head>NATURALIS HISTORIAE</head>
+          <head>LIBER XXXVI</head>
+<!-- Oldest Open excerpt: opening tag of chapter 12; source lines 80308-80308; last page break before this point: <pb xml:id="v.4b.p.334"/>; last page/section milestone before this point: <milestone unit="section" n="74"/> -->
+          <div type="textpart" subtype="chapter" n="12">
+<!-- Oldest Open excerpt: book=36/chapter=12, sections 78-82; source lines 80347-80405; last page break before this point: <pb xml:id="v.4b.p.335"/>; last page/section milestone before this point: <milestone unit="section" n="77"/>; last milestone before this point: <milestone unit="paragraph" n="17" /> -->
+            <p><milestone unit="section" n="78"/><note place="unspecified">Diodor. I 63, 9. (cfr. Herodot. II 124).</note> Pyramis amplissima<note place="unspecified">ampliffimi <hi rend="bold">B.</hi></note> ex Arabicis lapicidinis<note place="unspecified">lapidicinis <hi rend="bold">V</hi>(?)
+<hi rend="bold">dh</hi><hi rend="italics">v.a.H. cfr. § 14.</hi></note> constat.
+CCCLX milia hominum<note place="unspecified">hominum millia <hi rend="bold">R</hi><hi rend="italics">v.a.S.</hi> hominum
+<hi rend="bold">VdTh.</hi></note>annis xx eam construxisse produntur
+. tres vero factae annis LXXXVIII<note place="unspecified">LXX IX <hi rend="bold">B.</hi></note>, mensibus<note place="unspecified">menfib. IIII <hi rend="bold">B</hi><hi rend="italics">S.</hi> mepte <hi rend="italics">r.</hi> nempe <hi rend="bold">d.</hi>
+et mensibus IIII <hi rend="italics">G</hi> (<hi rend="italics">add.</hi> nempe <hi rend="italics">v</hi>).</note> IIII.
+<milestone unit="section" n="79"/><note place="unspecified">Diodor, I 64,13. Herodot. II 125. Diodor. I 63, 4. Pomp. Mela I 9, 55.</note>qui<note place="unspecified"><hi rend="italics">dist. ego.</hi></note> de iis<note place="unspecified">hiif <hi rend="bold">B</hi><hi rend="sup">2</hi>. his <hi rend="bold">VRh.</hi></note> scripserint<note place="unspecified">rcripferint <hi rend="bold">B</hi><hi rend="italics">G.</hi> -runt <hi rend="italics">rv.</hi></note>—sunt Herodotus<note place="unspecified">eurhodotuf <hi rend="bold">B.</hi></note>, Euhemerus<note place="unspecified">euche-
+merus <hi rend="bold">V.</hi> euth- <hi rend="bold">R.</hi></note>,
+Duris Samius, Aristagoras, Dionysius<note place="unspecified">dionisius <hi rend="bold">V.</hi></note>, Artemidorus
+, Alexander polyhistor, Butoridas<note place="unspecified">butoridaf <hi rend="bold">B</hi><hi rend="italics">S.</hi>
+-iadas <hi rend="italics">r.</hi> -ides <hi rend="italics">G.</hi> -tarides <hi rend="italics">v.</hi></note>, Antisthenes
+, Demetrius, Demoteles, Apion<note place="unspecified">demotelef apion <hi rend="bold">B</hi><hi rend="italics">v.</hi>
+-thele (-lae <hi rend="bold">R</hi>) raton (-thon <hi rend="bold">R</hi>) <hi rend="italics">r.</hi></note>—, inter
+omnes eos<note place="unspecified">eos <hi rend="italics">om.</hi><hi rend="bold">B.</hi></note> non constat, a quibus factae sint, iustissimo
+casu obliteratis tantae vanitatis auctoribus. aliqui ex iis<note place="unspecified">iif
+<hi rend="bold">B</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). his <hi rend="italics">rG.</hi></note>
+prodiderunt in raphanos<note place="unspecified">rhaphanof <hi rend="bold">B.</hi></note> et alium<note place="unspecified">allium <hi rend="bold">B</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="italics">v.a.S.</hi></note> ac cepas MDC<note place="unspecified">MDC
+<hi rend="bold">RdT</hi>(<hi rend="italics">B</hi>) <hi rend="italics">H ex Herodoto.</hi> CCDC <hi rend="bold">V.</hi> MD <hi rend="bold">B</hi><hi rend="italics">S.</hi> octingenta (<hi rend="italics">praem.</hi>
+mille <hi rend="italics">v</hi>) <hi rend="bold">h</hi><hi rend="italics">v.</hi></note> talenta
+erogata.<milestone unit="section" n="80"/><note place="unspecified">(Herodot. II 127). Diodor. I 64, 7. Herodot. II 134.</note> amplissima septem<note place="unspecified">septem <hi rend="italics">ll.</hi>(<hi rend="italics">B</hi>)<hi rend="italics">S.</hi> octo <hi rend="italics">v</hi>(<hi rend="italics">J</hi>) <hi rend="italics">ex Herodoto.</hi></note> iugera optinet soli. quattuor
+angulorum paribus<note place="unspecified">paribus—singulorum <hi rend="italics">om.</hi><hi rend="bold">B.</hi></note> intervallis DCCLXXXIII<note place="unspecified">DCCCLXXXIII <hi rend="bold">d</hi><hi rend="italics">v.a. Brot.</hi>(<hi rend="italics">S</hi>).</note> pedes singulorum
+
+<pb xml:id="v.4b.p.336"/>
+
+ laterum, altitudo<note place="unspecified">latitudo <hi rend="bold">h</hi><hi rend="italics">G.</hi></note> a cacumine<note place="unspecified">a cacumine (-nae <hi rend="bold">B</hi>)—2 cacuminif <hi rend="bold">B</hi><hi rend="italics">S.</hi>
+a cacuminis <hi rend="italics">r.</hi> a -ine <hi rend="bold">dT</hi><hi rend="italics">v.</hi></note> ad solum pedes DCCXXV
+colligit, ambitus cacuminis pedes XVIS<note place="unspecified">XVIf <hi rend="bold">BR</hi><hi rend="italics">S.</hi> XVI sed <hi rend="bold">V.</hi> XVS
+<hi rend="bold">dT</hi><hi rend="italics">H.</hi> xxv <hi rend="italics">v.</hi></note>. alterius intervalla
+singula<note place="unspecified">singulae <hi rend="bold">VR.</hi></note> per quattuor angulos pedes<note place="unspecified">pedef <hi rend="bold">B</hi><hi rend="italics">S.</hi> pares <hi rend="bold">Rd</hi><hi rend="italics">v.
+om.</hi><hi rend="bold">V.</hi> partes <hi rend="bold">h.</hi></note> DCCLVIIS<note place="unspecified">DCCXXXVIIS <hi rend="bold">V</hi> (<hi rend="italics">om.</hi> s <hi rend="bold">h</hi><hi rend="italics">v.a.S</hi>). DCCCXXXVIIS <hi rend="bold">d</hi>
+(<hi rend="italics">om.</hi> s <hi rend="bold">R</hi>).</note> comprehendunt
+. tertia minor quidem praedictis, sed multo spectatior
+, Aethiopicis lapidibus adsurgit CCCLXIII pedibus inter
+angulos.<milestone unit="section" n="81"/><note place="unspecified">Diodor. I 63, 7. 8.</note> vestigia aedificationum<note place="unspecified">interaedificationum <hi rend="bold">B.</hi> in terra aed- <hi rend="italics">coni. J.</hi></note> nulla exstant, harena late
+pura circa<note place="unspecified">circa <hi rend="bold">B</hi><hi rend="italics">S.</hi> -cum <hi rend="italics">rv.</hi></note>, lentis<note place="unspecified">lendis <hi rend="italics">P.</hi></note> similitudine<note place="unspecified">fimilitudinem <hi rend="bold">BV</hi><hi rend="italics">S.</hi></note>, qualis in maiore parte
+Africae. quaestionum summa est, quanam ratione<note place="unspecified">rationem <hi rend="bold">V.</hi></note> in tantam
+<note place="unspecified">falem <hi rend="bold">B.</hi></note> altitudinem subiecta<note place="unspecified">subuecta <hi rend="bold">h</hi><hi rend="italics">v.a.S.</hi></note> sint caementa. alii nitro ac<note place="unspecified">ac <hi rend="bold">Vh</hi><hi rend="italics">v.a.S.</hi></note> sale
+adaggeratis cum<note place="unspecified">cum <hi rend="bold">Bd</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). con <hi rend="italics">rB.</hi></note> crescente opere et peracto fluminis<note place="unspecified">fluminif—12 pontef
+<hi rend="bold">B</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). Fluminif—11 factis <hi rend="bold">T</hi><hi rend="italics">H. om. r.</hi></note> inrigatione
+ dilutis; alii lateribus e luto factis exstructos
+pontes, peracto opere<note place="unspecified">peracto opere
+<hi rend="bold">B</hi><hi rend="italics">G. o</hi> pere <hi rend="italics">r. om. v.</hi></note> lateribus<note place="unspecified">lateribuf <hi rend="bold">B</hi><hi rend="italics">S.</hi> -bus e lut (lucto <hi rend="bold">R</hi>)
+factis <hi rend="italics">r. om. v.</hi></note> in privatas domos distributis
+<note place="unspecified">distributos <hi rend="italics">v.a.H.</hi></note>, Nilum enim non putant rigare potuisse multo humiliorem
+. in pyramide maxima est intus puteus LXXXVI<note place="unspecified">xxcvi <hi rend="bold">B.</hi></note>
+cubitorum; flumen illo admissum<note place="unspecified">admisso <hi rend="bold">VR.</hi></note> arbitrantur.<milestone unit="section" n="82"/><note place="unspecified">Plutarch. conv. sept. sap. p. 147<hi rend="sup">a</hi>.—Diodor. I 64, 14. Herodot. II 134. Strabo XVII 1, 33 p. 808. Aelian. var. hist. XIII 33.</note> mensuram
+altitudinis earum omnemque<note place="unspecified">omnem qui <hi rend="bold">B.</hi> -niumque <hi rend="bold">h</hi><hi rend="italics">v.a.S.</hi></note> similem<note place="unspecified">similium <hi rend="bold">h</hi><hi rend="italics">v.a.S.</hi></note> deprehendere invenit
+Thales Milesius umbram metiendo, qua hora par esse corpori
+ solet. haec<note place="unspecified">ex (<hi rend="italics">pro</hi> haec) <hi rend="bold">Vh.</hi></note> sunt pyramidum miracula, supremumque
+illud, ne quis regum opes<note place="unspecified">opus <hi rend="bold">Vd</hi>(?)<hi rend="italics">G.</hi></note> miretur, minimam ex iis<note place="unspecified">ex iif (hiif <hi rend="bold">B</hi><hi rend="sup">2</hi>. his <hi rend="italics">G</hi>) fed <hi rend="bold">B</hi>(<hi rend="italics">G</hi>)<hi rend="italics">S.</hi> ex istis set <hi rend="italics">rD.</hi> extitisse
+<hi rend="bold">dh</hi><hi rend="italics">v. de mendo cfr. § 43.</hi></note>, sed
+laudatissimam, a Rhodop<add>i</add>de<note place="unspecified">rhodopide <hi rend="italics">S.</hi> -pede <hi rend="bold">B.</hi> -pe <hi rend="bold">Rh</hi><hi rend="italics">v.</hi>
+rodoper <hi rend="bold">V.</hi></note> meretricula factam. Aesopi
+fabellarum<note place="unspecified">fabularum <hi rend="bold">R</hi><hi rend="italics">v.a.S. om.</hi><hi rend="bold">V.</hi></note> philosophi conserva<note place="unspecified">serua <hi rend="bold">R.</hi></note> quondam<note place="unspecified">condam <hi rend="bold">V.</hi></note> et contubernalis
+
+<pb xml:id="v.4b.p.337"/>
+
+haec fuit, maiore miraculo, tantas opes meretricio esse
+conquisitas<note place="unspecified">conquesitas <hi rend="bold">V.</hi> consequitas <hi rend="bold">R.</hi> conquisitas quaestu <hi rend="bold">h</hi><hi rend="italics">v.a.S.</hi></note></p>
+</div></div></div></body></text></TEI>

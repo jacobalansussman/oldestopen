@@ -1,0 +1,32 @@
+id: moscow-mathematical-papyrus-p10-steps
+title: "Working: A basket (nbt) with a mouth of 4 1/2 in good condition: take 1/9 of 9 (the basket is half of an …"
+statement: "Each of these steps, as the text states it, holds: (1) 1/9 n 9 ... ḫpr.ḫr 1 [9 * (1/9) = 1] (lines 5-6); (2) ḏꜣ.t m 8 [9 - 1 = 8] (line 7); (3) 1/9 n 8 ḫpr.ḫr 2/3 1/6 1/18 [8 * (1/9) = 2/3 + 1/6 + 1/18] (lines 8-9); (4) ḏꜣ.t n.t pꜣ 8 r sꜣ pꜣ 2/3 1/6 1/18 ḫpr 7 1/9 [8 - (2/3 + 1/6 + 1/18) = 7 + 1/9] (lines 10-11); (5) 7 1/9 zp 4 1/2 ḫpr.ḫr 32 [(7 + 1/9) * (4 + 1/2) = 32] (lines 12-13)."
+kind: yes-no
+date:
+  earliest: -1900
+  latest: -1650
+  note: Composition date of the text (catalog moscow-mathematical-papyrus). Palaeography and orthography place the writing in the 13th Dynasty; the material is thought to go back to the 12th Dynasty (around 1850 BCE). The range covers both.
+source:
+  text: moscow-mathematical-papyrus
+  author: null
+  work: Moscow Mathematical Papyrus
+  locus: Problem 10, cols. 18-20
+  citation: "Moscow Mathematical Papyrus, Problem 10, cols. 18-20. Edition named in the catalog: Turaev (Touraeff), B. A. 'The Volume of the Truncated Pyramid in Egyptian Mathematics.' Ancient Egypt 1917, pp. 100-102."
+  witness: The papyrus itself, a roll about 5.5 m long and 3.8 to 7.6 cm high.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.MoscowMathematicalPapyrus.r010_steps_true).
+  year: null
+  note: "Problem: A basket (nbt) with a mouth of 4 1/2 in good condition: take 1/9 of 9 (the basket is half of an egg), 1; remainder 8; 1/9 of 8 is 2/3 1/6 1/18; remainder 7 1/9; 7 1/9 times 4 1/2 is 32, its area."
+lean:
+  statement: OldestOpen.Calc.MoscowMathematicalPapyrus.r010_steps
+  resolution: OldestOpen.Calc.MoscowMathematicalPapyrus.r010_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: the procedure amounts to 2*d*(8/9)^2*d with d = 4 1/2 (hemisphere surface with pi ~ 256/81) or a half-cylinder; the word in line 6 is damaged (jnr 'egg' Struve, jpt Peet) Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

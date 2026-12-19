@@ -1,0 +1,32 @@
+id: ps-aristotle-on-indivisible-lines-s30
+title: If a mover crosses half the line in half the time, is the middle indivisible of an odd line cut?
+statement: "For any motion x on [0,T] with x(0)=0, x(T)=n*u (n odd, u>0), x(T/2)=x(T)/2 and x(t)<x(T)/2 for t<T/2: writing n=2k+1, the half-time position lies strictly inside the middle indivisible (between k*u and (k+1)*u)."
+kind: yes-no
+date:
+  earliest: -340
+  latest: -285
+  note: Composition date of the text (catalog ps-aristotle-on-indivisible-lines). Written against Xenocrates (head of the Academy 339-314 BCE) by a member of Aristotle's school; Simplicius and Philoponus report an attribution to Theophrastus (died c. 287 BCE), whose works included 'On indivisible lines, one book' (Diogenes Laertius).
+source:
+  text: ps-aristotle-on-indivisible-lines
+  author: Anonymous Peripatetic (attributed by some ancient sources to Theophrastus)
+  work: Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines
+  locus: section 30, Bekker p. 970a
+  citation: "Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines, section 30, Bekker p. 970a. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: Πάλιν εἰ τὸ κεκινημένον ἐν ᾦ [page 970b] χρόνῳ κινεῖται τὴν ὅλην ἐν τῷ ἡμίσει τὴν ἡμίσειαν κινηθήσεται, καὶ ἐν τῷ ἐλάττονι ἔλαττον ἢ τὴν ἡμίσειαν, ὥστ’ εἰ μὲν περιττῶν σύγκειται τῶν ἀτόμων τὸ μῆκος, ἀναιρεθήσεται ἡ μέση τομὴ τῶν ἀτόμων, εἴπερ ἐν τῷ ἡμίσει χρόνῳ τὸ ἥμισυ δίεισιν· ὁμοίως γὰρ ὅ τε χρόνος καὶ ἡ γραμμὴ τμηθήσεται.
+  translation: '"Again, if what moves traverses in half the time in which it traverses the whole the half, and in less time less than the half, then if the length is composed of an odd number of indivisibles, the middle cut of the indivisibles will be done away with, if in half the time it traverses the half; for the time and the line will be divided alike."'
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (uniform motion) Checked in Lean (OldestOpen.Listed.r2u02.c03_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u02.c03
+  resolution: OldestOpen.Listed.r2u02.c03_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The mathematics of the physical argument; it reduces to c01. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main dropped 'the middle' indivisible (R10); blind restricted to uniform motion and detached the middle-unit fact from the motion (R3). Main now concludes the half-time point is inside the middle unit. A fresh independent statement is still needed."

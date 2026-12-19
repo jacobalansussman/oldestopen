@@ -1,0 +1,78 @@
+id: fasti-antiates-maiores
+status: collected
+summary: "EpiDoc XML of both parts of the painted Fasti Antiates Maiores from the Epigraphic Database Roma (Zenodo export, CC BY 4.0): the calendar of twelve months plus the intercalary month (EDR137815, text after Inscr. It. XIII.2 no. 1, collated with photographs in 2015) and the consular and censorial list painted with it (EDR138260, after ILLRP 8). No translation is stored; Mancini's public-domain editio princeps (1921) is linked."
+files:
+  - path: fasti-antiates-maiores-calendar.edr137815.lat.xml
+    content: text
+    language: Latin
+    script: Latin capitals (painted), in epigraphic transcription with Leiden conventions (EpiDoc)
+    coverage: complete
+    coverage_note: 'The whole calendar as edited by EDR: column I (January) to XII, the last column holding December and the mensis intercalaris ("[G k(alendae) Interk(alares)...]" to "[XXVII]"). Each day has its nundinal letter A-H and character (f, n, c, en, np), festivals and temple dedications; each month ends with its length, e.g. January "XX[IX]", February "XXIIX", March "[X]X̣X̣I", April "XXIX", May "[XX]X̣I", June "XX̣I[̣X]", October "X̣X̣XI". Restorations are in <supplied>, uncertain letters carry combining underdots (and <unclear> in the edition div). The record has the text twice: a Leiden-style rendering inside an XML comment, and the EpiDoc edition div. The file is the EDR export, unchanged.'
+    edition: Epigraphic Database Roma EDR137815 (G. Almagno, record revised 2022-06-28), "Textus secundum" Degrassi, Inscriptiones Italiae XIII.2 (1963) no. 1, collated with the photographs in 2015; EpiDoc export "EDR - Epigraphic Database Roma Epidoc files", version 12, Zenodo 10.5281/zenodo.18468635
+    edition_year: 2022
+    source_url: https://doi.org/10.5281/zenodo.18468635
+    license: "Zenodo record for EDR.zip (creators S. Panciera, G. Camodeca, G. A. Cecconi, S. Orlandi, L. Fabriani, S. Evangelisti): \"Creative Commons Attribution 4.0 International\" (cc-by-4.0). The file's own teiHeader still carries the EAGLE/Europeana statement \"Reserved Rights - Free access via Epigraphic Database Roma\" (http://www.europeana.eu/rights/rr-f/); the Zenodo licence, given by the EDR editors for the dataset, is taken as governing."
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/edr-epidoc/EDR/125001-150000/aEDR137815.xml
+    sha256: d0f203a1a6a93e0bcc8e0b771ba2b3d1509d9c8acdac73e07c241f97a4fc96cc
+    bytes: 67815
+  - path: fasti-antiates-maiores-consular-list.edr138260.lat.xml
+    content: text
+    language: Latin
+    script: Latin capitals (painted), in epigraphic transcription with Leiden conventions (EpiDoc)
+    coverage: complete
+    coverage_note: The consular and censorial list painted with the calendar, as edited by EDR, from the consuls and censors of 164 BCE (restored, after a lacuna) to the consuls of 84 BCE ("L(ucius) Cor]neli(us) [Cinna IIII]"), the last entry that dates the painting. Unchanged EDR export; text in an XML comment and in the EpiDoc edition div, as in the calendar file.
+    edition: Epigraphic Database Roma EDR138260, "Textus secundum" Degrassi, ILLRP 8, collated with the photographs in 2014 (Giovagnoli); EpiDoc export "EDR - Epigraphic Database Roma Epidoc files", version 12, Zenodo 10.5281/zenodo.18468635
+    edition_year: 2014
+    source_url: https://doi.org/10.5281/zenodo.18468635
+    license: "Zenodo record for EDR.zip: \"Creative Commons Attribution 4.0 International\" (cc-by-4.0); the file's teiHeader carries the older statement \"Reserved Rights - Free access via Epigraphic Database Roma\", as above."
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/edr-epidoc/EDR/125001-150000/aEDR138260.xml
+    sha256: 97a779ce550781f80d8ea9ab0decb2d3cc83a25ebb7c73474a3c8eb14d344aca
+    bytes: 37825
+store: []
+links:
+  - citation: Mancini, G. 'Anzio. Scoperta di un calendario romano, anteriore a Giulio Cesare, e di un brano dei fasti consolari e censori.' Notizie degli Scavi di Antichità 1921, pp. 73-141, with plates (editio princeps; the calendar pp. 73-126, the consular list pp. 126-141).
+    url: https://archive.org/details/notiziedegliscav18realrich
+    content: edition
+    license: public domain (1921)
+    reason: duplicate
+    note: Scan of NSc 1921 (volume 18 of the archive.org series). Mancini prints the calendar day by day with commentary; the archive.org OCR of these pages is poor (e.g. "Vili" for VIII). Not stored, since EDR gives a machine-readable text of the later, fuller edition.
+  - citation: "Degrassi, A. (ed.) Inscriptiones Italiae XIII.2: Fasti anni Numani et Iuliani. Rome, 1963, no. 1 (calendar, with photographs and drawings, tavv. I-III) and no. 3 (consular list)."
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+  - citation: Degrassi, A. Inscriptiones Latinae liberae rei publicae (ILLRP) I-II. Florence, 1957-1963, nos. 8-9.
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+  - citation: Epigraphic Database Roma, record pages EDR137815 and EDR138260 (with photographs and Mancini's reconstruction drawings; the site did not respond on 2026-12-13).
+    url: http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR137815
+    content: text
+    license: photographs "Rights Reserved - Free Access via Epigraphic Database Roma"
+    reason: duplicate
+  - citation: Attalus.org, "A pre-Julian calendar from Antium" (ILLRP 9), English translation by E. H. Warmington with notes (the catalog's digital source).
+    url: http://www.attalus.org/docs/cil/add_7.html
+    content: translation
+    license: not stated; Warmington's Remains of Old Latin IV (1940), copyright not checked
+    reason: copyright
+  - citation: J. Grout, Encyclopaedia Romana, Fasti Antiates (photographs and reconstruction).
+    url: http://penelope.uchicago.edu/~grout/encyclopaedia_romana/calendar/antiates.html
+    content: images
+    license: not stated
+    reason: other
+notes: |
+  EDR's calendar text follows Degrassi's Inscr. It. XIII.2 edition, checked against photographs in 2015; its
+  apparatus notes the spellings eidus for idus, Leibertati, loedi, Volkano, and the N and P ligatures. Many
+  letters, including some month totals, are restored, so any check of month lengths or of the run of nundinal
+  letters should use the <supplied> and <unclear> markup rather than the plain reading. EDR's column numbering
+  runs I-XII, with the intercalary month after December in column XII, whereas descriptions of the monument
+  speak of thirteen columns. The XML files keep xml:space="preserve" and the source's whitespace exactly. The whole
+  EDR export is mirrored at mirror/edr-epidoc/ (see SOURCE.txt there), and may serve other Latin inscriptions.
+checked: true

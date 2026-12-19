@@ -1,0 +1,32 @@
+id: greek-astronomical-tables-papyri-to-120-carlsb726-steps
+title: "Working: Lunar template: day index (5-day marks), daily progress in whole degrees, and total progress since …"
+statement: "Each of these steps, as the text states it, holds: (1) τη λϛ / τκα ιγ [12 < (321+13/60) - (308+36/60) < 13] (ll.3-4); (2) τκα ιγ / τλγ λε [12 < (333+35/60) - (321+13/60) < 13] (ll.4-5); (3) τλγ λε / τµε µϛ [12 < (345+46/60) - (333+35/60) < 13] (ll.5-6)."
+kind: yes-no
+date:
+  earliest: -50
+  latest: 120
+  note: Composition date of the text (catalog greek-astronomical-tables-papyri-to-120). Most tables are dated by the years they cover; the oldest Greek one covers 26-24 BCE, and a Mars template is dated palaeographically to the late 1st century BCE. The cut-off follows this slice's limit of 120 CE.
+source:
+  text: greek-astronomical-tables-papyri-to-120
+  author: null
+  work: Greek astronomical tables on papyri and wooden tablets, to about 120 CE
+  locus: P.Carlsberg 726 verso
+  citation: "Greek astronomical tables on papyri and wooden tablets, to about 120 CE, P.Carlsberg 726 verso. Edition named in the catalog: Neugebauer, O., Sijpesteijn, P. J. and Worp, K. A. (edition of Tab. Amst. inv. 1), 1977. Read in jones-perale-2012-apf-58-astronomical-tables-carlsberg.pdf."
+  witness: Tab. Amst. inv. 1 (Amsterdam University Library; TM 65507), a wooden tablet with a sign-entry almanac for 26-24 BCE, and P.Berlin inv. 21236 (TM 65513), a template for Mars, late 1st century BCE, from Abusir el Melek.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.GreekAstronomicalTablesPapyriTo120.r010_steps_true).
+  year: null
+  note: "Problem: Lunar template: day index (5-day marks), daily progress in whole degrees, and total progress since epoch in degrees and minutes (e.g. 308;36, 321;13, 333;35, 345;46)."
+lean:
+  statement: OldestOpen.Calc.GreekAstronomicalTablesPapyriTo120.r010_steps
+  resolution: OldestOpen.Calc.GreekAstronomicalTablesPapyriTo120.r010_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "degrees; editors: totals run one day ahead of the Standard Lunar Scheme (zigzag started one step late), error up to ~3 degrees Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

@@ -1,0 +1,32 @@
+id: susa-tms-06-oi-30
+title: "Square area plus 1+2*(1/11) of the side is 1,53;35,25: what is the side?"
+statement: The only positive rational x with x^2 + (1 + 2 * (1 / 11))·x = 1,53;35,25 (sexagesimal) is x = 121 / 12 (= 10;05).
+kind: find
+date:
+  earliest: -1894
+  latest: -1595
+  note: Composition date of the text (catalog susa-tms-06). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian.
+source:
+  text: susa-tms-06
+  author: null
+  work: "Susa mathematical text 6 (TMS VI): catalogue of quadratic problems"
+  locus: obv. I 30
+  citation: "Susa mathematical text 6 (TMS VI): catalogue of quadratic problems, obv. I 30. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 6, pp. 49-51, pl. VII-VIII, XI, XIII."
+  witness: The tablet itself, Louvre Sb 13092 (164 x 115 mm).
+  original: (L30) [a-š]à nigin [1 2 *11* dah 1,53,35,25]
+  translation: "The square's area, [add 1 and 2/11 (sides): 1,53,35,25]."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: side 10;05 (first reader: catalogue problem, no solution given) Checked in Lean (OldestOpen.Listed.r1u02.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u02.c14
+  resolution: OldestOpen.Listed.r1u02.c14_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: "Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. Answer not on the tablet; place value of b chosen so the side is 10;05, the section's common side. Editorial restorations in brackets. Fidelity: the independent statement differs. main: positive-solution set at a fixed place value equals {r} (uniqueness + specific side); blind: only exists positive rational solution at some scale 60^k. Blind does not imply main. Coefficients and digits agree. Source line poses a question with no answer; blind is closer to the words, main adds the section's side and place value. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r1u02.c14_equiv)."

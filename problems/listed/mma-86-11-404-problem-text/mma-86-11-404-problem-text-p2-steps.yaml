@@ -1,0 +1,32 @@
+id: "mma-86-11-404-problem-text-p2-steps"
+title: "Working: In the market a pitch-fork(?) ... 10 hoes, 0;4,26,40; what is the initial (weight?) of my hoes? The …"
+statement: "Each of these steps, as the text states it, holds: (1) ina 1 ma-na 4,26,40 ... 55,33,20 [1 - (4/60 + 26/3600 + 40/216000) = 55/60 + 33/3600 + 20/216000] (obv. 7-8); (2) igi 55,33,20 ... 1,4,48 [1/(55/60 + 33/3600 + 20/216000) = 1 + 4/60 + 48/3600] (obv. 8-9); (3) 1,6,40 a-ra 1,4,48 ... 1,12 [(1 + 6/60 + 40/3600) * (1 + 4/60 + 48/3600) = 1 + 12/60] (obv. 9-10)."
+kind: "yes-no"
+date:
+  earliest: -626
+  latest: -63
+  note: "Composition date of the text (catalog mma-86-11-404-problem-text). CDLI: Neo-Babylonian, provenance uncertain. Its publication in CTMMA 2 among Late Babylonian scholastic texts leaves the date open; the range covers both."
+source:
+  text: "mma-86-11-404-problem-text"
+  author: null
+  work: "MMA 86.11.404, first-millennium problem text in the Metropolitan Museum"
+  locus: "obv. 4-10 (MCT text X)"
+  citation: "MMA 86.11.404, first-millennium problem text in the Metropolitan Museum, obv. 4-10 (MCT text X). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. American Oriental Series 29. New Haven, 1945, p. 140, pl. 20 and 43."
+  witness: "The tablet itself."
+  original: "| mJa-na 4} gin annaku(an-na) ..[...\nS{i-]na ka-a-ri ra-a-zu 10 sa-pa-ni(?) [.......\n64,26,40 LAL KUR 10 al-lu-i ME ru(?) TAR ru(?)\nTsag al-ja en ina 1 ma-na4,2640[........ 0.\n8nim-ma 55,33,20 igi 55,33,20 [............\n91,448 1,6,40 ara 1,4,48 [..............\n\n10{nijm 1,12 al mi su si(?) bal lu [............"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Mma8611404ProblemText.r001_steps_true)."
+  year: null
+  note: "Problem: In the market a pitch-fork(?) ... 10 hoes, 0;4,26,40; what is the initial (weight?) of my hoes? The text subtracts 0;4,26,40 from 1 mina, takes the reciprocal 1;4,48, and multiplies by 1;6,40 to get 1;12."
+lean:
+  statement: "OldestOpen.Calc.Mma8611404ProblemText.r001_steps"
+  resolution: "OldestOpen.Calc.Mma8611404ProblemText.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "absolute values as Neugebauer-Sachs give; the problem statement is broken and its meaning uncertain (MCT p. 141); 1;6,40 is perhaps 1/0;54 Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,45 @@
+id: apollonius-cutting-off-of-a-ratio-ii-7-3
+title: "Locus 7, Case 3: is the line cutting off a ratio greater than ΓM:MZ found, and is it the only one?"
+statement: "For two lines meeting at M (Γ=M+u, Z=M+v, u,v independent), H=M+u+v: every line through H of case 3 (A beyond M from Γ, B strictly between M and Z), ratio ΓA:ZB cutting off a given ratio N₁N₂:S₁S₂ has both its points constructible from M,Γ,Z,H,N₁,N₂,S₁,S₂; every such line cuts off a ratio greater than ΓM:MZ; for every given ratio greater than ΓM:MZ there is such a line with constructible points; and two lines of the case cutting off the same such ratio coincide."
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-cutting-off-of-a-ratio). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-cutting-off-of-a-ratio
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Cutting off of a Ratio
+  locus: Lib. II, Loc. 7, Cas. 3
+  citation: "Apollonius of Perga, Cutting off of a Ratio, Lib. II, Loc. 7, Cas. 3. Edition named in the catalog: Halley, E. (trans.) Apollonii Pergaei de rationis sectione libri duo ex Arabico versi. Oxford, 1706."
+  witness: An Arabic translation in the Bodleian Library, Oxford, first studied by Edward Bernard and translated into Latin by Halley (1706); its shelfmark is not given here. The Arabic is also in Istanbul, Süleymaniye, Ayasofya 4830 (copied 1229-30), a primary witness used for the modern edition. Pappus, Collection VII, summarises the Greek original and gives lemmas.
+  original: |-
+    Caf. III. Manentibus quae prius, ducatur reda H K A, juxta
+    modum tertium, auferens rationem r A ad K Z datam. Quo-
+    niam ratio r A ad K z data eft, dabitur quoque ratio redan-
+    guli r A in K Z ad quadratum ex K Z. Sed redangulum r A
+    in K Z aequale eft redangulo r M in M Z : quare ratio r M ip
+    MZ ad quadratum ex kz datur. Redangulum autem i'M
+    in M Z datum eft, ob datam utramque r M, MZ; adeoque
+    quadratura ex KZ datur, atque ipla KZ tam magnitudine
+    quam politione ; ac dato puqdo Z, pnndum K datur. Reda
+    igitur KH A politione datur. Cum autem reda r a major eft
+    quam r M, ac K Z minor quam Z M ; ratio r A ad r M major
+    erit ratione K Z ad Z M ; & permutando ratio r a ad k Z
+    major erit ratione r M ad …
+  translation: Let HKΛ be drawn in the third mode cutting off the given ratio ΓΛ:KZ ... the rectangle ΓΛ·KZ equals ΓM·MZ, so the square on KZ is given ... Let the given ratio N:Σ be greater than ΓM:MZ; make as N:Σ so ΓM·MZ to another rectangle, equal to the square on KZ; join HK and produce to Λ. I say HΛ solves the problem, and it alone.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Apollonius of Perga, Cutting off of a Ratio, Lib. II, Loc. 7, Cas. 3). Checked in Lean (OldestOpen.Listed.r4u04.c02_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u04.c02
+  resolution: OldestOpen.Listed.r4u04.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Uniqueness is within Case 3 (other modes can cut off the same ratio). Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main had only composition and uniqueness; the cited words also assert the analysis ("KHΛ positione datur") and the diorism (ratio must exceed ΓM:MZ); restated as analysis, determination, composition, uniqueness (R10, R14). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r4u04.c02_equiv).'

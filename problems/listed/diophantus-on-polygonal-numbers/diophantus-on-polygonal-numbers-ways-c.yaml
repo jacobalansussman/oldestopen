@@ -1,0 +1,37 @@
+id: diophantus-on-polygonal-numbers-ways-c
+title: If two numbers have the same sum as two others, are their differences equal alternately?
+statement: For positive whole numbers a, b, c, d with a + b = c + d, a - c = d - b (as integers).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, final fragment (Tannery I p. 478)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, final fragment (Tannery I p. 478). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Sed si summa duorum numerorum summae duo-
+    rum numerorum aequalis est, differentiae quoque vi-
+    cissim aequales sunt; ergo
+
+    : 16? — de? = AB? — Eg.
+  translation: But if the sum of two numbers is equal to the sum of two numbers, their differences also are equal alternately.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: a+b=c+d implies a-c=d-b; elementary Checked in Lean (OldestOpen.Listed.r4u10.c04_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c04
+  resolution: OldestOpen.Listed.r4u10.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. From the spurious final fragment (Tannery doubts it is Diophantus'). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c04_equiv)."

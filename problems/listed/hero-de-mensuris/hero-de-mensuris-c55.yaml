@@ -1,0 +1,52 @@
+id: hero-de-mensuris-c55
+title: Is the area of a triangle with sides 365, 310 and base 200 equal to half the sum of the sides times half the base?
+statement: For every triangle with AB = 365, AC = 310, BC = 200, its area equals (365 + 310)/2 · 200/2 = 33750.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 850
+  note: Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript.
+source:
+  text: hero-de-mensuris
+  author: Attributed to Hero (Heron) of Alexandria
+  work: Hero of Alexandria (attributed), De mensuris (Metreseis)
+  locus: ch. 55, p. 206 Heiberg
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 55, p. 206 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here).
+  original: |-
+    Τρίγωνον χώραν καὶ παρασκελῆ μετρήσωμεν οὕτως·
+    ἡ μὲν κατατείνουσα ἀριστερὰ ἔχουσα ἀκαίνας τξε, ἡ δὲ
+    3 ρη] ρμ R, ρμ΄  QP. 4 δισσάκις] Hultsch, δισάκις P et
+    in ras. Q. γίνονται (pr.)] ων (??) P, ὧν γίνεται Q (ὦν in ras.),
+    ὁμοῦ Hultsch. 5 εὑρίσκει Q. 6—11 V fol. 23v. 6 ὀκτα-
+    γώνου] PV, ὀκταγωνίου Q. 9 διαγώνου V. 12 ὀκταγώνου
+    Q. 13 ὀκτάγωνον Q. 15 τὸν] τῶν Q. τοσοῦτο Q;
+    fort. τοσούτου. 16 τρισάκις Q. τὴν] Q, τὴν δὲ P. 17 εὑ-
+
+     [pb 208]
+    κατατείνουσα δεξιὰ ἀκαίνας τῑ, ἡ δὲ ὑπὸ πόδα ἀκαίνας
+    σ· σύμβαλε τὰς δύο κατατεινούσας, καὶ τούτων τὸ U+2220΄
+    ἐπὶ τὸ U+2220΄ τῆς ὑπὸ πόδα· καὶ εὑρήσεις τὴν ἀλήθειαν.
+  translation: "Let us measure a scalene triangular field thus: the left side having 365 akainai, the right side 310 akainai, the base 200 akainai; add the two sides, and the half of them times the half of the base; and you will find the truth."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: rule overestimates: (365+310)/2*100 = 33750 vs Heron's formula about 31000 Checked in Lean (OldestOpen.Listed.r3u51.c50_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u51.c50
+  resolution: OldestOpen.Listed.r3u51.c50_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The true area is about 30992 (height ≈ 309.9), not 33750. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u51.c50_equiv)."

@@ -1,0 +1,32 @@
+id: euclid-on-divisions-of-figures-p28c
+title: Can one cut off one fourth, one fifth or any assumed part of a circle by two parallel lines in the same way?
+statement: For every n ≥ 2 and circle (centre O through R) there are four constructible points on it forming two chords on distinct parallel lines that cut off between them 1/n of the disc's area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-on-divisions-of-figures). Dated with Euclid. The Greek original is lost; Proclus (In Euclidem 144.22-26) describes its content.
+source:
+  text: euclid-on-divisions-of-figures
+  author: Euclid
+  work: Euclid, On Divisions (of Figures)
+  locus: Text A prop. 28 extension, Hogendijk 1993 p. 158
+  citation: "Euclid, On Divisions (of Figures), Text A prop. 28 extension, Hogendijk 1993 p. 158. Edition named in the catalog: Woepcke, F. 'Notice sur des traductions arabes de deux ouvrages perdus d'Euclide.' Journal asiatique, 4e serie, 18 (1851), pp. 217-247."
+  witness: An Arabic abstract of Euclid's treatise made by al-Sijzi, probably from Thabit ibn Qurra's revision (Hogendijk), in a Paris manuscript (BnF arabe 2457, ff. 53b-55b; old shelfmark supplément arabe 952,2), which is a copy, not al-Sijzi's autograph; translated and published by F. Woepcke in 1851. A different, fragmentary Latin text (De divisionibus, by one Muhammad of Baghdad) was published by Dee and Commandino in 1570. Proclus's description (5th century CE) is the oldest testimony.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: same proof as 28"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u04.c12
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Believed false for n = 7 (by Baker's theorem the chords would need cos(9 pi/14) or sin(pi/7), not constructible; the method needs the inscribed heptagon); true for n = 3, 4, 5. Not settled in Lean. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind starts at n ≥ 4; 'another assumed part' is any part 1/n (R18), so n ≥ 2 as in main. A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

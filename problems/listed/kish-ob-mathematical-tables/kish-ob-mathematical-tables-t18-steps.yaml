@@ -1,0 +1,32 @@
+id: "kish-ob-mathematical-tables-t18-steps"
+title: "Working: Tabular calculation: for rates 7, 11, 13, 14 the second column gives 2 23, 1 31, 1 17, 1 11 30 …"
+statement: "Each of these steps, as the text states it, holds: (1) [7] [2 23] [1001/7 = 143] (b 1'); (2) 11 1 31 [1001/11 = 91] (b 2'); (3) 13 1 17 [1001/13 = 77] (b 3'); (4) 14 1 11 30 [1001/14 = 71+30/60] (b 4')."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1650
+  note: "Composition date of the text (catalog kish-ob-mathematical-tables). Robson (2004) dates the Old Babylonian occupation at Kish to c. 1900-1650 BCE; the tablets are Old Babylonian on internal criteria. The seven Brussels tablets MRAH O.160-O.166 are dated Old Babylonian by ORACC DCCMT but Middle Babylonian by CDLI."
+source:
+  text: "kish-ob-mathematical-tables"
+  author: null
+  work: "Kish, Old Babylonian mathematical tables and school tablets"
+  locus: "Ashmolean 1930.365 (Robson no. 18) 'reverse' 1'-4'"
+  citation: "Kish, Old Babylonian mathematical tables and school tablets, Ashmolean 1930.365 (Robson no. 18) 'reverse' 1'-4'. Edition named in the catalog: Genouillac, H. de. Premières recherches archéologiques à Kich. 2 vols. Paris: Champion, 1924-1925. Read in P347512.oracc-dccmt.txt."
+  witness: "The tablets themselves."
+  original: "b 1'. 7 | (2.23) | [...]\nb 2'. 11 | (1.31) | [...]\nb 3'. 13 | (1.17) | [...]\nb 4'. 14 | 1 11 30 | [...]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.KishObMathematicalTables.r005_steps_true)."
+  year: null
+  note: "Problem: Tabular calculation: for rates 7, 11, 13, 14 the second column gives 2 23, 1 31, 1 17, 1 11 30 (prices of 16 41 = 7*11*13 units, per Robson after Friberg)."
+lean:
+  statement: "OldestOpen.Calc.KishObMathematicalTables.r005_steps"
+  resolution: "OldestOpen.Calc.KishObMathematicalTables.r005_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "The dividend 16 41 (1001) is not written on the fragment; it is Robson's/Friberg's interpretation (cf. YBC 7375, YBC 11125). Third column lost. Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

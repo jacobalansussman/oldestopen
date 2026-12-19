@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="grc">Προμηθεὺς δεσμώτης</title>            
+            <author>Aeschylus</author>
+            <editor>Herbert Weir Smyth</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent>About 80Kb</extent>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <availability>
+                 <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                 <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+             </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Aeschylus</author>
+                  <title>Aeschylus</title>
+                  <title type="sub">Suppliant Maidens Persians Prometheus Seven Against Thebes</title>
+                  <editor>Herbert Weir Smyth</editor>
+                  <imprint>
+                     <pubPlace>New York</pubPlace>
+                     <pubPlace>London</pubPlace>                     
+                     <publisher>William Heinemann</publisher>
+                     <publisher>G.P. Putnam's Sons</publisher>
+                     <date>1922</date>
+                  </imprint>
+                  <biblScope unit="volume">1</biblScope>
+               </monogr>
+               <ref target="https://hdl.handle.net/2027/uc1.32106006136839?urlappend=%3Bseq=260%3Bownerid=9007199263390187-264">HathiTrust</ref>
+               <ref target=" https://archive.org/details/L145AeschylusISuppliantPersiansPrometheusSevenAgainstThebes/page/209/">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+     
+      <encodingDesc>
+         <editorialDecl><quotation marks="none"/></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+               <p>This pointer pattern extracts line</p>
+            </cRefPattern>
+            
+         </refsDecl>
+            
+       
+         <refsDecl>
+            <refState unit="line"/>
+            
+</refsDecl>
+      
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="scene" delim=":" match="div/div[@type]" use="concat((.//l)[1]/@n, '-', (.//l)[last()]/@n)" n="chunk"/>
+        </citeStructure>
+      </refsDecl>
+
+            <refsDecl xml:id="CTS-card">
+                <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                        use="@n" n="chunk" />
+                </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+         <change when="2017-02-24" who="Lisa Cerrato">adding line numbers and fixing markup inconsistencies; restoring deleted log; fixing structure</change>
+         <change when="2016-01-12" who="TDBuck">cleaned up small problems in SS's version</change>
+         <change when="2014-06-19" who="Bridget Almas">Added line numbers</change>
+         <change when="2014-06-18" who="Simona Stoyanova">Created EpiDoc version from
+urn:cts:greekLit:tlg0085.tlg003.perseus-grc1.</change>
+          <change when="2013-09-13" who="balmas01">reverting texts back to pre_cts_reorg tagged version</change>
+         <change when="2011-09-07" who="rsingh04">adding rend attribute to lb tags which are numbered</change>
+         <change when="2011-01-13" who="gcrane">more refinements making these files SDL compatible</change>
+         <change when="2010-12-25" who="gcrane">now using LB milestones rather than L tags</change>
+         <change when="2010-12-24" who="gcrane">ADD tags replace lt/gt entities; DEL tags replace lsqb/rsqb entities; GAP tags replace "..."</change>
+         <change when="2010-12-24" who="gcrane">base SDL file</change>
+         <change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+         <change when="2009-10-07" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+         <change when="2005-08-01" who="packel">really removed item tags</change>
+         <change when="2005-08-01" who="packel">removed stray item tags</change>
+         <change when="2005-07-25" who="packel">Converted to XML</change>
+         <change when="2004-04-21" who="mimno">added card 1s</change>
+         <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+         <change when="2000-03-15" who="amahoney">make sure cardbreaks never come before the end of a speech with an n attribute -- this repeats the speaker name</change>
+         <change when="2000-03-06" who="amahoney">fix headers for TOC</change>
+         <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+         <change when="2000-02-17" who="amahoney">use n on sp for speeches interrupted by cardbreaks;  put cards at ends of such speeches after the close tag;  put sp and speaker tags on the divs of the choruses, which were not marked at all (but div2 closes sp, so we lost the speaker info)</change>
+        <change when="1999-12-23" who="mahoney">convert to P3</change>
+         <change when="1998-10-01" who="Bill Merrill">Fixed card breaks at 113, 127, 144, 342 and 906 and added 128b, 130b, 143b, 343b, and 906b for lines miscounted in the Loeb edition.</change>
+         <change when="1991-08-01" who="Bill Merrill">Compare with TLG text for missing words or other scanner omissions.</change>
+         <change when="1991-08-01" who="EM">Revise DTDs and recheck texts.</change>
+         <change when="1990-09-19" who="EM">Final check of cardbreaks, tags, and linenumbers.</change>
+         <change when="1988" who="EM, Scott Ettinger and Roger Travis">Text scanned at U. Chicago in 1988. Basic SGML tagging by EM, Scott Ettinger and Roger Travis.</change>
+         
+      </revisionDesc>
+   </teiHeader>
+
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0085.tlg003.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0085.tlg003.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Aeschylus (attributed), Prometheus Bound 436-471, Prometheus's speech on the arts he gave mankind (number at 459-461), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0085/tlg003/tlg0085.tlg003.perseus-grc2.xml, from the card milestone at 436 to the end of the speech; the closing tag of the episode div was added; the rest of the play is omitted. -->
+<milestone n="436" unit="card"/>
+            <div type="textpart" subtype="episode">
+               <sp>
+                  <speaker>Προμηθεύς</speaker>
+                  <l n="436">μή τοι χλιδῇ δοκεῖτε μηδʼ αὐθαδίᾳ</l>
+                  <l n="437">σιγᾶν με· συννοίᾳ δὲ δάπτομαι κέαρ,</l>
+                  <l n="438">ὁρῶν ἐμαυτὸν ὧδε προυσελούμενον.</l>
+                  <l n="439">καίτοι θεοῖσι τοῖς νέοις τούτοις γέρα</l>
+                  <l n="440">τίς ἄλλος ἢ ʼγὼ παντελῶς διώρισεν;</l>
+                  <l n="441">ἀλλʼ αὐτὰ σιγῶ· καὶ γὰρ εἰδυίαισιν ἂν</l>
+                  <l n="442">ὑμῖν λέγοιμι· τἀν βροτοῖς δὲ πήματα</l>
+                  <l n="443">ἀκούσαθʼ, ὥς σφας νηπίους ὄντας τὸ πρὶν</l>
+                  <l n="444">ἔννους ἔθηκα καὶ φρενῶν ἐπηβόλους.</l>
+                  <l n="445">λέξω δέ, μέμψιν οὔτινʼ ἀνθρώποις ἔχων,</l>
+                  <l n="446">ἀλλʼ ὧν δέδωκʼ εὔνοιαν ἐξηγούμενος·</l>
+                  <l n="447">
+                     <milestone ed="P" unit="para"/>οἳ πρῶτα μὲν βλέποντες ἔβλεπον μάτην,</l>
+                  <l n="448">κλύοντες οὐκ ἤκουον, ἀλλʼ ὀνειράτων</l>
+                  <l n="449">ἀλίγκιοι μορφαῖσι τὸν μακρὸν βίον</l>
+                  <l n="450">ἔφυρον εἰκῇ πάντα, κοὔτε πλινθυφεῖς</l>
+                  <l n="451">δόμους προσείλους, ᾖσαν, οὐ ξυλουργίαν·</l>
+                  <l n="452">κατώρυχες δʼ ἔναιον ὥστʼ ἀήσυροι</l>
+                  <l n="453">μύρμηκες ἄντρων ἐν μυχοῖς ἀνηλίοις.</l>
+                  <l n="454">ἦν δʼ οὐδὲν αὐτοῖς οὔτε χείματος τέκμαρ</l>
+                  <l n="455">οὔτʼ ἀνθεμώδους ἦρος οὔτε καρπίμου</l>
+                  <l n="456">θέρους βέβαιον, ἀλλʼ ἄτερ γνώμης τὸ πᾶν</l>
+                  <l n="457">ἔπρασσον, ἔστε δή σφιν ἀντολὰς ἐγὼ</l>
+                  <l n="458">ἄστρων ἔδειξα τάς τε δυσκρίτους δύσεις.</l>
+                  <l n="459">
+                     <milestone ed="P" unit="para"/>καὶ μὴν ἀριθμόν, ἔξοχον σοφισμάτων,</l>
+                  <l n="460">ἐξηῦρον αὐτοῖς, γραμμάτων τε συνθέσεις,</l>
+                  <l n="461">μνήμην ἁπάντων, μουσομήτορʼ ἐργάνην.</l>
+                  <l n="462">κἄζευξα πρῶτος ἐν ζυγοῖσι κνώδαλα</l>
+                  <l n="463">ζεύγλαισι δουλεύοντα σάγμασὶν θʼ, ὅπως</l>
+                  <l n="464">θνητοῖς μεγίστων διάδοχοι μοχθημάτων</l>
+                  <l n="465">γένοινθʼ , ὑφʼ ἅρμα τʼ ἤγαγον φιληνίους</l>
+                  <l n="466">ἵππους, ἄγαλμα τῆς ὑπερπλούτου χλιδῆς.</l>
+                  <l n="467">θαλασσόπλαγκτα δʼ οὔτις ἄλλος ἀντʼ ἐμοῦ</l>
+                  <l n="468">λινόπτερʼ ηὗρε ναυτίλων ὀχήματα.</l>
+                  <l n="469">
+                     <milestone ed="P" unit="para"/>τοιαῦτα μηχανήματʼ ἐξευρὼν τάλας</l>
+                  <l n="470">βροτοῖσιν, αὐτὸς οὐκ ἔχω σόφισμʼ ὅτῳ</l>
+                  <l n="471">τῆς νῦν παρούσης πημονῆς ἀπαλλαγῶ.</l>
+                  
+               </sp>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+      </body>
+   </text>
+</TEI>

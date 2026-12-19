@@ -1,0 +1,32 @@
+id: ps-aristotle-mechanica-intro-d
+title: On one radius, does the point farther from the fixed end always move faster?
+statement: "For positive distances r1, r2 from the fixed end and a positive turn θ: if r1≠r2 then r1θ≠r2θ, and if r1<r2 then r1θ<r2θ."
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: 848a14-19
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), 848a14-19. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: Ἔτι δὲ διὰ τὸ μιᾶς οὔσης τῆς ἐκ τοῦ κέντρου γραμμῆς μηθὲν ἕτερον ἑτέρῳ φέρεσθαι τῶν σημείων τῶν ἐν αὐτῇ ἰσοταχῶς, ἀλλ’ ἀεὶ τὸ τοῦ μένοντος πέρατος πορρώτερον ὂν θᾶττον, πολλὰ τῶν θαυμαζομένων συμβαίνει περὶ τὰς κινήσεις τῶν κύκλων· περὶ ὧν ἐν τοῖς ἑπομένοις προβλήμασιν ἔσται δῆλον.
+  translation: Further, because of the points on the one line from the centre none is carried as fast as another, but always the one farther from the fixed end is faster, many wonders happen about the motions of circles.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: speed of a point on a rotating radius is proportional to its distance (v = omega r) Checked in Lean (OldestOpen.Listed.r3u06.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c21
+  resolution: OldestOpen.Listed.r3u06.c21_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Speed is measured, as in the text, by the distance traversed in an equal time. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind allows r1=0 and omits the clause 'none is carried as fast as another'; main states both clauses with positive distances (R2, R10). A fresh independent statement is still needed."

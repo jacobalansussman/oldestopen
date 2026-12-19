@@ -1,0 +1,53 @@
+id: hero-mechanica-ii-38
+title: Do the three supports under a uniform triangle carry equal weights?
+statement: For every triangle, its barycentre lies on the median from α with αG = 2·G(mid βγ); and any nonnegative loads at the vertices totalling W>0 whose moment equals W times the barycentre are equal.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.38, ed. p. 192-194
+  citation: "Hero of Alexandria, Mechanics, II.38, ed. p. 192-194. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    8s Wenn «ßy ein gleichmäfsig dickes und schweres Drei-
+    eck ist, und sich unter den Punkten cf y Stützen in gleicher
+    Lage befinden, so wollen wir zeigen, wie man den Betrag 30
+    des Gewichtes findet, den jede derselben von dem Dreieck
+    αβγ trägt. Halbieren wir By im Punkte ó und verbinden
+    wir die beiden Punkte α und ὃ, teilen die Linie «d im
+    Punkte & so, dafs der Teil we das Doppelte von ed ist,
+    So ist der Punkt s der Punkt des ganzen Gewichtes des 35
+    Dreiecks. Nun müssen wir es auf die Stützen verteilen.
+    Wenn wir uns aber die Linie wd in Gleichgewichtslage
+
+    | x
+    m
+
+    U) 20
+    === page 241 ===
+    cl CES oye RULES alles 193
+
+    Mas 1); ous cB "os MERC - ue
+    MS > eM! c MS Sur out odia MS .) ce 5
+    alt Lgl fe ?) …
+  translation: If αβγ is a triangle of uniform thickness and weight and supports of equal height stand under α, β, γ, we will show how to find the weight each carries. Bisect βγ at δ, join αδ and divide it at ε so that αε is double εδ; ε is the point of the whole weight of the triangle ... the load at δ is double that at α ... at β and γ each rests half the weight at δ ... so the loads at α, β, γ are equal, and the supports carry equal weights.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Mechanics, II.38, ed. p. 192-194). Checked in Lean (OldestOpen.Listed.r3u35.c19_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c19
+  resolution: OldestOpen.Listed.r3u35.c19_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Support loads are read by force and moment balance; the loads are determined uniquely. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted the asserted clause that the point dividing αδ 2:1 is the point of the whole weight (R10); loads made nonnegative (R2). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u35.c19_equiv).'

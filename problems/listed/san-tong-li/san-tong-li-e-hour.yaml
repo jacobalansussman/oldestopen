@@ -1,0 +1,32 @@
+id: san-tong-li-e-hour
+title: Does twelve times the small remainder divided by its denominator give the double-hour?
+statement: "For 0<s<D (small remainder below its denominator), q=12s/D satisfies qD ≤ 12s < (q+1)D: the double-hour counted from zi."
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 推諸加時，以十二乘小餘為實，各盈分母為法，數起於子，算外，則所加辰也。
+  translation: "Multiply the small remainder by 12 as dividend, each by its denominator as divisor; count from zi: the double-hour at which it falls."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: proportional division of the day into 12 hours Checked in Lean (OldestOpen.Listed.r3u29.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c50
+  resolution: OldestOpen.Listed.r3u29.c50_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main dropped the hypothesis that a small remainder is below its denominator (R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u29.c50_equiv).'

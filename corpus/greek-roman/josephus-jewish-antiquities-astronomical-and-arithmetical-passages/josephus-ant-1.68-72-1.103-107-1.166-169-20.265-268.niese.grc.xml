@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">Ἰουδαϊκὴ ἀρχαιολογία</title>
+				<author xml:lang="lat">Flavius Josephus</author>
+				<editor>Benedikt Niese</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:Tufts">Tufts University</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="1997-12-01" cert="medium">Perseus 3.0</date>
+				<idno type="filename">tlg0526.tlg001.perseus-grc2.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+					<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Flavii Iosephi opera</title>
+						<author xml:lang="lat">Flavius Josephus</author>
+						<editor>Benedikt Niese</editor>
+						<imprint>
+							<publisher>Weidmann</publisher>
+							<pubPlace>Berlin</pubPlace>
+							<date>1885-1890</date>
+						</imprint>
+						<biblScope unit="volume">1-4</biblScope>
+					</monogr>
+					<series>
+						<title>Loeb Classical Library</title>
+					</series>
+					<ref target="https://babel.hathitrust.org/cgi/pt?id=njp.32101049844770&amp;seq=6"
+						n="V1_V2">HathiTrust</ref>
+					<ref target="https://babel.hathitrust.org/cgi/pt?id=njp.32101049844788&amp;seq=6"
+						n="V3_V5">HathiTrust</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+
+		<encodingDesc>
+			<!--<encodingDesc>
+<refsDecl doctype="TEI">
+	<state delim="." unit="book"/>
+	<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI">
+	<state delim="." unit="book"/>
+	<state delim="." n="chunk" unit="Whiston_chapter"/>
+	<state unit="Whiston_section"/>
+</refsDecl>
+
+</encodingDesc>-->
+
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"
+					n="section">
+					<p>This pointer pattern extracts book and section.</p>
+				</cRefPattern>
+				<cRefPattern matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" n="book">
+					<p>This pointer pattern extracts book.</p>
+				</cRefPattern>
+			</refsDecl>
+
+			<refsDecl xml:id="CTS">
+				<citeStructure use="@xml:base" match="/TEI/text/body">
+					<citeStructure use="n" match="div/div[@subtype='book']" delim=":">
+						<citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"
+							n="chunk" />
+					</citeStructure>
+				</citeStructure>
+			</refsDecl>
+		</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+				<language ident="eng">English</language>
+			</langUsage>
+		</profileDesc>
+
+		<revisionDesc>
+			<change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2023-11-02" who="Lisa Cerrato">EpiDoc and CTS Conversion</change>
+			<change when="2013-09-13" who="balmas01">moving Greg's work-in-progress on CTS-izing
+				greco-roman collection texts to a Work directory</change>
+			<change when="2013-06-13" who="gcrane">tagging now should be compatible with CTS</change>
+			<change when="2011-09-07" who="rsingh04">moved from Isocrates directory</change>
+			<change when="2011-01-08" who="gcrane">added DEL tags</change>
+			<change when="2011-01-08" who="gcrane">the Q tags balance</change>
+			<change when="2011-01-08" who="gcrane">more fixes of MILESTONE tags that split valid words</change>
+			<change when="2011-01-08" who="gcrane">much more work to be done but progress on Q tags also
+				fixed many words that were split by MILESTONEs</change>
+			<change when="2011-01-05" who="gcrane">progress with the Q tags but a lot more to be done</change>
+			<change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+			<change when="2005-08-01" who="packel">removed stray item tags</change>
+			<change when="2005-07-25" who="packel">Converted to XML</change>
+			<change when="2005-03-30" who="packel">fixed milestone units</change>
+			<change when="2004-01-29" who="dasmith">Tag tables of contents as NOTEs since they don't align
+				to the English.</change>
+			<change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor
+				cleanup (esp. character encodings and typos.)</change>
+			<change when="2000-03-08" who="dasmith">Funded by Tufts, not NEH.</change>
+			<change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+			<change when="2000-01-31" who="dasmith">Use ED attribute in STATE.</change>
+			<change when="1999-08-04" who="dasmith">Mark chunking milestones.</change>
+			<change when="1999-07-20" who="dasmith">Regularized resDecl</change>
+			<change when="1997-11-24" who="textgod">Added to repository. Passed SGML parse.</change>
+		</revisionDesc>
+	</teiHeader>
+
+<!-- Oldest Open excerpt: Josephus, Antiquitates Iudaicae 1.68-72, 1.103-107, 1.166-169 and 20.265-268 (Niese sections), copied verbatim from canonical-greekLit data/tlg0526/tlg001/tlg0526.tlg001.perseus-grc2.xml with its teiHeader; only the book div open tags were repeated and closing tags supplied for well-formedness. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+				<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2"
+					n="1">
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="68">
+						<p>γίνονται μὲν οὖν αὐτῷ παῖδες ἄλλοι τε πλείους καὶ Σῆθος· ἀλλὰ περὶ μὲν τῶν ἄλλων
+							μακρὸν ἂν εἴη λέγειν, πειράσομαι δὲ μόνα τὰ τῶν ἀπὸ Σήθου διελθεῖν· τραφεὶς γὰρ οὗτος
+							καὶ παρελθὼν εἰς ἡλικίαν ἤδη καλὰ κρίνειν δυναμένην καὶ γενόμενος αὐτὸς ἄριστος
+							μιμητὰς τῶν αὐτῶν τοὺς ἀπογόνους κατέλιπεν. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="69">
+						<p>οἱ δὲ πάντες ἀγαθοὶ φύντες γῆν τε τὴν αὐτὴν ἀστασίαστοι κατῴκησαν εὐδαιμονήσαντες
+							μηδενὸς <pb /> αὐτοῖς ἄχρι καὶ τελευτῆς δυσκόλου προσπεσόντος, σοφίαν τε τὴν περὶ τὰ
+							οὐράνια καὶ τὴν τούτων διακόσμησιν ἐπενόησαν. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="70">
+						<p>ὑπὲρ δὲ τοῦ μὴ διαφυγεῖν τοὺς ἀνθρώπους τὰ ηὑρημένα μηδὲ πρὶν εἰς γνῶσιν ἐλθεῖν
+							φθαρῆναι, προειρηκότος ἀφανισμὸν Ἀδάμου τῶν ὅλων ἔσεσθαι τὸν μὲν κατʼ ἰσχὺν πυρὸς τὸν
+							ἕτερον δὲ κατὰ βίαν καὶ πλῆθος ὕδατος, στήλας δύο ποιησάμενοι τὴν μὲν ἐκ πλίνθου τὴν
+							ἑτέραν δὲ ἐκ λίθων ἀμφοτέραις ἐνέγραψαν τὰ εὑρημένα, </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="71">
+						<p>ἵνα καὶ τῆς πλινθίνης ἀφανισθείσης ὑπὸ τῆς ἐπομβρίας ἡ λιθίνη μείνασα παράσχῃ μαθεῖν
+							τοῖς ἀνθρώποις τὰ ἐγγεγραμμένα δηλοῦσα καὶ πλινθίνην ὑπʼ αὐτῶν ἀνατεθῆναι. μένει δʼ
+							ἄχρι δεῦρο κατὰ γῆν τὴν Σειρίδα. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="72">
+						<milestone n="3" unit="Whiston_chapter" />
+						<milestone n="1" unit="Whiston_section" />
+						<p>Καὶ οὗτοι μὲν ἑπτὰ γενεὰς διέμειναν θεὸν ἡγούμενοι δεσπότην εἶναι τῶν ὅλων καὶ πάντα
+							πρὸς ἀρετὴν ἀποβλέποντες, εἶτα προϊόντος χρόνου μεταβάλλονται πρὸς τὸ χεῖρον ἐκ τῶν
+							πατρίων ἐθισμῶν μήτε τὰς νενομισμένας τιμὰς ἔτι τῷ θεῷ παρέχοντες μήτε τοῦ πρὸς
+							ἀνθρώπους δικαίου ποιούμενοι λόγον, ἀλλʼ ἣν πρότερον εἶχον τῆς ἀρετῆς ζήλωσιν
+							διπλασίονα τῆς κακίας τότʼ ἐπιδεικνύμενοι διʼ ὧν ἔπραττον· ἔνθεν ἑαυτοῖς τὸν θεὸν
+							ἐξεπολέμωσαν. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="103">
+						<p>σημανῶ δὲ ὑμῖν παῦλαν ἐσομένην τοξείᾳ τῇ ἐμῇ τὴν ἶριν ἀποσημαίνων· τόξον γὰρ εἶναι
+							τοῦ θεοῦ παρὰ τοῖς ἐκεῖ νενόμισται. καὶ ὁ μὲν θεὸς ταῦτʼ εἰπὼν καὶ ὑποσχόμενος
+							ἀπαλλάσσεται. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="104">
+						<milestone n="9" unit="Whiston_section" />
+						<p>Νῶχος δὲ βιοὺς μετὰ τὴν ἐπομβρίαν πεντήκοντα καὶ τριακόσια ἔτη καὶ πάντα τὸν χρόνον
+							τοῦτον εὐδαιμόνως διαγαγὼν τελευτᾷ ζήσας ἐτῶν ἀριθμὸν ἐνακοσίων καὶ πεντήκοντα. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="105">
+						<p>μηδεὶς δὲ πρὸς τὸν νῦν βίον καὶ τὴν βραχύτητα τῶν ἐτῶν ἃ ζῶμεν συμβαλὼν τὸν τῶν
+							παλαιῶν ψευδῆ νομιζέτω τὰ περὶ ἐκείνων λεγόμενα τῷ μηδένα νῦν τοσοῦτον ἐν τῷ βίῳ
+							παρατείνειν χρόνον τεκμαιρόμενος μηδʼ ἐκείνους εἰς ἐκεῖνο τὸ μῆκος τῆς ζωῆς ἀφῖχθαι. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="106">
+						<p>οἱ μὲν γὰρ θεοφιλεῖς ὄντες καὶ ὑπʼ αὐτοῦ τοῦ θεοῦ γενόμενοι καὶ διὰ τὰς τροφὰς
+							ἐπιτηδειοτέρας πρὸς πλείονα χρόνον οὔσας εἰκότως ἔζων πλῆθος τοσοῦτον ἐτῶν· ἔπειτα καὶ
+							διʼ ἀρετὴν καὶ τὴν <pb /> εὐχρηστίαν ὧν ἐπενόουν ἀστρονομίας καὶ γεωμετρίας πλεῖον ζῆν
+							τὸν θεὸν αὐτοῖς παρασχεῖν, ἅπερ οὐκ ἦν ἀσφαλῶς αὐτοῖς προειπεῖν μὴ ζήσασιν ἑξακοσίους
+							ἐνιαυτούς· διὰ τοσούτων γὰρ ὁ μέγας ἐνιαυτὸς πληροῦται. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="107">
+						<p>μαρτυροῦσι δέ μου τῷ λόγῳ πάντες οἱ παρʼ Ἕλλησι καὶ βαρβάροις συγγραψάμενοι τὰς
+							ἀρχαιολογίας· καὶ γὰρ καὶ Μανέθων ὁ τὴν Αἰγυπτίων ποιησάμενος ἀναγραφὴν καὶ Βηρωσὸς ὁ
+							τὰ Χαλδαϊκὰ συναγαγὼν καὶ Μῶχός τε καὶ Ἑστιαῖος καὶ πρὸς τούτοις ὁ Αἰγύπτιος Ἱερώνυμος
+							οἱ τὰ Φοινικικὰ συγγραψάμενοι συμφωνοῦσι τοῖς ὑπʼ ἐμοῦ λεγομένοις, </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="166">
+						<milestone n="2" unit="Whiston_section" />
+						<p>Τῶν γὰρ Αἰγυπτίων διαφόροις ἀρεσκομένων ἔθεσι καὶ τὰ παρʼ ἀλλήλοις ἐκφαυλιζόντων
+							νόμιμα καὶ διὰ τοῦτο δυσμενῶς ἐχόντων πρὸς ἀλλήλους, συμβαλὼν αὐτῶν ἑκάστοις καὶ
+							διαπτύων τοὺς λόγους οὓς ἐποιοῦντο περὶ τῶν ἰδίων κενοὺς καὶ μηδὲν ἔχοντας ἀληθὲς
+							ἀπέφαινε. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="167">
+						<p>θαυμασθεὶς οὖν ὑπʼ αὐτῶν ἐν ταῖς συνουσίαις ὡς συνετώτατος καὶ δεινὸς ἀνὴρ οὐ νοῆσαι
+							μόνον ἀλλὰ καὶ πεῖσαι λέγων περὶ ὧν ἐπιχειρήσειε διδάσκειν, τήν τε ἀριθμητικὴν αὐτοῖς
+							χαρίζεται καὶ τὰ περὶ ἀστρονομίαν παραδίδωσι. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="168">
+						<p>πρὸ γὰρ τῆς <pb /> Ἁβράμου παρουσίας Αἰγύπτιοι τούτων εἶχον ἀμαθῶς· ἐκ Χαλδαίων γὰρ
+							ταῦτʼ ἐφοίτησεν εἰς Αἴγυπτον, ὅθεν ἦλθε καὶ εἰς τοὺς Ἕλληνας. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:1" n="169">
+						<milestone n="3" unit="Whiston_section" />
+						<p>Ὡς δʼ εἰς τὴν Χαναναίαν ἀφίκετο, μερίζεται πρὸς Λῶτον τὴν γῆν τῶν ποιμένων αὐτοῖς
+							στασιαζόντων περὶ τῆς χώρας ἐν ᾗ νέμοιεν· τὴν ἐκλογὴν μέντοι καὶ τὴν αἵρεσιν ἐπιτρέπει
+							τῷ Λώτῳ· </p>
+					</div>
+				</div>
+				<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2"
+					n="20">
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:20" n="265">
+						<p>διὰ τοῦτο πολλῶν πονησάντων περὶ τὴν ἄσκησιν ταύτην μόλις δύο τινὲς ἢ τρεῖς
+							κατώρθωσαν καὶ τῶν πόνων τὴν ἐπικαρπίαν εὐθὺς ἔλαβον. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:20" n="266">
+						<milestone n="2" unit="Whiston_section" />
+						<p>ἴσως δʼ οὐκ ἂν ἐπίφθονον γένοιτο καὶ περὶ γένους τοὐμοῦ καὶ περὶ τῶν κατὰ τὸν βίον
+							πράξεων βραχέα διεξελθεῖν ἕως ἔχω ζῶντας ἢ τοὺς ἐλέγξοντας ἢ τοὺς μαρτυρήσοντας. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:20" n="267">
+						<p>Ἐπὶ τούτοις δὲ καταπαύσω τὴν ἀρχαιολογίαν βιβλίοις μὲν εἴκοσι περιειλημμένην, ἓξ δὲ
+							μυριάσι στίχων, κἂν τὸ θεῖον ἐπιτρέπῃ κατὰ περιδρομὴν ὑπομνήσω πάλιν τοῦ τε πολέμου
+							καὶ τῶν συμβεβηκότων ἡμῖν μέχρι τῆς νῦν ἐνεστώσης ἡμέρας, ἥτις ἐστὶν τρισκαιδεκάτου
+							μὲν ἔτους τῆς Δομετιανοῦ Καίσαρος ἀρχῆς, ἐμοὶ δʼ ἀπὸ γενέσεως πεντηκοστοῦ τε καὶ
+							ἕκτου. </p>
+					</div>
+					<div type="textpart" subtype="section"
+						xml:base="urn:cts:greekLit:tlg0526.tlg001.perseus-grc2:20" n="268">
+						<p>προῄρημαι δὲ συγγράψαι κατὰ τὰς ἡμετέρας δόξας τῶν Ἰουδαίων ἐν τέσσαρσι βίβλοις περὶ
+							θεοῦ καὶ τῆς οὐσίας αὐτοῦ καὶ περὶ τῶν νόμων, διὰ τί κατʼ αὐτοὺς τὰ μὲν ἔξεστιν ἡμῖν
+							ποιεῖν, τὰ δὲ κεκώλυται. </p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

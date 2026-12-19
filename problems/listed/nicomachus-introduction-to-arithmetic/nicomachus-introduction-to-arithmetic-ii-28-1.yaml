@@ -1,0 +1,61 @@
+id: nicomachus-introduction-to-arithmetic-ii-28-1
+title: Does the subcontrary mean always make the product of the greatest and the mean double that of the mean and the least?
+statement: "For all whole numbers 0<a<b<c with c(c-b) = (b-a)a (greatest:least = difference of lesser : difference of greater), c·b = 2·(b·a)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.28.1-2 (p.114-115)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.28.1-2 (p.114-115). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἐκφερόμεναι ὑφʼ ἡμῶν κατὰ ὑπεναντίωσιν τὴν πρὸς
+    τὰς πεφρασμένας ἀρχετύπους τρεῖς, εἴπερ καὶ ἐξ
+    αὐτῶν τούτων ἀναπλάσσονται, τάξεως τυγχάνουσαι
+    ὁμοίας. τετάρτη μὲν ἡ καὶ ὑπεναντία λεγομένη διὰ
+
+    P
+     τὸ ἀντικεῖσθαι καὶ ἀντιπεπονθέναι τῇ ἁρμονικῇ
+
+     ὑπάρχει, ὅταν ἐν τρισὶν ὅροις ὡς ὁ μέγιστος πρὸς
+    τὸν ἐλάχιστον, οὕτως ἡ τῶν ἐλαττόνων διαφορὰ πρὸς
+    τὴν τῶν μειζόνων ἔχῃ, οἷον
+
+    γ, ε, Ϛ,
+
+     ἐν γὰρ διπλασίῳ τὰ συγκριθέντα ὁρᾶται· φανερὸν
+    δέ, καθʼ ἃ ἠναντίωται τῇ ἁρμονικῇ· τῶν γὰρ αὐτῶν
+    ἄκρων ἀμφοτέραις ὑπαρχόντων καὶ ἐν διπλασίῳ γε
+    λόγῳ, ἐν μὲν τῇ πρὸ ταύτης ἡ τῶν μειζόνων ὑπεροχὴ
+    πρὸς τὴν τῶν ἐλαττόνων τὸν αὐτὸν ἔσωζε λόγον,
+
+     ἐν ταύτῃ δὲ ἀνάπαλιν ἡ τῶν ἐλαττόνων πρὸς
+    τὴν τῶν μειζόνων· ἴδιον δὲ ταύτης ἰσ …
+  translation: The fourth, called subcontrary because it is opposed to the harmonic, is when in three terms as the greatest is to the least, so the difference of the lesser terms is to that of the greater, as 3, 5, 6 ... Its peculiarity is that the product of the greater and the mean is double the product of the mean and the least, for 6 times 5 is double 5 times 3.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: product property holds only for the example (first reader: holds for the example 3, 5, 6; not a consequence of the definition in general) Checked in Lean (OldestOpen.Listed.r3u41.c01_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c01
+  resolution: OldestOpen.Listed.r3u41.c01_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by 2, 5, 6 (6:2 = 3:1), where 6·5 is triple 5·2; the property holds only when c = 2a, as in the example. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c01_equiv)."

@@ -1,0 +1,32 @@
+id: pingala-chandahsastra-8-26-27
+title: Does the uddista rule recover the row number of a given pattern?
+statement: "For n ≥ 1 and the pattern in row k+1 of the prastara: starting with 1 and going from the last syllable backwards, doubling, and subtracting one at g, gives k+1."
+kind: yes-no
+date:
+  earliest: -400
+  latest: 200
+  note: Composition date of the text (catalog pingala-chandahsastra). Usually dated to the 3rd-2nd century BCE (Pingala is traditionally associated with Panini; Hall gives c. 200 BCE), sometimes more loosely to 'the final centuries BCE'; Mylius regards it as very late within the Vedanga literature. The latest date is set generously; borderline.
+source:
+  text: pingala-chandahsastra
+  author: Pingala
+  work: Pingala, Chandahsastra (Chandahsutra), combinatorial procedures of chapter 8
+  locus: Chandahsutra 8.26-27 (Weber p. 441; R 18.8 and '18,19' [sic])
+  citation: "Pingala, Chandahsastra (Chandahsutra), combinatorial procedures of chapter 8, Chandahsutra 8.26-27 (Weber p. 441; R 18.8 and '18,19' [sic]). Edition named in the catalog: Weber, A. 'Über die Metrik der Inder', Indische Studien 8. Leipzig, 1863 (edition of Pingala's text with study)."
+  witness: Manuscripts of the second millennium CE; the earliest full commentary is Halayudha's Mrtasanjivani (10th century CE).
+  original: 26 (18, 8) pratilomaguṇaṃ dvir l âdyam | 27 (18, 19) tato gy ekaṃ jahyât |
+  translation: In reverse order, double, [starting with] one at l; then at g subtract one.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard: inverse of the nasta rule; row number = binary value of pattern (l = 1) plus 1 Checked in Lean (OldestOpen.Listed.r3u45.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c18
+  resolution: OldestOpen.Listed.r3u45.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u45.Fidelity.c18_equiv)."

@@ -1,0 +1,38 @@
+id: nicomachus-introduction-to-arithmetic-i-19-16
+title: Are the corners of the table 1, 100, 10, 10, with the product equal to the square?
+statement: In the 10x10 table the corners are 1, 100, 10, 10 with 1*100 = 10*10; the first row and first column agree from 1 to 10, as do the tenth row and tenth column.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.19.16 (p.50)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.19.16 (p.50). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ὄψει. κἀκεῖνο δὲ οὐκ ἐλάττονος ἀκριβείας τέτευχεν
+    ἐν τῷ διαγράμματι· ἐπιγώνιοι μὲν γὰρ αὐτῶν εἰσι
+    μονάδες, ἡ μὲν κατʼ ἀρχὴν ἁπλῆ, ἡ δὲ ἐπὶ τέλει
+    τριοδουμένη, δευτεροδούμεναι δὲ ἐν διφορήσει αἱ δύο
+
+     λοιπαί, ὥςτε ἀποτελεῖν τὸ ύπό ἶσον τῷ ἀπό. ἀλλὰ καὶ
+  translation: "The corner numbers are units: at the beginning a simple unit, at the end a hundred; the two others tens, so that the product equals the square; on either side equal progression from the unit to the tens, and from each ten to the hundred."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 1*100 = 10*10 Checked in Lean (OldestOpen.Listed.r3u39.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c48
+  resolution: OldestOpen.Listed.r3u39.c48_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main's reading of 'equal progression on either side' as the table's symmetry is in the cited lines (blind leaves it out, R10), but main stated it for every j; restricted to the table's 1..10 (R3). A fresh independent statement is still needed."

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">        
+        <fileDesc>
+            <titleStmt><title xml:lang="lat">Institutio logica</title>
+                <author>Galen</author>
+                <editor>Karl Kalbfleisch</editor>
+                <funder>Andrew W. Mellon Foundation</funder>
+                <respStmt>
+          <resp>Published original versions of the electronic texts</resp>
+          <orgName ref="http://www.graeco-arabic-studies.org/">A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon Foundation</orgName>
+          <persName>Mark Schiefsky, Harvard University</persName>
+          <persName>Gregory R. Crane, Universität Leipzig</persName>
+          <persName>Uwe Vagelpohl, University of Warwick</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Keyboarding</resp>
+          <orgName xml:id="DDD">Digital Divide Data</orgName>
+        </respStmt>
+        <respStmt>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+          <persName>Gregory R. Crane</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Project Manager (University of Leipzig)</resp>
+          <persName>Matt Munson</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Project Assistant (University of Leipzig)</resp>
+          <persName>Annette Geßner</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Lead Developer (University of Leipzig)</resp>
+          <persName>Thibault Clérice</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Technical Advisor</resp>
+          <persName>Bruce Robertson</persName>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+                <authority>A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W.
+                    Mellon Foundation</authority>
+                <publisher>University of Leipzig</publisher>
+                <pubPlace>Germany</pubPlace>
+                <idno type="filename">tlg0057.tlg081.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available
+                        under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2016</date>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Galeni Institutio logica</title>
+                        <author>Galen</author>
+                        <editor>Karl Kalbfleisch</editor>
+                        <imprint>
+                            <publisher>B. G. Teubner</publisher>
+                            <pubPlace>Leipzig</pubPlace>
+                            <biblScope unit="pp" from="3" to="49">3-49</biblScope>
+                            <date>1896</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/galnoueisaggdia00kalbgoog/page/n19/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the
+                CTS/CITE Architecture.</p>
+              <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+  </teiHeader>
+
+    <text>
+        <body>
+
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0057.tlg081.1st1K-grc1">
+<!-- Oldest Open excerpt (eratosthenes-measurement-of-the-earth): Galen, Institutio logica chapter 12 (whether Eratosthenes correctly showed the greatest circle on the earth to be 252,000 stades, and the other questions of the work), div copied verbatim from OGL First1KGreek tlg0057.tlg081.1st1K-grc1.xml; the rest of the work is omitted. -->
+<pb n="26"/>
+<div type="textpart" subtype="chapter" n="12">
+                    <lb/>
+                    <p>Οὗτοι μὲν <milestone unit="ed1page" n="30"/> οἱ συλλογισμοὶ κατηγορικοὶ
+                        καλοῦνται, <lb/>καθάπερ ἔφην, οὔτε κατὰ πλείω σχήματα <lb/>
+                        <milestone unit="lineno" n="15"/>δυνάμενοι συστῆναι τῶν εἰρημένων τριῶν οὔτε
+                        κατ’ <lb/>ἄλλον ἀριθμὸν 〈ἐν〉 ἑκάστῳ· δέδεικται γὰρ τοῦτο ἐν <lb/>τοῖς Περὶ
+                        ἀποδείξεως ὑπομνήμασι· χρώμεθα δ’ αὐτοῖς <lb/>ἐν ταῖς ἀποδείξεσιν ἐν αἷς
+                        ὑπὲρ ἑνὸς τῶν ὄντων ἐστὶ <lb/>ζήτησις ὁπηλίκον ἐστὶν ἢ ὁποῖον ἢ ποῦ κείμενόν
+                        (ἐστιν <lb/>
+                        <milestone unit="lineno" n="20"/>ἤ) τι τοιοῦτον τῶν κατὰ τὰς ἄλλας
+                        κατηγορίας. <milestone unit="subchapter" n="2"/> ἐν μὲν <lb/>γὰρ τῷ
+                            <milestone unit="ms1folio" n="8r1"/> ζητεῖν εἰ ὀρθῶς Ἐρατοσθένης ἔδειξε
+                        τὸν <lb/>μέγιστον ἐν τῇ γ(ῇ κύκλον ἔχειν σταδίων) μυριάδ(ας) <pb n="27"/>
+                        {κε} δισχίλια, ἡ ζήτησίς ἐστι 〈τῆς〉 τοῦ κύκλου πηλικότητος <lb/>ἢ τοῦ
+                        μεγέθους ἢ 〈τῆς〉 ποσότητος ἢ ὅπως ἂν θέλῃς ὀνομάζειν, <lb/>ὥσπερ γε κἀπειδὰν
+                        τῶν ἐν τῇ γῇ τροπικῶν ἑκάτερος <lb/>ὅσων ἐστὶ σταδί(ων) ζητῇ καθ’ ἑκάστην τε
+                        τῶν <lb/>
+                        <milestone unit="lineno" n="5"/>οἰκήσεων ὁπηλίκος ἐστὶν ὅ τ’ ἀρκτικὸς
+                        ὀνομαζόμενος <lb/>κύκλος καὶ ὁ ἀνταρκτικὸς τό τε <milestone unit="ms1folio" n="8r13"/>
+                        <milestone unit="ed1page" n="31,7"/> ἐξ ἄρκτου τὸ <lb/>ὑπόλοιπον 〈ὅσ〉ων ἐστὶ
+                        μορίων ἑκάστῃ τῶν οἰκήσεων. <lb/>
+                        <milestone unit="subchapter" n="3"/>μέγεθος δὲ καὶ ἡλίου 〈καὶ〉 σελήνης καὶ
+                        τῶν κατ’ <lb/>αὐτοὺς ἀποστημάτων ἐζήτηται καὶ δέδεικται τοῖς ἀστρονόμοις, <lb/>
+                        <milestone unit="lineno" n="10"/>ὥσπερ γε καὶ τῶν ἐκλείψεων, ὅταν μὴ δι’
+                        ὅλων <lb/>γίγνωνται τῶν σωμάτων, ἀλλ’ ἐξ ἡμίσεος ἢ ἀπὸ 〈τοῦ <lb/>τρίτου〉
+                        μέρους ἤ τινος ἄλλου μορίου· καὶ μὴν καὶ <lb/>τῶν καθ’ ἑκάστην οἴκησιν
+                        ἡμερῶν τὸ μέγεθος ἐζήτηταί <lb/>τε καὶ εὕρηται, καθάπερ καὶ τὰ ἄλλα τὰ
+                        προειρημένα. <lb/>
+                        <milestone unit="lineno" n="15"/>
+                        <milestone unit="subchapter" n="4"/>ὁμολογεῖται μὲν γὰρ ὑπὸ τῶν κλεψυδρῶν τε
+                        καὶ τῶν <lb/>ὑδροσκοπίων ἔτι τε καὶ τῶν ἡλιακῶν ὡροσκοπίων <lb/>εὑρῆσθαι τὸ
+                        μέγεθος ἑκάστης ἡμέρας τῶν καθ’ ὅλον <lb/>〈τὸν〉 ἐνιαυτόν, ὑπὸ δὲ τῶν κατὰ
+                        τὰς ἐκλείψεις προρρήσεων <lb/>ἡλίου καὶ † ἄστρου καὶ γῆς μέγεθος καὶ πόσον <lb/>
+                        <milestone unit="lineno" n="20"/>ἀφεστήκασι τῶν καθ’ ἡμᾶς τόπων 〈καὶ〉 τὰ
+                        τοιαῦτα, καὶ <lb/>μὲν οὖν καὶ τίνες εἰσιν αἱ τὴν ἑκάστου τῶν εἰρημένων <lb/>
+                        <milestone unit="ed1page" n="32"/>πηλικότητα ζητοῦσαί τε καὶ ἀποδεικνύουσαι
+                        μέθοδοι, <lb/>πλείστων ἐγχρώμεναι τῶν κατὰ τὸ {α} σχῆμα κατηγορικῶν <pb n="28"/> συλλογισμῶν· καὶ γάρ τοι καὶ τὰς ἀποφάνσεις <lb/>ὑπὲρ ἑκάστου
+                        [αὐ]τῶν ζητημάτων ὧν ποιοῦνται <lb/>καθόλου πάσας εὑρεῖν ἔστιν ὑπ’ αὐτῶν
+                        λεγομένας τε <lb/>
+                        <milestone unit="subchapter" n="5"/>καὶ δεικνυμένας. ἐπεὶ δ’ ἐν τῷ μᾶλλόν τε
+                        καὶ ἧττον <lb/>
+                        <milestone unit="lineno" n="5"/>εἶναι †καλῶς δύνανται, τὸ 〈δὲ〉 πρὸς τὰς
+                        γενικωτάτας <lb/>αὐτῶν ἐπὶ μέρους δοκεῖ λέγεσθαι, διὰ τοῦτο κατὰ συμβεβηκὸς
+                        <lb/>τότε φαίνονταί τινες ἀποφάνσεις τε καὶ δείξεις <lb/>εἶναι κατὰ μέρος·
+                        ὡς γὰρ 〈πρὸς〉 τὴν περὶ παντὸς <lb/>τριγώνου δεῖξίν τε καὶ ἀ(πό)φα(νσιν) ὅτι
+                        δυοῖν ὀρθαῖς <lb/>
+                        <milestone unit="lineno" n="10"/>ἴσας ἔχει τὰς τρεῖς γωνίας, ἐπὶ μέρους
+                        δόξειεν ἂν εἶναι <lb/>πρότασις λέγουσα μὴ πᾶν τρίγωνον, ἀλλ’ ἔνια τὰς
+                        <lb/>πρὸς τῇ βάσει γωνίας ἴσας ἀλλήλαις ἔχειν. <milestone unit="subchapter" n="6"/> οὕτως μὲν <lb/>οὖν ῥηθὲν οὔπω διωρισμένην οὐδ’ ἐπιστημονικὴν
+                        ἔχει <lb/>τὴν ἀπόφανσίν τε καὶ γνῶσιν, ἐκείνως δὲ ἐπιστημονικήν <lb/>
+                        <milestone unit="lineno" n="15"/>τε καὶ καθόλου ‘πᾶν ἰσοσκελὲς τρίγωνον τὰς
+                        πρὸς <lb/>τῇ βάσει γωνίας ἴσας ἀλλήλαις ἔχει’. <milestone unit="subchapter" n="7"/> συνήθης δὲ τοῖς <lb/>Ἕλλησι λέξις ἐστὶ καὶ ἡ 〈διὰ〉 τῆς τῶν
+                        ἀριθμῶν προτάξεως <lb/>ἐνδεικνυμένη <milestone unit="ms1folio" n="8v"/> (τὸ
+                        κα)θόλου (καὶ ἡ) ἄν(ευ <lb/>τούτων· ὡσαύτως γὰρ ἔστιν εἰπ)εῖν ‘π(ᾶν)
+                        ἰσοσκελὲς <lb/>
+                        <milestone unit="lineno" n="20"/>τρίγωνον 〈τὰς πρὸς τῇ βάσει γωνίας〉 ἴσας
+                        ἀλλήλαις <lb/>ἔχει’ ὡς ‘τὰ ἰσοσκελῆ τρίγωνα τὰς πρὸς τῇ βάσει <lb/>γωνίας
+                        ἴσας ἀλλήλαις ἔχει’. <milestone unit="subchapter" n="8"/> καὶ μέντοι
+                            <milestone unit="ed1page" n="33"/> καὶ 〈κατὰ〉 <lb/>τὸν ἑνικὸν ἀριθμὸν
+                        ἔθος ἐστὶ τοῖς Ἕλλησιν ἑρμηνεύειν <lb/>τὰ οὕτω λεγόμενα, καὶ διαφέρει γε
+                        οὐδέν, εἰ τὰ ἰσοσκελῆ <pb n="29"/> τρίγωνα λέγουσιν ἅπαντα τὰς πρὸς τῇ βάσει
+                        <lb/>γωνίας ἴσας ἀλλήλαις ἔχειν ἢ τὸ ἰσοσκελὲς τρίγωνον· <lb/>〈εἰς γὰρ τὸ〉
+                        εἶδος ἀποβλέποντες 〈τὸ〉 ἅπασι τοῖς κατὰ <lb/>μέρος ὑπάρχον ὡς περὶ ἑνὸς
+                        εἰκότως ποιοῦνται τὴν ἀπόφανσιν· <lb/>
+                        <milestone unit="lineno" n="5"/>καὶ γάρ ἐστιν ὡς εἶδος ἕν. <milestone unit="subchapter" n="9"/> λέγω δὲ ὡς εἶδος, <lb/>ἐπειδὴ κατὰ τὴν ὕπαρξίν
+                        ἐστι τοσαῦτα κατὰ τὸν ἀριθμὸν <lb/>[ἑνὸς] ὅσ’ ἂν ᾖ τοῖς κατὰ μέρος σώμασιν·
+                        ἀλλὰ τοῦ <lb/>τοιούτου γε εἴδους αὐτοῦ μία φύσις ἐστὶ πρὸς ἣν ἀποβλέποντες
+                        <lb/>οἱ ἄνθρωποι πανοῦργον μὲν εἶναι ζῷον τὴν <lb/>
+                        <milestone unit="lineno" n="10"/>κέρκον φασί, πτηνὸν δὲ τὸν ἀετόν, ἄγριον δὲ
+                        τὴν <lb/>ἄρκτον. </p>
+                </div>
+</div>
+        </body>
+    </text>
+</TEI>

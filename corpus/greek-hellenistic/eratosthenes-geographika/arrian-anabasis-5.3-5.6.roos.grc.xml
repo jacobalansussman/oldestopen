@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἀλεξάνδρου Ἀνάβασις</title>
+<author>Arrian</author>
+<editor>A. G. Roos</editor>
+ <sponsor>Perseus Project, Tufts University</sponsor>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <resp>Prepared under the supervision of</resp>
+  <name>Bridget Almas</name>
+  <name>Lisa Cerrato</name>
+  <name>Rashmi Singhal</name>
+ </respStmt>
+ <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+</titleStmt>
+ 
+ <publicationStmt>
+  <publisher>Trustees of Tufts University</publisher>
+  <pubPlace>Medford, MA</pubPlace>
+  <authority>Perseus Project</authority>
+  <date type="release" when="2011-03-14">Perseus 4.0</date>
+  <idno type="filename">tlg0074.tlg001.perseus-grc2.xml</idno>
+  <availability>
+   <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+   <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p> 
+  </availability>
+ </publicationStmt>
+ 
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="lat">Flavii Arriani Anabasis Alexandri</title>
+<author>Arrian</author>
+<editor>A. G. Roos</editor>
+<imprint>
+<publisher>Teubner</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date>1907</date>
+ <biblScope unit="volume"/>
+</imprint>
+</monogr>
+ <ref target="http://hdl.handle.net/2027/uc1.$b290115">HathiTrust</ref>
+ <ref target="https://archive.org/details/flaviiarrianian00roosgoog/page/n7/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+  
+<encodingDesc>
+<refsDecl n="TEI.2">
+<refState unit="book"/>
+<refState unit="chapter" n="chunk"/>
+<refState unit="section"/>
+</refsDecl>
+ 
+ <refsDecl n="CTS">
+  <cRefPattern n="section"
+   matchPattern="(\w+).(\w+).(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+   <p>This pointer pattern extracts book and chapter and section</p>
+  </cRefPattern>
+  <cRefPattern n="chapter"
+   matchPattern="(\w+).(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+   <p>This pointer pattern extracts book and chapter</p>
+  </cRefPattern>
+  <cRefPattern n="book"
+   matchPattern="(\w+)"
+   replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+   <p>This pointer pattern extracts book</p>
+  </cRefPattern>
+ </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+  
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+  
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+ <change when="2023-05-11" who="Lisa Cerrato" >EpiDoc and CTS conversion and other cleanup</change>
+ <change when="2015-08-07" who="Ariane Pinche, Aaron Plasek, Mark Moll, Ana Migowski">Corrected markup automatically and checked for TEI validation</change>
+</revisionDesc>
+</teiHeader>
+ 
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt (eratosthenes-geographika): Arrian, Anabasis 5.3.1-4, 5.5.1 and 5.6.2 (Eratosthenes's doubts about the Indian legends of Heracles and Dionysus, and his account of India), divs copied verbatim from Perseus canonical-greekLit tlg0074.tlg001.perseus-grc2.xml; the rest of the work is omitted. -->
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2" subtype="book" n="5">
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5" subtype="chapter" n="3">
+<pb n="p.203"/>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.3" subtype="section" n="1"> 
+<p> καὶ ταῦτα ὅπως τις ἐθέλει ὑπολαβὼν ἀπιστείτω ἢ πιστευέτω. οὐ γὰρ ἔγωγε Ἐρατοσθένει τῷ Κυρηναίῳ <note xml:lang="lat" anchored="true">Erat. fr. I B, 24 ed. Berger</note> πάντῃ ξυμφέρομαι, ὃς λέγει πάντα ὅσα ἐς τὸ θεῖον ἀναφέρεται ἐκ Μακεδόνων πρὸς χάριν τὴν Ἀλεξάνδρου ἐς τὸ ὑπέρογκον ἐπιφημισθῆναι. </p> </div>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.3" subtype="section" n="2"> 
+<p> καὶ γὰρ καὶ σπήλαιον λέγει ἰδόντας ἐν Παραπαμισάδαις τοὺς Μακεδόνας καί τινα μῦθον ἐπιχώριον ἀκούσαντας ἤ καὶ αὐτοὺς ξυνθέντας φημίσαι, ὅτι τοῦτο ἄρα ἦν τοῦ Προμηθέως τὸ ἄντρον ἵνα ἐδέδετο, καὶ ὁ ἀετὸς ὅτι ἐκεῖσε ἐφοίτα δαισόμενος τῶν σπλάγχνων τοῦ Προμηθέως, καὶ ὁ Ἡρακλῆς ὅτι ἐκεῖσε ἀφικόμενος τόν τε ἀετὸν ἀπέκτεινε καὶ τὸν Προμηθέα τῶν δεσμῶν ἀπέλυσε. </p> </div>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.3" subtype="section" n="3"> 
+<p> τὸν δὲ Καύκασον τὸ ὄρος ἐκ τοῦ Πόντου ἐς τὰ πρὸς ἕω μέρη τῆς γῆς καὶ τὴν Παραπαμισαδῶν χώραν ὡς ἐπὶ Ἰνδοὺς μετάγειν τῷ λόγῳ τοὺς Μακεδόνας, Παραπάμισον ὄντα τὸ ὄρος αὐτοὺς καλοῦντας Καύκασον τῆς Ἀλεξάνδρου ἕνεκα δόξης, ὡς ὑπὲρ τὸν Καύκασον ἄρα ἐλθόντα Ἀλέξανδρον. </p> </div>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.3" subtype="section" n="4"> 
+<p> ἔν τε αὐτῇ τῇ Ἰνδῶν γῇ βοῦς ἰδόντας ἐγκεκαυμένας ῥόπαλον τεκμηριοῦσθαι <pb n="p.204"/> ἐπὶ τῷδε, ὅτι Ἡρακλῆς ἐς Ἰνδοὺς ἀφίκετο. ὅμοια δὲ καὶ ὑπὲρ Διονύσου τῆς πλάνης ἀπιστεῖ Ἐρατοσθένης· ἐμοὶ δʼ ἐν μέσῳ κείσθων οἱ ὑπὲρ τούτων λόγοι. </p> </div>
+</div>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5" subtype="chapter" n="5">
+<pb n="p.206"/>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.5" subtype="section" n="1"> 
+<p> ἀλλὰ ὑπὲρ Ἰνδῶν ἰδίᾳ μοι γεγράψεται ὅσα πιστότατα ἐς ἀφήγησιν οἵ τε ξὺν Ἀλεξάνδρῳ στρατεύσαντες καὶ ὀ ἐκπεριπλεύσας τῆς μεγάλης θαλάσσης τὸ κατʼ Ἰνδοὺς Νέαρχος, ἐπὶ δὲ ὅσα Μεγασθένης τε καὶ Ἐρατοσθένης, δοκίμω ἄνδρε, ξυνεγραψάτην, καὶ νόμιμα ἅττα Ἰνδοῖς ἐστι καὶ εἰ δή τινα ἄτοπα ζῷα αὐτόθι φύεται καὶ τὸν παράπλουν αὐτὸν τῆς ἔξω θαλάσσης. </p> </div>
+</div>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5" subtype="chapter" n="6">
+<pb n="p.207"/>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0074.tlg001.perseus-grc2:5.6" subtype="section" n="2"> 
+<p> τῆς δὲ ὡς ἐπὶ νότον Ἀσίας τετραχῇ αὖ τεμνομένης μεγίστην μὲν μοῖραν <note xml:lang="lat" anchored="true">Erat. fr. III B, 9 ed.</note> τὴν Ἰνδῶν γῆν ποιεῖ Ἐρατοσθένης τε καὶ Μεγασθένης, <note xml:lang="lat" anchored="true">Berger Megasth fr. 2</note> ὃς ξυνῆν μὲν Σιβυρτίῳ τῷ σατράπῃ τῆς Ἀραχωσίας, πολλάκις δὲ λέγει ἀφικέσθαι παρὰ Σανδράκοττον τὸν Ἰνδῶν βασιλέα, ἐλαχίστην δὲ ὅσην ὁ Εὐφράτης ποταμὸς ἀπείργει ὡς πρὸς τὴν ἐντὸς τὴν ἡμετέραν θάλασσαν. δύο δὲ αἱ μεταξὺ Εὐφράτου τε ποταμοῦ <pb n="p.208"/> καὶ τοῦ Ἰνδοῦ ἀπειργόμεναι αἱ δύο ξυντεθεῖσαι μόλις ἄξιαι τῇ Ἰνδῶν γῇ ξυμβαλεῖν. </p> </div>
+</div>
+</div>
+</div></body>
+</text>
+</TEI>

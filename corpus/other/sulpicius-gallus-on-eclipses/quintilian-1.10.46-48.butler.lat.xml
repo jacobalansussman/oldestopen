@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Institutio Oratoria</title>                
+                <author>Quintilian</author>
+                <editor>Harold Edgeworth Butler</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Bridget Almas</name>
+                    <name>Lisa Cerrato</name>
+                    <name>David Mimno</name>
+                    <name>Rashmi Singhal</name>
+                </respStmt>
+                <respStmt>
+                    <persName>Zach Himes</persName>
+                    <orgName>Tufts University</orgName>
+                    <resp>CTS and EpiDoc conversion</resp>
+                </respStmt>
+                <funder n="org:Tufts">Tufts University</funder>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">2009-10-07</date>
+            </publicationStmt>
+            <sourceDesc default="false">
+                <biblStruct default="false">
+                    <monogr>
+                        <author>Quintilian</author>
+                        <title>The Institutio Oratoria of Quintilian</title>
+                        <editor>Harold Edgeworth Butler</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, Mass.</pubPlace>
+                            <pubPlace>London</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <publisher> William Heinemann, Ltd.</publisher>
+                            <date>1920-1922</date>
+                        </imprint>
+                        <biblScope unit="volume">1-4</biblScope>
+                    </monogr>
+                    <series>
+                        <title>Loeb Classical Library</title>
+                    </series>
+                    <ref target="http://www.archive.org/details/institutioorator00quin">Internet Archive</ref><!-- Volume 1 -->
+                    <ref target="http://www.archive.org/details/institutooratori02quinuoft">Internet Archive</ref><!-- Volume 2 -->
+                    <ref target="http://www.archive.org/details/institutioorator03quinuoft">Internet Archive</ref><!-- Volume 3 -->
+                    <ref target="http://www.archive.org/details/institutioorator04quinuoft">Interent Archive</ref><!-- Volume 4 -->
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts Book and Chapter and Section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts Book and Chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts Book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book"/>
+                <refState unit="chapter"/>
+                <refState unit="section"/>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="page"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+                  <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                      </citeStructure>
+                    </citeStructure>
+                  </citeStructure>
+                </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage default="false">
+                <language ident="lat">Latin</language>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2006" who="GRC">tagging</change>
+            <change when="2014-08-01" who="Stella Dee">edited markup</change>
+            <change who="Zach Himes" when="2015-11-16">Edited teiHeader, converted to TEI P5 and
+                EpiDoc</change>
+            <change who="Thibault Clérice" when="2015-12-11">Merging</change>
+            <change who="Bridget Almas" when="2015-12-14">Bumging URN for P5 (phi1002.phi001.perseus-lat1 to phi1002.phi001.perseus-lat2)</change>
+        </revisionDesc>
+    </teiHeader>
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi1002.phi001.perseus-lat2">
+         <div type="edition" xml:lang="lat">
+<!-- Excerpt for Oldest Open (sulpicius-gallus-on-eclipses): Quintilian, Institutio oratoria I.10.46-48 (on the value of geometry and astronomy for the orator): I.10.46, geometry teaches the fixed courses of the stars; I.10.47, Pericles freed the Athenians from fear of a solar eclipse, and Sulpicius Gallus in the army of L. Paullus discoursed on the eclipse of the moon so that the soldiers would not be terrified by it as a portent; I.10.48, Nicias and Dion, and Archimedes at Syracuse. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+            <pb n="v1-3 p.4"/>
+            <div n="1" type="textpart" subtype="book">
+                <head>Liber I</head>
+                <div n="10" type="textpart" subtype="chapter">
+                    <div n="46" type="textpart" subtype="section">
+                        <p>
+                        <reg>quid</reg> quod se eadem geometria tollit ad rationem usque mundi?
+                            in qua, cum siderum certos constitutosque cursus numeris docet, discimus
+                            nihil esse inordinatum atque fortuitum; quod ipsum nonnunquam pertinere
+                            ad oratorem potest. </p>
+                    </div>
+                    <div n="47" type="textpart" subtype="section">
+                        <p>
+                        <reg>an</reg> vero, cum Pericles <pb n="v1-3 p.182"/> Athenienses solis
+                            obscuratione territos redditis eius rei causis metu liberavit, aut cum
+                            Sulpicius ille Gallus in exercitu L. Paulli de lunae defectione
+                            disseruit, ne velut prodigio divinitus facto militum animi terrerentur,
+                            non videtur usus esse oratoris officio? </p>
+                    </div>
+                    <div n="48" type="textpart" subtype="section">
+                        <p>
+                        <reg>quod</reg> si Nicias in Sicilia scisset, non eodem confusus metu
+                            pulcherrimum Atheniensium exercitum perdidisset; sicut Dion, cum ad
+                            destruendam Dionysii tyrannidem venit, non est tali casu deterritus.
+                                <reg>sint</reg> extra licet usus bellici, transeamusque, quod
+                            Archimedes unus obsidionem Syracusarum in longius traxit. </p>
+                    </div></div></div>
+</div></body></text></TEI>

@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-10-steps"
+title: "Working: A right triangle whose area plus perimeter is 280: factors 8 and 35; 8 - 2 = 6, 35 + 6 = 41, 41^2 - …"
+statement: "Each of these steps, as the text states it, holds: (1) 1/8 x 280 = 35 [280/8 = 35] (24.10); (2) 8 - 2 = 6 [8 - 2 = 6] (24.10); (3) 35 + 6 = 41 [35 + 6 = 41] (24.10); (4) 41 x 41 = 1681 [41*41 = 1681] (24.10); (5) 35 x 6 = 210 [35*6 = 210] (24.10); (6) 210 x 8 = 1680 [210*8 = 1680] (24.10); (7) 1681 - 1680 = 1, V1 = 1 [sqrt(1681 - 1680) = 1] (24.10); (8) 41 - 1 = 40, 1/2 = 20 [(41 - 1)/2 = 20] (24.10); (9) 41 + 1 = 42, 1/2 = 21 [(41 + 1)/2 = 21] (24.10); (10) 35 - 6 = 29 [35 - 6 = 29] (24.10); (11) Kathete x Grundlinie, 1/2 = 210 [20*21/2 = 210] (24.10); (12) 70 + 210 = 280 [20 + 21 + 29 + 210 = 280] (24.10)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.10 (p. 422-424)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.10 (p. 422-424). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Der Flächeninhalt eines rechtwinkligen Dreiecks + der 10\n  Umkreis — 280 Fuß; die Seiten auszusondern und den\n  Flücheninhalt zu finden. Ich mache\n  20 So: suche immer die Faktoren; es\n  ist aber 280 = 2 »« 140 =4 x\n  0=5x<56=-7xX40=-8X  .  x9\n  35 — 102« 28 — 14 »« 20. Ich\n  finde, daB 8 und 35 die Forderung\n  ss erfüllen werden. 1i > 280 — 35\n  Fuß. Nimm immer 8 —- 2 — 6 Fuß.  zz\n  85  J- 6 —  41  Fuß,  41»«  41 =  Fig. 26.\n  1681 Fuß.  35 »« 6 — 210 Fuß,  2\n  210FuB2«8—1680FuB; 1681—1680—\n  1, V1— 1. Darauf\n  s) 41 —- 1 — 40, 12« 40 — 20; das ist die Kathete, — 20 Fuß.\n  Wiederum 41 -- 1— 49 Fuß, 3><42 Fuf— 21 FuB; es sei\n\n\n  18 or] del. S.  0 dis vóv] scripsi, QtexocrocroóyOonxocco-\n  óv …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r153_steps_true)."
+  year: null
+  note: "Problem: A right triangle whose area plus perimeter is 280: factors 8 and 35; 8 - 2 = 6, 35 + 6 = 41, 41^2 - 8 x 6 x 35 = 1, root 1; legs (41 - 1)/2 = 20 and (41 + 1)/2 = 21, hypotenuse 35 - 6 = 29; area 210, perimeter 70."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r153_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r153_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

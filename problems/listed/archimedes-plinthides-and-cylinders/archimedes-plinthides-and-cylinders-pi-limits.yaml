@@ -1,0 +1,45 @@
+id: archimedes-plinthides-and-cylinders-pi-limits
+title: Is the circumference to the diameter between 211875:67441 and 197888:62351?
+statement: 211875/67441 < pi < 197888/62351 (the perimeter of a circle has to its diameter the ratio pi).
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-plinthides-and-cylinders). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-plinthides-and-cylinders
+  author: Archimedes of Syracuse
+  work: Archimedes, On Plinthides and Cylinders (lost)
+  locus: Heron, Metrica I.26, p. 66 Schoene
+  citation: "Archimedes, On Plinthides and Cylinders (lost), Heron, Metrica I.26, p. 66 Schoene. Edition named in the catalog: Schone, H. (ed.) Heronis Alexandrini opera quae supersunt omnia, vol. III: Rationes dimetiendi et commentatio dioptrica. Leipzig: Teubner, 1903."
+  witness: Heron of Alexandria, Metrica I.26 (p. 66.13-17 Schone), 1st century CE.
+  original: |-
+    ὁ δὲ αὐτὸς Ἀρχιμήδης δείκνυσιν ἐν τῷ περὶ πλινθίδων
+    καὶ κυλίνδρων, ὅτι παντὸς κύκλου ἡ περίμετρος
+    πρὸς τὴν διάμετρον μείζονα μὲν λόγον ἔχει ἢ ὃν ἔχει
+
+    μ αωοε πρὸς μ ζυμα, ἐλάσσονα δὲ ἢ ὃν ἔχειν μ
+    ζωπη πρὸς μ βτνα· ἀλλʼ ἐπεὶ οὗτοι οἱ ἀριθμοὶ πρὸς
+  translation: The same Archimedes shows in the book on plinthides and cylinders that the perimeter of every circle has to the diameter a greater ratio than 211875 has to 67441, and a less ratio than 197888 has to 62351; but since these numbers are not convenient for measurements, they are brought down to smaller numbers, as 22 to 7.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: as transmitted the lower limit 211875/67441 = 3.141635 exceeds pi; numbers corrupt (Tannery emends to 211872/67441 < pi < 195882/62351) Checked in Lean (OldestOpen.Listed.r3u09.c20_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u09.c20
+  resolution: OldestOpen.Listed.r3u09.c20_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "myriad counts above the μ are lost in this transcription (μ αωοε, μ ζυμα, μ ζωπη, μ βτνα); full values as in the catalogue Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently. As transmitted the lower bound 211875/67441 = 3.141635... exceeds pi (pi < 3.141593); the numbers are corrupt (Tannery emends). Upper bound holds. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u09.Fid.c20_equiv)."

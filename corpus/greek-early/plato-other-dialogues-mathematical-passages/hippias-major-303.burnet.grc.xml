@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Ἱππίας μείζων</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1903</date>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb03platuoft/page/526/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+		<refsDecl n="CTS">
+			<cRefPattern n="section" matchPattern="(\w+)"
+				replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+				<p>This pointer pattern extracts section</p>
+			</cRefPattern>
+		</refsDecl>
+		
+		<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+		<refsDecl xml:id="CTS">
+	  <citeStructure match="/TEI/text/body" use="@xml:base">
+	    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+	  </citeStructure>
+	</refsDecl>
+</encodingDesc>
+	
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Σωκράτης</persName></person>
+		<person><persName>Ἱππίας</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-07-10" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+    <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="grc">
+	<body xml:base="urn:cts:greekLit:tlg0059.tlg025.perseus-grc2"> 
+		<div n="urn:cts:greekLit:tlg0059.tlg025.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato (attributed), Hippias Major, Stephanus page 303 (303a-e: two things each odd may together be even, two irrationals may together be rational or irrational, 303b-c), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg025/tlg0059.tlg025.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="303">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκ ἄρα τούτῳ γε ἑκάτερον αὐτῶν ἐστι καλόν, ὃ μὴ ἕπεται ἑκατέρῳ (τὸ γὰρ ἀμφότερον ἑκατέρῳ οὐχ ἕπεται) ὥστε ἀμφότερα μὲν αὐτὰ φάναι καλὰ κατὰ τὴν ὑπόθεσιν ἔξεστιν, ἑκάτερον δὲ οὐκ <milestone n="303" unit="page"/><milestone unit="section" resp="Stephanus" n="303a"/> ἔξεστιν· ἢ πῶς λέγομεν; οὐκ ἀνάγκη;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> φῶμεν οὖν ἀμφότερα μὲν καλὰ εἶναι, ἑκάτερον δὲ μὴ φῶμεν;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> τί γὰρ κωλύει;</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τόδε ἔμοιγε δοκεῖ, ὦ φίλε, κωλύειν, ὅτι ἦν που ἡμῖν τὰ μὲν οὕτως ἐπιγιγνόμενα ἑκάστοις, εἴπερ ἀμφοτέροις ἐπιγίγνοιτο, καὶ ἑκατέρῳ, καὶ εἴπερ ἑκατέρῳ, καὶ ἀμφοτέροις, ἅπαντα ὅσα σὺ διῆλθες· ἦ γάρ;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἃ δέ γε αὖ ἐγὼ διῆλθον, οὔ· ὧν δὴ ἦν καὶ αὐτὸ τὸ ἑκάτερον καὶ τὸ ἀμφότερον. ἔστιν οὕτως;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἔστιν. </said></p>
+
+<p><said who="#Σωκράτης"> <milestone unit="section" resp="Stephanus" n="303b"/><label>ΣΩ.</label> ποτέρων οὖν, ὦ Ἱππία, δοκεῖ σοι τὸ καλὸν εἶναι; πότερον ὧν σὺ ἔλεγες· εἴπερ ἐγὼ ἰσχυρὸς καὶ σύ, καὶ ἀμφότεροι, καὶ εἴπερ ἐγὼ δίκαιος καὶ σύ, καὶ ἀμφότεροι, καὶ εἴπερ ἀμφότεροι, καὶ ἑκάτερος· οὕτω δὴ καὶ εἴπερ ἐγὼ καλὸς καὶ σύ, καὶ ἀμφότεροι, καὶ εἴπερ ἀμφότεροι, καὶ ἑκάτερος; ἢ οὐδὲν κωλύει, ὥσπερ ἀρτίων ὄντων τινῶν ἀμφοτέρων τάχα μὲν ἑκάτερα περιττὰ εἶναι, τάχα δʼ ἄρτια, καὶ αὖ ἀρρήτων ἑκατέρων ὄντων τάχα μὲν ῥητὰ τὰ συναμφότερα εἶναι, τάχα <milestone unit="section" resp="Stephanus" n="303c"/> δʼ ἄρρητα, καὶ ἄλλα μυρία τοιαῦτα, ἃ δὴ καὶ ἐγὼ ἔφην ἐμοὶ προφαίνεσθαι; ποτέρων δὴ τιθεῖς τὸ καλόν; ἢ ὥσπερ ἐμοὶ περὶ αὐτοῦ καταφαίνεται, καὶ σοί; πολλὴ γὰρ ἀλογία ἔμοιγε δοκεῖ εἶναι ἀμφοτέρους μὲν ἡμᾶς εἶναι καλούς, ἑκάτερον δὲ μή, ἢ ἑκάτερον μέν, ἀμφοτέρους δὲ μή, ἢ ἄλλο ὁτιοῦν τῶν τοιούτων. οὕτως αἱρῇ, ὥσπερ ἐγώ, ἢ ʼκείνως;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> οὕτως ἔγωγε, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εὖ γε σὺ ποιῶν, ὦ Ἱππία, ἵνα καὶ ἀπαλλαγῶμεν <milestone unit="section" resp="Stephanus" n="303d"/> πλείονος ζητήσεως· εἰ γὰρ τούτων γʼ ἐστὶ τὸ καλόν, οὐκ ἂν ἔτι εἴη τὸ διʼ ὄψεως καὶ ἀκοῆς ἡδὺ καλόν. ἀμφότερα μὲν γὰρ ποιεῖ καλὰ τὸ διʼ ὄψεως καὶ ἀκοῆς, ἑκάτερον δʼ οὔ· τοῦτο δʼ ἦν ἀδύνατον, ὡς ἐγώ τε καὶ σὺ δὴ ὁμολογοῦμεν, ὦ Ἱππία.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ὁμολογοῦμεν γάρ.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀδύνατον ἄρα τὸ διʼ ὄψεως καὶ ἀκοῆς ἡδὺ καλὸν εἶναι, ἐπειδή γε καλὸν γιγνόμενον τῶν ἀδυνάτων τι παρέχεται.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἔστι ταῦτα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> <q>λέγετε δὴ πάλιν,</q> φήσει, <q>ἐξ ἀρχῆς, ἐπειδὴ <milestone unit="section" resp="Stephanus" n="303e"/> τούτου διημάρτετε· τί φατε εἶναι τοῦτο τὸ καλὸν τὸ ἐπʼ ἀμφοτέραις ταῖς ἡδοναῖς, διʼ ὅτι ταύτας πρὸ τῶν ἄλλων τιμήσαντες καλὰς ὠνομάσατε;</q> ἀνάγκη δή μοι δοκεῖ εἶναι, ὦ Ἱππία, λέγειν ὅτι ἀσινέσταται αὗται τῶν ἡδονῶν εἰσι καὶ βέλτισται, καὶ ἀμφότεραι καὶ ἑκατέρα· ἢ σύ τι ἔχεις λέγειν ἄλλο ᾧ διαφέρουσι τῶν ἄλλων;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> οὐδαμῶς· τῷ ὄντι γὰρ βέλτισταί εἰσιν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> <q>τοῦτʼ ἄρα,</q> φήσει, <q>λέγετε δὴ τὸ καλὸν εἶναι, ἡδονὴν ὠφέλιμον;</q> ἐοίκαμεν, φήσω ἔγωγε· σὺ δέ;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> καὶ ἐγώ.</said></p></div>
+</div>
+	</body>
+	</text>
+
+</TEI>

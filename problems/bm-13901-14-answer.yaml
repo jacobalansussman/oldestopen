@@ -1,0 +1,65 @@
+id: bm-13901-14-answer
+title: Are 0;30 and 0;25 the sides of the two squares in problem 14?
+statement: |
+  The text's answer, first side 0;30 (= 1/2) and second side 0;25 (= 5/12), satisfies the conditions of problem 14:
+  0;30² + 0;25² = 0;25 25 (1/4 + 25/144 = 61/144), and 0;25 = (2/3) × 0;30 + 0;05 (5/12 = 2/3 × 1/2 + 1/12).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 14, obv. ii 44-45 and rev. i 5'-8'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 44-45 (the conditions) and rev. i 5'-8' (the answer) (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 44. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma ⸢25.25⸣
+    o ii 45. mi-it-har-tum ši-ni-pa-at mi-it-har-tim [u₃ 5 NINDA]
+    ...
+    r i 5'. [lu-uš-ku-un ša 43.20 i]-⸢na⸣-di-nam 30 ba-an-da-šu
+    r i 6'. [...] mi-it-har-tum iš-ti-a-at
+    r i 7'. [...] ⸢u₃⸣ 5 tu-ṣa-ab-ma
+    r i 8'. [... mi-it-har]-⸢tum⸣ ša-ni-tum
+  translation: |
+    I summed the areas of my two square-sides and (it was) 0;25 25.
+    A square-side was two-thirds of the (other) square-side [and 0;05] rods.
+    ...
+    ... [that] will give me [0;43 20]? Its quotient (?) is 0;30. [You multiply 0;30 by 1 and] the first square-side is
+    [0;30. You multiply 0;30 by 0;40 and] you sum [0;20] and [0;05] and the second square-side [is 0;25].
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    As restored, the text gives 0;30 as the first square-side and 0;20 + 0;05 = 0;25 as the second, the result of the
+    procedure for the problem of obv. ii 44-45. That they satisfy both conditions is the plain meaning of giving them as
+    the answer; the text never checks it. The lost side values are forced by the preserved quotient 30 and "and 5 you
+    add".
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P14Answer_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted. J. Høyrup, Algebra in Cuneiform
+    (Berlin: Edition Open Access, 2017), ch. 3, pp. 49-53 and App. B p. 136 (consulted), gives the same sides.
+  year: null
+  note: |
+    0;30² + 0;25² = 0;15 + 0;10 25 = 0;25 25, and 0;40 × 0;30 + 0;05 = 0;20 + 0;05 = 0;25. The year of the first
+    published solution is not known here, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P14Answer
+  resolution: OldestOpen.BM13901.P14Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value.
+
+  The side values 0;30 and 0;25 are lost on the tablet and restored in Robson's translation; Høyrup (2017, App. B
+  p. 136) restores the same. What survives forces them: the quotient 30 ("30 ba-an-da-šu", rev. i 5'), "the first
+  square-side" (rev. i 6'), "and 5 you add" (rev. i 7') and "the second square-side" (rev. i 8'). The condition's
+  0;05 (obv. ii 45) is also restored. Positivity is not part of this entry; both sides are positive.

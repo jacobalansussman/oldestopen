@@ -1,0 +1,62 @@
+id: hero-definitions-56
+title: Is the right-angled parallelogram the greatest of those with the same sides?
+statement: Among parallelograms with given sides the rectangle has area at least that of any other, strictly more when the angle is not right.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: Def. 56 (p. 42-44)
+  citation: "Hero of Alexandria, Definitions (Definitiones), Def. 56 (p. 42-44). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: "25 von gleichen Seiten umschlossenen Parallelogrammen ist
+
+
+    \  CF. £yovvo] &yovre và C, vo del; Zyovras ro F.  14 6ou-
+
+    \  Bosidei F.  15 Tiva] V, viva «& CF.  16 \"Eu] izi V.
+
+    \  18 &zsvoavrlov V.  22 0c« uiv bedoyavıa] V, óp8oycoviov
+
+    \  0c« CF, óo90ycvi« 0cc Dasypodius.  23 Eorıv] V, &orı CF.
+
+    \  24 icov] V, vàv icov CF.  25 megıegdusvov V.
+
+    \f=== page 76 ===
+
+    44  HERONIS
+
+
+    yovig. Em Ünsıgov yàg Emivositeı negaAAnioyoruue
+
+    [68 0c«] óxz lcoov wegusyöusve ;TAE Óucqogo xot
+
+    v0 é&ufaÓoóv cvvyydvovre: Ov ví ubv Öbelag yavlag
+
+    &yovra EAdrrova ylvsraı, TO 02 &yov Tv Ogf)4v u&-
+
+    yıorov.  Enel ovv Eidtrovg  dei al Öbelnı Eboloxovraı,
+
+    \  BovAdusvor avaustosiv vC vojwxÜvc OyruaTe 000v
+
+    xal ozó6racu EIEVTO TOv zsQl Tv do …"
+  translation: ... among the parallelograms contained by equal sides the one with the right angle is the greatest. For one may conceive without limit parallelograms contained by equal sides differing in area, and among them those having acute angles are smaller, the one with the right angle the greatest.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: area = product of sides times sine of the angle (height is at most the side) Checked in Lean (OldestOpen.Listed.r3u46.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u46.c15
+  resolution: OldestOpen.Listed.r3u46.c15_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main states 'greatest' (≤ all, including rectangles) and strict for non-right; blind only the strict comparison (R10). A fresh independent statement is still needed."

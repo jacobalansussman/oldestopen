@@ -1,0 +1,47 @@
+id: apollonius-tangencies-given-size
+title: Given any two of points, lines and circles, can a circle of given size be drawn through the points and touching the lines and circles?
+statement: There are exactly 6 unordered pairs from the three kinds; and for any two given objects and a given length uv, if some circle of radius uv passes through/touches them, one such circle has a centre constructible from the data.
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-tangencies). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-tangencies
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Tangencies (lost)
+  locus: Pappus VII.12, Hultsch p. 646.20-648.13
+  citation: "Apollonius of Perga, Tangencies (lost), Pappus VII.12, Hultsch p. 646.20-648.13. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE, p. 644.25-28 Hultsch, with lemmas).
+  original: |-
+    20 {12} Ταῖς προειρημέναις ἐπαφαῖς ὁμογενὲς πλῆθός ἐστιν
+    21 προβλημάτων παραλειπόμενον ὑπὸ τῶν ἀναδιδόντων, καὶ
+    22 προσανέδωκα ἐν τοῖς πρότερον τῶν εἰρημένων δύο βιβλίων·
+    23 εὐσυνοπτόν τε γὰρ καὶ εἰσαγωγικὸν μᾶλλον ἦν ἐντελὲς δὲ
+    24 καὶ συμπληρωτικὸν τοῦ γένους τῶν ἐπαφῶν. πάλιν μιᾷ
+
+    [p. 648]
+    1 περιλάβωμεν ἅπαντα προτάσει, ἥτις τῆς προειρημένης λεί-
+    2 πουσα μὲν ὑποθέσει περιττεύουσα δὲ ἐπιτάγματι οὕτως
+    3 ἔχει· ἐκ σημείων καὶ εὐθειῶν καὶ κύκλων ὁποιωνοῦν δύο
+    4 δοθέντων κύκλον γράψαι τῷ μεγέθει δοθέντα διὰ τοῦ δο-
+    5 θέντος σημείου ἢ τῶν δοθέντων παραγινόμενον (εἰ δοθείη)
+    6 ἐφαπτόμενον δὲ ἑκάστης τῶν δεδομένων γραμμῶν. αὕτη
+    7 περιέχει προβλημάτων ἤδη τὸ πλῆθος ἕξ· ἐκ τριῶν γὰρ
+    8 διαφόρων τινῶν δ …
+  translation: Given any two of points, straight lines and circles, to draw a circle given in magnitude passing through the given point or points (if given) and touching each of the given lines. This contains six problems, for from three different things six different unordered pairs arise; these are to be analysed, synthesised and given their diorisms case by case.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: each case reduces to intersecting loci (circles, parallels) at fixed distance"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c35
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "an addition by the writer (Pappus or an interpolator, per Hultsch), not by Apollonius; six = unordered pairs from three kinds, C(4,2) Listed by one reader in December 2026; the attribution and the status have not been checked independently. Read with the diorism (R8). Left unproved: the six constructions were not carried out in the Constructible framework. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u23.Fidelity.c35_equiv)."

@@ -1,0 +1,44 @@
+id: apollonius-plane-loci-i-main
+title: If one end of two related lines lies on a given plane locus, does the other end lie on one?
+statement: "For given points P, Q, a given angle BAC and a given plane locus L: for every given ratio k (resp. given area k) some given plane locus contains every image Q + k·rot(X − P) (resp. Q + k/|X−P|²·rot(X − P)) of the points X ≠ P of L."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 662.25-664.7 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 662.25-664.7 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    25 ἐὰν δύο εὐθεῖαι ἀχθῶσιν ἤτοι ἀπὸ ἑνὸς δεδομένου
+    26 σημείου ἢ ἀπὸ δύο, καὶ ἤτοι ἐπ’ εὐθείας ἢ παράλ-
+    27 ληλοι ἢ δεδομένην περιέχουσαι γωνίαν, καὶ ἤτοι λόγον
+
+    [p. 664]
+    1 ἔχουσαι πρὸς ἀλλήλας ἢ χωρίον περιέχουσαι δεδομένον,
+    2 ἅπτηται δὲ τὸ τῆς μιᾶς πέρας ἐπιπέδου τόπου θέσει
+    3 δεδομένου, ἅψεται καὶ τὸ τῆς ἑτέρας πέρας ἐπιπέδου τό-
+    4 που θέσει δεδομένου ὁτὲ μὲν τοῦ ὁμογενοῦς, ὁτὲ δὲ τοῦ
+    5 ἑτέρου, καὶ ὁτὲ μὲν ὁμοίως κειμένου πρὸς τὴν εὐθεῖαν,
+    6 ὁτὲ δὲ ἐναντίως. ταῦτα δὲ γίνεται παρὰ τὰς διαφορὰς
+    7 τῶν ὑποκειμένων.
+  translation: If two straight lines are drawn, either from one given point or from two, and either in a straight line or parallel or containing a given angle, and either having a ratio to one another or containing a given area, and the end of one touches a plane locus given in position, the end of the other will also touch a plane locus given in position, sometimes of the same kind, sometimes of the other, and sometimes similarly placed to the straight line, sometimes contrarily.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: similarity and inversion transformations map lines and circles to lines or circles"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c17
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Similarity and inversion. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Statable plane-locus claim (R13); blind wrote no def. Kept main. A fresh independent statement is still needed.'

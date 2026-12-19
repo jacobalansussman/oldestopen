@@ -1,0 +1,45 @@
+id: pliny-natural-history-mathematical-passages-ii-87
+title: Does a circle have as many twenty-seconds as its diameter has sevenths?
+statement: For every circle, circumference/22 = diameter/7 (refuted, since pi is not 22/7).
+kind: yes-no
+date:
+  earliest: 77
+  latest: 79
+  note: Composition date of the text (catalog pliny-natural-history-mathematical-passages). The work was dedicated to Titus in 77 CE; Pliny died in the eruption of Vesuvius in 79.
+source:
+  text: pliny-natural-history-mathematical-passages
+  author: Gaius Plinius Secundus (Pliny the Elder)
+  work: Pliny the Elder, Natural History, mathematical and astronomical passages (mainly Book II)
+  locus: NH II.87
+  citation: "Pliny the Elder, Natural History, mathematical and astronomical passages (mainly Book II), NH II.87. Edition named in the catalog: Mayhoff, K. and L. von Jan (eds.) C. Plini Secundi Naturalis historiae libri XXXVII. Leipzig: Teubner, 1892-1909."
+  witness: Medieval manuscripts from the Carolingian period onward, with some older fragments of other books; the oldest witness of Book II has not been identified for this entry.
+  original: |-
+    ratio largitur. ausique divinare solis ad terrain spatia
+    eadem adad (pro in) R(?)v caelum agunt, quoniam sit medius sol, ut protinus
+     mundi quoque ipsius mensura veniat in digitos.
+    quantas enim dimetiens habeat septimas, tantas habere
+    circuluman a delendum? duoetvicesimas, tamquam plane a perpendiculo
+    mensura caeli constet. [section 88] Aegyptia ratio, quam Petosiris
+  translation: For they make the circle to have as many twenty-seconds as the diameter has sevenths, as if the measure of the heavens were settled by a plumb-line.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: pi is not 22/7 exactly; 22/7 is Archimedes' upper bound Checked in Lean (OldestOpen.Listed.r3u32.c30_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u32.c30
+  resolution: OldestOpen.Listed.r3u32.c30_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pliny reports the rule with scorn; the stated rule is π = 22/7 exactly. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content; main uses 2*pi*r, blind Hausdorff length; the conversion needs H^1(circle) = 2*pi*r, not attempted. A fresh independent statement is still needed.'

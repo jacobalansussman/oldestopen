@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">    
+    <fileDesc>
+     <titleStmt><title xml:lang="lat">Refutatio Omnium Haeresium</title>
+      <author>Hippolytus</author>
+        <editor>Paul Wendland</editor>
+        <sponsor>University of Leipzig</sponsor>
+        <funder>European Social Fund Saxony</funder>
+        <principal>Gregory Crane</principal>
+        <principal>Monica Berti</principal>
+        <meeting/>
+        <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>University of Leipzig</authority>
+        <idno type="filename">tlg2115.tlg060.opp-grc1.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+            License</licence>
+        </availability>
+        <date>2014</date>
+        <publisher>University of Leipzig</publisher>
+        <pubPlace>Germany</pubPlace>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <biblStruct>
+            <monogr>
+             <title xml:lang="deu">Hippolytus Werke</title>
+              <editor>>Paul Wendland</editor>
+             <author ref="urn:cts:greekLit:tlg2115">Hippolytus</author>
+              <imprint>
+                <publisher xml:lang="deu">J. C. Hinrichs'sche Buchhandlung</publisher>
+                <pubPlace>Leipzig</pubPlace>
+                <date>1916</date>
+              </imprint>
+              <biblScope unit="volume">3</biblScope>
+            </monogr>
+           <series>
+            <title level="s" xml:lang="deu">Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte</title>
+            <biblScope unit="volume">26</biblScope>
+           </series>
+           <ref target="HathiTrust">https://hdl.handle.net/2027/mdp.39015004026095</ref>
+          </biblStruct>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+        <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+).(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])"/>
+        <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+        <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="grc">Greek</language>
+        <language ident="lat">Latin</language>
+       <language ident="deu">German</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change/>
+    </revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt (testimonium for Archimedes on the distances of the heavenly bodies): Hippolytus, Refutatio omnium haeresium IV.8-11 (Wendland, GCS 26, 1916, pp. 40-44), copied verbatim from First1KGreek data/tlg2115/tlg060/tlg2115.tlg060.opp-grc1.xml. Many Greek numerals are garbled in this digital text; see SOURCE.yaml. The rest of the work is omitted. -->
+<!-- source lines 2297-2523; the ancestor start tags below are copied from the source -->
+<text>
+<body>
+<div type="edition" n="urn:cts:greekLit:tlg2115.tlg060.opp-grc1" xml:lang="grc">
+<div type="textpart" subtype="book" n="4">
+<div type="textpart" subtype="chapter" n="8">
+<div type="textpart" subtype="section" n="1"><p>Ἰκανὸν οὖν λογίζομαι ἐξειπεῖν τὰ ὑπ’ αὐτῶν τερατολογούμενα.
+διὸ τοῖς ἐπιτόμοις χρησάμενος ὦν αὐτοὶ λέγουσιν, ἐπὶ τὰ ἕτερα τραπήσομαι.
+ λέγουσι δὲ ταῦτα· κράτος ἔδωκεν  <milestone unit="altpage2" n="f. 5v"/> ὁ δημιουργήσας τῇ
+ταὐτοῦ καὶ ὁμοίου περιφορᾷ· μίαν γὰρ αὐτὴν ἄσχιστον εἴασε, τὴν δὲ <lb n="15"/>
+ἐντὸς σχίσας ἑξαχῆ ἐπτὰ κύκλους ἀνίσους κατὰ τὴν τοῦ διπλασίου
+&lt;καὶ τριπλασίου&gt; διάστασιν ἐκάστην, οὐσῶν ἐκατέρων τριῶν, κατὰ τὰ
+ἐναντία μὲν ἀλλήλοις προσέταξεν ἰέναι τοὺς κύκλους. τάχει δὲ τρεῖς
+μὲν ὁμοίως, τοὺς δὲ τέσσαρας ἀλλήλοις τε καὶ τοῖς τρισὶν ἀνομοίως,
+ ἐν λόγῳ δὲ φερομένους.« κράτος μὲν δεδόσθαι τῇ</p></div>
+
+<div type="textpart" subtype="section" n="2">
+<p>ταὐτοῦ <lb n="20"/>
+φορᾷ φησιν, οὐ μόνον ἐπειδὴ περιέχει τὴν θατέρου φοράν, τουτέστι
+τοὺς πλανωμενους, ἀλλ’ ὅτι καὶ τοσοῦτον ἔχει κράτος, τουτέστι
+τοσαύτην δύναμιν, ὥστε καὶ τοὺς ἐπὶ τἀναντία, τοὺς πλανωμένους
+ ἀπὸ δύσεως ἐπ’ ἀνατολὴν φερομένους αὐτοὺς τῇ</p></div>
+
+<div type="textpart" subtype="section" n="3">
+<p>οἰκείᾳ ἰσχύϊ
+ὁμοίως καὶ ἀπὸ ἀνατολῆς ἐπὶ δύσιν ἑαυτῷ συμπεριάγειν. μίαν δὲ <lb n="25"/>
+καὶ ἄσχιστον εἰᾶσθαί φησι ταύτην &lt;τὴν&gt; φοράν, πρῶτον μὲν
+πάντων τῶν ἀπλανῶν ἰσόχρονοι αἱ περιφοραὶ καὶ οὐ διῃρημέναι
+κατὰ πλείους καὶ ἐλάττους χρόνους, ἔπειτα ὅτι μίαν πάντες ἔχουσιν
+ἐπιφάνειαν τὴν τῆς ἐξωτάτω φορᾶς, οἱ δὲ πλανώμενοι καὶ εἰς
+<note type="footnote">14-8. 45, 5 Quelle ein Timaios-Commentar (Poseidonios) — —20 Plato,
+Timaios 36 BC</note>
+<note type="footnote">1 ücke ö. (nach ἐλπίδα Miller), s. Sext. § 105 καὶ ταῦτα οὐχ ἅπαξ, ἀλλ᾿
+πολλάκις ἤτοι &lt;τῆς&gt; τοῦ κόσμου φθορᾶς, εἰρήκασιν ὥς τινες, μεσολαβούσης αὐτὴν
+πάντως γε τῆς κατὰ μέρος μεταβολῆς ἐξαφανιζούσης τὸ συνεχὲς τῆς ἱστορικῆς παραδόσεως
+οἶμαι παραλείπει παρ’ ἐλπίδα F παρέλιπε Diels) ’o. 2 #x003E; πλειόνων
+richtig Miller &lt;ἣ&gt; ἔδει Mutschmann 4 προκρίμεθα Ρ 13 ὧν Miller: ὡς
+16 ἐξαχῆ Plato, vgl. S. 41, 2: ἐξαυτῆς Ρ 17 καὶ τριπλασίου Plato, vgl. S. 41, 7: &gt; Ρ
+19 ὁμοίως Plato: ὁμοίους Ρ 19f ἀνομοίοις Plato: ἀνομοίους 20 φερομένους
+Plato: φερομένων Ρ 23 τοῖς ἐπὶ Ρ τοὺς πλανωμένους We 25 συμπεριάγειν
+Gö.: συμπεριάγει Ρ 26 εἰ ἐᾶσθαι Ρ + τὴν Gö. 28 ἔχωσιν P</note>
+
+
+<pb n="41"/>
+χρόνους πλείονας καὶ διαφόρους τῶν κινήσεων καὶ εἰς ἀποστάσεις
+ἀπὸ γῆς ἀνίσους διῄρηνται·</p></div>
+
+<div type="textpart" subtype="section" n="4">
+<p>τὴν δὲ θατέρου φησὶν ἐξαχῆ εἰς ἑπτὰ κύκλους ἐσχίσθαι, εἰκότως· ὁπόσαι γὰρ ἂν ὠσιν ἑκάστου αἱ τομαί,
+μονάδι πλείω τῶν τομῶν γίνεται τὰ τμήματα. οἷον ἐὰν μιᾷ τομῇ
+<lb n="5"/> διαιρεθῇ, δύο ἔσται τμήματα, ἂν δυσί, τρία τμήματα· οὕτω δὴ κἂν
+ἐξαχῆ τι τμηθῇ, ἑπτά ἔσται τὰ τμήματα.</p></div>
+
+<div type="textpart" subtype="section" n="5">
+<p>τὰς δὲ ἀποστάσεις αὐτῶν κατά διπλάσια καὶ τριπλάσια ἐναλλὰξ τετάχθαι φησίν, οὐσῶν ἐκατέρων
+τριῶν, ὅπερ καὶ ἐπὶ τῆς συστάσεως τῆς ψυχῆς ἐπὶ τῶν ἑπτὰ
+ἀριθμῶν ἔδειξε·</p></div>
+
+<div type="textpart" subtype="section" n="6">
+<p>τρεῖς μὲν γάρ εἰσιν ἐπ’ αὐτοῖς διπλάσιοι ἀπὸ μονάδος <lb n="10"/> ݲ ݲ ݲ τρεῖς δὲ <milestone unit="altpage1" n="f 6r"/>  #x003E; * * μ καὶ ݲ σταδίων, περίμετρος 
+δὲ γῆς σταδίων μ #x003E; καὶ · καὶ ἀπόστημα δὲ ἀπὸ τῆς ἐπιφανείας
+τῆς γῆς ἐπὶ τὸν σεληνιακὸν κύκλον ὁ μὲν Σάμιος Ἀρίσταρχος
+ἀναγράφει σταδίων μ ὁ δὲ Ἀπολλώνιος μυρι ݲ ὁ δὲ Ἀρχιμήδης μυρι
+φνδ καὶ μονάδας δρλ.</p></div>
+
+<div type="textpart" subtype="section" n="7">
+<p>ἀπὸ δὲ τοῦ σεληνιακοῦ ἐπὶ τὸν τοῦ ἡλίου <lb n="15"/> κύκλον σταδίων μυρι ݲ καί μονα βξε. ἀπὸ τοῦδε ἐπὶ τὸν τῆς
+Ἀφροδίτης κύκλον σταδίων μυρι εκζ καὶ μονάδας βξε. ἀπὸ τοῦδε
+ἐπὶ τὸν τοῦ Ἑρμοῦ κύκλον σταδίων μυρι ݲ μονα ζρξε. ἀπὸ τούτου
+δὲ ἐπὶ τὸν τοῦ πυρόεντος κύκλον σταδίων μυρι, δφνδ, μονα δρνδ.
+ἀπὸ τούτου δὲ ἐπὶ τὸν τοῦ Διὸς κύκλον σταδίων μυρι βκζ, μονα
+<lb n="20"/> εξε. ἀπὸ τούτου δὲ ἐπὶ τὸν τοῦ Κρόνου κύκλον σταδίων μυρι δλζ,
+μονα ݲ ἀπὸ τούτου δὲ ἐπὶ τὸν ζῳδιακὸν καὶ τὴν ἐσχάτην περιφέρειαν
+σταδίων μυρι βη, μονα ݲ.</p>
+<note type="footnote">8 Timaios 30 BC vgl. Macrobius In Somnium 112, 15 Chalcidius In Tim. 95
+S. 166, 15 ff Wrobel — 9f vgl. Macrobius a. a. 0. 2, 2, 16. 17 — 11 Über die Zahlenangaben
+250000 und 252000 s. Berger, Geschichte der wiss. Erdkunde der Griechen 2
+S. 409 ff; Ders., Geogr. Fragmente des Eratosthenes S. 101 ff; A. Boericke,
+Quaestiones Cleomedeae, Diss. Lpz. 1895 S. 48 — 13 13ff die dem Archimedes zugeschriebenen
+Zahlen ächtig, sonst nicht bezeugt, sicher vielfach corrupt, s.
+P. Tannery, Recherches sur ’hist. de ’astronomie antique, Paris 1893 S. 333</note>
+<note type="footnote">3 ἂν] ἐὰν Ρ 4 μονάδι πλείω Roeper: μονάδες λέγω Ρ 7 κατὰ Roeper:
+καὶ τὰ Ρ 9 ἐπ᾿ Ρ: ἐν ö. 10 ݲ Miller: θ Ρ + τριπλάσιοι — κζ Miller, dann
+etwa διάμετρος γῆς 11 μ ݲ Roeper (Hultsch, Abh. Ges. Gott. Ν. F. I 5 S. 8.
+393, 41): μ T? 13 das mittlere η nicht ganz sicher, mit dem über stehenden
+ε wie zu ξ verschmolzen Ἀπολώνιος Ρ 15 ἐκς] S. 43, 18 εκζ 16 εκζ]
+S. 43, 20 βκζ τοῦ δὲ Ρ 17 ζ ößer als sonst geschrieben 18 δφνδ]
+S. 43, 23 ݲ ݲ S. 43, 23 ݲ 22 ݲ ݲ Gö.</note>
+
+
+<pb n="42"/>
+ </div>
+</div>
+
+<div type="textpart" subtype="chapter" n="9">
+<div type="textpart" subtype="section" n="1"><p>Τὰ μὲν ἀπ᾿ ἀλλήλων διαστήματα τῶν κύκλων καὶ τῶν σφαιρῶν
+βάθη τε ὑπὸ τοῦ Ἀρχιμήδους ἀποδίδοται. Τοῦ δὲ ζῳδικοῦ
+τὴν περίμετρον λαμβάνει σταδίων δευτέρων ἀριθμῶν δ καὶ μυρι δψλαὥστε’
+συμβαίνειν τὴν ἐκ τοῦ κέντρου εὐθεῖαν ἄχρι τῆς ἐπιφανείας τῆς
+ἐσχάτης γῆς τὸ ἕκτον εἶναι τοῦ λεχθέντος ἀριθμοῦ, τὴν δὲ ἀπὸ τῆς ἐπιφανείας <lb n="5"/>
+τῆς γῆς, ἐφ’ ἧς βεβήκαμεν. ἄχρι τοῦ ζῳδιακοῦ, ἄρτι ῤηθέντος
+ἕκτον τοῦ ἀριθμοῦ, λεῖπον τέτρασι μυριάσι σταδίων, ὃ ἐκ τοῦ κέντρου
+- τῆς γῆς μέχρι τῆς ἐπιφανείας αὐτῆς. ἀπὸ τοῦ Κρόνου δὲ κύκλου ἐπὶ τὴν
+γῆς φησι τὸ διάστημα σταδίων δευτέρων ἀριθμῶν εἶναι μονάδας δύο
+καὶ μυρι βσξθ καὶ μονάδας βψια. ἀπὸ τοῦ δὲ τοῦ Διὸς κύκλου ἐπὶ <lb n="10"/>
+γῆς σταδίων β ἀριθμῶν μονα ݲ καὶ μυρι σοβ καὶ μονάδας ݲ
+δ
+ἀπὸ δὲ τοῦ Πυρόεντος κύκλου ἐπὶ γῆν δευτέρων ἀριθμῶν μονα μίαν
+ καὶ μυρι ݲ  <milestone unit="altpage2" n="f. 6v"/> καὶ μονα ݲ ἀφ’ ἡλίου ἐπὶ γῆν δευτέρων ἀριθμῶν
+μονα μίαν καὶ μυρι ݲ καὶ μονάδας δυνδ. ἀπὸ δὲ τοῦ Στίλβοντος
+ἐπὶ τὴν γῆν μυρι ݲ μονάδας ησνθ, ἀπὸ δὲ Ἀφροδίτης <lb n="15"/>
+ἐπὶ γῆς μυρι ݲ μονα ερξ.</p>
+ </div>
+</div>
+
+<div type="textpart" subtype="chapter" n="10">
+<div type="textpart" subtype="section" n="1"><p>Περὶ σελήνης δὲ ἐλέχθη τὸ πρότερον. τὰ μὲν οὖν ἀποστήματα
+κοὶ βάθη τῶν σφαιρῶν οὕτως Ἀρχιμήδης ἀποδίδωσιν, ἑτέρως
+δὲ ὑπὲρ αὐτῶν Ἱππάρχῳ εἴρηται καὶ ἑτέρως Ἀπολλωνίῳ τῷ μαθηματικῷ.
+ἡμῖν δὲ ἐξαρκεῖ τῇ Πλατωνικῇ δόξῃ ἑπομένοις διπλάσια <lb n="20"/>
+μὲν καὶ τριπλάσια οἴεσθαι τῶν πλανωμένων τὰ ἀπ’ ἀλλήλων διαστήματα·
+σῴζεται γὰρ οὕτως ὁ λόγος τοῦ καθ’ ἁρμονίαν συγκεῖσθαι τὸ
+ πᾶν ἐν λόγοις συμφώνοις κατὰ ταῦτα τὰ ἀποστήματα.</p></div>
+
+<div type="textpart" subtype="section" n="2">
+<p>οἱ δ᾿ ἐκτεθέντες
+ὑπὸ Ἀρχιμήδους ἀριθμοὶ καὶ ὑπὸ τῶν ἄλλων περὶ τῶν ἀποστημάτων
+λεγόμενοι λόγοι εἰ μὴ ἐν συμφώνοις εἶεν λόγοις, τουτέστι <lb n="25"/>
+τοῖς ὑπὸ Πλάτωνος εἰρημένοις διπλασίοις καὶ τριπλασίοις, ἔξω δὲ
+συμφωνιῶν εὑρισκόμενοι, οὐκ ἂν σῴζοιεν τὸ καθ’ ἁρμονίαν κατεσκευδευτέρων
+<note type="footnote">3 ἀριθμῶν] s. Archimedes, Arenarius III — —22 Macrobius
+a. a. 0. ΙΙ 3, 13. 14: Et Archimedes quidem stadiorum numerum deprehendisBe
+se credidit, quibus a terrae superficie luna distaret (folgen die anderen Planeten)
+. . . . quae tarnen Arcbimedis dimensio a Platonicis repudiata est quasi dupla et
+tripla intervalla non servans. Er setzt eine archimedische Liste der Entfernungen,
+wie Hipp, sie hat, voraus</note>
+<note type="footnote">2 τε Miller: δὲ V 4 κέντρου]. + τῆς γῆς Stern bei ö. 5 γῆς &gt; Miller
+τὸν ö. τοῦ Ρ 6 ῥηθέντος ö.: ῥηθὲν Ρ 9 ἀριθμῶν εἶναι Miller: ἀριθμᾶσθαι
+Ρ μονὰς Ρ 10 μονὰς Ρ 11 Miller gibt falsch σοζ als Text von Ρ
+καὶ μονάδες Ρ 20 δόξα Ρ 22 οὖτος Ρ 23 ἀποστεμάτων, η über ε übergeschr.
+Ρ</note>
+
+
+<pb n="43"/>
+ἀσθαι τὸ πᾶν·</p></div>
+
+<div type="textpart" subtype="section" n="3">
+<p>οὐ γὰρ πιθανὸν οὐδὲ δυνατὸν ἄλογά τε καὶ ἔξω συμφωνιῶν καὶ ἐναρμονίων λόγων εἶναι αὐτῶν τὰ ἀποστήματα, πλὴν
+ἴσως σελήνης μόνης ἐκ τῶν λείψεων καὶ τῆς σκιᾶς τῆς γῆς περὶ ἧς
+μόνης καὶ πιστεύσαι τις ἂν Ἀρχιμήδῃ ἀποστάσεως, τουτέστι τῆς σεληνιακῆς
+<lb n="5"/> ἀπὸ γῆς· ταύτην δὲ λαβοῦσι ῥᾴδιον ἔσται κατὰ τὸ Πλατωνικὸν
+αὔξοντα κατὰ τὸ διπλάσιον καὶ τριπλάσιον, ὡς ἀξιοῖ Πλάτων,
+καὶ τὰ λοιπὰ ἀποστήματα ἀριθμῷ περιλαβεῖν.</p></div>
+
+<div type="textpart" subtype="section" n="4">
+<p>εἰ δὴ κατὰ τὸν Ἀρχιμήδην ἀπὸ τῆς ἐπιφανείας τῆς γῆς ἡ σελήνη ἀφέστηκε σταδίων μυρι
+φνδ σταδίους δρλ, ῥᾴδιον τούτους τοὺς ἀριθμοὺς αὔξοντας κατὰ τὸ
+<lb n="10"/> διπλάσιον καὶ τριπλάσιον καὶ τὰ τῶν λοιπῶν εὑρεῖν διαστήματα, ὡς
+μιᾶς μοίρας λαμβανομένης τοῦ τῶν σταδίων ἀριθμοῦ οὓς ἡ σελήνη
+τῆς γῆς ἀφέστηκεν. <milestone unit="altpage1" n="5 f. 7r"/>  ὅτι δὲ οἱ λοιποὶ ἀριθμοὶ οἱ ὑπ’ Ἀρχιμήδους 
+περὶ τῆς ἀποστάσεως τῶν πλανωμένων λεγόμενοι οὐκ ἐν συμφώνοις
+λόγοις, ῥᾴδιον γνῶναι, πῶς ἔχουσι πρὸς ἀλλήλους καὶ ἐν τίσι λόγοις
+<lb n="15"/> εἰσὶ κατανοήσαντας· μὴ εἶναι δὲ ἐν ἁρμονίᾳ ταῦτα τοῦ καθ’ ἁρμονίαν
+συνεστῶτος κόσμου ὄντα μέρη ἀδύνατον. τοῦ μὲν δὴ πρώτου ἀριθμοῦ
+ὃν ἀφέστηκεν ἡ σελήνη τῆς γῆς ὄντος μυρι ݲ μονάδων ݲ ὁ
+δεύτερος ἀριθμὸς ὃν ἀφέστηκεν ἥλιος τῆς σελήνης ὢν μυρι ݲ
+μονα βξε ἐν λόγῳ ἐστὶ πλείονι ἢ ἐννεαπλασίῳ. πρὸς δὲ τοῦτον ὁ
+<lb n="20"/> ἀνωτέρω ἀριθμὸς ὢν μυρι ݲ μονα ݲ, ἐν λόγῳ ἐστὶ &lt;ἐλάττονι
+ἡμίσει. πρὸς δὲ τοῦτον ὁ ἀνωτέρω ἀριθμὸς ὢν μυριάδων ݲ μονάδων, <lb n="6"/>
+ζρξε ἐν λόγῳ ἐστὶ&gt; πλείονι ἢ διπλασίῳ. πρὸς δὲ τοῦτον
+ἀνωτέρω ἀριθμὸς ὢν μυρι δνδ, μονάδων ݲ ἐν λόγῳ ἔσται ἐλάττονι
+ἢ ἐπιτετάρτῳ, πρὸς δὲ τοῦτον ὁ ἀνωτέρω ἀριθμὸς ὢν μυρι ݲ
+<lb n="25"/> μονάδων ݲ ἐν λόγῳ ἐστὶ πλείονι ἢ ἡμίσει. πρὸς δὲ τοῦτον ὁ ἀνωτάτω
+ἀριθμὸς ὢν μυρι ݲ μονα Με ἐν λόγῳ ἐστὶ ἐλάττονι ἢ
+διπλασίω.</p>
+</div>
+</div>
+
+<div type="textpart" subtype="chapter" n="11">
+<div type="textpart" subtype="section" n="1"><p>Οὑτοι δὴ οἱ λόγοι ὅ τε πλείων ἢ &lt;ἐννεαπλάσιος καὶ&gt; ἐλάττων 1
+ἢ ἥμισυς καὶ πλείων ἢ διπλάσιος καὶ ἐλάττων ἢ ἐπιτέταρτος
+<note type="footnote">
+16ff H. hat hier nicht an die Entfernungen des Archimedes den ßstab
+platonischer ältniszahlen (Macrobius II 3, 14) angelegt, sondern nur constatiert,
+ß die Zahlen nicht in einander aufgehen</note>
+<note type="footnote">1 τε Miller: δὲ Ρ 2 ἀποστέματα Ρ 6 αὔξοντα We. (S. 44, 8): αὐτὸ τὰς Ρ
+7 ἀποστέματα Ρ ἀριθμῷ ö.: ἀριθμῶν Ρ 13 οὔκ &lt;εἰσιν&gt; ? Miller 18 βοσ Ρ
+19 πλείονι Miller: πλεῖον Ρ ἐννεαπλασίῳ ö.: ἔλασσον Ρ 20 — 22 &lt; &gt; Stern bei
+η —
+ö., vgl. S. 41, 17 22 πλείοσιν Ρ τοῦτο Ρ 24 ἐπιτετάρτῳ] ἐπὶ δ Ρ βηζ
+Ρ (nicht βηξ), η aus dem ihm ähnlichen κ verschr., s. S. 41, 19 25 τούτω Ρ
+28 πλείω Ρ &lt; &gt; ö. 29 ἐπὶ δοσ Ρ</note>
+
+
+<pb n="44"/>
+καὶ πλείων ἢ ἥμισυς καὶ ἐλάττων ἢ διπλάσιος ἔξω πασῶν εἰσι συμφωνιῶν,
+ἐξ ὧν οὐκ &lt;ἂν&gt; ἐναρμόνιόν τι καὶ σύμφωνον σύστημα
+ὁ δ᾿ ἅπας κόσμος καὶ τὰ τούτου μέρη κατὰ πάντα ὁμοίως ἐναρμονίως
+ καὶ συμφώνως σύγκειται.</p></div>
+
+<div type="textpart" subtype="section" n="2">
+<p>οἱ δὲ ἐναρμόνιοι καὶ σύμφωνοι
+λόγοι σῴζονται καθάπερ προειρήκαμεν, τοῖς διπλασίοις καὶ τριπλασίοις <lb n="5"/>
+διαστήμασιν. εἰ δὴ πιστὸν τὸν Ἀρχκιμήδην ἡγησόμεθα ἐν μόνῳ
+ τῷ πρώτῳ ἀποστήματι τῷ ἀπὸ σελήνης μέχρι γῆς,</p></div>
+
+<div type="textpart" subtype="section" n="3">
+<p>ῥᾴδιον καὶ τὰ
+λοιπὰ κατὰ τὸ διπλάσιον καὶ τριπλάσιον αὔξοντα εὐρεῖν. ἔστω δὴ
+κατὰ τὸν Ἀρχιμήδην τὸ ἀπὸ γῆς μέχρι σελήνης ἀπόστημα σταδίων
+μυριάδων ݲ μονάδων δρλ, ἔσται μὲν δὴ τούτου διπλάσιος ἀριθμὸς <lb n="10"/>
+ σταδίων ὧν ἀφέστηκεν  <milestone unit="altpage2" n="f. 7v"/>  ὁ ἥλιος τῆς σελήνης μυρι ݲ καὶ ησξ,
+ἀπὸ δὲ τῆς γῆς ἀφέστηκεν ὁ ἥλιος σταδίων &lt;μυριάδας&gt; αχξγ καὶ
+καὶ Ἀφροδίτη δὲ ἀφέστηκεν ἀπὸ μὲν ἡλίου σταδίων μυρι αχξγ καὶ
+σταδίους ΑΒΒREV.</p>
+</div>
+
+<div type="textpart" subtype="section" n="4">
+  <p>ἀπὸ δὲ γῆς μυρι ݲ σταδίους ݲ Ἑρμῆς δὲ
+Ἀφροδίτης μὲν ἀφέστηκε σταδίων μυριάδων βσιζ σταδίων ݲ ἀπὸ <lb n="15"/>
+δὲ γῆς μυριάδων ݲ πεντακόσια μδ σταδίους ݲ. Ἄρης δὲ Ἑρμοῦ μὲν
+ἀφέστηκε σταδίων μυρι δABBREVπθ σταδίους ζρο ἀπὸ δὲ γῆς μυρίας
+ μυριάδας καὶ φλγ,</p></div>
+
+<div type="textpart" subtype="section" n="5">
+<p>σταδίους ݲ Ζεὺς δὲ Ἄρεως μὲν ἀφέστηκε
+μυριάδας δυλε σταδίους ݲ ἀπὸ δὲ γῆς &lt;μυρίας&gt; μυρι καὶ
+σταδίους ݲ Κρόνος ἀπὸ μὲν Διὸς ἀφέστηκε σταδίων μυρίας μυριάδας <lb n="20"/>
+καὶ ݲ σταδίους ݲ ἀπὸ δὲ γῆς μυρίας μυριάδας #x003E; καὶ
+θABBREVλη, σταδίους ݲ</p>
+ </div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

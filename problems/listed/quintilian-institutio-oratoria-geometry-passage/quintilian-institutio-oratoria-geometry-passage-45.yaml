@@ -1,0 +1,35 @@
+id: quintilian-institutio-oratoria-geometry-passage-45
+title: Can a greater circuit enclose less ground?
+statement: There are convex polygons, the one of greater perimeter having smaller area; and over a bounded connected open plane region, the graph of a non-constant C^1 function has greater 2-dimensional Hausdorff measure than the flat copy of the region.
+kind: yes-no
+date:
+  earliest: 92
+  latest: 96
+  note: Composition date of the text (catalog quintilian-institutio-oratoria-geometry-passage). Written after Quintilian's retirement from teaching and published before the death of Domitian (96 CE).
+source:
+  text: quintilian-institutio-oratoria-geometry-passage
+  author: Marcus Fabius Quintilianus
+  work: Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy)
+  locus: I.10.45
+  citation: "Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy), I.10.45. Edition named in the catalog: Radermacher, L. (ed.) M. Fabi Quintiliani Institutionis oratoriae libri XII. Leipzig: Teubner, 1907-1935 (only pars prior, 1907, books I-VI, which holds this passage, is public domain; pars secunda, 1935, is not)."
+  witness: Carolingian manuscripts (9th century onward); a complete text was found by Poggio at St Gall in 1416.
+  original: |-
+    ergo etiam id fieri potest, ut maiore circuitu minor loci
+     amplitudo claudatur. haec in planis. nam in
+     collibus vallibusque etiam imperito patet plus soli esse quam caeli.
+  translation: Therefore it can even happen that a smaller area of ground is enclosed by a greater circuit. This holds in plane figures; for on hills and valleys it is plain even to the unskilled that there is more ground than sky.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: follows from the text's examples (e.g. 15 by 5 vs a square of side 9); a curved surface has more area than its projection"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u32.c39
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The hills-and-valleys clause is a claim about the world and is not stated. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main dropped the hills clause (R9: state its mathematics) and narrowed to rectangles (R3); blind compares unnormalized Hausdorff H^2 with Lebesgue area, which is off by 4/pi, so neither; hills clause unproved (no area formula). A fresh independent statement is still needed.'

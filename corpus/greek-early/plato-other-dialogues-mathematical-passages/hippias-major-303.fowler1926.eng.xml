@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Hippias Major</title>
+<author>Plato</author>
+	<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Harold North Fowler</editor>
+			<editor>Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1926</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">4</biblScope>
+		</monogr>
+		<ref target="https://hdl.handle.net/2027/uva.x000303015?urlappend=%3Bseq=351%3Bownerid=27021597769027172-363">HathiTrust</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+	
+	<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+		
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Hippias</persName></person>
+	</particDesc>
+</profileDesc>
+		
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-07-10" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+    <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg025.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg025.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Fowler's English translation of the same pages (Plato (attributed), Hippias Major, Stephanus page 303 (303a-e: two things each odd may together be even, two irrationals may together be rational or irrational, 303b-c)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg025/tlg0059.tlg025.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="303">
+
+<said who="#Socrates"><label>Soc.</label> <p>Then it is not by that which does not belong to each that each of them is beautiful;  for <q type="emph">both</q> does not belong to each;  so that it is possible,  according to our hypothesis, to say that they both are beautiful, but not to say that each is so; <milestone unit="page" resp="Stephanus" n="303"/><milestone unit="section" resp="Stephanus" n="303a"/> or what shall we say?  Is that not inevitable?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>It appears so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Shall we say, then, that both are beautiful, but that each is not?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>What is to prevent?</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>This seems to me, my friend, to prevent, that there were some attributes thus belonging to individual things, which belonged, we thought, to each, if they belonged to both, and to both, if they belonged to each—I mean all those attributes which you specified. <note anchored="true" resp="Loeb">See 300 E., 301 A.</note> Am I right?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But those again which I specified <note anchored="true" resp="Loeb">See 301 E, 302 A.</note> did not;  and among those were precisely <q type="emph">each</q> and <q type="emph">both.</q>  Is that so?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>It is.
+</p></said> <milestone unit="section" resp="Stephanus" n="303b"/> 
+
+<said who="#Socrates"><label>Soc.</label> <p>To which group, then, Hippias, does the beautiful seem to you to belong?  To the group of those that you mentioned?  If I am strong and you also, are we both collectively strong, and if I am just and you also, are we both collectively just, and if both collectively, then each individually so, too, if I am beautiful and you also, are we both collectively beautiful, and if both collectively, then each individually?  Or is there nothing to prevent this, as in the case that when given things are both collectively even, they may perhaps individually be odd, or perhaps even, and again, when things are individually irrational quantities they may perhaps both collectively be rational, or perhaps irrational,
+<milestone unit="section" resp="Stephanus" n="303c"/> and countless other cases which, you know, I said appeared before my mind? <note anchored="true" resp="Loeb">See 300 C.</note>  To which group do you assign the beautiful?  Or have you the same view about it as I?  For to me it seems great foolishness that we collectively are beautiful, but each of us is not so, or that each of us is so, but both are not, or anything else of that sort.  Do you choose in this way, as I do, or in some other way?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>In this way, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>You choose well, Hippias, that we may be free from the need of further search;
+<milestone unit="section" resp="Stephanus" n="303d"/> for if the beautiful is in this group, that which is pleasing through sight and hearing would no longer be the beautiful.  For the expression through sight and hearing makes both collectively beautiful, but not each individually;  and this was impossible, as you and I agree.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Yes, we agree.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>It is, then, impossible that the pleasant through sight and hearing be the beautiful, since in becoming beautiful it offers an impossibility.</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>That is true.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p><q type="spoken">Then tell us again,</q> he will say, <q type="spoken">from the beginning,
+<milestone unit="section" resp="Stephanus" n="303e"/> since you failed this time;  what do you say that this ’beautiful,’ belonging to both the pleasures, is, on account of which you honored them before the rest and called them beautiful?</q>  It seems to me, Hippias, inevitable that we say that these are the most harmless and the best of pleasures, both of them collectively and each of them individually;  or have you anything else to suggest, by which they excel the rest?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>Not at all;  for really they are the best.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p><q type="spoken">This, then,</q> he will say, <q type="spoken">you say is the beautiful, beneficial pleasure?</q>  <q type="spoken">It seems that we do,</q> I shall say;  and you?</p></said>
+
+<said who="#Hippias"><label>Hipp.</label> <p>I also.</p></said></div>
+</div></body></text>
+
+</TEI>

@@ -1,0 +1,32 @@
+id: natyasastra-prosody-metre-counts-nasta
+title: Does the nasta rule (halve; light if exact, else add one, halve and heavy) give the metre with a given serial number?
+statement: For n-syllable metres and serial number k with 1 <= k <= 2^n, the nasta rule produces exactly line k - 1 (from 0) of the prastara.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 500
+  note: "Composition date of the text (catalog natyasastra-prosody-metre-counts). Wikipedia summarizes the scholarly estimates: Lidova dates the first complete compilation to between 200 BCE and 200 CE, and other estimates range from 500 BCE to 500 CE. Kane held that the text was altered and expanded between the 3rd and 8th centuries CE, and it was revised in 9th-century …"
+source:
+  text: natyasastra-prosody-metre-counts
+  author: Bharata (traditional attribution)
+  work: Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules
+  locus: NS 14.128-129
+  citation: "Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules, NS 14.128-129. Edition named in the catalog: Ramakrishna Kavi, M. and others (eds.) Natyasastra with the Commentary of Abhinavagupta. 4 vols. Gaekwad's Oriental Series 36, 68, 124, 145. Baroda: Oriental Institute, 1926-1964. The metre chapter (ch. 14, with the counts and variant readings) is in vol. 2 (GOS 68, 1934)."
+  witness: Manuscripts of several recensions, which differ in chapter numbering (not individually checked here). The work was commented on by Abhinavagupta in Kashmir (Abhinavabharati, c. 1000 CE).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard Pingala nasta rule (binary expansion) Checked in Lean (OldestOpen.Listed.r3u51.c19_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u51.c19
+  resolution: OldestOpen.Listed.r3u51.c19_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "wording terse; read with the standard rule Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u51.c19_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

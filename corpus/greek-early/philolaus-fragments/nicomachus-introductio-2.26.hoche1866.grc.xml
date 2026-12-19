@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">    
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἀριθμητικὴ εἰσαγωγή</title>
+	<author>Nicomachus of Gerasa</author>
+<editor>Richard Hoche</editor>
+ <funder>Harvard Library Arcadia Fund</funder>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <persName xml:id="DDD">Digital Divide Data</persName>
+  <resp>Corrected and encoded the text</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Gregory Crane</persName>
+  <resp>Editor-in-Chief, Perseus Digital Library</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Matt Munson</persName>
+  <resp>Project Manager (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Annette Gessner</persName>
+  <resp>Project Assistant (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Thibault Clérice</persName>
+  <resp>Lead Developer (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Bruce Robertson</persName>
+  <resp>Technical Advisor</resp>
+ </respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>Harvard College Library</authority>
+<idno type="filename">tlg0358.tlg001.1st1K-grc1.xml</idno>
+<availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+</availability>
+<date>2016</date>
+<publisher>Harvard College Library</publisher>
+<pubPlace>United States</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Introductio arithmetica</title>
+  <editor>
+	<persName>
+	 <name>Richard Hoche</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0358">Nicomachus of Gerasa</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1866</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/details/autolycidesphaer00autouoft">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+ <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+   <refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+  <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+ </refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+	<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (philolaus-fragments): Nicomachus of Gerasa, Introductio arithmetica II 26 (R. Hoche, Leipzig: Teubner, 1866, pp. 134-136), copied verbatim from First1KGreek data/tlg0358/tlg001/tlg0358.tlg001.1st1K-grc1.xml, with Hoche's apparatus as encoded there (note elements). The second paragraph (II 26.2, from p. 135.10) is Philolaus testimonium A24 Diels: some say the harmonic mean is so called 'following Philolaus' because it accompanies every geometrical harmony, and they call the cube a geometrical harmony, since it has 12 edges, 8 angles and 6 faces, and 8 is the harmonic mean of 6 and 12. The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div and the book II div (chapter n=2 in the OGL encoding) are copied from source lines 86, 87, 88 and 2758 and their closing tags were added; section 26 is copied verbatim from the source lines marked below. -->
+<text>
+<body>
+ <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0358.tlg001.1st1K-grc1">
+<div type="textpart" subtype="chapter" n="2">
+<!-- source lines 5007-5091 -->
+<div type="textpart" subtype="section" n="26"> <p>κϚ. Τὸ δὲ πρός τι ἐπέγνωμεν ἐν τῇ τοῦ ὄντος
+ἀνωτέρω φρασθείσῃ διαιρέσει τῆς ἁρμονικῆς ἴδιον
+θεωρίας, ἀλλὰ καὶ οἱ μουσικοὶ τῶν ἐν ἁρμονίᾳ συμιφωνιῶν
+λόγοι ἐν ταύτῃ μᾶλλον εὑρίσκονται τῇ μεσότητι·
+στοιχειωδέστατος μὲν ὁ διὰ τεσσάρων ἐν ἐπιτρίτῳ <lb n="5"/>
+λόγῳ, ὡς δ πρὸς γ, ὅρος πρὸς ὅρον ἐν τῷ
+κατὰ τὸν διπλάσιον ὑποδείγματι ἢ διαφορὰ πρὸς
+διαφορὰν ἐν τῷ κατὰ τὸν τριπλάσιον, τοῦ γὰρ Ϛ
+πρὸς β ἢ πάλιν τοῦ Ϛ πρὸς γ αὗται αἱ διαφοραί·
+μετὰ δὲ τοῦτον εὐθύς ὁ διὰ πέντε ὑπάρχων ἡμιόλιος <lb n="10"/>
+τοῦ γ πρὸς β ἢ πάλιν τοῦ Ϛ πρὸς δ, ὅρου πρὸς ὅρον·
+εἶτα τούτων ἀμφοτέρων σύστημα τοῦ τε ἡμιολίου
+καὶ τοῦ ἐπιτρίτου ὁ διὰ πασῶν ἐφεξῆς αὐτοῖς κείμενος,
+ἐν διπλασίῳ ὑπάρχων λόγῳ, ὡς ϛ πρὸς γ ἐν
+ἀμφοτέροις ὑποδείγμασιν, ὅρος πρὸς ὅρον· ἢ ὁ ἐπὶ <lb n="15"/>
+τούτῳ διὰ πασῶν ἅμα καὶ διὰ πέντε, τριπλάσιον
+σώζων ἀμφοτέρων ἄμα τὸν λόγον, σύστημα ὑπάρχων
+διπλασίου ἄμα καὶ ἡμιολίου, ὥςπερ τοῦ Ϛ πρὸς β,
+ὅρου πρὸς ὅρον, ἐν τῷ κατὰ τὸν τριπλάσιον ὑποδείγματι,
+<note type="footnote">XXVI. lo. Phil. rec. I, ρα—ρζ; rec. ll, ξα. — Iambl.
+p. 152—157. — Boëth. lI. 37. — Scholia cod. Ciz.</note>
+<note type="footnote">XXVI. 1. Ὁ δὲ P — 2. ἀνώθερον ἀνώτερον SH
+— 3. μουσική G — 4. μάλιστα CSH — μεσότητι] ὥςτε καὶ
+διὰ ταῦτ᾿ ἂν εὐλόγως ἁρμονικὴ ὀνομάζοιτο add. C — 5.
+στοιχειωδέστατοι H — τεσσάρων] ὢν add. C — 6. λόγῳ]
+ὄντες add. — 7. ἢ] ἡ — 8. τὸν τριπλ. scripsi pro
+τὸ τρ. — 9. 11. πάλιν bis on. S — 12. εἶτα] εἷ G —
+12. 13. τοὺ τε . . . ἐπιτρίτου om. CH — 13. αὐτὸς G —
+5. παραδείγμασιν C, in mrg. ὑποδ. — Ὅροις πρ. ὅρ. P
+ὅρου πρ. ὅρ. CSH — ἡ ὁ] ὁ δὲ εἶτα ὁ H — 16. τού-
+των — διὰ πεμπτόν G — τριπλ.] διπλάσιον σώζων λό-
+γον G — 17. σώζ. τὸν λόγον ἀμφοτέρου τῶν λόγων C
+18. ἅμα post διπλ. om. SH — 19. πρὸς ὅρον Ast. recte adpa- 
+didit, qui cur ὅρον pro ὅρου ex cod. S receperit, non adpa-
+ret. ὅρων H — διπλάσιον G1</note>
+
+<pb n="135"/>
+καὶ πάλιν διαφορὰς πρὸς διαφορὰν ἐν τῷ αὐτῷ,
+ἐν δὲ τώ κατὰ τὸν διπλάσιον ὅρου μεγίστου πρὸς
+διαφορὰν αὐτοῦ καὶ τοῦ μέσου ἢ διαφορᾶς τῶν
+ἄκρων πρὸς διαφορὰν τῶν ἐλαττόνων· τελευταῖον
+<lb n="5"/> δὲ καὶ μέγιστον σύμφωνον τὸ λεγόμενον δὶς διὰ
+πασῶν ὡςανεὶ δὶς διπλάσιον, ἁπάρχον δὲ ἐν λόγῳτετραπλασίῳ,
+ὡς ὁ μέσος ὄρος τῆς ἐν διπλασίοις πρὸς τὴν
+<note type="marginal">P</note> <lb n="72"/> τῶν ἐλαττόνων διαφορὰν ἢ ἡ τῶν ἄκρων διαφορὰ
+τῆς ἐν τριπλασίοις πρὸς τὴν τῶν ἐλαττόνων.</p>
+<lb n="10"/> <p>Τινὲς δὲ αὐτὴν ἁρμονικὴν καλεῖσθαι νομίζουσιν <lb n="2"/>
+ἀκολούθως Φιλολάῳ ἀπὸ τοῦ παρέπεσθαι πάσῃ γεωμετρικῇ
+ἁρμονίᾳ, γεωμετρικὴν δὲ ἁρμονίαν φασὶ τὸν
+κύβον ἀπὸ τοῦ κατὰ τὰ τρία διαστήματα ἡρμόσθαι
+ἰσάκις ἶσα ἰσάκις· ἐν γὰρ παντὶ κύβῳ ἥδε ἡ μεσότης
+<lb n="15"/> ἐνοπτρίζεται, πλευραὶ μὲν γὰρ παντὸς κύβου εἰσὶν ιβ,
+γωνίαι δὲ η, ἐπίπεδα δὲ Ϛ· μεσότης ἄρα ὁ η τῶν Ϛ καὶ
+τῶν ιβ κατὰ τὴν ἁρμονικήν· ὡς γὰρ οἱ ἄκροι πρὸς
+ἀλλήλους, οὕτως ἡ τοῦ μεγίστου παρὰ τὸν μέσον
+διαφορὰ πρὸς τὴν τοῦ μέσου παρὰ τὸν ἐλάχιστον
+<lb n="20"/> διαφοράν, καὶ πάλιν ὁ μέσος ἄλλῳ μὲν ἑαυτοῦ μέρει
+μείζων ἐστὶ τοῦ ἐλάττονος, ἄλλῳ δὲ ἐλάττων τοῦ
+μείζονος, ἐνὶ μέντοι καὶ τῷ αὐτῷ αὐτῶν τῶν ἄκρων
+μέρει καὶ μείζων καὶ ἐλάττων ὑπάρχει· καὶ ἑτέρως
+<note type="footnote">2. διπλάσιον] ὑποδείγματι add. H — 4. πρὸς διαφο-
+ρὰς G -ὰς P — 6. ὑπάρχων GP — 7. τῆς ἐν διπλ.] ἁρ-
+μονίας intellegendum esse docet Io. Phil. I, ρ. τοῦ ἐν δι-
+πλασίῳ scil. παραδείγματος Ast. — 7. 8. τὴν ἐλάττονα H—
+8. διαφορν] τοῦ τε ἐξ ἡμιολίου καὶ τοῦ ἐξ ἐπιτρίτου add.
+GP τοῦ ἐξ ἡμ. καὶ ἐπιτρ. CSH, quae librariorum incuria
+ex scholio quodam in textum inrepsisse adparet; ignorant
+Io. Phil. et Boëth. — ἡ om. P — 9. τοῦ ἐν τριπλασίῳ Ast.
+— 13. τὰ om. SH — τρία om. P — ὁρμᾶσθαι S — 14.
+ρεσότης] πάντως add. S — 21. μεῖζον G — ἐλαχίστου . . .
+ἐλάχιστος S —</note>
+
+<pb n="136"/>
+οἱ ἄκροι συντεθέντες καὶ ὑπὸ τοῦ μέσου πολυπλασιασθέντες
+διπλάσιονἀποτελοῦσι τοῦ ὑπὸ τῶν ἄκρων
+πρὸς ἀλλήλους γινομένου· καὶ ἡ μὲν διὰ τεσσάρων
+ἐστὶ τοῦ η πρὸς τὸν Ϛ, ἐπίτριτος γάρ, ἡ δὲ διὰ πέντε
+τοῦ ιβ πρὸς τὸν η, ἡμιόλιος γάρ, ἡ δὲ διὰ πασῶν <lb n="5"/>
+ἀμφοῖν οὖσα σύστημα ἡ τοῦ ιβ πρὸς τὸν Ϛ, διπλασία
+γὰρ, ἡ δὲ διὰ πασῶν ἄμα καὶ διὰ πέντε τριπλάσιος
+οὖσα ἡ τῶν ἄκρων διαφορὰ ὑπάρχει πρὸς τὴν τῶν
+ἐλαττόνων, ἡ δὲ δὶς διὰ πασῶν ὁ μέσος ὅρος πρὸς
+τὴν ἑαυτοῦ καὶ τοῦ ἐλάττονος διαφοράν· οἰκειοτάτως <lb n="10"/>
+ἄρα ἁρμονικὴ προςωνομάσθη.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

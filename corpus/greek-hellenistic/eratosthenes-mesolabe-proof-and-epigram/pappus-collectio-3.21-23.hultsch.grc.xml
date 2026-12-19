@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Synagoge</title>
+                <editor>Friedrich Hultsch</editor>
+                <author xml:lang="lat">Pappus Alexandrinus</author>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig) 2015 - 2017</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg2032.tlg001.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2018</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Pappi Alexandrini collectionis quae supersunt</title>
+                            <editor>
+                                <persName>
+                                    <name>Friedrich Hultsch</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg2032" xml:lang="lat">Pappus Alexandrinus</author>
+                            <imprint>
+                                <publisher>Weidmann</publisher>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1876</date>
+                            </imprint>
+                            <biblScope unit="volume">1 of 3</biblScope>
+                            <!-- Volumes 2 and 3 still need to be added as they are part of this work. -->
+                        </monogr>
+                        <ref target="https://archive.org/stream/pappialexandrin00hultgoog#page/n33/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="book"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2032.tlg001.1st1K-grc1">
+<!-- Oldest Open excerpt (eratosthenes-mesolabe-proof-and-epigram): Pappus, Collection III, chapters 21-23 as numbered in the OGL file (Hultsch vol. I pp. 54-58): the two-mean-proportionals problem solved by instruments, 'ἐν τῷ Ἐρατοσθένους μεσολάβῳ', the announcement of four constructions beginning with the Eratosthenean, and Pappus's account of that construction; divs copied verbatim from OGL First1KGreek tlg2032.tlg001.1st1K-grc1.xml (OGL book div 2 = Collection Book III); the rest of the work is omitted. -->
+<div type="textpart" subtype="book" n="2">
+<pb n="54"/>
+<div type="textpart" subtype="chapter" n="21">
+                        <p>21 τοιαύτης δὴ τῆς διαφορᾶς τῶν προβλημέτων οὔσης οἱ παλαιοὶ γεωμέτραι τὸ
+                            προειρημένον ἐπὶ τῶν δύο εὐθειῶν πρόβλημα τῇ φύσει στερεὸν ὑπάρχον οὐχ
+                            οἷοί τʼ ἦσαν κατασκευάζειν τῷ γεωμετρικῷ λόγῳ κατακολουθοῦντες, <lb
+                                n="25"/> ἐπεὶ μηδὲ τὰς τοῦ κώνου τομὰς ῥᾴδιον ἐν ἐπιπέδῳ γράφειν ἦν
+                                <del>ὡς δεῖ δύο δοθεισῶν εὐθειῶν ἀνίσων δύο μέσας ἀνάλογον λαβεῖν ἐν
+                                συνεχεῖ ἀναλογίᾳ</del>, τοῖς δὲ ὀργάνοις μεταλαβόντες αὐτὸ θαυμασίως
+                            εἰς χειρουργίαν καὶ κατασκευὴν ἐπιτήδειον ἤγαγον, ὡς ἔστιν ἰδεῖν
+                                <del>ἀπὸ τῶν φερομένων <lb n="30"/> αὐτοῖς συνταγμάτων, λέγω
+                                δʼ</del> ἐν τῷ Ἐρατοσθένους μεσολάβῳ <note type="footnote">1. τὰ] τά
+                                τε coni, Hu 18. εἰς τὴν γένεσιν ABS, εἰς τὴν κατασκευὴν Co, corr. Hu
+                                19, βεβιασμένην AS, sed litterae βεβι vix perspicuae in A,
+                                μεταπλασμένην B, κατασκευασμένην cod. Paris, 2369, transmutabilom Co
+                                20. τυγχά ////////////// καὶ Α τυγ. .......... καὶ B1, τυγχάνουσιν
+                                αἱ ...... καὶ B3, τυγχάνουσι ....... καὶ S, ἕλικες add. Co
+                                κοχλοεισυμφώνως</note>
+                            <pb n="56"/> καὶ τοῖς Φίλωνος καὶ Ἥρωνος μηχανικοῖς <del status=" error"
+                                >ἢ καταπαλτικοῖς</del>. οὗτοι γὰρ ὁμολογοῦντες στερεὸν εἶναι τὸ
+                            πρόβλημα τὴν κατασκευὴν αὐτοῦ μόνον ὀργανικῶς πεποίηνται <del>συμφόνως
+                                Ἀπολλωνίῳ τῷ Περγαίῳ ὃς καὶ τὴν ἀνάλυσιν αὐτοῦ πεποίηται διὰ τῶν τοῦ
+                                κώνου τομῶν, καὶ ἄλλοι διὰ <lb n="5"/> τῶν Ἀρισταίου τόπων στερεῶν,
+                                οὐδεὶς δὲ διὰ τῶν ἰδίως ἐπιπέδων καλουμένων</del>, Νικομήδης δὲ
+                            λέλυκε διὰ κοχλοειδοῦς γραμμῆς, διʼ ἧς καὶ τὴν γωνίαν ἐτριχοτόμησεν.</p>
+                    </div>
+<div type="textpart" subtype="chapter" n="22">
+                        <p>22 ἐκθησόμεθα οὖν τέσσαρας αὐτοῦ κατασκευάς μετά τινος ἐμῆς ἐπεξεργασίας,
+                            ὧν πρώτην μὲν τὴν Ἐρατοσθένειον, δευτέραν <lb n="10"/> δὲ τὴν τῶν περὶ
+                            Νικομήδη, τρίτην δὲ τὴν τῶν περὶ Ἥρωνα μάλιστα πρὸς τὰς χειρουργίας
+                            ἁρμόζουσαν τοῖς ἀρχιτεκτονεῖν βουλομένοις, καὶ τελευταίαν τὴν ὑφ’ ἡμῶν
+                            ἀνευρημένην. <del>στερεοῦ γάρ παντὸς ἕτερον στερεόν, ὅμοιον τῷ δοθέντι,
+                                κατασκευάζεται πρὸς τὸν δοθέντα λόγον, ἐὰν δύο τῶν <lb n="15"/>
+                                δοθεισῶν εὐθειῶν δύο μέσαι κατὰ τὸ συνεχές ἀνάλογον ληφθῶσιν, ὡς
+                                Ἥρων ἐν μηχανικοῖς καὶ καταπαλτικοῖς.</del></p>
+                    </div>
+<div type="textpart" subtype="chapter" n="23">
+                        <p>23 Ἔστω οὖν πλινθίον πεπηγὸς τὸ ΑΒΓ&#8736;, καὶ ἐν αὐτῷ τρίγωνα ὀρθογώνια
+                            ἴσα τὰ ΑΕΘ ΜΖΚ ΝΗΛ ὀρθὰς ἔχοντα τάς πρὸς τοῖς Ε Ζ Η γωνίας, καὶ τὸ μὲν
+                            ΑΕΘ προσπεπηρὸς <lb n="20"/> μενέτω, τὸ δὲ ΜΖΚ τὴν κίνησιν ἐχέτω ἐπὶ τῶν
+                            ΑΒ Γ&#8736; κανόνων οὕτως ὥστε τὴν μὲν ΜΖ ἐπὶ τοῦ ΑΒ κανόνος φέρεσθαι
+                            ἔχοντος σωλῆνα διʼ ὅλου, τὴν δὲ κορυφὴν τὴν Κ <note type="footnote">4. —
+                                7. καλουμένων interpolatori tribuit Hu 7. λέλυκε Hu pro καὶ λόγων
+                                κοχλοειδοῦς A1 ante rasuram, κογχλοειδοῦς B1, κογχοειδοῦς A2B3S 8.
+                                γραμμῆς B et S correctus [incertum an a Scaligero), γραμμικῆς AS1}
+                                10. τὴν ante Ἐρατ. om. AΒ, add. S 11. τὴν περὶ τὸν νικομήδη S 14.
+                                στερεοῦ — 17. καταπαλτικοῖς] nec falsum est hoc theorema nec
+                                suspecta Heronis, qui citatur, auctoritas, tamen haec
+                                interpretamenti loco ab aliena man addita esse apparet 14. στερεοῦ
+                                παντὸς interpolator ex ἕτερον suspensa esse voluit (στερεοῦ γὰρ
+                                δοθέντος coniecerat Hu, στερεοῦ γὰρ παντὸς δεδομένου Co) 15. τῶν
+                                del. Hu 18. τὸ AB Γ&#8736; A, coniunx. BS 19. ἴσα A2 ex ῖ*α μζκ νηλ
+                                B3V2, ΜΖ ΚΜΗΛ Α, μζκ μηδ S. μζκ μηλ B1 20. τὰ πρὸς AB1, corr. B3S
+                                21. ἐπὶ om. AB1S, add. B4V2 V2 Co 23. σωλῆνα Sca, σωληνίσκον Hu,
+                                octo fere litterae eyanidae in A, laune in BS</note>
+                            <pb n="58"/> διὰ τοῦ Γ&#8736; κανόνος καὶ αὐτοῦ διʼ ὅλου τοῦ μήκους
+                            σεσωληνισμένου, παραπλησίως δὲ καὶ τὸ ΝΗΛ τρίγωνον ἐχέτω τὴν κίνησιν ἐπὶ
+                            τῶν ΑΒ Γ&#8736; κανόνων κατὰ τοὺς προειρημένους ὀχετούς. τούτων δὴ οὕτως
+                            ὑποκειμένων, ὅτε βούλοιτό τις κύβον κύβου διπλασίονα ποιῆσαι, διπλασίαν
+                            ἀπολαμβάνων <lb n="5"/> τὴν ΑΓ τῆς ΛΞ καὶ διιστὰς τὰ ΜΖΚ ΝΗΛ τρίγωνα;
+                            μέχρις ἂν κατʼ εὐθεῖαν γένηται τὰ Α Ξ σημεῖα ταῖς τῶν τριγώνων τομαῖς
+                            ταῖς Π Ο, ἐπιζεύξει τὴν ΑΠΟΞ συμπίπτουσαν τῇ Γ&#8736; κατὰ τὸ Ρ (τοῦτο
+                            γάρ κατʼ ἀνάγκην ὀφείλει ἐπακολουθεῖν), καὶ οὕτως τὸ προκείμενον αὐτῷ
+                                <lb n="10"/> συμβαίνει.</p>
+                        <p>Ἐπεὶ γάρ ἐστιν ὡς ἡ ΑΓ πρὸς ΠΘ, οὕτως ἡ ΑΡ πρὸς ΠΡ, καὶ ἡ ΑΘ πρὸς ΠΚ, καὶ
+                            ἡ ΘΡ πρὸς ΡΚ, καὶ ἡ ΠΘ πρὸς ΟΚ, καὶ ἡ ΠΡ πρὸς ΡΟ, καὶ ἡ ΠΚ πρὸς ΟΛ, καὶ
+                            ἡ ΚΡ πρὸς ΡΛ, καὶ ἡ ΟΚ πρὸς ΛΞ τῶν ΑΓ ΛΞ <lb n="15"/> ἄρα δύο μέσαι
+                            εἰσὶν αἱ ΠΘ ΟΚ κατὰ συνεχῆ ἀναλογίαν. καὶ ἔστι διπλασία ἡ ΑΓ τῆς ΛΞ·
+                            διπλάσιος ἄρα καὶ ὁ ἀπὸ τῆς ΑΓ κύβος τοῦ ἀπὸ τῆς ΠΘ κύβου. εἰ δʼ ἄλλον
+                            τινὰ λόγον ἔχει ὁ κύβος πρὸς τὸν κύβον, ἐκεῖνον τὸν λόγον ἔδει ἔχειν καὶ
+                            τὴν ΑΓ πρὸς ΛΞ καὶ τὰ λοιπά ὁμοίως <lb n="20"/> κατασκευάζειν. <del>καὶ
+                                ἐκ τούτου φανεφὸν ὅτε ἀδύνατόν ἐστι τὸ προκείμενον διὰ τῶν ἐπιπέδων
+                                λύεσθαι.</del></p>
+                    </div>
+</div>
+</div>
+        </body>
+    </text>
+</TEI>

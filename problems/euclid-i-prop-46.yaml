@@ -1,0 +1,45 @@
+id: euclid-i-prop-46
+title: Can a square be described on a given straight line?
+statement: |
+  Given a straight line AB, a square can be described on it: from A and B one can construct with straightedge and
+  compass points D and E such that ADEB has four sides equal to AB and four right angles (it may lie on either side
+  of AB).
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.46"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 46, enunciation, l. 1 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.46); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.46."
+  witness: null
+  original: |
+    ἀπὸ τῆς δοθείσης εὐθείας τετράγωνον ἀναγράψαι.
+  translation: |
+    On a given straight line to describe a square.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    "On a given straight line to describe a square" is the statement. "Having AB as a side" is what describing a
+    square on a line (ἀναγράφειν ἀπό) means, as in I.47, and a square is Def. 22: equilateral and right-angled.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.46 (construction), by I.11, I.3, I.31, I.34 and I.29 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid erects a
+    perpendicular at A (I.11), cuts off AD equal to AB (I.3), completes the parallelogram (I.31) and gets the
+    sides and angles from I.34 and I.29. As throughout Book I, he assumes that circles meet. The Lean proof
+    follows his plan.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop46
+  resolution: OldestOpen.Euclid.BookI.Prop46_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The two formalizations came out identical, so the equivalence check adds little here; the adversarial review
+  checked the statement directly.

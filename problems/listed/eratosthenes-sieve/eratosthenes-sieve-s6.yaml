@@ -1,0 +1,44 @@
+id: eratosthenes-sieve-s6
+title: Are the numbers of the row struck evenly by the measurers?
+statement: For n >= 1 some earlier measurer does not strike n; some number is struck by no two measurers; some by none; some by exactly one; some by two distinct.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.4 (Hoche p. 33)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.4 (Hoche p. 33). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    περισσῶν εὔτακτον προχώρησιν. ἐὰν οὖν σημείοις
+    τισὶν ἐπιστίξῃς τοὺς ἀριθμούς, εὑρήσεις τοὺς μεταλαμβάνοντας
+
+     τὸ μετρεῖν οὔτε ἅμα πάντας τὸν αὐτόν
+    ποτε μετροῦντας, ἔστι δὲ ὅτε οὐδὲ δύο τὸν αὐτόν,
+    οὔτε πάντας ἁπλῶς τοὺς ἐκκειμένους ὑποπίπτοντας
+    P
+     μέτρῳ τινὶ αὐτῶν, ἀλλὰ τινὰς μὲν παντελῶς διαφεύγοντας
+    τὸ μετρηθῆναι ὑφ᾿ οὑτινοςοῦν, τινὰς δὲ ὑπὸ
+
+     ἑνὸς μόνου μετρουμένους, τινὰς δὲ ὑπὸ δύο ἢ καὶ
+    πλειόνων. οἱ μὲν οὖν μηδαμῶς μετρηθέντες, ἀλλὰ
+  translation: If you mark the numbers with signs, you will find that those taking up the measuring never all measure the same one at once, sometimes not even two the same, and that not all the numbers set out fall under some measure of them, but some escape being measured by any at all, some are measured by one only, some by two or more.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary (e.g. 9 marked once, 15 twice, 11 never) Checked in Lean (OldestOpen.Listed.r3u16.c35_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c35
+  resolution: OldestOpen.Listed.r3u16.c35_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Witnesses: 11 (struck by none), 9 (by 3 only), 15 (by 3 and 5). Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main omitted \"sometimes not even two\" (R10) and its first clause was trivial (i = n); blind's first clause lets later numbers measure; encodings still differ (R10). A fresh independent statement is still needed."

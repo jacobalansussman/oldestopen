@@ -1,0 +1,50 @@
+id: hero-dioptra-c24-div
+title: How to divide a field into seven equal parts by parallel lines?
+statement: For every bounded measurable plane region F of positive area, every nonzero direction v, every n >= 1 and positive weights w_1..w_n, there are increasing levels t_0<...<t_n with F between the lines <x,v>=t_0 and <x,v>=t_n, and the strip of F between consecutive lines has area w_i/(sum w) times the area of F.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-dioptra). Chapter 35 computes the distance from Alexandria to Rome from the times of a lunar eclipse observed at both places; Neugebauer (1938) identified it with the eclipse of 62 CE, which is the basis for the modern dating of Hero. If chapter 35 is Hero's own, the treatise was written after 62 CE; but …
+source:
+  text: hero-dioptra
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, On the Dioptra
+  locus: ch. 24 (p. 266-268)
+  citation: "Hero of Alexandria, On the Dioptra, ch. 24 (p. 266-268). Edition named in the catalog: Venturi, G. B. Commentari sopra la storia e le teorie dell'ottica. Bologna, 1814 (Italian version). Read in dioptra.schoene-1903.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    μετρήσομεν. αὕτη δʼ ἡ μέτρησις εὔχρηστός ἐστιν, ὅταν
+    δέῃ καὶ διελεῖν τὸ χωρίον εἰς τὰ δοθέντα μέρη. δέον
+    γὰρ ἔστω διελεῖν αὐτὸ εἰς ἴσα μέρη ἑπτὰ διὰ παραλλήλων
+
+    εὐθειῶν. ἐμέτρησα οὖν τὸ χωρίον, καὶ ἔλαβον
+    τοῦ γενομένου τὸ ἕβδομον μέρος, ὥστε ἑκάστῳ μέρει
+    τοσοῦτον ἀπονέμειν· ἐμέτρησα οὖν τὸ ΚΑΛ χωρίον,
+    καὶ εἰ μὲν ἴσον ἐστὶν τῷ ἑβδόμῳ μέρει, ἔχομεν τὸ
+    ΚΑΛ χωρίον· εἰ δὲ μὴ, προστίθημι τῷ τοῦ ΚΑΛ
+
+    4 διά τε τῶν τραπεζίων: correxi 6 περιφερὶς 7 ὡσαυτὸς
+    8 μετρησωμεν 13 f. ἀπονέμειν 〈δεῖ〉 15 προστίθημι τὸ τοῦ
+
+     [pb 268]
+    τὸ τοῦ ΚΛΜΝ ἐμβαδόν· καὶ εἰ μὲν ἴσον εὑρεθείη
+    τῷ ἑβδόμῳ μέρει, ἔσται ἡ ΜΝ ἀφορίζουσα τὸ ἓν
+    τῶν μερῶν. εἰ δὲ μεῖον εὑρεθείη, δεήσει πάλιν προσθεῖναι
+    καὶ τὸ τοῦ ΜΝΞΟ ἐμβαδόν, ἄχρις ἂν …
+  translation: "This measurement is also useful when the field must be divided into given parts, e.g. into seven equal parts by parallel lines: I measured the field and took its seventh part; I measured KAΛ, and if it is not equal I add the area of KΛMN, and so on until it equals or exceeds the seventh part."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, using ch. 28 Checked in Lean (OldestOpen.Listed.r3u34.c07_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c07
+  resolution: OldestOpen.Listed.r3u34.c07_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main had no statement; blind's def also allows n=0 parts, where it is false (empty slab cannot hold a field of positive area). Added main def for any given parts (n>=1, seven equal parts being the example, R3/R13) and proved it by an intermediate-value argument. A fresh independent statement is still needed."

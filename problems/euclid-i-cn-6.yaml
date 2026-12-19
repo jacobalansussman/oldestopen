@@ -1,0 +1,52 @@
+id: euclid-i-cn-6
+title: "Are things which are halves of the same thing equal to one another?"
+statement: |
+  Things which are halves of the same thing are equal to one another, for each kind of magnitude in Book I (straight
+  lines, straight lines taken together, rectilineal angles, angles taken together, rectilineal figures by area): if
+  2x = z and 2y = z, then x = y. Here a straight line has two distinct ends; an angle is rectilineal (its arms do
+  not lie in a straight line) and is measured in radians; straight lines or angles 'taken together' are a nonempty
+  list of them, whose magnitude is the sum of their lengths or angles; a rectilineal figure is a nonempty finite
+  union of triangles, measured by its area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition range of the Elements (catalog euclid-elements). Heiberg brackets this sentence as a later addition, so it may be later than Euclid. Heath (note on I.37) reports Heiberg's view that it was interpolated at a very early date, before Theon (4th century CE)."
+source:
+  text: euclid-elements
+  author: "Unknown (an addition to the Elements, bracketed by Heiberg)"
+  work: Elements
+  locus: "I, Common Notion 6"
+  citation: "Euclid, Elements I, Common Notion 6. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 6, Perseus digital text, with Heiberg's brackets checked in the archive.org scan of the printed edition. English: our translation (T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155, translates only five common notions, not this one)."
+  witness: null
+  original: |
+    [καὶ τὰ τοῦ αὐτοῦ ἡμίση ἴσα ἀλλήλοις ἐστίν.]
+  translation: |
+    Things which are halves of the same thing are equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ τὰ τοῦ αὐτοῦ ἡμίση ἴσα ἀλλήλοις ἐστίν is literally 'things which are halves of the same thing are equal to
+    one another'. The grade is for the bracketed sentence and is credited to that text, not to Euclid.
+status: "true"
+proof:
+  citation: "No proof in the text (an interpolated axiom). Settled directly: if two halves of C were unequal, putting each together with itself would give unequal wholes, both equal to C; in the Euclidean plane ℝ², 2x = z and 2y = z give x = y, checked in Lean. The ordering and addition of segments, angles and polygons used are in D. Hilbert, Grundlagen der Geometrie (1899), trans. E. J. Townsend, The Foundations of Geometry (Chicago: Open Court, 1902), §§6-7 and §18."
+  year: null
+  note: |
+    Elements V.9 is not an independent proof, for the same reason as for Common Notion 5.
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion6
+  resolution: OldestOpen.Euclid.BookI.CommonNotion6_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg prints Common Notions 4-6 inside one pair of square brackets, as a later addition; the brackets around
+  this sentence in the quotation mark that it lies inside them. The Perseus digital text lacks them; they were
+  checked in the printed edition. Heath does not translate it. The translation is ours. Heiberg also brackets the
+  matching sentence τὰ δὲ τῶν ἴσων ἡμίση ἴσα ἀλλήλοις ἐστίν in I.37 and I.38, where triangles are halves of
+  parallelograms.
+
+  The second formalization's clauses for magnitudes taken together were added at the fix step, after its author had
+  seen the main statement, so for those clauses the proved equivalence is not independent evidence; the adversarial
+  review checked them directly against the text.

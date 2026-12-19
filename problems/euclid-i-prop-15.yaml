@@ -1,0 +1,41 @@
+id: euclid-i-prop-15
+title: "If two straight lines cut one another, are the vertical angles equal?"
+statement: |
+  If two straight lines AB and CD cut one another at E (E strictly inside both, the lines distinct), they make the
+  vertical angles equal: ∠AEC = ∠DEB and ∠CEB = ∠AED.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.15"
+  citation: "Euclid, Elements I.15, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 15, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν δύο εὐθεῖαι τέμνωσιν ἀλλήλας, τὰς κατὰ κορυφὴν γωνίας ἴσας ἀλλήλαις ποιοῦσιν.
+  translation: |
+    If two straight lines cut one another, they make the vertical angles equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is the translation. 'The vertical angles' (τὰς κατὰ κορυφὴν γωνίας) means both pairs, which Euclid
+    names (ΑΕΓ = ΔΕΒ, ΓΕΒ = ΑΕΔ).
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.15 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid applies I.13 twice, with Post. 4 and Common Notions 1 and 3; 'similarly' gives the second pair. The Lean
+    proof applies Mathlib's vertical angles theorem to each pair.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop15
+  resolution: OldestOpen.Euclid.BookI.Prop15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The porism after the proof is a separate entry (euclid-i-prop-15-porism).

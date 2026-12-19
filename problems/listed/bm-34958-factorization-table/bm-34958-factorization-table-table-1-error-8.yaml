@@ -1,0 +1,39 @@
+id: bm-34958-factorization-table-table-1-error-8
+title: "Wrong step (Obv. 8'): 3.46.22.46.53.51.34.14.18.30.14.14.40.11.13].⸢5⸣.5.2⸢3.14⸣.59.<0>.⸢41⸣.42.8.3⸢8⸣.24"
+statement: "As the source has it: 3.46.22.46.53.51.34.14.18.30.14.14.40.11.13].⸢5⸣.5.2⸢3.14⸣.59.<0>.⸢41⸣.42.8.3⸢8⸣.24 [17877888607476637398929218938737852882863104 = 9^11*12^32] (Obv. 8'). Problem: Table of successive numbers 9^11 x 12^n, n from 40 (restored) down to 0, each line the previous divided by 12 (multiplied by 5 in sexagesimal), 31 to 26 digits long at the top."
+kind: yes-no
+date:
+  earliest: -450
+  latest: -100
+  note: Composition date of the text (catalog bm-34958-factorization-table). Undated. The mathematical fragments of the British Museum "Babylon collection" belong to lots of astronomical tablets dated from the Neo-Babylonian to the Parthian era (c. 550 BCE - 50 CE), mostly late Achaemenid or Seleucid (350-150 BCE); Ossendrijver dates Late Babylonian mathematics to c. …
+source:
+  text: bm-34958-factorization-table
+  author: null
+  work: BM 34958 + BM 42792 (+) BM 42744 + BM 45977 + BM 46008 (LBAT 1642), factorization table of 9^11 x 12^n (Ossendrijver Text B)
+  locus: Obv. 0'-21', Rev. 1-19
+  citation: "BM 34958 + BM 42792 (+) BM 42744 + BM 45977 + BM 46008 (LBAT 1642), factorization table of 9^11 x 12^n (Ossendrijver Text B), Obv. 0'-21', Rev. 1-19. Edition named in the catalog: Pinches, T. G., Strassmaier, J. N. and Sachs, A. J. Late Babylonian Astronomical and Related Texts. Providence: Brown University Press, 1955, no. 1642 (copy). Read in ossendrijver-2014-jcs66-powers-of-9.arxiv-1306.5989v3.pdf."
+  witness: Fragments of one tablet at least 22 x 11 cm.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Bm34958FactorizationTable.r001_error8_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Calc.Bm34958FactorizationTable.r001_error8
+  resolution: OldestOpen.Calc.Bm34958FactorizationTable.r001_error8_false
+  fidelity: unchecked
+  reading: restored
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: "Step flags: damaged, wrong as the source has it. Floating sexagesimal integers, last digit = units, each step gives the full line as restored by Ossendrijver in brackets, value as integer. Obv. 0' wholly restored; Obv. 4' (trace x) omitted from steps; Obv. 8' source lacks 0 between 59 and 41 (editor inserts <0>), step uses the source reading without it, flagged w. 22 lines Obv. 0'-21' plus 19 Rev …"
+other_formalizations: []
+notes: "Floating sexagesimal integers, last digit = units, each step gives the full line as restored by Ossendrijver in brackets, value as integer. Obv. 0' wholly restored; Obv. 4' (trace x) omitted from steps; Obv. 8' source lacks 0 between 59 and 41 (editor inserts <0>), step uses the source reading without it, flagged w. 22 lines Obv. 0'-21' plus 19 Rev lines; ruling of lower continuation unknown. Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

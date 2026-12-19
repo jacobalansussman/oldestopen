@@ -1,0 +1,32 @@
+id: "shiji-lu-shu-bell-fractions-steps"
+title: "Working: Generating fractions of the bells by branch: zi 1, chou 2/3, yin 8/9, mao 16/27, chen 64/81, si …"
+statement: "Each of these steps, as the text states it, holds: (1) 子一分 丑三分二 [1*2/3 = 2/3] (2309a); (2) 寅九分八 [2/3*4/3 = 8/9] (2309a); (3) 卯二十七分十六 [8/9*2/3 = 16/27] (2309b); (4) 辰八十一分六十四 [16/27*4/3 = 64/81] (2309b); (5) 巳二百四十三分一百二十八 [64/81*2/3 = 128/243] (2309b); (6) 午七百二十九分五百一十二 [128/243*4/3 = 512/729] (2309b-2312a); (7) 未二千一百八十七分一千二十四 [512/729*2/3 = 1024/2187] (2312a); (8) 申六千五百六十一分四千九十六 [1024/2187*4/3 = 4096/6561] (2312a); (9) 酉一萬九千六百八十三分八千一百九十二 [4096/6561*2/3 = 8192/19683] (2312a); (10) 戍五萬九千四十九分三萬二千七百六十八 [8192/19683*4/3 = 32768/59049] (2312a); (11) 亥十七萬七千一百四十七分六萬五千五百三十六 [32768/59049*2/3 = 65536/177147] (2312a)."
+kind: "yes-no"
+date:
+  earliest: -104
+  latest: -30
+  note: "Composition date of the text (catalog shiji-lu-shu). The Shiji was written by Sima Qian (c. 145-86 BCE) and completed about 91 BCE. Several chapters were lost early and supplemented by others, and the Lü shu, which opens with a long discussion of warfare, has been suspected of being one of them; its final form may therefore be somewhat later. The …"
+source:
+  text: "shiji-lu-shu"
+  author: "Sima Qian (attributed; possibly supplemented)"
+  work: "Shiji ch. 25 \"Lü shu\" (Treatise on the pitch pipes), numerical sections"
+  locus: "Shiji 25, 'Sheng zhong fen', leaves 2309a-2312a"
+  citation: "Shiji ch. 25 \"Lü shu\" (Treatise on the pitch pipes), numerical sections, Shiji 25, 'Sheng zhong fen', leaves 2309a-2312a. Edition named in the catalog: Chavannes, É. Les mémoires historiques de Se-ma Ts'ien, vol. 3. Paris, 1898-1899 (treatises)."
+  witness: "The received Shiji with the Jijie, Suoyin and Zhengyi commentaries, in later manuscripts and prints."
+  original: "生鐘分〈索隠此算術生鐘律之法也正義分音扶問反〉\n子一分〈索隠自此已下十一辰皆以三乘之為黄鐘積實之數也〉丑三分二〈索隠案子律黄〉\n〈鐘長九寸林鐘為衡衡長六寸以九比六三分少一故云丑三分二即是黄鐘三分去一下生林鐘数也〉寅\n九分八〈索隠十二律以黄鐘為主黄鐘長九寸太簇長八寸圍八分寅九分八即是林鐘三分益一上〉\n〈生太簇之義也正義孟康云元氣始起於子未分之時天地人混合為一故子数獨一漢書律歴志云太極元〉\n[page 葉2309b]\n〈氣函三為一行於十二辰始動於子參之於丑得三又参於寅得九又參之於卯得二十七又參之於辰得八〉\n〈十一又參之扵已得二百四十三又参之於午得七百二十九又参之於未得二千一百八十七又参之於申〉\n〈得六千五百六十一又参之於酉得萬九千六百八十三又参之扵戍得五萬九千四十九又参之扵亥得十〉\n〈七萬七千一百四十七此隂陽合德氣鍾於子化生萬物者也然丑三分二寅九分八者並是分之餘数而漢〉\n〈書不說也〉卯二十七分十六〈索隠此以丑三乘寅寅三乘卯得二十七南呂為卯衡長五寸〉\n〈三分寸之一以三約二十七得九即黄鐘之本數又以三約十六得五縣三分之一即南呂之長故云卯二十〉\n〈七分十六亦是太簇三分去一下生南吕之義已下八辰並凖此然丑三分二寅九分八者皆分之餘數也〉\n辰八十一分六十四巳二百四十三分一百二十八午\n[page 葉2312a]\n七百二十九分五百一十二未二千一百八十七分一\n千二十四申六千五百六十一分四千九十六酉一萬\n九千六百八十三分八千一百九十二戍五萬九千四\n十九分三萬二千七百六十八亥十七萬七千一百四\n十七分六萬五千五百三十六"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ShijiLuShu.r003_steps_true)."
+  year: null
+  note: "Problem: Generating fractions of the bells by branch: zi 1, chou 2/3, yin 8/9, mao 16/27, chen 64/81, si 128/243, wu 512/729, wei 1024/2187, shen 4096/6561, you 8192/19683, xu 32768/59049, hai 65536/177147."
+lean:
+  statement: "OldestOpen.Calc.ShijiLuShu.r003_steps"
+  resolution: "OldestOpen.Calc.ShijiLuShu.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "'n fen m' read as m/n of Huangzhong; rule alternates *2/3 and *4/3 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

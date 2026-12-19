@@ -1,0 +1,79 @@
+id: bm-13901-24-error-2
+title: Do 0;10 and 0;40 combined make 0;26 40?
+statement: |
+  As the edition's transliteration reads (rev. ii 19'-20'): 0;10 and 0;40 combined make 0;26 40, that is,
+  0;10 × 0;40 = 0;26 40 (1/6 × 2/3 = 4/9).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 24, rev. ii 19'-20'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. ii 19'-20' (transliteration by Robson; line numbers hers, problem numbers as conventionally counted). The translation given here renders her transliteration; her own translation is quoted with it."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r ii 19'. 3.45 ta-la-pa-at 1 ⸢u₃⸣ 1 tu-uš-ta-kal 1.10 u₃ 40 tu-uš;ta-kal
+    r ii 20'. 26.40.20 u₃ 20 tu-⸢uš⸣-ta-kal 6.40 u₃ 26.40 u₃ 1
+  translation: |
+    You write down 0;03 45. You combine 1 and 1: 1. You combine 0;10 and 0;40:
+    0;26 40. You combine 0;20 and 0;20: 0;06 40. 0;06 40 and 0;26 40 and 1 ...
+    (Rendering of Robson's transliteration made for this entry. Robson's own translation of these lines reads: "You
+    write down 0;03 45. You combine 1 and 1: 1. You combine 0;40 and 0;40: 0;26 40. You combine 0;20 and 0;20. You
+    sum 0;06 40 and 0;26 40 and 1".)
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The one edition gives the line two ways, and neither is marked as a correction. Reading A (the transliteration,
+    formalized here): the product 1 of "1 u₃ 1" is followed by the next factor, written 10 (the edition groups it as
+    "1.10", as "26.40.20" is the product 26.40 followed by the factor 20), so the tablet claims 0;10 × 0;40 = 0;26 40,
+    which is false. Reading B (Robson's translation, "You combine 0;40 and 0;40: 0;26 40"): the tablet has 40, the
+    claim is 0;40 × 0;40 = 0;26 40, which is true, and the 10 is a typing slip of the digital transliteration. For B:
+    the procedure needs 0;40 squared and 0;26 40 is that value; the edition marks the tablet's real slips in this
+    problem (2!(12), «0;25 25» <0;00 50>) and elsewhere on the tablet (<<1.40>> in rev. i 11'), but not this one; and
+    its transliteration does contain numeral slips (its restoration "[20 u₃ 30 tu-uš-ta-kal 6].⸢40" in rev. i 13',
+    where 20 × 20 is required). For A: Robson's translation also has unmarked numeral slips in this passage (1;22 30
+    for 1;33 20, 0;50 for 0;00 50), so it cannot simply override the transliteration; and no preserved "40 u₃ 40" on
+    the tablet supports B, since the editor restores [40 u₃ 40] in the lost part of problem 14 and in problem 15
+    (rev. i 12'). If collation shows 40, this entry should be dropped as not said, and the true relation 0;40 × 0;40 =
+    0;26 40 added to bm-13901-24-steps.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P24Error2_false): 0;10 × 0;40 = 0;06 40 (1/9), not
+    0;26 40 (4/9). The claim is read from the transliteration of E. Robson's ORACC DCCMT edition of BM 13901
+    (P254406), the edition consulted.
+  year: null
+  note: |
+    False at every placement of the floating numbers: 1600/400 = 4 is not a power of 60. Reading "1.10" as the single
+    number 1;10 also gives a false claim (7/6 × 2/3 = 7/9). No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P24Error2
+  resolution: OldestOpen.BM13901.P24Error2_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: copying
+  origin: unknown
+  propagated: false
+  expected: "0;40 × 0;40 = 0;26 40 (the factor should be 0;40); 0;10 × 0;40 would be 0;06 40"
+  note: |
+    The procedure needs 0;40 squared, and the stated 0;26 40 is that value, so one factor is miswritten: 10 for 40.
+    Either the tablet has 10 (a scribe's slip, three Winkelhaken short) or it has 40 and the 10 is a typing slip of
+    the digital transliteration, in which case the tablet makes no false claim here. Not checked against the tablet or
+    a print edition (Høyrup 2017, App. B, does not cover problem 24), hence origin unknown. Not propagated: 0;26 40 is
+    used correctly in the sum 1;33 20.
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;10 = 1/6, 0;40 = 2/3, 0;26 40 = 4/9.
+
+  The numbers of the two lines are unbracketed and carry no "!" mark in the transliteration or on the edition's web
+  page; only the u₃ of "1 ⸢u₃⸣ 1" and a syllable of tu-⸢uš⸣-ta-kal are damaged but read.

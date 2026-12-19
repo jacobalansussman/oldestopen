@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypencode="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+     <teiHeader>
+    <fileDesc>
+    <titleStmt>
+     <title xml:lang="lat">De Architectura</title>
+     <author>Vitruvius Pollio</author>
+     <editor>Fritz Krohn</editor>
+     <sponsor>Perseus Project, Tufts University</sponsor>
+     <principal>Gregory Crane</principal><respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Bridget Almas</name>
+          <name>Lisa Cerrato</name>
+          <name>David Smith</name>
+     </respStmt>
+     <respStmt>
+          <persName>Zach Himes</persName>
+          <orgName>Tufts University</orgName>
+          <resp>CTS and EpiDoc conversion</resp></respStmt>
+         <funder n="org:FIPSE">The Fund for the Improvement of Postsecondary Education (FIPSE)</funder>
+     </titleStmt>
+      <publicationStmt>
+           <publisher>Trustees of Tufts Universities</publisher>
+           <pubPlace>Medford, MA</pubPlace>
+           <authority>Perseus Project</authority>
+           <date type="release">2000-08-01</date>
+           <idno type="filename">phi1056.phi001.perseus-lat2.xml</idno>
+           <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike
+     4.0 International License</licence></availability>
+      </publicationStmt>
+         <sourceDesc>
+              <biblStruct>
+                   <monogr>
+                    <author>Vitruvius Pollio</author>
+                    <title xml:lang="lat">Vitruvii De Architectura</title>
+                    <editor>Fritz Krohn</editor>
+                        <imprint>
+                         <pubPlace>Leipzig</pubPlace>
+                         <publisher>B.G. Teubner</publisher>
+                         <date>1912</date>
+                        </imprint>
+                   </monogr>
+                   <ref target="https://archive.org/details/vitruviidearchit00vitr/page/n17/mode/2up">Intenet Archive</ref>
+              </biblStruct>
+         </sourceDesc>
+    </fileDesc>
+          <encodingDesc>
+     <refsDecl n="CTS">
+          <cRefPattern n="section"
+               matchPattern="(\w+).(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts book and chapter and section</p></cRefPattern>
+          <cRefPattern n="chapter" 
+               matchPattern="(\w+).(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">               
+               <p>This pointer pattern extracts book and chapter</p></cRefPattern>
+          <cRefPattern n="book" 
+               matchPattern="(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p></cRefPattern></refsDecl>
+               <refsDecl>
+                    <refState unit="book" delim="."/>
+                    <refState unit="chapter" delim="."/>
+                    <refState unit="section"/>
+               </refsDecl>
+          </encodingDesc>
+          <profileDesc>
+               <langUsage><language ident="lat">Latin</language>
+               <language ident="eng">English</language>
+                    <language ident="grc">Greek</language>
+               </langUsage>
+          </profileDesc>
+          <revisionDesc>
+               <change who="Alison Babeu" when="2026-07-16">Updated header and other info. Bumped URN and added xml:base.</change>
+               <change who="Zach Himes" when="2015-11-13">Converted to TEI P5/EpiDoc</change>
+          </revisionDesc>
+     </teiHeader>
+<!-- Excerpt for Oldest Open (anaxagoras-squaring-the-circle): Vitruvius, De architectura VII, preface, sections 10-11 (F. Krohn, Teubner 1912), copied verbatim from canonical-latinLit data/phi1056/phi001/phi1056.phi001.perseus-lat2.xml. Section 11: Agatharchus made a stage set at Athens when Aeschylus was producing a tragedy and left a commentary on it; prompted by it, Democritus and Anaxagoras wrote on the same subject, how lines should correspond to the eye and the spread of rays from a fixed centre (perspective). Section 10 is context. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div, div) are copied from source lines 79, 80, 81, 987, 989, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+     <text xml:lang="lat">
+          <body>
+<div type="edition" xml:lang="lat" n="urn:cts:latinLit:phi1056.phi001.perseus-lat2">
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2" n="7"><!-- 7,t,1,1 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:7" n="pr">
+<!-- source lines 1008-1011 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:7.pr" n="10">
+<p>Ego vero, Caesar, neque alienis indicibus mutatis interposito nomine meo id profero corpus neque ullius cogitata vituperans institui ex eo me adprobare, sed omnibus scriptoribus infinitas ago gratias, quod egregiis ingeniorum sollertiis ex aevo conlatis abundantes alius alio genere copias praeparaverunt, unde nos uti fontibus haurientes aquam et ad propria proposita traducentes facundiores et expeditiores habemus ad scribendum facultates talibusque confidentes auctoribus audemus institutiones novas comparare.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:7.pr" n="11">
+<p>Igitur tales ingressus eorum quia ad propositi mei rationes animadverti praeparatos, inde sumendo progredi coepi. namque primum Agatharchus Athenis Aeschylo docente tragoediam scaenam fecit et de ea commentarium reliquit. ex eo moniti Democritus et Anaxagoras de eadem re scripserunt, quemadmodum oporteat ad aciem oculorum radiorumque extentionem certo loco centro constituto lineas ratione naturali respondere, uti de certa re certae imagines aedificiorum in scaenarum picturis redderent speciem et, quae in directis planisque frontibus sint figurata, alia abscedentia, alia prominentia esse videantur.</p></div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

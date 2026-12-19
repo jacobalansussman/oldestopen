@@ -1,0 +1,70 @@
+id: philo-of-byzantium-belopoeica
+status: scan-only
+summary: No open machine-readable Greek text of the Belopoeica was found. The store holds the public-domain scan of Diels and Schramm's edition with German translation (Berlin, 1919; 92 pages, Internet Archive). Eutocius's report of Philo's two-mean-proportionals construction (Commentary on Archimedes, Sphere and Cylinder II, sections 26-27), from the Open Greek and Latin text of Mugler's Budé edition (1972, in copyright), is kept only in local-only, since OGL's right to license it is not shown; nothing is in the repo.
+files: []
+store:
+  - path: local-only/greek-hellenistic/philo-of-byzantium-belopoeica/eutocius-in-sph-cyl-ii-sections-26-27.mugler.grc.xml
+    content: testimonium
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Eutocius, Commentary on Archimedes, Sphere and Cylinder II.1, in the collection of solutions to the problem of two mean proportionals: section 26, 'Ὡς Φίλων ὁ Βυζάντιος' (Philo's construction, with Eutocius's remark that it is almost the same as Heron's but more convenient in practice), and section 27 (Apollonius's construction, which ends by saying it is the same as those of Heron and Philo). TEI excerpt; teiHeader kept verbatim."
+    edition: "Mugler, C. (ed.) Archimède, vol. IV: Commentaires d'Eutocius et fragments. Paris: Les Belles Lettres, 1972; digital text Open Greek and Latin, First1KGreek tlg4072.tlg001.1st1K-grc1"
+    edition_year: 1972
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg4072/tlg001/tlg4072.tlg001.1st1K-grc1.xml
+    license: "teiHeader: \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (Harvard College Library, 2018); the text is that of Mugler's Budé edition, vol. IV (Paris: Les Belles Lettres, 1972), which is in copyright, and OGL's right to license it is not shown"
+    license_class: restricted
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg4072/tlg001/tlg4072.tlg001.1st1K-grc1.xml
+    note: "Source lines 1065-1139 copied verbatim inside the source's own teiHeader (see the XML comment in the file). The OCR behind the OGL text often renders the letter Δ as &#9651; (a white triangle); kept as found. The text is Mugler's Budé edition as distributed by OGL under CC BY-SA 4.0; OGL's licence is taken as governing (see links for Heiberg's public-domain edition). Moved from the repo to local-only in the licence check of 2026-12-14, under the rule against copying a text out of a copyrighted edition: neither the teiHeader nor the First1KGreek repository documents permission from Les Belles Lettres."
+    sha256: 14f343fff788cea2d49f297edcfe7f132687acd3fd3312ce3bfd8aae3e865918
+    bytes: 9973
+  - path: scans/greek-hellenistic/philo-of-byzantium-belopoeica/diels-schramm-1919-philons-belopoiika.pdf
+    content: scan
+    language: Ancient Greek, with German translation
+    script: Greek
+    coverage: complete
+    coverage_note: "The whole edition (92 pages): introduction, Greek text of the Belopoeica (Mechanical Syntaxis IV) with German translation, notes, figures and plates. Philo's calibration rules and his construction of two mean proportionals (with a figure) are in the text. Page images with an OCR layer; the OCR of the Greek is unusable."
+    edition: "Diels, H. and Schramm, E. (eds. and trans.) Philons Belopoiika (viertes Buch der Mechanik), griechisch und deutsch. Berlin: Verlag der Akademie der Wissenschaften, in Kommission bei Georg Reimer, 1919 (Einzelausgabe aus den Abhandlungen der Preussischen Akademie der Wissenschaften, Jahrgang 1918, Phil.-hist. Klasse, Nr. 16; with 8 plates)"
+    edition_year: 1919
+    source_url: https://archive.org/details/philonsbelopoiik00philuoft
+    license: Public domain (published 1919)
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: https://archive.org/download/philonsbelopoiik00philuoft/philonsbelopoiik00philuoft.pdf
+    note: MD5 d78f2b45629efb8b046a6638feacf825 matches the Internet Archive file list.
+    sha256: 1b4daf5ca95758419cd2764a9ae35e2de78429e594681eb2cf560a25151357b4
+    bytes: 4720516
+links:
+  - citation: "Schöne, R. (ed.) Philonis Mechanicae syntaxis libri quartus et quintus. Berlin: Reimer, 1893."
+    url: https://archive.org/details/bub_gb_9WZGAQAAMAAJ
+    content: edition (scan)
+    license: public domain (1893); Internet Archive licence Public Domain Mark 1.0
+    reason: duplicate
+    note: The earlier critical edition of Books IV and V (Greek text); a second public-domain scan, not downloaded.
+  - citation: "Marsden, E. W. Greek and Roman Artillery: Technical Treatises. Oxford: Clarendon Press, 1971 (Greek text and English translation of the Belopoeica)."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+  - citation: "Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. III. Leipzig: Teubner, 1915 (Eutocius on Sphere and Cylinder II, Philo's construction)."
+    url: https://archive.org/details/archimedisoperao0000jlhe
+    content: edition (scan)
+    license: public domain (1915)
+    reason: duplicate
+    note: The public-domain edition of Eutocius; a Heiberg text would be preferable to the stored Mugler excerpt. Not downloaded; the Internet Archive item was not checked page by page.
+  - citation: Thévenot, M. et al. (eds.) Veterum mathematicorum Athenaei, Bitonis, Apollodori, Heronis, Philonis et aliorum opera. Paris, 1693.
+    url: null
+    content: edition
+    license: public domain
+    reason: other
+    note: The first printed edition of the Greek poliorcetic collection, including the Belopoeica; no scan was looked for.
+notes: |
+  Status scan-only because the treatise itself is available only as page images (Diels-Schramm 1919, stored; Schöne
+  1893, linked). If an open transcription of Diels-Schramm or Schöne appears, it should replace the scan as the text.
+  Books V (Pneumatics), VII and VIII of the Mechanical Syntaxis are outside this entry. The Eutocius testimonium
+  (Mugler's text via OGL) was moved from the repo to local-only in the licence check of 2026-12-14 (rule against
+  copying a text out of a copyrighted edition); Heiberg's public-domain edition, vol. III (Leipzig, 1915; archive.org
+  item archimedisoperao0000jlhe) is the source for an open transcription.
+checked: false

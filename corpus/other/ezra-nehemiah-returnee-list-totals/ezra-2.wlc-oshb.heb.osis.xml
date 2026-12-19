@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Excerpt for Oldest Open: Ezra 2:1-70 (whole chapter) from openscriptures/morphhb wlc/Ezra.xml (commit db6c5c9b46b8f39346f10915ddb1a70dcd429901). Header and verse lines copied unchanged; this comment, the omission comments and the closing tags added. -->
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+  <osisText xml:lang="he" osisIDWork="OSHB" osisRefWork="Bible">
+    <header>
+      <revisionDesc resp="dt">
+        <date>2018.12.14</date>
+        <p>Release of full morphology</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2016.03.03</date>
+        <p>Updated to WLC version 4.20.</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2013.12.11</date>
+        <p>First release of morphology on selected portions.</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2013.07.10</date>
+        <p>Updated to WLC version 4.18.</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2012.07.18</date>
+        <p>Updated to WLC version 4.16.</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2011.01.21</date>
+        <p>Updated to WLC version 4.14.</p>
+      </revisionDesc>
+      <revisionDesc resp="dt">
+        <date>2008.08.08</date>
+        <p>Convert the Westminster Leningrad Codex files from TEI markup to OSIS book files.</p>
+      </revisionDesc>
+      <work osisWork="OSHB" xml:lang="he">
+        <title>Open Scriptures Hebrew Bible</title>
+        <contributor role="edt">Daniel Owens</contributor>
+        <contributor role="edt">David Troidl</contributor>
+        <date>2007.9.16</date>
+        <identifier type="URL">https://github.com/openscriptures/morphhb</identifier>
+        <rights type="x-BY">Creative Commons Attribution 4.0</rights>
+        <refSystem>Bible.MT</refSystem>
+      </work>
+      <work osisWork="WLC" xml:lang="he">
+        <title>Westminster Leningrad Codex</title>
+        <contributor role="edt">Christopher V. Kimball</contributor>
+        <date>2007.9.16</date>
+        <identifier type="URL">http://www.tanach.us/Tanach.xml</identifier>
+        <rights>Public Domain</rights>
+        <refSystem>Bible.MT</refSystem>
+      </work>
+      <work osisWork="BHS" xml:lang="he">
+        <title>BHS unaccented with Strongs</title>
+        <contributor role="edt">Joseph Planeta</contributor>
+        <contributor role="edt">Rev. Graham Nind</contributor>
+        <description>Unaccented Biblia Hebraica Stuttgartensia Hebrew with Strong's numbers by Rev. Graham.</description>
+        <identifier type="URL">http://www.faithofgod.net/</identifier>
+        <identifier type="URL">http://www.grahamnind.dsl.pipex.com/files</identifier>
+        <rights>Public Domain</rights>
+      </work>
+      <work osisWork="Strong" xml:lang="en">
+        <title>A Concise Dictionary of the Words in the Hebrew Bible</title>
+        <title type="sub">with their Renderings in the King James Version</title>
+        <contributor role="edt">David Troidl</contributor>
+        <contributor role="edt">David Instone-Brewer</contributor>
+        <creator role="edt">James Strong, LL.D., S.T.D.</creator>
+        <date>1894</date>
+        <description resp="dib">The data came from several PD sources which were full of errors. I cleaned them by comparing them to each other and (where necessary) looking at the original.</description>
+        <publisher>Hunt &amp; Eaton</publisher>
+        <identifier type="URL">www.2LetterLookup.com</identifier>
+        <source>The exhaustive concordance of the Bible:</source>
+        <rights>Public Domain</rights>
+        <refSystem>Dict.Strongs</refSystem>
+      </work>
+      <work osisWork="OSHM" xml:lang="en">
+        <title>Open Scriptures Hebrew Morphology</title>
+        <contributor role="ctb">Chapel Presson</contributor>
+        <contributor role="ctb">Daniel Owens</contributor>
+        <contributor role="ctb">David Troidl</contributor>
+        <contributor role="ctb">Jesse Griffin</contributor>
+        <contributor role="ctb">Andy Hubert</contributor>
+        <contributor role="ctb">Angela Westmoreland</contributor>
+        <contributor role="ctb">Grant Ailie</contributor>
+        <contributor role="ctb">Joel Ruark</contributor>
+        <contributor role="ctb">Kenny Hilliard</contributor>
+        <contributor role="ctb">Luong Hao Tran</contributor>
+        <contributor role="ctb">Nathan Wilson</contributor>
+        <contributor role="ctb">Ryan Davis</contributor>
+        <contributor role="ctb">Aaron Laws</contributor>
+        <contributor role="ctb">Adam Nagelvoort</contributor>
+        <contributor role="ctb">Adriel Ickler</contributor>
+        <contributor role="ctb">Agus Santoso</contributor>
+        <contributor role="ctb">Andy Hophd</contributor>
+        <contributor role="ctb">Angelo Salais</contributor>
+        <contributor role="ctb">Annie Jeong</contributor>
+        <contributor role="ctb">Ariel Tidre Ferreira</contributor>
+        <contributor role="ctb">Artsiom Vorsa</contributor>
+        <contributor role="ctb">artyom vorsa</contributor>
+        <contributor role="ctb">Ashley Whitlatch</contributor>
+        <contributor role="ctb">Austen Dutton</contributor>
+        <contributor role="ctb">Barry Smith</contributor>
+        <contributor role="ctb">Ben Dwyer</contributor>
+        <contributor role="ctb">Ben Wulpi</contributor>
+        <contributor role="ctb">Benjamin Epstein</contributor>
+        <contributor role="ctb">Bill Chaffin</contributor>
+        <contributor role="ctb">Braxton Bogard</contributor>
+        <contributor role="ctb">Bret Stewart</contributor>
+        <contributor role="ctb">Bruce Taylor</contributor>
+        <contributor role="ctb">Bryant Huang</contributor>
+        <contributor role="ctb">Caleb Maclennan</contributor>
+        <contributor role="ctb">chad buel</contributor>
+        <contributor role="ctb">Chase Parkey</contributor>
+        <contributor role="ctb">Cheryl Riddell</contributor>
+        <contributor role="ctb">Chris McKirgan</contributor>
+        <contributor role="ctb">Christof  Bucherer</contributor>
+        <contributor role="ctb">ciro izzo</contributor>
+        <contributor role="ctb">Clemens Gudenus</contributor>
+        <contributor role="ctb">Cody Kingham</contributor>
+        <contributor role="ctb">Cody Marceau</contributor>
+        <contributor role="ctb">Collin Hatcher</contributor>
+        <contributor role="ctb">Connie Andrews</contributor>
+        <contributor role="ctb">Damien Riegel</contributor>
+        <contributor role="ctb">Dan Simmons</contributor>
+        <contributor role="ctb">Daniel Bowman</contributor>
+        <contributor role="ctb">Danielle Pamela</contributor>
+        <contributor role="ctb">Darla Nine</contributor>
+        <contributor role="ctb">Darrell Smith</contributor>
+        <contributor role="ctb">Dave Jones</contributor>
+        <contributor role="ctb">Dave Whitman</contributor>
+        <contributor role="ctb">David Carr</contributor>
+        <contributor role="ctb">David Cohen</contributor>
+        <contributor role="ctb">David Laycock</contributor>
+        <contributor role="ctb">David Lewis</contributor>
+        <contributor role="ctb">David Roth</contributor>
+        <contributor role="ctb">David Uhrik</contributor>
+        <contributor role="ctb">Diana Zhang</contributor>
+        <contributor role="ctb">Diego Chaves</contributor>
+        <contributor role="ctb">Dmitriy Kashelevskiy</contributor>
+        <contributor role="ctb">doug hendren</contributor>
+        <contributor role="ctb">Eddy Yates</contributor>
+        <contributor role="ctb">Edgar Vorsa</contributor>
+        <contributor role="ctb">Eduardo Martorano</contributor>
+        <contributor role="ctb">Eiichi  Masuda </contributor>
+        <contributor role="ctb">Eliezer Abreu</contributor>
+        <contributor role="ctb">Eric Wong</contributor>
+        <contributor role="ctb">Esther Dang</contributor>
+        <contributor role="ctb">Ferenczi Kristof</contributor>
+        <contributor role="ctb">Flavio Souza</contributor>
+        <contributor role="ctb">Frederick Edelstein</contributor>
+        <contributor role="ctb">Gantumur Luvsangombo</contributor>
+        <contributor role="ctb">Gary Rickman</contributor>
+        <contributor role="ctb">Geert Kok</contributor>
+        <contributor role="ctb">Gerald Broadbent</contributor>
+        <contributor role="ctb">Gergely Juhasz</contributor>
+        <contributor role="ctb">Giancarlos Toro</contributor>
+        <contributor role="ctb">Greg Walton</contributor>
+        <contributor role="ctb">Hamidreza Hatamikasavand</contributor>
+        <contributor role="ctb">Hector Molano</contributor>
+        <contributor role="ctb">Hermanus Taute</contributor>
+        <contributor role="ctb">hermon chan</contributor>
+        <contributor role="ctb">Hyman Robles</contributor>
+        <contributor role="ctb">Hyunsoo Yang</contributor>
+        <contributor role="ctb">inhyuk lee</contributor>
+        <contributor role="ctb">Israel Andrade</contributor>
+        <contributor role="ctb">Israel Ruiz</contributor>
+        <contributor role="ctb">Jack Weinbender</contributor>
+        <contributor role="ctb">JaiHee Kwak</contributor>
+        <contributor role="ctb">James Bejon</contributor>
+        <contributor role="ctb">James Castell</contributor>
+        <contributor role="ctb">James Cuenod</contributor>
+        <contributor role="ctb">James Duguid</contributor>
+        <contributor role="ctb">Jean veran</contributor>
+        <contributor role="ctb">JeanJacques KRIEF</contributor>
+        <contributor role="ctb">Jeff Goo</contributor>
+        <contributor role="ctb">Jeong Jae Yoo</contributor>
+        <contributor role="ctb">Jeremiah Myers</contributor>
+        <contributor role="ctb">Jeremy Bullard</contributor>
+        <contributor role="ctb">jessica jones</contributor>
+        <contributor role="ctb">Jiri Richter</contributor>
+        <contributor role="ctb">Joao Luis Fedel Goncalves</contributor>
+        <contributor role="ctb">Joel Peeters</contributor>
+        <contributor role="ctb">Joel Rubin</contributor>
+        <contributor role="ctb">john knightley</contributor>
+        <contributor role="ctb">John Mellison</contributor>
+        <contributor role="ctb">John Studebaker</contributor>
+        <contributor role="ctb">jonatas margiotta</contributor>
+        <contributor role="ctb">Jonathan Walsh</contributor>
+        <contributor role="ctb">jony clynn</contributor>
+        <contributor role="ctb">Jose Martinez</contributor>
+        <contributor role="ctb">joseph lee</contributor>
+        <contributor role="ctb">Joseph Li</contributor>
+        <contributor role="ctb">Joseph MICHEL</contributor>
+        <contributor role="ctb">Judy Hendren</contributor>
+        <contributor role="ctb">Julia Tang</contributor>
+        <contributor role="ctb">Justin So</contributor>
+        <contributor role="ctb">Juswaldy Jusman</contributor>
+        <contributor role="ctb">Kap Soo LEE</contributor>
+        <contributor role="ctb">Kara Bohall</contributor>
+        <contributor role="ctb">Karel Jongeling</contributor>
+        <contributor role="ctb">Kathy Scott</contributor>
+        <contributor role="ctb">Keanan Bovie</contributor>
+        <contributor role="ctb">Keith Hanson</contributor>
+        <contributor role="ctb">Keith Kresge</contributor>
+        <contributor role="ctb">Kevin Andersson</contributor>
+        <contributor role="ctb">Kevin Johanson</contributor>
+        <contributor role="ctb">Kevin Townsend</contributor>
+        <contributor role="ctb">Kiriana Kingston</contributor>
+        <contributor role="ctb">Laurentiu Gabriel Ionescu</contributor>
+        <contributor role="ctb">LEE Arrington</contributor>
+        <contributor role="ctb">Lee Bruckner</contributor>
+        <contributor role="ctb">Len Clark</contributor>
+        <contributor role="ctb">Leng Xiong</contributor>
+        <contributor role="ctb">LENO VICTOR DE SANTANA</contributor>
+        <contributor role="ctb">libor neuman</contributor>
+        <contributor role="ctb">lisa lisa</contributor>
+        <contributor role="ctb">M Cecil Dietz</contributor>
+        <contributor role="ctb">Malkalain Greenwell</contributor>
+        <contributor role="ctb">Marc Cordova</contributor>
+        <contributor role="ctb">Marfeal Santiago</contributor>
+        <contributor role="ctb">Marianne Szpilka</contributor>
+        <contributor role="ctb">Martin Daly</contributor>
+        <contributor role="ctb">Matan Bino</contributor>
+        <contributor role="ctb">Matthew Schug</contributor>
+        <contributor role="ctb">Max Pilo</contributor>
+        <contributor role="ctb">Micahel Leong</contributor>
+        <contributor role="ctb">Michael Fenn</contributor>
+        <contributor role="ctb">Michael Nicholson</contributor>
+        <contributor role="ctb">Miguel SANTOS</contributor>
+        <contributor role="ctb">Mike Brown</contributor>
+        <contributor role="ctb">mike fenn</contributor>
+        <contributor role="ctb">mirlande amazan</contributor>
+        <contributor role="ctb">Moongui Ulbrich</contributor>
+        <contributor role="ctb">Napoleon Gasilan</contributor>
+        <contributor role="ctb">Natashia Roy</contributor>
+        <contributor role="ctb">Nathan Bierma</contributor>
+        <contributor role="ctb">Nathan Lee</contributor>
+        <contributor role="ctb">Nathan Wilson</contributor>
+        <contributor role="ctb">Neil Cadman</contributor>
+        <contributor role="ctb">Okyob Jeon</contributor>
+        <contributor role="ctb">omer omer</contributor>
+        <contributor role="ctb">Onur Yos</contributor>
+        <contributor role="ctb">Paul Cook</contributor>
+        <contributor role="ctb">Pete Myers</contributor>
+        <contributor role="ctb">pete Norcross</contributor>
+        <contributor role="ctb">Peter Erdodi</contributor>
+        <contributor role="ctb">Peter Ho</contributor>
+        <contributor role="ctb">peter zimonyi</contributor>
+        <contributor role="ctb">Petr Miencil</contributor>
+        <contributor role="ctb">Petr Vejmelka</contributor>
+        <contributor role="ctb">phyl ma</contributor>
+        <contributor role="ctb">ralph zak</contributor>
+        <contributor role="ctb">Ramos Simanjuntak</contributor>
+        <contributor role="ctb">Rebeca Martinez</contributor>
+        <contributor role="ctb">Regina Hong</contributor>
+        <contributor role="ctb">Rendhi Vianirio</contributor>
+        <contributor role="ctb">Ricardo  Luiz Pinto</contributor>
+        <contributor role="ctb">Richard Baker</contributor>
+        <contributor role="ctb">Robert Berger</contributor>
+        <contributor role="ctb">Robert Holmstedt</contributor>
+        <contributor role="ctb">robert saunders</contributor>
+        <contributor role="ctb">Roberta Potgieter</contributor>
+        <contributor role="ctb">rocket fortyfive</contributor>
+        <contributor role="ctb">Rodrigo Castro</contributor>
+        <contributor role="ctb">Ross Tenneson</contributor>
+        <contributor role="ctb">Ruairidh MacLean</contributor>
+        <contributor role="ctb">Ruben Kraiem</contributor>
+        <contributor role="ctb">Sebastien GOEURY</contributor>
+        <contributor role="ctb">Shane Pimental</contributor>
+        <contributor role="ctb">Sharon Hamel</contributor>
+        <contributor role="ctb">Shawn Goodwin</contributor>
+        <contributor role="ctb">shukai cheung</contributor>
+        <contributor role="ctb">Siew GuoFen</contributor>
+        <contributor role="ctb">silas army</contributor>
+        <contributor role="ctb">Simon Pan</contributor>
+        <contributor role="ctb">Sir Robert Burbridge</contributor>
+        <contributor role="ctb">Soliman Hanna</contributor>
+        <contributor role="ctb">Spyros Karalis</contributor>
+        <contributor role="ctb">Stephen Durkee</contributor>
+        <contributor role="ctb">Steve Beukema</contributor>
+        <contributor role="ctb">SunGyo Kim</contributor>
+        <contributor role="ctb">Talia  Smith</contributor>
+        <contributor role="ctb">Thien Tran</contributor>
+        <contributor role="ctb">Thierry Tchiakpe</contributor>
+        <contributor role="ctb">tiago thorlby</contributor>
+        <contributor role="ctb">Timothy Keiderling</contributor>
+        <contributor role="ctb">timothy yeh</contributor>
+        <contributor role="ctb">Todd Patterson</contributor>
+        <contributor role="ctb">Toe Set</contributor>
+        <contributor role="ctb">Tomas Uher</contributor>
+        <contributor role="ctb">Troy Nelson</contributor>
+        <contributor role="ctb">uriel arevalo</contributor>
+        <contributor role="ctb">Vanda Bayer</contributor>
+        <contributor role="ctb">Vladimir Polyanskia</contributor>
+        <contributor role="ctb">w s</contributor>
+        <contributor role="ctb">Wally Kimball</contributor>
+        <contributor role="ctb">walt seevers</contributor>
+        <contributor role="ctb">Wattanavadee Jitpakdee</contributor>
+        <contributor role="ctb">Wayne Buchanan</contributor>
+        <contributor role="ctb">Wellington Machado</contributor>
+        <contributor role="ctb">Wendy Kwan</contributor>
+        <contributor role="ctb">Wesley Walker</contributor>
+        <contributor role="ctb">William Pak</contributor>
+        <contributor role="ctb">william stewart</contributor>
+        <contributor role="ctb">Xi Li</contributor>
+        <contributor role="ctb">yasu shimizu</contributor>
+        <contributor role="ctb">Yoo sung  Chang</contributor>
+        <contributor role="ctb">zac rigsby</contributor>
+        <contributor role="ctb">Zack Vera</contributor>
+        <contributor role="ctb">zhishi Lin</contributor>
+        <contributor role="ctb">Zsolt Jarai</contributor>
+        <creator role="edt">Open Scriptures Hebrew Bible Project</creator>
+        <date>2019.1.13</date>
+        <identifier type="URL">https://github.com/openscriptures/morphhb</identifier>
+        <rights type="x-BY">Creative Commons Attribution 4.0</rights>
+        <refSystem>Dict.oshm</refSystem>
+      </work>
+      <workPrefix path="//w/@lemma" osisWork="Strong"/>
+      <workPrefix path="//w/@morph" osisWork="OSHM"/>
+    </header>
+    <div type="book" osisID="Ezra">
+      <chapter osisID="Ezra.2">
+        <verse osisID="Ezra.2.1">
+          <w lemma="c/428" n="1.1.1.0" morph="HC/Pdxcp" id="15BG4">וְ/אֵ֣לֶּה</w>
+          <seg type="x-paseq">׀</seg>
+          <w lemma="1121 a" morph="HNcmpc" id="15YHH">בְּנֵ֣י</w>
+          <w lemma="d/4082" n="1.1.1" morph="HTd/Ncfsa" id="15sHf">הַ/מְּדִינָ֗ה</w>
+          <w lemma="d/5927" n="1.1.0" morph="HTd/Vqrmpa" id="15iee">הָֽ/עֹלִים֙</w>
+          <w lemma="m/7628 a" morph="HR/Ncbsc" id="153eS">מִ/שְּׁבִ֣י</w>
+          <w lemma="d/1473" n="1.1" morph="HTd/Ncfsa" id="15ddd">הַ/גּוֹלָ֔ה</w>
+          <w lemma="834 a" morph="HTr" id="15hxo">אֲשֶׁ֥ר</w>
+          <w lemma="1540" n="1.0.0" morph="HVhp3ms" id="15TW6">הֶגְלָ֛ה</w>
+          <w type="x-ketiv" lemma="5020" morph="HNp" id="15PVx">נבוכדנצור</w><note type="variant"><catchWord>נבוכדנצור</catchWord><rdg type="x-qere"><w lemma="5020" morph="HNp" id="15PGK">נְבוּכַדְנֶצַּ֥ר</w></rdg></note>
+          <w lemma="4428" morph="HNcmsc" id="15U4a">מֶֽלֶךְ</w><seg type="x-maqqef">־</seg><w lemma="894" n="1.0" morph="HNp" id="15dSQ">בָּבֶ֖ל</w>
+          <w lemma="l/894" n="1" morph="HR/Np" id="15Qbs">לְ/בָבֶ֑ל</w>
+          <w lemma="c/7725" n="0.0.0" morph="HC/Vqw3mp" id="15ndZ">וַ/יָּשׁ֛וּבוּ</w>
+          <w lemma="l/3389" morph="HR/Np" id="15Xa1">לִ/ירוּשָׁלִַ֥ם</w>
+          <w lemma="c/3063" n="0.0" morph="HC/Np" id="153yJ">וִֽ/יהוּדָ֖ה</w>
+          <w lemma="376" morph="HNcmsa" id="15B6c">אִ֥ישׁ</w>
+          <w lemma="l/5892 b" n="0" morph="HR/Ncfsc/Sp3ms" id="15bju">לְ/עִירֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.2">
+          <w lemma="834 a" morph="HTr" id="15cn3">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="935" morph="HVqp3cp" id="157mS">בָּ֣אוּ</w>
+          <w lemma="5973 a" morph="HR" id="15dJe">עִם</w><seg type="x-maqqef">־</seg><w lemma="2216" n="1.0.1" morph="HNp" id="15WvG">זְרֻבָּבֶ֗ל</w>
+          <w lemma="3442" n="1.0.0.2" morph="HNp" id="15RXg">יֵשׁ֡וּעַ</w>
+          <w lemma="5166" n="1.0.0.1" morph="HNp" id="15pqY">נְ֠חֶמְיָה</w>
+          <w lemma="8304" morph="HNp" id="15n9v">שְׂרָיָ֨ה</w>
+          <w lemma="7480" n="1.0.0.0" morph="HNp" id="15gYe">רְֽעֵלָיָ֜ה</w>
+          <w lemma="4782" morph="HNp" id="15eXj">מָרְדֳּכַ֥י</w>
+          <w lemma="1114" n="1.0.0" morph="HNp" id="158ro">בִּלְשָׁ֛ן</w>
+          <w lemma="4558" morph="HNp" id="15v5z">מִסְפָּ֥ר</w>
+          <w lemma="902" n="1.0" morph="HNp" id="15bCC">בִּגְוַ֖י</w>
+          <w lemma="7348 a" morph="HNp" id="156By">רְח֣וּם</w>
+          <w lemma="1196" n="1" morph="HNp" id="15CZB">בַּעֲנָ֑ה</w>
+          <w lemma="4557" n="0.1" morph="HNcmsc" id="15VTb">מִסְפַּ֕ר</w>
+          <w lemma="376" n="0.0" morph="HNcmpc" id="156qf">אַנְשֵׁ֖י</w>
+          <w lemma="5971 a" morph="HNcmsc" id="15efz">עַ֥ם</w>
+          <w lemma="3478" n="0" morph="HNp" id="15QG5">יִשְׂרָאֵֽל</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.3">
+          <w lemma="1121 a" morph="HNcmpc" id="153k3">בְּנֵ֣י</w>
+          <w lemma="6551" n="0.2" morph="HNp" id="151rL">פַרְעֹ֔שׁ</w>
+          <w lemma="505" n="0.1" morph="HAcbpa" id="15W2c">אַלְפַּ֕יִם</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15mL3">מֵאָ֖ה</w>
+          <w lemma="7657" morph="HAcbpa" id="15zfc">שִׁבְעִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15sYp">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.4">
+          <w lemma="1121 a" morph="HNcmpc" id="15GvF">בְּנֵ֣י</w>
+          <w lemma="8203" n="0.1" morph="HNp" id="15dAC">שְׁפַטְיָ֔ה</w>
+          <w lemma="7969" morph="HAcfsa" id="15i4W">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15chR">מֵא֖וֹת</w>
+          <w lemma="7657" morph="HAcbpa" id="15Ddq">שִׁבְעִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15dSp">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.5">
+          <w lemma="1121 a" morph="HNcmpc" id="15ecS">בְּנֵ֣י</w>
+          <w lemma="733" n="0.1" morph="HNp" id="152tG">אָרַ֔ח</w>
+          <w lemma="7651" morph="HAcfsa" id="15Xzm">שְׁבַ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15CCj">מֵא֖וֹת</w>
+          <w lemma="2568" morph="HAcmsa" id="15gV8">חֲמִשָּׁ֥ה</w>
+          <w lemma="c/7657" n="0" morph="HC/Acbpa" id="15Czz">וְ/שִׁבְעִֽים</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.6">
+          <w lemma="1121 a" morph="HNcmpc" id="15uXX">בְּנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="6355+" morph="HNp" id="15xCL">פַחַ֥ת</w>
+          <w lemma="6355" n="1.0.0" morph="HNp" id="15Qnr">מוֹאָ֛ב</w>
+          <w lemma="l/1121 a" morph="HR/Ncmpc" id="156kU">לִ/בְנֵ֥י</w>
+          <w lemma="3442" n="1.0" morph="HNp" id="15qry">יֵשׁ֖וּעַ</w>
+          <w lemma="3097" n="1" morph="HNp" id="15bvP">יוֹאָ֑ב</w>
+          <w lemma="505" n="0.1" morph="HAcbpa" id="15wjj">אַלְפַּ֕יִם</w>
+          <w lemma="8083" morph="HAcfsa" id="15Tn7">שְׁמֹנֶ֥ה</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15hEs">מֵא֖וֹת</w>
+          <w lemma="c/8147" morph="HC/Acmda" id="15xAF">וּ/שְׁנֵ֥ים</w>
+          <w lemma="6240" n="0" morph="HAcmsa" id="15qg1">עָשָֽׂר</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.7">
+          <w lemma="1121 a" morph="HNcmpc" id="156w9">בְּנֵ֣י</w>
+          <w lemma="5867 b" n="0.2" morph="HNp" id="15wA4">עֵילָ֔ם</w>
+          <w lemma="505" n="0.1" morph="HAcbsa" id="15ibe">אֶ֕לֶף</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15v8V">מָאתַ֖יִם</w>
+          <w lemma="2572" morph="HAcbpa" id="15T2S">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/702" n="0" morph="HC/Acmsa" id="15tkJ">וְ/אַרְבָּעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.8">
+          <w lemma="1121 a" morph="HNcmpc" id="15EXL">בְּנֵ֣י</w>
+          <w lemma="2240" n="0.1" morph="HNp" id="15ZPN">זַתּ֔וּא</w>
+          <w lemma="8672" morph="HAcfsa" id="15q1G">תְּשַׁ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15bYD">מֵא֖וֹת</w>
+          <w lemma="c/705" morph="HC/Acbpa" id="15v2F">וְ/אַרְבָּעִ֥ים</w>
+          <w lemma="c/2568" n="0" morph="HC/Acmsa" id="157vt">וַ/חֲמִשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.9">
+          <w lemma="1121 a" morph="HNcmpc" id="15kDm">בְּנֵ֣י</w>
+          <w lemma="2140" n="0.1" morph="HNp" id="15doW">זַכָּ֔י</w>
+          <w lemma="7651" morph="HAcfsa" id="15eRa">שְׁבַ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15kDf">מֵא֖וֹת</w>
+          <w lemma="c/8346" n="0" morph="HC/Acbpa" id="1563G">וְ/שִׁשִּֽׁים</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.10">
+          <w lemma="1121 a" morph="HNcmpc" id="15WPn">בְּנֵ֣י</w>
+          <w lemma="1137" n="0.1" morph="HNp" id="151jv">בָנִ֔י</w>
+          <w lemma="8337" morph="HAcfsa" id="15cK8">שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15DDb">מֵא֖וֹת</w>
+          <w lemma="705" morph="HAcbpa" id="15RCg">אַרְבָּעִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="155KE">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.11">
+          <w lemma="1121 a" morph="HNcmpc" id="15qVd">בְּנֵ֣י</w>
+          <w lemma="893" n="0.1" morph="HNp" id="15koG">בֵבָ֔י</w>
+          <w lemma="8337" morph="HAcfsa" id="15e6B">שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="158GY">מֵא֖וֹת</w>
+          <w lemma="6242" morph="HAcbpa" id="15GpK">עֶשְׂרִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="1568C">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.12">
+          <w lemma="1121 a" morph="HNcmpc" id="15CMz">בְּנֵ֣י</w>
+          <w lemma="5803" n="0.2" morph="HNp" id="15D4c">עַזְגָּ֔ד</w>
+          <w lemma="505" n="0.1" morph="HAcbsa" id="15ta1">אֶ֕לֶף</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15JnD">מָאתַ֖יִם</w>
+          <w lemma="6242" morph="HAcbpa" id="15jfz">עֶשְׂרִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15ErQ">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.13">
+          <w lemma="1121 a" n="0.1.0" morph="HNcmpc" id="154fv">בְּנֵי֙</w>
+          <w lemma="140" n="0.1" morph="HNp" id="15yDv">אֲדֹ֣נִיקָ֔ם</w>
+          <w lemma="8337" morph="HAcfsa" id="15jyT">שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15Unh">מֵא֖וֹת</w>
+          <w lemma="8346" morph="HAcbpa" id="15QH2">שִׁשִּׁ֥ים</w>
+          <w lemma="c/8337" n="0" morph="HC/Acmsa" id="15xxn">וְ/שִׁשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.14">
+          <w lemma="1121 a" morph="HNcmpc" id="15ou4">בְּנֵ֣י</w>
+          <w lemma="902" n="0.1" morph="HNp" id="153KZ">בִגְוָ֔י</w>
+          <w lemma="505" n="0.0" morph="HAcbpa" id="15jNE">אַלְפַּ֖יִם</w>
+          <w lemma="2572" morph="HAcbpa" id="15hj3">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8337" n="0" morph="HC/Acmsa" id="15iDs">וְ/שִׁשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.15">
+          <w lemma="1121 a" morph="HNcmpc" id="156Lo">בְּנֵ֣י</w>
+          <w lemma="5720" n="0.1" morph="HNp" id="15JZq">עָדִ֔ין</w>
+          <w lemma="702" morph="HAcfsa" id="15ZpQ">אַרְבַּ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="159gS">מֵא֖וֹת</w>
+          <w lemma="2572" morph="HAcbpa" id="15LAe">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/702" n="0" morph="HC/Acmsa" id="15qK3">וְ/אַרְבָּעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.16">
+          <w lemma="1121 a" morph="HNcmpc" id="151Cv">בְּנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="333" morph="HNp" id="15PBQ">אָטֵ֥ר</w>
+          <w lemma="l/2396" n="0.0" morph="HR/Np" id="15mr5">לִֽ/יחִזְקִיָּ֖ה</w>
+          <w lemma="8673" morph="HAcbpa" id="15QDu">תִּשְׁעִ֥ים</w>
+          <w lemma="c/8083" n="0" morph="HC/Acmsa" id="15PbY">וּ/שְׁמֹנָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.17">
+          <w lemma="1121 a" morph="HNcmpc" id="15Ew6">בְּנֵ֣י</w>
+          <w lemma="1209" n="0.1" morph="HNp" id="1574R">בֵצָ֔י</w>
+          <w lemma="7969" morph="HAcfsa" id="156zt">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15zEm">מֵא֖וֹת</w>
+          <w lemma="6242" morph="HAcbpa" id="152dm">עֶשְׂרִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="15uYh">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.18">
+          <w lemma="1121 a" morph="HNcmpc" id="15YxK">בְּנֵ֣י</w>
+          <w lemma="3139" n="0.1" morph="HNp" id="15aSJ">יוֹרָ֔ה</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15Kz2">מֵאָ֖ה</w>
+          <w lemma="c/8147" morph="HC/Acmda" id="15YhQ">וּ/שְׁנֵ֥ים</w>
+          <w lemma="6240" n="0" morph="HAcmsa" id="15azZ">עָשָֽׂר</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.19">
+          <w lemma="1121 a" morph="HNcmpc" id="15oiy">בְּנֵ֣י</w>
+          <w lemma="2828" n="0.1" morph="HNp" id="15gPX">חָשֻׁ֔ם</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15gtq">מָאתַ֖יִם</w>
+          <w lemma="6242" morph="HAcbpa" id="15HSQ">עֶשְׂרִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="15fbB">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.20">
+          <w lemma="1121 a" morph="HNcmpc" id="15k1L">בְּנֵ֥י</w>
+          <w lemma="1402" n="0.0" morph="HNp" id="152tS">גִבָּ֖ר</w>
+          <w lemma="8673" morph="HAcbpa" id="15EVu">תִּשְׁעִ֥ים</w>
+          <w lemma="c/2568" n="0" morph="HC/Acmsa" id="15ygU">וַ/חֲמִשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.21">
+          <w lemma="1121 a" morph="HNcmpc" id="15swV">בְּנֵ֣י</w>
+          <w lemma="1035+" morph="HNp" id="15HjU">בֵֽית</w><seg type="x-maqqef">־</seg><w lemma="1035" n="0.1" morph="HNp" id="15d3U">לָ֔חֶם</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15NtK">מֵאָ֖ה</w>
+          <w lemma="6242" morph="HAcbpa" id="15U94">עֶשְׂרִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="15zqr">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.22">
+          <w lemma="376" morph="HNcmpc" id="156JA">אַנְשֵׁ֥י</w>
+          <w lemma="5199" n="0.0" morph="HNp" id="15JyD">נְטֹפָ֖ה</w>
+          <w lemma="2572" morph="HAcbpa" id="15jjy">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8337" n="0" morph="HC/Acmsa" id="1579E">וְ/שִׁשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.23">
+          <w lemma="376" morph="HNcmpc" id="15Zuo">אַנְשֵׁ֣י</w>
+          <w lemma="6068" n="0.1" morph="HNp" id="15LXS">עֲנָת֔וֹת</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15mR4">מֵאָ֖ה</w>
+          <w lemma="6242" morph="HAcbpa" id="15MC8">עֶשְׂרִ֥ים</w>
+          <w lemma="c/8083" n="0" morph="HC/Acmsa" id="15BnR">וּ/שְׁמֹנָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.24">
+          <w lemma="1121 a" morph="HNcmpc" id="15PUg">בְּנֵ֥י</w>
+          <w lemma="5820" n="0.0" morph="HNp" id="15pUN">עַזְמָ֖וֶת</w>
+          <w lemma="705" morph="HAcbpa" id="15gc8">אַרְבָּעִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15Lsp">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.25">
+          <w lemma="1121 a" morph="HNcmpc" id="15SAE">בְּנֵ֨י</w>
+          <w lemma="7157+" morph="HNp" id="153gY">קִרְיַ֤ת</w>
+          <w lemma="7157" n="0.1.0" morph="HNp" id="15RuM">עָרִים֙</w>
+          <w lemma="3716" morph="HNp" id="15WFU">כְּפִירָ֣ה</w>
+          <w lemma="c/881" n="0.1" morph="HC/Np" id="15BJv">וּ/בְאֵר֔וֹת</w>
+          <w lemma="7651" morph="HAcfsa" id="15ExP">שְׁבַ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15ypu">מֵא֖וֹת</w>
+          <w lemma="c/705" morph="HC/Acbpa" id="15mP3">וְ/אַרְבָּעִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="15V8b">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.26">
+          <w lemma="1121 a" morph="HNcmpc" id="15suQ">בְּנֵ֤י</w>
+          <w lemma="d/7414" n="0.1.0" morph="HTd/Np" id="151Su">הָ/רָמָה֙</w>
+          <w lemma="c/1387" n="0.1" morph="HC/Np" id="15MEz">וָ/גָ֔בַע</w>
+          <w lemma="8337" morph="HAcfsa" id="15Q2u">שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15yT5">מֵא֖וֹת</w>
+          <w lemma="6242" morph="HAcbpa" id="15b5Q">עֶשְׂרִ֥ים</w>
+          <w lemma="c/259" n="0" morph="HC/Acmsa" id="15F88">וְ/אֶחָֽד</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.27">
+          <w lemma="376" morph="HNcmpc" id="15AXb">אַנְשֵׁ֣י</w>
+          <w lemma="4363" n="0.1" morph="HNp" id="15Wjz">מִכְמָ֔ס</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15bPJ">מֵאָ֖ה</w>
+          <w lemma="6242" morph="HAcbpa" id="15hS1">עֶשְׂרִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15h53">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.28">
+          <w lemma="376" morph="HNcmpc" id="15vpK">אַנְשֵׁ֤י</w>
+          <w lemma="1008+" morph="HNp" id="15G6E">בֵֽית</w><seg type="x-maqqef">־</seg><w lemma="1008" n="0.1.0" morph="HNp" id="154vX">אֵל֙</w>
+          <w lemma="c/d/5857" n="0.1" morph="HC/Td/Np" id="15X1R">וְ/הָ/עָ֔י</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15bsu">מָאתַ֖יִם</w>
+          <w lemma="6242" morph="HAcbpa" id="15Ygn">עֶשְׂרִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="152gM">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.29">
+          <w lemma="1121 a" morph="HNcmpc" id="15pAw">בְּנֵ֥י</w>
+          <w lemma="5015 a" n="0.0" morph="HNp" id="15mVV">נְב֖וֹ</w>
+          <w lemma="2572" morph="HAcbpa" id="15FMa">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15KPU">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.30">
+          <w lemma="1121 a" morph="HNcmpc" id="15ki2">בְּנֵ֣י</w>
+          <w lemma="4019" n="0.1" morph="HNp" id="155pZ">מַגְבִּ֔ישׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15HWo">מֵאָ֖ה</w>
+          <w lemma="2572" morph="HAcbpa" id="15zkA">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8337" n="0" morph="HC/Acmsa" id="15JMT">וְ/שִׁשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.31">
+          <w lemma="1121 a" n="0.2.0" morph="HNcmpc" id="15jEX">בְּנֵי֙</w>
+          <w lemma="5867 b" morph="HNp" id="15uUA">עֵילָ֣ם</w>
+          <w lemma="312" n="0.2" morph="HAamsa" id="15tKf">אַחֵ֔ר</w>
+          <w lemma="505" n="0.1" morph="HAcbsa" id="15awE">אֶ֕לֶף</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15yNT">מָאתַ֖יִם</w>
+          <w lemma="2572" morph="HAcbpa" id="15Azu">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/702" n="0" morph="HC/Acmsa" id="15884">וְ/אַרְבָּעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.32">
+          <w lemma="1121 a" morph="HNcmpc" id="15XMu">בְּנֵ֣י</w>
+          <w lemma="2766" n="0.1" morph="HNp" id="15mrn">חָרִ֔ם</w>
+          <w lemma="7969" morph="HAcfsa" id="15Xh9">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15D3a">מֵא֖וֹת</w>
+          <w lemma="c/6242" n="0" morph="HC/Acbpa" id="15wEr">וְ/עֶשְׂרִֽים</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.33">
+          <w lemma="1121 a" morph="HNcmpc" id="15Rvc">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="3850" n="0.1.0" morph="HNp" id="15c6V">לֹד֙</w>
+          <w lemma="2307" morph="HNp" id="158eM">חָדִ֣יד</w>
+          <w lemma="c/207" n="0.1" morph="HC/Np" id="15xkK">וְ/אוֹנ֔וֹ</w>
+          <w lemma="7651" morph="HAcfsa" id="15rGa">שְׁבַ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15fp1">מֵא֖וֹת</w>
+          <w lemma="6242" morph="HAcbpa" id="15Y9g">עֶשְׂרִ֥ים</w>
+          <w lemma="c/2568" n="0" morph="HC/Acmsa" id="15mGU">וַ/חֲמִשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.34">
+          <w lemma="1121 a" morph="HNcmpc" id="15gBW">בְּנֵ֣י</w>
+          <w lemma="3405" n="0.1" morph="HNp" id="15eLD">יְרֵח֔וֹ</w>
+          <w lemma="7969" morph="HAcfsa" id="1593F">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15eyL">מֵא֖וֹת</w>
+          <w lemma="705" morph="HAcbpa" id="15pm7">אַרְבָּעִ֥ים</w>
+          <w lemma="c/2568" n="0" morph="HC/Acmsa" id="15teU">וַ/חֲמִשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.35">
+          <w lemma="1121 a" morph="HNcmpc" id="15c58">בְּנֵ֣י</w>
+          <w lemma="5570" n="0.2" morph="HNp" id="15MRA">סְנָאָ֔ה</w>
+          <w lemma="7969" morph="HAcmsc" id="15xp4">שְׁלֹ֣שֶׁת</w>
+          <w lemma="505" n="0.1" morph="HAcbpa" id="15Hki">אֲלָפִ֔ים</w>
+          <w lemma="c/8337" morph="HC/Acfsa" id="15QvZ">וְ/שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15S38">מֵא֖וֹת</w>
+          <w lemma="c/7970" n="0" morph="HC/Acbpa" id="15eN1">וּ/שְׁלֹשִֽׁים</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.36">
+          <w lemma="d/3548" n="1" morph="HTd/Ncmpa" id="15HoD">הַֽ/כֹּהֲנִ֑ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15P5s">בְּנֵ֤י</w>
+          <w lemma="3048" n="0.1.0" morph="HNp" id="155QX">יְדַֽעְיָה֙</w>
+          <w lemma="l/1004 b" morph="HR/Ncmsc" id="15Mxy">לְ/בֵ֣ית</w>
+          <w lemma="3442" n="0.1" morph="HNp" id="15w6u">יֵשׁ֔וּעַ</w>
+          <w lemma="8672" morph="HAcfsa" id="15e3z">תְּשַׁ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="152c6">מֵא֖וֹת</w>
+          <w lemma="7657" morph="HAcbpa" id="153RL">שִׁבְעִ֥ים</w>
+          <w lemma="c/7969" n="0" morph="HC/Acmsa" id="15JUf">וּ/שְׁלֹשָֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.37">
+          <w lemma="1121 a" morph="HNcmpc" id="15ce9">בְּנֵ֣י</w>
+          <w lemma="564" n="0.1" morph="HNp" id="15dPK">אִמֵּ֔ר</w>
+          <w lemma="505" n="0.0" morph="HAcbsa" id="15vLv">אֶ֖לֶף</w>
+          <w lemma="2572" morph="HAcbpa" id="15UrG">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15Sxc">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.38">
+          <w lemma="1121 a" morph="HNcmpc" id="15xwN">בְּנֵ֣י</w>
+          <w lemma="6583" n="0.2" morph="HNp" id="15GjY">פַשְׁח֔וּר</w>
+          <w lemma="505" n="0.1" morph="HAcbsa" id="15KNo">אֶ֕לֶף</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="15NLD">מָאתַ֖יִם</w>
+          <w lemma="705" morph="HAcbpa" id="15GUh">אַרְבָּעִ֥ים</w>
+          <w lemma="c/7651" n="0" morph="HC/Acmsa" id="155aF">וְ/שִׁבְעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.39">
+          <w lemma="1121 a" morph="HNcmpc" id="15taY">בְּנֵ֣י</w>
+          <w lemma="2766" n="0.1" morph="HNp" id="15EZz">חָרִ֔ם</w>
+          <w lemma="505" n="0.0" morph="HAcbsa" id="15Hnw">אֶ֖לֶף</w>
+          <w lemma="c/7651" morph="HC/Acmsa" id="15pXi">וְ/שִׁבְעָ֥ה</w>
+          <w lemma="6240" n="0" morph="HAcmsa" id="15Nq4">עָשָֽׂר</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.40">
+          <w lemma="d/3881" n="1" morph="HTd/Ngmpa" id="15rZH">הַ/לְוִיִּ֑ם</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15GtT">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="3442" morph="HNp" id="15kwz">יֵשׁ֧וּעַ</w>
+          <w lemma="c/6934" n="0.0.0" morph="HC/Np" id="15tc4">וְ/קַדְמִיאֵ֛ל</w>
+          <w lemma="l/1121 a" morph="HR/Ncmpc" id="15CMD">לִ/בְנֵ֥י</w>
+          <w lemma="1938" n="0.0" morph="HNp" id="155eq">הוֹדַוְיָ֖ה</w>
+          <w lemma="7657" morph="HAcbpa" id="15Cj2">שִׁבְעִ֥ים</w>
+          <w lemma="c/702" n="0" morph="HC/Acmsa" id="15Ttm">וְ/אַרְבָּעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.41">
+          <w lemma="d/7891" n="1" morph="HTd/Vormpa" id="156Vi">הַֽ/מְשֹׁרְרִ֑ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15V8W">בְּנֵ֣י</w>
+          <w lemma="623" n="0.1" morph="HNp" id="15zg2">אָסָ֔ף</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15gXh">מֵאָ֖ה</w>
+          <w lemma="6242" morph="HAcbpa" id="153iR">עֶשְׂרִ֥ים</w>
+          <w lemma="c/8083" n="0" morph="HC/Acmsa" id="15RoG">וּ/שְׁמֹנָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Ezra.2.42">
+          <w lemma="1121 a" morph="HNcmpc" id="15jP7">בְּנֵ֣י</w>
+          <w lemma="d/7778" n="1.1.1" morph="HTd/Ncmpa" id="15vCn">הַ/שֹּֽׁעֲרִ֗ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15jv3">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="7967" morph="HNp" id="15ggL">שַׁלּ֤וּם</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15MVq">בְּנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="333" n="1.1.0" morph="HNp" id="15g1y">אָטֵר֙</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15CBH">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="2929" morph="HNp" id="153t6">טַלְמ֣וֹן</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15g33">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="6126" n="1.1" morph="HNp" id="15LDn">עַקּ֔וּב</w>
+          <w lemma="1121 a" morph="HNcmpc" id="153jG">בְּנֵ֥י</w>
+          <w lemma="2410" n="1.0" morph="HNp" id="15WDP">חֲטִיטָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15eeF">בְּנֵ֣י</w>
+          <w lemma="7630" n="1" morph="HNp" id="15idA">שֹׁבָ֑י</w>
+          <w lemma="d/3605" n="0.1" morph="HTd/Ncmsa" id="15Z4D">הַ/כֹּ֕ל</w>
+          <w lemma="3967" n="0.0" morph="HAcbsa" id="15VMC">מֵאָ֖ה</w>
+          <w lemma="7970" morph="HAcbpa" id="15K8W">שְׁלֹשִׁ֥ים</w>
+          <w lemma="c/8672" n="0" morph="HC/Acmsa" id="156RX">וְ/תִשְׁעָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Ezra.2.43">
+          <w lemma="d/5411" n="1" morph="HTd/Ncmpa" id="15bYm">הַ/נְּתִינִ֑ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15M7H">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="6727" morph="HNp" id="15gcK">צִיחָ֥א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15p7s">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="2817" n="0.0" morph="HNp" id="15ZBR">חֲשׂוּפָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15ACh">בְּנֵ֥י</w>
+          <w lemma="2884" n="0" morph="HNp" id="15mnL">טַבָּעֽוֹת</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.44">
+          <w lemma="1121 a" morph="HNcmpc" id="1589r">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="7026" morph="HNp" id="15GmF">קֵרֹ֥ס</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15fcv">בְּֽנֵי</w><seg type="x-maqqef">־</seg><w lemma="5517" n="0.0" morph="HNp" id="15knb">סִֽיעֲהָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15Qpj">בְּנֵ֥י</w>
+          <w lemma="6303" n="0" morph="HNp" id="15MDS">פָדֽוֹן</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.45">
+          <w lemma="1121 a" morph="HNcmpc" id="15YBx">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="3838" morph="HNp" id="15kMZ">לְבָנָ֥ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15uqC">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="2286 b" n="0.0" morph="HNp" id="15VY5">חֲגָבָ֖ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15WJY">בְּנֵ֥י</w>
+          <w lemma="6126" n="0" morph="HNp" id="15brh">עַקּֽוּב</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.46">
+          <w lemma="1121 a" morph="HNcmpc" id="15w1U">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="2285" morph="HNp" id="15aqT">חָגָ֥ב</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15zXi">בְּנֵי</w><seg type="x-maqqef">־</seg><w type="x-ketiv" lemma="8073" morph="HNp" id="15H8a">שמלי</w><note type="variant"><catchWord>שמלי</catchWord><rdg type="x-qere"><w lemma="8014" n="0.0" morph="HNp" id="15Sjh">שַׁלְמַ֖י</w></rdg></note>
+          <w lemma="1121 a" morph="HNcmpc" id="15oYp">בְּנֵ֥י</w>
+          <w lemma="2605" n="0" morph="HNp" id="15Pht">חָנָֽן</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.47">
+          <w lemma="1121 a" morph="HNcmpc" id="15idy">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1435" morph="HNp" id="15PU6">גִדֵּ֥ל</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15FCP">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1515" n="0.0" morph="HNp" id="15YuY">גַ֖חַר</w>
+          <w lemma="1121 a" morph="HNcmpc" id="158Js">בְּנֵ֥י</w>
+          <w lemma="7211" n="0" morph="HNp" id="15FyK">רְאָיָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.48">
+          <w lemma="1121 a" morph="HNcmpc" id="15XjR">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="7526" morph="HNp" id="15jaD">רְצִ֥ין</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15W7V">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="5353" n="0.0" morph="HNp" id="15U2Y">נְקוֹדָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="158na">בְּנֵ֥י</w>
+          <w lemma="1502" n="0" morph="HNp" id="15sgw">גַזָּֽם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.49">
+          <w lemma="1121 a" morph="HNcmpc" id="15MDX">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="5798 a" morph="HNp" id="15pPp">עֻזָּ֥א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15ieN">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="6454" n="0.0" morph="HNp" id="15Csj">פָסֵ֖חַ</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15rHn">בְּנֵ֥י</w>
+          <w lemma="1153" n="0" morph="HNp" id="15ViB">בֵסָֽי</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.50">
+          <w lemma="1121 a" morph="HNcmpc" id="15CFo">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="619" morph="HNp" id="155Ja">אַסְנָ֥ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15UXS">בְנֵי</w><seg type="x-maqqef">־</seg><w type="x-ketiv" lemma="4586" morph="HNgmpa" id="15YQ8">מעינים</w><note type="variant"><catchWord>מעינים</catchWord><rdg type="x-qere"><w lemma="4586" n="0.0" morph="HNgmpa" id="15Abd">מְעוּנִ֖ים</w></rdg></note>
+          <w lemma="1121 a" morph="HNcmpc" id="152UV">בְּנֵ֥י</w>
+          <w type="x-ketiv" lemma="5304" morph="HNgmpa" id="15ZtS">נפיסים</w><note type="variant"><catchWord>נפיסים</catchWord><rdg type="x-qere"><w lemma="5304" n="0" morph="HNgmpa" id="15gMU">נְפוּסִֽים</w></rdg></note><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.51">
+          <w lemma="1121 a" morph="HNcmpc" id="15nWb">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1227" morph="HNp" id="15GXk">בַקְבּ֥וּק</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15TZa">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="2709" n="0.0" morph="HNp" id="155qp">חֲקוּפָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15uHZ">בְּנֵ֥י</w>
+          <w lemma="2744" n="0" morph="HNp" id="15pAL">חַרְחֽוּר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.52">
+          <w lemma="1121 a" morph="HNcmpc" id="15hSr">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1213" morph="HNp" id="15ZMk">בַצְל֥וּת</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15irW">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="4240" n="0.0" morph="HNp" id="15x72">מְחִידָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15FYV">בְּנֵ֥י</w>
+          <w lemma="2797" n="0" morph="HNp" id="15Uoo">חַרְשָֽׁא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.53">
+          <w lemma="1121 a" morph="HNcmpc" id="15sC3">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1302" morph="HNp" id="154CS">בַרְק֥וֹס</w>
+          <w lemma="1121 a" morph="HNcmpc" id="156n2">בְּֽנֵי</w><seg type="x-maqqef">־</seg><w lemma="5516" n="0.0" morph="HNp" id="15HqY">סִֽיסְרָ֖א</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15BFZ">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="8547" n="0" morph="HNp" id="15shy">תָֽמַח</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.54">
+          <w lemma="1121 a" morph="HNcmpc" id="15nzj">בְּנֵ֥י</w>
+          <w lemma="5335" n="0.0" morph="HNp" id="15vpT">נְצִ֖יחַ</w>
+          <w lemma="1121 a" morph="HNcmpc" id="153Sx">בְּנֵ֥י</w>
+          <w lemma="2412" n="0" morph="HNp" id="15qVv">חֲטִיפָֽא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.55">
+          <w lemma="1121 a" n="1.0" morph="HNcmpc" id="15Kov">בְּנֵ֖י</w>
+          <w lemma="5650" morph="HNcmpc" id="15HNy">עַבְדֵ֣י</w>
+          <w lemma="8010" n="1" morph="HNp" id="15Ta6">שְׁלֹמֹ֑ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15ER2">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="5479" morph="HNp" id="15yP1">סֹטַ֥י</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15w4T">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="d/5618" n="0.0" morph="HTd/Np" id="15Cyx">הַ/סֹּפֶ֖רֶת</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15qTT">בְּנֵ֥י</w>
+          <w lemma="6514" n="0" morph="HNp" id="15m55">פְרוּדָֽא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.56">
+          <w lemma="1121 a" morph="HNcmpc" id="15AF1">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="3279" morph="HNp" id="155ED">יַעְלָ֥ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15zCS">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="1874" n="0.0" morph="HNp" id="15LsC">דַרְק֖וֹן</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15B4x">בְּנֵ֥י</w>
+          <w lemma="1435" n="0" morph="HNp" id="15JB6">גִדֵּֽל</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.57">
+          <w lemma="1121 a" morph="HNcmpc" id="15LzS">בְּנֵ֧י</w>
+          <w lemma="8203" morph="HNp" id="1583E">שְׁפַטְיָ֣ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15hQD">בְנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="2411" n="0.0.1" morph="HNp" id="15LZD">חַטִּ֗יל</w>
+          <w lemma="1121 a" n="0.0.0" morph="HNcmpc" id="156bH">בְּנֵ֛י</w>
+          <w lemma="6380+" morph="HNp" id="15Ekx">פֹּכֶ֥רֶת</w>
+          <w lemma="6380" n="0.0" morph="HNp" id="15PG7">הַצְּבָיִ֖ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15EL8">בְּנֵ֥י</w>
+          <w lemma="532" n="0" morph="HNp" id="15ufm">אָמִֽי</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.58">
+          <w lemma="3605" morph="HNcmsc" id="15XSi">כָּ֨ל</w><seg type="x-maqqef">־</seg><w lemma="d/5411" n="1.1" morph="HTd/Ncmpa" id="15ELV">הַ/נְּתִינִ֔ים</w>
+          <w lemma="c/1121 a" n="1.0" morph="HC/Ncmpc" id="15Y6w">וּ/בְנֵ֖י</w>
+          <w lemma="5650" morph="HNcmpc" id="15qLR">עַבְדֵ֣י</w>
+          <w lemma="8010" n="1" morph="HNp" id="15vfq">שְׁלֹמֹ֑ה</w>
+          <w lemma="7969" morph="HAcfsa" id="15Qsx">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="158KZ">מֵא֖וֹת</w>
+          <w lemma="8673" morph="HAcbpa" id="15GXq">תִּשְׁעִ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15iCi">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.59">
+          <w lemma="c/428" n="1.1.2" morph="HC/Pdxcp" id="15vwH">וְ/אֵ֗לֶּה</w>
+          <w lemma="d/5927" n="1.1.1" morph="HTd/Vqrmpa" id="15dbM">הָֽ/עֹלִים֙</w>
+          <w lemma="m/8528+" morph="HR/Np" id="15Dqb">מִ/תֵּ֥ל</w>
+          <w lemma="8528" n="1.1.0" morph="HNp" id="15kCD">מֶ֨לַח֙</w>
+          <w lemma="8521+" morph="HNp" id="15XgW">תֵּ֣ל</w>
+          <w lemma="8521" n="1.1" morph="HNp" id="156PV">חַרְשָׁ֔א</w>
+          <w lemma="3743" morph="HNp" id="15qGs">כְּר֥וּב</w>
+          <w lemma="135" n="1.0" morph="HNp" id="15w7p">אַדָּ֖ן</w>
+          <w lemma="564" n="1" morph="HNp" id="15k7H">אִמֵּ֑ר</w>
+          <w lemma="c/3808" morph="HC/Tn" id="15r6F">וְ/לֹ֣א</w>
+          <w lemma="3201" n="0.1.1" morph="HVqp3cp" id="15Ugz">יָֽכְל֗וּ</w>
+          <w lemma="l/5046" morph="HR/Vhc" id="15Mjg">לְ/הַגִּ֤יד</w>
+          <w lemma="1004 b" morph="HNcmsc" id="15mdR">בֵּית</w><seg type="x-maqqef">־</seg><w lemma="1" n="0.1.0" morph="HNcmpc/Sp3mp" id="15eWA">אֲבוֹתָ/ם֙</w>
+          <w lemma="c/2233" n="0.1" morph="HC/Ncmsc/Sp3mp" id="15CqN">וְ/זַרְעָ֔/ם</w>
+          <w lemma="518 a" morph="HC" id="15Cpt">אִ֥ם</w>
+          <w lemma="m/3478" n="0.0" morph="HR/Np" id="15aSi">מִ/יִּשְׂרָאֵ֖ל</w>
+          <w lemma="1992" n="0" morph="HPp3mp" id="157VU">הֵֽם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.60">
+          <w lemma="1121 a" morph="HNcmpc" id="15eK3">בְּנֵי</w><seg type="x-maqqef">־</seg><w lemma="1806" morph="HNp" id="15c63">דְלָיָ֥ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15TuL">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="2900" n="1.0" morph="HNp" id="15emQ">טוֹבִיָּ֖ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15uf4">בְּנֵ֣י</w>
+          <w lemma="5353" n="1" morph="HNp" id="15jQv">נְקוֹדָ֑א</w>
+          <w lemma="8337" morph="HAcfsa" id="15ME1">שֵׁ֥שׁ</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15ht4">מֵא֖וֹת</w>
+          <w lemma="2572" morph="HAcbpa" id="153Yo">חֲמִשִּׁ֥ים</w>
+          <w lemma="c/8147" n="0" morph="HC/Acmda" id="15pYb">וּ/שְׁנָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.61">
+          <w lemma="c/m/1121 a" n="1.1.0" morph="HC/R/Ncmpc" id="15g5u">וּ/מִ/בְּנֵי֙</w>
+          <w lemma="d/3548" n="1.1" morph="HTd/Ncmpa" id="15w6U">הַ/כֹּ֣הֲנִ֔ים</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15ifL">בְּנֵ֥י</w>
+          <w lemma="2252" n="1.0" morph="HNp" id="15LZU">חֳבַיָּ֖ה</w>
+          <w lemma="1121 a" morph="HNcmpc" id="15yHT">בְּנֵ֣י</w>
+          <w lemma="6976" n="1" morph="HNp" id="159Dq">הַקּ֑וֹץ</w>
+          <w lemma="1121 a" morph="HNcmpc" id="157Vg">בְּנֵ֣י</w>
+          <w lemma="1271" n="0.1.1" morph="HNp" id="153LR">בַרְזִלַּ֗י</w>
+          <w lemma="834 a" morph="HTr" id="15vdQ">אֲשֶׁ֣ר</w>
+          <w lemma="3947" n="0.1.0.1" morph="HVqp3ms" id="15zAa">לָ֠קַח</w>
+          <w lemma="m/1323" n="0.1.0.0" morph="HR/Ncfpc" id="15HK3">מִ/בְּנ֞וֹת</w>
+          <w lemma="1271" morph="HNp" id="15sCi">בַּרְזִלַּ֤י</w>
+          <w lemma="d/1569" n="0.1.0" morph="HTd/Ngmsa" id="15S3d">הַ/גִּלְעָדִי֙</w>
+          <w lemma="802" n="0.1" morph="HNcfsa" id="15RFe">אִשָּׁ֔ה</w>
+          <w lemma="c/7121" n="0.0" morph="HC/VNw3ms" id="15PfQ">וַ/יִּקָּרֵ֖א</w>
+          <w lemma="5921 a" morph="HR" id="15AwN">עַל</w><seg type="x-maqqef">־</seg><w lemma="8034" n="0" morph="HNcmsc/Sp3mp" id="15khc">שְׁמָֽ/ם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.62">
+          <w lemma="428" n="1.0.1" morph="HPdxcp" id="15kYA">אֵ֗לֶּה</w>
+          <w lemma="1245" morph="HVpp3cp" id="15u6F">בִּקְשׁ֧וּ</w>
+          <w lemma="3791" n="1.0.0" morph="HNcmsc/Sp3mp" id="15PYJ">כְתָבָ֛/ם</w>
+          <w lemma="d/3187" n="1.0" morph="HTd/Vtrmpa" id="151Za">הַ/מִּתְיַחְשִׂ֖ים</w>
+          <w lemma="c/3808" morph="HC/Tn" id="15gam">וְ/לֹ֣א</w>
+          <w lemma="4672" n="1" morph="HVNp3cp" id="15un5">נִמְצָ֑אוּ</w>
+          <w lemma="c/1351" n="0.0" morph="HC/VPw3mp" id="15WSe">וַֽ/יְגֹאֲל֖וּ</w>
+          <w lemma="4480 a" morph="HR" id="15AFs">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/3550" n="0" morph="HTd/Ncfsa" id="15aJe">הַ/כְּהֻנָּֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.63">
+          <w lemma="c/559" morph="HC/Vqw3ms" id="15g2t">וַ/יֹּ֤אמֶר</w>
+          <w lemma="d/8660" n="1.1.0" morph="HTd/Ncmsa" id="158HV">הַ/תִּרְשָׁ֨תָא֙</w>
+          <w lemma="l" n="1.1" morph="HR/Sp3mp" id="15j8W">לָ/הֶ֔ם</w>
+          <w lemma="834 a" morph="HTr" id="15h73">אֲשֶׁ֥ר</w>
+          <w lemma="3808" morph="HTn" id="159Yh">לֹא</w><seg type="x-maqqef">־</seg><w lemma="398" n="1.0" morph="HVqi3mp" id="15SkM">יֹאכְל֖וּ</w>
+          <w lemma="m/6944" morph="HR/Ncmsc" id="15yXK">מִ/קֹּ֣דֶשׁ</w>
+          <w lemma="d/6944" n="1" morph="HTd/Ncmpa" id="15hDf">הַ/קֳּדָשִׁ֑ים</w>
+          <w lemma="5704" n="0.0.0" morph="HR" id="15PuA">עַ֛ד</w>
+          <w lemma="5975" morph="HVqc" id="15myi">עֲמֹ֥ד</w>
+          <w lemma="3548" n="0.0" morph="HNcmsa" id="15YLn">כֹּהֵ֖ן</w>
+          <w lemma="l/224" morph="HR/Ncmpa" id="15AXU">לְ/אוּרִ֥ים</w>
+          <w lemma="c/l/8550" n="0" morph="HC/R/Ncmpa" id="15reD">וּ/לְ/תֻמִּֽים</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.64">
+          <w lemma="3605" morph="HNcmsc" id="15VFM">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/6951" n="1.0" morph="HTd/Ncmsa" id="15SGf">הַ/קָּהָ֖ל</w>
+          <w lemma="k/259" n="1" morph="HR/Acmsa" id="159jX">כְּ/אֶחָ֑ד</w>
+          <w lemma="702" morph="HAcfsa" id="156t4">אַרְבַּ֣ע</w>
+          <w lemma="7239" n="0.1" morph="HAcbsa" id="15Yu7">רִבּ֔וֹא</w>
+          <w lemma="505" n="0.0" morph="HAcbpa" id="15vL9">אַלְפַּ֖יִם</w>
+          <w lemma="7969" morph="HAcfsa" id="15G2d">שְׁלֹשׁ</w><seg type="x-maqqef">־</seg><w lemma="3967" morph="HAcbpa" id="15xY3">מֵא֥וֹת</w>
+          <w lemma="8346" n="0" morph="HAcbpa" id="15Zmd">שִׁשִּֽׁים</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.65">
+          <w lemma="m/l/905" n="1.2.0.0" morph="HR/R/Ncmsc" id="15Wyn">מִ֠/לְּ/בַד</w>
+          <w lemma="5650" morph="HNcmpc/Sp3mp" id="15njg">עַבְדֵי/הֶ֤ם</w>
+          <w lemma="c/519" n="1.2.0" morph="HC/Ncfpc/Sp3mp" id="15L6G">וְ/אַמְהֹֽתֵי/הֶם֙</w>
+          <w lemma="428" n="1.2" morph="HPdxcp" id="15EDP">אֵ֔לֶּה</w>
+          <w lemma="7651" morph="HAcmsc" id="15QUP">שִׁבְעַ֣ת</w>
+          <w lemma="505" n="1.1" morph="HAcbpa" id="15fv8">אֲלָפִ֔ים</w>
+          <w lemma="7969" morph="HAcfsa" id="152SX">שְׁלֹ֥שׁ</w>
+          <w lemma="3967" n="1.0" morph="HAcbpa" id="15pwZ">מֵא֖וֹת</w>
+          <w lemma="7970" morph="HAcbpa" id="15KKJ">שְׁלֹשִׁ֣ים</w>
+          <w lemma="c/7651" n="1" morph="HC/Acmsa" id="15U9v">וְ/שִׁבְעָ֑ה</w>
+          <w lemma="c/l" n="0.0.0" morph="HC/R/Sp3mp" id="153V4">וְ/לָ/הֶ֛ם</w>
+          <w lemma="7891" morph="HVormpa" id="15gJ1">מְשֹׁרְרִ֥ים</w>
+          <w lemma="c/7891" n="0.0" morph="HC/Vorfpa" id="15rWk">וּֽ/מְשֹׁרְר֖וֹת</w>
+          <w lemma="3967" n="0" morph="HAcbda" id="156gQ">מָאתָֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.66">
+          <w lemma="5483 b" n="1.1" morph="HNcmpc/Sp3mp" id="15mSF">סוּסֵי/הֶ֕ם</w>
+          <w lemma="7651" morph="HAcfsa" id="15awX">שְׁבַ֥ע</w>
+          <w lemma="3967" n="1.0" morph="HAcbpa" id="15wik">מֵא֖וֹת</w>
+          <w lemma="7970" morph="HAcbpa" id="15CVM">שְׁלֹשִׁ֣ים</w>
+          <w lemma="c/8337" n="1" morph="HC/Acmsa" id="15gbT">וְ/שִׁשָּׁ֑ה</w>
+          <w lemma="6505" n="0.1" morph="HNcmpc/Sp3mp" id="15wMq">פִּרְדֵי/הֶ֕ם</w>
+          <w lemma="3967" n="0.0" morph="HAcbda" id="152GY">מָאתַ֖יִם</w>
+          <w lemma="705" morph="HAcbpa" id="15Doj">אַרְבָּעִ֥ים</w>
+          <w lemma="c/2568" n="0" morph="HC/Acmsa" id="15m3h">וַ/חֲמִשָּֽׁה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.67">
+          <w lemma="1581" n="1.1" morph="HNcmpc/Sp3mp" id="15Djb">גְּמַ֨לֵּי/הֶ֔ם</w>
+          <w lemma="702" morph="HAcfsa" id="15F5r">אַרְבַּ֥ע</w>
+          <w lemma="3967" n="1.0" morph="HAcbpa" id="15V4p">מֵא֖וֹת</w>
+          <w lemma="7970" morph="HAcbpa" id="15HsZ">שְׁלֹשִׁ֣ים</w>
+          <w lemma="c/2568" n="1" morph="HC/Acmsa" id="15DgA">וַ/חֲמִשָּׁ֑ה</w>
+          <w lemma="2543" n="0.2" morph="HNcbpa" id="15QCa">חֲמֹרִ֕ים</w>
+          <w lemma="8337" morph="HAcmsc" id="15nps">שֵׁ֣שֶׁת</w>
+          <w lemma="505" n="0.1" morph="HAcbpa" id="15oA2">אֲלָפִ֔ים</w>
+          <w lemma="7651" morph="HAcfsa" id="15CYW">שְׁבַ֥ע</w>
+          <w lemma="3967" n="0.0" morph="HAcbpa" id="15TDs">מֵא֖וֹת</w>
+          <w lemma="c/6242" n="0" morph="HC/Acbpa" id="15fhx">וְ/עֶשְׂרִֽים</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Ezra.2.68">
+          <w lemma="c/m/7218 a" n="1.2.0" morph="HC/R/Ncmpc" id="15JPp">וּ/מֵ/רָאשֵׁי֙</w>
+          <w lemma="d/1" n="1.2" morph="HTd/Ncmpa" id="15dWm">הָֽ/אָב֔וֹת</w>
+          <w lemma="b/935" n="1.1" morph="HR/Vqc/Sp3mp" id="15BYg">בְּ/בוֹאָ֕/ם</w>
+          <w lemma="l/1004 b" morph="HR/Ncmsc" id="159by">לְ/בֵ֥ית</w>
+          <w lemma="3068" n="1.0" morph="HNp" id="15VRt">יְהוָ֖ה</w>
+          <w lemma="834 a" morph="HTr" id="15CPS">אֲשֶׁ֣ר</w>
+          <w lemma="b/3389" n="1" morph="HR/Np" id="15fiV">בִּ/ירוּשָׁלִָ֑ם</w>
+          <w lemma="5068" n="0.1.0" morph="HVtp3cp" id="15vAa">הִֽתְנַדְּבוּ֙</w>
+          <w lemma="l/1004 b" morph="HR/Ncmsc" id="158Na">לְ/בֵ֣ית</w>
+          <w lemma="d/430" n="0.1" morph="HTd/Ncmpa" id="15RZN">הָֽ/אֱלֹהִ֔ים</w>
+          <w lemma="l/5975" n="0.0" morph="HR/Vhc/Sp3ms" id="15krV">לְ/הַעֲמִיד֖/וֹ</w>
+          <w lemma="5921 a" morph="HR" id="15sQy">עַל</w><seg type="x-maqqef">־</seg><w lemma="4349" n="0" morph="HNcmsc/Sp3ms" id="15asy">מְכוֹנֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Ezra.2.69">
+          <w lemma="k/3581 b" n="1.3.1" morph="HR/Ncmsc/Sp3mp" id="15rxG">כְּ/כֹחָ֗/ם</w>
+          <w lemma="5414" n="1.3.0" morph="HVqp3cp" id="156fj">נָתְנוּ֮</w>
+          <w lemma="l/214" morph="HR/Ncmsc" id="15oGi">לְ/אוֹצַ֣ר</w>
+          <w lemma="d/4399" n="1.3" morph="HTd/Ncfsa" id="15PrG">הַ/מְּלָאכָה֒</w>
+          <w lemma="2091" n="1.2.1" morph="HNcmsa" id="15Ao4">זָהָ֗ב</w>
+          <w lemma="1871" n="1.2.0" morph="HNcmpa" id="15fjK">דַּרְכְּמוֹנִים֙</w>
+          <w lemma="8337" morph="HAcfsa" id="15Dwm">שֵׁשׁ</w><seg type="x-maqqef">־</seg><w lemma="7239" morph="HNcbpa" id="1531Z">רִבֹּ֣אות</w>
+          <w lemma="c/505" n="1.2" morph="HC/Acbsa" id="15nRw">וָ/אֶ֔לֶף</w>
+          <seg type="x-samekh">ס</seg>
+          <w lemma="c/3701" n="1.1" morph="HC/Ncmsa" id="15qjY">וְ/כֶ֕סֶף</w>
+          <w lemma="4488" n="1.0" morph="HNcmpa" id="152oH">מָנִ֖ים</w>
+          <w lemma="2568" morph="HAcmsc" id="15H3W">חֲמֵ֣שֶׁת</w>
+          <w lemma="505" n="1" morph="HAcbpa" id="15wQL">אֲלָפִ֑ים</w>
+          <w lemma="c/3801" morph="HC/Ncfpc" id="154LW">וְ/כָתְנֹ֥ת</w>
+          <w lemma="3548" n="0.0" morph="HNcmpa" id="15q4j">כֹּהֲנִ֖ים</w>
+          <w lemma="3967" n="0" morph="HAcbsa" id="15Jdu">מֵאָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Ezra.2.70">
+          <w lemma="c/3427" morph="HC/Vqw3mp" id="15cgg">וַ/יֵּשְׁב֣וּ</w>
+          <w lemma="d/3548" morph="HTd/Ncmpa" id="15x5W">הַ/כֹּהֲנִ֣ים</w>
+          <w lemma="c/d/3881" n="1.0.0.1" morph="HC/Td/Ngmpa" id="15s3h">וְ֠/הַ/לְוִיִּם</w>
+          <w lemma="c/4480 a" morph="HC/R" id="15ymv">וּֽ/מִן</w><seg type="x-maqqef">־</seg><w lemma="d/5971 a" n="1.0.0.0" morph="HTd/Ncmsa" id="1562T">הָ/עָ֞ם</w>
+          <w lemma="c/d/7891" morph="HC/Td/Vormpa" id="15NmZ">וְ/הַ/מְשֹׁרְרִ֧ים</w>
+          <w lemma="c/d/7778" n="1.0.0" morph="HC/Td/Ncmpa" id="15RD4">וְ/הַ/שּׁוֹעֲרִ֛ים</w>
+          <w lemma="c/d/5411" n="1.0" morph="HC/Td/Ncmpa" id="15Xjv">וְ/הַ/נְּתִינִ֖ים</w>
+          <w lemma="b/5892 b" n="1" morph="HR/Ncfpc/Sp3mp" id="15WVH">בְּ/עָרֵי/הֶ֑ם</w>
+          <w lemma="c/3605" morph="HC/Ncmsc" id="15WMK">וְ/כָל</w><seg type="x-maqqef">־</seg><w lemma="3478" n="0.0" morph="HNp" id="15ctU">יִשְׂרָאֵ֖ל</w>
+          <w lemma="b/5892 b" n="0" morph="HR/Ncfpc/Sp3mp" id="15CmP">בְּ/עָרֵי/הֶֽם</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+      </chapter>
+    </div>
+  </osisText>
+</osis>

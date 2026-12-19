@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-27-6
+title: How are the arithmetic, geometric and harmonic means found from the extremes?
+statement: "For numbers 0 < a < c: (a+c)/2 is the arithmetic mean and equals a + (c−a)/2; √(ac) is the geometric mean and its ratio to a is the half of c:a; a + (c−a)a/(a+c) is the harmonic mean."
+kind: construction
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.27.6 (p.114)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.27.6 (p.114). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    Ἔφοδος δέ, ὡς ἄν ἐντέχνως πλάσσοις τούς προδειχθέντας
+
+    ὅρους κατὰ τὰς τρεῖς ἀναλογίας, τοιαύτη
+    ἔστω σοι· ἐπ᾿ ἀμφοτέρων τῶν προχειρισθέντων
+    ὅρων περισσῶν τε καὶ ἀρτίων ἀριθμητικὴν μὲν
+    1. ἐν post μὲν om. — 3. ἄλλης] μεσότητος add. S —
+    8. κε, με S με, ε C ε με — 11. ὑπέβησαν] G re-
+    petit ὑπερέβησαν — ἐπέβησαν τε καὶ ὑπερέβ. — 12. ιε
+    om. P — 13. ἀντεντεθεὶς C — 13. 15. ἀποδώσει bis H —
+    16. μέρεσι om. S — τετραπέμπτοις S — 16 —18. τέσσαρσι
+    . . . ἐστιν om. G1 — 19. τέτρασι S — πάντως P — 19. 20.
+    τά ἴδιώμ. P — 20. σύμφωνον — 21, ἐντέχνως] πῶς
+    add, S — πλάσης C — 22 τὰς om. GP
+
+     [pb 140]
+    εὐρήσεις, συνθεὶς τὰ ἄκρα τούτων τὸ ἥμισυ μέσοντάξον
+    ἢ τὴν τοῦ μείζονος ὑπεροχὴν πρὸς τὸν ἐλάττονα
+    διχῆ τεμών καὶ …
+  translation: "The method of forming the terms in the three proportions: for both terms, odd or even, you will find the arithmetic by adding the extremes and setting half as mean, or halving the excess of the greater over the less and adding it to the less; the geometric by finding the square side of the oblong product of the extremes, or by halving the ratio the terms have to one another, as double for quadruple; the harmonic: multiply the difference of the extremes by the less, apply the product to the sum of the extremes, and add the breadth of the application to the less: the result is the harmonic mean."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: H = a + a(c-a)/(a+c) = 2ac/(a+c); standard Checked in Lean (OldestOpen.Listed.r3u40.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c50
+  resolution: OldestOpen.Listed.r3u40.c50_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The example 'double for quadruple' is not stated separately. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind takes arbitrary positive reals, beyond Nicomachus' numbers (R2). A fresh independent statement is still needed."

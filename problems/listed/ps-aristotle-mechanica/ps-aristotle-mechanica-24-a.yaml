@@ -1,0 +1,41 @@
+id: ps-aristotle-mechanica-24-a
+title: Do two circles rolled separately unroll lines as their sizes?
+statement: For any two circles in the plane with radii r1, r2 > 0, their lengths (1-dimensional Hausdorff measure) L1, L2 satisfy L1 * r2 = L2 * r1, i.e. the lines are as the radii.
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: Ch.24, 855a28-b2
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), Ch.24, 855a28-b2. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: |-
+    Ἀπορεῖται διὰ τί ποτε ὁ μείζων κύκλος τῷ ἐλάττονι κύκλῳ ἴσηνἐξελίττεται γραμμήν, ὅταν περὶ τὸ αὐτὸ κέντρον τεθῶσι; Χωρὶς δὲ ἐκκυλιόμενοι, ὥσπερ τὸ μέγεθος αὐτῶν πρὸς τὸ μέγεθος ἔχει, οὕτως καὶ αἱ γραμμαὶ αὐτῶν γίνονται πρὸς ἀλλήλας.
+
+    [section 2]
+
+    Ἔτι δὲ ἑνὸς καὶ τοῦ αὐτοῦ κέντρου ὄντος ἀμφοῖν, ὁτὲ μὲν τηλικαύτη γίνεται ἡ γραμμὴ ἢν ἐκκυλίονται, ἡλίκην ὁ ἐλάττων κύκλος καθ’ αὐτὸν ἐκκυλίεται, ὁτὲ δὲ ὅσην ὁ μείζων. Ὅτι μὲν οὖν μείζω ἐκκυλίεται ὁ μείζων, φανερόν.
+
+    [section 3]
+
+    Γωνία μὲν γὰρ δοκεῖ κατὰ τὴν αἴσθησιν εἶναι ἡ περιφέρεια ἑκάστου τῆς οἰκείας διαμέτρου, ἡ τοῦ μείζονος κύκλου μείζων, ἡ δὲ τοῦ ἐλάττονος ἐλάττων, ὥστε τὸν αὐτὸν τοῦτον ἕξουσι λόγον, καθ’ ἃς ἐξεκυλίσθησαν [page 855b] αἱ γραμ …
+  translation: But rolled separately, as the size of the one is to the size of the other, so also their lines become to one another.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: circumference proportional to diameter (Archimedes, Measurement of a Circle 1; Elements XII.2) Checked in Lean (OldestOpen.Listed.r3u06.c34_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c34
+  resolution: OldestOpen.Listed.r3u06.c34_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The line unrolled by rolling is the circle's length; size read as radius (equivalently diameter). Proved by scaling. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u06.c34_equiv)."

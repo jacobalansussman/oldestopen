@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Πολιτεία</title>
+                <author>Plato</author>
+                <editor>John Burnet</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title xml:lang="lat">Platonis Opera</title>
+                        <editor>John Burnet</editor>                       
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1905</date>
+                        </imprint>
+                        <biblScope unit="volume">4</biblScope>
+                    </monogr> 
+                    <ref target="https://archive.org/details/operarecognovitb04platuoft/page/9/mode/1up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and section</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+            <refsDecl>
+                <refState unit="book"/>
+                <refState unit="section"/>
+            </refsDecl>
+
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+            <particDesc>
+                <person><persName>Σωκράτης</persName></person>
+            </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2017-09-26" who="Lisa Cerrato">improvements to CTS conversion work; various header updates</change>
+            <change when="2015-04-15" who="Stella Dee">converted to CTS EpiDoc</change>
+            <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd</change>
+        </revisionDesc>
+    </teiHeader>
+    
+    <text xml:lang="grc">
+       
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg030.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg030.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Republic, Book VII, Stephanus page 522 (522a-e; the Palamedes joke at 522d), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml; the start tag of the book div is copied and its closing tag added; the rest of the Republic is omitted. -->
+<div type="textpart" subtype="book" n="7">
+<div type="textpart" subtype="section" resp="perseus" n="522">
+<p><said who="#Σωκράτης" rend="merge"><milestone unit="page" resp="Stephanus" n="522"/><milestone unit="section" resp="Stephanus" n="522a"/>
+<milestone ed="P" unit="para"/>οὐ γάρ.
+<milestone ed="P" unit="para"/>ἀλλʼ ἆρα μουσικὴ ὅσην τὸ πρότερον διήλθομεν;
+<milestone ed="P" unit="para"/>ἀλλʼ ἦν ἐκείνη γʼ, ἔφη, ἀντίστροφος τῆς γυμναστικῆς, εἰ μέμνησαι, ἔθεσι παιδεύουσα τοὺς φύλακας, κατά τε ἁρμονίαν εὐαρμοστίαν τινά, οὐκ ἐπιστήμην, παραδιδοῦσα, καὶ κατὰ ῥυθμὸν εὐρυθμίαν, ἔν τε τοῖς λόγοις ἕτερα τούτων ἀδελφὰ ἔθη ἄττα ἔχουσα, καὶ ὅσοι μυθώδεις τῶν λόγων καὶ ὅσοι ἀληθινώτεροι ἦσαν· μάθημα δὲ πρὸς τοιοῦτόν τι  <milestone unit="section" resp="Stephanus" n="522b"/> ἄγον, οἷον σὺ νῦν ζητεῖς, οὐδὲν ἦν ἐν αὐτῇ.
+<milestone ed="P" unit="para"/>ἀκριβέστατα, ἦν δʼ ἐγώ, ἀναμιμνῄσκεις με· τῷ γὰρ ὄντι τοιοῦτον οὐδὲν εἶχεν. ἀλλʼ, ὦ δαιμόνιε Γλαύκων, τί ἂν εἴη τοιοῦτον; αἵ τε γὰρ τέχναι βάναυσοί που ἅπασαι ἔδοξαν εἶναι—
+<milestone ed="P" unit="para"/>πῶς δʼ οὔ; καὶ μὴν τί ἔτʼ ἄλλο λείπεται μάθημα, μουσικῆς καὶ γυμναστικῆς καὶ τῶν τεχνῶν κεχωρισμένον;
+<milestone ed="P" unit="para"/>φέρε, ἦν δʼ ἐγώ, εἰ μηδὲν ἔτι ἐκτὸς τούτων ἔχομεν λαβεῖν, τῶν ἐπὶ πάντα τεινόντων τι λάβωμεν.
+<milestone ed="P" unit="para"/>τὸ ποῖον;  <milestone unit="section" resp="Stephanus" n="522c"/>  
+<milestone ed="P" unit="para"/>οἷον τοῦτο τὸ κοινόν, ᾧ πᾶσαι προσχρῶνται τέχναι τε καὶ διάνοιαι καὶ ἐπιστῆμαι—ὃ καὶ παντὶ ἐν πρώτοις ἀνάγκη μανθάνειν.
+<milestone ed="P" unit="para"/>τὸ ποῖον; ἔφη.
+<milestone ed="P" unit="para"/>τὸ φαῦλον τοῦτο, ἦν δʼ ἐγώ, τὸ ἕν τε καὶ τὰ δύο καὶ τὰ τρία διαγιγνώσκειν· λέγω δὲ αὐτὸ ἐν κεφαλαίῳ ἀριθμόν τε καὶ λογισμόν. ἢ οὐχ οὕτω περὶ τούτων ἔχει, ὡς πᾶσα τέχνη τε καὶ ἐπιστήμη ἀναγκάζεται αὐτῶν μέτοχος γίγνεσθαι;
+<milestone ed="P" unit="para"/>καὶ μάλα, ἔφη.
+<milestone ed="P" unit="para"/>οὐκοῦν, ἦν δʼ ἐγώ, καὶ ἡ πολεμική;
+<milestone ed="P" unit="para"/>πολλή, ἔφη, ἀνάγκη.  <milestone unit="section" resp="Stephanus" n="522d"/>  
+<milestone ed="P" unit="para"/>παγγέλοιον γοῦν, ἔφην, στρατηγὸν Ἀγαμέμνονα ἐν ταῖς τραγῳδίαις Παλαμήδης ἑκάστοτε ἀποφαίνει. ἢ οὐκ ἐννενόηκας ὅτι φησὶν ἀριθμὸν εὑρὼν τάς τε τάξεις τῷ στρατοπέδῳ καταστῆσαι ἐν Ἰλίῳ καὶ ἐξαριθμῆσαι ναῦς τε καὶ τἆλλα πάντα, ὡς πρὸ τοῦ ἀναριθμήτων ὄντων καὶ τοῦ Ἀγαμέμνονος, ὡς ἔοικεν, οὐδʼ ὅσους πόδας εἶχεν εἰδότος, εἴπερ ἀριθμεῖν μὴ ἠπίστατο; καίτοι ποῖόν τινʼ αὐτὸν οἴει στρατηγὸν εἶναι;
+<milestone ed="P" unit="para"/>ἄτοπόν τινʼ, ἔφη, ἔγωγε, εἰ ἦν τοῦτʼ ἀληθές.  <milestone unit="section" resp="Stephanus" n="522e"/>  
+<milestone ed="P" unit="para"/>ἄλλο τι οὖν, ἦν δʼ ἐγώ, μάθημα ἀναγκαῖον πολεμικῷ ἀνδρὶ θήσομεν λογίζεσθαί τε καὶ ἀριθμεῖν δύνασθαι;
+<milestone ed="P" unit="para"/>πάντων γʼ, ἔφη, μάλιστα, εἰ καὶ ὁτιοῦν μέλλει τάξεων ἐπαΐειν, μᾶλλον δʼ εἰ καὶ ἄνθρωπος ἔσεσθαι.
+<milestone ed="P" unit="para"/>ἐννοεῖς οὖν, εἶπον, περὶ τοῦτο τὸ μάθημα ὅπερ ἐγώ;
+<milestone ed="P" unit="para"/>τὸ ποῖον; 
+
+</said></p></div>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+        </body>
+    </text>
+</TEI>

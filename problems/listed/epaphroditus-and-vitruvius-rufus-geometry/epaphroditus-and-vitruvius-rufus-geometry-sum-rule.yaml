@@ -1,0 +1,37 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-sum-rule
+title: Is the sum of the polygonal numbers from one up to n found by doubling the n-th, adding n, multiplying by n + 1 and taking a sixth?
+statement: For every k ≥ 3 and n ≥ 1, the sum of the k-gonal numbers P_k(1) + ... + P_k(n) equals (n + 1)(2·P_k(n) + n)/6, where P_k(j) = sum over i < j of (1 + (k − 2)i).
+kind: yes-no
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §§17-24, 35
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §§17-24, 35. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    sumpta parte sexta fit X, tot pedum est huius pentagoni latus. Si inter-
+    rogatus fueris, X ab asse usque in pentagono. $. Q. numerum datum
+    in pentagono fit CXLV. hoe duco bis, fit CCXC. adicio ipsam aeram,
+    quam interrogatus es, fit CCC. ducis per unum plus, hoe est XI, fit III
+    CCC et dicis parte sexta fit DL. Si cum lateribus dixerit, numerum
+  translation: "If you are asked: from one up to ten in the pentagon. The given number in the pentagon makes 145; this I double, it makes 290; I add the side itself which you were asked, it makes 300; you multiply by one more, that is 11, it makes 3300, and you take the sixth part, it makes 550."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard identity: sum of P_k for k = 1..n equals (n+1)(2P_n + n)/6 Checked in Lean (OldestOpen.Listed.r4u10.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c20
+  resolution: OldestOpen.Listed.r4u10.c20_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "applied in §§17-24 and §35; stated through examples Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated through examples in §§17-24 for k = 5..12; stated for all k ≥ 3. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c20_equiv)."

@@ -1,0 +1,32 @@
+id: "cbs-1215-reciprocal-algorithm-tablet-sec20-answer"
+title: "Answer: Find the reciprocal of 5:3:24:26:40 by splitting off regular trailing parts (6:40, 40, 16, 16, 16) …"
+statement: "The text's answer (x = 9226406250) satisfies the stated conditions (x*65536000 = 604661760000000000). Problem: Find the reciprocal of 5:3:24:26:40 by splitting off regular trailing parts (6:40, 40, 16, 16, 16) and multiplying their reciprocals; the result is then inverted again by the same method to recover the start."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog cbs-1215-reciprocal-algorithm-tablet). Old Babylonian (CDLI; Proust 2016)."
+source:
+  text: "cbs-1215-reciprocal-algorithm-tablet"
+  author: null
+  work: "CBS 1215, computations of reciprocals by factorisation"
+  locus: "CBS 1215 section 20 (Proust 2016, table 2)"
+  citation: "CBS 1215, computations of reciprocals by factorisation, CBS 1215 section 20 (Proust 2016, table 2). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. AOS 29. New Haven, 1945, p. 36 (brief description). Read in cbs-1215-section-20.proust-2016-cdlp5.txt."
+  witness: "The tablet itself."
+  original: "5:3:24:26:40\t[9]\n45:30:40\t1:30\n1:8:16\t3:45\n4:16\t3:45\n16\t3:45\n  14:3:45\n  5[2:44]:3:45\n  1:19:6:5:37:30\n11:51:54:50:37:30\t2\n23:43:49:41:15\t4\n1:34:55:18:45\t16\n25:18:45\t16\n6:45\t1:20\n9\t6:[40]\n  8:53:20\n  2:2:22:2:13: 20\n  37:55:33:20\n  2:31:42:13:20\n  5:3:24:26:40"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_answer_true)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_answer"
+  resolution: "OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r001_answer_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating: each eq uses digit strings read as base-60 integers with power-of-60 shifts. Packet line 37 reads '2:2:22:2:13: 20' (garbled copy); eq uses 2:22:13:20 as in Proust 2012 appendix and Sachs. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

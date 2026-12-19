@@ -1,0 +1,52 @@
+id: bm-13901-04-answer
+title: "Is 20 the side of the square of problem 4?"
+statement: |
+  The text's answer, side 20, satisfies the problem: 20² − (1/3) × 20² + 20 = 4,46;40, that is, 800/3 + 20 = 860/3
+  (4,26;40 + 20 = 4,46;40).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 4, obv. i 16-17 and 22-23"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 16-17 and 22-23 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 16. ša-lu-uš-[ti A.ŠA₃ a-su-uh A.ŠA₃{am} u₃] ⸢mi-it-har⸣-ti
+    o i 17. ak-mur-ma [4.46.40-E] …
+    o i 22. … 13.20 ta-na-ši-ma
+    o i 23. ⸢20⸣ [mi-it]-har-tum
+  translation: |
+    [I took away] a third [of the area]. I summed [the area and] my square-side: it was 4 46;40. … [by] 13;20 and
+    the square-side is 20.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    '⸢20⸣ [mi-it]-har-tum' ('the square-side is 20') is damaged but legible. Read against the problem, it plainly
+    claims that 20 satisfies the condition; the check is not written out.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P04Answer_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    20² − 20²/3 + 20 = 400 − 400/3 + 20 = 860/3. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P04Answer
+  resolution: OldestOpen.BM13901.P04Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. The answer 20 is preserved but damaged (half brackets), and [mi-it] is
+  restored. The condition's 4,46;40 is restored in obv. i 17 and partly preserved in obv. i 18 (see
+  bm-13901-04-problem).

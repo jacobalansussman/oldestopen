@@ -1,0 +1,54 @@
+id: nicomachus-introduction-to-arithmetic-ii-8-1
+title: How are the triangular numbers produced?
+statement: For every n the triangle of side n (units at lattice points (i,j), i + j < n) holds 1 + 2 + ... + n units, and the triangles of sides 1..7 hold 1, 3, 6, 10, 15, 21, 28 units.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.8.1-3 (p.75-77)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.8.1-3 (p.75-77). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    η. Τρίγωνος μὲν οὖν ἐστιν ἀριθμὸς ὁ διαλυόμενος
+    VIII. lo. Ph rec. l, λα, λβ; rec. II, κδ. — Iambl.
+    p. 82 83. — Theon. 18. 19. 23 — lo. Pedias. I. I. —
+    Hoëth. II. 6.
+    3—5. hasce addunt codices figuras:
+    8. ἐπιπέδων om. H — 9. γὰρ om, G — 9. 10. ἐπὶ τῶν
+    ραμμικῶν ἐπιπέδων S cf. Eucl. l, ὅρ. κ. — 11. ἔκαστος G
+    — 12 τοσαῦτα] τῷ ἀριθμῷ, ὁπόσα add. S — 14, ἕτερον
+    ἄλλο S — 16. εἰς ὃ CSH — λύεται SH — 17. εἰς ἄλλο SH
+    VIII. Περὶ τριγώνου ΗΓ
+
+     [pb 88]
+    εἰς μονάδας καὶ τὴν κατʼ ἐπίπεδον θέσιν τῶν
+    μορίων ἰσόπλευρον σχηματογραφῶν εἰς τριγωνισμόν,
+    οὗ ὑποδείγμαπα ὁ
+
+    γ, Ϛ, ι, ιε, κα, κη
+
+    καὶ οἱ ἐφεξῆς· σχηματογραφίαι γὰρ αὐτῶν εὔτακτοι
+
+    ἔσονται τρίγωνοί τε ἅμα καὶ ἰσόπλευροι, καὶ τὸ
+    τοιοῦτον, μέχρις οὗ βούλει, …
+  translation: A triangular number is one which, resolved into units, figures an equilateral triangle, as 3, 6, 10, 15, 21, 28; unity is triangular potentially, 3 the first in actuality; the sides grow by the consecutive number; it is produced by adding successive natural numbers from the beginning, so that the side of each has as many units as numbers were added.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: T(n) = 1+2+...+n; elementary Checked in Lean (OldestOpen.Listed.r3u40.c17_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c17
+  resolution: OldestOpen.Listed.r3u40.c17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Polygonal number of side n with k angles: n + (k-2)n(n-1)/2. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main defined the triangular number by a closed formula; the text defines it as units arranged in a triangle, as blind does (R15, R11); rewritten and equivalence proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u40.c17_equiv).'

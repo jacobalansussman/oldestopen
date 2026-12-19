@@ -1,0 +1,60 @@
+id: celsus-de-medicina-pharmaceutical-weights
+status: collected
+summary: Latin text of Celsus, De medicina V.17 complete (the weights for compound medicines), with V.16 and V.18.1-2 as context, in Marx's Corpus Medicorum Latinorum edition (1915), as a TEI excerpt from Perseus canonical-latinLit; with Spencer's English translation of the same chapters from the same repository.
+files:
+  - path: celsus-de-medicina-5.16-5.18.2.marx.lat.xml
+    content: text
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Passage entry: V.17 complete (17.1a-2c). The catalogued statement is 17.1c: 'in uncia pondus denarium septem esse, unius deinde denarii pondus diuidi a me in sex partes, id est sex<add>tantes</add>, ut idem in <add>sextante</add> denarii habeam, quod Graeci habent in eo, quem obolon appellant. Id ad nostra pondera relatum paulo plus dimidio scripulo facit.' V.16 precedes as context, and V.18.1-2 follows to show the first recipes weighed in denarii (the denarius sign is encoded '#1108' in the Perseus file, e.g. 'P. #1108 II'). teiHeader kept verbatim; the source lines 1-92, 1891 and 1980-2008 are copied unchanged, with an XML comment and the closing tags added."
+    edition: "Marx, F. (ed.) A. Cornelii Celsi quae supersunt. Corpus Medicorum Latinorum I. Leipzig and Berlin: Teubner, 1915; TEI encoding by the Perseus Digital Library, canonical-latinLit urn:cts:latinLit:phi0836.phi002.perseus-lat6"
+    edition_year: 1915
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0836/phi002/phi0836.phi002.perseus-lat6.xml
+    license: "CC BY-SA 4.0 (license.md of the canonical-latinLit repository: 'Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License'; the file's own teiHeader has no licence statement); printed edition 1915, public domain"
+    license_class: cc-by-sa
+    license_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/license.md
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi0836/phi002/phi0836.phi002.perseus-lat6.xml
+    sha256: adb6db28dee4570c903d2ef326723133bd210157f1b31638e765f5fdf034f075
+    bytes: 8031
+  - path: celsus-de-medicina-5.16-5.18.2.spencer.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: Spencer's English for V.16, V.17 (whole chapter; 'our uncia has the weight of seven denarii ... a little more than half a scripulus') and the first three paragraphs of V.18 (= Latin V.18.1-2; Spencer converts the denarius weights into grams). teiHeader kept verbatim; source lines 1-89, 716 and 785-797 copied unchanged, with an XML comment and the closing tags added.
+    edition: "Spencer, W. G. (trans.) Celsus, De medicina, vol. II. Loeb Classical Library. Cambridge, MA: Harvard University Press and London: Heinemann, 1938 (1971 reprint); digital text Cultural Heritage Language Technologies (2005), republished by Perseus, canonical-latinLit urn:cts:latinLit:phi0836.phi002.perseus-eng2"
+    edition_year: 1938
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0836/phi002/phi0836.phi002.perseus-eng2.xml
+    license: "CC BY-SA 4.0 (license.md of the canonical-latinLit repository; the file's teiHeader has no licence statement). LacusCurtius states that Spencer's translation, first published in 1938, 'is now in the public domain ... since the copyright expired in 1966 and was not renewed at the appropriate time'. Confirmed on 2026-12-14: no renewal for Celsus, Spencer or the Loeb De medicina in the US renewal records for 1965-1966 (Project Gutenberg transcriptions of the Catalog of Copyright Entries, ebooks 11831-11834) or in the NYPL cce-renewals data for 1958-1991; the volume is a joint Harvard University Press (Cambridge, MA) and Heinemann publication, so it is public domain in the US."
+    license_class: cc-by-sa
+    license_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/license.md
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi0836/phi002/phi0836.phi002.perseus-eng2.xml
+    sha256: 4a863c1b475c8d3758264b0dbb5ad4a77e7c6a4d7e3dcdfaa0bfebf5c7d63c69
+    bytes: 8281
+store: []
+links:
+  - citation: "Marx, F. (ed.) A. Cornelii Celsi quae supersunt. Corpus Medicorum Latinorum I. Leipzig and Berlin: Teubner, 1915 (printed source of the stored Latin text)."
+    url: null
+    content: edition
+    license: public domain (1915)
+    reason: duplicate
+  - citation: Spencer, W. G. (ed. and trans.) Celsus, De medicina. Loeb Classical Library, 3 vols., 1935-1938 (Latin text of Marx with English); LacusCurtius transcription of Book V, Latin and English.
+    url: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/5*.html
+    content: edition+translation
+    license: public domain per LacusCurtius (copyright not renewed)
+    reason: duplicate
+  - citation: "Daremberg, C. V. (ed.) A. Cornelii Celsi De medicina libri octo. Leipzig: Teubner, 1891 (an older edition; also in Perseus canonical-latinLit as urn:cts:latinLit:phi0836.phi002.perseus-lat5)."
+    url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0836/phi002/phi0836.phi002.perseus-lat5.xml
+    content: edition
+    license: public domain (1891)
+    reason: duplicate
+notes: |
+  Marx's section numbering (17.1a, 1b, 1c, 2a-2c) is kept; the weights statement is V.17.1c (the catalog's
+  'V.17.1'). In 'sex<add>tantes</add>' and '<add>sextante</add>' the <add> tags mark Marx's supplements: the word
+  'sextantes' is partly editorial, a point worth knowing before building on the exact wording. The relation stated
+  is 1 uncia = 7 denarii, 1 denarius = 6 sextantes, sextans of a denarius = 1 Greek obol = 'a little more than half
+  a scripulum'.
+checked: false

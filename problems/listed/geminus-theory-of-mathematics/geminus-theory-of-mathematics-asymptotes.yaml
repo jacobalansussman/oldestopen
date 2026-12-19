@@ -1,0 +1,42 @@
+id: geminus-theory-of-mathematics-asymptotes
+title: Do the hyperbola and conchoid always approach their straight lines without meeting, and are equidistant straight lines parallel?
+statement: A hyperbola branch never meets its asymptote and its distance to it strictly decreases outward; the conchoid never meets its rule and approaches it strictly; two distinct equidistant straight lines in a plane do not meet.
+kind: yes-no
+date:
+  earliest: -90
+  latest: 50
+  note: Composition date of the text (catalog geminus-theory-of-mathematics). Dated with Geminus (usually c. 70 BCE; Neugebauer argued for the 1st century CE).
+source:
+  text: geminus-theory-of-mathematics
+  author: Geminus
+  work: Geminus, The Theory (Doctrine) of the Mathematics (lost)
+  locus: Proclus in Eucl. 177.11-21
+  citation: "Geminus, The Theory (Doctrine) of the Mathematics (lost), Proclus in Eucl. 177.11-21. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873."
+  witness: Pappus, Collection VIII (c. 320 CE), citing a work 'on the classification of the mathematics'; Proclus, In Euclidem (5th century), which uses it extensively and once calls it Philokalia; Eutocius (6th century), citing 'the sixth book of the theory of the mathematics'; scholia to Euclid I; the Arabic commentary of an-Nayrizi (c. 900), quoting Geminus as 'Aganis'; extracts in the Anonymi variae collectiones printed with Heron.
+  original: |-
+    αἱ μὲν ἴσον ἀεὶ διάστημα ἀφεστήκασιν ἀλλήλων, αἱ δὲ
+    μειοῦσιν ἀεὶ τὸ διάστημα, ὡς ὑπερβολὴ πρὸς τὴν
+    εὐθεῖαν καὶ ἡ κογχοειδὴς πρὸς τὴν εὐθεῖαν. αὗται
+    γὰρ ἀεὶ ἐλασσουμένου τοῦ διαστήματος ἀεὶ ἀσύμπτωτοί
+    εἰσιν καὶ συνεύουσι μὲν ἀλλήλαις, οὐδέποτε δὲ
+    συνεύουσι παντελῶς, ὃ καὶ παραδοξότατόν ἐστιν ἐν
+    γεωμετρίᾳ θεώρημα δεικνύον σύνευσιν τινῶν γραμμῶν
+    ἀσύνευστον. τῶν δὲ ἴσον ἀεὶ ἀπεχουσῶν διάστημα
+    αἵ εἰσιν εὐθεῖαι μηδέποτε ἔλασσον ποιοῦσαι τὸ μεταξὺ
+    αὐτῶν ἐν ἑνὶ ἐπιπέδῳ παράλληλοί εἰσιν.
+  translation: Of the non-meeting lines in one plane, some always stand the same distance from one another, others always lessen the distance, as the hyperbola towards the straight line and the conchoid towards the straight line; for these, the distance always lessening, are always non-meeting, and they converge but never converge completely, which is the most paradoxical theorem in geometry. Of those always the same distance apart, the straight lines, never making the space between them less, in one plane, are parallel.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius, Conics II.1, II.14; Nicomedes for the conchoid Checked in Lean (OldestOpen.Listed.r3u32.c07_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u32.c07
+  resolution: OldestOpen.Listed.r3u32.c07_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Distance from a point to a line is the infimum distance. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind assumes non-meeting and concludes Mathlib's Parallel; Euclid/Proclus define parallel as non-meeting, so main's conclusion is the claim (R12). A fresh independent statement is still needed."

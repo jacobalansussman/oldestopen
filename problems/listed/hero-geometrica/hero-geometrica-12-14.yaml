@@ -1,0 +1,38 @@
+id: hero-geometrica-12-14
+title: In a scalene triangle, is half of any side times its height the same area?
+statement: In the triangle with sides 13, 14, 15, for each side taken as base, half the base times the height on it equals the area.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 12.14 (p. 240)
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.14 (p. 240). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    [Diese drei ungleichschenkligen Dreiecke sind eine Figur,
+      eine Zahl und eine Größe, und ihre Vermessung geschieht,
+      wie oben angegeben. Nur dies haben die Figuren der un-
+      gleichschenkligen Dreiecke gezeigt, daß man nie außerhalb
+    35 der vorliegenden Größe kommt, ob man die Grundlinie als
+      Seite setzt oder die Seite als Grundlinie. In jedem ungleich-
+  translation: "These three scalene triangles are one figure, one number and one magnitude, and their measurement is done as stated above. The figures of the scalene triangles have shown only this: that one never goes outside the given magnitude, whether one takes the base as side or the side as base."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: area is independent of the choice of base (Elements I.41) Checked in Lean (OldestOpen.Listed.r3u52.c13_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c13
+  resolution: OldestOpen.Listed.r3u52.c13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated for every scalene triangle, the lesson the source draws from its 13-14-15 example. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main generalized to every scalene triangle; the text speaks of 'these three scalene triangles', the 13-14-15 figure (R3, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c13_equiv)."

@@ -1,0 +1,34 @@
+id: hero-de-mensuris-c37
+title: Is the diameter times the circumference the surface of the sphere?
+statement: For a sphere of radius r and any great circle of it, pi/4 times the 2-dimensional Hausdorff measure of the sphere (its true area) equals 2r times the length (1-dimensional Hausdorff measure) of the great circle.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 850
+  note: Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript.
+source:
+  text: hero-de-mensuris
+  author: Attributed to Hero (Heron) of Alexandria
+  work: Hero of Alexandria (attributed), De mensuris (Metreseis)
+  locus: ch. 37, p. 192 Heiberg
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 37, p. 192 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here).
+  original: |-
+    Τὴν διάμετρον ἐπὶ τὴν περίμετρον· καὶ ἔστιν ἡ
+    ἐπιφάνεια τῆς σφαίρας.
+  translation: Another way of measuring. The diameter times the perimeter; and that is the surface of the sphere.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Sphere and Cylinder I.33 (4 pi r^2 = pi d * d)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u51.c46
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved: needs the sphere's surface measure, not available in Mathlib. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main used Mathlib's unnormalised muH[2] (4/pi times area) against a true length, making Hero's true rule false; the surface must be its actual area (R11). Not proved (no sphere-area result in Mathlib). A fresh independent statement is still needed."

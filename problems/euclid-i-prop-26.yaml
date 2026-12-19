@@ -1,0 +1,46 @@
+id: euclid-i-prop-26
+title: "If two triangles have two angles equal and one side equal, are the remaining sides and the remaining angle equal?"
+statement: |
+  If two triangles ABC and DEF have ∠ABC = ∠DEF and ∠BCA = ∠EFD, and one side equal to one side, either the side
+  adjoining the equal angles (BC = EF) or a side subtending one of the equal angles (AB = DE or AC = DF), then they
+  have the remaining sides equal to the remaining sides and the remaining angle equal to the remaining angle: AB =
+  DE, AC = DF, BC = EF and ∠BAC = ∠EDF.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.26"
+  citation: "Euclid, Elements I.26, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 26, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν δύο τρίγωνα τὰς δύο γωνίας δυσὶ γωνίαις ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ καὶ μίαν πλευρὰν μιᾷ πλευρᾷ ἴσην ἤτοι τὴν πρὸς ταῖς ἴσαις γωνίαις ἢ τὴν ὑποτείνουσαν ὑπὸ μίαν τῶν ἴσων γωνιῶν, καὶ τὰς λοιπὰς πλευρὰς ταῖς λοιπαῖς πλευραῖς ἴσας ἕξει [ἑκατέραν ἑκατέρᾳ] καὶ τὴν λοιπὴν γωνίαν τῇ λοιπῇ γωνίᾳ.
+  translation: |
+    If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement translates the sentence. 'One of the equal angles' (μίαν τῶν ἴσων γωνιῶν) may be either, so both
+    subtending sides are included; Euclid's proof takes AB = DE as an example (ὡς).
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.26 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), both cases by contradiction."
+  year: null
+  note: |
+    Euclid's proof rests on I.4 (superposition), on I.16 and on betweenness he does not state. The Lean proof uses
+    angle-side-angle and angle-angle-side congruence in ℝ², then side-side-side for the remaining angle.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop26
+  resolution: OldestOpen.Euclid.BookI.Prop26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg brackets ἑκατέραν ἑκατέρᾳ ('respectively') in the enunciation and Heath leaves it out; Euclid's
+  setting-out pairs the sides, and under the hypotheses the paired and unpaired readings agree. Equality of the
+  triangles' areas is not in the enunciation and is not stated. The given side is listed again in the conclusion,
+  which is harmless.

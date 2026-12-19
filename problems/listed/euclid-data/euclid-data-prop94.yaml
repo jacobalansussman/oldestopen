@@ -1,0 +1,41 @@
+id: euclid-data-prop94
+title: "With a given point on the diameter of a circle given in position, a line to the circle, a perpendicular at its end meeting the circle again, and a parallel through that point: is the point where the parallel meets the diameter given, and the rectangle of the parallels?"
+statement: "For a point D strictly inside the diameter BC, a circle point A, a second circle point F with angle DAF right, and G on line BC with FG parallel to AD: G and the product DA*GF do not depend on the choice of A."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 94 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 94 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν κύκλου δεδομένου τῇ θέσει ἐπὶ τῆς δὲαμέτρου
+    δοθὲν σημεῖον ληφθῇ, ἀπὸ δὲ τὸῦ σημείου πρὸς τὸν
+    κύκλον προσβληθῇ τις εὐθεῖα καὶ ἀπὸ τῆς τομῆς πρὸς
+    ὀρθὰς ἀχθῇ τῇ διαχθείσῃ, διὰ δὲ τοῦ σημείου, καθʼ
+    ὃ συμβάλλει ἡ πρὸς ὀρθὰς τῇ περιφερείᾳ, παράλληλος
+
+     ἀχθῇ τῇ διαχθείσῃ, δοθέν ἐστι τὸ σημεῖον, καθʼ ὃ
+    συμβάλλει ἡ παράλληλος τῇ διαμέτρῳ, καὶ τὸ ὑπὸ
+    τῶν παραλλήλων περιεχόμενον ὀρθογώνιον δοθὲν ἔσται.
+  translation: If on the diameter of a circle given in position a given point is taken, and from the point a straight line is drawn to the circle, and from the intersection a line is drawn at right angles to it, and through the point where the perpendicular meets the circumference a parallel to the first line is drawn, the point where the parallel meets the diameter is given, and the rectangle contained by the parallels is given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 94 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u04.c13_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u04.c13
+  resolution: OldestOpen.Listed.r2u04.c13_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind allows D at an end of the diameter, where the figure degenerates (G = F, zero rectangle side), and excludes the centre; main's open diameter is the non-degenerate reading (the centre makes the figure empty) (R1). A fresh independent statement is still needed."

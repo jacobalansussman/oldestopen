@@ -1,0 +1,35 @@
+id: san-tong-li-e-zhong-long
+title: When is a zhong or a month long?
+statement: For a small remainder r < 4617 with r >= 2597, (r + 140530) div 4617 = 31 (the next zhong begins 31 days later); for r < 81 with r >= 38, (r + 2392) div 81 = 30 (the next new moon is 30 days later).
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: |-
+    推至日，以中法乘中元餘，盈元法得一，名曰積日，不盈者名曰小餘。小餘盈二千五百九十七以上，中大。數除積日如法，算外，則冬至也。
+
+    推朔日，以月法乘月元餘，盈日法得一，名曰積日，餘名曰小餘。小餘三十八以上，月大。數除積日如法，算外，則星見月朔日也。
+  translation: Multiply the zhong-origin remainder by the zhong method; each full origin method gives one, the accumulated days; what does not fill is the small remainder. If the small remainder is 2,597 or more, the zhong is big. ... If the small remainder is 38 or more, the month is big.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: a zhong = 30 d 2,020/4,617; 4617-2020 = 2597 Checked in Lean (OldestOpen.Listed.r3u30.c03_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u30.c03
+  resolution: OldestOpen.Listed.r3u30.c03_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Constants of the San tong li: 元法 4617, 中法 140530, 日法 81, 月法 2392. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u30.c03_equiv)."

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Epinomis</title>
+<author>Plato</author>
+	<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1927</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">12</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/b2900049x_0012/page/426/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Cleinias of Crete</persName></person>
+		<person><persName>Athenian Visitor</persName></person>
+		<person><persName>Megillus of Sparta</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-09-25" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Oldest Open excerpt: Epinomis, Perseus sections 990 and 991 of the Lamb translation (Stephanus 989e-991e), source lines 239-248 copied verbatim from canonical-greekLit tlg0059.tlg035.perseus-eng2.xml, inside the source teiHeader and wrapper tags. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg035.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg035.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 239-248 -->
+<div type="textpart" subtype="section" resp="perseus" n="990">
+<said who="#Athenian" rend="merge"><label>Ath.</label> <p> It is, indeed, a rather strange thing to hear; but the name that we, at any rate, give it—one that people would never approve, from inexperience in the matter—is astronomy; people are ignorant that he who is truly an astronomer must be wisest, not he who is an astronomer in the sense understood by Hesiod and all the rest of such writers, the sort of man who has studied settings and risings; but the man who has studied the seven<note anchored="true" resp="Loeb">i.e. of the sun, the moon, and the five planets; cf. 987 B. With the astronomy and mathematics of the rest of the <title>Epinomis</title> cf. Plato, <title>Laws</title>, vii. 818-820.</note> out of the eight orbits, each travelling over its own circuit in such a manner as <milestone unit="section" resp="Stephanus" n="990b"/> could not ever be easily observed by any ordinary nature, that did not partake of a marvellous nature. As to this, we have now told, and shall tell, as we profess, by what means and in what manner it ought to be learnt; and first let us make the following statement. 
+	
+	<milestone ed="P" unit="para"/>The moon travels through its orbit very swiftly, bringing first the month and full-moon; and in the second place we must remark the sun, with his turning motion through the whole of his orbit, and with him his satellites. But to avoid repeating again and again the same things on the same subjects <milestone unit="section" resp="Stephanus" n="990c"/> in our discussion, the other courses of these bodies that we have previously described are not easily understood: we must rather prepare our faculties, such as they may possibly be, for these matters; and so one must teach the pupil many things beforehand, and continually strive hard to habituate him in childhood and youth. And therefore there will be need of studies: the most important and first is of numbers in themselves; not of those which are corporeal, but of the whole origin of the odd and the even, and the greatness of their influence on the nature of reality. <milestone unit="section" resp="Stephanus" n="990d"/> When he has learnt these things, there comes next after these what they call by the very ridiculous name of geometry, <note anchored="true" resp="Loeb">Which means literally <gloss>measuring the earth</gloss>; this developed into the arithmetical calculation of squares, cubes, roots, etc. Cf. the account Plato gives (<title>Theaet</title>. 147 D ff.) of <q type="emph">quadrangular</q> and <q type="emph">equilateral</q> numbers, showing how the terms of geometry had to be used for arithmetic. As there was no number equal (or <q type="emph">like</q>) to the <q type="emph">square</q> root of 2, recourse was had to the geometrical symbol of the diagonal of a square whose side is 1; and similarly <q type="emph">cubic</q>roots were reckoned with the aid of stereometry.</note> when it proves to be a manifest likening <note anchored="true" resp="Loeb"><gloss>Likening</gloss> here means <q type="emph">comparing in an exact manner,</q> so as to obtain a ratio or proportion between numbers not directly commensurable; cf. Plato, <title>Laws</title>, viii. 820.</note> of numbers not like one another by nature in respect of the province of planes; and this will be clearly seen by him who is able to understand it to be a marvel not of human, but of divine origin. And then, after that, the numbers thrice increased and like to the solid nature, and those again which have been made unlike, he likens by another art, namely, that which <milestone unit="section" resp="Stephanus" n="990e"/> its adepts called stereometry; and a divine and marvellous thing it is to those who envisage it and reflect, how the whole of nature is impressed with species and class according to each analogy, as power and its opposite <note anchored="true" resp="Loeb"><q type="mentioned">Power</q>is multiplication, its <q type="mentioned">opposite</q> is extension: 1 point doubled gives the beginning of a line; multiplying 2 by 2 gives 4 as a square surface, and by 2 again, 8 as the cube. So (see below) we proceed <q type="emph">from 1 to 8.</q></note> continually turn <milestone unit="page" resp="Stephanus" n="991"/><milestone unit="section" resp="Stephanus" n="991a"/> upon the double.</p></said></div>
+				
+<div type="textpart" subtype="section" resp="perseus" n="991">
+<said who="#Athenian" rend="merge"><label>Ath.</label> <p> Thus the first analogy is of the double in point of number, passing from one to two in order of counting, and that which is according to power is double; that which passes to the solid and tangible is likewise again double, having proceeded from one to eight; but that of the double has a mean, as much more than the less as it is less than the greater, while its other mean <note anchored="true" resp="Loeb">As between 3 and 6, 4 is greater than 3 by 1/3 of 3, and less than 6 by 1/3 of 6.</note> exceeds and is exceeded by the same portion of the extremes themselves. Between six and <milestone unit="section" resp="Stephanus" n="991b"/> twelve comes the whole-and-a-half (9 = 6 + 3) and whole-and-a-third (8 = 6 + 2): turning between these very two, to one side or the other, this power (9) assigned to men an accordant and proportioned use for the purpose of rhythm and harmony in their pastimes, and has been assigned to the blessed dance of the Muses. <note anchored="true" resp="Loeb">There were nine Muses, and they were often conceived as dancing in company with Dionysus.</note> 
+	
+	<milestone ed="P" unit="para"/>In this way then let all these things come to pass, and so let them be. But as to their crowning point, we must go to divine generation and therewith the fairest and divinest nature of visible things, so far as God granted the vision of it to men; a vision that none of us may ever boast of having received at his leisure <milestone unit="section" resp="Stephanus" n="991c"/> without the conditions here laid down. And besides these requirements, one must refer the particular thing to its generic form in our various discussions, questioning and disproving what has been wrongly stated; for it <note anchored="true" resp="Loeb">i.e. Plato’s method of dialectic; see General Introduction.</note> is rightly found to be altogether the finest and first of tests for the use of men, while any that pretend to be tests, without being so, are the vainest of all labors. And further, we must mark the exactness of time, how exactly it completes all the processes of the heavens, in order that he who is convinced of <milestone unit="section" resp="Stephanus" n="991d"/> the truth of the statement which has been made—that the soul is at once older and more divine than the body—might believe it a most admirable and satisfactory saying that all things are full of gods, and that we have never been disregarded in the least through any forgetfulness or neglect in our superiors. And our view about all such matters must be that, if one conceives of each of them aright, it turns out a great boon to him who receives it in a proper way; but failing this, he had better always call it God. The way is this— <milestone unit="section" resp="Stephanus" n="991e"/> for it is necessary to explain it thus far: every diagram, and system of number, and every combination of harmony, and the agreement of the revolution of the stars must be made manifest as one through all <note anchored="true" resp="Loeb">i.e. we must become aware of a single, unifying scheme of proportion running through geometrical figures and proportions (<q type="mentioned">diagrams</q>), arithmetical proportions (<q type="mentioned">systems of number</q>), harmonic proportions (<q type="mentioned">combinations of harmony</q>)—corresponding to square, line and cube referred to in 991a—and the rotations of the stars.</note> to him who learns in the proper way, and will be made manifest if, as we say, a man learns aright by keeping his gaze on unity;</p></said></div>
+				
+</div></body></text>
+</TEI>

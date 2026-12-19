@@ -1,0 +1,53 @@
+id: diophantus-on-polygonal-numbers-rule-n
+title: Given the polygonal number, does Diophantus' rule give its side?
+statement: "For every a >= 3 and n >= 1, with P the polygonal number of a angles and side n: 8(a-2)P + (a-4)^2 is the square of a whole number r, and n = ((r-2)/(a-2) + 1)/2."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers (Tannery I pp. 474-476)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers (Tannery I pp. 474-476). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Rursus ipso polygono dato, latus sic inveniemus:
+    multiplicantes illum in 8»"7? minoris binario quam
+    quoti angulorum, et producto addentes quadratum mi-
+    noris quaternario quam quoti angulorum, inveniemus
+    quadratum, si tamen propositus sit polygonus. Ab
+    huius quadrati radice subtrahentes constanter 2, resi-
+    duum dividemus per minorem binario quam quotum
+
+    totrov AB. 5 ἐστι B. . 12 ἀεὶ] καὶ ἀεὶ Ba. 15 καὶ
+    om. Ba. 17 ἐλάττ, B, (item 23, 26, 28). 21 δ᾽ αὐτοῦ Ba.
+    τοῦ om. Ba. 28 μεριοῦμεν AB.
+
+    ©
+    === page 494 ===
+    416 ΠΕΡῚ IIOATT9N9N APIOMQN.
+
+    τοῦ πλήϑους τῶν γωνιῶν, καὶ τῷ γενομένῳ προσ-
+    ϑέντες μονάδα, καὶ τοῦ γενομένου λαβόντες τὸ ἥμισυ,
+    ἕξομεν τὴν τοῦ ξητουμένου πολυγώνου πλευράν.
+
+    [4οϑέντος ἀριϑμο …
+  translation: "Again, the polygonal number itself being given, we shall find the side thus: multiplying it by 8 times the number less by two than the number of angles, and adding to the product the square of the number less by four than the number of angles, we shall find a square, if indeed the proposed number is polygonal. From the root of this square always subtracting 2, we divide the remainder by the number less by two than the number of angles, and adding a unit to the quotient and taking half the sum, we shall have the side of the polygonal number sought."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: inverse of the previous rule; stated in the text Checked in Lean (OldestOpen.Listed.r4u10.c03_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c03
+  resolution: OldestOpen.Listed.r4u10.c03_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The clause 'we shall find a square' is stated too. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c03_equiv)."

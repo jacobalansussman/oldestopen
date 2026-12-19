@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Laws</title>
+<author>Plato</author>
+    <editor role="translator">Robert Gregg Bury</editor>
+    <sponsor>Perseus Project, Tufts University</sponsor>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+        <resp>Prepared under the supervision of</resp>
+        <name>Lisa Cerrato</name>
+        <name>William Merrill</name>
+        <name>Elli Mylonas</name>
+        <name>David Smith</name>
+    </respStmt>
+    <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+    
+</titleStmt>
+
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+<biblStruct>
+	<monogr>
+	    <author>Plato</author>
+	    <title>Plato in Twelve Volumes</title>
+	    <editor role="translator">Robert Gregg Bury</editor>
+	    <imprint>
+	        <pubPlace>Cambridge, MA</pubPlace>
+	        <publisher>Harvard University Press</publisher>
+	        <pubPlace>London</pubPlace>
+	        <publisher>William Heinemann Ltd.</publisher>
+		    <date type="printing">1926</date>
+		    <note>volumes renumbered in various printings</note>
+		</imprint>
+	    <biblScope unit="volume">10-11</biblScope>
+	</monogr>
+    <ref target="https://archive.org/details/b2900049x_0010">Internet Archive</ref>
+    <ref target="https://archive.org/details/b2900049x_0011">Internet Archive</ref>
+</biblStruct>
+</sourceDesc
+    ></fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section"
+            matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts book and section</p>
+        </cRefPattern>
+        <cRefPattern n="book"
+            matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts book</p>
+        </cRefPattern>
+    </refsDecl>
+    <refsDecl>
+        <refState unit="book"/>
+        <refState unit="section"/>
+    </refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+    <state unit="book"/>
+    <state unit="page"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+    <state unit="book"/>
+    <state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+    <state unit="page"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+    <state unit="section"/>
+</refsDecl>-->
+
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Athenian Stranger</persName></person>
+        <person><persName>Clinias of Crete</persName></person>
+        <person><persName>Megillus of Lacedaemon</persName></person>
+    </particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2017-10-25" who="Lisa Cerrato">EpiDoc CTS conversion work</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-laws-mathematical-passages): English translation of Plato, Laws V 737a-738e, VI 771a-e and VII 817a-822e (R. G. Bury, Plato in Twelve Volumes vols. X-XI, Loeb Classical Library, 1926), the Perseus sections 737-738, 771 and 817-822, copied verbatim from canonical-greekLit data/tlg0059/tlg034/tlg0059.tlg034.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, the translation div and the book divs) are copied from source lines 121, 123, 124, 1685, 1833 and 2167 and the matching closing tags were added; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0059.tlg034.perseus-eng2">
+    <div n="urn:cts:greekLit:tlg0059.tlg034.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="5">
+<!-- source lines 1761-1772 -->
+    <div type="textpart" subtype="section" resp="perseus" n="737">
+        <p><said who="#Athenian" rend="merge"><label>Ath.</label> For this is the main foundation of the security of a State, and on this as on a firm keel it is possible to build whatever kind of civic organization may be subsequently built suitable for the arrangement described;
+<milestone unit="page" resp="Stephanus" n="737"/><milestone unit="section" resp="Stephanus" n="737a"/> but if the foundation be rotten, the subsequent political operations will prove by no means easy for any State.  This difficulty, as we say, we avoid;  it is better, however, that we should explain the means by which, if we had not actually avoided it, we might have found a way of escape.  Be it explained, then, that that means consists in renouncing avarice by the aid of justice, and that there is no way of escape, broad or narrow, other than this device.  So let this stand fixed for us now as a kind of pillar of the State.  The properties of the citizens must be established somehow or other on a basis that is secure from intestine disputes;
+<milestone unit="section" resp="Stephanus" n="737b"/> otherwise, for people who have ancient disputes with one another, men will not of their own free will proceed any further with political construction, if they have a grain of sense.<note resp="Loeb" anchored="true">There may be an allusion here to Solon;  the first step in his political reforms was a measure for the abolition of debts (<q type="foreign">Seisachtheia</q>).</note> But as for those to whom—as to us now—God has given a new State to found, and one free as yet from internal feuds,—that those founders should excite enmity against themselves because of the distribution of land and houses would be a piece of folly combined with utter depravity of which no man could be capable.
+<milestone unit="section" resp="Stephanus" n="737c"/> What then would be the plan of a right distribution?  First, we must fix at the right total the number of citizens;  next, we must agree about the distribution of them,—into how many sections, and each of what size, they are to be divided;  and among these sections we must distribute, as equally as we can, both the land and the houses.  An adequate figure for the population could not be given without reference to the territory and to the neighboring States.
+<milestone unit="section" resp="Stephanus" n="737d"/> Of land we need as much as is capable of supporting so many inhabitants of temperate habits, and we need no more;  and as to population, we need a number such that they will be able to defend themselves against injury from adjoining peoples, and capable also of lending some aid to their neighbors when injured.  These matters we shall determine, both verbally and actually, when we have inspected the territory and its neighbors;  but for the present it is only a sketch in outline of our legislation that our argument will now proceed to complete.
+            <milestone unit="section" resp="Stephanus" n="737e"/> Let us assume that there are—as a suitable number—5,040 men, to be land-holders and to defend their plots;<note resp="Loeb" anchored="true">Cp. <bibl n="Aristot. Pol. 2.1265a.30">Aristot. Pol. 1265a 30 ff</bibl>.</note> and let the land and houses be likewise divided into the same number of parts—the man and his allotment forming together one division.  First, let the whole number be divided into two;  next into three;  then follow in natural order four and five, and so on up to ten.  </said></p></div>
+            <div type="textpart" subtype="section" resp="perseus" n="738">
+                <p><said who="#Athenian" rend="merge"><label>Ath.</label> Regarding numbers, every man who is making laws must understand at least thus much,—<milestone unit="page" resp="Stephanus" n="738"/><milestone unit="section" resp="Stephanus" n="738a"/> what number and what kind of number will be most useful for all States.  Let us choose that which contains the most numerous and most consecutive sub-divisions.  Number as a whole comprises every division for all purposes;  whereas the number 5,040, for purposes of war, and in peace for all purposes connected with contributions and distributions, will admit of division
+<milestone unit="section" resp="Stephanus" n="738b"/> into no more than 59 sections, these being consecutive from one up to ten.<note resp="Loeb" anchored="true">The number 5,040 is here chosen because, for a number of moderate size, it has the greatest possible number of divisors (59) , including all the digits from 1 to 10.</note> These facts about numbers must be grasped firmly and with deliberate attention by those who are appointed by law to grasp them:  they are exactly as we have stated them, and the reason for stating them when founding a State is this:—in respect of gods, and shrines, and the temples which have to be set up for the various gods in the State, and the gods and daemons they are to be named after, no man of sense,—whether he be framing a new State or reforming an old one that has been corrupted,—will attempt to alter
+<milestone unit="section" resp="Stephanus" n="738c"/> the advice from <placeName key="perseus,Delphi">Delphi</placeName> or <placeName key="perseus,Dodona">Dodona</placeName> or Ammon, or that of ancient sayings, whatever form they take—whether derived from visions or from some reported inspiration from heaven.  By this advice they instituted sacrifices combined with rites, either of native origin or imported from <placeName key="tgn,7009760">Tuscany</placeName> or <placeName key="tgn,1000112">Cyprus</placeName> or elsewhere;  and by means of such sayings they sanctified oracles and statues and altars and temples, and marked off for each of them sacred glebes.  Nothing of all these <milestone unit="section" resp="Stephanus" n="738d"/> should the lawgiver alter in the slightest degree;  to each section he should assign a god or daemon, or at the least a hero;  and in the distribution of the land he should assign first to these divinities choice domains with all that pertains to them, so that, when assemblies of each of the sections take place at the appointed times, they may provide an ample supply of things requisite, and the people may fraternize with one another at the sacrifices and gain knowledge and intimacy, <milestone unit="section" resp="Stephanus" n="738e"/> since nothing is of more benefit to the State than this mutual acquaintance;  for where men conceal their ways one from another in darkness rather than light, there no man will ever rightly gain either his due honor or office, or the justice that is befitting.  Wherefore every man in every State must above all things endeavor to show himself always true and sincere towards everyone, and no humbug, and also to allow himself to be imposed upon by no such person.</said></p></div>
+    
+</div>
+<div type="textpart" subtype="book" n="6">
+<!-- source lines 2015-2021 -->
+    <div type="textpart" subtype="section" resp="perseus" n="771">
+        <p><said who="#Athenian" rend="merge"><label>Ath.</label> <q rend="merge">This is what we previously agreed upon<note resp="Loeb" anchored="true"><bibl n="Plat. Laws 688e">Plat. Laws 688e</bibl>, <bibl n="Plat. Laws 742e">Plat. Laws 742e</bibl>.</note>:  so do you now keep both these objects of ours in view as you revise the laws, and censure all the laws which are unable to effect them, <milestone unit="page" resp="Stephanus" n="771"/><milestone unit="section" resp="Stephanus" n="771a"/> but welcome all such as are able to do so, and, adopting them wholeheartedly, rule your lives by them.  All other practices, which tend towards <q type="emph">goods</q>  (so-called), other than these, you must bid farewell to.</q>  For a beginning of the laws which are to follow, we must commence with things sacred.  First, we must consider anew<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Laws 737e">Plat. Laws 737e</bibl>.</note> the number 5,040, and the number of convenient subdivisions which we found it to contain
+<milestone unit="section" resp="Stephanus" n="771b"/> both as a whole and when divided up into tribes:  the tribal number is, as we said, a twelfth part of the whole number, being in its nature precisely 20 X 21.  Our whole number has twelve subdivisions, and the tribal number also has twelve;  and each such portion must be regarded as a sacred gift of God, conformed to the months and to the revolution of the universe.  Wherefore also every State is guided by native instinct to hold them sacred, although some men possibly have made their divisions more correctly than others, or have consecrated them
+<milestone unit="section" resp="Stephanus" n="771c"/> more happily.  We, in any case, affirm now that we are perfectly correct in first selecting the number 5,040, which admits of division by all the numbers from 1 to 12, excepting only 11—and this omission is very easily remedied, since the mere subtraction of two hearths from the total restores an integral number as quotient:<note resp="Loeb" anchored="true">5,040 = (11 X 458) + 2.</note> that this is really true we could show, at our leisure, by a fairly short explanation.  For the present, then, we shall trust to the oracular statement just delivered,
+<milestone unit="section" resp="Stephanus" n="771d"/> and we shall employ these subdivisions, and give to each portion the name of a God, or of a child of Gods, and bestow on it altars and all that belongs thereto;  and at these we shall appoint two assemblies every month for sacrifice—of which twelve (yearly) shall be for the whole tribal division, and twelve for its urban section only;  the object of these shall be, first, to offer thanksgiving to the gods and their attendants, and secondly, to promote fellowship amongst ourselves and the mutual acquaintance we spoke of, and association of every sort.
+            <milestone unit="section" resp="Stephanus" n="771e"/> For, in view of the fellowship and intercourse of marriage, it is necessary to eliminate ignorance, both on the part of the husband concerning the woman he marries and the family she comes from, and on the part of the father concerning the man to whom he gives his daughter;  for it is all-important in such matters to avoid, if possible, any mistake.</said></p>  </div>
+   
+</div>
+<div type="textpart" subtype="book" n="7">
+<!-- source lines 2543-2642 -->
+    <div type="textpart" subtype="section" resp="perseus" n="817">
+        <p><said who="#Athenian" rend="merge"><label>Ath.</label> Let such, then, be the regulations for all those laughable amusements which we all call <q type="emph">comedy,</q> <milestone unit="page" resp="Stephanus" n="817"/><milestone unit="section" resp="Stephanus" n="817a"/> as laid down both by law and by argument.  Now as to what are called our <q type="emph">serious</q> poets, the tragedians,—suppose that some of them were to approach us and put some such question as this,—<q type="spoken">O Strangers, are we, or are we not, to pay visits to your city and country, and traffic in poetry?  Or what have you decided to do about this?</q>  What would be the right answer to make to these inspired persons regarding the matter?  In my judgment, this should be the answer,<note resp="Loeb" anchored="true">Cp.<bibl n="Plat. Rep. 398a">Plat. Rep. 398a</bibl>, <bibl n="Plat. Rep. 398b">Plat. Rep. 398b</bibl>.</note>—<q type="written">Most excellent of Strangers,
+<milestone unit="section" resp="Stephanus" n="817b"/> we ourselves, to the best of our ability, are the authors of a tragedy at once superlatively fair and good;  at least, all our polity is framed as a representation of the fairest and best life, which is in reality, as we assert, the truest tragedy.  Thus we are composers of the same things as yourselves, rivals of yours as artists and actors of the fairest drama, which, as our hope is, true law, and it alone, is by nature competent to complete.
+<milestone unit="section" resp="Stephanus" n="817c"/> Do not imagine, then, that we will ever thus lightly allow you to set up your stage beside us in the marketplace, and give permission to those imported actors of yours, with their dulcet tones and their voices louder than ours, to harangue women and children and the whole populace, and to say not the same things as we say about the same institutions, but, on the contrary, things that are, for the most part, just the opposite.  In truth, both we ourselves and the whole State
+<milestone unit="section" resp="Stephanus" n="817d"/> would be absolutely mad, were it to allow you to do as I have said, before the magistrates had decided whether or not your compositions are deserving of utterance and suited for publication.  So now, ye children and offspring of Muses mild, do ye first display your chants side by side with ours before the rulers;  and if your utterances seem to be the same as ours or better, then we will grant you a chorus,<note resp="Loeb" anchored="true">i.e. grant you leave to <q type="emph">stage</q> your play.</note> but if not, my friends, we can never do so.</q>
+<milestone unit="section" resp="Stephanus" n="817e"/> Let such, then, be the customs ordained to go with the laws regarding all choristry and the learning thereof—keeping distinct those for slaves and those for masters,—if you agree.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Of course we now agree to it.</said></p></div>
+    
+<div type="textpart" subtype="section" resp="perseus" n="818">    
+<p><said who="#Athenian"><label>Ath.</label> There still remain, for the freeborn, three branches of learning:  of these the first is reckoning and arithmetic;  the second is the art of measuring length and surface and solid;  the third deals with the course of the stars, and how they naturally travel in relation to one another.
+<milestone unit="page" resp="Stephanus" n="818"/><milestone unit="section" resp="Stephanus" n="818a"/> All these sciences should not be studied with minute accuracy by the majority of pupils, but only by a select few—and who these are we shall say when we have come near the end,—since that will be the proper place:<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Laws 962c">Plat. Laws 962c</bibl>, <bibl n="Plat. Laws 965a">Plat. Laws 965a</bibl>.</note>  but for the bulk of the pupils, while it would be shameful for most of them not to understand all those parts of them that are most truly termed <q type="emph">necessary,</q> yet it is not easy nor even at all possible for every student to go into them minutely.  The necessary part of them it is impossible to reject, and probably this is what was in the mind
+<milestone unit="section" resp="Stephanus" n="818b"/> of the original author of the proverb,<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Laws 741a">Plat. Laws 741a</bibl>.</note> <q type="spoken">Not even God will ever be seen fighting against Necessity,</q>—meaning by this, I suppose, all kinds of necessity that are divine, since in relation to human necessities (to which most people apply the saying when they quote it) it is of all sayings far and away the most fatuous.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> What necessities then, Stranger, belong to these sciences, that are not of this sort, but divine?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Those, as I believe, which must be practiced and
+<milestone unit="section" resp="Stephanus" n="818c"/> learned by every god, daemon, and hero, if he is to be competent seriously to supervise mankind:  a man certainly would be far from becoming godlike if he were incapable of learning the nature of one and of two, and of even and odd numbers in general, and if he knew nothing at all about counting, and could not count even day and night as distinct objects, and if he were ignorant of the circuit of the sun and moon and all the other stars.
+<milestone unit="section" resp="Stephanus" n="818d"/> To suppose, then, that all these studies<note resp="Loeb" anchored="true">i.e. arithmetic, geometry, and astronomy:  some elementary (<q type="emph">necessary</q>) knowledge of all three is indispensable for a through study of one branch of science.</note> are not <q type="emph">necessary</q> for a man who means to understand almost any single one of the fairest sciences, is a most foolish supposition.  The first thing we must grasp correctly is this—which of these branches of study must be learnt, and how many, and at what periods, and which of them in conjunction with which, and which by themselves apart from all others, and the method of combining them;  this done, and with these studies as introductory, we may proceed to the learning of the rest.  For such is the natural order of procedure as determined by Necessity,
+<milestone unit="section" resp="Stephanus" n="818e"/> against whom, as we declare, no god fights now, nor ever will fight.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Yes, Stranger, this account of yours does seem to be in accord with nature, and true.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> That is indeed the truth of the matter, Clinias;  but to give legal enactment to this program of ours is difficult.  We will, if you agree, enact this more precisely on a later occasion.</said></p>
+    <p><said who="#Clinias"><label>Clin.</label> You appear to us, Stranger, to be scared by the neglect of such studies which is the habit in our countries;  but you are wrong to be scared.  Do not be deterred on that account, but try to proceed with your statement.</said></p></div>
+    
+    <div type="textpart" subtype="section" resp="perseus" n="819">
+<p><said who="#Athenian"><milestone unit="page" resp="Stephanus" n="819"/><milestone unit="section" resp="Stephanus" n="819a"/><label>Ath.</label> I am indeed scared about the habit you mention, but I am still more alarmed about the people who take up these very sciences for study, and do so badly.<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Laws 886a">Plat. Laws 886a</bibl>.</note>  Complete and absolute ignorance of them is never alarming, nor is it a very great evil;  much more mischievous is a wide variety of knowledge and learning combined with bad training.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> That is true.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> One ought to declare, then, that the freeborn children should learn as much of these subjects as the innumerable crowd of children in <placeName key="tgn,7016833">Egypt</placeName><note resp="Loeb" anchored="true">The Egyptian priests are said to have specially drilled their scholars in arithmetic and geometry—partly with a view to their use in land-mensuration.</note> learn along with their letters.
+<milestone unit="section" resp="Stephanus" n="819b"/> First, as regards counting, lessons have been invented for the merest infants to learn, by way of play and fun,—modes of dividing up apples and chaplets, so that the same totals are adjusted to larger and smaller groups, and modes of sorting out boxers and wrestlers, in byes and pairs, taking them alternately or consecutively, in their natural order.  Moreover, by way of play, the teachers mix together bowls made of gold, bronze,
+<milestone unit="section" resp="Stephanus" n="819c"/> silver and the like, and others distribute them, as I said, by groups of a single kind, adapting the rules of elementary arithmetic to play;  and thus they are of service to the pupils for their future tasks of drilling, leading and marching armies, or of household management, and they render them both more helpful in every way to themselves and more alert.
+    <milestone unit="section" resp="Stephanus" n="819d"/> The next step of the teachers is to clear away, by lessons in weights and measures, a certain kind of ignorance, both absurd and disgraceful, which is naturally inherent in all men touching lines, surfaces and solids.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> What ignorance do you mean, and of what kind is it?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> My dear Clinias, when I was told quite lately of our condition in regard to this matter, I was utterly astounded myself:  it seemed to me to be the condition of guzzling swine rather than of human beings, and I was ashamed, not only of myself, but of all the Greek world.<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Rep. 528c">Plat. Rep. 528c</bibl>.</note>
+<milestone unit="section" resp="Stephanus" n="819e"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Why?  Tell us what you mean, Stranger.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> I am doing so.  But I can explain it better by putting a question.  Answer me briefly:  you know what a line is?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Yes.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> And surface?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Certainly.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> And do you know that these are two things, and that the third thing, next to these, is the solid?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> I do.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Do you not, then, believe that all these are commensurable one with another?</said></p>
+ <p><said who="#Clinias"><label>Clin.</label> Yes.</said></p></div>
+
+<div type="textpart" subtype="section" resp="perseus" n="820">
+<p><said who="#Athenian"><label>Ath.</label> And you believe, I suppose, that line is really commensurable with line, surface with surface,
+<milestone unit="page" resp="Stephanus" n="820"/><milestone unit="section" resp="Stephanus" n="820a"/> and solid with solid?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Absolutely.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> But supposing that some of them are neither absolutely nor moderately commensurable, some being commensurable and some not, whereas you regard them all as commensurable,—what do you think of your mental state with respect to them?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Evidently it is a sorry state.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Again, as regards the relation of line and surface to solid, or of surface and line to each other—do not all we Greeks imagine that these are somehow commensurable with one another?
+<milestone unit="section" resp="Stephanus" n="820b"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Most certainly.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> But if they cannot be thus measured by any way or means, while, as I said, all we Greeks imagine that they can, are we not right in being ashamed for them all, and saying to them, <q type="spoken">O most noble Greeks, this is one of those <q type="emph">necessary</q> things which we said<note resp="Loeb" anchored="true"><bibl n="Plat. Laws 818a">Plat. Laws 818a</bibl>:  cp. <bibl n="Aristot. Pol. 8.1338a.9">Aristot. Pol. 1338a.9 ff.</bibl></note> it is disgraceful not to know, although there is nothing very grand in knowing such things.</q></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Of course.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> In addition to these there are other matters, closely related to them,
+<milestone unit="section" resp="Stephanus" n="820c"/> in which we find many errors arising that are nearly akin to the errors mentioned.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> What are they?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Problems concerning the essential nature of the commensurable and the incommensurable.  For students who are not to be absolutely worthless it is necessary to examine these and to distinguish the two kinds, and, by proposing such problems one to another, to compete in a game that is worthy of them,—for this is a much more refined pastime than draughts for old men.
+<milestone unit="section" resp="Stephanus" n="820d"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> No doubt.  And, after all, draughts and these studies do not seem to be so very far apart.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> I assert, then, Clinias, that these subjects must be learnt by the young;  for they are, in truth, neither harmful nor hard, and when learnt by way of play they will do no damage at all to our State, but will do it good.  Should anyone disagree, however, we must listen to him.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Of course.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Well then, if this is clearly the case, obviously we shall adopt these subjects;  but if it seems clearly to be otherwise, we shall rule them out.
+<milestone unit="section" resp="Stephanus" n="820e"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Yes, obviously.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Shall we not, then, lay these down as necessary subjects of instruction, so that there may be no gap in our code of laws?  Yet we ought to lay them down provisionally—like pledges capable of redemption—apart from the rest of our constitution, in case they fail to satisfy either us who enact them or you for whom they are enacted.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Yes, that is the right way to lay them down.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Consider next whether or not we approve of the children learning astronomy.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Just tell us your opinion.</said></p>
+ <p><said who="#Athenian"><label>Ath.</label> About this there is a very strange fact—indeed, quite intolerable.</said></p></div>
+    
+<div type="textpart" subtype="section" resp="perseus" n="821">
+<p><said who="#Clinias"><milestone unit="page" resp="Stephanus" n="821"/><milestone unit="section" resp="Stephanus" n="821a"/><label>Clin.</label> What is that?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> We commonly assert that men ought not to enquire concerning the greatest god and about the universe, nor busy themselves in searching out their causes, since it is actually impious to do so;  whereas the right course, in all probability, is exactly the opposite.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Explain yourself.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> My statement sounds paradoxical, and it might be thought to be unbecoming in an old man;  but the fact is that, when a man believes that a science is fair and true and beneficial to the State and altogether well-pleasing to God,
+<milestone unit="section" resp="Stephanus" n="821b"/> he cannot possibly refrain any longer from declaring it.<note resp="Loeb" anchored="true">Cp. <bibl n="Plat. Laws 779b">Plat. Laws 779b</bibl>.</note></said></p>
+<p><said who="#Clinias"><label>Clin.</label> That is reasonable;  but what science of this kind shall we find on the subject of stars?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> At present, my good sirs, nearly all we Greeks say what is false about those mighty deities, the Sun and Moon.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> What is the falsehood?</said></p>
+<p><said who="#Athenian"><label>Ath.</label> We assert that they, and some other stars along with them, never travel along the same path;  and we call them <q type="emph">planets.</q><note resp="Loeb" anchored="true">i.e. <q type="emph">wanderers.</q></note>
+<milestone unit="section" resp="Stephanus" n="821c"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Yes, by Zeus, Stranger, that is true;  for I, during my life, have often noticed how Phosphorus and Hesperus and other stars never travel on the same course, but <q type="emph">wander</q> all ways;  but as to the Sun and Moon, we all know that they are constantly doing this.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> It is precisely for this reason, Megillus and Clinias, that I now assert that our citizens and our children ought to learn so much concerning all these facts about the gods of Heaven
+<milestone unit="section" resp="Stephanus" n="821d"/> as to enable them not to blaspheme about them, but always to speak piously both at sacrifices and when they pray reverently at prayers.</said></p>
+<p><said who="#Clinias"><label>Clin.</label> You are right, provided that, in the first place, it is possible to learn the subject you mention;  and provided also that learning will make us correct any mistakes we may be making about them now,—then I, too, agree that a subject of such importance should be learned.  This being so, do you make every effort to expound the matter, and we will endeavor to follow you and learn.
+<milestone unit="section" resp="Stephanus" n="821e"/></said></p>
+    <p><said who="#Athenian"><label>Ath.</label> Well, the matter I speak of is not an easy one to learn;  nor yet is it altogether difficult and demanding very prolonged study.  In proof of this—although I was told of it neither in the days of my youth nor long ago, I may be able to explain it to you in a comparatively short time.  Whereas, if it had been a difficult subject, I should never have been able to explain it to you at all—I at my age to you at yours.</said></p></div>
+    
+    <div type="textpart" subtype="section" resp="perseus" n="822">
+<p><said who="#Clinias"><label>Clin.</label> Very true.  But what is this science which you describe as marvellous and fitting for the young to learn, and which we are ignorant about?
+<milestone unit="page" resp="Stephanus" n="822"/><milestone unit="section" resp="Stephanus" n="822a"/> Do try to tell us thus much, at least, about it, with all possible clearness,</said></p>
+<p><said who="#Athenian"><label>Ath.</label> I must try.  The opinion, my friends, that the Sun and Moon and the rest of the stars <q type="emph">wander</q> is not correct;  the truth is precisely the opposite:  each of them always travels in a circle one and the same path,—not many paths, although it appears to move along many paths;  and the quickest of the stars is wrongly opined to be the slowest, and vice versa.<note resp="Loeb" anchored="true">Cp.<bibl n="Plat. Tim. 39d">Plat. Tim. 39d ff</bibl>.</note>
+<milestone unit="section" resp="Stephanus" n="822b"/> If these are the real facts and we imagine otherwise,—well, suppose we held a similar notion about horses racing at <placeName key="perseus,Olympia">Olympia</placeName>, or about long-distance runners, and proclaimed the quickest to be slowest and the slowest quickest, and sang chants lauding the loser as the winner, why, then, the laudations we bestowed on the runners would be neither right nor acceptable, though they were but mortal men.  But in the present case, when we commit the same error
+<milestone unit="section" resp="Stephanus" n="822c"/> about gods, do we not think that what would have been ludicrous and wrong there and then is, here and now and in dealing with this subject, by no means ludicrous and assuredly not pleasing to the gods, when concerning gods we repeat a tale that is false?</said></p>
+<p><said who="#Clinias"><label>Clin.</label> Very true, if the facts are as you say.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> Then, if we demonstrate that they really are so, shall all these subjects be learnt up to the point mentioned, and, failing that demonstration, be left alone?  Is that to be our agreement?
+<milestone unit="section" resp="Stephanus" n="822d"/></said></p>
+<p><said who="#Clinias"><label>Clin.</label> Certainly.</said></p>
+<p><said who="#Athenian"><label>Ath.</label> We may now say that our regulations concerning subjects of education have been completed.  The subject of hunting, and similar pursuits, must now be dealt with in a similar manner.  The duty laid upon the lawgiver probably goes further than the bare task of enacting laws:  in addition to laws, there is something else which falls naturally between advice and law—
+    <milestone unit="section" resp="Stephanus" n="822e"/> a thing which has often cropped up in the course of our discussion,<note resp="Loeb" anchored="true"><bibl n="Plat. Laws 788a">Plat. Laws 788a ff</bibl>., <bibl n="Plat. Laws 793a">Plat. Laws 793a ff</bibl>.</note> as, for example, in connection with the nurture of young children:  such matters, we say, should not be left unregulated, but it would be most foolish to regard those regulations as enacted laws.  When, then, the laws and the whole constitution have been thus written down, our praise of the citizen who is preeminent for virtue will not be complete when we say that the virtuous man is he who is the best servant of the laws and the most obedient; </said></p></div>
+    
+</div>
+</div>
+</body>
+</text>
+</TEI>

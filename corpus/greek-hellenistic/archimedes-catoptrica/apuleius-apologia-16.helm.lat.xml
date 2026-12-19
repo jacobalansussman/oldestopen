@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<!-- https://epidoc.stoa.org/schema/latest/tei-epidoc.rng -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">Apologia</title>            
+            <author>Apuleius</author>
+            <editor>Rudolf Helm</editor>
+            <funder n="org:Mellon">The Mellon Foundation</funder>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <respStmt>
+               <persName>Zach Himes</persName>
+               <orgName>Tufts University</orgName>
+               <resp>CTS and EpiDoc conversion</resp>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts Universities</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">2011-03-14</date>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Apuleius</author>
+                  <title>Apulei Platonici Madaurensis, Pro se de magia liber (Apologia)</title>
+                  <editor>Rudolf Helm</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1912</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://hdl.handle.net/2027/njp.32101060178538?urlappend=%3Bseq=11%3Bownerid=27021597769469484-15">HathiTrust</ref>
+            </biblStruct>
+            <list>
+               <item>Keyboarding</item>
+            </list>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts Section</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl>
+            <refState unit="section"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="Zach Himes" when="2015-11-11">Converted to TEI P5 and EpiDoc</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt (testimonium for Archimedes, Catoptrica): Apuleius, Apologia (Pro se de magia) 16 and the first sentence-end of 17 (Helm 1912, pp. 17-19), copied verbatim from canonical-latinLit data/phi1212/phi001/phi1212.phi001.perseus-lat1.xml; Archimedes's 'uolumen ingens' on mirrors is named in the first paragraph of 16. The rest of the work is omitted. -->
+<!-- source lines 484-515; the ancestor start tags below are copied from the source -->
+<text xml:lang="lat">
+<body xml:base="urn:cts:latinLit:phi1212.phi001.perseus-lat1">
+<div type="edition"
+              xml:lang="lat">
+            <div type="textpart" n="16" subtype="section">
+               <p>uideturne uobis debere philosophia haec omnia uestigare et inquirere et cuncta specula,
+uel uda uel suda soli, uidere? quibus praeter ista quae
+dixi etiam illa ratiocinatio necessaria est, cur in planis
+quidem speculis ferme pares optutus et imagines uideantur,
+<add>in</add> tumidis uero et globosis omnia defectiora, at contra
+in cauis auctiora; ubi et cur laeua cum dexteris permutentur; quando se imago eodem speculo tum recondat <pb n="p.18"/>
+penitus, tum foras exerat; cur caua specula, si exaduersum
+soli retineantur, appositum fomitem accendant; qui fiat
+ut arcus in nubibus uarie, duo<del>s</del> soles aemula similitudine
+uisantur, alia praeterea eiusdem modi plurima, quae tractat
+uolumine ingenti Archimedes Syracusanus, uir in omni
+quidem geometria multum ante alios admirabilis subtilitate, sed haud sciam an propter hoc uel maxime memorandus, quod inspexerat speculum saepe ac diligenter.
+quem tu librum, Aemiliane, si nosses ac non modo campo
+et glebis, uerum etiam abaco et puluisculo te dedisses,
+mihi istud crede, quanquam teterrimum os tuum minimum
+a Thyesta tragico demutet, tamen profecto discendi cupidine speculum inuiseres et aliquando relicto aratro mirarere tot in facie tua sulcos rugarum.</p>
+               <p>At ego non mirer, si boni consulis me de isto distortissimo uultu tuo dicere, de moribus tuis multo truculentioribus reticere. ea res est: praeter quod non sum
+iurgiosus, etiam libenter te nuper usque albus an ater
+esses ignoraui et adhuc <add>h</add>ercle non satis noui. id adeo
+factum, quod et tu rusticando obscurus es et ego discendo
+occupatus. ita et tibi umbra ignobilitatis a probatore
+obstitit, et ego numquam studui male facta cuiusquam
+cognoscere, sed semper potius duxi mea peccata tegere
+quam aliena indagare. igitur hoc mihi aduersum te usu
+uenit, quod qui forte constitit in loco lumine conlustrato
+atque eum alter e tenebris prospectat. nam ad eundem <pb n="p.19"/>
+modum tu quidem, quid ego in propatulo et celebri agam,
+facile e tenebris tuis arbitraris, cum ipse humilitate</p>
+            </div>
+            <div type="textpart" n="17" subtype="section">
+               <p>abdita et lucifuga non sis mihi mutuo conspicuus.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

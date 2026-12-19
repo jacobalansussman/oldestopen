@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">    
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">Ὑπέρ Παλαμήδους ἀπολογία</title>
+				<author>Gorgias of Leontini</author>
+				<editor>Friedrich Blass</editor>
+				<principal>Gregory Crane</principal>
+<respStmt>
+    <persName xml:id="DDD">Digital Divide Data</persName>
+    <resp>Corrected and encoded the text</resp>
+</respStmt>
+<respStmt>
+    <persName>Gregory Crane</persName>
+    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+</respStmt>
+<respStmt>
+    <persName>Matt Munson</persName>
+    <resp>Project Manager (University of Leipzig)</resp>
+</respStmt>
+<respStmt>
+    <persName>Annette Gessner</persName>
+    <resp>Project Assistant (University of Leipzig)</resp>
+</respStmt>
+<respStmt>
+    <persName>Thibault Clérice</persName>
+    <resp>Lead Developer (University of Leipzig)</resp>
+</respStmt>
+<respStmt>
+    <persName>Bruce Robertson</persName>
+    <resp>Technical Advisor</resp>
+</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+				</availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title type="m" xml:lang="lat">Antiphontis orationes et fragmenta</title>
+						<title type="s" xml:lang="lat">adiunctis Gorgiae, Antisthenis, Alcidamantis declamationibus</title>
+						<author  ref="urn:cts:greekLit:tlg0593">Gorgias of Leontini</author>
+						<editor>Friedrich Blass</editor>
+						<imprint>
+							<publisher>Teubner</publisher>
+							<pubPlace>Leipzig</pubPlace>
+							<date>1908</date>
+						</imprint>
+					</monogr>
+					<ref target="https://archive.org/details/antiphontisorat01antigoog/page/n208/mode/2up">Internet Archive</ref>
+				</biblStruct>
+
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			  <refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+			</refsDecl>
+
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+	</teiHeader>
+
+	<text>
+		<body>
+			<div type="edition" n="urn:cts:greekLit:tlg0593.1st1K002.1st1K-grc1" xml:lang="grc">
+				<head>ΓΟΡΓΙΟΥ ΥΠΕΡ ΠΑΛΑΜΗΔΟΥΣ ΑΠΟΛΟΓΙΑ</head>
+
+<!-- Oldest Open excerpt: Gorgias, Defence of Palamedes, sections 29-31 (30: Palamedes's inventions, including number, the guardian of property), copied verbatim (header, title head and markup unchanged) from First1KGreek data/tlg0593/1st1K002/tlg0593.1st1K002.1st1K-grc1.xml; the rest of the speech is omitted. -->
+<div type="textpart" subtype="section" n="29">
+					<p>πρῶτον μὲν οὖν καὶ δεύτερον καὶ μέγιστον, διὰ παντὸς ἀπ᾿ ἀρχῆς εἰς τέλος ἀναμάρτητος ὁ
+						παροιχόμενος βίος ἐστί μοι, καθαρὸς πάσης αἰτίας· οὐδεὶς γὰρ ἂν οὐδεμίαν αἰτίαν
+						κακότητος ἀληθῆ πρὸς ὑμᾶς περὶ ἐμοῦ εἰπεῖν ἔχοι. καὶ γὰρ οὐδ᾿ αὐτὸς ὁ κατήγορος οὐδεμίαν
+						ἀπόδειξιν εἴρηκεν ὧν εἴρηκεν· οὕτω λοιδορίαν οὐκ ἔχουσαν ἔλεγχον ὁ λόγος αὐτῷ δύναται.
+					</p>
+				</div>
+<div type="textpart" subtype="section" n="30">
+					<p>φήσαιμι δ᾿ ἄν, καὶ φήσας οὐκ ἂν ψευσαίμην οὐδ᾿ ἂν ἐλεγχθείην, οὐ μόνον ἀναμάρτητος ἀλλὰ
+						καὶ μέγας εὐεργέτης ὑμῶν καὶ τῶν Ἑλλήνων καὶ τῶν ἁπάντων ἀνθρώπων, οὐ μόνον τῶν νῦν
+						ὄντων ἀλλὰ <add>καὶ</add> τῶν μελλόντων, εἶναι. τίς γὰρ ἄλλος ἐποίησε τὸν ἀνθρώπινον
+						βίον πόριμον ἐξ ἀπόρου καὶ κεκοσμημένον ἐξ ἀκόσμου, τάξεις τε πολεμικὰς εὑρών, μέγιστον
+						εἰς πλεονεκτήματα, νόμους τε γραπτούς, <pb ed="alt" n="690"/> φύλακας τοῦ δικαίου,
+						γράμματά τε, μνήμης ὄργανον, μέτρα τε καὶ σταθμά, συναλλαγῶν εὐπόρους διαλλαγάς, ἀριθμόν
+						τε, χρημάτων φύλακα, πυρσούς τε, κρατίστους καὶ ταχίστους ἀγγέλους, πεσσούς τε, σχολῆς
+						ἄλυπον διατριβήν; τίνος οὖν ἕνεκα ταῦθ᾿ ὑμᾶς ὑπέμνησα; </p>
+				</div>
+<div type="textpart" subtype="section" n="31">
+					<p>δηλῶν <add>μὲν</add> ὅτι τοῖς τοιούτοις τὸν νοῦν προσέχω, σημεῖον δὲ ποιούμενος <pb n="172"/> ὅτι τῶν αἰσχρῶν καὶ τῶν κακῶν ἔργων ἀπέχομαι· τὸ γὰρ ἐκείνοις τὸν
+						νοῦν προσέχοντα τοῖς τοιούτοις προσέχειν ἀδύνατον. ἀξιῶ δ᾿, εἰ μηδὲν αὐτὸς ὑμᾶς ἀδικῶ,
+						μηδ᾿ αὐτὸς ὑφ᾿ ὑμῶν ἀδικηθῆναι. </p>
+				</div>
+</div>
+		</body>
+	</text>
+</TEI>

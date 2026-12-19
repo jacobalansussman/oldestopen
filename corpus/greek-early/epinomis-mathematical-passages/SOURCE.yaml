@@ -1,0 +1,64 @@
+id: epinomis-mathematical-passages
+status: collected
+summary: Greek text of Epinomis 989e-991e (the catalogued passage 990c-991b on number, geometry, stereometry and the means between 6 and 12, with the surrounding context) from Burnet's Oxford text as encoded by Perseus (CC BY-SA), and Lamb's public-domain English translation (1927) of the same pages from the same repository. Taran's 1975 edition is copyrighted and only linked.
+files:
+  - path: epinomis-990a-991e.burnet.grc.xml
+    content: text
+    language: Ancient Greek (Attic)
+    script: Greek
+    coverage: complete
+    coverage_note: Perseus sections 990 and 991, i.e. from the last words of 989e ('καὶ τὴν τῶν δυναμένων εἰσακοῦσαι ...', the div begins at Stephanus 990a) to the end of 991e. The catalogued passage runs from 990c ('διὸ μαθημάτων δέον ἂν εἴη· τὸ δὲ μέγιστόν τε καὶ πρῶτον καὶ ἀριθμῶν αὐτῶν') through geometry as 'τῶν οὐκ ὄντων δὲ ὁμοίων ἀλλήλοις φύσει ἀριθμῶν ὁμοίωσις' (990d), stereometry (990d-e), the double in number, power and solid (991a) and the means 'ἐν μέσῳ δὲ τοῦ ἓξ πρὸς τὰ δώδεκα ... τό τε ἡμιόλιον καὶ ἐπίτριτον' (991a-b). 990a-c (astronomy as the subject) and 991b-e (the study of the heavens and the unity of number, harmony and the stars) are context.
+    edition: "Burnet, J. (ed.) Platonis Opera, vol. V. Oxford: Clarendon Press, 1907 (the Perseus source description names the 1915 printing of vol. V part 2); TEI encoding by the Perseus Digital Library, urn:cts:greekLit:tlg0059.tlg035.perseus-grc2, sections 990-991"
+    edition_year: 1907
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license (teiHeader, which also asks that reuse credit the Perseus Digital Library); printed edition before 1931, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml
+    note: Source lines 232-241 (the divs for sections 990 and 991) copied verbatim inside the source's own teiHeader and wrapper tags; an XML comment after the header records the excerpt.
+    sha256: ab70741a247ae25d2fa91e7e5b670eac4b745fffe661821ac4c6aca0df3795e1
+    bytes: 12526
+  - path: epinomis-990a-991e.lamb1927.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: Lamb's translation of the same two Perseus sections (989e-991e), with his Loeb notes, among them the notes on geometry as the 'likening' of numbers and on 'power and its opposite' at 990d-e.
+    edition: "Lamb, W. R. M. (trans.) Plato in Twelve Volumes, vol. 12 (Charmides, Alcibiades I and II, Hipparchus, The Lovers, Theages, Minos, Epinomis). Loeb Classical Library. Cambridge, MA: Harvard University Press; London: Heinemann, 1927; TEI encoding by the Perseus Digital Library, urn:cts:greekLit:tlg0059.tlg035.perseus-eng2, sections 990-991"
+    edition_year: 1927
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-eng2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license (teiHeader); printed translation 1927, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0059/tlg035/tlg0059.tlg035.perseus-eng2.xml
+    note: Source lines 239-248 copied verbatim inside the source's own teiHeader and wrapper tags.
+    sha256: 774aa786594e0e23f3b205728f77f44b6876060d2a434c13fd46a186dd4f62df
+    bytes: 12306
+links:
+  - citation: "Tarán, L. Academica: Plato, Philip of Opus, and the Pseudo-Platonic Epinomis. Philadelphia: American Philosophical Society, 1975."
+    url: null
+    content: edition+commentary
+    license: copyright (1975)
+    reason: copyright
+  - citation: "Burnet, J. (ed.) Platonis Opera, vol. V. Oxford: Clarendon Press (scan of the printed edition, the copy the Perseus text names)."
+    url: https://archive.org/details/p2operarecognovitb05platuoft
+    content: edition
+    license: public domain (before 1931)
+    reason: duplicate
+    note: The stored Perseus text reproduces this edition (Greek only; Burnet's apparatus is not encoded).
+  - citation: "Lamb, W. R. M. (ed. and trans.) Plato: Charmides, Alcibiades I and II, Hipparchus, The Lovers, Theages, Minos, Epinomis. Loeb Classical Library, 1927 (Greek facing English)."
+    url: null
+    content: edition+translation
+    license: public domain (1927)
+    reason: duplicate
+    note: Lamb's Greek follows Burnet; the English is stored above from Perseus.
+notes: |
+  The Epinomis is transmitted with the Laws in the Plato manuscripts (as the 'thirteenth book of the Laws' in some
+  catalogues); Diogenes Laertius III.37 reports its ascription to Philip of Opus. Stephanus numbers are given as
+  milestones inside the Perseus divs; each div is named by the Stephanus page at which it starts, so div 990 begins
+  with the end of the sentence started in 989e. Perseus encodes Burnet's text without his apparatus. The harmonic
+  mean 8 and the arithmetic mean 9 between 6 and 12 are not named as numbers in the Greek: the text gives only the
+  ratios 3:2 (ἡμιόλιον) and 4:3 (ἐπίτριτον) and the definitions of the two means (991a-b).
+checked: false

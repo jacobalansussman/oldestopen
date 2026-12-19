@@ -1,0 +1,43 @@
+id: apollonius-two-mean-proportionals-c1
+title: Can Apollonius's construction for two mean proportionals between lines at right angles be carried out?
+statement: For BA ⊥ AΓ and Θ completing the parallelogram, there exist Δ on AB produced and E on AΓ produced, collinear with Θ, equidistant from the midpoint of ΘA.
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-two-mean-proportionals). Dated with Apollonius (c. 240-190 BCE); the source work is unknown.
+source:
+  text: apollonius-two-mean-proportionals
+  author: Apollonius of Perga
+  work: Apollonius of Perga, solution of the two mean proportionals
+  locus: Eutocius, Comm. in De sphaera et cylindro II.1, ed. Heiberg III p. 64.15-66.3
+  citation: "Apollonius of Perga, solution of the two mean proportionals, Eutocius, Comm. in De sphaera et cylindro II.1, ed. Heiberg III p. 64.15-66.3. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. III. Leipzig: Teubner, 1915. Read in heiberg-1915-archimedis-opera-vol3.pdf.txt."
+  witness: Eutocius, commentary on Archimedes's On the Sphere and Cylinder II.1 (6th century CE), in his collection of solutions.
+  original: |-
+    Ut Apollonius.*)
+      Duae rectae datae, inter quas duas medias proportionales
+    inueniri oporteat, sint B.4, AI rectum angulum ad 4 com-
+    prehendentes, et centro B, radio autem AT, describatur amb-
+    itus circuli K@A, rursus autem centro I’ et radio AB de-
+    seribatur ambitus circuli M@ WN secetque ambitum KO in
+    ©, et ducantur © 4, OB, OT; parallelogrammum igitur est
+    BI’ et diametrus eius © 4. iam @ A in duas partes aequales
+    secetur in #, et centro 4 describatur circulus rectas 4B, 4’
+    productas in 4, E secans, sed ita, ut puncta 4, E in eadem
+    linea recta sint ac @; quod fiet, si regulam circum @ motam
+  translation: Let the two given lines be BA, AΓ containing a right angle at A; with centre B and radius AΓ describe a circle, and with centre Γ and radius AB another, cutting it at Θ; BΓ is a parallelogram with diagonal ΘA. Bisect ΘA at E and with centre E describe a circle cutting AB, AΓ produced at Δ, E so that Δ, E are on one straight line with Θ; which happens if a ruler turned about Θ is moved until the lines from the centre to Δ, E are equal.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Eutocius: same as Heron's construction and proof (Heron/Philo); circle-hyperbola intersection Checked in Lean (OldestOpen.Listed.r3u23.c45_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u23.c45
+  resolution: OldestOpen.Listed.r3u23.c45_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Read in Heiberg's Latin (Greek OCR garbled at lines 6440-6455); the circle is found by moving a ruler about the vertex until the two distances from the centre are equal (neusis). Listed by one reader in December 2026; the attribution and the status have not been checked independently. Mechanical (neusis) construction: existence only (R6). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same mechanical construction; conversion needs the circle-intersection fact for Θ; left. A fresh independent statement is still needed."

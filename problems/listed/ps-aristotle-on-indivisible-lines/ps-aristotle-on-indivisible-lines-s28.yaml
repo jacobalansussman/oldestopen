@@ -1,0 +1,32 @@
+id: ps-aristotle-on-indivisible-lines-s28
+title: Does bisecting a line of an odd number of indivisible lines cut an indivisible?
+statement: A length of an odd number n of equal indivisibles of length u>0, bisected, has its midpoint strictly inside the k-th indivisible for some k<n.
+kind: yes-no
+date:
+  earliest: -340
+  latest: -285
+  note: Composition date of the text (catalog ps-aristotle-on-indivisible-lines). Written against Xenocrates (head of the Academy 339-314 BCE) by a member of Aristotle's school; Simplicius and Philoponus report an attribution to Theophrastus (died c. 287 BCE), whose works included 'On indivisible lines, one book' (Diogenes Laertius).
+source:
+  text: ps-aristotle-on-indivisible-lines
+  author: Anonymous Peripatetic (attributed by some ancient sources to Theophrastus)
+  work: Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines
+  locus: section 28, Bekker p. 970a
+  citation: "Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines, section 28, Bekker p. 970a. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: Ἔτι ἐκ δυοῖν ἀμεροῖν μηδὲν γίνεσθαι συνεχὲς διὰ τὸ πλείους διαιρέσεις ἔχειν ἅπαν τὸ συνεχές· ἅπασα δὲ γραμμὴ παρὰ τὴν ἄτομον συνεχὴς οὐκ ἄν εἴη γραμμὴ ἄτομος. Ἔτι εἰ ἅπασα γραμμὴ παρὰ τῆς ἀτόμου καὶ ἴσα καὶ ἄνισα ὄιαιρεῖται, καὶ μὴ ἐκ τριῶν ἀτόμων καὶ ὅλως περιττῶν, ὥστ’ ἀδιαίρετος ἡ ἄτομος.
+  translation: '"Further, nothing continuous comes from two partless things, since everything continuous has more divisions; and every line except the indivisible one is continuous, so it would not be an indivisible line. Further, if every line except the indivisible one is divided into equal and unequal parts, so too is the one of three indivisibles and in general of an odd number, so that the indivisible is divisible."'
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; Elements I.10 (bisection) Checked in Lean (OldestOpen.Listed.r2u02.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u02.c01
+  resolution: OldestOpen.Listed.r2u02.c01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Only the arithmetic of the bisection is stated; the argument about indivisibles is philosophy. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind asserts that every segment divides into equal and unequal parts, but the source only supposes it ('if every line...'), so it is a conditional premise, not an assertion (R10 covers 'since', not 'if'). A fresh independent statement is still needed."

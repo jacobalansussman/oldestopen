@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">Πόροι ἢ περὶ προσόδων</title>
+				<author>Xenophon</author>
+				<editor>Edgar Carew Marchant</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>William Merrill</name>
+					<name>Elli Mylonas</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:AnnCPB">The Annenberg CPB Project</funder>
+
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="1996">Perseus 2.0</date> 
+				<idno type="filename">tlg0032.tlg011.perseus-grc2.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+					<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+				</availability>
+			</publicationStmt>
+
+
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Xenophon</author>
+						<title xml:lang="lat">Opera Omnia</title>
+						<editor>Edgar Carew Marchant</editor>
+						<imprint>
+							<publisher>Clarendon Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<date>1920</date>
+							<date type="reprint">1969</date>
+						</imprint>
+						<biblScope unit="volume">5</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/operaomniarecogn05xenouoft/page/94/mode/2up">The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+
+		</fileDesc>
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+).(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts chapter and section</p>
+				</cRefPattern>
+				<cRefPattern n="chapter" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts chapter</p>
+				</cRefPattern>
+			</refsDecl>
+			<refsDecl>
+				<!--<refState unit="text"/>-->
+				<refState unit="chapter"/>
+				<refState unit="section"/>
+			</refsDecl>
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+				<language ident="eng">English</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2016-12-05" who="Lisa Cerrato">CTS and EpiDoc conversion</change>
+			<change when="2014-08-01" who="Stella Dee">edited markup</change>
+			<change when="2014-07-01" who="Stella Dee">split speeches and converted to unicode</change>
+			<change when="1992-10-30" who="das">added HEAD's and REFDECL's; glued minor works together</change>
+			<change when="1992-08-11" who="das">changed chapters to div2's</change>
+			<change when="1992-06-01" who="das">inserted section and chapter tags and TEI header; CheckMarked</change>
+			<change when="1992-06-01" who="em and wpm">chopped into files</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (xenophon-ways-and-means-revenue-calculations): Xenophon, Ways and Means (Poroi) 3.6-3.11 (the public capital fund and the subscribers' returns, 3.9-10) and 4.13-4.33 (the state's ownership of mine slaves: Nicias's and Hipponicus's rents at an obol a man a day, 4.14-15; the growth from 1,200 to 6,000 and 10,000 slaves and the revenue in talents, 4.23-25; the pooling of the risk of new cuttings among the ten tribes, 4.28-32). Greek text of E. C. Marchant's Oxford Classical Text, vol. V (1920). Copied verbatim from PerseusDL canonical-greekLit data/tlg0032/tlg011/tlg0032.tlg011.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 95, 96 and 97; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0032.tlg011.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0032.tlg011.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source line 192 -->
+			<div type="textpart" subtype="chapter" n="3">
+<!-- source lines 223-257 -->
+				<div type="textpart" subtype="section" n="6">
+					<p><milestone unit="para" ed="P"/>εἰς μὲν οὖν τὰς τοιαύτας αὐξήσεις τῶν προσόδων
+						οὐδὲ προδαπανῆσαι δεῖ οὐδὲν ἀλλʼ ἢ ψηφίσματά τε φιλάνθρωπα καὶ ἐπιμελείας.
+						ὅσαι δʼ ἂν ἄλλαι δοκοῦσί μοι πρόσοδοι γίγνεσθαι, γιγνώσκω ὅτι ἀφορμῆς δεήσει
+						εἰς αὐτάς. </p>
+				</div>
+				<div type="textpart" subtype="section" n="7">
+					<p>οὐ μέντοι δύσελπίς εἰμι τὸ μὴ οὐχὶ προθύμως ἂν τοὺς πολίτας εἰς τὰ τοιαῦτα
+						εἰσφέρειν, ἐνθυμούμενος ὡς πολλὰ μὲν εἰσήνεγκεν ἡ πόλις, ὅτε Ἀρκάσιν ἐβοήθει
+						ἐπὶ Λυσιστράτου ἡγουμένου, πολλὰ δὲ ἐπὶ Ἡγησίλεω. </p>
+				</div>
+				<div type="textpart" subtype="section" n="8">
+					<p>ἐπίσταμαι δὲ καὶ τριήρεις πολλάκις ἐκπεμπομένας σὺν πολλῇ δαπάνῃ, καὶ <sic>ταύτας
+						γενομένας</sic>, τούτου μὲν ἀδήλου ὄντος εἴτε βέλτιον εἴτε κάκιον ἔσται, ἐκείνου
+						δὲ δήλου ὅτι οὐδέποτε ἀπολήψονται ἃ ἂν εἰσενέγκωσιν οὐδὲ μεθέξουσιν ὧν ἂν
+						<sic>εἰσενέγκωσι</sic>. </p>
+				</div>
+				<div type="textpart" subtype="section" n="9">
+					<p>κτῆσιν δὲ ἀπʼ οὐδενὸς ἂν οὕτω καλὴν κτήσαιντο ὥσπερ ἀφʼ οὗ ἂν προτελέσωσιν
+						εἰς τὴν ἀφορμήν· ᾧ μὲν γὰρ ἂν δέκα μναῖ εἰσφορὰ γένηται, ὥσπερ ναυτικόν,
+						σχεδὸν ἐπίπεμπτον αὐτῷ γίγνεται, τριώβολον τῆς ἡμέρας λαμβάνοντι· ᾧ δέ γʼ ἂν
+						πέντε μναῖ, πλέον ἢ ἐπίτριτον. </p>
+				</div>
+				<div type="textpart" subtype="section" n="10">
+					<p>οἱ δέ γε πλεῖστοι Ἀθηναίων πλείονα λήψονται κατʼ ἐνιαυτὸν ἢ ὅσα ἂν
+						εἰσενέγκωσιν. οἱ γὰρ μνᾶν προτελέσαντες ἐγγὺς δυοῖν μναῖν πρόσοδον ἕξουσι,
+						καὶ ταῦτα ἐν πόλει, ὃ δοκεῖ τῶν ἀνθρωπίνων ἀσφαλέστατόν τε καὶ
+						πολυχρονιώτατον εἶναι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="11">
+					<p>οἶμαι δὲ ἔγωγε, εἰ μέλλοιεν ἀναγραφήσεσθαι εὐεργέται εἰς τὸν ἅπαντα χρόνον,
+						καὶ ξένους ἂν πολλοὺς εἰσενεγκεῖν, ἔστι δʼ ἃς ἂν καὶ πόλεις τῆς ἀναγραφῆς
+						ὀρεγομένας. ἐλπίζω δὲ καὶ βασιλέας ἄν τινας καὶ τυράννους καὶ σατράπας
+						ἐπιθυμῆσαι μετασχεῖν ταύτης τῆς χάριτος. </p>
+				</div>
+<!-- added -->
+      </div>
+<!-- source line 276 -->
+			<div type="textpart" subtype="chapter" n="4">
+<!-- source lines 349-471 -->
+				<div type="textpart" subtype="section" n="13">
+					<p><milestone unit="para" ed="P"/>ἵνα δὲ καὶ σαφέστερον περὶ τῆς τροφῆς εἴπω,
+						νῦν διηγήσομαι ὡς κατασκευασθέντα τὰ ἀργύρεια ὠφελιμώτατʼ ἂν εἴη τῇ πόλει.
+						ἀπʼ αὐτῶν μὲν οὖν ἔγωγε <del>ἀφʼ</del> ὧν μέλλω λέγειν οὐδέν τι ἀξιῶ
+						θαυμάζεσθαι ὡς δυσεύρετόν τι ἐξηυρηκώς· τὰ μὲν γὰρ ὧν λέξω καὶ νῦν ἔτι
+						πάντες ὁρῶμεν, τὰ δὲ παροιχόμενα πάντες κατὰ ταὐτὰ αὖ ἀκούομεν. </p>
+				</div>
+				<div type="textpart" subtype="section" n="14">
+					<p>τῆς μέντοι πόλεως πάνυ ἄξιον θαυμάσαι τὸ αἰσθανομένην πολλοὺς πλουτιζομένους
+						ἐξ αὐτῆς ἰδιώτας μὴ μιμεῖσθαι τούτους. πάλαι μὲν γὰρ δήπου οἷς μεμέληκεν
+						ἀκηκόαμεν ὅτι Νικίας ποτὲ ὁ Νικηράτου ἐκτήσατο ἐν τοῖς ἀργυρείοις χιλίους
+						ἀνθρώπους, οὓς ἐκεῖνος Σωσίᾳ τῷ Θρᾳκὶ ἐξεμίσθωσεν, ἐφʼ ᾧ ὀβολὸν μὲν ἀτελῆ
+						ἑκάστου τῆς ἡμέρας ἀποδιδόναι, τὸν δʼ ἀριθμὸν ἴσους ἀεὶ παρέχειν. </p>
+				</div>
+				<div type="textpart" subtype="section" n="15">
+					<p>ἐγένετο δὲ καὶ Ἱππονίκῳ ἑξακόσια ἀνδράποδα κατὰ τὸν αὐτὸν τρόπον τοῦτον
+						ἐκδεδομένα, ἃ προσέφερε μνᾶν ἀτελῆ τῆς ἡμέρας, Φιλημονίδῃ δὲ τριακόσια
+							<add>ἃ</add> ἡμιμναῖον, ἄλλοις δέ γε ὡς, οἴομαι, δύναμις ἑκάστοις
+						ὑπῆρχεν. </p>
+				</div>
+				<div type="textpart" subtype="section" n="16">
+					<p>ἀτὰρ τί τὰ παλαιὰ δεῖ λέγειν; καὶ γὰρ νῦν πολλοί εἰσιν ἐν τοῖς ἀργυρείοις
+						ἄνθρωποι οὕτως ἐκδεδομένοι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="17">
+					<p>περαινομένων γε μὴν ὧν λέγω τοῦτʼ ἂν μόνον καινὸν γένοιτο, εἰ ὥσπερ οἱ
+						ἰδιῶται κτησάμενοι ἀνδράποδα πρόσοδον ἀέναον κατεσκευασμένοι εἰσίν, οὕτω καὶ
+						ἡ πόλις κτῷτο δημόσια ἀνδράποδα, ἕως γίγνοιτο τρία ἑκάστῳ Ἀθηναίων. </p>
+				</div>
+				<div type="textpart" subtype="section" n="18">
+					<p>εἰ δὲ δυνατὰ λέγομεν καθʼ ἓν ἕκαστον αὐτῶν σκοπῶν ὁ βουλόμενος κρινέτω.
+						οὐκοῦν τιμὴν μὲν ἀνθρώπων εὔδηλον ὅτι μᾶλλον ἂν τὸ δημόσιον δύναιτο ἢ οἱ
+						ἰδιῶται παρασκευάσασθαι. τῇ γε μὴν βουλῇ ῥᾴδιον καὶ κηρύξαι ἄγειν τὸν
+						βουλόμενον ἀνδράποδα καὶ τὰ προσαχθέντα πρίασθαι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="19">
+					<p>ἐπειδὰν δὲ ὠνηθῇ, τί ἂν ἧττον μισθοῖτό τις παρὰ τοῦ δημοσίου ἢ παρὰ τῶν
+						ἰδιωτῶν, ἐπὶ τοῖς αὐτοῖς μέλλων ἕξειν; μισθοῦνται γοῦν καὶ τεμένη <del>καὶ
+							ἱερὰ</del> καὶ οἰκίας καὶ τέλη ὠνοῦνται παρὰ τῆς πόλεως. </p>
+				</div>
+				<div type="textpart" subtype="section" n="20">
+					<p>ὅπως γε μὴν τὰ ὠνηθέντα σῴζηται, τῷ δημοσίῳ ἔστι λαμβάνειν ἐγγύους παρὰ τῶν
+						μισθουμένων, ὥσπερ καὶ παρὰ τῶν ὠνουμένων τὰ τέλη. ἀλλὰ μὴν καὶ ἀδικῆσαί γε
+						ῥᾷον τῷ τέλος πριαμένῳ ἢ τῷ ἀνδράποδα μισθουμένῳ. </p>
+				</div>
+				<div type="textpart" subtype="section" n="21">
+					<p>ἀργύριον μὲν γὰρ πῶς καὶ φωράσειεν ἄν τις τὸ δημόσιον ἐξαγόμενον, ὁμοίου τοῦ
+						ἰδίου ὄντος αὐτῷ; ἀνδράποδα δὲ σεσημασμένα τῷ δημοσίῳ σημάντρῳ καὶ
+						προκειμένης ζημίας τῷ τε πωλοῦντι καὶ τῷ ἐξάγοντι, πῶς ἄν τις ταῦτα
+						κλέψειεν; οὐκοῦν μέχρι μὲν τούτου δυνατὸν φαίνεται τῇ πόλει εἶναι τὸ
+						ἀνθρώπους καὶ κτήσασθαι καὶ φυλάξαι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="22">
+					<p>εἰ δʼ αὖ τις τοῦτʼ ἐνθυμεῖται, πῶς ἐπειδὰν πολλοὶ ἐργάται γένωνται, πολλοὶ
+						φανοῦνται καὶ οἱ μισθωσόμενοι, ἐκεῖνο κατανοήσας θαρρείτω, ὅτι πολλοὶ μὲν
+						τῶν κατεσκευασμένων προσμισθώσονται τοὺς δημοσίους (πολλὰ γάρ ἐστι τὰ
+						ὑπάρχοντα), πολλοὶ δʼ εἰσὶ καὶ αὐτῶν τῶν ἐν τοῖς ἔργοις γηράσκοντες, πολλοὶ
+						δὲ καὶ ἄλλοι καὶ Ἀθηναῖοι καὶ ξένοι οἳ τῷ σώματι μὲν οὔτε βούλοιντʼ ἂν οὔτε
+						δύναιντʼ ἂν ἐργάζεσθαι, τῇ δὲ γνώμῃ ἐπιμελόμενοι ἡδέως ἂν τὰ ἐπιτήδεια
+						πορίζοιντο. </p>
+				</div>
+				<div type="textpart" subtype="section" n="23">
+					<p>ἤν γε μέντοι τὸ πρῶτον συστῇ διακόσια καὶ χίλια ἀνδράποδα, εἰκὸς ἤδη ἀπʼ
+						αὐτῆς τῆς προσόδου ἐν ἔτεσι πέντε ἢ ἓξ μὴ μεῖον ἂν τῶν ἑξακισχιλίων
+						γενέσθαι. ἀπό γε μὴν τούτου τοῦ ἀριθμοῦ ἢν ὀβολὸν ἕκαστος ἀτελῆ τῆς ἡμέρας
+						προσφέρῃ, ἡ μὲν πρόσοδος ἑξήκοντα τάλαντα τοῦ ἐνιαυτοῦ. </p>
+				</div>
+				<div type="textpart" subtype="section" n="24">
+					<p>ἀπὸ δὲ τούτων ἢν εἰς ἄλλα ἀνδράποδα τιθῆται εἴκοσι, τοῖς τετταράκοντα ἤδη
+						ἐξέσται τῇ πόλει χρῆσθαι εἰς ἄλλο ὅ τι ἂν δέῃ. ὅταν δέ γε μύρια ἀναπληρωθῇ,
+						ἑκατὸν τάλαντα ἡ πρόσοδος ἔσται. </p>
+				</div>
+				<div type="textpart" subtype="section" n="25">
+					<p>ὅτι δὲ δέξεται πολλαπλάσια τούτων μαρτυρήσαιεν ἄν μοι εἴ τινες ἔτι εἰσὶ τῶν
+						μεμνημένων ὅσον τὸ τέλος ηὕρισκε τῶν ἀνδραπόδων πρὸ τῶν ἐν Δεκελείᾳ.
+						μαρτυρεῖ δὲ κἀκεῖνο, ὅτι εἰργασμένων ἀνθρώπων ἐν τοῖς ἀργυρείοις ἐν τῷ παντὶ
+						χρόνῳ ἀναριθμήτων νῦν οὐδὲν διαφέρει τὰ ἀργύρεια ἢ οἷα οἱ πρόγονοι ἡμῶν ὄντα
+						ἐμνημόνευον αὐτά. </p>
+				</div>
+				<div type="textpart" subtype="section" n="26">
+					<p>καὶ τὰ νῦν δὲ γιγνόμενα πάντα μαρτυρεῖ ὅτι οὐκ ἄν ποτε πλείω ἀνδράποδα ἐκεῖ
+						γένοιτο ἢ ὅσων <del>ἂν</del> τὰ ἔργα δεῖται. οὔτε γὰρ βάθους πέρας οὔτε
+						ὑπονόμων οἱ ὀρύττοντες εὑρίσκουσι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="27">
+					<p>καὶ μὴν καινοτομεῖν γε οὐδὲν ἧττον ἔξεστι νῦν ἢ πρότερον. οὐ τοίνυν οὐδʼ
+						εἰπεῖν ἂν ἔχοι εἰδὼς οὐδεὶς πότερον ἐν τοῖς κατατετμημένοις πλείων ἀργυρῖτις
+						ἢ ἐν τοῖς ἀτμήτοις ἐστί. </p>
+				</div>
+				<div type="textpart" subtype="section" n="28">
+					<p>τί δῆτα, φαίη ἄν τις, οὐ καὶ νῦν, ὥσπερ ἔμπροσθεν, πολλοὶ καινοτομοῦσιν; ὅτι
+						πενέστεροι μὲν νῦν εἰσιν οἱ περὶ τὰ μέταλλα· νεωστὶ γὰρ πάλιν
+						κατασκευάζονται· κίνδυνος δὲ μέγας τῷ καινοτομοῦντι· </p>
+				</div>
+				<div type="textpart" subtype="section" n="29">
+					<p>ὁ μὲν γὰρ εὑρὼν ἀγαθὴν ἐργασίαν πλούσιος γίγνεται, ὁ δὲ μὴ εὑρὼν πάντα
+						ἀπόλλυσιν ὅσα ἂν δαπανήσῃ. εἰς τοῦτον οὖν τὸν κίνδυνον οὐ μάλα πως ἐθέλουσιν
+						οἱ νῦν ἰέναι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="30">
+					<p>ἐγὼ μέντοι ἔχειν μοι δοκῶ καὶ περὶ τούτου συμβουλεῦσαι ὡς ἂν ἀσφαλέστατα
+						καινοτομοῖτο. εἰσὶ μὲν γὰρ δήπου Ἀθηναίων δέκα φυλαί· εἰ δʼ ἡ πόλις δοίη
+						ἑκάστῃ αὐτῶν ἴσα ἀνδράποδα, αἱ δὲ κοινωσάμεναι τὴν τύχην καινοτομοῖεν, οὕτως
+						ἄν, εἰ μία εὕροι, </p>
+				</div>
+				<div type="textpart" subtype="section" n="31">
+					<p>πάσαις ἂν λυσιτελὲς ἀποδείξειεν, εἰ δὲ δύο ἢ τρεῖς ἢ τέτταρες ἢ αἱ ἡμίσειαι
+						εὕροιεν, δῆλον ὅτι <add>ἔτι</add> λυσιτελέστερα ἂν τὰ ἔργα ταῦτα γίγνοιτο.
+						τό γε μὴν πάσας ἀποτυχεῖν οὐδενὶ τῶν παρεληλυθότων ἐοικός. </p>
+				</div>
+				<div type="textpart" subtype="section" n="32">
+					<p>οἷόν τε δὴ οὕτως καὶ ἰδιώτας συνισταμένους καὶ κοινουμένους τὴν τύχην
+						ἀσφαλέστερον κινδυνεύειν. μηδὲ μέντοι τοῦτο φοβεῖσθε, ὡς ἢ τὸ δημόσιον οὕτω
+						κατασκευαζόμενον παραλυπήσει τοὺς ἰδιώτας ἢ οἱ ἰδιῶται τὸ δημόσιον· ἀλλʼ
+						ὥσπερ σύμμαχοι, ὅσῳ ἂν πλείους συνιῶσιν, ἰσχυροτέρους ἀλλήλους ποιοῦσιν,
+						οὕτω καὶ ἐν τοῖς ἀργυρείοις ὅσῳπερ ἂν πλείους ἐργάζωνται, τόσῳ πλείω τἀγαθὰ
+						εὑρήσουσί τε καὶ ἐκφορήσουσι. </p>
+				</div>
+				<div type="textpart" subtype="section" n="33">
+					<p><milestone unit="para" ed="P"/>καὶ ἐμοὶ μὲν δὴ εἴρηται ὡς ἂν ἡγοῦμαι
+						κατασκευασθείσης τῆς πόλεως ἱκανὴν ἂν πᾶσιν Ἀθηναίοις τροφὴν ἀπὸ κοινοῦ
+						γενέσθαι. </p>
+				</div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

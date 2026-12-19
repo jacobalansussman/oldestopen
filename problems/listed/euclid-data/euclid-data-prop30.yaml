@@ -1,0 +1,35 @@
+id: euclid-data-prop30
+title: Is a straight line drawn from a given point to a line given in position, making a given angle, given in position?
+statement: If m is given in position, A is constructible, D and C are distinct points of m, A != D, and the angle ADC lies strictly between 0 and two right angles and equals an angle of constructible points, then the line AD is given in position.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 30 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 30 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν ἀπὸ δεδομένου σημείου ἐπὶ θέσει δεδομένην
+    εὐθεῖαν εὐθεῖα γραμμὴ ἀχθῇ δεδομένην ποιοῦσα γω-
+    νίαν, δέδοται ἡ ἀχθεῖσα τῇ θέσει.
+  translation: If from a given point to a straight line given in position a straight line is drawn making a given angle, the line drawn is given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 30 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u02.c49_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u02.c49
+  resolution: OldestOpen.Listed.r2u02.c49_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the independent statement differs (the checker judged the faithful side to be: main). R12: main reads 'given' by Data defs. 1-2/4 (constructible from the given points; ratio of constructible lengths); blind reads it as 'determined by the parameters', which is not the Data definition Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u02.c49_equiv)."

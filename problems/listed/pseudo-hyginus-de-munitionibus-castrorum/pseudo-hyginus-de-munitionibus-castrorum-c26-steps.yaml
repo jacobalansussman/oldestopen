@@ -1,0 +1,32 @@
+id: pseudo-hyginus-de-munitionibus-castrorum-c26-steps
+title: "Working: A cohors equitata miliaria has 240 horse; to reduce them to foot take half and multiply by five …"
+statement: "Each of these steps, as the text states it, holds: (1) numerum equitum: fit CXX [240/2 = 120] (26); (2) ducemus quinquies, fit DC [120*5 = 600] (26); (3) reliqui pedites DCCLX: fit cum superiore MCCCLX [600 + 760 = 1360] (26)."
+kind: yes-no
+date:
+  earliest: 81
+  latest: 300
+  note: Composition date of the text (catalog pseudo-hyginus-de-munitionibus-castrorum). The date is disputed. Proposals run from the reign of Domitian (the earliest) through the early 2nd century (Domaszewski, citing the mention of Daci among auxiliaries) to the 3rd century. The wide range is deliberate.
+source:
+  text: pseudo-hyginus-de-munitionibus-castrorum
+  author: Anonymous (formerly attributed to Hyginus Gromaticus)
+  work: Pseudo-Hyginus, De munitionibus castrorum (On the fortification of camps)
+  locus: "26"
+  citation: "Pseudo-Hyginus, De munitionibus castrorum (On the fortification of camps), 26. Edition named in the catalog: Lange, L. (ed.) Hygini Gromatici liber de munitionibus castrorum. Göttingen, 1848."
+  witness: Codex Arcerianus, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23A, 6th-7th century (text heavily corrupt).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r009_steps_true).
+  year: null
+  note: "Problem: A cohors equitata miliaria has 240 horse; to reduce them to foot take half and multiply by five: 120, then 600; add the remaining 760 infantry: 1,360; the quingenaria takes half of this."
+lean:
+  statement: OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r009_steps
+  resolution: OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r009_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: multiplying by 5/2 converts a horseman's 2 1/2 feet to foot-soldier units Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

@@ -1,0 +1,32 @@
+id: pku-qin-suan-shu-jia-p01-steps
+title: "Working: A field of 1 mu (240 square bu) has width 1 + 1/2 + ... + 1/n bu, for n = 2 to 10; find the length …"
+statement: "Each of these steps, as the text states it, holds: (1) 以一爲二、半爲一、同之而三 [2 + 1 = 3] (41); (2) 其從百六十步 [240 * 2 / 3 = 160] (41); (3) 以一爲六、半爲三、三分爲二、同之而十一 [6 + 3 + 2 = 11] (42); (4) 其從百卅步有十一分步十 [240 * 6 / 11 = 130 + 10/11] (42); (5) 以一爲十二、半爲六、三分爲四、四分爲三、同之而廿五 [12 + 6 + 4 + 3 = 25] (43); (6) 其從百一十五步有廿五分步五 [240 * 12 / 25 = 115 + 5/25] (43); (7) 以一爲六十…五分爲十二、同之而百卅七 [60 + 30 + 20 + 15 + 12 = 137] (44); (8) 其從百五步有百卅七分步十五 [240 * 60 / 137 = 105 + 15/137] (44-45); (9) …六分爲十、同之而百卌七 [60 + 30 + 20 + 15 + 12 + 10 = 147] (46); (10) 其從九十七步有百卌七分步百卌一 [240 * 60 / 147 = 97 + 141/147] (47); (11) 以一爲四百廿…七分爲六十、同之而千八十九 [420 + 210 + 140 + 105 + 84 + 70 + 60 = 1089] (48); (12) 其從九十二步有千八十九分六百一十二 [240 * 420 / 1089 = 92 + 612/1089] (49); (15) 其從八十八步有二千二百八十三分步六百九十六 [240 * 840 / 2283 = 88 + 696/2283] (51-52); (19) 其從八十四步有七千一百廿九分步五千九百六十四 [240 * 2520 / 7129 = 84 + 5964/7129] (55); (23) 其從八十一步有七千三百八十一分步六千九百卅九 [240 * 2520 / 7381 = 81 + 6939/7381] (58-59)."
+kind: yes-no
+date:
+  earliest: -260
+  latest: -210
+  note: Composition date of the text (catalog pku-qin-suan-shu-jia). The editors date the copying of the Peking University Qin slips to the end of the Warring States period and the reign of the First Emperor (to 210 BCE). The range is that of the copy.
+source:
+  text: pku-qin-suan-shu-jia
+  author: null
+  work: Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers")
+  locus: problem [1] (shaoguang), slips 41-59
+  citation: 'Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers"), problem [1] (shaoguang), slips 41-59. Edition named in the catalog: Beijing daxue chutu wenxian yu gudai wenming yanjiusuo 北京大學出土文獻與古代文明研究所 (ed.), Beijing daxue cang Qin jiandu 北京大學藏秦簡牘, 5 vols. Shanghai: Shanghai guji chubanshe, May 2023. Read in tamura-2024-pku-qin-suanshu-yakuchu-2-jia-jiujiu-and-problems-1-17.pdf.'
+  witness: Bamboo-slip bundle 4 (juan 4) of the Peking University Qin slips, front side.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.PkuQinSuanShuJia.r015_steps_true).
+  year: null
+  note: "Problem: A field of 1 mu (240 square bu) has width 1 + 1/2 + ... + 1/n bu, for n = 2 to 10; find the length, by scaling all terms to whole numbers."
+lean:
+  statement: OldestOpen.Calc.PkuQinSuanShuJia.r015_steps
+  resolution: OldestOpen.Calc.PkuQinSuanShuJia.r015_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "unit bu; 1 mu = 240 square bu. Source writes 1/6 -> 160 (n=8, editor: 140) and 1/6 -> 460, 1/7 -> 370 (n=9,10, editor: 420, 360); the stated sums and answers are those of the correct terms Flags on this record: corrected by the editor (the source reading is kept), wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

@@ -1,0 +1,69 @@
+id: bm-13901-15-problem
+title: Which four squares have areas summing to 0;28 05, the other sides two-thirds, a half and a third of the first?
+statement: |
+  Four squares with sides c1, c2, c3, c4: the areas added together make 0;28 05 (= 337/720), and the other sides are
+  two-thirds, a half and a third of the first: c2 = (2/3)c1, c3 = (1/2)c1, c4 = (1/3)c1. Find the sides. As
+  formalized: no four positive rational numbers satisfy these conditions (the solution set is empty).
+caveat: |
+  With the stated total 0;28 05 the conditions force c1² = 337/1300, which is not the square of a rational number, so
+  the problem has no rational, hence no sexagesimal, answer. Its only real answer is c1 = √(337/1300) ≈ 0.5091, with
+  the other sides in the stated ratios. The text's answer (0;30, 0;20, 0;15, 0;10) fits the total 0;27 05 instead
+  (bm-13901-15-answer).
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 15, rev. i 9'-10'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 9'-10' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 9'. [A.ŠA₃ er-be mi-it-ha]-ra-ti-ia ak-mur-ma 28.05
+    r i 10'. [ši-ni-pa-a-at mi-ši]-il₅ ša-lu-uš-ti mi-it-har;tim
+  translation: |
+    I summed [the areas of my four] square-sides and (it was) 0;28 05.
+    [A square-side was two-thirds], a half, a third of the (other) square-side(s).
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The scribe says in his own idiom that the areas of his four square-sides sum to 28.05 and that the sides are
+    "two-thirds, a half, a third of the square-side" (singular, so naturally fractions of the one first side; the
+    preserved squares and sides of the procedure confirm this). "Areas", "four" and "two-thirds" are restored, and the
+    question "find the sides" is implicit.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P15Problem_true): the conditions give c1² × 65/36 = 337/720,
+    so c1² = 337/1300 = 4381/130², and 4381 = 13 × 337 is not a square number, so c1 is not rational. The text and its
+    numbers are taken from E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    No consulted publication treats the problem with the total as written (Robson's translation of the procedure
+    works with 0;27 05), so no year is given. Lean also proves that the real solution set is the single point
+    c1 = √(337/1300) with c2, c3, c4 in the stated ratios (P15ProblemReal_true), and that √(337/1300) is irrational
+    (P15Problem_side_irrational).
+lean:
+  statement: OldestOpen.BM13901.P15Problem
+  resolution: OldestOpen.BM13901.P15Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;28 05 = 337/720, 0;27 05 = 65/144. The emptiness does not depend on the
+  place value: moving the total one sexagesimal place gives c1² = 1011/65, also not a rational square.
+
+  Restored: "areas", "four" and "two-thirds" ([A.ŠA₃ er-be mi-it-ha], [ši-ni-pa-a-at mi-ši]). The total 28.05 and
+  "a half", "a third" are preserved. The ratios are all of the first side: the procedure's list of coefficients in
+  rev. i 11' is itself restored, but its preserved squares (⸢30⸣ u₃ 30 ... 15, 26.40, the .20 of 1.48.20) and sides
+  (30, 20, 15) fix 1, 0;40, 0;30, 0;20; a chain reading would contradict them.
+
+  The total 28.05 is the tablet's own here: the transliteration and Robson's translation agree. In rev. i 15' the
+  transliteration again has 28.05 but her translation has 0;27 05 (bm-13901-15-error-2).

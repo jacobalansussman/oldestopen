@@ -1,0 +1,42 @@
+id: euclid-i-prop-06
+title: "If two angles of a triangle are equal, are the sides subtending them equal?"
+statement: |
+  If in a triangle ABC the angles ABC and ACB are equal, the sides subtending the equal angles are equal: AB = AC.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.6"
+  citation: "Euclid, Elements I.6, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 6, Perseus digital text, corrected to Heiberg's printed γωνίας (see notes). English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν τριγώνου αἱ δύο γωνίαι ἴσαι ἀλλήλαις ὦσιν, καὶ αἱ ὑπὸ τὰς ἴσας γωνίας ὑποτείνουσαι πλευραὶ ἴσαι ἀλλήλαις ἔσονται.
+  translation: |
+    If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The Greek conditional translates directly. αἱ δύο γωνίαι means any two angles of the triangle, which the
+    statement covers by relabelling.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.6 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by contradiction from I.4."
+  year: null
+  note: |
+    Euclid's proof rests on I.4 (superposition). The Lean proof uses Mathlib's converse of the pons asinorum, with
+    the angle at A less than two right angles because the triangle is not degenerate.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop06
+  resolution: OldestOpen.Euclid.BookI.Prop06_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The Perseus digital Greek reads γωνίαις in the enunciation, a slip; Heiberg's printed text (archive.org scan) and
+  the end of the proof have γωνίας, which is quoted here. No mathematical effect. The triangle must be
+  non-degenerate: with A between B and C both angles are zero but AB and AC differ in general.

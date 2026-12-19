@@ -1,0 +1,73 @@
+id: pingala-chandahsastra
+title: Pingala, Chandahsastra (Chandahsutra), combinatorial procedures of chapter 8
+aliases: [Chandahsutra, Chandas Sutra, Pingala-sutra, Pingala's prosody]
+region: indian
+culture: Classical Sanskrit learning (Vedanga of metrics)
+languages: [Sanskrit]
+scripts: [none (oral); later Indic scripts]
+author: Pingala
+kind: treatise
+status: published
+transmission: manuscript-tradition
+composition:
+  earliest: -400
+  latest: 200
+  note: >-
+    Usually dated to the 3rd-2nd century BCE (Pingala is traditionally associated with Panini; Hall gives c. 200
+    BCE), sometimes more loosely to 'the final centuries BCE'; Mylius regards it as very late within the Vedanga
+    literature. The latest date is set generously; borderline.
+earliest_witness:
+  description: >-
+    Manuscripts of the second millennium CE; the earliest full commentary is Halayudha's Mrtasanjivani (10th century
+    CE).
+contents:
+  summary: >-
+    A sutra treatise on Vedic and classical Sanskrit metre in eight chapters. The last sutras of chapter 8 give
+    general procedures (pratyaya) for metres made of light (laghu) and heavy (guru) syllables: prastara, a recursive
+    construction of the table of all 2^n patterns of length n; nasta, recovering the pattern with a given row number;
+    uddista, finding the row number of a given pattern (a binary-like correspondence, read with the light syllable as
+    the digit); lagakriya, counting the patterns with a given number of light syllables (binomial coefficients);
+    sankhya, the total number of patterns, computed by a halving-and-squaring algorithm for 2^n that marks
+    halving with 2 and subtraction of one with zero (sunya); and adhvan, the space the table occupies. The adhvan
+    rests on sutras of uncertain standing: in Weber's edition 'ekone 'dhva' is found only in manuscript R and is
+    unknown to Halayudha, and 23c-d (measures of length) only in manuscript Y; the Kavyamala edition puts 'ekone
+    'dhva' in its notes. The triangular
+    array (meru-prastara, 'Pascal's triangle') and the sequence of matra-metre counts (Fibonacci numbers) are
+    explained by later commentators, chiefly Halayudha, from Pingala's terse rules.
+  topics: [combinatorics, enumeration of binary sequences, binomial coefficients, powers of two, fast exponentiation, early use of zero (sunya)]
+  approx_items: 15
+  item_unit: combinatorial rules (rough)
+  contains_claims: "yes"
+editions:
+  - citation: "Weber, A. 'Über die Metrik der Inder', Indische Studien 8. Leipzig, 1863 (edition of Pingala's text with study)."
+    year: 1863
+    type: edition+study
+    public_domain: "yes"
+  - citation: "Chhandah Sutra of Pingala, with Halayudha's commentary. Calcutta: Ganesh Press, 1871 (Digital Library of India scan, 256 pages)."
+    year: 1871
+    type: edition+commentary
+    public_domain: "yes"
+    url: https://archive.org/details/in.ernet.dli.2015.406686
+  - citation: "Kedaranatha (ed.) Chandahsastra of Pingala with Halayudha's Mrtasanjivani. Kavyamala 91. Bombay: Nirnaya Sagar Press; 3rd ed., revised by A. Y. Sastri Dhupkar, 1938 (the commonly cited printing)."
+    year: 1938
+    type: edition+commentary
+    public_domain: "no"
+digital:
+  - name: Internet Archive, Chhandah Sutra (Calcutta, 1871)
+    url: https://archive.org/details/in.ernet.dli.2015.406686
+    content: images
+history: |
+  Metrics (chandas) was one of the six Vedangas, needed to recite and compose Vedic verse correctly. Pingala's
+  work, the foundational text of Indian prosody, treats both Vedic and later classical metres and ends with general
+  algorithms for listing and counting all possible metrical patterns. These procedures became a standard part of
+  Indian mathematics: Halayudha's commentary develops the meru (Pascal's triangle), and later authors such as
+  Virahanka and Hemacandra derive the Fibonacci numbers for matra metres. Modern historians (van Nooten 1993, Shah
+  2008, Plofker 2009) have studied the binary-like structure of the prastara and the use of a symbol for zero in
+  the counting algorithm.
+references:
+  - https://en.wikipedia.org/wiki/Pingala
+  - "Plofker, K. Mathematics in India. Princeton University Press, 2009, pp. 54-56 (cited via Wikipedia: date 'perhaps the third or second century BC'; use of sunya)."
+  - "Hall, R. W. Mathematics of Poetry ('c. 200 BC'); Mylius, K. Geschichte der altindischen Literatur (1983), p. 68 (cited via Wikipedia)."
+  - "van Nooten, B. 'Binary numbers in Indian antiquity', Journal of Indian Philosophy 21 (1993) (cited via Wikipedia)."
+  - https://archive.org/details/in.ernet.dli.2015.406686
+confidence: medium

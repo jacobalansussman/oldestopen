@@ -1,0 +1,32 @@
+id: "thrasyllus-harmonic-fragments-t4-steps"
+title: "Working: The leimma is in the ratio 256:243, found by taking two 9:8 ratios (81, 72, 64), tripling them (243 …"
+statement: "Each of these steps, as the text states it, holds: (1) τὰ θʹ ἐφʼ ἑαυτὰ γίνεται πα [9*9 = 81] (p. 86); (2) τὰ θʹ ἐπὶ τὰ ηʹ γίνεται οβʹ [9*8 = 72] (p. 86); (3) τὰ ηʹ ἐφʼ ἑαυτὰ γίνεται ξδ΄ [8*8 = 64] (p. 86); (4) τὰ μὲν παʹ τῶν οβʹ ἐπόγδοα [81/72 = 9/8] (p. 86); (5) τὰ δὲ οβʹ τῶν ξδ΄ ἐπόγδοα [72/64 = 9/8] (p. 86); (6) τὰ μὲν παʹ γίνεται τρὶς σμγʹ [3*81 = 243] (p. 86); (7) τὰ δὲ οβʹ γίνεται σιςʹ [3*72 = 216] (p. 86); (8) τὰ δὲ ξδ΄ τρὶς γίνεται ρ??β΄ [3*64 = 192] (p. 87); (9) τούτων ἐπίτριτα τὰ σνϚ΄ [4/3*192 = 256] (p. 87)."
+kind: "yes-no"
+date:
+  earliest: -20
+  latest: 36
+  note: "Composition date of the text (catalog thrasyllus-harmonic-fragments). Thrasyllus was active in the late 1st century BCE and early 1st century CE and died in 36 CE (Tacitus, Suetonius)."
+source:
+  text: "thrasyllus-harmonic-fragments"
+  author: "Thrasyllus (Tiberius Claudius Thrasyllus)"
+  work: "Thrasyllus, harmonic writings and division of the canon (fragments)"
+  locus: "Theon, Expositio p. 86.15-87.3 Hiller"
+  citation: "Thrasyllus, harmonic writings and division of the canon (fragments), Theon, Expositio p. 86.15-87.3 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (Thrasyllus's division of the canon at chaps. 35-36, pp. 87-93, per Heath; other quotations passim)."
+  witness: "Quotations in Theon of Smyrna's Expositio (early 2nd century CE): definitions of note, interval, system and harmonia (pp. 47.18-49.5 Hiller), the three proportions (p. 85.8) and the division of the canon (pp. 87-93). Nicomachus's Manual of Harmonics also mentions Thrasyllus. Porphyry's commentary on Ptolemy's Harmonics (3rd century) quotes his book On the Heptachord verbatim."
+  original: "τὸ δὲ λεῖμμα γίνεται ἐν λιγῶ ὅν ἔχει τὰ σνςʹ πρὸς\nσμγ΄. εὑρίσκεται δʼ οὕτω· δυεῖν ἐπογδόων ληφθέντων\nκαὶ τούτων τρὶς πολλαπλασιασθέντων καὶ τῷ δὶς ἐπ-\nογδόῳ προστεθέντος ἐπιτρίτου. οἷον εἶς μὲν ἐπόγδοος\nλόγος ὁ τῶν θʹ πρὸς τὰ η. ἐκι δὲ τούτων γίνονται δύο\n\n ἐπόγδοοι οὕτω· τὰ θʹ ἐφʼ ἑαυτὰ γίνεται πα, εἶτα τὰ\nθʹ ἐπὶ τὰ ηʹ γίνεται οβʹ, ἔπειτα τὰ ηʹ ἐφʼ ἑαυτὰ γίνεται\nξδ΄, καὶ ἔστι τὰ μὲν παʹ τῶν οβʹ ἐπόγδοα, τὰ δὲ οβʹ\nτῶν ξδ΄ ἐπόγδοα. ἂν δὴ τρὶς ταῦτα λάβωμεν, τὰ μὲν\nπαʹ γίνεται τρὶς σμγʹ, τὰ δὲ οβʹ γίνεται σιςʹ, τὰ δὲ ξδ΄\n5 συνέστικε A 7 〈ἐκ τοῦ〉 ἡμιολίου? 8 τὰ ιηʹ πρὸς θ΄\n〈διὰ πασῶν〉? 9 διὰ πασῶν συνέστηκεν] διπλασίου ἡμίσεος\nκαὶ A, διπλασίου ἠμισυ καὶ Βull. 13 ἡμιόλιον] διὰ πέντε?\n15 inscr. π …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ThrasyllusHarmonicFragments.r004_steps_true)."
+  year: null
+  note: "Problem: The leimma is in the ratio 256:243, found by taking two 9:8 ratios (81, 72, 64), tripling them (243, 216, 192) and taking 4:3 of 192 (256); the ratio is greater than 19:18."
+lean:
+  statement: "OldestOpen.Calc.ThrasyllusHarmonicFragments.r004_steps"
+  resolution: "OldestOpen.Calc.ThrasyllusHarmonicFragments.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the numeral for 192 is damaged in the file (ρ??β΄; also in the diagram, p. 87); 256/243 is in fact less than 19/18 (and greater than 20/19) Flags on this record: damaged, wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

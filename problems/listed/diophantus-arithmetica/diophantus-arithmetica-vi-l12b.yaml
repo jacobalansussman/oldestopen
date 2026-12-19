@@ -1,0 +1,53 @@
+id: diophantus-arithmetica-vi-l12b
+title: Given two numbers whose sum is a square, are there infinitely many squares which times the first plus the second make a square?
+statement: For positive rationals a, b with a + b a rational square, the set of positive rational squares s with a*s + b a rational square is infinite.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica VI.12, second lemma (Tannery I, Latin)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica VI.12, second lemma (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Duobus numeris datis quorum summa facit qua-
+    dratum, adinvenientur infinite quadrati, quorum unus-
+    quisque, in unum datorum multiplicatus, altero addito,
+    facit quadratum.
+
+    Sint dati numeri duo, 3 et 6.
+
+    Oporteat adinvenire quadratum, cuius productus
+    in 8, addito 6, faciat D.
+
+    Sit quaesitus quadratus: z? + 2x” + 1; fit:
+
+    8a? θα 4-9 —U0
+
+    Possibile est hoc invenire infinitis modis, quia
+    coefficiens unitatis est quadraticus.
+
+    Esto D ἃ radice 3 — 82; fit x — 4.
+
+    Radix quadrati quaesiti erit 5, et alii inveniuntur
+    infinite.
+  translation: Two numbers being given whose sum makes a square, infinitely many squares will be found, each of which, multiplied into one of the given numbers, with the other added, makes a square. Let the given numbers be 3 and 6. Let it be required to find a square whose product by 3, with 6 added, makes a square. Let the square sought be x^2 + 2x + 1; then 3x^2 + 6x + 9 = square. This can be found in infinitely many ways, because the coefficient of the unit is a square. Let the square be from 3 - 3x; x = 4. The root of the square sought will be 5, and others are found without end.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: method in the text: the constant term 9 is a square, so the equation has infinitely many solutions Checked in Lean (OldestOpen.Listed.r4u09.c38_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c38
+  resolution: OldestOpen.Listed.r4u09.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved by the text's chord method: s = (x+1)^2 with x = 2(a + k mu)/(mu^2 - a), mu = n + a + 1, k^2 = a + b; injective in n. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c38_equiv)."

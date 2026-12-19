@@ -1,0 +1,109 @@
+id: sefer-yetzirah-combinatorics
+status: collected
+summary: "The whole Hebrew text in two digital forms: the Warsaw 1884 printing as digitized by Sefaria (public domain), and the Hebrew Wikisource text (CC BY-SA 4.0, source edition not named, with later additions in chapter 2), plus Sefaria's complete CC0 English community translation. Goldschmidt's critical edition (1894, public domain) exists only as a scan and is linked; Hayman's edition (2004) is in copyright."
+files:
+  - path: sefer-yetzirah.warsaw1884.sefaria.heb.txt
+    content: text
+    language: Hebrew
+    script: Hebrew square script (unvocalized)
+    coverage: complete
+    coverage_note: All 6 chapters, 48 mishnayot (14, 6, 8, 12, 4, 4), in Sefaria's chapter:mishnah numbering, with the edition's own bracketed textual notes (variants of the Mantua 1562 printing, 'נ"א'). The 231 gates are 2:4, the factorial passage ('two stones build two houses ... seven build 5040') 4:12.
+    edition: Sefer Yetzirah, Warsaw 1884 printing (NLI record NNL_ALEPH001310968), digitized by Sefaria as the version 'Sefer Yetzirah, Warsaw 1884' (ספר יצירה, ורשה 1884)
+    edition_year: 1884
+    source_url: https://www.sefaria.org/Sefer_Yetzirah
+    license: Public Domain (Sefaria version licence field)
+    license_class: pd
+    license_url: https://www.sefaria.org/terms
+    retrieved: 2026-12-13
+    derived_from: raw/other/sefer-yetzirah-combinatorics/sefaria-v3-warsaw1884-he.json
+    note: Fetched from https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah?version=hebrew|Sefer Yetzirah, Warsaw 1884 . HTML <small> tags removed (they mark the edition's notes, kept in their brackets); <br> to space; white space normalized. The file header gives the conventions.
+    sha256: 9bbe8c284d473b44677dbbc6fa3cf785c21a8872562f1a42e417682174d6042e
+    bytes: 16932
+  - path: sefer-yetzirah.he-wikisource.heb.txt
+    content: text
+    language: Hebrew
+    script: Hebrew square script (unvocalized, punctuated)
+    coverage: complete
+    coverage_note: "All 6 chapters as on Hebrew Wikisource (65 sections: chapter 2 has 15, against 6 in the Warsaw text, because 2:י-2:יד add a commentary-like paragraph and tables of letter pairs). The 231 gates are 2:ז-2:ח, the factorial passage 4:יב. Footnotes and Wikisource editors' notes are kept inline as {הערה: ...}."
+    edition: Hebrew Wikisource, 'ספר יצירה' and chapter pages 'ספר יצירה א'-'ספר יצירה ו' (community transcription; no printed source named), revisions listed in the file header
+    edition_year: null
+    source_url: https://he.wikisource.org/wiki/%D7%A1%D7%A4%D7%A8_%D7%99%D7%A6%D7%99%D7%A8%D7%94
+    license: Creative Commons Attribution-ShareAlike 4.0 (Wikisource site licence, MediaWiki API rightsinfo)
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/other/sefer-yetzirah-combinatorics/hewikisource-parse-ch1.json
+    note: Converted from the wikitext of the six chapter pages (store copies hewikisource-parse-ch1.json ... ch6.json, page revisions in hewikisource-revisions.json). The catalog's digital link points to this page.
+    sha256: f89508d61899aef1fd9eac0d883f01011989dc3d50bcc85c4879c50fcb78ddb3
+    bytes: 20391
+  - path: sefer-yetzirah.sefaria-community.eng.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: "All 48 mishnayot in Sefaria's numbering (the same as the Warsaw 1884 file), with the translator's footnotes inline as {note n: ...}."
+    edition: Sefaria Community Translation of Sefer Yetzirah (English)
+    edition_year: null
+    source_url: https://www.sefaria.org/Sefer_Yetzirah
+    license: CC0 (Sefaria version licence field)
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: raw/other/sefer-yetzirah-combinatorics/sefaria-v3-community-en.json
+    note: Fetched from https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah?version=english|Sefaria Community Translation ; HTML removed as described in the file header.
+    sha256: ac0ef6b5abb8ad7a2661fddbdbec0c5cfe480bebc4ec33e94e05f35de74456f2
+    bytes: 41996
+store:
+  - path: raw/other/sefer-yetzirah-combinatorics/
+    content: raw
+    language: Hebrew; English
+    coverage: complete
+    coverage_note: "The API responses as fetched: sefaria-v3-warsaw1884-he.json, sefaria-v3-community-en.json, hewikisource-parse-main.json, hewikisource-parse-ch1.json ... ch6.json (chapters א-ו) and hewikisource-revisions.json."
+    edition: Sefaria API v3 (Warsaw 1884 Hebrew; Community Translation) and Hebrew Wikisource MediaWiki API (parse, wikitext)
+    source_url: https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah
+    license: Public Domain / CC0 (Sefaria versions); CC BY-SA 4.0 (Wikisource)
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    note: "sha256: sefaria-v3-warsaw1884-he.json fd0d7bea16243334d60575913f02b2c69143a771ad7690c262c65b176cbddbf4; sefaria-v3-community-en.json 79a555e7113eb43eebc3a2c8c5e55825e0012ee684b230c5c2d7912d3ec93710; hewikisource-parse-ch1.json 8b7c0d9a3347805f6b9d2b79a4d736f3b355446eb80c897962cb2d9d8c16ddfd; ch2 2d190d6b27f2dd035d02310fd567eb424e5ebcf8fbba538878af58ceb6fbbf80; ch3 39ab10a676bb27159f8c2812909e37d8f8de4137f71cd8badaf1d763c4c4dd0b; ch4 0288b7fc81541560849be715e11ced5395f25cee8b61c547a372965b69f67f08; ch5 3a7a053ae912f47cfdaddbf6df9f6ecbd5491de7149566d813d0f4f3df0341e6; ch6 c4b3f0cee33d6deff6302822023ecdbb71db60a44f0dd7e14ba82d789b2958c4; main 82381abb5065068c1f6be879cbb6926f48b0a10146b3de9bcb4914ebfca8190c; revisions d4da371bef47efa438b8b1bc8de47136bc893e3e9891b80c3b9f9b9d76fb8d34."
+links:
+  - citation: Goldschmidt, L. (ed. and trans.) Sefer Jesirah. Das Buch der Schöpfung. Frankfurt am Main, 1894 (scan).
+    url: https://archive.org/details/seferyetsirahse00goldgoog
+    content: edition+translation (critical text of the recensions, German translation)
+    license: public domain (1894)
+    reason: other
+    note: The critical edition named in the catalog; not stored because machine-readable public-domain and open texts are stored and this exists only as a scan (Google Books copy on the Internet Archive).
+  - citation: Sefer Yetzirah, editio princeps. Mantua, 1562.
+    url: null
+    content: edition
+    license: public domain (1562)
+    reason: other
+    note: Not looked for as a scan; the Warsaw 1884 text records some of its readings in notes ('בדפוס מנטובה').
+  - citation: "Hayman, A. P. Sefer Yesira: Edition, Translation and Text-Critical Commentary. Texte und Studien zum antiken Judentum 104. Tübingen: Mohr Siebeck, 2004."
+    url: null
+    content: edition+translation+commentary (synoptic edition of the manuscripts)
+    license: copyright
+    reason: copyright
+  - citation: Kalisch, I. (trans.) A Sketch of the Talmud ... and Sepher Yezirah. New York, 1877 (Sefaria version 'Sefer Yezirah, trans. by Isidor Kalisch. New York, 1877', public domain; only chapter 1 is on Sefaria).
+    url: https://archive.org/details/sketchoftalmudwo02kali
+    content: translation (English)
+    license: public domain (1877)
+    reason: duplicate
+    note: "Not stored: the complete CC0 translation from the same source is stored instead."
+  - citation: Hebrew Wikisource, 'ספר יצירה (ווארשא)', listed under 'other versions' on the main page as '1884 נוסח האר"י ז"ל' (the page exists, 16,883 bytes of wikitext, last revision 2955362).
+    url: https://he.wikisource.org/wiki/%D7%A1%D7%A4%D7%A8_%D7%99%D7%A6%D7%99%D7%A8%D7%94_(%D7%95%D7%95%D7%90%D7%A8%D7%A9%D7%90)
+    content: text
+    license: CC BY-SA 4.0
+    reason: other
+    note: Not fetched or compared; probably another transcription of a Warsaw 1884 printing, which is stored from Sefaria.
+notes: |-
+  Sefer Yetzirah survives in a short, a long and a Saadianic recension, and printed texts mix them; neither stored Hebrew
+  text is a critical edition. The Warsaw 1884 printing (Sefaria) is the cleaner, identified source; the Wikisource text
+  is a punctuated community text with variant notes and, in chapter 2, later material (a commentary-like paragraph and
+  tables of letter pairs at 2:י-2:יד) that is not in the Warsaw text. Where the catalog cites the stones-and-houses
+  passage as 'IV.4 in the Wikisource numbering', it is 4:12 in both stored texts (Wikisource ד:יב, Sefaria 4:12); the
+  231 gates are Warsaw 2:4 and Wikisource 2:ז-ח. The factorial sequence (2, 6, 24, 120, 720, 5040) reads the same in both.
+  The kind is treatise and the whole work is short, so it is stored complete, not only the combinatorial passages.
+  Hayman (2004) is the modern critical edition; Goldschmidt (1894) is the older public-domain one, linked as a scan.
+checked: false

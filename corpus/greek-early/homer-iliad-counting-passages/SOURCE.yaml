@@ -1,0 +1,59 @@
+id: homer-iliad-counting-passages
+status: collected
+summary: Greek text of all the catalogued passages (Iliad II.109-141 with Agamemnon's count by tens; II.484-760, the invocation and the whole Catalogue of Ships with its ship numbers and crew sizes; VIII.553-565, the thousand watch-fires), excerpted verbatim from the Perseus TEI of Monro and Allen's Oxford text (CC BY-SA 4.0), with the same passages in A. T. Murray's public-domain Loeb translation from the same source. The rest of the Iliad is not stored, since this is a passage entry.
+files:
+  - path: iliad-2.109-141-2.484-760-8.553-565.monro-allen.grc.xml
+    content: text
+    language: Ancient Greek (Homeric dialect)
+    script: Greek
+    coverage: complete
+    coverage_note: "II.109-141 (Agamemnon's speech; 123-130 the Achaeans marshalled by tens, each ten wanting a Trojan wine-pourer), II.484-760 (484-493 'not even if I had ten tongues and ten mouths'; the Catalogue of Ships, with the ship count of every contingent and the crews of 120 Boeotians per ship at 509-510 and 50 rowers in each of Philoctetes' seven ships at 719-720), and VIII.553-565 (562-563: a thousand fires, fifty men at each). Lines the editors bracket are encoded as del elements, as in the source."
+    edition: "D. B. Monro and T. W. Allen (eds.), Homeri Opera, vols. I-II (Iliad), Oxford Classical Texts, Oxford: Clarendon Press, 1908-1920; TEI encoding by the Perseus Digital Library, canonical-greekLit urn:cts:greekLit:tlg0012.tlg001.perseus-grc2"
+    edition_year: 1920
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. (teiHeader); reuse must credit the Perseus Digital Library. The printed edition (1908-1920) is in the public domain.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml
+    note: Source lines 989-1024, 1422-1736 and 6052-6066 copied verbatim inside the source's own teiHeader and wrapper tags (text, body, edition div, book divs 2 and 8, whose closing tags were added). The catalog's line references (II.123-130, II.509-510, II.718-720, VIII.562-563) were checked against this text and agree.
+    sha256: a454dd37c65df6c7736c8cc76650d6017ef60158ac54bb6cb7237ae24acbebbf
+    bytes: 48662
+  - path: iliad-2.109-154-2.459-779-8.553-565.murray1924.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: "Murray's prose translation of the same passages, by whole Perseus cards: Book II cards 109 (109-154) and 459-734 (459-779, containing the Catalogue 484-760), Book VIII card 553 (553-565). Murray's Loeb footnotes are kept as note elements."
+    edition: "A. T. Murray (trans.), Homer: The Iliad, with an English Translation, 2 vols., Loeb Classical Library, London: William Heinemann and New York: G. P. Putnam's Sons, 1924-1925; TEI encoding by the Perseus Digital Library, canonical-greekLit urn:cts:greekLit:tlg0012.tlg001.perseus-eng3"
+    edition_year: 1924
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-eng3.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. (teiHeader); the printed translation (1924-1925) is in the public domain in the US.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0012/tlg001/tlg0012.tlg001.perseus-eng3.xml
+    note: Source lines 328-334, 413-479 and 1491-1494 copied verbatim inside the source's own teiHeader and wrapper tags.
+    sha256: 98f13c620cd64cbfcaaa249911d5372d09c730b99aaf6aa012d24e481f50f216
+    bytes: 31949
+links:
+  - citation: "West, M. L. (ed.) Homeri Ilias. 2 vols. Bibliotheca Teubneriana. Stuttgart/Leipzig and Munich/Leipzig: Teubner/Saur, 1998-2000."
+    url: null
+    content: edition
+    license: copyright (1998-2000)
+    reason: copyright
+    note: The current critical edition; not digitized openly.
+  - citation: Monro, D. B. and Allen, T. W. (eds.) Homeri Opera, vols. I-II, 3rd ed. Oxford, 1920 (scans of the printed volumes).
+    url: https://archive.org/details/homerioperarecog01homeuoft
+    content: edition
+    license: public domain (1920)
+    reason: duplicate
+    note: The scans cited in the Perseus header (vol. II is homerioperarecog02homeuoft); the stored Perseus text reproduces this edition.
+notes: |
+  The Perseus Greek text is the Oxford Classical Text of Monro and Allen; Perseus also encodes milestone 'cards' (the
+  sections of the Perseus reading environment), which the English translation follows, so the translation excerpt
+  starts and ends a little outside the Greek line ranges (II.142-154, II.459-483 and II.761-779 are extra context).
+  The Catalogue is kept whole because its numbers (ships per contingent, crews per ship) are spread through it;
+  Thucydides I.10.4 later reckons with the largest and smallest crews of 120 and 50. The Trojan catalogue
+  (II.816-877) has no numbers and is not stored.
+checked: false

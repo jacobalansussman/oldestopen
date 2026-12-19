@@ -1,0 +1,32 @@
+id: ps-aristotle-mechanica-1-g
+title: Do equal lines at right angles to the diameter cut off a smaller segment in the greater circle?
+statement: For radii r1 < r2 and a length h with 0 < h <= r1, the lesser segment of the diameter cut off by a perpendicular of length h from the circle, r - sqrt(r^2 - h^2), is smaller for the circle of radius r2.
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: Ch.1, 849a28-31
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), Ch.1, 849a28-31. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: Ἤχθω δὲ ἡ ΑΘΗ, καὶ ἀπὸ τοῦ Θ κάθετος ἐπὶ τὴν ΑΒ ἡ ΘΖ ἐν τῷ κύκλῳ, καὶ πάλιν ἀπὸ τοῦ Θ ἤχθω παρὰ τὴν ΑΒ ἡ ΘΩ, καὶ ὁ ΩΥ ἐπὶ τὴν ΑΒ κάθετον, καὶἡ ΗΚ. Αἱ δὴ ἐφ’ ὧν ΩΥ καὶ ΘΖ ἴσαι. Ἡ ἄρα ΒΥ ἐλάττων τῆς ΧΖ· αἱ γὰρ ἴσαι εὐθεῖαι ἐπ’ ἀνίσουςκύκλους ἐμβληθεῖσαι πρὸςόρθὰς τῇ διαμέτρῳ ἔλαττον τμῆμα ἀποτέμνουσι τῆς διαμέτρου ἐν τοῖς μείζοσι κύκλοις, ἔστι δὲ ἡ ΩΥ ἴση τῇ ΘΖ.
+  translation: For equal straight lines drawn in unequal circles at right angles to the diameter cut off a smaller segment of the diameter in the greater circles.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: sagitta r - sqrt(r^2 - c^2) decreases as r grows (Elements III.35) Checked in Lean (OldestOpen.Listed.r3u06.c26_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c26
+  resolution: OldestOpen.Listed.r3u06.c26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The equal lines are the half-chords from the circle to the diameter (ΘZ, ΩY in the figure); proved. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u06.c26_equiv)."

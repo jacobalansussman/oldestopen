@@ -1,0 +1,64 @@
+id: euclid-sectio-canonis
+status: collected
+summary: "The whole Greek text of the Sectio Canonis in both public-domain critical editions named in the catalog, as digitized by OGL First1KGreek (CC BY-SA 4.0): Menge's (Euclidis opera omnia VIII, 1916) and Jan's (Musici scriptores Graeci, 1895), each with the preface, propositions 1-20 and the editor's apparatus. Menge's Latin translation, Jan's prolegomena and the figures are not included; Barbera's 1991 edition is copyrighted and only linked."
+files:
+  - path: sectio-canonis.menge-1916.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Menge pp. 158-182 (Greek on the even pages): the preface (OGL chapter 'pr') and propositions 1-20, with the alternative proof of proposition 6 (OGL chapter '6a', 'Ἄλλως'), the closing diagram of the notes of the immutable system, and Menge's apparatus as footnotes. The OGL file copied verbatim."
+    edition: "Menge, H. (ed.) Phaenomena et scripta musica. Euclidis opera omnia vol. VIII. Leipzig: Teubner, 1916, pp. 158-182; digitized by the Open Greek and Latin Project (First1KGreek), urn:cts:greekLit:tlg1799.tlg015.1st1K-grc1"
+    edition_year: 1916
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg015/tlg1799.tlg015.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg1799/tlg015/tlg1799.tlg015.1st1K-grc1.xml
+    sha256: f077bff1f93a65cb93b51e56a7e915ac9334a6dc90a5bde64cd5df6d82c51562
+    bytes: 48866
+  - path: sectio-canonis.jan-1895.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Jan pp. 148-166: the preface and propositions 1-20 with Jan's apparatus and the closing diagram. In the OGL encoding proposition 6 (beginning 'Ϛ. Τὸ διπλάσιον διάστημα ἐκ δύο τῶν μεγίστων ἐπιμορίων') and its alternative proof sit inside the div for proposition 5; there is no separate div n='6'. The text is complete. The OGL file copied verbatim."
+    edition: "Jan, K. von (ed.) Musici scriptores Graeci. Leipzig: Teubner, 1895, pp. 148-166 ('Euclidis Sectio canonis'); digitized by the Open Greek and Latin Project (First1KGreek), urn:cts:greekLit:tlg1799.tlg015.1st1K-grc2"
+    edition_year: 1895
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg015/tlg1799.tlg015.1st1K-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg1799/tlg015/tlg1799.tlg015.1st1K-grc2.xml
+    sha256: 639f43fa1fb267bf0fab88a19d38ac1f8fc50b088ee06660388a58f9befd81b8
+    bytes: 48760
+links:
+  - citation: "Menge, H. (ed.) Euclidis opera omnia, vol. VIII. Leipzig: Teubner, 1916 (scan, with Menge's Latin translation and the figures)."
+    url: https://archive.org/details/euclidisoperaomn08eucl
+    content: edition+translation
+    license: public domain (published 1916)
+    reason: duplicate
+    note: The same edition as sectio-canonis.menge-1916.grc.xml; the scan adds the Latin translation and the figures.
+  - citation: "Jan, K. von (ed.) Musici scriptores Graeci. Leipzig: Teubner, 1895 (scan)."
+    url: https://archive.org/details/musiciscriptores01jank
+    content: edition
+    license: public domain (published 1895)
+    reason: duplicate
+    note: The same edition as sectio-canonis.jan-1895.grc.xml. Jan's prolegomena discuss the manuscripts and the attribution.
+  - citation: "Barbera, A. The Euclidean Division of the Canon: Greek and Latin Sources. Lincoln: University of Nebraska Press, 1991."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+    note: The modern critical edition (both the Greek text and the Latin version in Boethius, De institutione musica IV), with English translation and commentary.
+notes: |
+  Two public-domain critical texts are stored, since they differ in places (manuscript readings, punctuation,
+  restorations) and the catalog names both. Menge prints the proposition numbers as headings (α΄-κ΄) and adds an
+  alternative proof of proposition 6 ('Ἄλλως'); Jan prints the same alternative proof within proposition 6.
+  Both OGL texts are OCR-based digitizations: lettered numbers and points are often encoded with U+2220 (∠) where
+  the print has capital delta (Δ) in Menge's file, letters in the diagrams are partly garbled, and doubtful readings
+  should be checked against the scans. The first word of Menge's preface is digitized as 'Εὐ' (the print reads
+  'Εἰ'). Porphyry's commentary on Ptolemy's Harmonics, which quotes the Sectio under Euclid's name, is not stored here.
+checked: false

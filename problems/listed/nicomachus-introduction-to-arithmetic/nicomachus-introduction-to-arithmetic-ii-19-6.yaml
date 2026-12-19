@@ -1,0 +1,48 @@
+id: nicomachus-introduction-to-arithmetic-ii-19-6
+title: Does each heteromecic set between successive squares form a continued proportion whose extremes with twice the mean make a square?
+statement: "For n ≥ 1: n², n(n+1), (n+1)² are in continued proportion (product of extremes = square of mean), extremes plus twice the mean is the square (2n+1)², and the ratio (n+1)/n differs for different n."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.19.6-7 (p.96-97)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.19.6-7 (p.96-97). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    δὲ καὶ τὸν πρῶτον ἑτερομήκη μέσον ἀμφοτέρων τῶν
+    πρώτων τετραγώνων θῶμεν, τὸν δὲ δεύτερον τῶν
+
+    ἐξῆς, τὸν δὲ τρίτον τῶν μετ᾿ αὐτούς, τὸν τέταρτον
+    δὲ τῶν ἐφεξῆς, τούτοις ὀφθήσονται εὐτακτότεραι αἱ P
+    σχέσεις ἐν τρισὶν ὅροις· ἣν γὰρ ὁ δ πρὸς τὸν β
+
+    σχέσιν ἔχει, οὕτως ὁ β πρὸς μονάδα, καὶ ἣν ὁ θ
+    5. εἶτα δὲ] ἔπειτα S — ἐὰν ἀρξ.] ἐναρξάμ P —
+    6. δεύτερος] -α G — 7. δευτέρῳ] β P — 9. λόγους om. P
+    — 13. πρῶτον om. S — 14. δεύτερον πυθμένα GP —
+    τρίτος δὲ om. H — 17. διαφορὰν H — 18. μόνους C —
+    21. μετὰ τούτους — 23 — (p. 117) 4. ὅροις . . μείζων
+    om — 23 24, ἣν . . . μονάδα] ἣν ὁ πρῶτος πρὸς τὸν δεύ-
+    τερον σχ. ἔχ., οὕτως ὁ β πρὸς τὸν δ G ἣν ὁ δεύτερος πρὸς
+    τὸν πρῶτον σχ. ἔχ., οὕτως ὁ δεύτερος πρὸς τὸν τρ …
+  translation: "If we set the first heteromecic as mean between the first two squares, the second between the next, and so on, the relations in three terms appear: as 4 to 2 so 2 to 1, as 9 to 6 so 6 to 4, as 16 to 12 so 12 to 9 ...: as the greatest to the mean, so the mean to the least, not in the same ratio but always varied; and in all pairs the product equals the square, and the extremes once with twice the mean always make a square."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^2 * (n+1)^2 = (n(n+1))^2; n^2+(n+1)^2+2n(n+1) = (2n+1)^2 Checked in Lean (OldestOpen.Listed.r3u40.c31_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c31
+  resolution: OldestOpen.Listed.r3u40.c31_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind adds the 'most elegant' triangle sums, whose content lies after the cited lines (they end at 'γλαφυρώτατον'), so it is beyond the cited words (R3); checker's hint overruled. A fresh independent statement is still needed."

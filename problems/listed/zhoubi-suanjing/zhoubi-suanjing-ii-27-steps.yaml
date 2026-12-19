@@ -1,0 +1,32 @@
+id: "zhoubi-suanjing-ii-27-steps"
+title: "Working: How the constants are known: 3 years of 365 days and 1 of 366 give a year of 365 1/4 days; in 76 …"
+statement: "Each of these steps, as the text states it, holds: (1) 三百六十五日者三三百六十六日者一 [(3*365+366)/4 = 365+1/4] (juan 2); (3) 得一十三度十九分度之七 [1016/76 = 13+7/19] (juan 2); (4) 得十二月十九分月之七 [(1016-76)/76 = 12+7/19] (juan 2); (5) 得二十九日九百四十分日之四百九十九 [(365+1/4)/(12+7/19) = 29+499/940] (juan 2)."
+kind: "yes-no"
+date:
+  earliest: -100
+  latest: 180
+  note: "Composition date of the text (catalog zhoubi-suanjing). A compilation of cosmological and computational material. It quotes \"Mr Lü\" (the Lüshi chunqiu, 239 BCE). MacTutor gives compilation between 100 BCE and 100 CE; Wikipedia, citing Needham for some older passages, puts the present form no earlier than the Eastern Han (1st or 2nd century CE). The …"
+source:
+  text: "zhoubi-suanjing"
+  author: null
+  work: "Zhoubi suanjing (Mathematical Classic of the Zhou Gnomon)"
+  locus: "juan 2, calendar"
+  citation: "Zhoubi suanjing (Mathematical Classic of the Zhou Gnomon), juan 2, calendar. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in zhoubi-suanjing-002-juan-xia.sbck.kanripo.lzh.txt."
+  witness: "Printed editions descending from the Song government printing of the mathematical classics; the oldest surviving printing is a Southern Song edition. The text was transmitted with the commentaries of Zhao Shuang (3rd century), Zhen Luan (6th century) and Li Chunfeng (7th century)."
+  original: "何以知天三百六十五度四分度之一而日行¶\n一度而月後天十三度十九分度之七二十九¶\n日九百四十分日之四百九十九爲一月十二¶\n<pb:KR3f0001_SBCK_002-52b>¶\n月十九分月之七爲一歲¶\n　非周髀本文蓋人問師之辭其欲知度之所¶\n　分法術之所生耳¶\n周天除之¶\n　除積後天分得一周卽棄之¶\n其不足除者如合朔古者包犧神農制作爲曆¶\n度元之始見三光未如其則¶\n　三光日月星則法也¶\n日月列星未有分度¶\n<pb:KR3f0001_SBCK_002-53a>¶\n　則星之𥘉列謂二十八宿也¶\n日主晝月主夜晝夜爲一日日月俱起建星¶\n　建六星在斗上也日月起建星謂十一月朔¶\n　旦冬至日也爲曆術者度起牽牛前五度則¶\n　建星其近也¶\n月度疾日度遲¶\n　度日月所行之度也¶\n日月相逐於二十九日三十日間¶\n言日月二十九日則未合三十日復相過¶\n<pb:KR3f0001_SBCK_002-53b>¶\n而日行天二十九度餘¶\n　如九百四十分日之四百九十九¶\n未有定分¶\n　未知餘分定幾何也¶\n於是三百六十五日南極影長明日反短以歲¶\n終日影反長故知之三百六十五日者三三百¶\n六十六日者一¶\n　影四歲而後知差一日是爲四歲共一日故¶\n　歲得四分日之一¶\n<pb:KR3f0001_SBCK_002-54a>¶\n故知一歲三百六十五日四分日之一歲終也¶\n月積後天十三周又與百三十四度餘¶\n　經數月後天之周故度求之餘者未知也言¶\n　欲求之也¶\n無慮後天十三度十九分度之七未有定¶\n　無慮者粗計也此巳得月後天數而言未有¶\n　者求之意未有見故也¶\n於是日行天七十六周月行天千一十六周及¶\n合於建星¶\n<pb:KR3f0001_SBCK …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ZhoubiSuanjing.r058_steps_true)."
+  year: null
+  note: "Problem: How the constants are known: 3 years of 365 days and 1 of 366 give a year of 365 1/4 days; in 76 years the sun makes 76 circuits and the moon 1016, so the moon lags 13 7/19 degrees a day, a year has 12 7/19 months, a month 29 499/940 days."
+lean:
+  statement: "OldestOpen.Calc.ZhoubiSuanjing.r058_steps"
+  resolution: "OldestOpen.Calc.ZhoubiSuanjing.r058_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: days, degrees Listed by one reader in December 2026; the attribution and the status have not been checked independently."

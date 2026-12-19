@@ -1,0 +1,46 @@
+id: aristoxenus-elementa-harmonica-b2-ditone-by-concords
+title: Is a ditone below a note reached by fourth up, fifth down, fourth up, fifth down?
+statement: For every pitch x and every fourth F and fifth V (additive sizes), up a fourth, down a fifth, up a fourth, down a fifth from x lands at x - 2(V-F), and the reverse order lands at x + 2(V-F).
+kind: construction
+date:
+  earliest: -335
+  latest: -300
+  note: Composition date of the text (catalog aristoxenus-elementa-harmonica). Aristoxenus studied with Pythagoreans and then with Aristotle at the Lyceum; the work is usually dated to the last third of the 4th century BCE. The three surviving books may combine more than one original treatise and are incomplete.
+source:
+  text: aristoxenus-elementa-harmonica
+  author: Aristoxenus of Tarentum
+  work: Aristoxenus of Tarentum, Elementa Harmonica
+  locus: Book II, sec. 55 (p. 145)
+  citation: "Aristoxenus of Tarentum, Elementa Harmonica, Book II, sec. 55 (p. 145). Edition named in the catalog: Macran, H. S. (ed. and trans.) The Harmonics of Aristoxenus. Oxford: Clarendon Press, 1902. Read in aristoxenus-elementa-harmonica.macran1902.grc.xml."
+  witness: Byzantine manuscripts.
+  original: |-
+    διωαστήματος λῆψις ἡ διὰ συμφωνίας. Ἑὰν μὲν οὖν προσταχθῇ
+    πρὸς τῷ δοθέντι φθόγγῳ λαβεῖν ἐπὶ τὸ βαρὺ τὸ
+    διάφωνον οἷον δίτονον ἢ ἄλλο τι τῶν δυνατῶν ληφθῆναι
+
+    διὰ συμφωνίας, ἐπὶ τὸ ὀξὺ ἀπὸ τοῦ δοθέντος φθόγγου ληπτέον
+    1 οὐδὲν om, R 2 ὥφελος S 4 τὸ restituit Meibom
+    περὶ τὰς] τὰς περί M V B S 6 δσὶ M V B S ἢ] ἤτοι H
+    7 ὥσθʼ ex ὅθʼ Mx: ὅθʼ V B 8 ἢ restituit Meibom μὴ om. et
+    τῷ αὐτῷ τόκῳ scrib. Marquard 9 ᾦ] τῷ H 13 ἄχριστα H
+    14 διαστημάτων B συμφώνων Meibom : συμφωνιῶν codd. 15 ὅλως]
+    3 in ras. Vb: ἄλλως M : ἀπλῶς Marquard δοκεν in marg. B
+    ἑνί conieci : ἐν codd. : ἢ εἰ Marquard 16 ὡρίσθαι conieci : ὥρισται
+    codd. διαφόναων S 17-19 πόλῳ . . . διαφώνων om. R 19 τοῖς
+    ex τας vel ταῖς in ras. Mb δʼ del. …
+  translation: If bidden to take by concords a discord such as the ditone below a given note, take a fourth upward from it, then a fifth downward, then again a fourth upward, then a fifth downward; thus the ditone below is taken. If bidden the opposite way, take the concords the opposite way.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; by ratios (4/3 * 2/3)^2 = 64/81 = (8/9)^2 Checked in Lean (OldestOpen.Listed.r1u10.c04_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u10.c04
+  resolution: OldestOpen.Listed.r1u10.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Intervals modelled as pitch ratios. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main fixed the ratios 4/3, 3/2 and the ditone (9/8)^2, which the source does not give; the source states the procedure for any sizes (R3, R7). Blind's lack of positivity only generalizes an identity. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r1u10.c04_equiv)."

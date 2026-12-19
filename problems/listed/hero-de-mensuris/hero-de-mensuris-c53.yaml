@@ -1,0 +1,45 @@
+id: hero-de-mensuris-c53
+title: Is the area of an equilateral equiangular octagon of side 24 equal to 24²·29/6?
+statement: A convex equilateral equiangular octagon of side 24 has area 24^2 * 29 / 6 (unproved; Hero's rule is approximate).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 850
+  note: Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript.
+source:
+  text: hero-de-mensuris
+  author: Attributed to Hero (Heron) of Alexandria
+  work: Hero of Alexandria (attributed), De mensuris (Metreseis)
+  locus: ch. 53, p. 206 Heiberg
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 53, p. 206 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here).
+  original: |-
+    Ἔστω ὀκταγώνιον ἰσόπλευρον καὶ ἰσογώνιον ἔχον
+    τὴν πλευρὰν κδ. ταῦτα ἐφʼ ἑαυτά· ταῦτα ἐπὶ τὸν κθ·
+    ταῦτα μέριζε ἐπὶ τὸν ϛ· τοσοῦτον τὸ ἐμβαδόν. τὴν δὲ
+
+    περίμετρον· τρισσάκις τὴν διάμετρον τοῦ κύκλου· καὶ
+    τὸ ιδ΄· καὶ εὑρίσκεις τὴν πλευρὰν ἀκριβῶς.
+  translation: "Let there be an equilateral and equiangular octagon having the side 24. These by themselves; these times 29; divide by 6; so much is the area. And the perimeter: three times the diameter of the circle; and the fourteenth; and you find the side exactly."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: approximation: 29/6 versus 2(1+sqrt2) for octagon (first reader: 29/6 s^2 approximates the true 2(1+sqrt2)s^2; the perimeter rule is obscure)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u51.c48
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Expected false (true area 1152(1+√2) ≈ 2781.1) but not refuted: computing the area of the octagon's region was not attempted to completion. The perimeter rule is corrupt and not stated. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Probably same (equal sides and angles in convex position vs sides 24 and angles 3pi/4); both unproved; left. A fresh independent statement is still needed."

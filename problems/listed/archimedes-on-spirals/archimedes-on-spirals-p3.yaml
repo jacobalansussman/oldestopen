@@ -1,0 +1,32 @@
+id: archimedes-on-spirals-p3
+title: Given any number of circles, can a straight line greater than their circumferences be taken?
+statement: Given finitely many (at least one) circles, from their centres and points on them one can construct a segment longer than the sum of their circumferences 2*pi*r.
+kind: construction
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-on-spirals). The preface to Dositheus laments the death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-on-spirals
+  author: Archimedes of Syracuse
+  work: Archimedes, On Spirals
+  locus: Prop. 3, p. 16 Mugler
+  citation: "Archimedes, On Spirals, Prop. 3, p. 16 Mugler. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in de-lineis-spiralibus.mugler-ogl.grc.xml."
+  witness: The Archimedes Palimpsest (10th century) preserves parts of it; otherwise Codex A via Marc. gr. 305 (1449-1472) and Moerbeke's Latin translation (1269).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (perimeters of circumscribed polygons) Checked in Lean (OldestOpen.Listed.r3u13.c46_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u13.c46
+  resolution: OldestOpen.Listed.r3u13.c46_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved with a constructible integer multiple of one radius. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind lacks at least one circle, so is false at zero circles (R1); main was right. Circumference 2*pi*r vs Hausdorff length. A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

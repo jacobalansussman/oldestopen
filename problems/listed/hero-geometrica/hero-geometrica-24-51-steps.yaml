@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-51-steps"
+title: "Working: Segment greater than a semicircle with base 16 and height 16: 8 x 8 = 64, 64/16 = 4, diameter 20 …"
+statement: "Each of these steps, as the text states it, holds: (1) 1/2 x Grundlinie = 8, 8 x 8 = 64 [8*8 = 64] (24.51); (2) 64 : 16 = 4 [64/16 = 4] (24.51); (3) Kreis 314 2/7 [20*20*11/14 = 314 + 2/7] (24.51)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.51 (p. 448)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.51 (p. 448). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "10  Ein Segment größer als ein Halb-\n  kreis, dessen Durchmesser oder Grund-\n  linie = 16 Fuß, die Höhe = 16 Fuß.  Fig. 61.\n\n  i x Grundlinie = 8 Fuß,  8x8 —\n  64 Fuß. 64: Höhe = 4 Fuß; es sei\n  15 die übrige Höhe von den 20 Fuß des\n  Durchmessers des Kreises — 4 Fuß.**)\n  Also  der Flächeninhalt  des  ganzen\n  Kreises = 3144 j; Fuß.***) Und wie-\n  derum messen‘) wir ein Segment klei-\n  e  ner als ein Halbkreis, dessen Durch-\n  messer — 16 Fuß, die Höhe = 4 Fuß;  Fig. 62.\n  und es ist — 44112 14 Fuß. Übrig bleibt\n  der Flächeninhalt des größeren Segments = 26914. Fuß.Tf)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r177_steps_true)."
+  year: null
+  note: "Problem: Segment greater than a semicircle with base 16 and height 16: 8 x 8 = 64, 64/16 = 4, diameter 20; circle 314 2/7; the smaller segment (16, 4) 44 ...; the greater 269 ..."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r177_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r177_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Heiberg gives the correct remainder as 269 11/14 (sic in OCR); text value garbled Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

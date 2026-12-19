@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">     
+    
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Ἀποκάλυψις</title>                
+               <author role="textgroup">New Testament</author>
+                <editor>Brooke Foss Westcott</editor>
+                <editor>Fenton John Anthony Hort</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:Tufts">Tufts University</funder>
+            </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" notBefore="1999-10">Perseus 3.0</date>
+                <idno type="filename">tlg0031.tlg027.perseus-grc2.xml</idno><availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p></availability>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <title>The New Testament</title>
+                        <title type="sub">in the original Greek</title>
+                        <author role="textgroup">New Testament</author>
+                        <editor>Brooke Foss Westcott</editor>
+                        <editor>Fenton John Anthony Hort</editor>                        
+                        <imprint>
+                            <pubPlace>New York</pubPlace>
+                            <publisher>Harper and Brothers</publisher>
+                            <date>1882-1892</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/newtestamentinor00west_0/page/502/mode/2up" n="1892">Internet Archive</ref>
+                    <ref target="https://archive.org/details/newtestamentino00west" n="1882">Internet Archive</ref>                    
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+            <!--<tagsDecl>
+                <rendition id="large"> </rendition>
+                <rendition id="blockquote"> </rendition>
+                <rendition id="header"> </rendition>
+                <tagUsage render="header" gi="head"> </tagUsage>
+                <tagUsage render="blockquote" gi="q"> Marks poetical language. within the running text. </tagUsage>
+                <tagUsage render="large" gi="quote"> Marks material quoted from other biblical texts. </tagUsage>
+            </tagsDecl>-->
+            
+            <refsDecl n="CTS">
+                <cRefPattern n="verse" matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts chapter and verse</p>
+                </cRefPattern>
+                <cRefPattern n="chapter" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts chapter</p>
+                </cRefPattern>
+            </refsDecl>
+            
+            <refsDecl>
+                <!--<state delim=" " unit="book"/>-->
+                <refState delim=":" unit="chapter"/>
+                <refState unit="verse"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure match="div/div[@subtype='chapter']" use="@n" unit="chapter" delim=":">
+              <citeStructure unit="verse" delim="." match="div[@subtype='verse']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+        </profileDesc>
+        
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>    
+            <change when="2025-03-15" who="Alison Babeu">Minor header changes and updating</change>
+            <change when="2016-10-19" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+            <change when="2014-08-01" who="Stella Dee">edited markup</change>
+            <change who="Lisa Cerrato" when="2013-03-04">added mh in Matthew 5 34</change>
+            <change who="Lisa Cerrato" when="2013-01-22">oeou to qeou in Romans 2.2</change>
+            <change who="Lisa Cerrato" when="2012-02-22">fixed typo</change>
+            <change who="Lisa Cerrato" when="2011-11-07">changed teta/paktai to teta/raktai on John
+                12.27 per report </change>
+            <change who="rsingh04" when="2009-10-08">began reorganizing texts module by collection.
+                created separate work directory in texts module to keep hopper files separate from
+                in progress files</change>
+            <change who="Lisa Cerrato" when="2009-09-08">fixed typo</change>
+            <change who="student" when="2009-06-17"/>
+            <change who="rsingh04" when="2009-05-27">added/fixed cvs log keyword</change>
+            <change who="RS" when="2009-05-27"/>
+        </revisionDesc>
+    </teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0031/tlg027/tlg0031.tlg027.perseus-grc2.xml with its teiHeader: Revelation 5.9-14, 7.1-9, 9.13-19, 11.1-14, 12.1-18, 13.1-18, 14.1-5, 21.9-21 (chapter.verse). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0031.tlg027.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0031.tlg027.perseus-grc2" type="edition" xml:lang="grc">
+                    <div type="textpart" subtype="chapter" n="5">
+<div type="textpart" subtype="verse" n="9"><p>
+                    καὶ
+                    <quote>ᾁδουσιν ᾠδὴν καινὴν</quote>
+                    λέγοντες
+                    <q type="spoken">
+                        Ἄξιος εἶ λαβεῖν τὸ βιβλίον καὶ ἀνοῖξαι τὰς
+
+σφραγῖδας αὐτοῦ, ὅτι ἐσφάγης καὶ ἠγόρασας τῷ
+
+θεῷ ἐν τῷ αἵματί σου ἐκ πάσης φυλῆς καὶ
+
+γλώσσης καὶ λαοῦ καὶ ἔθνους, </q>
+                        </p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+    <q type="spoken" rend="merge">καὶ ἐποίησας
+
+αὐτοὺς
+                        <quote>τῷ θεῷ</quote>
+                        ἡμῶν
+                        <quote>βασιλείαν</quote>
+                        καὶ
+                        <quote>ἱερεῖς,</quote>
+                        καὶ
+
+βασιλεύουσιν ἐπὶ τῆς γῆς·
+                    </q>
+                    </p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                    καὶ εἶδον, καὶ ἤκουσα  φωνὴν ἀγγέλων πολλῶν 
+
+κύκλῳ τοῦ θρόνου καὶ τῶν ζῴων καὶ τῶν πρεσβυτέρων,
+
+καὶ ἦν ὁ ἀριθμὸς αὐτῶν
+                    <quote>μυριάδες μυριάδων καὶ χιλιάδες χιλιάδων,</quote>
+                    </p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                    λέγοντες φωνῇ μεγάλῃ
+                    <q type="spoken">
+                        Ἄξιόν ἐστιν τὸ
+                        <quote>ἀρνίον</quote>
+                        τὸ
+                        <quote>ἐσφαγμένον</quote>
+                        λαβεῖν 
+
+τὴν δύναμιν καὶ πλοῦτον καὶ σοφίαν καὶ
+
+ἰσχὺν καὶ τιμὴν καὶ δόξαν καὶ εὐλογίαν.
+                    </q>
+                    </p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                    καὶ πᾶν κτίσμα ὃ ἐν τῷ οὐρανῷ καὶ ἐπὶ τῆς γῆς
+
+καὶ ὑποκάτω τῆς γῆς καὶ ἐπὶ τῆς θαλάσσης [ἐστίν],
+
+καὶ τὰ ἐν αὐτοῖς πάντα, ἤκουσα λέγοντας
+                    <q type="spoken">
+                        Τῷ
+                        <quote>καθημένῳ ἐπὶ τοῦ θρόνου</quote>
+                        καὶ τῷ ἀρνίῳ 
+
+ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ δόξα καὶ τὸ κράτος 
+
+εἰς τοὺς αἰῶνας τῶν αἰώνων.
+                    </q>
+                    <pb n="512"></pb>
+                    </p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                    καὶ τὰ τέσσερα ζῷα ἔλεγον Ἀμήν, 
+
+καὶ οἱ πρεσβύτεροι
+
+ἔπεσαν καὶ προσεκύνησαν.</p></div>
+                    </div>
+                    <div type="textpart" subtype="chapter" n="7">
+<div type="textpart" subtype="verse" n="1"><p>
+                    <milestone unit="para"/>
+                    Μετὰ τοῦτο εἶδον τέσσαρας ἀγγέλους ἑστῶτας
+                    <quote>ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς,</quote>
+                    κρατοῦντας
+                    <quote>τοὺς τέσσαρας ἀνέμους</quote>
+                    τῆς γῆς, ἵνα μὴ πνέῃ ἄνεμος ἐπὶ
+
+τῆς γῆς μήτε ἐπὶ τῆς θαλάσσης μήτε ἐπὶ πᾶν δένδρον.
+                    </p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                    καὶ εἶδον ἄλλον ἄγγελον ἀναβαίνοντα ἀπὸ
+
+
+
+ἀνατολῆς ἡλίου, ἔχοντα σφραγῖδα θεοῦ ζῶντος, καὶ 
+
+
+
+ἔκραξεν φωνῇ μεγάλῃ τοῖς τέσσαρσιν ἀγγέλοις οἷς 
+
+ἐδόθη αὐτοῖς ἀδικῆσαι τὴν γῆν καὶ τὴν θάλασσαν,
+                    </p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                    λέγων Μὴ ἀδικήσητε τὴν γῆν μήτε τὴν θάλασσαν 
+
+μήτε τὰ δένδρα, ἄχρι
+                    <quote>σφραγίσωμεν</quote>
+                    τοὺς δούλους τοῦ
+
+θεοῦ ἡμῶν
+                    <quote>ἐπὶ τῶν μετώπων</quote>
+                    αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                    Καὶ ἤκουσα
+
+τὸν ἀριθμὸν τῶν ἐσφραγισμένων, ἑκατὸν τεσσεράκοντα 
+
+τέσσαρες χιλιάδες, ἐσφραγισμένοι ἐκ πάσης φυλῆς
+                    <pb n="514"></pb>
+                    υἱῶν Ἰσραήλ·
+                    </p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                    <q type="spoken">
+                        <l part="N">ἐκ φυλῆς Ἰούδα δώδεκα χιλιάδες ἐσφραγισμένοι,</l>
+                        <l rend="indent" part="N">ἐκ φυλῆς Ῥουβὴν δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">
+                            ἐκ φυλῆς Γὰδ δώδεκα χιλιάδες, </l></q>
+                            </p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+    <q type="spoken" rend="merge">
+                        <l rend="indent" part="N">ἐκ φυλῆς Ἀσὴρ δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">ἐκ φυλῆς Νεφθαλὶμ δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">
+                            ἐκ φυλῆς Μανασσῆ δώδεκα χιλιάδες, </l></q>                            
+</p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+    <q type="spoken" rend="merge">
+                        <l rend="indent" part="N">ἐκ φυλῆς Συμεὼν δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">ἐκ φυλῆς Λευεὶ δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">
+                            ἐκ φυλῆς Ἰσσαχὰρ δώδεκα χιλιάδες, </l></q>
+                            </p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+    <q type="spoken" rend="merge">
+                        <l rend="indent" part="N">ἐκ φυλῆς Ζαβουλὼν δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">ἐκ φυλῆς Ἰωσὴφ δώδεκα χιλιάδες,</l>
+                        <l rend="indent" part="N">ἐκ φυλῆς Βενιαμεὶν δώδεκα χιλιάδες ἐσφραγισμένοι.</l>
+                    </q>
+                    </p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                    <milestone unit="para"/>
+                    Μετὰ ταῦτα εἶδον, καὶ ἰδοὺ ὄχλος πολύς, ὃν ἀριθμῆσαι
+
+αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ
+
+λαῶν καὶ γλωσσῶν, ἑστῶτες ἐνώπιον τοῦ θρόνου καὶ ἐνώπιον 
+
+τοῦ ἀρνίου, περιβεβλημένους στολὰς λευκάς, καὶ
+
+φοίνικες ἐν ταῖς χερσὶν αὐτῶν·
+                    </p></div>
+                    </div>
+                    <div type="textpart" subtype="chapter" n="9">
+<div type="textpart" subtype="verse" n="13"><p>
+                    <milestone unit="para"/>
+                    Καὶ ὁ ἕκτος ἄγγελος ἐσάλπισεν· καὶ ἤκουσα φωνὴν
+
+μίαν ἐκ τῶν κεράτων τοῦ θυσιαστηρίου τοῦ χρυσοῦ τοῦ
+
+ἐνώπιον τοῦ θεοῦ,
+                    </p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                    λέγοντα τῷ ἕκτῳ ἀγγέλῳ, ὁ ἔχων τὴν
+
+σάλπιγγα, Λῦσον τοὺς τέσσαρας ἀγγέλους τοὺς δεδεμένους 
+
+ἐπὶ τῷ ποταμῷ τῷ μεγάλῳ Εὐφράτῃ.
+                    </p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                    καὶ ἐλύθησαν 
+
+οἱ τέσσαρες ἄγγελοι οἱ ἡτοιμασμένοι εἰς τὴν
+
+ὥραν καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν, ἵνα ἀποκτείνωσιν 
+
+τὸ τρίτον τῶν ἀνθρώπων.
+                    </p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                    καὶ ὁ ἀριθμὸς
+
+τῶν στρατευμάτων τοῦ ἱππικοῦ δὶς μυριάδες μυριάδων·
+
+ἤκουσα τὸν ἀριθμὸν αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                    καὶ οὕτως εἶδον τοὺς
+
+ἵππους ἐν τῇ ὁράσει καὶ τοὺς καθημένους ἐπʼ αὐτῶν,
+
+ἔχοντας θῴρακας πυρίνους καὶ ὑακινθίνους καὶ θειώδεις·
+
+καὶ αἱ κεφαλαὶ τῶν ἵππων ὡς κεφαλαὶ λεόντων, καὶ
+
+ἐκ τῶν στομάτων αὐτῶν ἐκπορεύεται πῦρ καὶ καπνὸς
+
+καὶ θεῖον.
+                    </p></div>
+<div type="textpart" subtype="verse" n="18"><p>
+                    ἀπὸ τῶν τριῶν πληγῶν τούτων ἀπεκτάνθησαν 
+
+τὸ τρίτον τῶν ἀνθρώπων, ἐκ τοῦ πυρὸς καὶ τοῦ
+
+καπνοῦ καὶ τοῦ θείου τοῦ ἐκπορευομένου ἐκ τῶν στομάτων 
+
+αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="19"><p>
+                    ἡ γὰρ ἐξουσία τῶν ἵππων ἐν τῷ στόματι
+
+αὐτῶν ἐστὶν καὶ ἐν ταῖς οὐραῖς αὐτῶν· αἱ γὰρ οὐραὶ
+                    <pb n="518"></pb>
+                    αὐτῶν ὅμοιαι ὄφεσιν, ἔχουσαι κεφαλάς, καὶ ἐν αὐταῖς
+
+ἀδικοῦσιν.
+                    </p></div>
+                    </div>
+                <div type="textpart" subtype="chapter" n="11">
+<div type="textpart" subtype="verse" n="1"><p>
+                    Καὶ ἐδόθη 
+
+μοι
+                    <quote>κάλαμος</quote>
+                    ὅμοιος ῥάβδῳ, λέγων Ἔγειρε καὶ μέτρησον 
+
+τὸν ναὸν τοῦ θεοῦ καὶ τὸ θυσιαστήριον καὶ
+
+τοὺς προσκυνοῦντας ἐν αὐτῷ.
+                    </p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                    καὶ τὴν αὐλὴν τὴν
+
+ἔξωθεν τοῦ ναοῦ ἔκβαλε ἔξωθεν, καὶ μὴ αὐτὴν μετρήσῃς, 
+
+ὅτι ἐδόθη
+                    <quote>τοῖς ἔθνεσιν,</quote>
+                    καὶ τὴν πόλιν τὴν
+
+ἁγίαν
+                    <quote>πατήσουσιν</quote>
+                    μῆνας τεσσεράκοντα [καὶ] δύο.
+                    </p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                    καὶ δώσω τοῖς δυσὶν μάρτυσίν μου, καὶ προφητεύσουσιν 
+
+ἡμέρας χιλίας διακοσίας ἑξήκοντα, περιβεβλημένους 
+
+σάκκους.
+                    </p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                    Οὗτοί· εἰσιν
+                    <quote>αἱ δύο ἐλαῖαι</quote>
+                    καὶ αἱ
+
+δύο
+                    <quote>λυχνίαι</quote>
+                    [αἱ]
+                    <quote>ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες.</quote>
+                    </p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                    καὶ εἴ τις αὐτοὺς θέλει ἀδικῆσαι,
+                    <quote>πῦρ ἐκπορεύεται ἐκ τοῦ στόματος</quote>
+                    αὐτῶν καὶ
+                    <quote>κατεσθίει τοὺς ἐχθροὺς</quote>
+                    αὐτῶν· καὶ εἴ τις θελήσῃ αὐτοὺς ἀδικῆσαι, οὕτως 
+
+δεῖ αὐτὸν ἀποκτανθῆναι.
+                    </p></div>
+<div type="textpart" subtype="verse" n="6"><p>
+                    οὗτοι ἔχουσιν τὴν ἐξουσίαν
+
+κλεῖσαι τὸν οὐρανόν, ἵνα
+                    <quote>μὴ ὑετὸς βρέχῃ</quote>
+                    τὰς ἡμέρας
+
+τῆς προφητείας αὐτῶν, καὶ ἐξουσίαν ἔχουσιν ἐπὶ
+                    <quote>τῶν ὑδάτων στρέφειν</quote>
+                    αὐτὰ
+                    <quote>εἰς αἷμα</quote>
+                    καὶ
+                    <quote>πατάξαι</quote>
+                    τὴν
+
+γῆν
+                    <quote>ἐν πάσῃ πληγῇ</quote>
+                    ὁσάκις ἐὰν θελήσωσιν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="7"><p>
+                    καὶ
+
+ὅταν τελέσωσιν τὴν μαρτυρίαν αὐτῶν, τὸ
+                    <quote>θηρίον</quote>
+                    τὸ
+    <quote>ἀναβαῖνον ἐκ τῆς ἀβύσσου ποιήσει μετ’</quote>
+                    αὐτῶν
+                    <quote>πόλεμον καὶ νικήσει αὐτοὺς</quote>
+                    καὶ ἀποκτενεῖ αὐτούς.
+                    <pb n="520"></pb>
+                    </p></div>
+<div type="textpart" subtype="verse" n="8"><p>
+                    καὶ τὸ πτῶμα αὐτῶν ἐπὶ τῆς πλατείας τῆς πόλεως
+
+τῆς μεγάλης, ἥτις καλεῖται πνευματικῶς
+                    <quote>Σόδομα</quote>
+                    καὶ Αἴγυπτος, ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη.
+                    </p></div>
+<div type="textpart" subtype="verse" n="9"><p>
+                    καὶ βλέπουσιν ἐκ τῶν λαῶν καὶ φυλῶν καὶ γλωσσῶν
+
+καὶ ἐθνῶν τὸ πτῶμα αὐτῶν ἡμέρας τρεῖς καὶ ἥμισυ,
+
+καὶ τὰ πτώματα αὐτῶν οὐκ ἀφίουσιν τεθῆναι εἰς
+
+μνῆμα.
+                    </p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                    καὶ οἱ κατοικοῦντες ἐπὶ τῆς γῆς χαίρουσιν
+
+ἐπʼ αὐτοῖς καὶ εὐφραίνονται, καὶ δῶρα πέμψουσιν
+
+ἀλλήλοις, ὅτι οὗτοι οἱ δύο προφῆται ἐβασάνισαν τοὺς
+
+κατοικοῦντας ἐπὶ τῆς γῆς.
+                    </p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                    καὶ μετὰ [τὰς] τρεῖς ἡμέρας
+
+καὶ ἥμισυ
+                    <quote>πνεῦμα ζωῆς</quote>
+                    ἐκ τοῦ θεοῦ
+                    <quote>εἰσῆλθεν [ἐν] αὐτοῖς, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν,</quote>
+                    καὶ
+                    <quote>φόβος</quote>
+                    μέγας
+                    <quote>ἐπέπεσεν ἐπὶ</quote>
+                    τοὺς θεωροῦντας αὐτούς·
+                    </p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                    καὶ ἤκουσαν φωνῆς μεγάλης ἐκ τοῦ οὐρανοῦ λεγούσης
+
+αὐτοῖς Ἀνάβατε ὧδε, καὶ ἀνέβησαν
+                    <quote>εἰς τὸν οὐρανὸν</quote>
+                    ἐν τῇ νεφέλῃ, καὶ ἐθεώρησαν αὐτοὺς
+
+οἱ ἐχθροὶ αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+                    Καὶ ἐν ἐκείνῃ τῇ ὥρᾳ ἐγένετο
+                    <quote>σεισμὸς μέγας,</quote>
+                    καὶ τὸ δέκατον τῆς πόλεως
+                    <quote>ἔπεσεν,</quote>
+                    καὶ ἀπεκτάνθησαν ἐν τῷ σεισμῷ ὀνόματα ἀνθρώπων
+
+χιλιάδες ἑπτά, καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο καὶ ἔδωκαν 
+
+δόξαν
+                    <quote>τῷ θεῷ τοῦ οὐρανοῦ.</quote>
+                    </p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                    Ἡ Οὐαὶ
+
+ἡ δευτέρα ἀπῆλθεν· ἰδοὺ ἡ Οὐαὶ ἡ τρίτη ἔρχεται ταχύ.
+                    </p></div>
+                </div>
+                    <div type="textpart" subtype="chapter" n="12">
+                 
+
+<div type="textpart" subtype="verse" n="1"><p>
+                    <milestone unit="para"/>
+                    Καὶ σημεῖον μέγα ὤφθη ἐν τῷ οὐρανῷ, γυνὴ περιβεβλημένη 
+
+τὸν ἥλιον, καὶ ἡ σελήνη ὑποκάτω τῶν ποδῶν
+
+αὐτῆς, καὶ ἐπὶ τῆς κεφαλῆς αὐτῆς στέφανος ἀστέρων
+
+δώδεκα, καὶ ἐν γαστρὶ ἔχουσα·
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="2"><p>
+                    καὶ
+                    <quote>κράζει ὠδίνουσα καὶ</quote>
+                    <quote>βασανιζομένη τεκεῖν.</quote>
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="3"><p>
+                    καὶ ὤφθη ἄλλο σημεῖον ἐν τῷ
+
+οὐρανῷ, καὶ ἰδοὺ δράκων μέγας πυρρός, ἔχων κεφαλὰς 
+
+ἑπτὰ καὶ
+                    <quote>κέρατα δέκα</quote>
+                    καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ ἑπτὰ
+
+διαδήματα,
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="4"><p>
+                    καὶ ἡ οὐρὰ αὐτοῦ σύρει τὸ τρίτον
+                    <quote>τῶν ἀστέρων τοῦ οὐρανοῦ, καὶ ἔβαλεν</quote>
+                    αὐτοὺς
+                    <quote>εἰς τὴν γῆν.</quote>
+                    καὶ
+
+ὁ δράκων ἔστηκεν ἐνώπιον τῆς γυναικὸς τῆς μελλούσης
+
+τεκεῖν, ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ·
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="5"><p>
+                    καὶ
+                    <quote>ἔτεκεν</quote>
+                    υἱόν,
+                    <quote>ἄρσεν,</quote>
+                    ὃς μέλλει
+                    <quote>ποιμαίνειν</quote>
+                    πάντα
+                    <quote>τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ·</quote>
+                    καὶ ἡρπάσθη τὸ τέκνον αὐτῆς
+
+πρὸς τὸν θεὸν καὶ πρὸς τὸν θρόνον αὐτοῦ.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="6"><p>
+                    καὶ ἡ γυνὴ
+
+ἔφυγεν εἰς τὴν ἔρημον, ὅπου ἔχει ἐκεῖ τόπον ἡτοιμασμένον 
+
+ἀπὸ τοῦ θεοῦ, ἵνα ἐκεῖ τρέφωσιν αὐτὴν ἡμέρας χιλίας 
+
+διακοσίας ἑξήκοντα.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="7"><p>
+                    Καὶ ἐγένετο πόλεμος
+
+ἐν τῷ οὐρανῷ, ὁ
+                    <quote>Μιχαὴλ</quote>
+                    καὶ οἱ ἄγγελοι αὐτοῦ
+                    <quote>τοῦ πολεμῆσαι</quote>
+                    μετὰ τοῦ δράκοντος. καὶ ὁ δράκων ἐπολέμησεν
+
+καὶ οἱ ἄγγελοι αὐτοῦ,
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="8"><p>
+                    καὶ οὐκ ἴσχυσεν, οὐδὲ τόπος εὑρέθη 
+
+αὐτῶν ἔτι ἐν τῷ οὐρανῷ.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="9"><p>
+                    καὶ ἐβλήθη ὁ δράκων ὁ
+
+μέγας,
+                    <quote>ὁ ὄφις</quote>
+                    ὁ ἀρχαῖος, ὁ καλούμενος
+                    <quote>Διάβολος</quote>
+                    καὶ Ὁ
+                    <pb n="522"></pb>
+                    <quote>Σατανᾶς,</quote>
+                    ὁ πλανῶν τὴν οἰκουμένην ὅλην, — ἐβλήθη εἰς
+
+τὴν γῆν, καὶ οἱ ἄγγελοι αὐτοῦ μετʼ αὐτοῦ ἐβλήθησαν.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="10"><p>
+                    καὶ ἤκουσα φωνὴν μεγάλην ἐν τῷ οὐρανῷ λέγουσαν
+                    <q type="spoken">
+                        Ἄρτι ἐγένετο ἡ σωτηρία καὶ ἡ δύναμις καὶ ἡ βασιλεία 
+
+τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ χριστοῦ
+
+αὐτοῦ, ὅτι ἐβλήθη ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν, ὁ
+
+κατηγορῶν αὐτοὺς ἐνώπιον τοῦ θεοῦ ἡμῶν ἡμέρας
+
+καὶ νυκτός·</q>
+                        </p></div>
+
+<div type="textpart" subtype="verse" n="11"><p>
+    <q type="spoken" rend="merge">καὶ αὐτοὶ ἐνίκησαν αὐτὸν διὰ τὸ αἷμα
+
+τοῦ ἀρνίου καὶ διὰ τὸν λόγον τῆς μαρτυρίας αὐτῶν, 
+
+καὶ οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι
+
+
+
+ θανάτου·</q>
+                        </p></div>
+
+<div type="textpart" subtype="verse" n="12"><p>
+    <q type="spoken" rend="merge">διὰ τοῦτο
+                        <quote>εὐφραίνεσθε, οὐρανοὶ</quote>
+                        καὶ
+
+οἱ ἐν αὐτοῖς σκηνοῦντες· οὐαὶ τὴν γῆν καὶ τὴν
+
+θάλασσαν, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς,
+
+ἔχων θυμὸν μέγαν, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχει.
+                    </q>
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="13"><p>
+                    <milestone unit="para"/>
+                    Καὶ ὅτε εἶδεν ὁ δράκων ὅτι ἐβλήθη εἰς τὴν γῆν, ἐδίωξεν
+
+τὴν γυναῖκα ἥτις ἔτεκεν τὸν ἄρσενα.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="14"><p>
+                    καὶ ἐδόθησαν τῇ
+
+γυναικὶ αἱ δύο πτέρυγες τοῦ ἀετοῦ τοῦ μεγάλου, ἵνα πέτηται 
+
+εἰς τὴν ἔρημον εἰς τὸν τόπον αὐτῆς, ὅπου τρέφεται ἐκεῖ
+                    <quote>καιρὸν καὶ καιροὺς καὶ ἥμισυ καιροῦ</quote>
+                    ἀπὸ προσώπου τοῦ
+
+ὄφεως.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="15"><p>
+                    καὶ ἔβαλεν ὁ ὄφις ἐκ τοῦ στόματος αὐτοῦ ὀπίσω
+
+τῆς γυναικὸς ὕδωρ ὡς ποταμόν, ἵνα αὐτὴν ποταμοφόρητον
+
+ποιήσῃ.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="16"><p>
+                    καὶ ἐβοήθησεν ἡ γῆ τῇ γυναικί, καὶ ἤνοιξεν ἡ
+
+γῆ· τὸ στόμα αὐτῆς καὶ κατέπιεν τὸν ποταμὸν ὃν ἔβαλεν
+
+ὁ δράκων ἐκ τοῦ στόματος αὐτοῦ·
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="17"><p>
+                    καὶ ὠργίσθη ὁ δράκων
+
+ἐπὶ τῇ γυναικί, καὶ ἀπῆλθεν ποιῆσαι πόλεμον μετὰ τῶν
+
+λοιπῶν τοῦ σπέρματος αὐτῆς, τῶν τηρούντων τὰς ἐντολὰς
+
+τοῦ θεοῦ καὶ ἐχόντων τὴν μαρτυρίαν Ἰησοῦ·  </p></div>
+                        <div type="textpart" subtype="verse" n="18"><p>καὶ ἐστάθη
+
+ἐπὶ τὴν ἄμμον τῆς θαλάσσης.</p></div></div>
+                    <div type="textpart" subtype="chapter" n="13">
+                   
+
+<div type="textpart" subtype="verse" n="1"><p>
+                    <milestone unit="para"/>
+                    Καὶ εἶδον
+                    <quote>ἐκ τῆς θαλάσσης θηρίον ἀναβαῖνον,</quote>
+                    ἔχον
+                    <quote>κέρατα δέκα</quote>
+                    καὶ κεφαλὰς ἑπτά, καὶ ἐπὶ τῶν κεράτων
+
+
+
+ αὐτοῦ δέκα διαδήματα, καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ ὀνόματα 
+
+βλασφημίας.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="2"><p>
+                    καὶ τὸ
+                    <quote>θηρίον</quote>
+                    ὃ εἶδον ἦν
+                    <quote>ὅμοιον παρδάλει,</quote>
+                    καὶ οἱ πόδες αὐτοῦ
+                    <quote>ὡς ἄρκου,</quote>
+                    καὶ τὸ στόμα
+                    <pb n="523"></pb>
+                    αὐτοῦ
+                    <quote>ὡς</quote>
+                    στόμα
+                    <quote>λέοντος</quote>
+                    . καὶ ἔδωκεν αὐτῷ ὁ δράκων 
+
+τὴν δύναμιν αὐτοῦ καὶ τὸν θρόνον αὐτοῦ καὶ ἐξουσίαν
+
+μεγάλην.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="3"><p>
+                    καὶ μίαν ἐκ τῶν κεφαλῶν αὐτοῦ ὡς ἐσφαγμενην
+
+εἰς θάνατον, καὶ ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="4"><p>
+                    καὶ ἐθαυμάσθη ὅλη ἡ γῆ ὀπίσω τοῦ θηρίου, καὶ προσεκύνησαν 
+
+τῷ δράκοντι ὅτι ἔδωκεν τὴν ἐξουσίαν τῷ θηρίῳ,
+
+καὶ προσεκύνησαν τῷ θηρίῳ λέγοντες Τίς ὅμοιος τῷ 
+
+θηρίῳ, 
+
+καὶ τίς δύναται πολεμῆσαι μετʼ αὐτοῦ;
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="5"><p>
+                    καὶ ἐδόθη
+
+αὐτῷ
+                    <quote>στόμα λαλοῦν μεγάλα</quote>
+                    καὶ βλασφημίας, καὶ ἐδόθη
+
+αὐτῷ ἐξουσία
+                    <quote>ποιῆσαι</quote>
+                    μῆνας τεσσεράκοντα [καὶ] δύο.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="6"><p>
+                    καὶ ἤνοιξε τὸ στόμα αὐτοῦ εἰς βλασφημίας πρὸς τὸν θεόν,
+
+βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς
+
+ἐν τῷ οὐρανῷ σκηνοῦντας.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="7"><p>
+                    [καὶ ἐδόθη αὐτῷ
+                    <quote>ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς,</quote>
+                    ] καὶ
+
+ἐδόθη αὐτῷ ἐξουσία ἐπὶ πᾶσαν φυλὴν καὶ λαὸν καὶ 
+
+γλῶσσαν καὶ ἔθνος.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="8"><p>
+                    καὶ προσκυνήσουσιν αὐτὸν πάντες
+
+οἱ κατοικοῦντες ἐπὶ τῆς γῆς,
+                    <quote>οὗ</quote>
+                    οὐ
+                    <quote>γέγραπται</quote>
+                    τὸ ὄνομα
+
+αὐτοῦ
+                    <quote>ἐν τῷ βιβλίῳ τῆς ζωῆς</quote>
+                    τοῦ
+                    <quote>ἀρνίου</quote>
+                    τοῦ
+                    <quote>ἐσφαγμένου</quote>
+                    ἀπὸ καταβολῆς κόσμου.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="9"><p>
+                    Εἴ τις ἔχει οὖς ἀκουσάτω.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="10"><p>
+                    <quote>εἴ τις εἰς αἰχμαλωσίαν, εἰς αἰχμαλωσίαν</quote>
+                    ὑπάγει· εἴ
+
+τις
+                    <quote>ἐν μαχαίρῃ</quote>
+                    ἀποκτενεῖ, δεῖ αὐτὸν
+                    <quote>ἐν μαχαίρῃ</quote>
+                    ἀποκτανθῆναι. 
+
+Ὧδέ ἐστιν ἡ ὑπομονὴ καὶ ἡ πίστις τῶν
+
+ἁγίων.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="11"><p>
+                    Καὶ εἶδον ἄλλο θηρίον ἀναβαῖνον ἐκ
+
+τῆς γῆς, καὶ εἶχεν κέρατα δύο ὅμοια ἀρνίῳ, καὶ ἐλάλει ὡς
+
+δράκων.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="12"><p>
+                    καὶ τὴν ἐξουσίαν τοῦ πρώτου θηρίου πᾶσαν
+
+ποιεῖ ἐνώπιον αὐτοῦ. καὶ ποιεῖ τὴν γῆν καὶ τοὺς ἐν αὐτῇ
+
+κατοικοῦντας ἵνα προσκυνήσουσιν τὸ θηρίον τὸ πρῶτον,
+
+οὗ ἐθεραπεύθη ἡ πληγὴ τοῦ θανάτου αὐτοῦ.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="13"><p>
+                    καὶ ποιεῖ
+
+σημεῖα μεγάλα, ἵνα καὶ πῦρ ποιῇ ἐκ τοῦ οὐρανοῦ καταβαίνειν 
+
+εἰς τὴν γῆν ἐνώπιον τῶν ἀνθρώπων.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="14"><p>
+                    καὶ πλανᾷ τοὺς
+
+κατοικοῦντας ἐπὶ τῆς γῆς διὰ τὰ σημεῖα ἃ ἐδόθη αὐτῷ
+
+ποιῆσαι ἐνώπιον τοῦ θηρίου, λέγων τοῖς κατοικοῦσιν
+
+ἐπὶ τῆς γῆς ποιῆσαι εἰκόνα τῷ θηρίῳ ὃς ἔχει τὴν πληγὴν
+                    <pb n="524"></pb>
+                    τῆς μαχαίρης καὶ ἔζησεν.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="15"><p>
+                    καὶ ἐδόθη αὐτῇ δοῦναι πνεῦμα
+
+τῇ εἰκόνι τοῦ θηρίου, ἵνα καὶ λαλήσῃ ἡ εἰκὼν τοῦ θηρίου
+
+
+
+ καὶ ποιήσῃ [ἵνα] ὅσοι ἐὰν μὴ
+                    <quote>προσκυνήσωσιν τῇ εἰκόνι</quote>
+                    τοῦ θηρίου ἀποκτανθῶσιν.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="16"><p>
+                    καὶ ποιεῖ πάντας, τοὺς μικροὺς
+
+καὶ τοὺς μεγάλους, καὶ τοὺς πλουσίους καὶ τοὺς πτω χούς, καὶ τοὺς ἐλευθέρους καὶ τοὺς δούλους, ἵνα δῶσιν
+
+αὐτοῖς χάραγμα ἐπὶ τῆς χειρὸς αὐτῶν τῆς δεξιᾶς ἢ ἐπὶ
+
+ τὸ μέτωπον αὐτῶν,
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="17"><p>
+                    [καὶ] ἵνα μή τις δύνηται ἀγοράσαι
+
+ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα, τὸ ὄνομα τοῦ
+
+θηρίου ἢ τὸν ἀριθμὸν τοῦ ὀνόματος αὐτοῦ.
+                    </p></div>
+
+<div type="textpart" subtype="verse" n="18"><p>
+                    Ὧδε ἡ σοφία
+
+ἐστίν· ὁ ἔχων νοῦν ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου, ἀριθμὸς γὰρ ἀνθρώπου ἐστίν· καὶ ὁ ἀριθμὸς αὐτοῦ 
+
+
+
+ ἑξακόσιοι ἑξήκοντα ἕξ.</p></div></div>
+                    <div type="textpart" subtype="chapter" n="14">
+<div type="textpart" subtype="verse" n="1"><p>
+                    <milestone unit="para"/>
+                    Καὶ εἶδον, καὶ ἰδοὺ τὸ ἀρνίον ἑστὸς ἐπὶ τὸ ὄρος Σιών,
+
+καὶ μετʼ αὐτοῦ ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες
+
+ἔχουσαι τὸ ὄνομα αὐτοῦ καὶ τὸ ὄνομα τοῦ πατρὸς αὐτοῦ
+
+γεγραμμένον
+                    <quote>ἐπὶ τῶν μετώπων</quote>
+                    αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="2"><p>
+                    καὶ ἤκουσα
+
+φωνὴν ἐκ τοῦ οὐρανοῦ
+                    <quote>ὡς φωνὴν ὑδάτων πολλῶν</quote>
+                    καὶ ὡς φωνὴν βροντῆς μεγάλης, καὶ ἡ φωνὴ ἣν ἤκουσα
+
+ὡς κιθαρῳδῶν κιθαριζόντων ἐν ταῖς κιθάραις αὐτῶν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="3"><p>
+                    καὶ
+                    <quote>ᾁδουσιν</quote>
+                    ὡς
+                    <quote>ᾠδὴν καινὴν</quote>
+                    ἐνώπιον τοῦ θρόνου καὶ ἐνώπιον
+
+τῶν τεσσάρων ζῴων καὶ τῶν πρεσβυτέρων· καὶ οὐδεὶς
+
+ἐδύνατο μαθεῖν τὴν ᾠδὴν εἰ μὴ αἱ ἑκατὸν τεσσεράκοντα
+
+
+
+ τέσσαρες χιλιάδες, οἱ ἠγορασμένοι ἀπὸ τῆς γῆς.
+                    </p></div>
+<div type="textpart" subtype="verse" n="4"><p>
+                    οὗτοί
+
+εἰσιν οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν, παρθένοι γάρ
+
+εἰσιν· οὗτοι οἱ ἀκολουθοῦντες τῷ ἀρνίῳ ὅπου ἂν ὑπάγει·
+
+οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων ἀπαρχὴ τῷ θεῷ
+
+καὶ τῷ ἀρνίῳ,
+                    </p></div>
+<div type="textpart" subtype="verse" n="5"><p>
+                    καὶ
+                    <quote>ἐν τῷ στόματι</quote>
+                    αὐτῶν
+                    <quote>οὐχ εὑρέθη ψεῦδος·</quote>
+                    ἄμωμοί εἰσιν.
+                    </p></div>
+                    </div>
+                    <div type="textpart" subtype="chapter" n="21">
+<div type="textpart" subtype="verse" n="9"><p>
+                    <milestone unit="para"/>
+                    Καὶ ἦλθεν εἷς ἐκ τῶν ἑπτὰ ἀγγέλων τῶν ἐχόντων τὰς
+
+ἑπτὰ φιάλας, τῶν γεμόντων τῶν ἑπτὰ πληγῶν τῶν ἐσχάτων, 
+
+καὶ ἐλάλησεν μετʼ ἐμοῦ λέγων Δεῦρο, δείξω σοι
+
+τὴν νύμφην τὴν γυναῖκα τοῦ ἀρνίου.
+                    </p></div>
+<div type="textpart" subtype="verse" n="10"><p>
+                    <quote>καὶ ἀπήνεγκέν με</quote>
+                    ἐν πνεύματι
+                    <quote>ἐπὶ ὄρος</quote>
+                    μέγα καὶ
+                    <quote>ὑψηλόν, καὶ</quote>
+                    ἔδειξέν μοι
+                    <quote>τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ</quote>
+                    καταβαίνουσαν ἐκ
+
+τοῦ οὐρανοῦ ἀπὸ τοῦ θεοῦ,
+                    </p></div>
+<div type="textpart" subtype="verse" n="11"><p>
+                    ἔχουσαν
+                    <quote>τὴν δόξαν τοῦ θεοῦ·</quote>
+                    ὁ φωστὴρ αὐτῆς ὅμοιος λίθῳ τιμιωτάτῳ, ὡς λίθῳ ἰάσπιδι
+
+κρυσταλλίζοντι·
+                    </p></div>
+<div type="textpart" subtype="verse" n="12"><p>
+                    ἔχουσα τεῖχος μέγα καὶ ὑψηλόν,
+
+ἔχουσα
+                    <quote>πυλῶνας</quote>
+                    δώδεκα, καὶ ἐπὶ τοῖς πυλῶσιν ἀγγέλους δώδεκα,
+
+καὶ
+                    <quote>ὀνόματα</quote>
+                    ἐπιγεγραμμένα ἅ ἐστιν
+                    <quote>
+                        τῶν δώδεκα
+
+φυλῶν υἱῶν Ἰσραήλ·</quote>
+                        </p></div>
+<div type="textpart" subtype="verse" n="13"><p>
+    <quote rend="merge">ἀπὸ ἀνατολῆς πυλῶνες τρεῖς,
+
+καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς, καὶ ἀπὸ νότου πυλῶνες 
+
+τρεῖς, καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς·
+                    </quote>
+                    </p></div>
+<div type="textpart" subtype="verse" n="14"><p>
+                    καὶ
+
+τὸ τεῖχος τῆς πόλεως ἔχων θεμελίους δώδεκα, καὶ
+                    <pb n="537"></pb>
+                    ἐπʼ αὐτῶν δώδεκα ὀνόματα τῶν δώδεκα ἀποστόλων τοῦ
+
+ἀρνίου.
+                    </p></div>
+<div type="textpart" subtype="verse" n="15"><p>
+                    Καὶ ὁ λαλῶν μετʼ ἐμοῦ εἶχεν
+                    <quote>μέτρον κάλαμον</quote>
+                    χρυσοῦν, ἵνα μετρήσῃ τὴν πόλιν καὶ τοὺς πυλῶνας αὐτῆς
+
+καὶ τὸ τεῖχος αὐτῆς.
+                    </p></div>
+<div type="textpart" subtype="verse" n="16"><p>
+                    καὶ ἡ πόλις
+                    <quote>τετράγωνος</quote>
+                    κεῖται,
+
+καὶ τὸ μῆκος αὐτῆς ὅσον τὸ πλάτος. καὶ ἐμέτρησεν τὴν
+
+πόλιν τῷ καλάμῳ ἐπὶ σταδίων δώδεκα χιλιάδων· τὸ 
+
+μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν.
+                    </p></div>
+<div type="textpart" subtype="verse" n="17"><p>
+                    <quote>καὶ ἐμέτρησεν τὸ τεῖχος</quote>
+                    αὐτῆς ἑκατὸν τεσσεράκοντα
+
+τεσσάρων πηχῶν, μέτρον ἀνθρώπου, ὅ ἐστιν ἀγγέλου.
+                    </p></div>
+<div type="textpart" subtype="verse" n="18"><p>
+                    <quote>καὶ</quote>
+                    ἡ ἐνδώμησις
+                    <quote>τοῦ τείχους</quote>
+                    αὐτῆς
+                    <quote>ἴασπις,</quote>
+                    καὶ ἡ πόλις
+
+χρυσίον καθαρὸν ὅμοιον ὑάλῳ καθαρῷ·
+                    </p></div>
+<div type="textpart" subtype="verse" n="19"><p>
+                    <quote>οἱ θεμέλιοι</quote>
+                    τοῦ
+
+τείχους τῆς πόλεως παντὶ
+                    <quote>λίθῳ τιμίῳ</quote>
+                    κεκοσμημένοι· ὁ
+
+θεμέλιος ὁ πρῶτος ἴασπις, ὁ δεύτερος σάπφειρος, ὁ τρίτος
+
+χαλκηδών, ὁ τέταρτος σμάραγδος,
+                    </p></div>
+<div type="textpart" subtype="verse" n="20"><p>
+                    ὁ πέμπτος σαρδόνυξ,
+
+ὁ ἕκτος σάρδιον, ὁ ἕβδομος χρυσόλιθος, ὁ ὄγδοος βήρυλλος, 
+
+ὁ ἔνατος τοπάζιον, ὁ δέκατος χρυσόπρασος, ὁ
+
+ἑνδέκατος ὑάκινθος, 
+
+ὁ δωδέκατος ἀμέθυστος·
+                    </p></div>
+<div type="textpart" subtype="verse" n="21"><p>
+                    καὶ οἱ δώδεκα
+
+πυλῶνες δώδεκα μαργαρῖται, ἀνὰ εἷς ἕκαστος τῶν πυλώνων
+
+ἦν ἐξ ἑνὸς μαργαρίτου· καὶ ἡ πλατεῖα τῆς πόλεως χρυσίον 
+
+καθαρὸν ὡς ὕαλος διαυγής.
+                    </p></div>
+                    </div>
+            </div>
+        </body>
+    </text>
+</TEI>

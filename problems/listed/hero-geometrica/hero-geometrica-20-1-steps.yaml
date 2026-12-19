@@ -1,0 +1,32 @@
+id: "hero-geometrica-20-1-steps"
+title: "Working: Segment greater than a semicircle with base 12, height 9: the small segment's height is 36/9 = 4 …"
+statement: "Each of these steps, as the text states it, holds: (1) 6 x 6 = 36 [6*6 = 36] (20.1); (2) 36 : 9 = 4 [36/9 = 4] (20.1); (3) 9 + 4 = 13 [9 + 4 = 13] (20.1); (4) 13 x 13 = 169 [13*13 = 169] (20.2); (5) 11 x 169 = 1859 [11*169 = 1859] (20.2); (6) 1/14 x 1859 = 132 11/14 [1859/14 = 132 + 11/14] (20.2); (7) 132 11/14 - 34 4/7 = 98 3/14 [(132 + 11/14) - (34 + 4/7) = 98 + 3/14] (20.2); (8) 3 x 13 = 39, + 1 6/7 = 40 6/7 [3*13 + 13/7 = 40 + 6/7] (20.3)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "20.1-3 (p. 362-364)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 20.1-3 (p. 362-364). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei ein Abschnitt grófer als ein Halbkreis, dessen E\n  Grundlinie = 12 Schoinien, die Höhe = 9 Schoinien; zu\n  finden seinen Flächeninhalt. Mache so: es sei die Höhe voll-\n  ständig ergänzt, bis sie mit dem Kreis zusammenfällt, und\n10 sie halbiere die Schoinien der Grundlinie; macht 6. Bi26\n. e 36; dividiere dies mit der Höhe, d.h. 36: 9 — 4. Also\n  ist Sti Hóhe des kleineren Abschnitts — 4 Schoinien, der\n  Durchmesser des ganzen Kreises also — 13 Schoinien. Wenn\n|. wir nun einen kleineren Abschnitt messen, dessen Grund-\n1 linie = 12 Schoinien, die Höhe aber — 4 Schoinien, und auch\n  einen Kreis messen, dessen Durchmesser — 13 Schoinien,\n  und vom Kreis den kleineren Abschnitt abziehen, w …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r126_steps_true)."
+  year: null
+  note: "Problem: Segment greater than a semicircle with base 12, height 9: the small segment's height is 36/9 = 4, the diameter 13; circle 169 x 11 / 14 = 132 11/14, less the small segment 34 4/7, leaves 98 3/14; circumference 40 6/7, arc of the greater segment about 25 ..."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r126_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r126_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

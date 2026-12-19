@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Γοργίας</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1903</date>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb03platuoft/page/361/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Καλλίκλης</persName></person>
+		<person><persName>Σωκράτης</persName></person>
+		<person><persName>Χαιρεφῶν</persName></person>
+		<person><persName>Γοργίας</persName></person>
+		<person><persName>Πῶλος</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-06-23" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+     <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): Plato, Gorgias 507a-508e (J. Burnet, Platonis Opera vol. III, Oxford 1903), the Perseus sections 507-508, copied verbatim from canonical-greekLit data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml. The catalogued passage is 507e-508a: the wise say that heaven and earth are held together by community and order, and Callicles has neglected geometry and does not see that geometrical equality has great power among gods and men. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 103-105 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg023.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg023.perseus-grc2" type="edition" xml:lang="grc"> 
+<!-- source lines 2134-2144 -->
+<div type="textpart" subtype="section" resp="perseus" n="507">
+	<p><said who="#Σωκράτης" rend="merge"><label>ΣΩ.</label> ἡ δέ <milestone n="507" unit="page" resp="Stephanus"/><milestone unit="section" resp="Stephanus" n="507a"/>γε κοσμία σώφρων;—πολλὴ ἀνάγκη.—ἡ ἄρα σώφρων ψυχὴ ἀγαθή. ἐγὼ μὲν οὐκ ἔχω παρὰ ταῦτα ἄλλα φάναι, ὦ φίλε Καλλίκλεις· σὺ δʼ εἰ ἔχεις, δίδασκε.</said></p>
+
+<p><said who="#Καλλίκλης"><label>ΚΑΛ.</label> λέγʼ, ὠγαθέ.</said></p>
+
+	<p><said who="#Σωκράτης"><label>ΣΩ.</label> λέγω δὴ ὅτι, εἰ ἡ σώφρων ἀγαθή ἐστιν, ἡ τοὐναντίον τῇ σώφρονι πεπονθυῖα κακή ἐστιν· ἦν δὲ αὕτη ἡ ἄφρων τε καὶ ἀκόλαστος.—πάνυ γε.—καὶ μὴν ὅ γε σώφρων τὰ προσήκοντα πράττοι ἂν καὶ περὶ θεοὺς καὶ περὶ ἀνθρώπους· οὐ γὰρ ἂν σωφρονοῖ τὰ μὴ προσήκοντα πράττων;—<milestone unit="section" resp="Stephanus" n="507b"/>ἀνάγκη ταῦτʼ εἶναι οὕτω.—καὶ μὴν περὶ μὲν ἀνθρώπους τὰ προσήκοντα πράττων δίκαιʼ ἂν πράττοι, περὶ δὲ θεοὺς ὅσια· τὸν δὲ τὰ δίκαια καὶ ὅσια πράττοντα ἀνάγκη δίκαιον καὶ ὅσιον εἶναι.—ἔστι ταῦτα.—καὶ μὲν δὴ καὶ ἀνδρεῖόν γε ἀνάγκη· οὐ γὰρ δὴ σώφρονος ἀνδρός ἐστιν οὔτε διώκειν οὔτε φεύγειν ἃ μὴ προσήκει, ἀλλʼ ἃ δεῖ καὶ πράγματα καὶ ἀνθρώπους καὶ ἡδονὰς καὶ λύπας φεύγειν καὶ διώκειν, καὶ ὑπομένοντα καρτερεῖν ὅπου δεῖ· ὥστε πολλὴ <milestone unit="section" resp="Stephanus" n="507c"/> ἀνάγκη, ὦ Καλλίκλεις, τὸν σώφρονα, ὥσπερ διήλθομεν, δίκαιον ὄντα καὶ ἀνδρεῖον καὶ ὅσιον ἀγαθὸν ἄνδρα εἶναι τελέως, τὸν δὲ ἀγαθὸν εὖ τε καὶ καλῶς πράττειν ἃ ἂν πράττῃ, τὸν δʼ εὖ πράττοντα μακάριόν τε καὶ εὐδαίμονα εἶναι, τὸν δὲ πονηρὸν καὶ κακῶς πράττοντα ἄθλιον· οὗτος δʼ ἂν εἴη ὁ ἐναντίως ἔχων τῷ σώφρονι, ὁ ἀκόλαστος, ὃν σὺ ἐπῄνεις.
+		<milestone unit="para" ed="P"/>ἐγὼ μὲν οὖν ταῦτα οὕτω τίθεμαι καί φημι ταῦτα ἀληθῆ εἶναι· εἰ δὲ ἔστιν ἀληθῆ, τὸν βουλόμενον, ὡς ἔοικεν, εὐδαίμονα <milestone unit="section" resp="Stephanus" n="507d"/> εἶναι σωφροσύνην μὲν διωκτέον καὶ ἀσκητέον, ἀκολασίαν δὲ φευκτέον ὡς ἔχει ποδῶν ἕκαστος ἡμῶν, καὶ παρασκευαστέον μάλιστα μὲν μηδὲν δεῖσθαι τοῦ κολάζεσθαι, ἐὰν δὲ δεηθῇ ἢ αὐτὸς ἢ ἄλλος τις τῶν οἰκείων, ἢ ἰδιώτης ἢ πόλις, ἐπιθετέον δίκην καὶ κολαστέον, εἰ μέλλει εὐδαίμων εἶναι. οὗτος ἔμοιγε δοκεῖ ὁ σκοπὸς εἶναι πρὸς ὃν βλέποντα δεῖ ζῆν, καὶ πάντα εἰς τοῦτο τὰ αὑτοῦ συντείνοντα καὶ τὰ τῆς πόλεως, ὅπως δικαιοσύνη παρέσται καὶ σωφροσύνη <milestone unit="section" resp="Stephanus" n="507e"/> τῷ μακαρίῳ μέλλοντι ἔσεσθαι, οὕτω πράττειν, οὐκ ἐπιθυμίας ἐῶντα ἀκολάστους εἶναι καὶ ταύτας ἐπιχειροῦντα πληροῦν, ἀνήνυτον κακόν, λῃστοῦ βίον ζῶντα. οὔτε γὰρ ἂν ἄλλῳ ἀνθρώπῳ προσφιλὴς ἂν εἴη ὁ τοιοῦτος οὔτε θεῷ· κοινωνεῖν γὰρ ἀδύνατος, ὅτῳ δὲ μὴ ἔνι κοινωνία, φιλία οὐκ ἂν εἴη.</said></p></div>
+					
+<div type="textpart" subtype="section" resp="perseus" n="508"> 
+		<p><said who="#Σωκράτης" rend="merge"><label>ΣΩ.</label> φασὶ δʼ οἱ σοφοί, ὦ Καλλίκλεις, καὶ οὐρανὸν καὶ <milestone n="508" unit="page" resp="Stephanus"/><milestone unit="section" resp="Stephanus" n="508a"/>γῆν καὶ θεοὺς καὶ ἀνθρώπους τὴν κοινωνίαν συνέχειν καὶ φιλίαν καὶ κοσμιότητα καὶ σωφροσύνην καὶ δικαιότητα, καὶ τὸ ὅλον τοῦτο διὰ ταῦτα κόσμον καλοῦσιν, ὦ ἑταῖρε, οὐκ ἀκοσμίαν οὐδὲ ἀκολασίαν. σὺ δέ μοι δοκεῖς οὐ προσέχειν τὸν νοῦν τούτοις, καὶ ταῦτα σοφὸς ὤν, ἀλλὰ λέληθέν σε ὅτι ἡ ἰσότης ἡ γεωμετρικὴ καὶ ἐν θεοῖς καὶ ἐν ἀνθρώποις μέγα δύναται, σὺ δὲ πλεονεξίαν οἴει δεῖν ἀσκεῖν· γεωμετρίας γὰρ ἀμελεῖς. εἶεν· ἢ ἐξελεγκτέος δὴ οὗτος ὁ λόγος <milestone unit="section" resp="Stephanus" n="508b"/> ἡμῖν ἐστιν, ὡς οὐ δικαιοσύνης καὶ σωφροσύνης κτήσει εὐδαίμονες οἱ εὐδαίμονες, κακίας δὲ οἱ ἄθλιοι, ἢ εἰ οὗτος ἀληθής ἐστιν, σκεπτέον τί τὰ συμβαίνοντα. τὰ πρόσθεν ἐκεῖνα, ὦ Καλλίκλεις, συμβαίνει πάντα, ἐφʼ οἷς σύ με ἤρου εἰ σπουδάζων λέγοιμι, λέγοντα ὅτι κατηγορητέον εἴη καὶ αὑτοῦ καὶ ὑέος καὶ ἑταίρου, ἐάν τι ἀδικῇ, καὶ τῇ ῥητορικῇ ἐπὶ τοῦτο χρηστέον· καὶ ἃ Πῶλον αἰσχύνῃ ᾤου συγχωρεῖν, ἀληθῆ ἄρα ἦν, τὸ εἶναι τὸ ἀδικεῖν τοῦ ἀδικεῖσθαι ὅσῳπερ <milestone unit="section" resp="Stephanus" n="508c"/> αἴσχιον τοσούτῳ κάκιον· καὶ τὸν μέλλοντα ὀρθῶς ῥητορικὸν ἔσεσθαι δίκαιον ἄρα δεῖ εἶναι καὶ ἐπιστήμονα τῶν δικαίων, ὃ αὖ Γοργίαν ἔφη πῶλος διʼ αἰσχύνην ὁμολογῆσαι.<milestone unit="para" ed="P"/>τούτων δὲ οὕτως ἐχόντων σκεψώμεθα τί ποτʼ ἐστὶν ἃ σὺ ἐμοὶ ὀνειδίζεις, ἆρα καλῶς λέγεται ἢ οὔ, ὡς ἄρα ἐγὼ οὐχ οἷός τʼ εἰμὶ βοηθῆσαι οὔτε ἐμαυτῷ οὔτε τῶν φίλων οὐδενὶ οὐδὲ τῶν οἰκείων, οὐδʼ ἐκσῶσαι ἐκ τῶν μεγίστων κινδύνων, εἰμὶ δὲ ἐπὶ τῷ βουλομένῳ ὥσπερ οἱ ἄτιμοι τοῦ ἐθέλοντος, <milestone unit="section" resp="Stephanus" n="508d"/> ἄντε τύπτειν βούληται, τὸ νεανικὸν δὴ τοῦτο τὸ τοῦ σοῦ λόγου, ἐπὶ κόρρης, ἐάντε χρήματα ἀφαιρεῖσθαι, ἐάντε ἐκβάλλειν ἐκ τῆς πόλεως, ἐάντε, τὸ ἔσχατον, ἀποκτεῖναι· καὶ οὕτω διακεῖσθαι πάντων δὴ αἴσχιστόν ἐστιν, ὡς ὁ σὸς λόγος. ὁ δὲ δὴ ἐμὸς ὅστις, πολλάκις μὲν ἤδη εἴρηται, οὐδὲν δὲ κωλύει καὶ ἔτι λέγεσθαι· οὔ φημι, ὦ Καλλίκλεις, τὸ τύπτεσθαι ἐπὶ κόρρης ἀδίκως αἴσχιστον εἶναι, οὐδέ γε τὸ τέμνεσθαι <milestone unit="section" resp="Stephanus" n="508e"/> οὔτε τὸ σῶμα τὸ ἐμὸν οὔτε τὸ βαλλάντιον, ἀλλὰ τὸ τύπτειν καὶ ἐμὲ καὶ τὰ ἐμὰ ἀδίκως καὶ τέμνειν καὶ αἴσχιον καὶ κάκιον, καὶ κλέπτειν γε ἅμα καὶ ἀνδραποδίζεσθαι καὶ τοιχωρυχεῖν καὶ συλλήβδην ὁτιοῦν ἀδικεῖν καὶ ἐμὲ καὶ τὰ ἐμὰ τῷ ἀδικοῦντι καὶ κάκιον καὶ αἴσχιον εἶναι ἢ ἐμοὶ τῷ ἀδικουμένῳ.</said></p></div>
+					
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,32 @@
+id: diophantus-porisms-por3
+title: Is the difference of any two cubes a sum of two cubes?
+statement: For all positive rationals b < a there are positive rationals x, y with a^3 - b^3 = x^3 + y^3.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-porisms). Dated with the Arithmetica (see diophantus-arithmetica).
+source:
+  text: diophantus-porisms
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Porisms (lost)
+  locus: Arithmetica V.16 (Tannery I p.358)
+  citation: Diophantus of Alexandria, Porisms (lost), Arithmetica V.16 (Tannery I p.358).
+  witness: Diophantus's own citations in Arithmetica V.3, V.5 and V.16 ('We have it in the Porisms that ...').
+  original: σύγκειται δὲ ὁ ρ̅ξ̅β̅ ἔκ τε κύβου τοῦ ρ̅κ̅ε̅ καὶ δύο κύβων ὑπεροχῆς τοῦ τε ξ̅δ̅ καὶ τοῦ κ̅ζ̅· ἔχομεν δὲ ἐν τοῖς Πορίσμασιν ὅτι ‘πάντων δύο κύβων ἡ ὑπεροχὴ κύβων ⟨δύο σύνθεμά ἐστιν⟩’. [...]
+  translation: We have in the Porisms that 'the difference of any two cubes is <the sum of two> cubes'.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Vieta's formulae for a^3-b^3 as a sum of two rational cubes (Vieta, Zetetica IV.18-20)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u47.c14
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "words in angle brackets are Tannery's supplement Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The words 'the sum of two' fill a gap in the text (editor's supplement); the statement follows it, since the context (splitting 162 into three cubes) requires two cubes. True (the point (a,-b) on x^3+y^3=a^3-b^3 has infinite order, so rational points are dense on the real curve), but no Lean proof: Vieta's explicit formula needs a^3 > 2b^3. Left unproved. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u47.Fidelity.c14_equiv)."

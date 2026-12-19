@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Φαινόμενα</title>
+                <author xml:lang="lat">Aratus Solensis</author>
+                <editor>Gilbert Robinson Mair</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>Rashmi Singhal</name>
+                    <name>Bridget Almas</name>
+                </respStmt>
+                <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+            </titleStmt>
+
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Digital Library Project</authority>
+                <date type="release" when="2011-01-24" cert="high">Perseus 4.0</date>
+                <idno type="filename">tlg0653.tlg001.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <title>Callimachus and Lycophron; Aratus</title>
+                        <author xml:lang="lat">Aratus Solensis</author>
+                        <editor>Gilbert Robinson Mair</editor>
+                        <imprint>
+                            <publisher>William Heinemann</publisher>
+                            <pubPlace>London</pubPlace>
+                            <publisher>G.P. Putnam's Sons</publisher>
+                            <pubPlace>New York</pubPlace>
+                            <date>1921</date>
+                        </imprint>
+                        <!--<biblScope
+                        unit="volume"/>-->
+                    </monogr>
+                    <ref
+                        target="https://archive.org/details/callimachuslycop00calluoft/page/380/mode/2up">Internet
+                        Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <!--<refsDecl
+            doctype="TEI.2">
+<state unit="book" delim="."/>
+<state unit="line"/>
+</refsDecl>-->
+            <refsDecl n="CTS">
+                <cRefPattern n="line" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:l[@n='$1'])">
+                    <p>This pointer pattern extracts line.</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl xml:id="CTS">
+                <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure use="@n" match=".//pb" delim=":" unit="page" n="chunk" />
+                    <citeStructure unit="line" delim=":" match=".//l" use="@n" />
+                </citeStructure>
+            </refsDecl>
+        </encodingDesc>
+
+        <encodingDesc>
+            <p>The rend="displayNum" attribute on the lb tags is used to indicate that line numbers
+                on the line breaks are intended for display</p>
+        </encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+                <language ident="eng">English</language>
+            </langUsage>
+        </profileDesc>
+
+        <revisionDesc>
+            <change who="Charles Pletcher" when="2026-11-10">Fix CTS citeStructure match paths so
+                they select the text's elements</change>
+            <change who="Hypotactic" when="2026-07">Fixes to constellation capitalization, various
+                diacritic corrections, and other edits.</change>
+            <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2024-01-22" who="Lisa Cerrato">CTS and EpiDoc conversion.</change>
+
+        </revisionDesc>
+    </teiHeader>
+    <!-- Oldest Open excerpt: Aratus, Phaenomena lines 454-565 and 728-764 only, copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0653/tlg001/tlg0653.tlg001.perseus-grc2.xml; the rest of the poem is omitted. -->
+
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2">
+            <div type="edition" n="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" xml:lang="grc">
+                <!-- lines 454-565 (the preceding page break in the source is p.416) -->
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="454"
+                    rend="align(indent)">οἱ δʼ ἐπιμὶξ ἄλλοι πέντʼ ἀστέρες, οὐδὲν ὁμοῖοι,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="455">παντόθεν εἰδώλων
+                    δυοκαίδεκα δινεύονται. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="456">οὐκ ἂν ἔτʼ εἰς
+                    ἄλλους ὁρόων ἐπιτεκμήραιο</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="457">κείνους ἧχι
+                    κέονται· ἐπεὶ πάντες μετανάσται,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="458">μακροὶ δέ σφεων
+                    εἰσὶν ἑλισσομένων ἐνιαυτοί,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="459">μακρὰ δὲ σήματα
+                    κεῖται ἀπόπροθεν εἰς ἓν ἰόντων.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="460">οὐδʼ ἔτι
+                    θαρσαλέος κείνων ἐγώ· ἄρκιος εἴην </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="461">ἀπλανέων τά τε
+                    κύκλα τά τʼ αἰθέρι σήματʼ ἐνισπεῖν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="462"
+                    rend="align(indent)">ἦτοι μὲν τά γε κεῖται ἀλίγκια δινωτοῖσιν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="463">τέσσαρα, τῶν κε
+                    μάλιστα πόθη ὄφελός τε γένοιτο</l>
+                <pb n="p.418" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="464">μέτρα
+                    περισκοπέοντι κατανομένων ἐνιαυτῶν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="465">σήματα δʼ εὖ μάλα
+                    πᾶσιν ἐπιρρήδην περίκειται </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="466">πολλά τε καὶ
+                    σχεδόθεν πάντη συνεεργμένα πάντα.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="467">αὐτοὶ δʼ ἀπλανέες
+                    καὶ ἀρηρότες ἀλλήλοισιν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="468">πάντες· ἀτὰρ
+                    μέτρῳ γε δύω δυσὶν ἀντιφέρονται.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="469"
+                    rend="align(indent)">εἴ ποτέ τοι νυκτὸς καθαρῆς, ὅτε πάντας ἀγαυοὺς</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="470">ἀστέρας ἀνθρώποις
+                    ἐπιδείκνυται οὐρανίη Νύξ, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="471">οὐδέ τις ἀδρανέων
+                    φέρεται διχόμηνι σελήνῃ,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="472">ἀλλὰ τά γε
+                    κνέφαος διαφαίνεται ὀξέα πάντα—</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="473">εἴ ποτέ τοι
+                    τημόσδε περὶ φρένας ἵκετο θαῦμα,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="474">σκεψαμένῳ πάντη
+                    κεκεασμένον εὐρέϊ κύκλῳ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="475">οὐρανόν, ἢ καί
+                    τίς τοι ἐπιστὰς ἄλλος ἔδειξεν </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="476">κεῖνο περιγληνὲς
+                    τροχαλόν, <name type="constellation">Γάλα</name> μιν καλέουσιν·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="477">τῷ δʼ ἤτοι χροιὴν
+                    μὲν ἀλίγκιος οὐκέτι κύκλος</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="478">δινεῖται, τὰ δὲ
+                    μέτρα τόσοι πισύρων περ ἐόντων</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="479">οἱ δύο, τοὶ δέ
+                    σφεων μέγα μείονες εἱλίσσονται.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="480"
+                    rend="align(indent)">τῶν ὁ μὲν ἐγγύθεν ἐστὶ κατερχομένου βορέαο. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="481">ἐν δέ οἱ
+                    ἀμφότεραι κεφαλαὶ Διδύμων φορέονται,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="482">ἐν δέ τε γούνατα
+                    κεῖται ἀρηρότος Ἡνιόχοιο,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="483">λαιὴ δὲ κνήμη καὶ
+                    ἀριστερὸς ὦμος ἐπʼ αὐτῷ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="484">Περσέος,
+                    Ἀνδρομέδης δὲ μέσην ἀγκῶνος ὕπερθεν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="485">δεξιτερὴν ἐπέχει·
+                    τὸ μέν οἱ θέναρ ὑψόθι κεῖται, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="486">ἀσσότερον βορέαο,
+                    νότῳ δʼ ἐπικέκλιται ἀγκών·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="487">ὁπλαὶ δʼ Ἵππειοι,
+                    καὶ ὑπαύχενον Ὀρνίθειον</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="488">ἄκρῃ σὺν κεφαλῇ,
+                    καλοί τʼ Ὀφιούχεοι ὦμοι,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="489">αὐτὸν δινεύονται
+                    ἐληλάμενοι περὶ κύκλον·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="490">ἡ δʼ ὀλίγον
+                    φέρεται νοτιωτέρη, οὐδʼ ἐπιβάλλει, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="491">Παρθένος· ἀλλὰ
+                    Λέων καὶ Καρκίνος· οἱ μὲν ἄρʼ ἄμφω</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="492">ἑξείης κέαται
+                    βεβλημένοι, αὐτὰρ ὁ κύκλος</l>
+                <pb n="p.420" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="493">τὸν μὲν ὑπὸ
+                    στῆθος καὶ γαστέρα μέχρι παρʼ αἰδῶ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="494">τέμνει, τὸν δὲ
+                    διηνεκέως ὑπένερθε χελείου</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="495">Καρκίνον, ἧχι
+                    μάλιστα διχαιόμενόν κε νοήσαις </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="496">ὀρθόν, ἵνʼ
+                    ὀφθαλμοὶ κύκλου ἑκάτερθεν ἴοιεν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="497">τοῦ μέν, ὅσον τε
+                    μάλιστα, διʼ ὀκτὼ μετρηθέντος,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="498">πέντε μὲν ἔνδια
+                    στρέφεται καθʼ ὑπέρτερα γαίης,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="499">τὰ τρία δʼ ἐν
+                    περάτῃ· θέρεος δέ οἱ ἐν τροπαί εἰσιν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="500">ἀλλʼ ὁ μὲν ἐν
+                    βορέω περὶ Καρκίνον ἐστήρικται. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="501"
+                    rend="align(indent)">ἄλλος δʼ ἀντιόωντι νότῳ μέσον Αἰγοκερῆα</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="502">τέμνει καὶ πόδας
+                    Ὑδροχόου καὶ Κήτεος οὐρήν·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="503">ἐν δέ οἵ ἐστι
+                    Λαγωός· ἀτὰρ Κυνὸς οὐ μάλα πολλὴν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="504">αἴνυται, ἀλλʼ
+                    ὁπόσην ἐπέχει ποσίν· ἐν δέ οἰ Ἀργώ,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="505">καὶ μέγα
+                    Κενταύροιο μετάφρενον, ἐν δέ τε κέντρον </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="506">Σκορπίου, ἐν καὶ
+                    Τόξον ἀγαυοῦ Τοξευτῆρος.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="507">τὸν πύματον
+                    καθαροῖο παρερχόμενος βορέαο</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="508">ἐς νότον ἠέλιος
+                    φέρεται· τρέπεταί γε μὲν αὐτοῦ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="509">χειμέριος. καί οἱ
+                    τρία μὲν περιτέλλεται ὑψοῦ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="510">τῶν ὀκτώ, τὰ δὲ
+                    πέντε κατώρυχα δινεύονται. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="511"
+                    rend="align(indent)">μεσσόθι δʼ ἀμφοτέρων, ὅσσος πολιοῖο Γάλακτος,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="512">γαῖαν
+                    ὑποστρέφεται κύκλος διχόωντι ἐοικώς·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="513">ἐν δέ οἱ ἤματα
+                    νυξὶν ἰσαίεται ἀμφοτέρῃσιν,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="514">φθίνοντος θέρεος,
+                    τοτὲ δʼ εἴαρος ἱσταμένοιο.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="515">σῆμα δέ οἱ Κριὸς
+                    Ταύροιό τε γούνατα κεῖται, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="516">Κριὸς μὲν κατὰ
+                    μῆκος ἐληλάμενος διὰ κύκλου,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="517">Ταύρου δὲ σκελέων
+                    ὅσση περιφαίνεται ὀκλάξ.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="518">ἐν δέ τέ οἱ ζώνη
+                    εὐφεγγέος Ὠρίωνος</l>
+                <pb n="p.422" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="519">καμπή τʼ
+                    αἰθομένης Ὕδρης· ἐνί οἱ καὶ ἐλαφρὸς</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="520">Κρητήρ, ἐν δὲ
+                    Κόραξ, ἐνὶ δʼ ἀστέρες οὐ μάλα πολλοὶ </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="521">Χηλάων· ἐν τῷ δʼ
+                    Ὀφιούχεα γοῦνα φορεῖται.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="522">οὐ μὴν Αἰητοῦ
+                    ἀπαμείρεται, ἀλλά οἱ ἐγγὺς</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="523">Ζηνὸς ἀητεῖται
+                    μέγας ἄγγελος. ἡ δὲ κατʼ αὐτὸν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="524">ἱππείη κεφαλὴ καὶ
+                    ὑπαύχενον εἱλίσσονται.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="525"
+                    rend="align(indent)">τοὺς μὲν παρβολάδην ὀρθοὺς περιβάλλεται ἄξων </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="526">μεσσόθι πάντας
+                    ἔχων· ὁ δὲ τέτρατος ἐσφήκωται</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="527">λοξὸς ἐν
+                    ἀμφοτέροις, οἵ μίν ῥʼ ἑκάτερθεν ἔχουσιν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="528">ἀντιπέρην
+                    τροπικοί, μέσσος δέ ἑ μεσσόθι τέμνει.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="529">οὔ κεν Ἀθηναίης
+                    χειρῶν δεδιδαγμένος ἀνὴρ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="530">ἄλλῃ κολλήσαιτο
+                    κυλινδόμενα τροχάλεια </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="531">τοῖά τε καὶ τόσα
+                    πάντα περισφαιρηδὸν ἑλίσσων,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="532">ὡς τά γʼ
+                    ἐναιθέρια πλαγίῳ συναρηρότα κύκλῳ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="533">ἐξ ἠοῦς ἐπὶ νύκτα
+                    διώκεται ἤματα πάντα.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="534">καὶ τὰ μὲν
+                    ἀντέλλει καὶ αὐτίκα νειόθι δύνει</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="535">πάντα παραβλήδην·
+                    μία δέ σφεων ἐστὶν ἑκάστου </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="536">ἑξείης ἑκάτερθε
+                    κατηλυσίη τʼ ἄνοδός τε.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="537">αὐτὰρ ὅ γʼ
+                    ὠκεανοῦ τόσσον παραμείβεται ὕδωρ,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="538">ὅσσον ἀπʼ
+                    Αἰγοκερῆος ἀνερχομένοιο μάλιστα</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="539">Καρκίνον εἰς
+                    ἀνιόντα κυλίνδεται· ὅσσον ἁπάντη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="540">ἀντέλλων ἐπέχει,
+                    τόσσον γε μὲν ἀλλόθι δύνων. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="541">ὅσσον δʼ
+                    ὀφθαλμοῖο βολῆς ἀποτέμνεται αὐγή.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="542">ἑξάκις ἂν τόσση
+                    μιν ὑποδράμοι. αὐτὰρ ἑκάστη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="543">ἴση μετρηθεῖσα
+                    δύω περιτέμνεται ἄστρα.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="544">Ζωΐδιον δέ ἑ
+                    κύκλον ἐπίκλησιν καλέουσιν.</l>
+                <pb n="p.424" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="545"
+                    rend="align(indent)">τῷ ἔνι Καρκίνος ἐστί, Λέων δʼ ἐπὶ τῷ, καὶ ὑπʼ αὐτὸν </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="546">Παρθένος· αἱ δʼ
+                    ἐπί οἱ Χηλαὶ καὶ Σκορπίος αὐτός,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="547">Τοξευτής τε καὶ
+                    Αἰγόκερως, ἐπὶ δʼ Αἰγοκερῆϊ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="548">Ὑδροχόος· δύο δʼ
+                    αὐτὸν ὕπʼ Ἰχθύες ἀστερόωνται·</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="549">τοὺς δὲ μέτα
+                    Κριός, Ταῦρός δʼ ἐπὶ τῷ Δίδυμοί τε.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="550">ἐν τοῖς ἠέλιος
+                    φέρεται δυοκαίδεκα πᾶσιν </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="551">πάντʼ ἐνιαυτὸν
+                    ἄγων, καί οἱ περὶ τοῦτον ἰόντι</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="552">κύκλον ἀέξονται
+                    πᾶσαι ἐπικάρπιοι ὧραι.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="553"
+                    rend="align(indent)">τοῦ δʼ ὅσσον κοίλοιο κατʼ ὠκεανοῖο δύηται,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="554">τόσσον ὑπὲρ γαίης
+                    φέρεται· πάσῃ δʼ ἐπὶ νυκτὶ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="555">ἓξ αἰεὶ δύνουσι
+                    δυωδεκάδες κύκλοιο, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="556">τόσσαι δʼ
+                    ἀντέλλουσι. τόσον δʼ ἐπὶ μῆκος ἑκάστη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="557">νὺξ αἰεὶ
+                    τετάνυσται, ὅσον τέ περ ἥμισυ κύκλου</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="558">ἀρχομένης ἀπὸ
+                    νυκτὸς ἀείρεται ὑψόθι γαίης.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="559"
+                    rend="align(indent)">οὔ κεν ἀπόβλητον δεδοκημένῳ ἤματος εἴη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="560">μοιράων
+                    σκέπτεσθαι ὅτʼ ἀντέλλῃσιν ἑκάστη· </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="561">αἰεὶ γὰρ τάων γε
+                    μιῇ συνανέρχεται αὐτὸς</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="562">ἠέλιος. τὰς δʼ ἄν
+                    κε περισκέψαιο μάλιστα</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="563">εἰς αὐτὰς ὁρόων·
+                    ἀτὰρ εἰ νεφέεσσι μέλαιναι</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="564">γίνοιντʼ ἢ ὄρεος
+                    κεκρυμμέναι ἀντέλλοιεν,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="565">σήματʼ
+                    ἐπερχομένῃσιν ἀρηρότα ποιήσασθαι. </l>
+                <!-- lines 728-764 (the preceding page break in the source is p.436) -->
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="728">ἤδη καὶ Ποταμοῦ
+                    πρώτην ἁλὸς ἐξανιοῦσαν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="729">ἀγὴν ἐν καθαρῷ
+                    πελάγει σκέψαιτό κε ναύτης,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="730">αὐτὸν ἐπʼ Ὠρίωνα
+                    μένων, εἴ οἵ ποθι σῆμα </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="731">ἢ νυκτὸς μέτρων
+                    ἠὲ πλόου ἀγγείλειεν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="732">πάντη γὰρ τά γε
+                    πολλὰ θεοὶ ἄνδρεσσι λέγουσιν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="733"
+                    rend="align(indent)"><note place="margin" type="section" resp="editor">ΔΙΟΣΗΜΙΑΙ</note>οὐχ
+                    ὁράᾳς; ὀλίγη μὲν ὅταν κεράεσσι σελήνη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="734">ἑσπερόθεν
+                    φαίνηται, ἀεξομένοιο διδάσκει</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="735">μηνός· ὅτε πρώτη
+                    ἀποκίδναται αὐτόθεν αὐγή, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="736">ὅσσον ἐπισκιάειν,
+                    ἐπὶ τέτρατον ἦμαρ ἰοῦσα·</l>
+                <milestone unit="signaline" n="5" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="737">ὀκτὼ δʼ ἐν
+                    διχάσει· διχόμηνα δὲ παντὶ προσώπῳ.</l>
+                <pb n="p.438" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="738">αἰεὶ δʼ ἄλλοθεν
+                    ἄλλα παρακλίνουσα μέτωπα</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="739">εἴρει ὁποσταίη
+                    μηνὸς περιτέλλεται ἠώς.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="740"
+                    rend="align(indent)">ἄκρα γε μὴν νυκτῶν κεῖναι δυοκαίδεκα μοῖραι </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="741">ἄρκιαι ἐξειπεῖν.
+                    τὰ δέ που μέγαν εἰς ἐνιαυτόν,</l>
+                <milestone unit="signaline" n="10" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="742">ὥρη μέν τʼ ἀρόσαι
+                    νειούς, ὥρη δὲ φυτεῦσαι,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="743">ἐκ Διὸς ἤδη πάντα
+                    πεφασμένα πάντοθι κεῖται.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="744">καὶ μέν τις καὶ
+                    νηῒ πολυκλύστου χειμῶνος</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="745">ἐφράσατʼ ἢ δεινοῦ
+                    μεμνημένος Ἀρκτούροιο </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="746">ἠέ τεων ἄλλων, οἵ
+                    τʼ ὠκεανοῦ ἀρύονται</l>
+                <milestone unit="signaline" n="15" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="747">ἀστέρες
+                    ἀμφιλύκης, οἵ τε πρώτης ἔτι νυκτός.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="748">ἤτοι γὰρ τοὺς
+                    πάντας ἀμείβεται εἰς ἐνιαυτὸν</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="749">ἠέλιος μέγαν
+                    ὄγμον ἐλαύνων, ἄλλοτε δʼ ἄλλῳ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="750">ἐμπλήσει, τοτὲ
+                    μέν τʼ ἀνιὼν τοτὲ δʼ αὐτίκα δύνων· </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="751">ἄλλος δʼ ἀλλοίην
+                    ἀστὴρ ἐπιδέρκεται ἠῶ.</l>
+                <milestone unit="signaline" n="20" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="752"
+                    rend="align(indent)">γινώσκεις τάδε καὶ σύ, τὰ γὰρ συναείδεται ἤδη</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="753">ἐννεακαίδεκα
+                    κύκλα φαεινοῦ ἠελίοιο,</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="754">ὅσσα τʼ ἀπὸ ζώνης
+                    εἰς ἔσχατον Ὠρίωνα</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="755">Νὺξ ἐπιδινεῖται
+                    Κύνα τε θρασὺν Ὠρίωνος, </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="756">οἵ τε Ποσειδάωνος
+                    ὁρώμενοι ἢ Διὸς αὐτοῦ</l>
+                <milestone unit="signaline" n="25" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="757">ἀστέρες
+                    ἀνθρώποισι τετυγμένα σημαίνουσιν.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="758">τῶ κείνων
+                    πεπόνησο· μέλοι δέ τοι, εἴ ποτε νηῒ</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="759">πιστεύεις, εὑρεῖν
+                    ὅσα που κεχρημένα κεῖται</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="760">σήματα χειμερίοις
+                    ἀνέμοις ἢ λαίλαπι πόντου. </l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="761">μόχθος μέν τʼ
+                    ὀλίγος, τὸ δὲ μυρίον αὐτίκʼ ὄνειαρ</l>
+                <milestone unit="signaline" n="30" />
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="762">γίνετʼ
+                    ἐπιφροσύνης αἰεὶ πεφυλαγμένῳ ἀνδρί.</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="763">αὐτὸς μὲν τὰ
+                    πρῶτα σαώτερος, εὖ δὲ καὶ ἄλλον</l>
+                <l xml:base="urn:cts:greekLit:tlg0653.tlg001.perseus-grc2" n="764">παρειπὼν ὤνησεν,
+                    ὅτʼ ἐγγύθεν ὤρορε χειμών.</l>
+            </div>
+        </body>
+    </text>
+</TEI>

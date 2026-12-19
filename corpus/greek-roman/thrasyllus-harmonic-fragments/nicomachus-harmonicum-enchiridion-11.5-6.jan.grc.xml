@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+	<title xml:lang="grc">Ἐγχειρίδιον ἁρμονικῆς</title>
+	<author>Nicomachus of Gerasa</author>
+<editor>Karl von Jan</editor>
+	<funder>Harvard Library Arcadia Fund</funder>
+	<principal>Gregory Crane</principal>
+	<respStmt>
+		<persName xml:id="DDD">Digital Divide Data</persName>
+		<resp>Corrected and encoded the text</resp>
+	</respStmt>
+	<respStmt>
+		<persName>Gregory Crane</persName>
+		<resp>Editor-in-Chief, Perseus Digital Library</resp>
+	</respStmt>
+	<respStmt>
+		<persName>Matt Munson</persName>
+		<resp>Project Manager (University of Leipzig)</resp>
+	</respStmt>
+	<respStmt>
+		<persName>Annette Gessner</persName>
+		<resp>Project Assistant (University of Leipzig)</resp>
+	</respStmt>
+	<respStmt>
+		<persName>Thibault Clérice</persName>
+		<resp>Lead Developer (University of Leipzig) 2015 - 2017</resp>
+	</respStmt>
+	<respStmt>
+		<persName>Bruce Robertson</persName>
+		<resp>Technical Advisor</resp>
+	</respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>Harvard College Library</authority>
+<idno type="filename">tlg0358.tlg002.1st1K-grc1.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+License</licence>
+</availability>
+<date>2017</date>
+<publisher>Harvard College Library</publisher>
+<pubPlace>United States</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+	<title xml:lang="lat">Musici scriptores Graeci</title>
+<editor>
+<persName>
+ <name>Karl Jan</name>
+</persName>
+</editor>
+	<author ref="urn:cts:greekLit:tlg0358">Nicomachus of Gerasa</author>
+<imprint>
+<publisher>Teubner</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date>1895</date>
+</imprint>
+</monogr>
+	<ref target="https://hdl.handle.net/2027/mdp.39015016868666?urlappend=%3Bseq=334%3Bownerid=13510798888313003-348">Hathi Trust</ref>
+</biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+	<p>Text encoded in accordance with the latest EpiDoc standards</p>
+	<refsDecl n="CTS">
+		<cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+	</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Nicomachus of Gerasa, Harmonicum enchiridion, chapter 11, sections 5-6 (Jan, Musici scriptores Graeci, pp. 259.6-260.17), ending with Nicomachus's promise to set out the division of the Pythagorean canon 'οὐχ ὡς Ἐρατοσθένης παρήκουσεν ἢ Θράσυλλος, ἀλλʼ ὡς ὁ Λοκρὸς Τίμαιος' (p. 260.15-16), a testimonium to Thrasyllus's canon division. The chapter heading (source lines 768-769), sections 5-6 (lines 907-958) and the close of the chapter (line 959) are copied verbatim, followed as context by the heading and first sentence of chapter 12 (lines 961-981), which carry Jan's apparatus to p. 260; the closing tag of that chapter-12 division is supplied. Source: First1KGreek tlg0358.tlg002.1st1K-grc1.xml (commit ed91552c52530c8f5a3ddf2dd767e899372a804c), inside the source teiHeader and wrapper tags. Sections 1-4 of chapter 11 are left out. -->
+<text>
+<body>
+	<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0358.tlg002.1st1K-grc1">
+<!-- source lines 768-769 -->
+<div type="textpart" subtype="section" n="11">
+<head>11. Περὶ τοῦ δὶς διὰ πασῶν διὰ τὸ διατονικὸν γένος.</head>
+<!-- source lines 907-959 -->
+<div type="textpart" subtype="section" n="5">
+<p>Ἕνεκα δὲ ὑπομνήσεως τῆς πρωτοτύπου κατὰ τὴν
+ἑπτάχορδον συναφῆς παρεμβάλλεται μεταξὺ τοῦ τε
+μέσων τετραχόρδου καὶ τοῦ διεζευγμένων ἄλλο τι λεγόμενον
+συνημμένων, εὐθὺς τὴν ἑαυτοῦ τρίτην ἔχον
+<lb n="10"/> ἡμιτονίῳ διεστῶσαν ἀπὸ τῆς μέσης, εἶτα μετὰ τόνον
+τὴν ἰδίαν παρανήτην, εἶτα μετʼ ἄλλον τόνον τὴν συνημμένην
+νήτην ὁμότονον ἐκ παντὸς καὶ ὀμόφωνον τῇ
+διεζευγμένῃ παρανήτῃ. ὥστε τετράχορδα μὲν ὑπάρχειν
+τὰ πάντα πέντε, ὑπατῶν μέσων συνημμένων διεζευγμένων</p>
+</div>
+
+<div type="textpart" subtype="section" n="6">
+<lb n="15"/> <p>ὑπερβολαίων. — τούτων δὲ διαζεύξεις μὲν εἶναι
+δύο, συναφὰς δὲ τρεῖς. διαζεύξεις μὲν τήν τε μεταξὺ
+τοῦ συνημμένων καὶ τοῦ ὑπερβολαίων καὶ τὴν τῶν
+μέσων καὶ διεζευγμένων ἑκατέραν ἀνὰ τόνου μέγεθος
+<note type="footnote">2 καὶ om. R. 4 εἶτα μετὰ — νήτη ὑπερβ. om. R1.
+5 πάσαις R2, πάσης Pach. p. 450, πᾶσι MB. 7 συναφῆς
+MBPach, συναγωγήν R. παραβάλλεται R Pach. 9 συνημμένον
+MB. εὐθὺς — παρανήτην om. R1. 11 συνημμένην
+M B, συνημμένου R. τῶν σ Pach. qui postea h. τῶν
+δζ 13 ὡς τετρ. R. 16 καὶ διαζεύξεις B. Absunt haec
+usque ad τρεῖς p. 260, 1 a Meibomi codice Bodleiano. Baroc-
+cianus in margine exhibet quae leguntur in R M B. 17 τοῦ
+συνημμένου R M B, τοῦ τε τῶν συνημμένων Pach. τοῦ ὑβλ
+R M, τοῦ ὑπβλ B, τοῦ τε τῶν ὑπβλ Pach. καὶ τὴν κτλ.
+supplet Pach.</note>
+<note type="footnote">16 Hanc doctrinam quamvis probent Pachymeres et uter-
+que libellus Bacchii §§ 39 et 82, tamen explodimus. pugnat
+enim cum eo, quod p. 257, 16 et 259, 3 Nicomachus concinens
+cum Aristoxeno Euclide aliis praecipit.</note>
+
+<pb n="260"/>
+διιστάνουσαν. — συναφὰς δὲ τρεῖς, τήν τε τὸ ὑπατῶν
+τῷ μέσων συνάπτουσαν, καὶ τὴν αὐτὸ τὸ μέσων πρὸς τὸ
+συνημμένων, καὶ τελευταίαν τὴν τὸ διεζευγμένων πρὸς
+τὸ ὑπερβολαίων. τούτων δὲ πάντων τὰς καθʼ ἕκαστον
+φθόγγον εὑρέσεις καὶ αἰτίας καὶ προαγωγὰς, ὡς <lb n="5"/>
+ἐγένοντο καὶ ὑπὸ τίνων καὶ πότε καὶ ἐκ ποίας ἀφορμῆς,
+ἐν τοῖς κατὰ πλάτος ἀποδώσομέν σοι, ἀπὸ (p. 24)
+τετραχόρδου τὴν ἀρχὴν ποιησάμενοι μέχρι τῆς τελειοτάτης
+καταπυκνώσεως τῆς διὰ πασῶν, οὐ μόνον ἐν τῷ
+διατονικῷ τούτῳ γένει, ἀλλὰ καὶ ἐν τῷ χρωματικῷ καὶ<lb n="10"/>
+ἐν τῷ ἐναρμονίῳ μετὰ μαρτυριῶν παλαιῶν ἀξιοχρεωτάτων
+τε καὶ ἐλλογίμων ἀνδρῶν. καὶ προσεκθησόμεθα
+τὸν τοῦ Πυθαγορικοῦ λεγομένου κανόνος κατατομὴν
+ἀκριβῶς καὶ κατὰ τὸ βούλημα τοῦδε τοῦ διδασκάλου
+συντετελεσμένην, οὐχ ὡς Ἐρατοσθένης παρήκουσεν ἢ<lb n="15"/>
+Θράσυλλος, ἀλλʼ ὡς ὁ Λοκρὸς Τίμαιος, ᾧ καὶ Πλάτων
+παρηκολούθησεν, ἕως τοῦ ἑπτακαιεικοσιπλασίου.</p>
+</div>
+</div>
+<!-- source lines 961-981 -->
+<div type="textpart" subtype="section" n="12">
+<head>12. Περὶ τῆς κατὰ τὰ τρία γένη τῶν φθόγγων προβάσεως
+καὶ διαιρέσειος.</head>
+<p>ιβ. Ἵνα δὲ τὴν κατὰ τὰ τρία γένη προβίβασιν <lb n="20"/>
+ἀπὸ προσλαμβανομένου μέχρι ὑπερβολαίας νήτης εὐτακτῶς
+<note type="footnote">1 διιστάνουσαν R Pach., διιστῶσαν M. διεστῶσαν B. τὸ
+om. libb. 2 τῷ] τῆ R, πρὸς τὴν B M4, τῷ τῶν Pach. συν-
+άπτουσαν Pach. καὶ τὴν αὐτῶν τῶν μέσων libbo., τήν τε τῶν
+μέσων αὐτῶν Pach. 3 συνημ M. τὴν τῶν διιζ MB.
+τὴν τοῦ διεζ R. πρὸς τὴν ὑ. R, πρὸς τὴν τῶν ὑ. MB.
+8 τελειότητος M 9 an τῆς δὶς δπ.? 10 χρωματικὸν M1.
+12 τε om. R. προσεκθήσομαι R. 14 καὶ om. M. βού-
+λευμα B. τοῦ ] σοῦ M1. 16 ὁ Πλάτων B. 17 εἰκοσαπλ. RB.</note>
+<note type="footnote">5 ad εὑρέσεις cf. excerpta 1 et 4 et quae Boetius de
+musica I 20 auctore Nicomacho de singulis chordis posteriore
+aetate in citharam receptis exhibet.</note>
+
+<pb n="261"/>
+ἐκτατὴν ἔχῃς, εὔλογον μικρὰ ἔτι ἄνωθεν προσυπομνῆσαι
+ἀπὸ τῶν ἤδη εἰρημένων ἀρξάμενον ἕνεκα
+σαφηνείας.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

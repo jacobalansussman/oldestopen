@@ -1,0 +1,45 @@
+id: euclid-i-prop-21
+title: "Are two straight lines constructed within a triangle on one side less than the remaining sides, but containing a greater angle?"
+statement: |
+  If on the side BC of a triangle ABC two straight lines BD and DC are constructed from its ends, meeting at a point
+  D inside the triangle, then BD and DC together are less than BA and AC together, and the angle BDC is greater than
+  the angle BAC.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.21"
+  citation: "Euclid, Elements I.21, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 21, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 289."
+  witness: null
+  original: |
+    ἐὰν τριγώνου ἐπὶ μιᾶς τῶν πλευρῶν ἀπὸ τῶν περάτων δύο εὐθεῖαι ἐντὸς συσταθῶσιν, αἱ συσταθεῖσαι τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν ἐλάττονες μὲν ἔσονται, μείζονα δὲ γωνίαν περιέξουσιν.
+  translation: |
+    If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement translates the Greek clause by clause. 'Meeting' is Heath's word, but it renders the one verb
+    συσταθῶσιν, Euclid's term for constructing two straight lines to a point (I.7). 'Less than the remaining two
+    sides' compares the sums, as Euclid's proof does (BA, AC greater than BD, DC); the other reading, each line
+    shorter than its neighbour, is false in general.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.21 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I, p. 289), from I.20 and I.16."
+  year: null
+  note: |
+    Euclid assumes that BD produced meets AC (the crossbar theorem, a consequence of Pasch's axiom) and inherits
+    I.16's gap. The Lean proof builds the meeting point E from the barycentric coordinates of D, then uses the
+    strict triangle inequality twice and the exterior angle theorem twice.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop21
+  resolution: OldestOpen.Euclid.BookI.Prop21_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  'Within the triangle' is the interior, so D is not on a side.

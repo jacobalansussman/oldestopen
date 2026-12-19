@@ -1,0 +1,43 @@
+id: archimedes-stomachion-ar-construction
+title: How is the square cut into fourteen pieces?
+statement: In any square ABGD with the Stomachion construction's points, E, Z, H, T, K, L, M, N, C, O are constructible from the square, and the fourteen pieces (triangles, and quadrilaterals/pentagon as unions of triangles) cover the square with pairwise disjoint interiors.
+kind: construction
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-stomachion). Dated within Archimedes's lifetime; its place in his output is unknown.
+source:
+  text: archimedes-stomachion
+  author: Archimedes of Syracuse
+  work: Archimedes, Stomachion (fragments)
+  locus: Suter 1899 p. 494 (Arabic, transl.)
+  citation: "Archimedes, Stomachion (fragments), Suter 1899 p. 494 (Arabic, transl.). Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in suter-1899-loculus-archimedius-abh-gesch-math-9.pdf.txt."
+  witness: A fragment of the Greek introduction in the Archimedes Palimpsest (10th century, Walters Art Museum, Baltimore), and a separate Arabic fragment describing the construction of the figure, translated by H. Suter (1899). Ausonius and others mention the puzzle.
+  original: |-
+    Das Buch des Archimedes über die Teilung der Figur
+    »Silemáschion"*) in vierzehn zu ihr in (rationalem) Verhältnis
+    stehende Figuren. Wir zeichnen ein Quadrat,®) es sei dies ABGD,
+    halbieren BG in E, errichten EZ senkrecht auf BG, ziehen die Diagonalen
+    AG, BZ und ZG, halbieren ebenfalls B.E in H, und errichten HT senk-
+    recht auf BE; dann legen wir das Lineal an den Punkt H und visieren
+    nach dem Punkt A und ziehen HK, halbieren AL in M und ziehen BM,
+    so ist das Rechteck AE in sieben Teile geteilt. Hierauf halbieren wir GD
+    in N, ebenso ZG in C, ziehen EC, legen das Lineal an die Punkte
+    B und C an und ziehen CO, ziehen noch CN, so ist auch das Rechteck
+    ZG in sieben Teile, aber auf andere Weise als …
+  translation: We draw a square ABGD, bisect BG at E, erect EZ perpendicular to BG, draw the diagonals AG, BZ and ZG, bisect BE at H and erect HT perpendicular to BE; then we lay the ruler at H, sight towards A and draw HK, bisect AL at M and draw BM; so the rectangle AE is divided into seven parts. Then we bisect GD at N and ZG at C, draw EC, lay the ruler at B and C and draw CO, and draw CN; so the rectangle ZG too is divided into seven parts, otherwise than the first, and the whole square into fourteen parts.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: a construction; carried out in the text"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u01.c28
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Only blind stated the division into fourteen parts; statable (R6, R13), main def added. Not proved (region covering is a grind); equivalence not proved (pieces as unions vs convex hulls). A fresh independent statement is still needed.'

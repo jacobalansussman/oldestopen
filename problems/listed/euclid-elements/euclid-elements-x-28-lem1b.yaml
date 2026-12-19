@@ -1,0 +1,41 @@
+id: euclid-elements-x-28-lem1b
+title: Is the difference of the found squares square exactly when AB, BΓ are similar plane numbers?
+statement: "For whole numbers m = AB > n = BΓ > 0 of the same parity, with ΓΔ = (m − n)/2 and BΔ = n + ΓΔ: BΔ² − ΓΔ² = m·n; if m, n are similar plane numbers this difference is square; if not, it is not square."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg X.28-lem1b
+  citation: "Euclid, Elements (Books I-XIII), Heiberg X.28-lem1b. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    καὶ φανερόν, ὅτι εὕρηνται πάλιν δύο τετράγωνοι ὅ τε
+
+    ἀπὸ τοῦ ΒΔ καὶ ὁ ἀπὸ τοῦ ΓΔ, ὥστε τὴν ὑπεροχὴν
+    αὐτῶν τὸν ὑπὸ ΑΒ, ΒΓ εἶναι τετράγωνον, ὅταν οἱ ΑΒ,
+    ΒΓ ὅμοιοι ὦσιν ἐπίπεδοι. ὅταν δὲ μὴ ὦσιν ὅμοιοι ἐπίπεδοι,
+    εὕρηνται δύο τετράγωνοι ὅ τε ἀπὸ τοῦ ΒΔ καὶ ὁ ἀπὸ τοῦ
+    ΔΓ, ὧν ἡ ὑπεροχὴ ὁ ὑπὸ τῶν ΑΒ, ΒΓ οὐκ ἔστι τετράγωνος·
+
+    ὅπερ ἔδει δεῖξαι.
+  translation: And it is manifest that two square numbers have again been found, that on BΔ and that on ΓΔ, such that their excess, the product of AB, BΓ, is square, when AB, BΓ are similar plane numbers. But when they are not similar plane numbers, two square numbers have been found, that on BΔ and that on ΔΓ, whose excess, the product of AB, BΓ, is not square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg X.28-lem1b). Checked in Lean (OldestOpen.Listed.r2u09.c36_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u09.c36
+  resolution: OldestOpen.Listed.r2u09.c36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Plane numbers' sides are any positive whole numbers (R2), so similar plane means m·n is a square. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u09.c36_equiv)."

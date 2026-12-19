@@ -1,0 +1,45 @@
+id: hero-geometrica-19-1-rule
+title: Is the area of a segment less than a semicircle half of base plus height, times the height, plus a fourteenth of the square on half the base?
+statement: "For every circular segment less than a semicircle with base b and height h, its area equals (b + h)/2 · h + (b/2)²/14. Refuted: a thin segment (radius 1, height 1/1000) lies in a b × h rectangle, whose area is smaller than the formula's value."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 19.1 (p. 356)
+  citation: "Hero of Alexandria (attributed), Geometrica, 19.1 (p. 356). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    20  Ein  Kreisabschnitt  kleiner  als ein Halbkreis,  dessen 1
+      Grundlinie — 16 Schoinien, die Höhe = 6 Schoinien; zu
+      finden dessen Flächeninhalt.*) Mache so: Höhe + Grundlinie
+      — 92. 2»€29 — 11, 11 x Höhe oder 11 »« 6 — 66;
+      8-64,  1»«64—4ii;  66 +
+      + >  Grundlinie —8,82«
+  translation: "Of segments less than a semicircle. A segment less than a semicircle whose base is 16 schoinia and height 6 schoinia; to find its area. Do thus: height + base, half of it, times the height; and a fourteenth of the square on half the base is added."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: an approximation (exact for the semicircle with pi = 22/7 only); not exact in general Checked in Lean (OldestOpen.Listed.r3u52.c24_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c24
+  resolution: OldestOpen.Listed.r3u52.c24_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as the general rule the worked example applies. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u52.c24_equiv)."

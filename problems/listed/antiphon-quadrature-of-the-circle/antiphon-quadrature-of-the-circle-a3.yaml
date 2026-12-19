@@ -1,0 +1,34 @@
+id: antiphon-quadrature-of-the-circle-a3
+title: Can a square equal to any polygon be constructed?
+statement: For any nonempty finite set of nondegenerate triangles, a square equal to their union is constructible from their vertices.
+kind: yes-no
+date:
+  earliest: -440
+  latest: -400
+  note: Composition date of the text (catalog antiphon-quadrature-of-the-circle). Antiphon the Sophist was a contemporary of Socrates active in Athens in the second half of the 5th century BCE; his identity with Antiphon the orator (condemned to death after the oligarchic coup, in 411 or 410 BCE) is disputed.
+source:
+  text: antiphon-quadrature-of-the-circle
+  author: Antiphon the Sophist
+  work: Antiphon the Sophist, quadrature of the circle by inscribed polygons (testimonia)
+  locus: Simplicius in Phys. 55.7-8 Diels
+  citation: "Antiphon the Sophist, quadrature of the circle by inscribed polygons (testimonia), Simplicius in Phys. 55.7-8 Diels. Edition named in the catalog: Diels, H. (ed.) Simplicii in Aristotelis Physicorum libros quattuor priores commentaria (Commentaria in Aristotelem Graeca IX). Berlin, 1882, pp. 54.20-55.24."
+  witness: Aristotle, Physics I.2, 185a14-17 and Sophistical Refutations 11, 172a2-7 (c. 350-322 BCE), who mentions the quadrature without describing it; the method is described by Themistius, In Physica 4.2 ff. Schenkl (4th century CE) and Simplicius, In Physica 54.20-55.24 Diels (6th century CE), the latter citing Eudemus and Alexander.
+  original: |-
+    διὰ σμικρότητα ἐφαρμόσουσι τῇ τοῦ κύκλου περιφερείᾳ. παντὶ δὲ πολυγώνῳ
+    ἴσον τετράγωνον δυνάμενοι θέσθαι, ὡς ἐν τοῖς Στοιχείοις παρελάβομεν, διὰ
+  translation: Since we can construct a square equal to any polygon, as we learned in the Elements.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements II.14 (with I.45)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r1u04.c20
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. True (Elements I.45, II.14), but the proof for arbitrary unions of triangles needs a theory of polygon area and constructible square roots not available here; left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind allows zero and degenerate triangles, making it false at m = 0 (R1). Main unchanged; it still has no proof. A fresh independent statement is still needed.'

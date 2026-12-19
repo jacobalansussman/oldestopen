@@ -1,0 +1,51 @@
+id: archytas-duplication-of-the-cube-c1
+title: "Do the half-cylinder, the torus and the cone meet in a point K giving AΔ : AK = AK : AI = AI : AM?"
+statement: "In coordinates with A at the origin and AΔ = a on the x-axis, for 0 < c < a: the half-cylinder x^2+y^2 = a x, the torus x^2+y^2+z^2 = a·sqrt(x^2+y^2) and the cone c·sqrt(x^2+y^2+z^2) = a x have a common point with z > 0; and at every common point K other than A, with AK = sqrt(x^2+y^2+z^2) and AI = sqrt(x^2+y^2), a : AK = AK : AI = AI : c."
+kind: construction
+date:
+  earliest: -400
+  latest: -350
+  note: Composition date of the text (catalog archytas-duplication-of-the-cube). Archytas was born between 435 and 410 and died between 360 and 350 BCE (Huffman, SEP); Heath gives his dates as about 430-365 BCE.
+source:
+  text: archytas-duplication-of-the-cube
+  author: Archytas of Tarentum
+  work: Archytas of Tarentum, two mean proportionals by a three-dimensional construction (Eudemus in Eutocius)
+  locus: Eutocius in Archim. Sph. Cyl. II (Heiberg III pp. 84,12-88,2), after Eudemus
+  citation: "Archytas of Tarentum, two mean proportionals by a three-dimensional construction (Eudemus in Eutocius), Eutocius in Archim. Sph. Cyl. II (Heiberg III pp. 84,12-88,2), after Eudemus. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. III. Leipzig: Teubner, 1915."
+  witness: Eutocius, Commentary on Archimedes's Sphere and Cylinder II.1 (early 6th century CE), who gives the solution 'as Eudemus relates it'. The genuine epigram of Eratosthenes (3rd century BCE), quoted in the same place, mentions 'the cylinders of Archytas'.
+  original: |-
+    'H Ἡρχύτου εὕρησις. ὡς Εὔδημος lovoosi.
+    Ἔστωσαν αἱ δοθεῖσαι δύο εὐθεῖαι αἵ AA, Γ᾿ δεῖ δὴ
+    τῶν AA, Γ δύο μέσας ἀνάλογον εὑρεῖν.
+
+    16. γεγράφϑω περὶ τὴν μείξονα τὴν AA κύκλος 0.4 B “12,
+    καὶ τῇ DL ἴση ἐνηρμόσϑω ἡ AB καὶ ἐκβληϑεῖσα συμ-
+    πιπτέτω τῇ and τοῦ A ἐφαπτομένῃ τοῦ κύκλου κατὰ τὸ
+
+    Il, παρὰ δὲ τὴν 1140 ἤχϑω ἡ BEZ, καὶ νενοήσϑω
+    ἡμικυλίνδριον ὀρϑὸν ἐπὶ τοῦ ABA ἡμικυκλίου, ἐπὶ δὲ.
+
+    20 τῆς AMA ἡμικύκλιον doddv ἐν τῷ τοῦ ἡμικυλινδρίου !
+    παραλληλογράμμῳ κείμενον" τοῦτο δὴ τὸ ἡμικύκλιον
+    περιαγόμενον ὡς ἀπὸ τοῦ A ἐπὶ τὸ B μένοντος τοῦ A
+    πέρατος τῆς διαμέτρου τεμεῖ τὴν κυλινδρικὴν ἐπιφάνειαν
+    ἐν τῇ περιαγωγῇ καὶ γράψει ἐν αὐτῇ γραμμήν τινα. πάλιν
+
+    3 δέ, ἐὰν τῆς AA μενούσης τὸ AIA τρίγωνον περι-
+    ἐνεχϑῇ …
+  translation: "Let AΔ and Γ be the two given lines; it is required to find two means in proportion between them. ... The half-cylinder, the surface traced by the semicircle on AΔ turned about A, and the cone traced by the triangle AΠΔ meet at a point K; then AΔ : AK = AK : AI = AI : AM, and AM equals Γ, so two means AK, AI have been found."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (similar right triangles, Eucl. III.31, III.35, VI.8, XI.19) Checked in Lean (OldestOpen.Listed.r1u05.c07_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c07
+  resolution: OldestOpen.Listed.r1u05.c07_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "OCR text; Diels's text (97d0fb1d20) consulted for letters Listed by one reader in December 2026; the attribution and the status have not been checked independently. Coordinates and the surface equations are a convention (see the file header); the condition c < a is the source's (Γ is laid as a chord in the circle on AΔ). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u05.c07_equiv)."

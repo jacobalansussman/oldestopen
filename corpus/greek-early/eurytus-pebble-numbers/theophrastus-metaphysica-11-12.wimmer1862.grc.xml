@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+
+      <titleStmt>
+        <title xml:lang="grc">Ἐκ τῶν μετὰ τὰ φυσικά</title>
+        <author>Theophrastus</author>
+        <editor>Friedrich Wimmer</editor>
+
+        <respStmt>
+          <resp>Published original versions of the electronic texts</resp>
+          <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>
+          <persName role="principal">Gregory Crane</persName>
+          <persName role="principal">Leonard Muellner</persName>
+          <persName role="principal">Bruce Robertson</persName>
+        </respStmt>
+
+        <respStmt>
+          <resp>Proofreading</resp>
+          <orgName>Mt. Allison University</orgName>
+          <persName>Kirsten Mason</persName>
+        </respStmt>
+
+        <respStmt>
+          <resp>CTS conversion</resp>
+          <orgName>Center for Hellenic Studies</orgName>
+          <persName>Michael Konieczny</persName>
+        </respStmt>
+      </titleStmt>
+
+      <publicationStmt>
+        <publisher>Open Greek and Latin</publisher>
+        <idno type="filename">tlg0093.tlg006.1st1K-grc1</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a
+            Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+        </availability>
+        <date>2020-08-19</date>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Theophrastus</author>
+            <title xml:lang="lat">Theophrasti Eresii opera quae supersunt omnia</title>
+            <editor>
+              <persName><name>Friedrich Wimmer</name></persName>
+            </editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date type="printing">1862</date>
+            </imprint>
+            <biblScope unit="volume">3</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/theophrastieresi03theouoft/page/150/mode/2up"
+            >Internet Archive</ref>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <editorialDecl>
+        <quotation marks="none"/>
+        <normalization>
+          <p/>
+        </normalization>
+        <correction>
+          <p>Lace 0.6.0. Lace copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison
+            University. Developed through the support of the <ref target="https://nbif.ca/en"
+              >NBIF</ref>.</p>
+        </correction>
+      </editorialDecl>
+      <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+        Architecture</p>
+
+      <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts sections</p>
+        </cRefPattern>
+      </refsDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+        <language ident="grc">Greek</language>
+      </langUsage>
+    </profileDesc>
+
+    <revisionDesc>
+      <change when="2020-08-19" who="Michael Konieczny">initial markup of new file</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (eurytus-pebble-numbers): Theophrastus, Metaphysics, OGL sections 11-12. Section 11 contains 'ὅπερ Ἀρχύτας ποτ᾽ ἔφη ποιεῖν Εὔρυτον διατιθέντα τινὰς ψήφους', 6a19-22 in the numbering of Ross and Fobes (1929); section 12 completes the sentence ('καθάπερ καὶ οἱ τὸ ἓν καὶ τὴν ἀόριστον δυάδα ποιοῦντες'). Greek text of F. Wimmer, Theophrasti Eresii opera quae supersunt omnia, vol. III (Leipzig: Teubner, 1862). Copied verbatim from OGL First1KGreek data/tlg0093/tlg006/tlg0093.tlg006.1st1K-grc1.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, edition div) are copied from source lines 98, 99 and 100, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+  <text>
+    <body>
+      <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0093.tlg006.1st1K-grc1">
+<!-- source lines 195-218 -->
+        <div type="textpart" subtype="section" n="11">
+          <p>τόδε δ᾽ ἄν τις ἴσως ἀπορήσειε πρὸς αὐτὸν τὸν πρῶτον οὐρανὸν ἀναφέρων πότερον ἡ
+            περιφορὰ τῆς οὐσίας ἐστὶν αὐτοῦ καὶ ἅμα τῷ πεπαῦσθαι φθείροιτ᾽ ἂν, ἢ εἴπερ ἐφέσει τινὶ
+            καὶ ὀρέζει κατὰ συμβεβηκὸς· εἰ μὴ ἄρα σύμφυτον αὐτῷ τὸ ὀρέγεσθαι καὶ οὐδὲν κωλύει
+            τοιαῦτ᾽ ἄττα τῶν ὄντων ὑπάρχειν. ἴσως δ᾽ ἂν εἴη καὶ ἀφελόντα τὴν ὄρεξιν ὑπὲρ αὐτῆς τῆς
+            κινήσεως ἀπορεῖν εἰ ἀφαιρεθεῖσα φθείροι <del>ἂν</del> τὸν οὐρανόν. καὶ τοῦτο μὲν ὥσπερ ἑτέρων
+            λόγων. ἀπὸ δ᾽ οὐν ταύτης ἢ τούτων τῶν ἀρχῶν ἀξιώσειεν ἄν τις. τάχα δὲ καὶ ἀπὸ τῶν ἄλλων
+            ἀρ<add>χῶν</add> ἄν τις τιθῆται τὰ ἐφεξῆς εὐθὺς ἀποδιδόναι <pb
+              facs="hvdPERIOD32044038411104_0192"/>καὶ μὴ μέχρι του προελθόντα παύεσθαι· τοῦτο γὰρ
+            τελέου καὶ φρονοῦντος, ὅπερ Ἀρχύτας ποτ᾽ ἔφη ποιεῖν Εὔρυτον διατιθέντα τινὰς ψήφους.
+            λέγειν γὰρ ὡς ὅδε μὲν ἀνθρώπου ὁ ἀριθμὸς, ὅδε δὲ ἵππου, ὅδε δ᾽ ἄλλου τινὸς τυγχάνει. νῦν
+            δ᾽ οἵ γε πολλοὶ μέχρι τινὸς ἐλθόντες καταπαύονται. </p>
+        </div>
+
+        <div type="textpart" subtype="section" n="12">
+          <p>καθάπερ καὶ οἱ τὸ ἓν καὶ τὴν ἀόριστον δυάδα ποιοῦντες. τοὺς γὰρ ἀριθμοὺς γεννήσαντες
+            καὶ τὰ ἐπίπεδα καὶ τὰ σώματα σχεδὸν τἆλλα παραλείπουσι πλὴν ὅσον ἐφαπτόμενοι καὶ τοσοῦτο
+            μόνον δηλοῦντες ὅτι τὰ μὲν ἀπὸ τῆς ἀορίστου δυάδος οἷον τόπος καὶ κενὸν καὶ ἄπειρον, τὰ
+            δ᾽ ἀπὸ τῶν ἀριθμῶν καὶ τοῦ ἑνὸς οἷον ψυχὴ καὶ ἄλλ᾽ ἄττα, χρόνον δ᾽ἅμα καὶ οὐρανὸν καὶ
+            ἕτερα δὴ πλείω· τοῦ δ᾽ οὐρανοῦ πέρι καὶ τῶν λοιπῶν οὐδεμίαν ἔτι ποιοῦνται μνείαν.
+            ὡσαύτως δ᾽ οὐδὲ οἱ περὶ Σπεύσιππον οὐδὲ τῶν ἄλλων οὐθεὶς πλὴν Ξενοκράτης· οὗτος γὰρ
+            ἀπόντα πως περιτίθησι περὶ τὸν κόσμον ὁμοίως αἰσθητὰ καὶ νοητὰ καὶ μαθηματικὰ καὶ ἔτι
+            δὴ τὰ θεῖα. </p>
+        </div>
+</div>
+</body>
+</text>
+</TEI>

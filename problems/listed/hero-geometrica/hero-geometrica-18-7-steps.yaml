@@ -1,0 +1,32 @@
+id: "hero-geometrica-18-7-steps"
+title: "Working: Semicircle of height 7: area 7 x 7 x 11 / 7 = 77; from arc 22: 22 x 22 x 7 / 44 = 77; from base 14 …"
+statement: "Each of these steps, as the text states it, holds: (1) 11 x 49 = 539 [11*49 = 539] (18.7); (2) 1/7 x 539 = 77 [539/7 = 77] (18.7); (3) 22 x 22 = 484 [22*22 = 484] (18.8); (4) 7 x 484 = 3388 [7*484 = 3388] (18.8); (5) 1/44 x 3388 = 77 [3388/44 = 77] (18.8); (6) 14 x 7 = 98 [14*7 = 98] (18.9); (7) (1/7 + 1/14) x 98 = 21 [(1/7 + 1/14)*98 = 21] (18.9); (8) 98 - 21 = 77 [98 - 21 = 77] (18.9)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "18.7-10 (p. 354)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 18.7-10 (p. 354). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn du aber den Flächen-  Aus der Hóhe allein den\n  inhalt auch aus der Höhe  Flächeninhalt des Halbkreises\n  finden willst, mache so: 7 zu finden. Mache so: 7 der\n  Fuß der Höhe x 7 — 49  Hóhe »« 7 — 49, 11 »« 49\n  Fuß, 11 2« 49 Fuß — 539 5 = 539, 1 x 539 = 77; so\n  Fuß, + x 539 = 77 Fuß.  groß der Flächeninhalt.\n  Aus dem Umkreis allein den Flächeninhalt des Halbkreises\n|,  zu finden. Mache so: 22 des Umkreises >< 22 — 484,\n|5 7 >< 484 — 3388, 1 > 3388 — 77; so groß der Flüchen-\n  ^  inhak.\n  Zu finden dessen Flücheninhalt aus der Grundlinie und\n  der Höhe. Mache so: 14 der Grundlinie X 7 der Höhe\n*  =98, (4 +5)x98 — 21, 98— 21 — 77; so viel der\n10e Flächeninhalt des Hálbkreises."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r120_steps_true)."
+  year: null
+  note: "Problem: Semicircle of height 7: area 7 x 7 x 11 / 7 = 77; from arc 22: 22 x 22 x 7 / 44 = 77; from base 14 and height 7: 98 - 98 x 3/14 = 77."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r120_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r120_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

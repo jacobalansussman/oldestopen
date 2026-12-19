@@ -1,0 +1,47 @@
+id: quintilian-institutio-oratoria-geometry-passage-39
+title: Must places with equal bounding lines enclose equal space?
+statement: It is not true that any two strictly convex polygons of equal perimeter enclose equal areas.
+kind: yes-no
+date:
+  earliest: 92
+  latest: 96
+  note: Composition date of the text (catalog quintilian-institutio-oratoria-geometry-passage). Written after Quintilian's retirement from teaching and published before the death of Domitian (96 CE).
+source:
+  text: quintilian-institutio-oratoria-geometry-passage
+  author: Marcus Fabius Quintilianus
+  work: Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy)
+  locus: I.10.39-40
+  citation: "Quintilian, Institutio oratoria I.10.34-49 (geometry and the isoperimetric fallacy), I.10.39-40. Edition named in the catalog: Radermacher, L. (ed.) M. Fabi Quintiliani Institutionis oratoriae libri XII. Leipzig: Teubner, 1907-1935 (only pars prior, 1907, books I-VI, which holds this passage, is public domain; pars secunda, 1935, is not)."
+  witness: Carolingian manuscripts (9th century onward); a complete text was found by Poggio at St Gall in 1416.
+  original: |-
+    falsa quoque veris similia geometrica ratione deprehendit.
+     fit hoc et in numeris per quasdam, quas ψευδογραφίας vocant, quibus pueri ludere
+     solebamus. sed alia maiora sunt. nam quis non ita
+     proponenti credat?
+     quorum locorum extremae lineae
+     eandem mensuram colligunt, eorum spatium quoque, quod iis lineis
+     continetur, par sit necesse est.
+
+    [section 40]
+
+     at id falsum est. nam plurimum refert, cuius sit
+     formae ille circuitus; reprehensique a geometris sunt historici, qui
+     magnitudinem insularum satis significari navigationis ambitu
+     crediderunt. nam ut quaeque forma perfectissima ita
+     capacissima est.
+  translation: "Who would not believe one who proposes: of places whose bounding lines add up to the same measure, the space enclosed by those lines must also be equal? But that is false; for it matters greatly what form that circuit has, and historians have been censured by geometers for believing the size of islands sufficiently shown by the length of the voyage round them."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, by the counterexamples of I.10.42-44 Checked in Lean (OldestOpen.Listed.r3u32.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u32.c37
+  resolution: OldestOpen.Listed.r3u32.c37_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Figures taken as rectangles, as in Quintilian's own examples (I.10.42-44). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main limited 'places' to rectangles from later examples; the refuted proposition is about any places (R3, R17); now over convex polygons as blind. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u32.c37_equiv)."

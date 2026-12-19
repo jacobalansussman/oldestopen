@@ -1,0 +1,32 @@
+id: "papyrus-carlsberg-9-table-1-steps"
+title: "Working: For each of the 25 years of the cycle, the civil dates (day numbers) on which lunar months begin in …"
+statement: "Each of these steps, as the text states it, holds: (1) year 1: 1 30 29 28 27 26 [1 - 1 + 30 = 30] (year 1); (2) year 2: 20 19 18 17 16 15 [1 - 11 + 30 = 20] (year 2); (3) year 3: 9 8 7 6 5 4 [20 - 11 = 9] (year 3); (4) year 4: 28 27 26 25 24 23 [9 - 11 + 30 = 28] (year 4); (5) year 5: 18 17 16 15 14 13 [28 - 10 = 18] (year 5); (6) year 6: 7 6 5 4 3 2 [18 - 11 = 7] (year 6); (7) year 7: 26 25 24 23 22 21 [7 - 11 + 30 = 26] (year 7); (8) year 8: 15 14 13 12 11 10 [26 - 11 = 15] (year 8); (9) year 9: 4 3 2 1 30 29 [15 - 11 = 4] (year 9); (10) year 10: 24 23 22 21 20 19 [4 - 10 + 30 = 24] (year 10); (11) year 11: 13 12 11 10 9 8 [24 - 11 = 13] (year 11); (12) year 12: 2 1 30 29 28 27 [13 - 11 = 2] (year 12); (13) year 13: 21 20 19 18 17 16 [2 - 11 + 30 = 21] (year 13); (14) year 14: 10 9 8 7 6 5 [21 - 11 = 10] (year 14); (15) year 15: 30 29 28 27 26 25 [10 - 10 + 30 = 30] (year 15); (16) year 16: 19 18 17 16 15 14 [30 - 11 = 19] (year 16); (17) year 17: 8 7 6 5 4 3 [19 - 11 = 8] (year 17); (18) year 18: 27 26 25 24 23 22 [8 - 11 + 30 = 27] (year 18); (19) year 19: 16 15 14 13 12 11 [27 - 11 = 16] (year 19); (20) year 20: 6 5 4 3 2 1 [16 - 10 = 6] (year 20); (21) year 21: 25 24 23 22 21 20 [6 - 11 + 30 = 25] (year 21); (22) year 22: 14 13 12 11 10 9 [25 - 11 = 14] (year 22); (23) year 23: 3 2 30 29 28 [14 - 11 = 3] (year 23); (24) year 24: 22 21 20 19 18 17 [3 - 11 + 30 = 22] (year 24); (25) year 25: 12 11 10 9 8 7 [22 - 10 = 12] (year 25)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: 200
+  note: "Composition date of the text (catalog papyrus-carlsberg-9). The papyrus was written in the second century CE, but the scheme it records is older: Parker argued that it was devised around the mid fourth century BCE (perhaps with a first cycle beginning in 357/356 BCE), and a Greek papyrus dated 180 BCE (P. Ryl. IV 589) proves that a 25-year cycle was in use …"
+source:
+  text: "papyrus-carlsberg-9"
+  author: null
+  work: "Papyrus Carlsberg 9 (25-year lunar cycle scheme)"
+  locus: "Pap. Carlsberg 9, whole cycle (Parker 1950, Table 3)"
+  citation: "Papyrus Carlsberg 9 (25-year lunar cycle scheme), Pap. Carlsberg 9, whole cycle (Parker 1950, Table 3). Edition named in the catalog: Neugebauer, O., and A. Volten. 'Untersuchungen zur antiken Astronomie IV: Ein demotischer astronomischer Papyrus (Pap. Carlsberg 9).' Quellen und Studien zur Geschichte der Mathematik, Astronomie und Physik, Abt. B, 4 (1938) 383-406, pl. 1. Read in parker-1950-calendars-of-ancient-egypt.saoc26.pdf.txt."
+  witness: "The papyrus itself, of the second century CE."
+  original: "TABLE 3\n  THE 25-YEAR CYCLE AS GIVEN IN PAP. CARLSBERG 9\n\n  PRT  SMW\n  Months: I  II  III  IIII  I  II  III  IIII  I  II  III  IIII\n  Year  1  1  30  29  28  27  26\n  2  20  19  18  17  16  15\n  3  9  8  7  6  5  4\n  4  28  27  26  25  24  23\n  5  18  17  16  15  14  13\n  6  7  6  5  4  3  2\n  7  26  25  24  23  22  21\n  8  15  14  13  12  11  10\n  9  4  3  2  1  30  29\n  10  24  23  22  21  20  19\n  11  13  12  11  10  9  8\n  12  2  1  30  29  28  27\n  13  21  20  19  18  17  16\n  14  10  9  8  7  6  5\n  15  30  29  28  27  26  25\n  16  19  18  17  16  15  14\n  17  8  7  6  5  4  3\n  18  27  26  25  24  23  22\n  19  16  15  14  13  12  11\n  20  6  5  4  3  2  1\n  21  25  24  23  22  21  20 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.PapyrusCarlsberg9.r003_steps_true)."
+  year: null
+  note: "Problem: For each of the 25 years of the cycle, the civil dates (day numbers) on which lunar months begin in the 2nd and 4th months of each season."
+lean:
+  statement: "OldestOpen.Calc.PapyrusCarlsberg9.r003_steps"
+  resolution: "OldestOpen.Calc.PapyrusCarlsberg9.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "25 rows of 6 entries. Within a year each entry is one less than the one before (1 is followed by 30). Year to year the first entry falls by 11 (mod 30), by 10 in years 5, 10, 15, 20, 25 (and 12 -> 1 back to year 1). eq gives the first-entry step for each year (year 1: within-row wrap 1 -> 30). Year 23 has only 5 entries in the OCR (3 2 30 29 28); the 1 is apparently lost in the OCR. Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

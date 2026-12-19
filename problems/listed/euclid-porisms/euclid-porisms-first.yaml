@@ -1,0 +1,35 @@
+id: euclid-porisms-first
+title: If lines from two given points meet on a given line, and one cuts a given line, does the other cut another line in a given ratio?
+statement: "For every data set S: if A, B, E and two lines L, M (E on M, A,B off L, A off M, L≠M) are constructible from S, then there are a line N and a point F on it, constructible from S (N≠M, B off N), and a ratio k of two lengths between constructible points, such that for every P on L, with AP meeting M at X and BP meeting N at Y, FY = k·EX."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-porisms). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-porisms
+  author: Euclid
+  work: Euclid, Porisms (lost)
+  locus: Pappus VII.13 (Heiberg fr. 5, p. 240-241)
+  citation: "Euclid, Porisms (lost), Pappus VII.13 (Heiberg fr. 5, p. 240-241). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, 3 vols. Berlin, 1876-1878. Read in fragmenta-4-6-porismata.heiberg-1916.grc.xml."
+  witness: Pappus, Collection VII (c. 320 CE), in his account of the 'Treasury of Analysis', with a general description, the enunciation of porisms by type, and 38 lemmas; Proclus, In Euclidem (5th century CE), on the meaning of 'porism'.
+  original: |-
+    ἐὰν ἀπὸ δύο δεδομένων σημείων πρὸς θέσει δεδομένην
+     εὐθεῖαι
+     κλασθῶσιν, ἀποτέμνῃ δὲ μία ἀπὸ θέσει
+  translation: "If from two given points straight lines are inflected to a straight line given in position, and one cuts off from a straight line given in position ... [the source breaks off here; Pappus goes on: '(a segment) toward a given point on it, the other also will cut off from another (a segment) having a given ratio']."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: 'Ground given by the reader: proof reconstructed by Simson (1723/1776) via Pappus lemma 1; exact reading of "given" disputed (Hogendijk 1987)'
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u06.c14
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Greek continues on p. 241 (3d21cbf1f1-1of1.txt lines 8-10) Listed by one reader in December 2026; the attribution and the status have not been checked independently. Simson's reading of the porism. Left unproved (it holds: Y ↦ Z is a projectivity, and N is taken parallel so that it becomes affine). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main only asserted that some line, point and ratio exist; the porism says they are given, so they must be constructible from the data (R14). Not proved or refuted (projective argument with constructibility, heavy). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u06.c14_equiv)."

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Symposiacs</title>
+<author>Plutarch</author>
+       <editor>William W. Goodwin</editor>
+       <editor role="translator">Thomas Creech</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+       	<resp>Prepared under the supervision of</resp>
+       	<name>Lisa Cerrato</name>
+       	<name>Rashmi Singhal</name>
+       	<name>Bridget Almas</name>
+       	<name>Angelia Hanhardt</name>
+       	<name>Michael Konieczny</name>
+       </respStmt>
+       <funder n="org:NEH">The National Endowment for the Humanities</funder>
+ <respStmt>
+  <persName>Lucy Parr</persName>
+  <orgName>Center for Hellenic Studies</orgName>
+  <resp>CTS conversion</resp>
+ </respStmt>
+			</titleStmt>
+			<publicationStmt>
+       <publisher>Trustees of Tufts University</publisher>
+       <pubPlace>Medford, MA</pubPlace>
+       <authority>Perseus Project</authority>
+       <date type="release" when="2010-12-13">Perseus 4.0</date>
+			 <idno type="filename">tlg0007.tlg112.perseus-eng2.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+       <biblStruct>
+       	<monogr>
+       		<author>Plutarch</author>
+       		<title>Plutarch's Morals.</title>
+       		<respStmt>
+       			<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+       			<name>William W. Goodwin, PH. D.</name>
+       		</respStmt>
+       		<imprint>
+       			<pubPlace>Boston</pubPlace>
+       			<publisher>Little, Brown, and Company</publisher>
+       			<pubPlace>Cambridge</pubPlace>
+       			<publisher>Press of John Wilson and Son</publisher>
+       			<date>1874</date>
+       		</imprint>
+       		<biblScope unit="volume">3</biblScope>
+       	</monogr>
+       	<ref target="https://archive.org/details/plutarchsmoralst03plutuoft/page/196">The Internet Archive</ref>
+       </biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+       <quotation marks="none"/>
+       <correction status="high" method="silent">
+       	<p>optical character recognition</p>
+       </correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+       CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+       <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+       	<p>This pointer pattern extracts book, chapter and section.</p>
+       </cRefPattern>
+       <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+       	<p>This pointer pattern extracts book and chapter.</p>
+       </cRefPattern>
+       <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+       	<p>This pointer pattern extracts book.</p>
+       </cRefPattern>
+			</refsDecl>
+			<!-- <refsDecl doctype="TEI.2">
+       <state unit="section"/> -->
+			<!--<refsDecl doctype="TEI.2">
+       
+       </refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+		        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		      </citeStructure>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+       <language ident="eng">English</language>
+       <language ident="grc">Greek</language>
+       <language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Symposiacs VIII, Question II, section 1, in the translation of Thomas Creech revised by W. W. Goodwin (Plutarch s Morals, 1874-1878). Source lines 470-471 copied verbatim (470 is the question head) from canonical-greekLit tlg0007.tlg112.perseus-eng2.xml, inside the source teiHeader and wrapper tags. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2" type="translation" xml:lang="eng">
+       <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2" n="8">
+      <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8" n="2">
+     <head>Question II. <lb/> WHAT IS PLATO’S MEANING, WHEN HE SAYS THAT GOD ALWAYS PLAYS THE GEOMETER? <lb/> DIOGENIANUS, TYNDARES, FLORUS, AUTOBULUS.</head>
+<!-- source lines 471-471 -->
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.2" n="1"><p rend="indent">SILENCE following this discourse, Diogenianus began and said: Since our discourse is about the Gods, shall we, especially on his own birthday, admit Plato to the conference, and enquire upon what account he says (supposing it to be his sentence) that God always plays the geometer? I said that this sentence was not plainly set down in any of his books; yet there are good arguments that it is his, and it is very much like his expression. Tyndares presently subjoining said: Perhaps, Diogenianus, you imagine that this sentence intimates some curious and difficult speculation, and not that which he hath so often mentioned, when he praiseth geometry as a science that takes off men from sensible objects, and makes them apply themselves to the intelligible and eternal Nature, the contemplation of which is the end of philosophy, as a view of the mysteries of initiation into holy rites. For the nail of pain and pleasure, that fastens the soul to the body, seems to do us the greatest mischief, by making sensible things more powerful over us than intelligible, and by forcing the understanding <pb xml:id="v.3.p.403"/> to determine rather according to passion than reason. For the understanding, being accustomed by the vehemency of pain or pleasure to be intent on the mutable and uncertain body, as if it really and truly were, grows blind as to that which really is, and loses that instrument and light of the soul, which is worth a thousand bodies, and by which alone the Deity can be discovered. Now in all sciences, as in plain and smooth mirrors, some marks and images of the truth of intelligible objects appear, but in geometry chiefly; which, according to Philo, is the chief and principal of all, and doth bring back and turn the understanding, as it were, purged and gently loosened from sense. And therefore Plato himself dislikes Eudoxus, Archytas, and Menaechmus for endeavoring to bring down the doubling the cube to mechanical operations; for by this means all that was good in geometry would be lost and corrupted, it falling back again to sensible things, and not rising upward and considering immaterial and immortal images, in which God being versed is always God.</p></div>
+</div></div></div></body></text>
+</TEI>

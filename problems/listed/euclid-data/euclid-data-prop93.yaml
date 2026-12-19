@@ -1,0 +1,43 @@
+id: euclid-data-prop93
+title: In a circle given in magnitude, with a chord cutting off a segment with a given angle that is bisected, is the ratio of the sum of the sides to the bisector given, and the rectangle of that sum and the bisector's lower part?
+statement: In two equal circles, if angles BAC, B'A'C' in segments are equal and bisected by AD, A'D' meeting the chords at E, E' and the circles at D, D', then (AB+AC)/AD and (AB+AC)*ED are the same in both figures.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 93 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 93 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν εἰς κύκλον δεδομένον τῷ μεγέθει εὐθεῖα γραμμὴ
+
+     ἀχθῇ ἀπολαμβάνουσα τμῆμα δεχόμενον γωνίαν δοθεῖ-
+    σαν, καὶ ἡ ἐν τῷ τμήματι γωνία δίχα τμηθῇ, συν-
+    αμφότεροι αἱ τὴν δεδομένην γωνίαν περιέχουσαι πρὸς
+    τὴν δίχα τέμνουσαν τὴν γωίαν λόγον ἕξουσι δεδο-
+    μένον, καὶ τὸ ὑπὸ συναμφοτέρου τῶν τὴν δεδομένην
+
+     γωνίαν περιεχουσῶν εὐθειῶν καὶ τῆς κάτω ἀπολαμβανο-
+    μένης ἀπὸ τῆς δίχα τεμνούσης τὴν γωνίαν πρὸς τῇ
+    περιφερείᾳ δοθὲν ἔσται.
+  translation: If in a circle given in magnitude a straight line is drawn cutting off a segment containing a given angle, and the angle in the segment is bisected, the sum of the lines containing the given angle will have a given ratio to the bisector, and the rectangle contained by that sum and the part of the bisector cut off below towards the circumference will be given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 93 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u04.c12_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u04.c12
+  resolution: OldestOpen.Listed.r2u04.c12_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved through Ptolemy, Stewart and the intersecting chords theorem: ratio = BC/BD, product = BC*BD. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content: main also states 2∠BAD = ∠BAC and D distinct from B, C, which follow from E between B and C; conversion needs angle addition, left (R10). A fresh independent statement is still needed.'

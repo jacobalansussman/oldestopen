@@ -1,0 +1,38 @@
+id: jiuzhang-suanshu-rule-huantian-milu
+title: Does the precise method with fractions give the annulus area?
+statement: If the circumferences are a₁+n₁/d₁, a₂+n₂/d₂ and the width a₃+n₃/d₃, the annulus area is ((C₁d₂ + C₂d₁)/2 · W)/(d₁d₂d₃), and also ((C₂d₁ − C₁d₂)/2 + C₁d₂) · W/(d₁d₂d₃), where Cᵢ = aᵢdᵢ+nᵢ, W = a₃d₃+n₃.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 38
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 38. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    密率術曰置中外周步數分母子各居其
+    　　下母互乘子分母相乘通全步內分子并
+    　　而半之又可以中周減外周餘半之以益
+    　　中周徑亦通分內子以乘周爲實分母相
+    　　乘爲法除之爲積步餘積步之分等數約
+    　　之以畝法除之卽畝數也
+  translation: "Precise method: set out the circumferences with their denominators and numerators; cross-multiply numerators by denominators, multiply the denominators; convert the whole bu; add and halve (or subtract the inner from the outer, halve, add to the inner); convert the width likewise and multiply by the circumference for the dividend; the product of denominators is the divisor; divide for the bu; reduce the remainder; divide by the mu-measure for the mu."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u44.c09_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c09
+  resolution: OldestOpen.Listed.r3u44.c09_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Reducing the remainder and converting to mu (÷240) are unit bookkeeping and are not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u44.c09_equiv)."

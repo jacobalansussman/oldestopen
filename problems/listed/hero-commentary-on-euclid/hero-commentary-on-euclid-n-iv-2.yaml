@@ -1,0 +1,53 @@
+id: hero-commentary-on-euclid-n-iv-2
+title: Must the line making the angle dze at a fall inside the angle tab?
+statement: If H-A-T is a straight line (A strictly between), B != A, DEZ a triangle and angle HAB = angle DEZ, then angle DZE < angle TAB.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 140.6-141.8
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 140.6-141.8. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Secunde figure?) secundum Yrını intentionem taliter
+    invenitur opponi. Et hoc est, quia nos fecimus angulum hab
+    equalem angulo dez,
+    ergo iam scivimus,
+    10 quod portio agb re-
+    cipit angulum equa-
+    lem angulo dez: ergo
+    si fecerimus supra
+    punctum a linee ht
+    15 angulum equalem an-
+    gulo dze, et linea,
+    que perfecerit angu-
+    lum, | cooperuerit
+
+    lineam ab, non pervenerit in circulo triangulus. Dico ergo,
+    30 quod angulus factus est angulus tab: ergo duo anguli hab,
+    bat sunt equales duobus angulis dez, dze. Sed coniunctio
+    duorum angulorum hab, tab est equalis coniunctioni duo-
+    rum rectorum angulorum, et ipsi sunt equales coniunctioni
+    duorum angulorum dez, dze: ergo duo angulorum tri-
+    25 anguli sunt equale …
+  translation: If at the point a on the line ht we make an angle equal to the angle dze, and the line completing the angle covers the line ab, then the two angles hab, tab are equal to the two angles dez, dze; but hab, tab together are two right angles, so two angles of a triangle would equal two right angles, which is impossible, since I.17 shows any two angles of a triangle are less than two right angles. If the line making the angle falls outside ab, the two angles hab, tag exceed two right angles, which is more impossible.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Elements I.17) Checked in Lean (OldestOpen.Listed.r4u06.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c28
+  resolution: OldestOpen.Listed.r4u06.c28_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The reductio is stated as the positive inequality it proves. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same content; blind quantifies over a line ag on b's side with angle tag = dze. Main to blind is direct; blind to main needs constructing such g (a rotation), not done. A fresh independent statement is still needed."

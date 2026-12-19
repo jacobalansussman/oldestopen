@@ -1,0 +1,42 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-24-rule
+title: Is the area of every equilateral dodecagon found by multiplying the side by itself 10 times, taking away the side 8 times, and halving?
+statement: "Every regular 12-gon (centre, circumradius r > 0, phase) with side s has area (10s^2-8s)/2 (refuted by scaling: area is quadratic in s, the formula is not)."
+kind: yes-no
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §24
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §24. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    $ 24. Omnis duodecagonus aequis habetur lateribus, cuius latus
+    in se multiplico et iterum decies duco. ipsa aera octies ducta deduco.
+    dimidiam partem sumo. duodecagonum dico. (Figur 44.) Si fuerit duo-
+  translation: Every dodecagon has equal sides. I multiply the side by itself and again make it ten times; the side taken eight times I take away; I take half. I call it the dodecagon.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: this is not the area of a regular 12-gon; for k >= 7 it is the polygonal number Checked in Lean (OldestOpen.Listed.r4u10.c19_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c19
+  resolution: OldestOpen.Listed.r4u10.c19_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The rule gives the 12-gonal number, not an area. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Both state the same regular-polygon rule; main's walking-vertex encoding was replaced by half a's centre/circumradius encoding (same meaning) so the equivalence goes through; the area formula is the polygonal number, a real mistake (R11, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r4u10.Fidelity.c19_equiv)."

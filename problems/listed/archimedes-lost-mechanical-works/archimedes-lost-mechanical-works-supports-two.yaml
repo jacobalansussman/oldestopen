@@ -1,0 +1,36 @@
+id: archimedes-lost-mechanical-works-supports-two
+title: Does a uniform load on two end columns put half on each?
+statement: For a uniform beam of length L>0 and weight W>0 on columns at its ends, any loads R1,R2 >= 0 with R1+R2 = W and R2*L = W*L/2 are R1 = R2 = W/2.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-lost-mechanical-works). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-lost-mechanical-works
+  author: Archimedes of Syracuse
+  work: Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports)
+  locus: Heron Mech. I.26
+  citation: "Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports), Heron Mech. I.26. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878. Read in nix-schmidt-1900-heron-opera-vol2-1.pdf.txt."
+  witness: "Archimedes's own citations (Method, Lemma 10; On Floating Bodies II.2: 'proved in the Equilibriums'); Heron, Mechanics I.24, I.25, I.32 (1st century CE, Arabic version; I.24 cites Archimedes on centres of gravity and his 'Schriften über das Gleichgewicht', Nix pp. 62-64); Pappus, Collection VIII (c. 320 CE, p. 1068 Hultsch); Simplicius on Aristotle's De caelo (6th century)."
+  original: |-
+    26 Es liege also eine gleichmüísig dicke und gleichmäfsig
+    dichte Last, «8, auf Säulen. Sie liege auf zwei Säulen,
+    nämlich ay und 80; so trifft jede der beiden Säulen ay, 30
+    Bd die Hälfte der Last αβ Sei nun noch eine dritte
+  translation: Let a uniformly thick and uniformly dense load αβ lie on columns, on two columns αγ and βδ; then each of the two columns αγ, βδ bears half the load αβ.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: symmetry / law of the lever Checked in Lean (OldestOpen.Listed.r3u08.c31_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c31
+  resolution: OldestOpen.Listed.r3u08.c31_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main stated an iff; the source asserts only that each column bears half (R4). Rewrote as the one direction, proved, equivalence via computing the uniform-density integrals. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u08.Fid.c31_equiv).'

@@ -1,0 +1,43 @@
+id: euclid-i-prop-20
+title: "In any triangle, are two sides taken together in any manner greater than the remaining one?"
+statement: |
+  In any triangle ABC, any two sides taken together are greater than the remaining one: BA + AC > BC, AB + BC > AC
+  and BC + CA > AB.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.20"
+  citation: "Euclid, Elements I.20, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 20, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    παντὸς τριγώνου αἱ δύο πλευραὶ τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι.
+  translation: |
+    In any triangle two sides taken together in any manner are greater than the remaining one.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is Heath's translation; πάντῃ μεταλαμβανόμεναι is every pair, and Euclid's setting-out names all
+    three.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.20 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), from I.5, I.19 and Common Notion 5."
+  year: null
+  note: |
+    Euclid produces BA to D with AD = AC and takes from the figure that A lies inside the angle BCD, a betweenness
+    step he does not justify. The Lean proof uses the equality case of the triangle inequality in ℝ²: equality would
+    put the three points in a straight line.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop20
+  resolution: OldestOpen.Euclid.BookI.Prop20_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  'Greater' is strict, which needs the triangle to be non-degenerate; the non-strict inequality holds for any three
+  points.

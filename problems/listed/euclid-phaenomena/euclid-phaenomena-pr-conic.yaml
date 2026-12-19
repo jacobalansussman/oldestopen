@@ -1,0 +1,41 @@
+id: euclid-phaenomena-pr-conic
+title: Is the section of a cone or cylinder by a plane not parallel to the base always an ellipse?
+statement: Claims that every plane not parallel to the base (missing the cone's apex, not parallel to the cylinder's axis) cuts a right cone in an ellipse and a right cylinder in an ellipse; refuted (the cone gives hyperbolas and parabolas).
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-phaenomena). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-phaenomena
+  author: Euclid
+  work: Euclid, Phaenomena
+  locus: pref.
+  citation: "Euclid, Phaenomena, pref.. Edition named in the catalog: Menge, H. (ed.) Phaenomena et scripta musica. Euclidis opera omnia vol. VIII. Leipzig: Teubner, 1916. Read in phaenomena.menge-1916.grc.xml."
+  witness: Two recensions. The best manuscript of the later recension (b) is Vatican, Vat. gr. 204 (10th century); the best of the older recension (a) is Vienna, Vind. gr. XXXI.13 (12th century).
+  original: |-
+    ἐὰν γὰρ κῶνος ἢ κύλινδρος ἐπιπέδῳ τμηθῇ μὴ παρὰ τὴν
+     βάσιν, ἡ τομὴ γίγνεται ὀξυγωνίου κώνου τομή, ἥτις ἐστὶν ὁμοία θυρεῷ. δῆλον
+  translation: For if a cone or a cylinder is cut by a plane not parallel to the base, the section becomes a section of an acute-angled cone, which is like a shield.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: for a cone the section may be a parabola or hyperbola (Apollonius, Conics I.11-13); true for a cylinder Checked in Lean (OldestOpen.Listed.r3u05.c35_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u05.c35
+  resolution: OldestOpen.Listed.r3u05.c35_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted by the cone: the plane z = x + 1 cuts the cone x^2 + y^2 = z^2, z >= 0 in an unbounded parabola, which is no ellipse. The cylinder half is true. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Main excludes degenerate sections (apex, planes parallel to the cylinder axis) as R1 requires; blind includes them and drops foci in the plane. Both false (R1). A fresh independent statement is still needed.'

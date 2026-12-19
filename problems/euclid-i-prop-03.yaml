@@ -1,0 +1,43 @@
+id: euclid-i-prop-03
+title: "Given two unequal straight lines, can a straight line equal to the less be cut off from the greater?"
+statement: |
+  Given two unequal straight lines, AB and C₁C₂ with C₁C₂ less than AB, a straight line equal to the less can be cut
+  off from the greater: there is a point E on the segment AB, constructible with straightedge and compass from A, B,
+  C₁ and C₂, with AE = C₁C₂.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.3"
+  citation: "Euclid, Elements I.3, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 3, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    δύο δοθεισῶν εὐθειῶν ἀνίσων ἀπὸ τῆς μείζονος τῇ ἐλάσσονι ἴσην εὐθεῖαν ἀφελεῖν.
+  translation: |
+    Given two unequal straight lines, to cut off from the greater a straight line equal to the less.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    δύο δοθεισῶν εὐθειῶν ἀνίσων ἀπὸ τῆς μείζονος τῇ ἐλάσσονι ἴσην εὐθεῖαν ἀφελεῖν translates to the statement
+    exactly.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.3 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid places AD equal to the less line at A (I.2) and cuts AB with the circle with centre A through D; that the
+    circle meets AB between A and B is read off the figure. In ℝ² it follows from AD < AB.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop03
+  resolution: OldestOpen.Euclid.BookI.Prop03_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The piece is cut off at the end A, as in Euclid's proof (ἀφῄρηται ἡ ΑΕ). The enunciation does not fix the end; the
+  statement with A implies the looser reading (some part of AB equal to the less).

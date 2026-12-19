@@ -1,0 +1,64 @@
+id: bm-13901-12-error-1
+title: "Is 0;10 50 times 0;10 50 equal to 0;01 57 46 40?"
+statement: |
+  As the tablet reads (obv. ii 29-30): 0;10 50 × 0;10 50 = 0;01 57 46 40, that is, 13/72 × 13/72 = 53/1620.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 12, obv. ii 29-30"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 29-30 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 29. ⸢ba⸣-ma-at 21.40 te-he-pe-ma 10.50 u₃ 10.50 tu-uš-ta-kal
+    o ii 30. 1.57.21!(46).40-E …
+  translation: |
+    You break off half of 0;21 40 and you combine 0;10 50 and 0;10 50. It is 0;01 57 «46» <21> 40. …
+  emendation: |
+    Robson transliterates 1.57.21!(46).40: the tablet has 46, which she corrects to 21 (translation «46» <21>).
+    Høyrup (Algebra in Cuneiform, 2017, App. B, p. 135) reads 21{+25}. The tablet's 46 is formalized.
+  attribution: word-for-word
+  attribution_note: |
+    Translated as the tablet reads, 'you combine 0;10 50 and 0;10 50: 0;01 57 46 40' is the statement, with
+    'combine' the standard verb for multiplying.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P12Error1_false): 0;10 50 × 0;10 50 = 0;01 57 21 40
+    (169/5184), not 0;01 57 46 40 (53/1620). E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition
+    consulted, marks the tablet's 46 as an error for 21, and J. Høyrup, Algebra in Cuneiform (Berlin: Edition Open
+    Access, 2017), p. 73 n. 8, explains it.
+  year: null
+  note: |
+    The tablet's value is false at every consistent placement of the sexagesimal point. The arithmetic is settled by
+    direct computation, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P12Error1
+  resolution: OldestOpen.BM13901.P12Error1_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: computation
+  origin: composition
+  propagated: true
+  expected: "0;10 50 × 0;10 50 = 0;01 57 21 40 (13/72 × 13/72 = 169/5184)"
+  note: |
+    The 46 is on the tablet, not in a restoration. Høyrup explains it as a partial product 25 added once too often
+    (21 + 25 = 46), a calculation slip. The wrong value is repeated in obv. ii 31 and the subtraction is carried out
+    with it (0;01 57 46 40 − 0;01 40 = 0;00 17 46 40), which points to the composition rather than a later copy. It
+    stops there: the square-side taken next, 0;04 10, is that of the correct 0;00 17 21 40 (bm-13901-12-error-2), so
+    the answers 0;30 and 0;20 are right.
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Høyrup (2017, p. 73 n. 8) concludes that the multiplication was not done on
+  the clay and that the square-side was known in advance. The correct values of the procedure are bm-13901-12-steps.

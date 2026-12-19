@@ -1,0 +1,39 @@
+id: diophantus-porisms-por1
+title: If two numbers, each and their product, with a given number make squares, do they arise from two consecutive squares?
+statement: "For positive rationals a,x,y: if x+a, y+a, xy+a are rational squares then x+a, y+a are m^2 and (m+1)^2 (some order) for a positive rational m; refuted (a=1,x=3,y=120)."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-porisms). Dated with the Arithmetica (see diophantus-arithmetica).
+source:
+  text: diophantus-porisms
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Porisms (lost)
+  locus: Arithmetica V.3 (Tannery I p.316)
+  citation: Diophantus of Alexandria, Porisms (lost), Arithmetica V.3 (Tannery I p.316).
+  witness: Diophantus's own citations in Arithmetica V.3, V.5 and V.16 ('We have it in the Porisms that ...').
+  original: Καὶ ἐπεὶ ἔχομεν ἐν τοῖς Πορίσμασιν ὅτι ‘ἐὰν δύο ἀριθμοὶ ἑκάτερός τε καὶ ὁ ὑπ’ αὐτῶν μετὰ τοῦ αὐτοῦ δοθέντος ποιῇ τετράγωνον, γεγόνασιν ἀπὸ δύο τετραγώνων τῶν κατὰ τὸ ἑξῆς’, [...]
+  translation: Since we have in the Porisms that 'if two numbers, each of them and their product, with the same given number make a square, they have arisen from two consecutive squares' ...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: counterexample a=1, x=3, y=120: 4, 121, 361 all squares, roots 2 and 11 not consecutive; only the converse holds Checked in Lean (OldestOpen.Listed.r3u47.c12_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u47.c12
+  resolution: OldestOpen.Listed.r3u47.c12_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'cited from the lost Porisms; read literally the claim is the converse of what Diophantus uses Listed by one reader in December 2026; the attribution and the status have not been checked independently. As worded, the porism claims the direction Diophantus does not need; only the converse (numbers built from consecutive squares have the property) holds. Refuted with a = 1, x = 3, y = 120. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main let m be any rational (e.g. m in (-1,0) gives non-consecutive sides); consecutive squares are squares of positive m, m+1 (R2). Changed; still false. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u47.Fidelity.c12_equiv).'

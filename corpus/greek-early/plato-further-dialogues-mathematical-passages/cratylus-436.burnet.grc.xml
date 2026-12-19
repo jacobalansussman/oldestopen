@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+    <title xml:lang="grc">Κρατύλος</title>
+<author>Plato</author>
+    <editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+    <biblStruct>
+        <monogr>
+            <author>Plato</author>
+            <title xml:lang="lat">Platonis Opera</title>
+            <editor>John Burnet</editor>                       
+            <imprint>
+                <pubPlace>Oxford</pubPlace>
+                <publisher>Clarendon Press</publisher>
+                <date>1905</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+        </monogr> 
+        <ref target="https://archive.org/details/operarecognovitb01platuoft/page/173/mode/1up?">Internet Archive</ref>
+    </biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+            <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Ἑρμογένης</persName></person>
+        <person><persName>Κρατύλος</persName></person>
+        <person><persName>Σωκράτης</persName></person>
+    </particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2017-03-29" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags</change>
+    <change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode.</change>
+    <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+ </revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): Plato, Cratylus 436a-436e (J. Burnet, Platonis Opera vol. I, Oxford), the Perseus section 436, copied verbatim from canonical-greekLit data/tlg0059/tlg005/tlg0059.tlg005.perseus-grc2.xml. The catalogued passage is 436c-d: as in geometrical diagrams, a small unnoticed error at the start is followed by many consistent consequences, so first principles must be examined. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 102-104 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg005.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg005.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 1884-1910 -->
+<div type="textpart" subtype="section" resp="perseus" n="436">
+
+    <p><said who="#Κρατύλος"><milestone n="436" unit="page" resp="Stephanus"/><milestone n="436a" unit="section" resp="Stephanus"/>
+        <label>ΚΡ.</label> οὕτως ἔγωγε, οὐ πάνυ τι εἶναι ἄλλον, τοῦτον δὲ καὶ μόνον καὶ βέλτιστον.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πότερον δὲ καὶ εὕρεσιν τῶν ὄντων τὴν αὐτὴν ταύτην εἶναι, τὸν τὰ ὀνόματα εὑρόντα καὶ ἐκεῖνα ηὑρηκέναι ὧν ἐστι τὰ ὀνόματα· ἢ ζητεῖν μὲν καὶ εὑρίσκειν ἕτερον δεῖν τρόπον, μανθάνειν δὲ τοῦτον;</said></p>
+
+<p><said who="#Κρατύλος"><label>ΚΡ.</label> πάντων μάλιστα καὶ ζητεῖν καὶ εὑρίσκειν τὸν αὐτὸν τρόπον τοῦτον κατὰ ταὐτά.</said></p>
+
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> φέρε δὴ ἐννοήσωμεν, ὦ Κρατύλε, εἴ τις ζητῶν τὰ
+<milestone n="436b" unit="section" resp="Stephanus"/>πράγματα ἀκολουθοῖ τοῖς ὀνόμασι, σκοπῶν οἷον ἕκαστον βούλεται εἶναι, ἆρʼ ἐννοεῖς ὅτι οὐ σμικρὸς κίνδυνός ἐστιν ἐξαπατηθῆναι;</said></p>
+
+<p><said who="#Κρατύλος"><label>ΚΡ.</label> πῶς;</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> δῆλον ὅτι ὁ θέμενος πρῶτος τὰ ὀνόματα, οἷα ἡγεῖτο εἶναι τὰ πράγματα, τοιαῦτα ἐτίθετο καὶ τὰ ὀνόματα, ὥς φαμεν. ἦ γάρ;</said></p>
+
+<p><said who="#Κρατύλος"><label>ΚΡ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> εἰ οὖν ἐκεῖνος μὴ ὀρθῶς ἡγεῖτο, ἔθετο δὲ οἷα ἡγεῖτο, τί οἴει ἡμᾶς τοὺς ἀκολουθοῦντας αὐτῷ πείσεσθαι; ἄλλο τι ἢ ἐξαπατηθήσεσθαι;</said></p>
+
+<p><said who="#Κρατύλος"><label>ΚΡ.</label> ἀλλὰ μὴ οὐχ οὕτως ἔχει, ὦ Σώκρατες, ἀλλʼ ἀναγκαῖον
+<milestone n="436c" unit="section" resp="Stephanus"/>ᾖ εἰδότα τίθεσθαι τὸν τιθέμενον τὰ ὀνόματα· εἰ δὲ μή, ὅπερ πάλαι ἐγὼ ἔλεγον, οὐδʼ ἂν ὀνόματα εἴη. μέγιστον δέ σοι ἔστω τεκμήριον ὅτι οὐκ ἔσφαλται τῆς ἀληθείας ὁ τιθέμενος· οὐ γὰρ ἄν ποτε οὕτω σύμφωνα ἦν αὐτῷ ἅπαντα. ἢ οὐκ ἐνενόεις αὐτὸς λέγων ὡς πάντα κατὰ ταὐτὸν καὶ ἐπὶ ταὐτὸν ἐγίγνετο τὰ ὀνόματα;</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλὰ τοῦτο μέν, ὠγαθὲ Κρατύλε, οὐδέν ἐστιν ἀπολόγημα. εἰ γὰρ τὸ πρῶτον σφαλεὶς ὁ τιθέμενος τἆλλα ἤδη
+<milestone n="436d" unit="section" resp="Stephanus"/>πρὸς τοῦτʼ ἐβιάζετο καὶ αὑτῷ συμφωνεῖν ἠνάγκαζεν, οὐδὲν ἄτοπον, ὥσπερ τῶν διαγραμμάτων ἐνίοτε τοῦ πρώτου σμικροῦ καὶ ἀδήλου ψεύδους γενομένου, τὰ λοιπὰ πάμπολλα ἤδη ὄντα ἑπόμενα ὁμολογεῖν ἀλλήλοις. δεῖ δὴ περὶ τῆς ἀρχῆς παντὸς πράγματος παντὶ ἀνδρὶ τὸν πολὺν λόγον εἶναι καὶ τὴν πολλὴν σκέψιν εἴτε ὀρθῶς εἴτε μὴ ὑπόκειται· ἐκείνης δὲ ἐξετασθείσης ἱκανῶς, τὰ λοιπὰ φαίνεσθαι ἐκείνῃ ἑπόμενα. οὐ μέντοι ἀλλὰ
+<milestone n="436e" unit="section" resp="Stephanus"/>θαυμάζοιμʼ ἂν εἰ καὶ τὰ ὀνόματα συμφωνεῖ αὐτὰ αὑτοῖς. πάλιν γὰρ ἐπισκεψώμεθα ἃ τὸ πρότερον διήλθομεν. ὡς τοῦ παντὸς ἰόντος τε καὶ φερομένου καὶ ῥέοντός φαμεν σημαίνειν ἡμῖν τὴν οὐσίαν τὰ ὀνόματα. ἄλλο τι οὕτω σοι δοκεῖ δηλοῦν;</said></p></div>
+            
+</div>
+</body>
+</text>
+</TEI>

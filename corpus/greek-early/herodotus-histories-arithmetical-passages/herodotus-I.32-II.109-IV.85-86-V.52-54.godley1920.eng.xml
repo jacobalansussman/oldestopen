@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title>The Histories</title> 
+            <title type="sub">Modernized by Perseus</title>
+            <author>Herodotus</author>
+            <editor role="translator">A. D. Godley</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="1992">Perseus 1.0</date>
+            <idno type="filename">tlg0016.tlg001.perseus-eng2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+               <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note anchored="true">This text was modernized by Steven Ott, to remove archaisms. It
+               was reviewed by John Marincola, and revisions were made accordingly.</note>
+            <note anchored="true">Text scanned at U. Chicago in 1988-9. Basic tagging done by EM,
+               Scott Ettinger, Roger Travis.</note>
+         </notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <title>Herodotus</title>
+                  <editor>A.D. Godley</editor>
+                  <imprint>
+                     <pubPlace>Cambridge</pubPlace>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <publisher>William Heinemann Ltd.</publisher>
+                     <date type="printing">1920-1925</date>
+                  </imprint>
+               </monogr>  
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>
+               <ref target="https://archive.org/details/historiesvolumei00hero_249/page/n5/mode/2up">The Internet Archive</ref><!-- Volume 1 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_114/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 2 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_574/page/n10/mode/2up">The Internet Archive</ref><!-- Volume 3 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 4 -->               
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts Book and Chapter and Section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts Book and Chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts Book</p>
+            </cRefPattern>
+         </refsDecl>
+         <editorialDecl>
+            <p>This text was modernized to remove archaisms.</p>
+         </editorialDecl>
+
+         <classDecl>
+            <taxonomy xml:id="perseus.class">
+               <bibl>Perseus Project</bibl>
+
+               <!-- Perseus standard forms -->
+               <category xml:id="perseus.form.hexameter">
+                  <catDesc>Dactylic Hexameter</catDesc>
+               </category>
+               <category xml:id="perseus.form.drama">
+                  <catDesc>Drama</catDesc>
+               </category>
+               <category xml:id="perseus.form.elegiac">
+                  <catDesc>Elegiac Meter</catDesc>
+               </category>
+               <category xml:id="perseus.form.iambic">
+                  <catDesc>Iambic Meter</catDesc>
+               </category>
+               <category xml:id="perseus.form.lyric">
+                  <catDesc>Lyric Meter</catDesc>
+               </category>
+               <category xml:id="perseus.form.prose">
+                  <catDesc>Prose</catDesc>
+               </category>
+
+               <!-- Perseus standard genres -->
+               <category xml:id="perseus.genre.biography">
+                  <catDesc>Biography</catDesc>
+               </category>
+               <category xml:id="perseus.genre.comedy">
+                  <catDesc>Comedy</catDesc>
+               </category>
+               <category xml:id="perseus.genre.didactic">
+                  <catDesc>Didactic</catDesc>
+               </category>
+               <category xml:id="perseus.genre.dithyrhamb">
+                  <catDesc>Dithyrhamb</catDesc>
+               </category>
+               <category xml:id="perseus.genre.epic">
+                  <catDesc>Epic</catDesc>
+               </category>
+               <category xml:id="perseus.genre.epinician">
+                  <catDesc>Epinician</catDesc>
+               </category>
+               <category xml:id="perseus.genre.geography">
+                  <catDesc>Geography</catDesc>
+               </category>
+               <category xml:id="perseus.genre.history">
+                  <catDesc>History</catDesc>
+               </category>
+               <category xml:id="perseus.genre.hymn">
+                  <catDesc>Hymn</catDesc>
+               </category>
+               <category xml:id="perseus.genre.letters">
+                  <catDesc>Letters</catDesc>
+               </category>
+               <category xml:id="perseus.genre.mythography">
+                  <catDesc>Mythography</catDesc>
+               </category>
+               <category xml:id="perseus.genre.philosophy">
+                  <catDesc>Philosophy</catDesc>
+               </category>
+               <category xml:id="perseus.genre.rhetoric">
+                  <catDesc>Rhetoric</catDesc>
+               </category>
+               <category xml:id="perseus.genre.verse">
+                  <catDesc>Short Verse</catDesc>
+               </category>
+               <category xml:id="perseus.genre.tragedy">
+                  <catDesc>Tragedy</catDesc>
+               </category>
+               <category xml:id="perseus.genre.travel">
+                  <catDesc>Travel Writing</catDesc>
+               </category>
+            </taxonomy>
+            <taxonomy xml:id="tlg">
+               <bibl>
+                  <title> Thesaurus Linguae Graecae canon of Greek authors and works </title>
+                  <author>Luci Berkowitz</author>
+                  <author>Karl A. Squitier</author>
+                  <date>1986</date>
+               </bibl>
+            </taxonomy>
+         </classDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='Book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n" n="chunk">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <creation>
+            <date from="-0450" to="-0425">5 c. B.C.</date>
+         </creation>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+            <language ident="lat">Latin</language>
+         </langUsage>
+         <textClass default="true">
+            <catRef scheme="perseus.class" target="perseus.form.prose perseus.genre.history"/>
+            <classCode scheme="tlg">0016,001</classCode>
+         </textClass>
+      </profileDesc>
+
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="19900801" who="Jane Chaplin">Proofread.</change>
+         <change when="19910801" who="EM">Revise DTDs and recheck texts.</change>
+         <change when="19911001" who="WPM">Spellchecked English books 1-9, revised translation books
+            1-9 to more accurately reflect meanings of Greek i)/dmen and punqa/nomai.</change>
+         <change when="19920801" who="DAS">Cleaned up notes and changed chapters to DIV2's.</change>
+         <change when="20151222" who="Bridget Almas">Converted to EpiDoc</change>
+         <change when="20151222" who="Bridget Almas">Bumped URN</change>
+         <change when="20220228" who="Alison Babeu">Updated bibliographic metadata</change>         
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (herodotus-histories-arithmetical-passages): English translation by A. D. Godley (Loeb Classical Library, 1920-1925) of Herodotus, Histories I.32, II.109, IV.85-86 and V.52-54, each chapter complete. Copied verbatim from PerseusDL canonical-greekLit data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the translation div are copied from source lines 204, 205 and 206; each book div opening tag is copied from its source line (marked), the closing tag of each book div and of the translation div, body, text and TEI were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0016.tlg001.perseus-eng2">
+         <div n="urn:cts:greekLit:tlg0016.tlg001.perseus-eng2" xml:lang="eng" type="translation">
+<!-- source line 207 -->
+            <div type="textpart" n="1" subtype="Book">
+<!-- source lines 1310-1377 -->
+               <div type="textpart" n="32" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>Thus <name type="pers">Solon</name> granted second
+                        place in happiness to these men. <name type="pers">Croesus</name> was vexed
+                        and said, “My <name type="ethnic">Athenian</name> guest, do you so much
+                        despise our happiness that you do not even make us worth as much as common
+                        men?” <name type="pers">Solon</name> replied, “<name type="pers"
+                           >Croesus</name>, you ask me about human affairs, and I know that the
+                        divine is entirely grudging and troublesome to us. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p>In a long span of time it is possible to see many things that you do not
+                        want to, and to suffer them, too. I set the limit of a man's life at seventy
+                        years; </p>
+                  </div>
+                  <div n="3" type="textpart" subtype="section">
+                     <p> these seventy years have twenty-five thousand, two hundred days, leaving
+                        out the intercalary month.<note anchored="true" resp="ed">The “intercalary”
+                           month is a month periodically inserted to make the series of solar and
+                           calendar years eventually correspond. But <name type="pers"
+                              >Herodotus</name>' reckoning here would make the average length of a
+                           year three hundred seventy-five days.</note> But if you make every other
+                        year longer by one month, so that the seasons agree opportunely, then there
+                        are thirty-five intercalary months during the seventy years, and from these
+                        months there are one thousand fifty days. </p>
+                  </div>
+                  <div n="4" type="textpart" subtype="section">
+                     <p>Out of all these days in the seventy years, all twenty-six thousand, two
+                        hundred and fifty of them, not one brings anything at all like another. So,
+                           <name type="pers">Croesus</name>, man is entirely chance. </p>
+                  </div>
+                  <div n="5" type="textpart" subtype="section">
+                     <p>To me you seem to be very rich and to be king of many people, but I cannot
+                        answer your question before I learn that you ended your life well. The very
+                        rich man is not more fortunate than the man who has only his daily needs,
+                        unless he chances to end his life with all well. Many very rich men are
+                        unfortunate, many of moderate means are lucky. </p>
+                  </div>
+                  <div n="6" type="textpart" subtype="section">
+                     <p>The man who is very rich but unfortunate surpasses the lucky man in only two
+                        ways, while the lucky surpasses the rich but unfortunate in many. The rich
+                        man is more capable of fulfilling his appetites and of bearing a great
+                        disaster that falls upon him, and it is in these ways that he surpasses the
+                        other. The lucky man is not so able to support disaster or appetite as is
+                        the rich man, but his luck keeps these things away from him, and he is free
+                        from deformity and disease, has no experience of evils, and has fine
+                        children and good looks. </p>
+                  </div>
+                  <div n="7" type="textpart" subtype="section">
+                     <p>If besides all this he ends his life well, then he is the one whom you seek,
+                        the one worthy to be called fortunate. But refrain from calling him
+                        fortunate before he dies; call him lucky. </p>
+                  </div>
+                  <div n="8" type="textpart" subtype="section">
+                     <p>It is impossible for one who is only human to obtain all these things at the
+                        same time, just as no land is self-sufficient in what it produces. Each
+                        country has one thing but lacks another; whichever has the most is the best.
+                        Just so no human being is self-sufficient; each person has one thing but
+                        lacks another. </p>
+                  </div>
+                  <div n="9" type="textpart" subtype="section">
+                     <p>Whoever passes through life with the most and then dies agreeably is the one
+                        who, in my opinion, O King, deserves to bear this name. It is necessary to
+                        see how the end of every affair turns out, for the god promises fortune to
+                        many people and then utterly ruins them.” </p>
+                  </div>
+               </div>
+<!-- added -->
+</div>
+<!-- source line 8134 -->
+            <div type="textpart" n="2" subtype="Book">
+<!-- source lines 12131-12163 -->
+               <div type="textpart" n="109" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>For this reason <name key="tgn,7016833" type="place"
+                              ><reg>Egypt [30,27] (nation), Africa </reg>
+                           <placeName key="tgn,7016833">Egypt</placeName>
+                        </name> was intersected. This king also (they said) divided the country
+                        among all the <name type="ethnic">Egyptians</name> by giving each an equal
+                        parcel of land, and made this his source of revenue, assessing the payment
+                        of a yearly tax. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p>And any man who was robbed by the river of part of his land could come to
+                           <name type="pers">Sesostris</name> and declare what had happened; then
+                        the king would send men to look into it and calculate the part by which the
+                        land was diminished, so that thereafter it should pay in proportion to the
+                        tax originally imposed. </p>
+                  </div>
+                  <div n="3" type="textpart" subtype="section">
+                     <p>From this, in my opinion, the <name type="ethnic">Greeks</name> learned the
+                        art of measuring land; the sunclock and the sundial, and the twelve
+                        divisions of the day, came to <name key="tgn,1000074" type="place"
+                              ><reg>Greece [22,39] (nation), Europe</reg>
+                           <placeName key="tgn,1000074">Hellas</placeName>
+                        </name> from <name key="tgn,7013255" type="place"><reg> +Babylonia (region
+                              (general)), Iraq, Asia </reg>
+                           <placeName key="tgn,7013255">Babylonia</placeName>
+                        </name> and not from <name key="tgn,7016833" type="place"><reg>Egypt [30,27]
+                              (nation), Africa </reg>
+                           <placeName key="tgn,7016833">Egypt</placeName>
+                        </name>. </p>
+                  </div>
+               </div>
+<!-- added -->
+</div>
+<!-- source line 20756 -->
+            <div type="textpart" n="4" subtype="Book">
+<!-- source lines 23287-23387 -->
+               <div type="textpart" n="85" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>But <name type="pers">Darius</name>, when he came to
+                        that place in his march from <name key="tgn,7017509" type="place"><reg>Shush
+                              [48.333,32.2] (inhabited place), Khuzestan, Iran,
+                           Asia</reg>Susa</name> where the <name key="tgn,1115068" type="place"
+                              ><reg>Karadeniz Bogazi (strait), Istanbul, Marmara, Turkey,
+                           Asia</reg>Bosporus</name> was bridged in the territory of <name
+                           type="place">Calchedon</name>, went aboard ship and sailed to the <name
+                           type="place">Dark Rocks</name>
+                        <note anchored="true" resp="ed">Rocks (the “Wandering” or “Clashing” Rocks
+                           of <name type="ethnic">Greek</name> legend) off the northern end of the
+                              <name key="tgn,1115068" type="place"><reg>Karadeniz Bogazi (strait),
+                                 Istanbul, Marmara, Turkey, Asia</reg>Bosporus</name>.</note> (as
+                        they are called), which the <name type="ethnic">Greeks</name> say formerly
+                        moved; there, he sat on a headland and viewed the <name key="tgn,7016619"
+                           type="place"><reg> +Black Sea [38,42] (sea) </reg>Pontus</name>, a
+                        marvellous sight. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p>For it is the most wonderful sea of all. Its length is eleven thousand one
+                        hundred stades, and its breadth three thousand three hundred stades at the
+                        place where it is widest.<note anchored="true" resp="ed">
+                           <name type="pers">Herodotus</name> is wrong. The <name type="place">Black
+                              Sea</name> is 720 miles long (about 6280 stades), and, at the point of
+                              <name type="pers">Herodotus</name>' measurement, about 270 miles
+                           broad; its greatest breadth is 380 miles. His estimates for the <name
+                              type="place">Propontis</name> and <name key="tgn,7002638" type="place"
+                                 ><reg>Canakkale Bogazi (strait), Canakkale, Marmara, Turkey, Asia
+                              </reg>Hellespont</name> are also in excess, though not by much; the
+                              <name key="tgn,1115068" type="place"><reg>Karadeniz Bogazi (strait),
+                                 Istanbul, Marmara, Turkey, Asia</reg>Bosporus</name> is a little
+                           longer than he says, but its breadth is correctly given.</note>
+                     </p>
+                  </div>
+                  <div n="3" type="textpart" subtype="section">
+                     <p>The channel at the entrance of this sea is four stades across; the narrow
+                        neck of the channel, called <name key="tgn,1115068" type="place"
+                              ><reg>Karadeniz Bogazi (strait), Istanbul, Marmara, Turkey,
+                           Asia</reg>Bosporus</name>, across which the bridge was thrown, is about
+                        one hundred and twenty stades long. The <name key="tgn,1115068" type="place"
+                              ><reg>Karadeniz Bogazi (strait), Istanbul, Marmara, Turkey,
+                           Asia</reg>Bosporus</name> reaches as far as to the <name type="place"
+                           >Propontis</name>; </p>
+                  </div>
+                  <div n="4" type="textpart" subtype="section">
+                     <p> and the <name type="place">Propontis</name> is five hundred stades wide and
+                        one thousand four hundred long; its outlet is the <name key="tgn,7002638"
+                           type="place"><reg>Canakkale Bogazi (strait), Canakkale, Marmara, Turkey,
+                              Asia </reg>Hellespont</name>, which is no wider than seven stades and
+                        four hundred long. The <name key="tgn,7002638" type="place"><reg>Canakkale
+                              Bogazi (strait), Canakkale, Marmara, Turkey, Asia
+                           </reg>Hellespont</name> empties into a gulf of the sea which we call
+                           <name key="tgn,7002675" type="place"><reg> +Aegean Sea [25,38.5] (sea)
+                           </reg>Aegean</name>. </p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="86" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>These measurements have been made in this way: a
+                        ship will generally accomplish seventy thousand orguiae <note
+                           anchored="true" resp="ed">The <name type="ethnic">Greek</name>
+                           <foreign xml:lang="grc">ὀργυιά</foreign> was the length of the
+                           outstretched arms, about six feet.</note> in a long day's voyage, and
+                        sixty thousand by night. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p>This being granted, seeing that from the <name key="tgn,7016619"
+                           type="place"><reg> +Black Sea [38,42] (sea) </reg>Pontus</name>' mouth to
+                        the <name key="tgn,7012263" type="place"><reg> +Poti [41.683,42.183]
+                              (inhabited place), regions under republican jurisdiction, Georgia,
+                              Asia </reg>Phasis</name> (which is the greatest length of the sea) it
+                        is a voyage of nine days and eight nights, the length of it will be one
+                        million one hundred and ten thousand orguiai, which make eleven thousand
+                        stades. </p>
+                  </div>
+                  <div n="3" type="textpart" subtype="section">
+                     <p>From the <name type="ethnic">Sindic</name> region to <name type="place"
+                           >Themiscura</name> on the <name type="place">Thermodon river</name> (the
+                        greatest width of the <name key="tgn,7016619" type="place"><reg> +Black Sea
+                              [38,42] (sea) </reg>Pontus</name>) it is a voyage of three days and
+                        two nights; that is, of three hundred and thirty thousand orguiai, or three
+                        thousand three hundred stades. </p>
+                  </div>
+                  <div n="4" type="textpart" subtype="section">
+                     <p>Thus have I measured the <name key="tgn,7016619" type="place"><reg> +Black
+                              Sea [38,42] (sea) </reg>Pontus</name> and the <name key="tgn,1115068"
+                           type="place"><reg>Karadeniz Bogazi (strait), Istanbul, Marmara, Turkey,
+                              Asia</reg>Bosporus</name> and <name key="tgn,7002638" type="place"
+                              ><reg>Canakkale Bogazi (strait), Canakkale, Marmara, Turkey, Asia
+                           </reg>Hellespont</name>, and they are as I have said. Furthermore, a lake
+                        is seen issuing into the <name key="tgn,7016619" type="place"><reg> +Black
+                              Sea [38,42] (sea) </reg>Pontus</name> and not much smaller than the
+                        sea itself; it is called the <name type="place">Maeetian lake</name>, and
+                        the mother of the <name key="tgn,7016619" type="place"><reg> +Black Sea
+                              [38,42] (sea) </reg>Pontus</name>. </p>
+                  </div>
+               </div>
+<!-- added -->
+</div>
+<!-- source line 26815 -->
+            <div type="textpart" n="5" subtype="Book">
+<!-- source lines 28422-28560 -->
+               <div type="textpart" n="52" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>Now the nature of this road<note anchored="true"
+                           resp="ed">“The royal road from <name key="perseus,Sardis" type="place"
+                                 ><reg>Sardis [28.0167,38.475] (Perseus) </reg>Sardis</name> to
+                              <name key="tgn,7017509" type="place"><reg>Shush [48.333,32.2]
+                                 (inhabited place), Khuzestan, Iran, Asia</reg>Susa</name> is far
+                           older than the <name type="ethnic">Persian</name> empire,” say How and
+                           Wells. Evidence points to the existence of a <name type="ethnic"
+                              >Hittite</name> capital in <name key="tgn,6003016" type="place"><reg>
+                                 +Cappadocia [36,38.5] (region (general)), Turkey, Asia
+                              </reg>Cappadocia</name>, to connect which with <name
+                              key="perseus,Sardis" type="place"><reg>Sardis [28.0167,38.475]
+                                 (Perseus) </reg>Sardis</name> on the one hand and <name
+                              type="place">Assyria</name> on the other was the purpose of the
+                           road.</note> is as I will show. All along it are the king's road stations
+                        and very good resting places, and the whole of it passes through country
+                        that is inhabited and safe. Its course through <name key="tgn,7016631"
+                           type="place"><reg>Lydia [27.516,38.683] (region (general)), Turkey, Asia
+                           </reg>Lydia</name> and <name key="tgn,7002613" type="place"><reg>Phrygia
+                              (region (general)), Turkey, Asia </reg>Phrygia</name> is of the length
+                        of twenty stages, and ninety-four and a half parasangs. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p>Next after <name key="tgn,7002613" type="place"><reg>Phrygia (region
+                              (general)), Turkey, Asia </reg>Phrygia</name> it comes to the river
+                           <name key="tgn,6002441" type="place"><reg>Halys River (river), Turkey,
+                              Asia </reg>Halys</name>, where there is both a defile which must be
+                        passed before the river can be crossed and a great fortress to guard it.
+                        After the passage into <name key="tgn,6003016" type="place"><reg>
+                              +Cappadocia [36,38.5] (region (general)), Turkey, Asia
+                           </reg>Cappadocia</name>, the road in that land as far as the borders of
+                           <name key="tgn,7002470" type="place"><reg>Cilicia [34.333,36.666] (region
+                              (general)), Turkey, Asia</reg>Cilicia</name> is of twenty-eight stages
+                        and one hundred and four parasangs. On this frontier you must ride through
+                        two defiles and pass two fortresses. </p>
+                  </div>
+                  <div n="3" type="textpart" subtype="section">
+                     <p>Ride past these, and you will have a journey through <name type="place"
+                           >Cilica</name> of three stages and fifteen and a half parasangs. The
+                        boundary of <name key="tgn,7002470" type="place"><reg>Cilicia
+                              [34.333,36.666] (region (general)), Turkey, Asia</reg>Cilicia</name>
+                        and <name key="tgn,7004538" type="place"><reg>Armenia (region (general)),
+                              Asia</reg>Armenia</name> is a navigable river, the name of which is
+                        the <name key="tgn,1123842" type="place"><reg>Euphrates [47.5,31.83]
+                              (river), Asia</reg>Euphrates</name>. In <name key="tgn,7004538"
+                           type="place"><reg>Armenia (region (general)), Asia</reg>Armenia</name>
+                        there are fifteen resting-stages and fifty-six and a half parasangs. Here
+                        too there is a fortress. From <name key="tgn,7004538" type="place"
+                              ><reg>Armenia (region (general)), Asia</reg>Armenia</name> the road
+                        enters the <name type="ethnic">Matienian</name> land, in which there are
+                        thirty-four stages and one hundred and thirty-seven parasangs. </p>
+                  </div>
+                  <div n="4" type="textpart" subtype="section">
+                     <p>Through this land flow four navigable rivers which must be passed by
+                        ferries, first the <name key="tgn,1130850" type="place"><reg>Tigris
+                              [47.416,31] (river), Asia</reg>Tigris</name>, then a second and a
+                        third of the same name, yet not the same stream nor flowing from the same
+                        source. The first-mentioned of them flows from the <name type="ethnic"
+                           >Armenians</name> and the second from the <name type="ethnic"
+                           >Matieni</name>. </p>
+                  </div>
+                  <div n="5" type="textpart" subtype="section">
+                     <p>The fourth river is called <name type="place">Gyndes</name>, that <name
+                           type="place">Gyndes</name> which <name type="pers">Cyrus</name> parted
+                        once into three hundred and sixty channels.<note anchored="true" resp="ed"
+                           >Cp. <bibl n="Hdt. 1.189">Hdt. 1.189</bibl>.</note>
+                     </p>
+                  </div>
+                  <div n="6" type="textpart" subtype="section">
+                     <p>When this country is passed, the road is in the <name type="ethnic"
+                           >Cissian</name> land, where there are eleven stages and forty-two and a
+                        half parasangs, as far as yet another navigable river, the <name
+                           type="place">Choaspes</name>, on the banks of which stands the city of
+                           <name key="tgn,7017509" type="place"><reg>Shush [48.333,32.2] (inhabited
+                              place), Khuzestan, Iran, Asia</reg>Susa</name>. </p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="53" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>Thus the sum total of stages is one hundred and
+                        eleven. So many resting-stages, then, are there in the journey up from <name
+                           key="perseus,Sardis" type="place"><reg>Sardis [28.0167,38.475] (Perseus)
+                           </reg>Sardis</name> to <name key="tgn,7017509" type="place"><reg>Shush
+                              [48.333,32.2] (inhabited place), Khuzestan, Iran,
+                           Asia</reg>Susa</name>. If I have accurately counted the parasangs of the
+                        royal road, and the parasang is of thirty furlongs' length, which assuredly
+                        it is, then between <name key="perseus,Sardis" type="place"><reg>Sardis
+                              [28.0167,38.475] (Perseus) </reg>Sardis</name> and the king's abode
+                        called <name type="ethnic">Memnonian</name>
+                        <note anchored="true" resp="ed">
+                           <name type="pers">Memnon</name> was the legendary king of the “eastern
+                              <name type="ethnic">Ethiopians</name>,” or <name type="ethnic"
+                              >Assyrians</name>. When tradition began to place the Homeric <name
+                              type="ethnic">Ethiopians</name> in <name key="tgn,1000172"
+                              type="place"><reg>Libya [17,25] (nation), Africa</reg>Libya</name>,
+                              <name type="pers">Memnon</name>, the <name type="ethnic">Ethiop</name>
+                           king, came to be associated with <name key="tgn,7001297" type="place"
+                                 ><reg>Thebes [32.666,25.683] (deserted settlement), Qina, Upper
+                                 Egypt, Egypt, Africa</reg>Thebes</name> in <name key="tgn,7016833"
+                              type="place"><reg>Egypt [30,27] (nation), Africa
+                           </reg>Egypt</name>.</note> there are thirteen thousand and five hundred
+                        furlongs, the number of parasangs being four hundred and fifty. If each
+                        day's journey is one hundred and fifty furlongs, then the sum of days spent
+                        is ninety, neither more nor less. </p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="54" subtype="chapter">
+                  <div n="1" type="textpart" subtype="section">
+                     <p>
+                        <milestone unit="para"/>
+                        <name type="pers">Aristagoras</name> of <name key="perseus,Miletus"
+                           type="place"><reg>Miletus [27.3,37.5] (Perseus) </reg>Miletus</name>
+                        accordingly spoke the truth to <name type="pers">Cleomenes</name> the <name
+                           type="ethnic">Lacedaemonian</name> when he said that the journey inland
+                        was three months long. If anyone should desire a more exact measurement, I
+                        will give him that too, for the journey from <name key="tgn,7002499"
+                           type="place"><reg> +Ephesus [27.316,37.916] (deserted settlement), Izmir
+                              Ili, Ege kiyilari, Turkey, Asia </reg>Ephesus</name> to <name
+                           key="perseus,Sardis" type="place"><reg>Sardis [28.0167,38.475] (Perseus)
+                           </reg>Sardis</name> must be added to the rest. </p>
+                  </div>
+                  <div n="2" type="textpart" subtype="section">
+                     <p> So, then, from the <name type="place">Greek sea</name> to <name
+                           key="tgn,7017509" type="place"><reg>Shush [48.333,32.2] (inhabited
+                              place), Khuzestan, Iran, Asia</reg>Susa</name>, which is the city
+                        called <name type="ethnic">Memnonian</name>, it is a journey of fourteen
+                        thousand and forty stages, for there are five hundred and forty furlongs
+                        from <name key="tgn,7002499" type="place"><reg> +Ephesus [27.316,37.916]
+                              (deserted settlement), Izmir Ili, Ege kiyilari, Turkey, Asia
+                           </reg>Ephesus</name> to <name key="perseus,Sardis" type="place"
+                              ><reg>Sardis [28.0167,38.475] (Perseus) </reg>Sardis</name>. The three
+                        months' journey is accordingly made longer by three days. </p>
+                  </div>
+               </div>
+<!-- added -->
+</div>
+</div>
+</body>
+</text>
+</TEI>

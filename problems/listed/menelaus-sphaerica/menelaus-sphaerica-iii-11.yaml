@@ -1,0 +1,32 @@
+id: menelaus-sphaerica-iii-11
+title: "Menelaus, Sphaerica III.11: Greater side not over a quadrant, arcs to the base at the base angle from points"
+statement: On the unit sphere, let ABΓ be a spherical triangle with BΓ greater than ΓA and BΓ at most a quadrant. Let Θ, Z, Δ lie strictly inside the arc BΓ in the order B, Θ, Z, Δ, Γ, and let E, H, K lie strictly inside the arc BA with the spherical angles ΔEB, ZHB, ΘKB each equal to the angle ΓAB. Then ΓA − ΔE > 0 and ZH − ΘK > 0; if ΓΔ = ZΘ then ΓA − ΔE < ZH − ΘK; if ΓA − ΔE = ZH − ΘK then ΓΔ > ZΘ; if ΓΔ + (ΓA − ΔE) = ZΘ + (ZH − ΘK) then ΓΔ > ZΘ; if |ΓΔ − (ΓA − ΔE)| = |ZΘ − (ZH − ΘK)| then ΓΔ < ZΘ; and always (ΓA − ΔE)/(ZH − ΘK) < ΓΔ/ZΘ.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica).
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: III.11, p.97-98
+  citation: "Menelaus of Alexandria, Sphaerica, III.11. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in Halley and Costard 1758."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: null
+  translation: "If in a spherical triangle one leg is greater than the other but not greater than a quadrant, and on that greater leg two arcs are taken, and from their ends arcs are drawn to the base making with it angles equal to the angle contained by the base and the other leg: if the arcs taken are equal, the differences between the drawn arcs are unequal, and the smaller difference is the one between the arcs next to the smaller leg; if the differences between the drawn arcs are equal, the arcs taken are unequal and the greater is the one nearer the vertex of the triangle. If one of the arcs taken together with the difference of the arcs drawn through its ends equals the other arc together with the difference of the arcs drawn through its ends, the two arcs taken are unequal and the greater is nearer the vertex. If the difference between one arc taken and the excess by which the two arcs drawn through its ends differ equals the difference between the other arc and the excess of the arcs drawn through its ends, the arc next to the vertex is the smaller. And universally the ratio of the arc taken nearer the vertex to the arc taken further away is greater than the ratio of the difference of the arcs drawn through the ends of the first to the difference of those drawn through the ends of the second."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved here in words and tested numerically on thousands of random triangles; not yet proved in Lean. The edition read (Halley 1758) defers the proof to lemmas that are lost.
+  year: null
+  note: "Each small triangle ΔBE has the angle B of the big triangle and an angle at E equal to A, so by the sine rule sin ΔE = k·sin BΔ with k = sin ΓA / sin BΓ < 1 (because ΓA < BΓ ≤ 90°). The arc opposite the smaller angle is the shorter, so ΔE = f(BΔ) with f(x) = arcsin(k sin x) on [0, 90°]. f is increasing with slope at most k < 1, and strictly concave: f'(x)^2 = k^2(1 − s)/(1 − k^2 s) with s = sin^2 x decreases as s grows. ΓΔ and ZΘ are run lengths of two intervals of x with ΓΔ's interval further out; ΓA − ΔE and ZH − ΘK are the rises of f over them. Concavity makes the chord slope smaller on the outer interval: (ΓA − ΔE)/ΓΔ < (ZH − ΘK)/ZΘ. That is the closing ratio claim, and the equal-arcs, equal-differences and equal-sums clauses follow from it at once; the equal-'difference minus excess' clause also uses that both rises are smaller than their runs (slope < 1). Numerical test: 3,000 random triangles satisfying the hypotheses, with E, H, K found by root-finding on the actual sphere, gave no counterexample to any clause."
+lean:
+  statement: OldestOpen.Listed.MenelausIII.Prop11
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "The opening lines of the enunciation are lost in the scan; the hypotheses are taken from the exposition (triangle ABΓ, BΓ > ΓA, BΓ not more than a quadrant, arcs ΓΔ and ZΘ on BΓ, ΔE, ZH, ΘK making angles equal to A). The 'difference' in the fourth clause is read as a plain difference; both quantities are positive anyway. No Lean proof was written. It would need spherical trigonometry built from vectors (the sine rule, additivity of arcs along a great circle, which root of the sine rule applies) plus a derivative-based concavity argument, and none of this was attempted. Menelaus' own text gives no proof: it refers to the lost 'Lemmata Cyclica'. Listed by one reader in December 2026; the attribution has not been checked independently. The Latin was read from a machine-read scan."

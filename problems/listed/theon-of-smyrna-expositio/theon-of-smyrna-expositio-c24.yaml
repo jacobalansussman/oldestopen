@@ -1,0 +1,44 @@
+id: theon-of-smyrna-expositio-c24
+title: Is 5 the arithmetic mean of any two numbers making 10?
+statement: For all positive whole a, b with a + b = 10, a - 5 = 5 - b; and 9+1, 8+2, 7+3, 6+4 all make 10.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.101 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.101 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    ἡ δὲ πεντὰς μέση ἐστι τῆς δεκάδος. ἐὰν γὰρ καθʼ
+    ὁποιανοῦν σύνθεσιν ἐκ δύο ἀριθμῶν τὸν ι΄ συνθῇς,
+
+    μέσος εὑρεθήσεται ὁ ε΄ κατὰ τὴν ἀριθμητικὴν ἀναλο-
+    γίαν· οἷον θ΄ καὶ α΄, καὶ η΄ καὶ β΄, καὶ ζ΄ καὶ γ΄, καὶ ϛ΄
+    καὶ δ΄· αἰεί τε ι΄ ποιήσεις καὶ μέσος εὑρεθήσεται ὁ ε΄
+    κατὰ τὴν ἀριθμητικὴν ἀναλογίαν, ὡς δηλοῖ τὸ διά-
+    γραμμα, κατὰ πᾶσαν σύνθεσιν τῶν συμπληρούντων τὰ
+
+    ι΄ δυεῖν ἀριθμῶν [μέσος εὑρεθήσεται ὁ ε΄ κατὰ τὴν
+    ἀριθμητικὴν ἀναλογίαν] τῷ ἴσῳ ἀριθμῷ τῶν ἄκρων
+    ὑπερέχων τε καὶ ὑπερεχόμενος.
+  translation: "Five is the mean of the decad: if in any composition you make 10 out of two numbers, 5 is found the mean by arithmetic proportion, as 9 and 1, 8 and 2, 7 and 3, 6 and 4; always you make 10 and 5 is the mean, exceeding and exceeded by an equal number."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (a + (10-a))/2 = 5 Checked in Lean (OldestOpen.Listed.r3u42.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c10
+  resolution: OldestOpen.Listed.r3u42.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u42.Fidelity.c10_equiv)."

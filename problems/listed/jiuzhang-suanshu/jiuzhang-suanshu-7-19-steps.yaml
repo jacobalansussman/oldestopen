@@ -1,0 +1,32 @@
+id: "jiuzhang-suanshu-7-19-steps"
+title: "Working: A good horse (193 li the first day, 13 more each day) and a poor horse (97 li, 1/2 less each day) …"
+statement: "Each of these steps, as the text states it, holds: (1) 假令十五日不足三百三十七里半 [6000-(15*193+13*105+15*97-105/2) = 337+1/2] (VII.19); (2) 令之十六日多一百四十里 [16*193+13*120+16*97-60-6000 = 140] (VII.19); (3) 荅曰十五日一百九十一分日之一百三十五 [(15*140+16*(337+1/2))/(140+337+1/2) = 15+135/191] (VII.19); (4) 良馬行四千五百三十四里一百九十一分里之四十六 [15*193+13*105+(193+13*15)*135/191 = 4534+46/191] (VII.19); (5) 駑馬行一千四百六十五里一百九十一分里之一百四十五 [15*97-105/2+(97-15/2)*135/191 = 1465+145/191] (VII.19)."
+kind: "yes-no"
+date:
+  earliest: -200
+  latest: 179
+  note: "Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: \"its latest stage being from the 1st century CE\") …"
+source:
+  text: "jiuzhang-suanshu"
+  author: null
+  work: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)"
+  locus: "VII.19"
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VII.19. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: "Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues."
+  original: "今有良馬與駑馬發長安至齊齊去長安三千\n里良馬初日行一百九十三里日增十三里駑\n馬初日行九十七里日減半里良馬先至齊復\n[Page 0391/125]\n還迎駑馬問幾何日相逢及各行幾何\n　　　　荅曰十五日一百九十一分日之一\n　　　　百三十五而相逢\n　　　　良馬行四千五百三十四里一百九\n　　　　十一分里之四十六\n　　　　駑馬行一千四百六十五里一百九\n　　　　十一分里之一百四十五"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.JiuzhangSuanshu.r271_steps_true)."
+  year: null
+  note: "Problem: A good horse (193 li the first day, 13 more each day) and a poor horse (97 li, 1/2 less each day) leave Chang'an for Qi, 3000 li; the good horse returns to meet the other; when do they meet and how far has each gone? Answer: 15 135/191 days; 4534 46/191 li and 1465 145/191 li."
+lean:
+  statement: "OldestOpen.Calc.JiuzhangSuanshu.r271_steps"
+  resolution: "OldestOpen.Calc.JiuzhangSuanshu.r271_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: li; interpolation within the 16th day Listed by one reader in December 2026; the attribution and the status have not been checked independently."

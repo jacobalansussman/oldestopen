@@ -1,0 +1,59 @@
+id: bm-13901-14-problem
+title: Which two squares have areas summing to 0;25 25, one side two-thirds of the other and 0;05 rods?
+statement: |
+  Two squares with sides c1 and c2: the areas added together make 0;25 25 (= 61/144), and one side is two-thirds of
+  the other and 0;05 (= 1/12) rods, c2 = (2/3)c1 + 0;05. Find the sides. As formalized: exactly one pair of positive
+  rational numbers (c1, c2) has c1² + c2² = 61/144 and c2 = (2/3)c1 + 1/12, namely c1 = 0;30 (= 1/2),
+  c2 = 0;25 (= 5/12). The words "and 0;05 rods" are restored by the editor.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 14, obv. ii 44-45"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 44-45 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 44. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma ⸢25.25⸣
+    o ii 45. mi-it-har-tum ši-ni-pa-at mi-it-har-tim [u₃ 5 NINDA]
+  translation: |
+    I summed the areas of my two square-sides and (it was) 0;25 25.
+    A square-side was two-thirds of the (other) square-side [and 0;05] rods.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The two sentences give the summed areas and the relation between the sides almost word for word, but "find the
+    sides" is the implicit question of the problem format, and the text does not say which side is two-thirds of the
+    other; the procedure's coefficients 1 and 0;40 (obv. ii 46) and its first and second sides fix the order.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P14Problem_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted. J. Høyrup, Algebra in Cuneiform
+    (Berlin: Edition Open Access, 2017), ch. 3, pp. 49-53 (consulted), works the tablet's procedure through to the
+    same sides, 30′ and 25′.
+  year: null
+  note: |
+    Substituting c2 = (2/3)c1 + 1/12 into c1² + c2² = 61/144 gives 52 c1² + 4 c1 − 15 = (2 c1 − 1)(26 c1 + 15) = 0,
+    whose only positive root is c1 = 1/2, so c2 = 5/12. The year of the first published solution is not known here
+    (the 1936 editio princeps was not consulted), so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P14Problem
+  resolution: OldestOpen.BM13901.P14Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;25 25 = 61/144, 0;05 = 1/12, 0;30 = 1/2, 0;25 = 5/12.
+
+  Restored: the total ⸢25.25⸣ is damaged and read by the editor, and "[u₃ 5 NINDA]" ("and 0;05 rods") is the editor's
+  restoration; Høyrup (2017, App. B p. 135) restores the same words. The 5 itself is preserved in the procedure
+  (obv. ii 46-47, rev. i 7'). Positivity excludes the second root (−15/26, −47/156).

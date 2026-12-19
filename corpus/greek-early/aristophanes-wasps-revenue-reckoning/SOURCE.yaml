@@ -1,0 +1,40 @@
+id: aristophanes-wasps-revenue-reckoning
+status: collected
+summary: Greek text of Wasps 650-665 (Bdelycleon's reckoning of the revenue 'not with pebbles but on the hand' and the jurors' pay of 150 talents, 655-664), with 605-620 and 682-695 (the three-obol pay at 609, 684 and 690) as context, from Hall and Geldart's Oxford text (1906) as encoded by the Perseus Digital Library (CC BY-SA), copied verbatim as a TEI excerpt. No public-domain English translation is in the same repository.
+files:
+  - path: aristophanes-wasps-605-620-650-665-682-695.hall-geldart1906.grc.xml
+    content: text
+    language: Ancient Greek (Attic)
+    script: Greek
+    coverage: complete
+    coverage_note: "Three ranges, Hall and Geldart numbering (split verses carry a b suffix). 605-620: Philocleon's account of coming home with his pay, 'τὸ τριώβολον' at 609 (the source has no line numbered 619). 650-665: Bdelycleon 'λόγισαι φαύλως, μὴ ψήφοις ἀλλʼ ἀπὸ χειρός' (656), tribute, taxes, the one-per-cent dues, court deposits, mines, markets, harbours, rents and confiscations, 'τάλαντʼ ἐγγὺς δισχίλια' (660); the pay of the 6,000 jurors comes to 'ἑκατὸν δήπου καὶ πεντήκοντα τάλαντα' (663); Philocleon: 'οὐδʼ ἡ δεκάτη τῶν προσιόντων ... ὁ μισθός' (664). 682-695: the three obols (684) and 'τὸ τριώβολον' (690). Lines 621-649 and 666-681 are omitted. No apparatus."
+    edition: "Hall, F. W. and Geldart, W. M. (eds.) Aristophanis Comoediae, vol. I. Oxford: Clarendon Press, 1906 (Oxford Classical Texts); TEI by the Perseus Digital Library, urn:cts:greekLit:tlg0019.tlg004.perseus-grc2, lines 605-620, 650-665 and 682-695"
+    edition_year: 1906
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0019/tlg004/tlg0019.tlg004.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license (teiHeader, licence target CC BY-SA 4.0); printed edition 1906, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0019/tlg004/tlg0019.tlg004.perseus-grc2.xml
+    note: Source lines 1506-1524, 1594-1629 and 1652-1668 copied verbatim inside the source's own teiHeader and wrapper tags. In the source the speeches sit inside the textpart divs 'epirrheme' (605-620) and 'antepirrheme' (650-695); those two opening tags are not copied, so the speeches stand directly inside the Agon div (explained in the XML comment in the file).
+    sha256: 8bae8944a41aff2ea9b62e79bc370ec68075ab722db250cdc66cdc3167f5f147
+    bytes: 19426
+links:
+  - citation: "MacDowell, D. M. (ed.) Aristophanes: Wasps. Oxford: Clarendon Press, 1971."
+    url: null
+    content: edition+commentary
+    license: copyright (1971)
+    reason: copyright
+  - citation: Hall, F. W. and Geldart, W. M. (eds.) Aristophanis Comoediae, vol. I. Oxford, 1906 (page images).
+    url: https://archive.org/details/aristophaniscomo01arisuoft
+    content: edition
+    license: public domain (1906)
+    reason: duplicate
+    note: The printed edition behind the stored Perseus text; Perseus's header points to the Wasps at page/n185.
+notes: |
+  The Perseus repository has no English text of the Wasps (only a tracking file for a planned eng1 translation), so
+  no translation is stored. The Perseus Greek reproduces Hall and Geldart without their apparatus; the <add> element
+  around τὸ at 609 marks an editorial supplement. At 659 the Perseus file reads 'μεσθοὺς', apparently a keying
+  error for μισθοὺς ('rents'); it is left as in the source and was not checked against the printed page. The
+  arithmetic (6,000 jurors x 3 obols x 300 days = 150 talents) is not in the text.
+checked: false

@@ -1,0 +1,47 @@
+id: manilius-astronomica-rising-times-c218
+title: Does every sign take two hours to rise?
+statement: At every latitude where all signs rise and set (|phi| < pi/2 - eps), every sign takes exactly two hours (pi/6) to rise; false.
+kind: yes-no
+date:
+  earliest: 9
+  latest: 40
+  note: Composition date of the text (catalog manilius-astronomica-rising-times). Book I refers to the Varian disaster of 9 CE. Housman placed books I-II under Augustus and IV-V under Tiberius; traditional dates run to c. 30-40 CE, while Volk argues for c. 10-20 CE.
+source:
+  text: manilius-astronomica-rising-times
+  author: Marcus Manilius
+  work: Manilius, Astronomica III, rising times of the signs and day-length rules
+  locus: III.218-224
+  citation: "Manilius, Astronomica III, rising times of the signs and day-length rules, III.218-224. Edition named in the catalog: Housman, A. E. (ed.) M. Manilii Astronomicon. 5 vols. London, 1903-1930 (Book III in vol. 3, 1916)."
+  witness: Codex Gemblacensis (from Gembloux; Brussels), late 10th-11th century, and Codex Lipsiensis (mid-11th century); the Matritensis copies the lost archetype found by Poggio in 1416-1417.
+  original: |-
+    218  nec me uulgatae rationis praeterit ordo,
+    219	quae binas tribuit signis surgentibus horas
+    220	et paribus spatiis aequalia digerit astra,
+    221	ut parte ex illa, qua Phoebi coeperit orbis,
+    222	discedat numerus summamque accommodet astris,
+    [p. 20]
+    223	donec perueniat nascentis tempus ad ipsum,
+    224	atque, ubi substiterit, signum dicatur oriri.
+  translation: Nor does the order of the common reckoning escape me, which assigns two hours to each rising sign and distributes the signs in equal spaces, so that from the part where Phoebus' circle began the count proceeds ... until it reaches the time of birth, and where it stops, that sign is said to rise.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: rising times of the signs are unequal in an oblique sphere; Manilius himself rejects it (III.225-246) Checked in Lean (OldestOpen.Listed.r3u30.c21_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u30.c21
+  resolution: OldestOpen.Listed.r3u30.c21_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Manilius reports this rule and rejects it. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Only blind had a def; the common rule Manilius reports is a statable (false) mathematical claim (R9, R13); main model, not reduced to blind's. A fresh independent statement is still needed."

@@ -1,0 +1,56 @@
+id: diophantus-arithmetica-i-39-ap
+title: In equal difference, is the sum of greatest and least double the middle?
+statement: "For positive rationals a > b > c with a - b = b - c: a + c = 2b, and a - b = b - c."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I.39
+  citation: "Diophantus of Alexandria, Arithmetica, I.39. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Si sint tres numeri in aequali differentia, maximi
+
+    et minimi summa dupla est medii; sed summa maximi
+    et minimi est 8z + 30; ista aequantur 162 et fit x — P 1
+
+    tanti erit quaesitus qui proposito satisfaciet.
+
+    Ba. 15 ἐστι Ba. 90 καὶ om. B. 26 τεῦ A 15 m, 7 καὶ
+
+    τριῶν δ᾽ A 2% m., δεκάπεντε τετάρτων μονάδος B. 27 το-
+    σούτων Βα oo Ῥ. 80, 8).
+    === page 98 ===
+    80 APIOMHTIKQN A.
+
+    ᾿Αλλὰ δὴ ἔστω μέγιστος μὲν ὃ τῶν 5 € Mie, μέσος
+    δὲ 6 τῶν Sy Mii, ἐλάχιστος δὲ 6 τῶν 535.
+
+    Ἐὰν δὲ ὦσι τρεῖς ἀριϑμοὶ ἐν ἴσῃ ὑπεροχῇ, ᾧ ὑπερ-
+    ἔχει ὃ μέγιστος τὸν μέσον, τούτῳ ὑπερέχει ὃ μέσος
+
+    5 τὸν ἐλάχιστον" ὑπερέχει δὲ ὃ μὲν μέγιστος τὸν μέσον,
+    S B: ὃ δὲ μέσὸς τὸν ἐλάχιστον, Mis Si.
+
+    M ἄρα τὲ NSE ἴσαι εἰσὶν 5 B, καὶ γίνεται …
+  translation: If three numbers are in equal difference, the sum of the greatest and the least is double the middle; and the excess of the greatest over the middle equals the excess of the middle over the least.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: definition of arithmetic progression Checked in Lean (OldestOpen.Listed.r4u08.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c50
+  resolution: OldestOpen.Listed.r4u08.c50_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The second clause is the definition of equal difference. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c50_equiv)."

@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-26-steps"
+title: "Working: Isosceles trapezium with height 7, top 13, base 37: rectangle 13 x 7 = 91 and two triangles with …"
+statement: "Each of these steps, as the text states it, holds: (1) 13 x 7 = 91 [13*7 = 91] (16.26); (2) 12 x 7 = 84 [12*7 = 84] (16.26); (3) 91 + 84 = 175 [91 + 84 = 175] (16.26); (4) 1/2 x 175 = 87 1/2 [175/2 = 87 + 1/2] (16.26)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.26 (p. 316-318)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.26 (p. 316-318). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichschenkliges Trapez, dessen Senkrechten je — :\n 20 7 Schoinien, die Scheitellinie = 13 Schoinien, die Grund-\n  linie = 37 Schoinien; zu finden seinen Flächeninhalt. Mache\n  so: es seien Senkrechte von der Scheitellinie auf die Grund-\n  linie gezogen; so entsteht ein rechtwinkliges Parallelogramm,\n  dessen parallele Seiten*) je = 13 Schoinien, die anderen\n 25 aber — 7 Schoinien, und zwei rechtwinklige Dreiecke, deren\n  Senkrechten je = 7 Schoinien, die Grundlinien aber je =\n  12 Schoinien; zu finden seinen Flücheninhalt.**) Mache so:\n  13 der Scheitellinie des Parallelogramms >< 7 der Senk-\n  *) D. h. die horizontalen Seiten.\n  **) Unnütze Wiederholung von Z. 23.\n\n  6 cyowiov end] A, …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r102_steps_true)."
+  year: null
+  note: "Problem: Isosceles trapezium with height 7, top 13, base 37: rectangle 13 x 7 = 91 and two triangles with bases 12 together 84; area 175 = 87 1/2 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r102_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r102_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

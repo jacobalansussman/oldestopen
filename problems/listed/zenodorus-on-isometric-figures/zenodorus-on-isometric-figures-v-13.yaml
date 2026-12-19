@@ -1,0 +1,42 @@
+id: zenodorus-on-isometric-figures-v-13
+title: Are two similar isosceles triangles together greater than two dissimilar isoperimetric ones on the same bases?
+statement: For isosceles triangles on bases P₁Q₁, P₂Q₂, the similar pair X₁, X₂ (equal leg-to-base ratios) always has a greater total area than any pair Y₁, Y₂ on the same bases with the same total perimeter, where Y₁ and Y₂ are dissimilar to each other and to the X's.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.13-14 prop. 7 (pp. 322-328)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.13-14 prop. 7 (pp. 322-328). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    13 ζ΄. Τὰ ὅμοια ἰσοσκελῆ τρίγωνα συναμφότερα τῶν ἐπὶ ταῖς αὐταῖς βάσεσι
+     συναμφοτέρων ἰσοσκελῶν τριγώνων ἀνομοίων μὲν ἀλλήλοις καὶ τοῖς ὁμοίοις,
+     ἰσοπεριμέτρων δὲ αὐτοῖς, μείζονά ἐστιν.
+  translation: Similar isosceles triangles together are greater than isosceles triangles together on the same bases that are dissimilar to one another and to the similar ones but isoperimetric with them.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Proved in the text itself (Zenodorus, On Isometric Figures, Pappus V.13-14 prop. 7 (pp. 322-328)). Checked in Lean (OldestOpen.Listed.r3u24.c22_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c22
+  resolution: OldestOpen.Listed.r3u24.c22_false
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted for unequal bases. With bases 2 and 4: similar triangles of heights 195/28 and 195/14 (legs 197/28, 197/14) have total area 1950/28 ≈ 69.6. Dissimilar ones of heights 12/35 and 399/20 (legs 37/35, 401/20) have the same total perimeter and area ≈ 80.5. Pappus' proof correctly shows that the similar pair has the greater sum of heights, but the componendo step from heights to areas is invalid when the bases are unequal. The theorem holds when the bases are equal. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u24.Fid.c22_equiv)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

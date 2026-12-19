@@ -1,0 +1,36 @@
+id: diophantus-arithmetica-iii-19-claim
+title: In a right triangle, is the hypotenuse squared plus or minus twice the product of the legs a square?
+statement: For positive rationals a, b, c with a^2 + b^2 = c^2, both c^2 + 2ab and c^2 - 2ab are squares of rationals.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: III.19
+  citation: "Diophantus of Alexandria, Arithmetica, III.19. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Quoniam omnis rectanguli trianguli quadratus
+    hypotenusae, sive plus sive minus duplo producto
+
+    laterum circa rectum (angulum), facit quadratum,
+  translation: Since in every right-angled triangle the square of the hypotenuse, whether plus or minus twice the product of the sides about the right angle, makes a square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: c^2 +- 2ab = (a +- b)^2 with a^2 + b^2 = c^2 Checked in Lean (OldestOpen.Listed.r4u09.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c21
+  resolution: OldestOpen.Listed.r4u09.c21_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Sides rational, as in Diophantus's triangles. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c21_equiv)."

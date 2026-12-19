@@ -1,0 +1,39 @@
+id: ao-8865-prism-metrological-and-root-tables-table-cbrt-error-40
+title: "Wrong step (VI 2): 7.46.40 -e 40"
+statement: "As the source has it: 7.46.40 -e 40 [7*3600+46*60+40 = 40^3] (VI 2). Problem: Table of cube roots written as full sentences: 'of n cubed, n is the cube root' (copula am3, ba-si) for n = 1 to 40, closed by a double ruling."
+kind: yes-no
+date:
+  earliest: -1749
+  latest: -1748
+  note: Composition date of the text (catalog ao-8865-prism-metrological-and-root-tables). The colophon on face VI dates the prism to day 5 of month XI of the year in which Samsu-iluna became king. Proust (2005) converts this to 1749 BCE in the middle chronology. The latest year allows for month XI falling in the following Julian year. Other chronologies shift the date. The tables …
+source:
+  text: ao-8865-prism-metrological-and-root-tables
+  author: null
+  work: AO 8865, six-sided prism with metrological and root tables, dated to the first regnal year of Samsu-iluna (1749 BCE, middle chronology)
+  locus: faces V (lower) - VI (Proust 2005 annexe I)
+  citation: "AO 8865, six-sided prism with metrological and root tables, dated to the first regnal year of Samsu-iluna (1749 BCE, middle chronology), faces V (lower) - VI (Proust 2005 annexe I). Edition named in the catalog: Thureau-Dangin, F. La graphie du système sexagésimal. Revue d'Assyriologie 27 (1930) 73-78 (copy, p. 74, and transliteration, pp. 75-76, of faces I-II only; the date is mentioned only in his prose on p. 76)."
+  witness: The prism itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r003_error40_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r003_error40
+  resolution: OldestOpen.Calc.Ao8865PrismMetrologicalAndRootTables.r003_error40_false
+  fidelity: unchecked
+  reading: restored
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: "Step flags: wrong as the source has it. Floating place values. 40 rows, all listed. Row 40: the tablet as Proust prints it reads 7.46.40, but 40^3 = 64000 = 17.46.40; a stray or lost 1 of 10 (not checked against the scan). Face VI then has a double ruling."
+other_formalizations: []
+notes: "Floating place values. 40 rows, all listed. Row 40: the tablet as Proust prints it reads 7.46.40, but 40^3 = 64000 = 17.46.40; a stray or lost 1 of 10 (not checked against the scan). Face VI then has a double ruling. Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

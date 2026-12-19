@@ -1,0 +1,32 @@
+id: san-tong-li-e-leap-years
+title: In which years of the 19-year cycle do the seven intercalations fall?
+statement: "For each pair (k, n) in (1,3),(2,6),(3,9),(4,11),(5,14),(6,17),(7,19), the k-th leap month of the 19-year cycle (accruing 7 in 19) falls in year n: 7(n-1) < 19k <= 7n."
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 推星見月，以閏分乘定見，以章歲乘中餘從之，盈見月法得一，并積中，則積月也。不盈者名曰月中餘。以元月除積月餘，名曰月元餘。以章月除月元餘，則入章月數也。以十二除之，至有閏之歲，除十三入章。三歲一閏，六歲二閏，九歲三閏，十一歲四閏，十四歲五閏，十七歲六閏，十九歲七閏。不盈者數起於天正，算外，則星所見月也。
+  translation: In three years one intercalation, in six two, in nine three, in eleven four, in fourteen five, in seventeen six, in nineteen seven.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: leap where 7(n-1) mod 19 >= 12: n = 3, 6, 9, 11, 14, 17, 19 Checked in Lean (OldestOpen.Listed.r3u30.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u30.c02
+  resolution: OldestOpen.Listed.r3u30.c02_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Equivalent to the text's rule that a year with leap remainder 7(n-1) mod 19 >= 12 has a leap month. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Both state the 7-in-19 leap rule (main: k-th leap in year n; blind: leap counts by year); same content, two encodings; not reduced. A fresh independent statement is still needed."

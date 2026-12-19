@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>  
+            <title>Numa</title>
+            <author>Plutarch</author>
+            <editor role="translator">Bernadotte Perrin</editor>
+         	<sponsor>Perseus Project, Tufts University</sponsor>
+		<principal>Gregory Crane</principal>
+		<respStmt>
+		<resp>Prepared under the supervision of</resp>
+			<name>Bridget Almas</name>
+			<name>Lisa Cerrato</name>
+			<name>Rashmi Singhal</name>
+		</respStmt>
+         <funder n="org:Tufts">Tufts University</funder>
+         </titleStmt>
+         
+      	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+      		<date type="release" when="2009-03-16">Perseus 4.0</date>
+      		<idno type="filename">tlg0007.tlg005.perseus-eng2.xml</idno>
+      		<availability>
+      	<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+      	<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+      		</availability>
+		</publicationStmt>
+      	<sourceDesc>
+            <biblStruct>
+               
+               <monogr>
+                  <author>Plutarch</author>
+                  <title>Plutarch's Lives</title>
+                  <editor role="translator">Bernadotte Perrin</editor>
+                  <imprint>
+                     <pubPlace>Cambridge, MA</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann Ltd.</publisher>
+                     <date>1914</date>
+                  </imprint>
+                  <biblScope unit="volume">1</biblScope>
+               </monogr>
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>
+            <ref target="https://archive.org/details/plutarchslives01plut2/page/306/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+         	<quotation marks="none"/>
+            <correction method="silent">
+               
+<p>optical character recognition</p>
+            </correction>
+         </editorialDecl>
+      	<refsDecl n="CTS">
+      		<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">		
+<p>This pointer pattern extracts chapter and section.</p>
+      		</cRefPattern>
+      		<cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">			<p>This pointer pattern extracts chapter.</p>
+      		</cRefPattern>
+      	</refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+            <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         	<change who="Lisa Cerrato" when="2016-12-12">review of EpiDoc and CTS compliance; minor cleanup; bumped URN</change>
+         	<change who="Lisa Cerrato" when="1998-10-01">tagged and parsed</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg005/tlg0007.tlg005.perseus-eng2.xml with its teiHeader: Numa chapters 18-19 complete (Perrin's English). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2" n="18"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:18" n="1">
+<p>He applied himself, also, to the adjustment of the calendar, not with exactness, and yet not altogether without careful observation. For during the reign of Romulus, they had been irrational and irregular in their fixing of the months, reckoning some at less than twenty days, some at thirty-five, and some at more; they had no idea of the inequality in the annual motions of the sun and moon, but held to this principle only, that the year should consist of three hundred and sixty days. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:18" n="2">
+<p>But Numa, estimating the extent of the inequality at eleven days, since the lunar year had three hundred and fifty-four days, but the solar year three hundred and sixty-five, doubled these eleven days, and every other year inserted after the month of February the intercalary month called Mercedinus by the Romans, which consisted of twenty-two days. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:18" n="3">
+<p>This correction of the inequality which he made was destined to require other and greater corrections in the future. He also changed the order of the months. March, which had been first, he made the third month, and January, which had been the eleventh under Romulus, he made the first month; February, which had been twelfth and last, thus became the second month, as now. But there are many who say that these months of January and February were added to the calendar by Numa, </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:18" n="4">
+<p>and that at the outset the Romans had only ten months in their year, as some Barbarians have three, and as, among the Greeks, the Arcadians have four, and the Acarnanians six; the Aegyptian year had at first only a single month in it, afterwards four, as we are told. And therefore, though they inhabit a very recent country,<note resp="editor" place="inline" anchored="true">Perhaps as formed by the deposits of the Nile (<bibl n="Hdt. 2.5">Herod. ii. 5</bibl> and <bibl n="Hdt. 2.9">9</bibl>).</note> they have the credit of being a very ancient people, and load their genealogies with a prodigious number of years, since they really count their months as so many years.</p></div> </div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2" n="19"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="1">
+<p>That the Romans had at first only ten months in their year, and not twelve, is proved by the name of their last month; for they still call it December, or the tenth month. And that March used to be their first month, is proved by the sequence of months after it; for the fifth month after it used to be called Quintilis, the sixth Sextilis, and so on with the rest. Therefore, when they placed January and February before March, they were guilty of naming the above-mentioned month Quintilis, or fifth, but counting it seventh. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="2">
+<p>And besides, it was reasonable that March, which is consecrate to Mars, should be put in the first place by Romulus, and April in the second place, since this month is named after Aphrodite. In it they sacrificed to this goddess, and on its first day the women bathe with myrtle garlands on their heads. Some, however, say that April, with its smooth <emph>p,</emph> cannot be derived from Aphrodite, with its rough <emph>ph,</emph> but that this month of high spring time is called April because it <gloss>opens</gloss> and discloses the buds and shoots in vegetation, this being the meaning of the word <foreign xml:lang="lat">aperio.</foreign> </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="3">
+<p>The next month in order is called May, from Maia, the mother of Mercury, to whom it is sacred; and June is so named from Juno. There are some, however, who say that these months get their name from an age, older and younger; for <foreign xml:lang="lat">majores</foreign> is their name for the <gloss>elder</gloss>, <foreign xml:lang="lat">juniores</foreign> for the <gloss>younger</gloss> men. Each of the remaining months they named from its arithmetical position in the list, the fifth Quintilis, the sixth Sextilis, and so on with September, October, November, and December. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="4">
+<p>Afterwards the fifth month was named Julius, from Julius Caesar, the conqueror of Pompey; and the sixth month Augustus, from the second Caesar, who was given that title. The seventh and eighth months bore for a short time the names Germanicus and Domitianus, which the emperor Domitian gave them; but when he was slain, they resumed their old names of September and October. Only the last two months, November and December, preserved the names derived from their position in the list just as they were at the outset. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="5">
+<p>Of the months which were added or transposed by Numa, February must have something to do with <emph>purification</emph> for this is nearest to the meaning of the word, and in this month they make offerings to the dead and celebrate the festival of the Lupercalia, which, in most of its features, resembles a purification.<note resp="editor" place="inline" anchored="true">Cf. <bibl n="Plut. Rom. 21.4">Romulus, xxi. 4-8.</bibl> </note> The first month, January, is so named from Janus. And I think that March, which is named from Mars, was moved by Numa from its place at the head of the months because he wished in every case that martial influences should yield precedence to civil and political. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg005.perseus-eng2:19" n="6">
+<p>For this Janus, in remote antiquity, whether he was a demi-god or a king, was a patron of civil and social order, and is said to have lifted human life out of its bestial and savage state. For this reason he is represented with two faces, implying that he brought men’s lives out of one sort and condition into another.</p></div> </div>
+</div>
+</body>
+</text>
+</TEI>

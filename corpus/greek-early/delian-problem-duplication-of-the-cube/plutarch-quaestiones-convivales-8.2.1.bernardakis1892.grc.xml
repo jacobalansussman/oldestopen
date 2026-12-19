@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+<title xml:lang="grc">Συμποσιακῶν προβλημάτων βιβλία</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+<name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+<respStmt>
+<persName>Lucy Parr</persName>
+<orgName>Center for Hellenic Studies</orgName>
+<resp>CTS conversion</resp>
+</respStmt>
+         </titleStmt>
+         <publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg112.perseus-grc2.xml</idno>
+           <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+         </publicationStmt>
+         <sourceDesc>
+<biblStruct>
+<monogr>
+   <author>Plutarch</author>
+   <title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+   <imprint>
+      <pubPlace>Leipzig</pubPlace>
+      <publisher>Teubner</publisher>
+      <date>1892</date>
+   </imprint>
+   <biblScope unit="volume">4</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia04plut/page/n61">The Internet Archive</ref>
+</biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+<quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+         </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+         <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book, chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="RS" when="2010-05">tagged and parsed</change>
+         <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Quaestiones convivales VIII.2, title and section 1 (Stephanus 718c-f; Plato blamed Eudoxus, Archytas and Menaechmus for reducing the doubling of the solid to instrumental and mechanical constructions, 718e-f), source lines 686-687 copied verbatim (line 686 is the chapter head) from canonical-greekLit tlg0007.tlg112.perseus-grc2.xml, inside the source teiHeader and wrapper tags. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" n="8">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8" n="2">
+   <head>Πῶς Πλάτων ἔλεγε τὸν θεὸν ἀεὶ γεωμετρεῖν.</head>
+<!-- source lines 687-687 -->
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="1"><p rend="indent"><milestone unit="tlnum" n="15"/><milestone unit="stephpage" xml:id="stephpage-718c" n="718c"/> ἐκ δὲ τούτου γενομένης σιωπῆς, πάλιν ὁ Διογενιανὸς ἀρξάμενος <q>βούλεσθʼ</q> εἶπεν, <q>ἐπεὶ λόγοι περὶ θεῶν γεγόνασιν, ἐν τοῖς Πλάτωνος γενεθλίοις αὐτὸν Πλάτωνα κοινωνὸν παραλάβωμεν, ἐπισκεψάμενοι τίνα λαβὼν γνώμην ἀπεφήνατʼ ἀεὶ γεωμετρεῖν <milestone unit="tlnum" n="20"/> τὸν θεόν; εἴ γε δὴ θετέον εἶναι τὴν ἀπόφανσιν<note xml:lang="lat" resp="editor" place="inline" anchored="true">Leonicus: <foreign xml:lang="grc">ἀπόφασιν</foreign></note> ταύτην Πλάτωνος.</q> ἐμοῦ δὲ ταῦτʼ εἰπόντος ὡς γέγραπται μὲν ἐν οὐδενὶ σαφῶς τῶν ἐκείνου βιβλίων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">βυβλίων</foreign> mei</note>, <pb xml:id="v.4.p.308"/> ἔχει δὲ πίστιν ἱκανὴν καὶ τοῦ Πλατωνικοῦ χαρακτῆρὸς <milestone unit="stephpage" xml:id="stephpage-718d" n="718d"/> ἐστιν· εὐθὺς ὑπολαβὼν ὁ Τυνδάρης <q>οἴει γάρ</q> εἶπεν, <q>ὦ Διογενιανέ, τῶν περιττῶν τι καὶ δυσθεωρήτων αἰνίττεσθαι τὸν λόγον, οὐχ ὅπερ αὐτὸς εἴρηκε <milestone unit="tlnum" n="5"/> καὶ γέγραφε πολλάκις, ὑμνῶν γεωμετρίαν, ὡς ἀποσπῶσαν ἡμᾶς προσισχομένους<note xml:lang="lat" resp="editor" place="inline" anchored="true">Anonymus: <foreign xml:lang="grc">προισχομένους</foreign></note> τῇ αἰσθήσει καὶ ἀποστρέφουσαν ἐπὶ τὴν νοητὴν καὶ ἀίδιον φύσιν, ἧς θέα τέλος ἐστὶ φιλοσοφίας οἷον ἐποπτεία τελετῆς; ὁ γὰρ ἡδονῆς καὶ ἀλγηδόνος ἧλος, ὃς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὃς</foreign>] <foreign xml:lang="grc">ὦ</foreign> mei</note> πρὸς <milestone unit="tlnum" n="10"/> τὸ σῶμα τὴν ψυχὴν προσηλοῖ, μέγιστον κακὸν ἔχειν ἔοικε, τὸ τὰ αἰσθητὰ ποιεῖν ἐναργέστερα τῶν νοητῶν, καὶ καταβιάζεσθαι πάθει<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">πάθει</foreign> X: <foreign xml:lang="grc">καὶ πάθει</foreign></note> μᾶλλον ἢ λόγῳ κρίνειν <milestone unit="stephpage" xml:id="stephpage-718e" n="718e"/> τὴν διάνοιαν· ἐθιζομένη γὰρ ὑπὸ τοῦ σφόδρα πονεῖν καὶ ἥδεσθαι τῷ περὶ τὰ σώματα πλανητῷ <milestone unit="tlnum" n="15"/> καὶ μεταβλητῷ προσέχειν ὡς ὄντι τοῦ ἀληθῶς ὄντος τυφλοῦται, καὶ τὸ <q>μυρίων</q> ἀντάξιον <q>ὀμμάτων<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. Vulcobius: <foreign xml:lang="grc">ὀνομάτων</foreign> vid. Plat. Rep. p. 527e</note></q> ὄργανον ψυχῆς καὶ φέγγος ἀπόλλυσιν, ᾧ μόνῳ θεατὸν ἐστι τὸ θεῖον. πᾶσι μὲν οὖν τοῖς καλουμένοις μαθήμασιν, ὥσπερ ἀστραβέσι καὶ λείοις κατόπτροις, <milestone unit="tlnum" n="20"/> ἐμφαίνεται τῆς τῶν νοητῶν ἀληθείας ἴχνη καὶ εἴδωλα· μάλιστα δὲ γεωμετρία κατὰ τὸν Φίλωνα ἀρχὴ καὶ μητρόπολις οὖσα τῶν ἄλλων ἐπανάγει καὶ στρέφει τὴν διάνοιαν, οἷον ἐκκαθαιρομένην καὶ ἀπολυομένην ἀτρέμα τῆς,· αἰσθήσεως. διὸ καὶ Πλάτων αὐτὸς <milestone unit="tlnum" n="25"/><milestone unit="stephpage" xml:id="stephpage-718f" n="718f"/> ἐμέμψατο τοὺς περὶ Εὔδοξον καὶ Ἀρχύταν καὶ Μέναιχμον εἰς ὀργανικὰς καὶ μηχανικὰς κατασκευὰς τὸν τοῦ στερεοῦ διπλασιασμὸν ἀπάγειν <pb xml:id="v.4.p.309"/> ἐπιχειροῦντας, ὥσπερ πειρωμένους διʼ ἀλόγου<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δι’ ἀλογου</foreign> Holwerda: <foreign xml:lang="grc">διαλόγου</foreign> aut <foreign xml:lang="grc">διὰ λόγου</foreign></note> δύο μέσας ἀνάλογον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἀνὰ λόγον</foreign> Madvigius</note>, ᾗ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ᾗ</foreign> Herwerdenus: <foreign xml:lang="grc">μὴ</foreign></note> παρείκοι, λαβεῖν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὥσπερ πειρωμένους - λαβεῖν</foreign>] del. W, sed Holwerda contulit Vit. Marc. c. 14</note>· ἀπόλλυσθαι γὰρ οὕτω καὶ διαφθείρεσθαι τὸ γεωμετρίας ἀγαθὸν αὖθις ἐπὶ τὰ αἰσθητὰ παλινδρομούσης καὶ μὴ φερομένης ἄνω <milestone unit="tlnum" n="5"/> μηδʼ ἀντιλαμβανομένης τῶν ἀιδίων καὶ ἀσωμάτων εἰκόνων, πρὸς αἷσπερ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αἷσπερ</foreign> *: <foreign xml:lang="grc">οἷσπερ</foreign></note> ὢν ὁ θεὸς ἀεὶ θεός ἐστι.</q></p></div>
+</div></div></div></body></text>
+</TEI>

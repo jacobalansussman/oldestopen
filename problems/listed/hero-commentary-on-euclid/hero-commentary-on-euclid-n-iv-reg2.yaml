@@ -1,0 +1,51 @@
+id: hero-commentary-on-euclid-n-iv-reg2
+title: Does the bisector of angle abg in a regular hexagon run to the opposite angle e?
+statement: "In a convex regular hexagon abgdez (P0..P5): the line b-e halves the angles at b and at e, and meets zd at a point T strictly between z and d at right angles."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 154.11-155.3
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 154.11-155.3. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Dixit Yrmus: Preterea ponam, ut due recte linee,
+    que dividunt duos angulos abg, bgd in duo media, con-
+    currant intra figuram. Ponam itaque figuram equalium
+    laterum et angulorum, scilicet supra
+
+    15 qua sunt ὦ, b, g, d, e, z, et con-
+    iungam 2d et zb et zg et bd, et
+    dividam angulum abg in duo media
+    cum linea bh. Et quia due linee
+    ba, az sunt equales duabus lineis
+
+    20 gb, gd, et angulus g est equalis angulo d Y
+    a: ergo basis be est equalis basi
+    bd, et angulus zba est equalis angulo dbg. Sed nos cum
+    divisimus angulum abg in duo media cum linea bh: ergo
+    angulus zbh est equalis angulo dbh. Et etiam, quia
+
+    25 linea zb est equalis linee db, ergo linea dh communi
+    erunt due linee zb, δῇ equales duabus …
+  translation: Let the figure of equal sides and angles be that on which are a, b, g, d, e, z ... the line bisecting angle abg arrives at angle e and bisects it, and cuts the line zd at the point h (the angle zhb being right).
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 154.11-155.3).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u06.c30
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved: it needs the regular hexagon's configuration derived from its equal sides and equal angles. The opening 'I will set down that the two bisectors meet within the figure' is a posit and is not stated. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same content with ZMod 6 vs Fin 6 encodings and halves vs equal parts; translation not built. A fresh independent statement is still needed."

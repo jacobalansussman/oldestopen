@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Cratylus</title>
+<author>Plato</author>
+    <editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+    <biblStruct>
+        <monogr>
+            <author>Plato</author>
+            <title>Plato in Twelve Volumes</title>
+            <editor role="translator">Harold North Fowler</editor>
+            <editor>Walter Rangeley Maitland Lamb</editor>
+            <imprint>
+                <pubPlace>Cambridge, MA</pubPlace>
+                <publisher>Harvard University Press</publisher>
+                <pubPlace>London</pubPlace>
+                <publisher>William Heinemann Ltd.</publisher>
+                <date type="printing">1926</date>
+                <note>volumes renumbered in various printings</note>
+            </imprint>
+            <biblScope unit="volume">4</biblScope>
+        </monogr>
+        <ref target="https://hdl.handle.net/2027/uva.x000303015?urlappend=%3Bseq=21%3Bownerid=27021597769027172-25">HathiTrust</ref>
+    </biblStruct>
+
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+            <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Hermogenes</persName></person>
+        <person><persName>Cratylus</persName></person>
+        <person><persName>Socrates</persName></person>
+    </particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2017-03-29" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags</change>
+    <change when="2014-07-01" who="Stella Dee">Converted section milestones to divs.</change>
+    <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): English translation of Plato, Cratylus 436a-436e (H. N. Fowler, Plato in Twelve Volumes vol. IV, Loeb Classical Library, 1926), the Perseus section 436, copied verbatim from canonical-greekLit data/tlg0059/tlg005/tlg0059.tlg005.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 107-109 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="eng">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg005.perseus-eng2">
+            <div n="urn:cts:greekLit:tlg0059.tlg005.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 1905-1932 -->
+<div type="textpart" subtype="section" resp="perseus" n="436">
+<milestone unit="page" resp="Stephanus" n="436"/><milestone n="436a" unit="section" resp="Stephanus"/>
+
+<p><said who="#Cratylus"><label>Cratylus.</label> I think there is no other at all;  this is both the best and the only method.</said></p>
+
+<p><said who="#Socrates"><label>Socrates.</label> Do you think this is also the method of discovering realities, and that he who has discovered the names has discovered also the things named;  or do you think inquiry and discovery demand another method, and this belongs to instruction?</said></p>
+
+<p><said who="#Cratylus"><label>Cratylus.</label> I most certainly think inquiry and discovery follow this same method and in the same way.</said></p>
+
+<p><said who="#Socrates"><label>Socrates.</label> Let us consider the matter, Cratylus.  Do you not see that he who in his inquiry after things follows names
+<milestone n="436b" unit="section" resp="Stephanus"/>and examines into the meaning of each one runs great risks of being deceived?</said></p>
+
+<p><said who="#Cratylus"><label>Cratylus.</label> How so?</said></p>
+
+<p><said who="#Socrates"><label>Socrates.</label> Clearly he who first gave names, gave such names as agreed with his conception of the nature of things.  That is our view, is it not?</said></p>
+
+<p><said who="#Cratylus"><label>Cratylus.</label> Yes.</said></p>
+
+<p><said who="#Socrates"><label>Socrates.</label> Then if his conception was incorrect, and he gave the names according to his conception, what do you suppose will happen to us who follow him?  Can we help being deceived?</said></p>
+
+<p><said who="#Cratylus"><label>Cratylus.</label> But, Socrates, surely that is not the case.
+<milestone n="436c" unit="section" resp="Stephanus"/>He who gave the names must necessarily have known;  otherwise, as I have been saying all along, they would not be names at all.  And there is a decisive proof that the name-giver did not miss the truth, one which you must accept;  for otherwise his names would not be so universally consistent.  Have you not yourself noticed in speaking that all names were formed by the same method and with the same end in view?</said></p>
+
+<p><said who="#Socrates"><label>Socrates.</label> But that, Cratylus, is no counter argument.  For if the giver of names erred in the beginning
+<milestone n="436d" unit="section" resp="Stephanus"/>and thenceforth forced all other names into agreement with his own initial error, there is nothing strange about that.  It is just so sometimes in geometrical diagrams;  the initial error is small and unnoticed, but all the numerous deductions are wrong, though consistent.  Every one must therefore give great care and great attention to the beginning of any undertaking, to see whether his foundation is right or not.  If that has been considered with proper care, everything else will follow.
+<milestone n="436e" unit="section" resp="Stephanus"/>However, I should be surprised if names are really consistent.  Let us review our previous discussion. Names, we said, indicate nature to us, assuming that all things are in motion and flux.  Do you not think they do so?
+</said></p></div>
+
+</div>
+</body>
+</text>
+</TEI>

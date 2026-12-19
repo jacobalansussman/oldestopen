@@ -1,0 +1,49 @@
+id: nicomachus-introduction-to-arithmetic-ii-12-6
+title: Of what is each polygonal number composed?
+statement: For every k >= 3 and n >= 2, the (k+1)-gonal number of side n is the k-gonal of side n plus the triangle of side n-1.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.12.6-8 (p.83-84)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.12.6-8 (p.83-84). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἔξεστι δὲ καὶ τῶν ἐφεξῆς πολυγώνων τὴν ἔκθεσιν ἐν
+    P
+     παραλλήλοις οὕτω στίχοις ποιήσασθαι. καθολικῶς
+
+     γὰρ εὑρήσεις τοὺς μὲν τετραγώνους τῶν ὑπὲρ αὐτοὺς
+    σύστημα ὄντας ὁμοταγῶν τριγώνων καὶ ἔτι
+    τῶν ὑπερκειμένων ἐκείνοις ὁμογενῶν, οἷον
+    1. τὰ αὐτὰ] ταῦτα — 2. εἰ τρίγων προςτεθοῖντο S
+    εἰ τρίγ, προςτίθενται H — 3, 4. καὶ πάλιν μετ᾿  H — 6.
+    ὀκταγών. om. H — τοῦτο] οὕτως — 7 ἐκκείσθω S —
+    παράλληλοι H — 8. οἵδε om. CH — 8. 9. ὁ μετʼ αὐτὸν]
+    ὁ δεύτερος — 9. ἀμφότερα G — 10. εἶτα ἑξῆς ἑξαγ H
+    — 11. θέλει SH — 13—17. schema om. PH — 18 ἔξεστι
+    . . . πολυγ. om. H ἔξεστι γὰρ καὶ τὴν τούτων ἔκθεσιν C —
+    ἐν om. — 19. οὕτω om. C — στίχοις] ὥςπερ τῶν πρὸ
+    αὐτῶν add. S — ποιεῖσθαι H — 20. 21. αὐτοὺς] κειμέ-
+    νων add …
+  translation: Universally the squares are the sum of the triangles of the same place above them and those above these; so each polygon is the sum of the polygon above it of the same place with one fewer angle and of the triangle one place back.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: P(k+1,n) = P(k,n) + T(n-1) Checked in Lean (OldestOpen.Listed.r3u40.c23_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c23
+  resolution: OldestOpen.Listed.r3u40.c23_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c23_equiv)."

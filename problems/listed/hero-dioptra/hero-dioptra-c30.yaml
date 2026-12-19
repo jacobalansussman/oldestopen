@@ -1,0 +1,49 @@
+id: hero-dioptra-c30
+title: Is the area of a triangle the square root of the half-perimeter times its excesses over the sides?
+statement: For every triangle ABC with sides a = BC, b = CA, c = AB and s = (a+b+c)/2, the area of the triangle equals the square root of s(s−a)(s−b)(s−c).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-dioptra). Chapter 35 computes the distance from Alexandria to Rome from the times of a lunar eclipse observed at both places; Neugebauer (1938) identified it with the eclipse of 62 CE, which is the basis for the modern dating of Hero. If chapter 35 is Hero's own, the treatise was written after 62 CE; but …
+source:
+  text: hero-dioptra
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, On the Dioptra
+  locus: ch. 30 (p. 286-288)
+  citation: "Hero of Alexandria, On the Dioptra, ch. 30 (p. 286-288). Edition named in the catalog: Venturi, G. B. Commentari sopra la storia e le teorie dell'ottica. Bologna, 1814 (Italian version). Read in dioptra.schoene-1903.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    λ. Τριγώνου δοθεισῶν τῶν πλευρῶν εὑρεῖν τὸ
+    ἐμβαδόν. δυνατὸν μὲν οὖν ἐστὶν ἀγαγόντα μίαν κάθετον
+    καὶ πορισάμενον αὐτῆς τὸ μέγεθος εὑρεῖν τοῦ
+    τριγώνου τὸ ἐμβαδόν· δέον δὲ ἔστω χωρὶς τῆς καθέτου
+    τὸ ἐμβαδὸν πορίσασθαι. ἔστω τὸ δοθὲν τρίγωνον τὸ
+
+    ΑΒΓ, καὶ ἔστω ἑκάστη τῶν πλευρῶν δοθεῖσα· εὑρεῖν
+    τὸ ἐμβαδόν. ἐγγεγράφθω δὲ εἰς τὸ τρίγωνον κύκλος
+    ὁ ∠ΕΖ, οὗ κέντρον ἔστω τὸ Η· καὶ ἐπεζεύχθωσαν αἱ
+    ΗΑ, ΗΒ, ΗΓ. Η∠, ΗΕ ΗΖ. τὸ μὲν ἄρα ὑπὸ ΒΓ,
+    ΗΕ διπλάσιόν ἐστι τοῦ ΒΗΓ τριγώνου, τὸ δὲ ὑπὸ
+
+    ΑΒ, Η∠ τοῦ ΑΗΒ, τὸ δὲ ὑπὸ ΑΓ, ΗΖ τοῦ ΑΓΗ.
+    τὸ οὖν ὑπὸ τῆς περιμέτρου τοῦ ΑΒΓ τριγώνου καὶ
+    3 η καὶ Β (sic) η καὶ η Β (sic) 8 ὄντος: f. δοθέντος
+    13 τῶν ϛ 14 supplevi 16 cf. Heronis Rationes dimetiendi I
+    cap. 8 p. 20 18 αὐτῆς: …
+  translation: The sides of a triangle being given, to find its area ... the side of the product of the square on ΓΘ (half the perimeter) and the square on EH is the area of the triangle, and this product equals ΓΘ·ΘB times ΓE·EB, where ΘB, BE, ΓE are the excesses of the half perimeter over BΓ, AΓ, AB.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Heron's formula) Checked in Lean (OldestOpen.Listed.r3u34.c13_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c13
+  resolution: OldestOpen.Listed.r3u34.c13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Heron's formula; the proof's intermediate steps (inscribed circle) are not stated separately; the numerical example 13, 14, 15 is not included. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u34.c13_equiv)."

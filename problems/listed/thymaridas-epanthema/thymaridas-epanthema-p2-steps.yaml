@@ -1,0 +1,32 @@
+id: "thymaridas-epanthema-p2-steps"
+title: "Working: Find four numbers such that first+second is 3/2 of third+fourth, first+third 4/3 of second+fourth …"
+statement: "Each of these steps, as the text states it, holds: (1) τὸν δύο ... πεντάκις [2*5 = 10] (p.93); (2) δʹ πρὸς γʹ ἐστίν, ὁμοῦ ζʹ [4+3 = 7] (p.93); (3) ποιῶ ταῦτα δεκάκις, γίνεται οʹ [7*10 = 70] (p.93); (4) εʹ πρὸς δʹ, ἅ ἐστι ὁμοῦ θʹ [5+4 = 9] (p.94); (5) ἐνάκις ποιῶ τὸν οʹ, γίνεται χλʹ [9*70 = 630] (p.94); (6) τρὶς ποιῶ τὸν χλʹ ... ͵αωҁʹ [3*630 = 1890] (p.94); (7) μερίζω παρὰ τὸν εʹ ... 〈τοηʹ〉 [1890/5 = 378] (p.94); (8) τετράκις ποιῶ τὸν χλʹ, γίνεται βφκʹ [4*630 = 2520] (p.94); (9) παρὰ ... τὸν ζʹ ... τξʹ [2520/7 = 360] (p.94); (10) πεντάκις τὸν χλʹ, γίνεται ͵γρνʹ [5*630 = 3150] (p.95); (11) παρὰ ... θʹ ... τνʹ [3150/9 = 350] (p.95); (12) τοηʹ καὶ τὸν τξʹ καὶ τὸν τνʹ ... απηʹ [378+360+350 = 1088] (p.95); (13) ἀφαιρῶ ... χλʹ ... υνηʹ [1088-630 = 458] (p.95); (14) τὸ ἥμισυ ... τὰ σκθʹ [458/2 = 229] (p.95); (15) ἀπὸ δὲ τοηʹ ... σκθʹ, λείπεταί μοι ρμθʹ [378-229 = 149] (p.96); (16) τξʹ ... σκθʹ ... ρλαʹ [360-229 = 131] (p.96); (17) τνʹ ... σκθʹ, λείπω ρκαʹ [350-229 = 121] (p.96)."
+kind: "yes-no"
+date:
+  earliest: -500
+  latest: -300
+  note: "Composition date of the text (catalog thymaridas-epanthema). Iamblichus calls Thymaridas an ancient Pythagorean; Heath thought him probably not later than Plato, and the DSB gives 'first half (?) of fourth century BCE'. His date is genuinely uncertain, so the range is wide."
+source:
+  text: "thymaridas-epanthema"
+  author: "Thymaridas of Paros"
+  work: "Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations"
+  locus: "pp. 93-96"
+  citation: "Thymaridas of Paros, the 'bloom' (epanthema), a rule for simultaneous linear equations, pp. 93-96. Edition named in the catalog: Pistelli, H. (ed.) Iamblichi in Nicomachi arithmeticam introductionem liber. Leipzig: Teubner, 1894."
+  witness: "Iamblichus, Commentary on Nicomachus's Introduction to Arithmetic, p. 62.18 ff. Pistelli (c. 300 CE)."
+  original: "τοὺς αὐτοὺς περιέχοντες λόγους ὅ τε λϛʹ (ʹʹ καὶ ὁ γʹ (ʹʹ καὶ ὁ ηʹ (ʹʹ καὶ ιαʹ (ʹʹ, ὧν καὶ τὰ συγκεφαλαιώματα ξʹ, ἅτινα ἡμίση ἔσται δηλονότι τοῦ προτέρου συγκεφαλαιώματος τοῦ ρκʹ. εἰ δὲ καὶ πολλαπλασίους τῶν ἐξ ἀρχῆς ποιῶμεν καθ’ ὁποιονοῦν πολλαπλασίου εἶδος, ἢ ἐπιμορίους, ἢ ἐπιμερεῖς, οἱ γενόμενοι πάντως τοὺς αὐτοὺς λόγους περιέξουσιν. ἵνα δὲ τεσσάρων ἄλλων ἀριθμῶν ἐκτεθέντων κατὰ τὴν αὐτὴν τάξιν τοῖς προτέροις ὁμοταγεῖς κατὰ συνδυασμὸν τὸν προειρημένον τῶν ὁμοιοτάτων, ἀντὶ μὲν πολλαπλασίων γενικῶς 〈ὑποπολλαπλάσιοι γίνωνται〉, εἰδικῶς δὲ ἀντὶ μὲν διπλασίων ἡμιόλιοι, ἀντὶ δὲ τριπλασίων ἐπίτριτοι ἀντὶ δὲ τετραπλασίων ἐπιτέταρτοι, λαμβάνω κατὰ τὴν αὐτὴν ἔφοδον, ἐπεὶ ἡμιολίου λόγου χρεία, ἀντὶ δι …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ThymaridasEpanthema.r004_steps_true)."
+  year: null
+  note: "Problem: Find four numbers such that first+second is 3/2 of third+fourth, first+third 4/3 of second+fourth, first+fourth 5/4 of second+third. Answer 229, 149, 131, 121 (sum 630)."
+lean:
+  statement: "OldestOpen.Calc.ThymaridasEpanthema.r004_steps"
+  resolution: "OldestOpen.Calc.ThymaridasEpanthema.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "'γίνεται' in the 3*630 step is an editor's supplement; 378 is restored in angle brackets Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

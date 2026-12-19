@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="grc">Στρώματα</title>
+        <author>Clement of Alexandria</author>
+        <editor>Otto Stählin</editor>
+      
+      <sponsor>Perseus Project, Tufts University</sponsor>
+      <principal>Gregory Crane</principal>
+      <respStmt>
+        <resp>Prepared under the supervision of</resp>
+        <name>Lisa Cerrato</name>
+        <name>Rashmi Singhal</name> 
+        <name>Bridget Almas</name>
+      </respStmt>   
+      <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </titleStmt>
+      
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="2011-09-12">Perseus 4.0</date>
+        <idno type="filename">tlg0555.tlg004.perseus-grc2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+      
+      <sourceDesc>
+          <biblStruct>
+            <monogr>
+              <author>Clement of Alexandria</author>
+              <editor>Otto Stählin</editor>
+              <title xml:lang="mul">Clemens Alexandrinus Stromata</title>
+              <imprint>
+                <publisher>Hinrichs</publisher>
+                <pubPlace>Leipzig</pubPlace>
+                <date>1906-1909</date></imprint>
+              <biblScope unit="volume">2-3</biblScope>
+            </monogr>
+            <ref target="https://books.google.com/books?id=TTYYAAAAYAAJ&amp;pg=PA3#v=onepage&amp;q&amp;f=false" n="V2">Google Books</ref>
+            <ref target="https://archive.org/details/clemensalexandri17clemuoft/page/2/mode/2up" n="V3">Internet Archive</ref>
+          </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+<encodingDesc>
+  <editorialDecl><p>Keyboarding</p></editorialDecl>
+  <refsDecl n="CTS">
+    <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+      <p>This pointer pattern extracts book and chapter and section.</p>
+    </cRefPattern>
+    <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+      <p>This pointer pattern extracts book and chapter.</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts book.</p>
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+	<language ident="lat">Latin</language>
+	<language ident="grc">Greek</language>
+      </langUsage>
+    </profileDesc>
+    
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2024-11-07" who="Lisa Cerrato">EpiDoc and CTS conversion; merged perseus Greek (books 1-6) with OGL Greek (books 7-8)</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Oldest Open excerpt: Clement of Alexandria, Stromata I.14.64-65: at 65.1 Eudemus in his Astronomical Histories (ἐν ταῖς Ἀστρολογικαῖς ἱστορίαις) says Thales predicted the solar eclipse at the time of the battle between the Medes and Lydians; 64 and the rest of 65 are context. Source lines 1291-1322 copied verbatim from canonical-greekLit tlg0555.tlg004.perseus-grc2.xml, inside the source teiHeader and wrapper tags (book 1; line 1322 closes section 65 and chapter 14). -->
+ <text xml:lang="grc">
+ <body xml:base="urn:cts:greekLit:tlg0555.tlg004.perseus-grc2">
+   <div n="urn:cts:greekLit:tlg0555.tlg004.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" n="1">
+<div type="textpart" subtype="chapter" n="14">
+<!-- source lines 1291-1322 -->
+<div type="textpart" subtype="section" n="64"><p>εἶτα Καρνεάδης διαδέχεται 
+Ἡγησίνουν καὶ οἱ ἐφεξῆς· Κράτητος δὲ Ζήνων ὁ Κιτιεὺς ὁ τῆς
+Στωικῆς ἄρξας αἱρέσεως γίνεται μαθητής. τοῦτον διαδέχεται Κλεάνθης,
+ὅν Χρύσιππος καὶ οἱ μετ’ αὐτόν.</p>
+<milestone n="2" unit="subsection"/> <p>τῆς δὲ Ἐλεατικῆς ἀγωγῆς Ξενοφάνης ὁ Κολοφώνιος κατάρχει, 
+ὅν φησι Τίμαιος κατὰ Ἱέρωνα τὸν Σικελίας δυνάστην καὶ Ἐπίχαρμον
+τὸν ποιητὴν γεγονέναι, Ἀπολλόδωρος δὲ κατὰ τὴν † τεσσαρακοστὴν
+ὀλυμπιάδα γενόμενον παρατετακέναι ἄχρι τῶν Δαρείου τε καὶ Κύρου
+<milestone n="3" unit="subsection"/> χρόνων. Παρμενίδης τοίνυν Ξενοφάνους ἀκουστὴς γίνεται, τούτου 
+<pb n="p.V2_41"/>
+<milestone n="4" unit="subsection"/> δὲ Ζήνων, εἶτα Λεύκιππος, εἶτα Δημόκριτος. Δημοκρίτου δὲ ἀκουσταὶ 
+Πρωταγόρας ὁ Ἀβδηρίτης καὶ Μητρόδωρος ὁ Χῖος, οὗ Διογένης ὁ
+Σμυρναῖος, οὗ Ἀνάξαρχος, τούτου δὲ Πύρρων, οὗ Ναυσιφάνης. τούτου
+φασὶν ἔνιοι μαθητὴν Ἐπίκουρον γενέσθαι.</p>
+<milestone n="5" unit="subsection"/> <p>Καὶ ἡ μὲν διαδοχὴ τῶν παρ’ Ἕλλησι φιλοσόφων ὡς ἐν ἐπιτομῇ 
+ἥδε, οἱ χρόνοι δὲ τῶν προκαταρξάντων τῆς φιλοσοφίας αὐτῶν ἑπομένως
+λεκτέοι, ἵνα δὴ ἐν συγκρίσει ἀποδείξωμεν πολλαῖς γενεαῖς πρεσβυτέραν τὴν κατὰ Ἑβραίους φιλοσοφίαν.</p></div>
+<div type="textpart" subtype="section" n="65"><p>καὶ περὶ μὲν Ξενοφάνους 
+εἴρηται, ὃς τῆς Ἐλεατικῆς ἦρξε φιλοσοφίας, Θαλῆν δὲ Εὔδημος <pb n="354_P" ed="alt"/> 
+ἐν ταῖς Ἀστρολογικαῖς ἱστορίαις τὴν γενομένην ἔκλειψιν τοῦ ἡλίου
+προειπεῖν φησι καθ’ οὓς χρόνους συνῆψαν μάχην πρὸς ἀλλήλους
+Μῆδοί τε καὶ Λυδοὶ βασιλεύοντος Κυαξάρους μὲν τοῦ Ἀστυάγους
+πατρὸς Μήδων, Ἀλυάττου δὲ τοῦ Κροίσου Λυδῶν. συνᾴδει δὲ αὐτῷ
+καὶ Ἡρόδοτος ἐν τῇ πρώτῃ. εἰσὶ δὲ οἱ χρόνοι ἀμφὶ τὴν πεντηκοστὴν
+<milestone n="2" unit="subsection"/> ὀλυμπιάδα. Πυθαγόρας δὲ κατὰ Πολυκράτη τὸν τύραννον 
+<milestone n="3" unit="subsection"/> περὶ τὴν ἑξηκοστὴν δευτέραν ὀλυμπιάδα εὑρίσκεται. Σόλωνος δὲ 
+ζηλωτὴς Μνησίφιλος ἀναγράφεται, ᾧ Θεμιστοκλῆς συνδιέτριψεν.
+ἤκμασεν οὖν ὁ Σόλων κατὰ τὴν τεσσαρακοστὴν ἕκτην ὀλυμπιάδα.
+<milestone n="4" unit="subsection"/> Ἡράκλειτος γὰρ ὁ Βλύσωνος Μελαγκόμαν τὸν τύραννον ἔπεισεν 
+ἀποθέσθαι τὴν ἀρχήν. οὗτος βασιλέα Δαρεῖον παρακαλοῦντα ἥκειν
+εἰς Πέρσας ὑπερεῖδεν.</p>
+</div></div>
+</div></div></body></text>
+</TEI>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Πλατωνικὰ ζητήματα</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name>
+    
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Lucy Parr</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg133.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/119">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section"
+matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter"
+matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts chapter.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Lucy Parr" when="2019-07-24">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg133/tlg0007.tlg133.perseus-grc2.xml with its teiHeader: Platonicae quaestiones 5 complete (1003C-1004C). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2">
+    <div n="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="edition" xml:lang="grc">
+<div n="5" subtype="chapter" type="textpart" xml:lang="grc">
+    <head>ΖΗΤΗΜΑ Ε′.</head>
+<div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="textpart"><p rend="indent"><milestone n="15" unit="tlnum"/> <q>Διὰ τί, τῶν μὲν εὐθυγράμμων τῶν δὲ κυκλικῶν σωμάτων καὶ σχημάτων ὄντων, τὰς τῶν εὐθυγράμμων ἀρχὰς ἔλαβε τὸ ἰσοσκελὲς τρίγωνον <milestone n="1003c" unit="stephpage" xml:id="stephpage-1003c"/> καὶ τὸ σκαληνόν· ὧν τὸ μὲν τὸν κύβον συνέστησε γῆς στοιχεῖον ὄντα, τὸ δὲ σκαληνὸν τήν τε πυραμίδα <milestone n="20" unit="tlnum"/> καὶ τὸ ὀκτάεδρον καὶ τὸ εἰκοσάεδρον, τὸ μὲν πυρὸς σπέρμα τὸ δʼ ἀέρος τὸ δʼ ὕδατος γενόμενον· τὸ δὲ τῶν κυκλικῶν ὅλως παρῆκε, καίτοι μνησθεὶς τοῦ σφαιροειδοῦς, ἐν οἷς φησι τῶν κατηριθμημένων σχημάτων ἕκαστον σώματος περιφεροῦς εἰς ἴσα διανεμητικὸν <milestone n="25" unit="tlnum"/> εἶναι;</q> </p> 
+<p rend="indent">πότερον, ὡς ὑπονοοῦσιν ἔνιοι, τὸ δωδεκάεδρον τῷ σφαιροειδεῖ προσένειμεν, εἰπὼν ὅτι τούτῳ <q>πρὸς <pb xml:id="v.6.p.130"/> τὴν τοῦ παντὸς ὁ θεὸς κατεχρήσατο φύσιν ἐκεῖνο <milestone n="1003d" unit="stephpage" xml:id="stephpage-1003d"/> διαζωγραφῶν.</q> καὶ γὰρ μάλιστα τῷ πλήθει τῶν στοιχείων ἀμβλύτητι δὲ τῶν γωνιῶν τὴν εὐθύτητα διαφυγὸν εὐκαμπές ἐστι, καὶ τῇ περιτάσει καθάπερ <milestone n="5" unit="tlnum"/> αἱ δωδεκάσκυτοι σφαῖραι κυκλοτερὲς γίγνεται καὶ περιληπτικόν· ἔχει γὰρ εἴκοσι γωνίας στερεάς, ὧν ἑκάστην ἐπίπεδοι περιέχουσιν ἀμβλεῖαι τρεῖς ἑκάστη γὰρ ὀρθῆς ἐστι καὶ πέμπτου μορίου· συνήρμοσται δὲ καὶ συμπέπηγεν ἐκ δώδεκα πενταγώνων ἰσογωνίων <milestone n="10" unit="tlnum" /> καὶ ἰσοπλεύρων, ὧν ἕκαστον ἐκ τριάκοντα τῶν πρώτων σκαληνῶν τριγώνων συνέστηκε· διὸ καὶ δοκεῖ τὸν ζῳδιακὸν ἅμα καὶ τὸν ἐνιαυτὸν ἀπομιμεῖσθαι ταῖς διανομαῖς τῶν μοιρῶν ἰσαρίθμοις οὔσαις. </p> </div>
+    <div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="textpart"><p rend="indent"><milestone n="1003e" unit="stephpage" xml:id="stephpage-1003e"/> ἢ πρότερόν ἐστι κατὰ φύσιν τὸ εὐθὺ τοῦ <milestone n="15" unit="tlnum"/> περιφεροῦς, μᾶλλον δʼ ὅλως; πάθος τι τῆς εὐθείας ἡ περιφερής; κάμπτεσθαι γὰρ λέγεται τὸ ὀρθόν καὶ ὁ κύκλος γράφεται κέντρῳ καὶ διαστήματι· τοῦτο δʼ ἐστὶν εὐθείας τόπος, ὑφʼ ἧς καὶ μετρεῖται· τὸ γὰρ περιέχον ἐκ τοῦ μέσου πανταχόθεν ἴσον ἀφέστηκε. <milestone n="20" unit="tlnum"/> γεννᾶται δὲ καὶ κῶνος καὶ κύλινδρος ἀπʼ εὐθυγράμμων, ὁ μὲν τριγώνου περὶ μίαν πλευρὰν μένουσαν τῇ ἑτέρᾳ πλευρᾷ καὶ τῇ βάσει περιενεχθέντος· ὁ δὲ κύλινδρος παραλληλογράμμου ταὐτὸ τοῦτο παθόντος. ἔτι τῆς μὲν ἀρχῆς ἐγγυτέρω τὸ ἔλαττον, <milestone n="25" unit="tlnum"/> <milestone n="1003f" unit="stephpage" xml:id="stephpage-1003f"/> ἐλαχίστη δὲ πασῶν ἡ εὐθεῖα· τῆς γὰρ περιφεροῦς τὸ μὲν ἐντός ἐστι κοῖλον κυρτὸν δὲ τὸ ἐκτός. ἔτι <pb xml:id="v.6.p.131"/> τῶν σχημάτων οἱ ἀριθμοὶ πρότεροι, καὶ γὰρ ἡ μονὰς τῆς στιγμῆς· ἔστι γὰρ ἡ στιγμὴ μονὰς ἐν θέσει. καὶ μὴν ἡ μονὰς τρίγωνός ἐστι· πᾶς γὰρ τρίγωνος ἀριθμὸς ὀκτάκις γενόμενος καὶ μονάδα προσλαβὼν <milestone n="5" unit="tlnum"/> γίγνεται τετράγωνος· τοῦτο δὲ καὶ τῇ μονάδι συμβέβηκε· πρότερον οὖν τοῦ κύκλου τὸ τρίγωνον· εἰ δὲ τοῦτο, καὶ εὐθεῖα τῆς περιφεροῦς. ἔτι τὸ στοιχεῖον εἰς οὐδὲν διαιρεῖται τῶν συνισταμένων ἐξ αὐτοῦ, τοῖς δʼ ἄλλοις εἰς τὸ στοιχεῖον ἡ διάλυσις. <milestone n="10" unit="tlnum"/> <milestone n="1004a" unit="stephpage" xml:id="stephpage-1004a"/> εἰ τοίνυν τὸ μὲν τρίγωνον εἰς οὐδὲν περιφερὲς διαλύεται, τὸν δὲ κύκλον εἰς τέτταρα τρίγωνα τέμνουσιν αἱ δύο διάμετροι, πρότερον ἂν τῇ φύσει καὶ στοιχειωδέστερον εἴη τοῦ κυκλικοῦ τὸ εὐθύγραμμον. ὅτι τοίνυν προηγούμενον μέν ἐστι τὸ εὐθύγραμμον, <milestone n="15" unit="tlnum"/> τὸ δὲ κυκλικὸν ἐπιγιγνόμενον καὶ συμβεβηκός, αὐτὸς ὁ Πλάτων ἐνεδείξατο· τὴν γὰρ γῆν ἐκ κύβων συστησάμενος, ὧν ἕκαστον εὐθύγραμμοι περιέχουσιν ἐπιφάνειαι, σφαιροειδὲς αὐτῆς γεγονέναι τὸ σχῆμά φησι καὶ στρογγύλον. ὥστʼ οὐδὲν ἔδει ποιεῖν τῶν περιφερῶν <milestone n="20" unit="tlnum"/> ἴδιον στοιχεῖον, εἰ καὶ τοῖς εὐθυγράμμοις πρὸς ἄλληλά πως συναρμοττομένοις ὁ σχηματισμὸς <milestone n="1004b" unit="stephpage" xml:id="stephpage-1004b"/> οὗτος ἐπιγίγνεσθαι πέφυκεν. </p> </div>
+<div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="textpart"><p rend="indent">ἔτι, εὐθεῖα μὲν ἥ τε μείζων ἥ τε μικροτέρα τὴν αὐτὴν εὐθύτητα διατηρεῖ, τὰς δὲ τῶν κύκλων <milestone n="25" unit="tlnum"/> περιφερείας, ἂν ὦσι σμικρότεραι, καμπυλωτέρας καὶ σφιγγομένας τῇ κυρτότητι μᾶλλον ὁρῶμεν· ἂν δὲ μείζους, ἀνειμένας· ἱστάμενοι γοῦν κατὰ τὴν κυρτὴν <pb xml:id="v.6.p.132"/> περιφέρειαν οἱ μὲν κατὰ σημεῖον οἱ δὲ κατὰ γραμμὴν ἅπτονται τῶν ὑποκειμένων ἐπιπέδων· ὥστʼ ὑπονοήσειεν ἄν τις εὐθείας κατὰ μικρὰ πολλὰς συντιθεμένας τὴν περιφερῆ γραμμὴν ἀποτελεῖν. </p> </div>
+<div n="4" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="textpart"><p rend="indent"><milestone n="5" unit="tlnum"/>ὅρα δὲ μὴ τῶν ἐνταῦθα κυκλικῶν καὶ σφαιροειδῶν οὐδέν ἐστιν ἀπηκριβωμένον, ἀλλʼ ἐντάσει καὶ περιτάσει τῶν εὐθυγράμμων ἢ μικρότητι τῶν μορίων τῆς διαφορᾶς λανθανούσης ἐπιφαίνεται τὸ <milestone n="1004c" unit="stephpage" xml:id="stephpage-1004c"/> στρογγύλον καὶ κυκλοειδές ὅθεν οὐδὲ κινεῖται <milestone n="10" unit="tlnum"/> φύσει τῶν ἐνταῦθα σωμάτων ἐγκυκλίως οὐδὲν ἀλλʼ ἐπʼ εὐθείας ἅπαντα· τὸ δʼ ὄντως σφαιροειδὲς; οὐκ ἔστιν αἰσθητοῦ σώματος ἀλλὰ τῆς ψυχῆς καὶ τοῦ νοῦ στοιχεῖον, οἷς καὶ τὴν κυκλοφορικὴν κίνησιν <milestone n="15" unit="tlnum"/> ὡς προσήκουσαν κατὰ φύσιν ἀποδίδωσιν. </p> </div>
+</div>
+    </div>
+</body>
+</text>
+</TEI>

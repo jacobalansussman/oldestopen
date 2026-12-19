@@ -1,0 +1,45 @@
+id: hero-metrica-iii-16
+title: Can a line through a given point cut two parallels so that AB + ΓΔ is a given length?
+statement: "Given two distinct parallels (through A with direction A'-A, and through C), a point E and a length UV: if some line through E meets them at distinct B, D with signed AB + signed CD (along A'-A) equal to UV, then there are such B, D constructible from the data."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.16
+  citation: "Hero of Alexandria, Metrica, III.16. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιϛ. Δύο θέσει παραλλήλων οὐσῶν τῶν ΑΒ, Γ∠
+    καὶ δοθέντος τοῦ Ε διαγαγεῖν τὴν ΚΒ∠ ποιοῦσαν
+
+    συναμφότερον τὴν ΑΒ, Γ∠ δοθεῖσαν. γεγονέτω· καὶ
+    τῇ ΑΒ ἴση ἡ ∠Ζ. δοθεῖσα ἄρα ἡ Γ∠Ζ· δοθὲν ἄρα
+    τὸ Ζ. ἐπεζεύχθω ἡ ΑΖ· θέσει ἄρα ἡ ΑΖ. καὶ δίχα
+    τέτμηται κατὰ τὸ Η· ἴσαι γάρ εἰσιν αἱ ΑΒ, ∠Ζ· δοθὲν
+    ἄρα τὸ Η. ἀλλὰ καὶ τὸ Ε· θέσει ἄρα ἡ ΕΗ.
+
+    δεήσει ἄρα εἰς τὴν σύνθεσιν θεῖναι τῇ δοθείσῃ ἴσην
+    τὴν ΓΖ καὶ ἐπιζεῦξαι τὴν ΑΖ καὶ δίχα τεμεῖν κατὰ
+    τὸ Η, καὶ ἐπιζεύξαντα τὴν ΕΗ ἐκβαλεῖν ἐφʼ ἑκάτερα·
+    καὶ ἔσται ἡ ποιοῦσα τὸ πρόβλημα.
+  translation: Two parallels AB, ΓΔ being given in position and E given, to draw KBΔ making AB and ΓΔ together given. Suppose it done, and let ΔZ equal AB; then ΓZ is given, so Z is given; join AZ, given in position, bisected at H since AB, ΔZ are equal; H is given, and E, so EH is given in position. For the synthesis set ΓZ equal to the given, join AZ, bisect at H, join EH and produce it.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Metrica, III.16). Checked in Lean (OldestOpen.Listed.r3u36.c04_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u36.c04
+  resolution: OldestOpen.Listed.r3u36.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Hero gives no diorism: the sum cannot be less than a minimum fixed by the data (and in the signed reading of his construction it is constant when E lies midway between the parallels). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main used unsigned lengths and unconditional existence (refuted); signed lengths make Hero's reflection construction exact, and the case E on the midline needs the existence premise (R8). Proved via the midpoint H of AZ. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u36.Fidelity.c04_equiv)."

@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-15-steps"
+title: "Working: Acute triangle with sides 26 and 30, base 28, height 24: area 14 x 24 = 336; the smaller base …"
+statement: "Each of these steps, as the text states it, holds: (1) 14 x 24 = 336 [14*24 = 336] (12.15); (2) 26 x 26 = 676 [26*26 = 676] (12.16); (3) 28 x 28 = 784 [28*28 = 784] (12.16); (4) 676 + 784 = 1460 [676 + 784 = 1460] (12.16); (5) 1460 - 900 = 560 [1460 - 30*30 = 560] (12.16); (6) 1/2 x 560 = 280 [560/2 = 280] (12.16); (7) 280 : 28 = 10 [280/28 = 10] (12.16); (8) 28 - 10 = 18 [28 - 10 = 18] (12.17); (9) 28 x 24 = 672 [28*24 = 672] (12.18); (10) 1/2 x 672 = 336 [672/2 = 336] (12.18)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.15-18 (p. 240-242)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.15-18 (p. 240-242). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes ungleichschenkliges Dreieck, dessen kleiner\n  Schenkel — 26 Schoinien, der größere = 30 Schoinien, die\n\n  *) Sollte heißen: spitzen.\n  **) Sollte heißen: stumpfen.\n\n\n  4 ic (pr.)] ı@’ ^ évósxexig A.  uovddov] A, uovadzs C.\n  5 ro] C, ToU A.  6 xs] A, om. C.  9 cu (alt.) — 10 xoté-\n  vov] C, uh xdÜsrO» Nyovv dal và ie & A.  10 Eorı A.\n  n Tere] C, om. ‚A  12 «ó s —B LAE CD). 0s Emtdnıs To &'\n  émvà 8’E  wol TO Nuov vóv  ix s' uovades E xol 8’ 8’ yA.\n  12 cà L1 v& [' C.  | 14 f] A, do C.  16 ro$vo —28 £ovrás]\n  C, om.\n  Heronis  op. vol. IV ed. Heiberg.  16\n\f=== page 274 ===\n  242  HERONIS\n\n  1j 0b fcu Gyowíov xy, fj 08 #derog oyoıwlov xÓ',\n  &bosiv «roD rd éufÓóv. A«Bs vie fécsoe …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r062_steps_true)."
+  year: null
+  note: "Problem: Acute triangle with sides 26 and 30, base 28, height 24: area 14 x 24 = 336; the smaller base segment (676 + 784 - 900)/2/28 = 10, the larger 18; part areas 216 and 120."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r062_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r062_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

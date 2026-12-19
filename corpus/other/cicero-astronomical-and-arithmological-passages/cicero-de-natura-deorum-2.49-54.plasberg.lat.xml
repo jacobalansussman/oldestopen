@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">De Natura Deorum</title>
+            <author>M. Tullius Cicero</author>
+            <editor>Otto Plasberg</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi050.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <title xml:lang="lat">Scripta Quae Manserunt Omnia, Fasc. 45</title>
+                  <title xml:lang="lat" type="subtitle">De Natura Deorum</title>
+                  <author>M. Tullius Cicero</author>
+                  <editor>Otto Plasberg</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1917</date>
+                     <biblScope unit="volume"/>
+                     <biblScope n="contents"/>
+                  </imprint>
+               </monogr>
+               <series xml:lang="lat">Scripta Quae Manserunt Omnia</series>
+<ref target="https://www.google.com/books/edition/Scripta_quae_manserunt_omnia_De_natura_d/nXZQ6GcE_icC?hl=en&amp;gbpv=1&amp;pg=PA1&amp;printsec=frontcover">Google Books</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><p>Indentation and milestones appear not to have been captured. Quotation marks were sporadically tagged.</p></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section.</p>
+            </cRefPattern>
+           <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+   <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      
+<revisionDesc>
+<change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+<change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>       
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change who="gcrane" when="2013-06-08">TEI XML converted to facilitate CTS compatibility</change>
+<change who="gcrane" when="2011-01-15">base SDL file</change>
+<change who="rsingh04" when="2009-10-09">more reorganizing of texts module by collection</change>
+<change who="rsingh04" when="2009-09-15">added a bunch of cicero texts, removed old cicero files that aren't used</change>
+<change who="ajones06" when="2009-09-10">Fixed some of the metadata for the Cicero philosophical works.</change>
+<change who="gcrane" when="2009-09-09">base files</change>
+<change who="gcrane" when="2006-04-28">this now includes the fragments</change>
+<change who="gcrane" when="2006-04-28">base file added to repository NB: this does not have the fragments and should have them added</change>
+<change who="gcrane" when="2006-04-26">added to repository</change>
+</revisionDesc>
+   </teiHeader>
+   
+<text xml:lang="lat">
+<body xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+ <div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2" n="2"> 
+    <head rend="align(center)">LIBER SECUNDUS</head> 
+<!-- Excerpt for Oldest Open: De natura deorum II.49-54: II.51-53 (the great year of the mathematici; periods of Saturn about 30 years, Jupiter 12 years, Mars 24 months less six days, Mercury and Venus about a year, with their maximum elongations of one and two signs), with II.49-50 (including the solar year of 365 days and about a quarter) and II.54 as context. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="49"> 
+<p><q rend="single; merge">quae si bis bina quot essent didicisset Epicurus certe non diceret; sed dum palato quid sit optimum iudicat, <q rend="single">caeli palatum</q>, ut ait Ennius, non suspexit.</q></p> 
+<p rend="align(indent)"><q rend="single; merge">Nam cum duo sint genera siderum, quorum alterum <pb n="p.68"/> spatiis inmutabilibus ab ortu ad occasum commeans nullum umquam cursus sui vestigium inflectat, alterum autem continuas conversiones duas isdem spatiis cursibusque conficiat, ex utraque re et mundi volubilitas, quae nisi in globosa forma esse non posset, et stellarum rutundi ambitus cognoscuntur.</q></p> 
+<p rend="align(indent)"><q rend="single; merge">Primusque sol, qui astrorum tenet principatum, ita movetur ut, cum terras larga luce compleverit, easdem modo his modo illis ex partibus opacet; ipsa enim umbra terrae soli officiens noctem efficit. nocturnorum autem spatiorum eadem est aequabilitas quae diurnorum. eiusdemque solis tum accessus modici tum recessus et frigoris et caloris modum temperant. circumitus enim solis orbium quinque et sexaginta et trecentorum quarta fere diei parte addita conversionem conficiunt annuam; inflectens autem sol cursum tum ad septem triones tum ad meridiem aestates et hiemes efficit et ea duo tempora quorum alterum hiemi senescenti adiunctum est alterum aestati: ita ex quattuor temporum mutationibus omnium quae terra marique gignuntur initia causaeque ducuntur. </q></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="50"> 
+<p><q rend="single; merge">Iam solis annuos cursus spatiis menstruis luna consequitur, cuius tenuissimum lumen facit proximus accessus ad solem, digressus autem longissimus quisque plenissimum. neque solum eius species ac forma mutatur tum crescendo tum defectibus in initia recurrendo, sed etiam regio; quae cum est aquilonia aut australis, in lunae quoque cursu est et brumae quaedam et solstitii similitudo, multaque ab ea manant et fluunt quibus et animantes alantur augescantque et pubescant maturitatemque adsequantur quae oriuntur e terra. </q></p> <pb n="p.69"/> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="51"> 
+<p rend="align(indent)"><q rend="single; merge"> Maxume vero sunt admirabiles motus earum quinque stellarum quae falso vocantur errantes; nihil enim errat quod in omni aeternitate conservat progressus et regressus reliquosque motus constantis et ratos. quod eo est admirabilius in is stellis quas dicimus, quia tum occultantur tum rursus aperiuntur, tum adeunt tum recedunt, tum antecedunt tum autem subsecuntur, tum celerius moventur tum tardius, tum omnino ne moventur quidem sed ad quoddam tempus insistunt. quarum ex disparibus motionibus magnum annum mathematici nominaverunt, qui tum efficitur cum solis et lunae et quinque errantium ad eandem inter se comparationem confectis omnium spatiis est facta conversio; </q></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="52"> 
+<p><q rend="single; merge"> quae quam longa sit magna quaestio est, esse vero certam et definitam necesse est. Nam ea quae Saturni stella dicitur <foreign xml:lang="grc">Φαίνων</foreign>que a Graecis nominatur, quae a terra abest plurimum, <hi rend="7">xxx</hi> fere annis cursum suum conficit, in quo cursu multa mirabiliter efficiens tum antecedendo tum retardando, tum vespertinis temporibus delitiscendo tum matutinis rursum se aperiendo nihil inmutat sempiternis saeclorum aetatibus quin eadem isdem temporibus efficiat. Infra autem hanc propius a terra Iovis stella fertur, quae <foreign xml:lang="grc">Φαέθων</foreign> dicitur, eaque eundem duodecim signorum orbem annis duodecim conficit easdemque quas Saturni stella efficit in cursu varietates. </q></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="53"> 
+<p><q rend="single; merge">Huic autem proximum inferiorem orbem tenet <foreign xml:lang="grc">Πυρόεις</foreign>, quae stella Martis appellatur, eaque quattuor et viginti mensibus sex ut opinor diebus minus eundem lustrat orbem quem duae superiores. Infra hanc autem stella Mercuri est (ea <foreign xml:lang="grc">Στίλβων</foreign> appellatur a Graecis), quae anno fere vertenti signiferum lustrat orbem neque a sole longius umquam unius signi <pb n="p.70"/> intervallo discedit tum antevertens tum subsequens. Infima est quinque errantium terraeque proxuma stella Veneris, quae <foreign xml:lang="grc">Φωσφόρος</foreign> Graece Lucifer Latine dicitur cum antegreditur solem, cum subsequitur autem <foreign xml:lang="grc">Ἕσπερος</foreign>; ea cursum anno conficit et latitudinem lustrans signiferi orbis et longitudinem, quod idem faciunt stellae superiores, neque umquam ab sole duorum signorum intervallo longius discedit tum antecedens tum subsequens. </q></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:2" n="54"> 
+<p><q rend="single; merge">Hanc igitur in stellis constantiam, hanc tantam tam variis cursibus in omni aeternitate convenientiam temporum non possum intellegere sine mente ratione consilio. quae cum in sideribus inesse videamus, non possumus ea ipsa non in deorum numero reponere.</q></p> 
+<p rend="align(indent)"><q rend="single; merge">Nec vero eae stellae quae inerrantes vocantur non significant eandem mentem atque prudentiam. quarum est cotidiana conveniens constansque conversio, nec habent aetherios cursus neque caelo inhaerentes, ut plerique dicunt physicae rationis ignari; non est enim aetheris ea natura ut vi sua stellas conplexa contorqueat, nam tenuis ac perlucens et aequabili calore suffusus aether non satis aptus ad stellas continendas videtur; </q></p> </div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

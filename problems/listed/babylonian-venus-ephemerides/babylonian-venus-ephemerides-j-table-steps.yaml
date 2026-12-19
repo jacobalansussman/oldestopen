@@ -1,0 +1,32 @@
+id: babylonian-venus-ephemerides-j-table-steps
+title: "Working: Venus System A1 ephemeris for SE 246-256: dates and longitudes of Venus phenomena (last visibility …"
+statement: "Each of these steps, as the text states it, holds: (1) 4, 6 KIN 25 ... [4,14 KIN 21] [25 - 4 = 21] (II 1'/6'); (2) 4, 8 BAR 24 ... [4,16 BAR 20] [24 - 4 = 20] (II 2'/7'); (3) 4, 6 ... 4,14 (years) [4*60+6 + 8 = 4*60+14] (II 1'/6'); (4) 12,30 A[BSIN] IGI ... 10 ABSIN IGI [12+30/60 - (2+30/60) = 10] (III 1'/6'); (5) 17,20 øUN IGI ... 14,50 øUN IGI [17+20/60 - (2+30/60) = 14+50/60] (III 2'/7'); (6) 4, 6 KIN-2-KAM 19 ... 4,14 D[U6 15] [19 - 4 = 15] (IV 1'/6'); (7) 4, 8 GU4 15 ... 4,16 GU [11] [15 - 4 = 11] (IV 2'/7')."
+kind: yes-no
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-venus-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: babylonian-venus-ephemerides
+  author: null
+  work: Babylonian Venus ephemerides (ACT 400-430 and later additions)
+  locus: BM 34593+42758 (ACT 411+), Steele 2010 Text J, Plate 8, cols I-IV, lines 1'-7'
+  citation: "Babylonian Venus ephemerides (ACT 400-430 and later additions), BM 34593+42758 (ACT 411+), Steele 2010 Text J, Plate 8, cols I-IV, lines 1'-7'. Edition named in the catalog: Kugler, F. X. Sternkunde und Sterndienst in Babel. I. Buch. Münster: Aschendorff, 1907 (first edition of ACT 421 = Sp. II 663 = BM 35118, part of ACT 421a = BM 45777, and ACT 410 = Sp. I 548, Sp. I 230)."
+  witness: About 10 tablets linked to ACT nos. 400-430 in CDLI.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.BabylonianVenusEphemerides.r001_steps_true).
+  year: null
+  note: "Problem: Venus System A1 ephemeris for SE 246-256: dates and longitudes of Venus phenomena (last visibility, first visibility); each entry five lines (8 years) on has the date 4 days earlier and the longitude 2;30 degrees less."
+lean:
+  statement: OldestOpen.Calc.BabylonianVenusEphemerides.r001_steps
+  resolution: OldestOpen.Calc.BabylonianVenusEphemerides.r001_steps_true
+  fidelity: unchecked
+  reading: restored
+other_formalizations: []
+notes: longitudes in degrees within the sign; dates in days of the month; Steele reads 12,30 in III 1' (Neugebauer 12,20) Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

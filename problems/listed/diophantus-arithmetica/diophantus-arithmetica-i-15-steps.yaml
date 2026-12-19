@@ -1,0 +1,32 @@
+id: "diophantus-arithmetica-i-15-steps"
+title: "Working: Find two numbers such that the first taking 30 from the second becomes twice the rest, and the …"
+statement: "Each of these steps, as the text states it, holds: (1) x + 80 = 3(2x - 80) [(240 + 80)/5 = 64] (I.15); (2) X1 = 98 [2*64 - 30 = 98] (I.15); (3) X2 = 94 [64 + 30 = 94] (I.15)."
+kind: "yes-no"
+date:
+  earliest: -150
+  latest: 350
+  note: "Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …"
+source:
+  text: "diophantus-arithmetica"
+  author: "Diophantus of Alexandria"
+  work: "Diophantus of Alexandria, Arithmetica"
+  locus: "I.15"
+  citation: "Diophantus of Alexandria, Arithmetica, I.15. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: "Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s."
+  original: "Invenire duos numeros ita ut accipiens uterque\nab altero propositum numerum, rationem habeat ad\nresiduum propositam.\n\nProponatur iam primum (X,) a secundo (Xj)\naecipientem 30, residui fieri 2°™™, et X, a X, acci-\npientem 50, residui fieri 3Plum,\n\nPonatur X, — -+ 30 quas dat unitates. Ergo\nerii X, = 2x — 30, ut a X, accipiens 30, residui\nfiat 27\"*, Linquitur X, a X, accipientem 50, residui\nfieri 3»'*m, Sed si X, dat 50, residuus erit 2: — 80,\net si X, accipit 50, summa erit x -- 80. Linquitur\nx + 80 esse 3rlum (25 — 80). Ergo ter minora ma-\nioribus aequantur et fit x = 64.\n\nErit X, — 98, X, — 94, et solvunt problema."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.DiophantusArithmetica.r027_steps_true)."
+  year: null
+  note: "Problem: Find two numbers such that the first taking 30 from the second becomes twice the rest, and the second taking 50 from the first becomes 3 times the rest. x = 64: 98 and 94."
+lean:
+  statement: "OldestOpen.Calc.DiophantusArithmetica.r027_steps"
+  resolution: "OldestOpen.Calc.DiophantusArithmetica.r027_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

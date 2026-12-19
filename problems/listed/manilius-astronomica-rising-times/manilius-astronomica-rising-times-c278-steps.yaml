@@ -1,0 +1,32 @@
+id: "manilius-astronomica-rising-times-c278-steps"
+title: "Working: Aries rises in 40 stades (1 1/3 hours) and sets in twice that; each following sign rises in 8 stades …"
+statement: "Each of these steps, as the text states it, holds: (1) dena quater stadia exoriens [10*4 = 40] (III.279); (2) duplicataque ducit cum cadit [40*2 = 80] (III.279-280); (3) horam surgens eiusque trientem occupat [40/30 = 1 + 1/3] (III.280-281); (4) occiduus geminat [2*(1 + 1/3) = 80/30] (III.281); (5) octonis crescunt stadiis ... hora nouo crescit quadrante tertiaque e quinta … [8/30 = 1/4 + (1/3)*(1/5)*(1/4)] (III.282-285); (6) increase up to Libra; Libra rises in the stades Aries sets [40 + 5*8 = 80] (III.286-293)."
+kind: "yes-no"
+date:
+  earliest: 9
+  latest: 40
+  note: "Composition date of the text (catalog manilius-astronomica-rising-times). Book I refers to the Varian disaster of 9 CE. Housman placed books I-II under Augustus and IV-V under Tiberius; traditional dates run to c. 30-40 CE, while Volk argues for c. 10-20 CE."
+source:
+  text: "manilius-astronomica-rising-times"
+  author: "Marcus Manilius"
+  work: "Manilius, Astronomica III, rising times of the signs and day-length rules"
+  locus: "III.275-294"
+  citation: "Manilius, Astronomica III, rising times of the signs and day-length rules, III.275-294. Edition named in the catalog: Housman, A. E. (ed.) M. Manilii Astronomicon. 5 vols. London, 1903-1930 (Book III in vol. 3, 1916)."
+  witness: "Codex Gemblacensis (from Gembloux; Brussels), late 10th-11th century, and Codex Lipsiensis (mid-11th century); the Matritensis copies the lost archetype found by Poggio in 1416-1417."
+  original: "275  nunc age, quot stadiis et quanto tempore surgant\n276\tsidera, quotque cadant, animo cognosce sagaci,\n277\tne magna in breuibus lateant compendia dictis.\n278\tnobile Lanigeri sidus, quod cuncta sequntur,\n[p. 25]\n279\tdena quater stadia exoriens duplicataque ducit\n280\tcum cadit, atque horam surgens eiusque trientem\n281\toccupat, occiduus geminat. tum cetera signa\n282\toctonis crescunt stadiis orientia in orbem\n283\tet totidem amittunt gelidas uergentia in umbras.\n284\thora nouo crescit per singula signa quadrante\n285\ttertiaque *e* quinta *par*s parte inducitur eius.\n286\thaec sunt ad Librae sidus surgentibus astris\n287\tincrementa : pari momento damna trahuntur\n[p. 26]\n288\tcum subeunt orbem. rursus …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ManiliusAstronomicaRisingTimes.r012_steps_true)."
+  year: null
+  note: "Problem: Aries rises in 40 stades (1 1/3 hours) and sets in twice that; each following sign rises in 8 stades more and sets in 8 fewer, up to Libra; from Libra the values return in reverse."
+lean:
+  statement: "OldestOpen.Calc.ManiliusAstronomicaRisingTimes.r012_steps"
+  resolution: "OldestOpen.Calc.ManiliusAstronomicaRisingTimes.r012_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit stade; 30 stades to the hour is implied by 40 stades = 1 1/3 hours; 'eius' read as of the quarter-hour; rising times Aries..Virgo 40,48,56,64,72,80 (sum 360), Libra..Pisces 80..40; settings the reverse Listed by one reader in December 2026; the attribution and the status have not been checked independently."

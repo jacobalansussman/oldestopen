@@ -1,0 +1,35 @@
+id: euclid-data-prop90
+title: Is a tangent drawn from a given point to a circle given in position given in position and magnitude?
+statement: From a point C outside a circle, any two touching lines CA, CA' (A, A' on the circle, no point of the line inside) have equal lengths CA = CA', and if A, A' are not on opposite sides of the line CO then A = A'.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 90 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 90 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν ἀπὸ δεδομένου σημείου θέσει δεδομένου κύ-
+    κλου ἐφαπτομένη εὐθεῖα ἀχθῇ, δέδοται ἡ ἀχθεῖσα τῇ
+    θέσει καὶ τῷ μεγέθει.
+  translation: If from a given point a straight line is drawn touching a circle given in position, the line drawn is given in position and in magnitude.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 90 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u04.c09_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u04.c09
+  resolution: OldestOpen.Listed.r2u04.c09_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Touching' read by Elements III def. 2: meets the circle and no point of it falls inside. The second tangent is excluded by fixing the side (R8). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main stated magnitude only for tangents on the same side, where A = A' already makes it empty; the source says the tangent is given in magnitude outright, so main now states equal length for both tangents (R10). Conversion needs tangent-point uniqueness and side trichotomy, left. A fresh independent statement is still needed."

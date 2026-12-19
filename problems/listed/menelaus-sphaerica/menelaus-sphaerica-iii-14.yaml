@@ -1,0 +1,32 @@
+id: menelaus-sphaerica-iii-14
+title: "Menelaus, Sphaerica III.14: Unequal sides, greater not over a quadrant, arc from the vertex not less than th"
+statement: On the unit sphere, let ABΓ be a spherical triangle with ΓB < AΓ ≤ a quadrant. Let Δ lie strictly inside the arc AB with ΓΔ ≥ ΓB. Let E, Z lie strictly inside the arc BΓ in the order B, Z, E, Γ. Let H, Θ, K, Λ lie strictly inside the arc BA with the spherical angles HEB and ΘZB equal to the angle ΓAB, and KEB and ΛZB equal to the angle ΓΔB. Then ΔK/KΛ < AH/HΘ.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica).
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: III.14, p.104-107
+  citation: "Menelaus of Alexandria, Sphaerica, III.14. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in Halley and Costard 1758."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: null
+  translation: "If the sides of a spherical triangle are unequal and the greater does not exceed a quadrant, and from its vertex any arc is drawn to the base, provided it is not less than the smaller side of the triangle; and arcs are taken on the smaller side, and through their ends arcs are drawn to the base making with it angles equal to the angle the greater side of the triangle makes with it; and through the same ends other arcs are drawn making with the base angles equal to the angle the first-drawn arc makes with it: the same things follow as were said in the preceding propositions. And universally the ratio of the arcs intercepted by those making with the base angles equal to the angle contained by the base and the greater side, wherever they are taken, is greater than the ratio of the arcs intercepted by the other arcs, the antecedents in these ratios being the arcs next to the greater side and the consequents those further from it. (Exposition: the ratio of AH to HΘ is greater than that of ΔK to KΛ.)"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved here in words and tested numerically on thousands of random triangles; not yet proved in Lean. The edition read (Halley 1758) defers the proof to lemmas that are lost.
+  year: null
+  note: "Use the same height parameter T as in III.13 (B acute). For a family of arcs making angle α with the base, the distance from B is y_α(T) = arcsin(T/tan B) + arcsin(T/tan α). The A-family runs through A, H, Θ and the δ-family (δ = angle ΓΔB) through Δ, K, Λ, both indexed by the same points Γ, E, Z. The claim AH/HΘ > ΔK/KΛ says that y_A, as a function of y_δ, is strictly convex, i.e. that R(T) = (σ_B + σ_A)/(σ_B + σ_δ) increases with T, where σ_c = (c^2 − T^2)^(−1/2) and σ_c' = T σ_c^3. The log-derivative of R is T[(σ_B^2 − σ_Bσ_A + σ_A^2) − (σ_B^2 − σ_Bσ_δ + σ_δ^2)]. Because AΓ > ΓΔ ≥ ΓB, the angles satisfy A < δ ≤ B, so σ_A > σ_δ ≥ σ_B. The function t → σ_B^2 − σ_B t + t^2 increases for t > σ_B/2, so the bracket is positive. Hence R increases, y_A∘y_δ^(−1) is strictly convex, and the chord ratios compare as claimed. When B is obtuse the B-terms change sign and the bracket becomes σ_A^2 + σ_Aσ_B' − (σ_δ^2 + σ_δσ_B'), still positive. When B is right the B-terms vanish. Numerical test: 4,000 random cases on the actual sphere (1,667 with B acute, 2,333 with B obtuse) and no counterexample; the smallest ratio of the two sides was 1.00002. The second figure's case (A acute, B obtuse, arcs taken on AΓ, claim ΔK/KΛ > BH/HΘ, as far as it can be read) also passed 3,000 random cases."
+lean:
+  statement: OldestOpen.Listed.MenelausIII.Prop14
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "The angle 'quem cum ea continet arcus prius ductus' is read as the angle ΓΔB (at Δ, on the side towards B), matching the A-family's angle ΓAB. The conclusion is read from the exposition 'AH ad HΘ ... ΔK ad KΛ' (garbled 'A K ad' A'). Δ is taken strictly between A and B. Also not stated: the vague 'evenient eadem quae in praecedentibus', the further ratios in the proof (garbled: 'AΔ to ΔB greater than HK to KB, and this greater than ΘΛ to ΛB'), and the second case (A acute, B obtuse), whose text is badly garbled. No Lean proof was written, for the same reason as III.11. Listed by one reader in December 2026; the attribution has not been checked independently. The Latin was read from a machine-read scan."

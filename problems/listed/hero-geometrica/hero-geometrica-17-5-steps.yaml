@@ -1,0 +1,32 @@
+id: "hero-geometrica-17-5-steps"
+title: "Working: Diameter from circumference: circumference 80 feet gives 80 x 7 / 22 = 25 5/11; 22 gives 7 …"
+statement: "Each of these steps, as the text states it, holds: (1) 80 x 7 = 560 [80*7 = 560] (17.5); (2) 1/22 x 560 = 25 5/11 [560/22 = 25 + 5/11] (17.5); (3) 7 x 22 = 154, 1/22 x 154 = 7 [7*22/22 = 7] (17.5); (4) 3 x 7 = 21, 21 + 1 = 22 [3*7 + 7/7 = 22] (17.6); (5) 11 x 49 = 539 [11*49 = 539] (17.7); (6) 1/14 x 539 = 38 1/2 [539/14 = 38 + 1/2] (17.7)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "17.5-8 (p. 334-338)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 17.5-8 (p. 334-338). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei einKreis, dessen Um-  5  Wenn du aber aus dem\n  kreis = 80 Fuß; zu finden  Umkreis den Durchmesser\n  seinen  Durchmesser.  Ich  finden willst, mache so: 7 x\n  mache so: immer den Um-  22 des Umkreises — 154;\n  kreis. 2€ 7; gibt 560; „x  2; 2€ 154 — 1; so viel Schoi-\n  560 — 25$ Fuß;*) es wird 19 nien  wird  der Durchmesser\n  der Durchmesser des Kreises  des Kreises sein.*)\n  — 251 Fuß sein.\no  Es sei ein Kreis, dessen  Wenn du aber auch auf  -1\n  Durchmesser = 7 Fuß; sein  andere Weise aus dem Um-\n— Umkreis  wird also nach der 15 kreis den Durchmesser fin-\n- vorher gegebenen Darstel-  den willst, mache so: 35 7€\n  lung = 22 Fuß sein; denn  22 des Umkreises — 1; 7 X\n  der Umkreis jedes …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r111_steps_true)."
+  year: null
+  note: "Problem: Diameter from circumference: circumference 80 feet gives 80 x 7 / 22 = 25 5/11; 22 gives 7; circumference from diameter 7: 3 x 7 + 7/7 = 22; area from diameter 7: 49 x 11 / 14 = 38 1/2."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r111_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r111_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Heiberg notes the exact value 25 5/11 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

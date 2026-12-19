@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+        
+        <fileDesc>
+            
+            <titleStmt>
+               <title xml:lang="grc">Θεαίτητος</title>
+                <author>Plato</author>
+               <editor>John Burnet</editor>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+            
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+               <authority>Perseus Project</authority>
+               <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+           <notesStmt>
+              <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+              <note>Perseus 2.0</note>
+           </notesStmt>
+            <sourceDesc>
+               <biblStruct>
+                  <monogr>
+                     <author>Plato</author>
+                     <title xml:lang="lat">Platonis Opera</title>
+                     <editor>John Burnet</editor>                       
+                     <imprint>
+                        <pubPlace>Oxford</pubPlace>
+                        <publisher>Clarendon Press</publisher>
+                        <date>1905</date>
+                     </imprint>
+                     <biblScope unit="volume">1</biblScope>
+                  </monogr> 
+                  <ref target="https://archive.org/details/operarecognovitb01platuoft/page/255/mode/1up">Internet Archive</ref>
+               </biblStruct>
+            </sourceDesc>
+            
+            
+        </fileDesc>
+        
+        <encodingDesc>
+           <refsDecl n="CTS">
+              <cRefPattern n="section" matchPattern="(\w+)"
+                 replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+                 <p>This pointer pattern extracts section</p>
+              </cRefPattern>
+           </refsDecl>
+            
+            <!--<refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="section"/>
+            </refsDecl>
+            <refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="page"/>
+            </refsDecl>-->
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+           <particDesc>
+              <person><persName>Εὐκλείδης</persName></person>
+              <person><persName>Τερπψίων</persName></person>
+              <person><persName>Σωκράτης</persName></person>
+              <person><persName>Θεαίτητος</persName></person>
+              <person><persName>Θεόδωρος</persName></person>
+              
+           </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+           <change when="2017-03-30" who="Lisa Cerrato">EpiDoc and CTS conversion; fixing quotes and other items</change>
+           <change when="2014-05-01" who="Bridget Almas">Converted speaker to said and section milestones to divs.</change>
+           <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+           </revisionDesc>
+        
+    </teiHeader>
+<!-- Oldest Open excerpt: Plato, Theaetetus, Stephanus pages 142 (Theaetetus carried home from the camp at Corinth, wounded and sick with dysentery) and 147-148 (Theodorus's proofs for the sides of squares of 3 to 17 feet and the young Theaetetus's classification of lengths and powers, 147c-148b), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg006/tlg0059.tlg006.perseus-grc2.xml. Pages 143-146 and the rest of the dialogue are omitted; the closing tags at the end were added. -->
+   
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg006.perseus-grc2">
+           <div n="urn:cts:greekLit:tlg0059.tlg006.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Stephanus page 142; source lines 107-129 -->
+ <div type="textpart" subtype="section" resp="perseus" n="142">        
+    <p><said who="#Εὐκλείδης"><milestone n="142" unit="page" resp="Stephanus"/>
+       <milestone unit="section" resp="Stephanus" n="142a"/>
+       <label>ΕΥ.</label> ἄρτι, ὦ Τερψίων, ἢ πάλαι ἐξ ἀγροῦ;</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> ἐπιεικῶς πάλαι. καὶ σέ γε ἐζήτουν κατʼ ἀγορὰν καὶ ἐθαύμαζον ὅτι οὐχ οἷός τʼ ἦ εὑρεῖν.</said></p>
+            <p><said who="#Εὐκλείδης"><label>ΕΥ.</label> οὐ γὰρ ἦ κατὰ πόλιν.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> ποῦ μήν;</said></p>
+            <p><said who="#Εὐκλείδης"><label>ΕΥ.</label> εἰς λιμένα καταβαίνων Θεαιτήτῳ ἐνέτυχον φερομένῳ ἐκ Κορίνθου ἀπὸ τοῦ στρατοπέδου Ἀθήναζε.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> ζῶντι ἢ τετελευτηκότι;</said></p>
+         
+         
+    <p><said who="#Εὐκλείδης"><milestone unit="section" resp="Stephanus" n="142b"/><label>ΕΥ.</label> ζῶντι καὶ μάλα μόλις· χαλεπῶς μὲν γὰρ ἔχει καὶ ὑπὸ τραυμάτων τινῶν, μᾶλλον μὴν αὐτὸν αἱρεῖ τὸ γεγονὸς νόσημα ἐν τῷ στρατεύματι.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> μῶν ἡ δυσεντερία;</said></p>
+            <p><said who="#Εὐκλείδης"><label>ΕΥ.</label> ναί.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> οἷον ἄνδρα λέγεις ἐν κινδύνῳ εἶναι.</said></p>
+            <p><said who="#Εὐκλείδης"><label>ΕΥ.</label> καλόν τε καὶ ἀγαθόν, ὦ Τερψίων, ἐπεί τοι καὶ νῦν ἤκουόν τινων μάλα ἐγκωμιαζόντων αὐτὸν περὶ τὴν μάχην.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> καὶ οὐδέν γʼ ἄτοπον, ἀλλὰ πολὺ θαυμαστότερον εἰ 
+         <milestone unit="section" resp="Stephanus" n="142c"/>
+              μὴ τοιοῦτος ἦν. ἀτὰρ πῶς οὐκ αὐτοῦ Μεγαροῖ κατέλυεν;</said></p>
+            <p><said who="#Εὐκλείδης"><label>ΕΥ.</label> ἠπείγετο οἴκαδε· ἐπεὶ ἔγωγʼ ἐδεόμην καὶ συνεβούλευον, ἀλλʼ οὐκ ἤθελεν. καὶ δῆτα προπέμψας αὐτόν, ἀπιὼν πάλιν ἀνεμνήσθην καὶ ἐθαύμασα Σωκράτους ὡς μαντικῶς ἄλλα τε δὴ εἶπε καὶ περὶ τούτου. δοκεῖ γάρ μοι ὀλίγον πρὸ τοῦ θανάτου ἐντυχεῖν αὐτῷ μειρακίῳ ὄντι, καὶ συγγενόμενός τε καὶ διαλεχθεὶς πάνυ ἀγασθῆναι αὐτοῦ τὴν φύσιν. καί μοι ἐλθόντι Ἀθήναζε τούς τε λόγους οὓς διελέχθη 
+               <milestone unit="section" resp="Stephanus" n="142d"/>
+           αὐτῷ διηγήσατο καὶ μάλα ἀξίους ἀκοῆς, εἶπέ τε ὅτι πᾶσα ἀνάγκη εἴη τοῦτον ἐλλόγιμον γενέσθαι, εἴπερ εἰς ἡλικίαν ἔλθοι.</said></p>
+            <p><said who="#Τερψσίων"><label>ΤΕΡ.</label> καὶ ἀληθῆ γε, ὡς ἔοικεν, εἶπεν. ἀτὰρ τίνες ἦσαν οἱ λόγοι; ἔχοις ἂν διηγήσασθαι;</said></p></div>
+<!-- Oldest Open excerpt: Stephanus pages 147-148; source lines 265-334; last page/section milestone before this point: <milestone unit="section" resp="Stephanus" n="146e"/> -->
+<div type="textpart" subtype="section" resp="perseus" n="147">
+<p><said who="#Σωκράτης"><milestone n="147" unit="page" resp="Stephanus"/>
+      <milestone unit="section" resp="Stephanus" n="147a"/><label>ΣΩ.</label> σκέψαι δὴ καὶ τόδε. εἴ τις ἡμᾶς τῶν φαύλων τι καὶ προχείρων ἔροιτο, οἷον περὶ πηλοῦ ὅτι ποτʼ ἐστίν, εἰ ἀποκριναίμεθα αὐτῷ πηλὸς ὁ τῶν χυτρέων καὶ πηλὸς ὁ τῶν ἰπνοπλαθῶν καὶ πηλὸς ὁ τῶν πλινθουργῶν, οὐκ ἂν γελοῖοι εἶμεν;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ἴσως.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> πρῶτον μέν γέ που οἰόμενοι συνιέναι ἐκ τῆς ἡμετέρας ἀποκρίσεως τὸν ἐρωτῶντα, ὅταν εἴπωμεν πηλός, εἴτε ὁ τῶν 
+         
+         <milestone unit="section" resp="Stephanus" n="147b"/>
+         
+         κοροπλαθῶν προσθέντες εἴτε ἄλλων ὡντινωνοῦν δημιουργῶν. ἢ οἴει τίς τι συνίησίν τινος ὄνομα, ὃ μὴ οἶδεν τί ἐστιν;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> οὐδαμῶς.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐδʼ ἄρα ἐπιστήμην ὑποδημάτων συνίησιν ὁ ἐπιστήμην μὴ εἰδώς.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> οὐ γάρ.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> σκυτικὴν ἄρα οὐ συνίησιν ὃς ἂν ἐπιστήμην ἀγνοῇ, οὐδέ τινα ἄλλην τέχνην.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ἔστιν οὕτως.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> γελοία ἄρα ἡ ἀπόκρισις τῷ ἐρωτηθέντι ἐπιστήμη τί ἐστιν, ὅταν ἀποκρίνηται τέχνης τινὸς ὄνομα. τινὸς γὰρ 
+         
+         <milestone unit="section" resp="Stephanus" n="147c"/>
+           
+           ἐπιστήμην ἀποκρίνεται οὐ τοῦτʼ ἐρωτηθείς.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ἔοικεν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔπειτά γέ που ἐξὸν φαύλως καὶ βραχέως ἀποκρίνασθαι περιέρχεται ἀπέραντον ὁδόν. οἷον καὶ ἐν τῇ τοῦ πηλοῦ ἐρωτήσει φαῦλόν που καὶ ἁπλοῦν εἰπεῖν ὅτι γῆ ὑγρῷ φυραθεῖσα πηλὸς ἂν εἴη, τὸ δʼ ὅτου ἐᾶν χαίρειν.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ῥᾴδιον, ὦ Σώκρατες, νῦν γε οὕτω φαίνεται· ἀτὰρ κινδυνεύεις ἐρωτᾶν οἷον καὶ αὐτοῖς ἡμῖν ἔναγχος εἰσῆλθε
+         
+         <milestone unit="section" resp="Stephanus" n="147d"/>
+            
+            διαλεγομένοις, ἐμοί τε καὶ τῷ σῷ ὁμωνύμῳ τούτῳ Σωκράτει.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> τὸ ποῖον δή, ὦ Θεαίτητε;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> περὶ δυνάμεών τι ἡμῖν Θεόδωρος ὅδε ἔγραφε, τῆς τε τρίποδος πέρι καὶ πεντέποδος <del>ἀποφαίνων</del> ὅτι μήκει οὐ σύμμετροι τῇ ποδιαίᾳ, καὶ οὕτω κατὰ μίαν ἑκάστην προαιρούμενος μέχρι τῆς ἑπτακαιδεκάποδος· ἐν δὲ ταύτῃ πως ἐνέσχετο. ἡμῖν οὖν εἰσῆλθέ τι τοιοῦτον, ἐπειδὴ ἄπειροι τὸ πλῆθος αἱ δυνάμεις ἐφαίνοντο, πειραθῆναι συλλαβεῖν εἰς ἕν, ὅτῳ πάσας 
+         
+         <milestone unit="section" resp="Stephanus" n="147e"/>
+        
+         ταύτας προσαγορεύσομεν τὰς δυνάμεις.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἦ καὶ ηὕρετέ τι τοιοῦτον;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ἔμοιγε δοκοῦμεν· σκόπει δὲ καὶ σύ.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> λέγε.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> τὸν ἀριθμὸν πάντα δίχα διελάβομεν· τὸν μὲν δυνάμενον ἴσον ἰσάκις γίγνεσθαι τῷ τετραγώνῳ τὸ σχῆμα ἀπεικάσαντες τετράγωνόν τε καὶ ἰσόπλευρον προσείπομεν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ εὖ γε.</said></p></div>
+              
+            <div type="textpart" subtype="section" resp="perseus" n="148">
+<p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> τὸν τοίνυν μεταξὺ τούτου, ὧν καὶ τὰ τρία καὶ
+<milestone n="148" unit="page" resp="Stephanus"/>
+
+         
+         <milestone unit="section" resp="Stephanus" n="148a"/>
+              
+           τὰ πέντε καὶ πᾶς ὃς ἀδύνατος ἴσος ἰσάκις γενέσθαι, ἀλλʼ ἢ πλείων ἐλαττονάκις ἢ ἐλάττων πλεονάκις γίγνεται, μείζων δὲ καὶ ἐλάττων ἀεὶ πλευρὰ αὐτὸν περιλαμβάνει, τῷ προμήκει αὖ σχήματι ἀπεικάσαντες προμήκη ἀριθμὸν ἐκαλέσαμεν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> κάλλιστα. ἀλλὰ τί τὸ μετὰ τοῦτο;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> ὅσαι μὲν γραμμαὶ τὸν ἰσόπλευρον καὶ ἐπίπεδον ἀριθμὸν τετραγωνίζουσι, μῆκος ὡρισάμεθα, ὅσαι δὲ τὸν ἑτερομήκη, 
+         
+         <milestone unit="section" resp="Stephanus" n="148b"/>
+            δυνάμεις, ὡς μήκει μὲν οὐ συμμέτρους ἐκείναις, τοῖς δʼ ἐπιπέδοις ἃ δύνανται. καὶ περὶ τὰ στερεὰ ἄλλο τοιοῦτον.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἄριστά γʼ ἀνθρώπων, ὦ παῖδες· ὥστε μοι δοκεῖ ὁ Θεόδωρος οὐκ ἔνοχος τοῖς ψευδομαρτυρίοις ἔσεσθαι.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> καὶ μήν, ὦ Σώκρατες, ὅ γε ἐρωτᾷς περὶ ἐπιστήμης οὐκ ἂν δυναίμην ἀποκρίνασθαι ὥσπερ περὶ τοῦ μήκους τε καὶ τῆς δυνάμεως. καίτοι σύ γέ μοι δοκεῖς τοιοῦτόν τι ζητεῖν· ὥστε πάλιν αὖ φαίνεται ψευδὴς ὁ Θεόδωρος.</said></p>
+         
+         
+               <p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="148c"/><label>ΣΩ.</label> τί δέ; εἴ σε πρὸς δρόμον ἐπαινῶν μηδενὶ οὕτω δρομικῷ ἔφη τῶν νέων ἐντετυχηκέναι, εἶτα διαθέων τοῦ ἀκμάζοντος καὶ ταχίστου ἡττήθης, ἧττόν τι ἂν οἴει ἀληθῆ τόνδʼ ἐπαινέσαι;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> οὐκ ἔγωγε.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλὰ τὴν ἐπιστήμην, ὥσπερ νυνδὴ ἐγὼ ἔλεγον, σμικρόν τι οἴει εἶναι ἐξευρεῖν καὶ οὐ τῶν πάντῃ ἄκρων;</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> νὴ τὸν Δίʼ ἔγωγε καὶ μάλα γε τῶν ἀκροτάτων.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> θάρρει τοίνυν περὶ σαυτῷ καὶ τὶ οἴου Θεόδωρον 
+         
+         <milestone unit="section" resp="Stephanus" n="148d"/>
+            λέγειν, προθυμήθητι δὲ παντὶ τρόπῳ τῶν τε ἄλλων πέρι καὶ ἐπιστήμης λαβεῖν λόγον τί ποτε τυγχάνει ὄν.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> προθυμίας μὲν ἕνεκα, ὦ Σώκρατες, φανεῖται.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἴθι δή—καλῶς γὰρ ἄρτι ὑφηγήσω—πειρῶ μιμούμενος τὴν περὶ τῶν δυνάμεων ἀπόκρισιν, ὥσπερ ταύτας πολλὰς οὔσας ἑνὶ εἴδει περιέλαβες, οὕτω καὶ τὰς πολλὰς ἐπιστήμας ἑνὶ λόγῳ προσειπεῖν.</said></p>
+         
+         
+               <p><said who="#Θεαίτητος"><milestone unit="section" resp="Stephanus" n="148e"/><label>ΘΕΑΙ.</label> ἀλλʼ εὖ ἴσθι, ὦ Σώκρατες, πολλάκις δὴ αὐτὸ ἐπεχείρησα σκέψασθαι, ἀκούων τὰς παρὰ σοῦ ἀποφερομένας ἐρωτήσεις. ἀλλὰ γὰρ οὔτʼ αὐτὸς δύναμαι πεῖσαι ἐμαυτὸν ὡς ἱκανῶς τι λέγω οὔτʼ ἄλλου ἀκοῦσαι λέγοντος οὕτως ὡς σὺ διακελεύῃ, οὐ μὲν δὴ αὖ οὐδʼ ἀπαλλαγῆναι τοῦ μέλειν.</said></p>
+            <p><said who="#Σωκράτης"><label>ΣΩ.</label> ὠδίνεις γάρ, ὦ φίλε Θεαίτητε, διὰ τὸ μὴ κενὸς ἀλλʼ ἐγκύμων εἶναι.</said></p>
+            <p><said who="#Θεαίτητος"><label>ΘΕΑΙ.</label> οὐκ οἶδα, ὦ Σώκρατες· ὃ μέντοι πέπονθα λέγω.</said></p></div>
+</div></body></text></TEI>

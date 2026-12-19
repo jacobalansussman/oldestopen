@@ -1,0 +1,124 @@
+id: ybc-6967
+status: collected
+summary: "Two transliterations of the whole tablet (obverse 11 lines, reverse 5 lines): Robson's ORACC DCCMT edition (CC0 open data) with its English translation (CC BY-SA 3.0), and Høyrup's transliteration from Algebra in Cuneiform (2017, CC BY-NC-SA 3.0 DE). The first edition, Neugebauer and Sachs, MCT (1945) Text Ua, is public domain (full view at Google Books and HathiTrust) and is linked, not stored as a scan, since a machine-readable text is stored."
+files:
+  - path: P255041.oracc-dccmt.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: cuneiform, in Latin transliteration (ORACC conventions)
+    coverage: complete
+    coverage_note: Obverse lines 1-11 and reverse lines 1-5, the whole inscription.
+    edition: E. Robson, ORACC DCCMT transliteration of P255041 (YBC 6967), after Neugebauer and Sachs, MCT (1945) p. 129, Text Ua
+    source_url: https://oracc.museum.upenn.edu/dccmt/P255041
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P255041.json
+    note: "Made by scripts/oracc-extract.mjs from the word forms (frag) of the ORACC JSON, then corrected on 2026-12-13 by the verifier: the line text was re-rendered from the sign-level data (gdl) of the same JSON, because the frag strings drop breakage brackets on numerals, some half brackets and the flags ? and !. Every corrected line was compared with ORACC's HTML display (kept in raw/). A comment line in the file records this Corrected here: o 7 ma! (ORACC marks the sign as corrected), o 9 [1 A.ŠA₃]{+⸢la⸣-am}, o 10 [IB₂.SI₈ 1].12.15, o 11 [8.30 u₃]."
+    sha256: 3e4eabe8032dae11afd6ae3093a70b159f8ffd7c128e697fbd13bc4487d94850
+    bytes: 1034
+  - path: P255041.oracc-dccmt.en.txt
+    content: translation
+    language: English
+    coverage: complete
+    coverage_note: ORACC's translation is given per sentence; its labels (o 1, o 3, o 6, ...) give the first line of each sentence.
+    edition: E. Robson, ORACC DCCMT English translation of P255041 (YBC 6967)
+    source_url: https://oracc.museum.upenn.edu/dccmt/P255041/html
+    license: Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014 (DCCMT site statement)
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-us/ybc-6967/P255041.oracc-dccmt.html
+    sha256: 03e1c9c10f7da64eb21f9d69fe39cf6562f7db101b37daf2e005fc364ea4b267
+    bytes: 784
+  - path: P255041.hoyrup-2017.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: cuneiform, in Latin transliteration (Høyrup's conventions; letter-spaced lower case for Sumerian logograms)
+    coverage: complete
+    coverage_note: Obverse lines 1-11 and reverse lines 1-5, without Høyrup's philological notes.
+    edition: "J. Høyrup, Algebra in Cuneiform: Introduction to an Old Babylonian Geometrical Technique (Berlin: Edition Open Access, 2017), Appendix B, p. 148 (after Høyrup, Lengths, Widths, Surfaces, 2002)"
+    edition_year: 2017
+    source_url: https://www.mprl-series.mpg.de/textbooks/2/12/index.html
+    license: Published under Creative Commons by-nc-sa 3.0 Germany Licence (book imprint and chapter PDF)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/3.0/de/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-us/ybc-6504/hoyrup-2017-algebra-in-cuneiform.appendix-b.html
+    note: Converted from the HTML edition of Appendix B (section 'YBC 6967') and checked against the PDF (book p. 148). The HTML drops the letter ḫ; it was restored from the PDF in 3 places (ḫe-pé-ma, me-ḫe-er-šu, ú-su-uḫ). The superscript phonetic complement in obv. 9 (a.ša + superscript l and a-am) is written with Unicode modifier letters (aˡ]ᵃ⁻ᵃᵐ). A four-line comment header gives source, licence and conventions.
+    sha256: 011a353a07eaae4d188b6d2a5b7cb30b8b5259925fb072175420c6ea3a6bd6ce
+    bytes: 1855
+store:
+  - path: raw/mesopotamia-ob-problems-us/ybc-6967/P255041.oracc-dccmt.html
+    content: raw
+    language: Akkadian (Old Babylonian), with Sumerian logograms; English
+    coverage: complete
+    edition: E. Robson, ORACC DCCMT edition of P255041 (lemmatised transliteration with English translation), HTML page
+    source_url: https://oracc.museum.upenn.edu/dccmt/P255041/html
+    license: Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014 (DCCMT site statement)
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    sha256: 80e6d3466c6f6c5627c214f3726bb9457de4dcd266c5a3f517ac253ec8c1ad74
+    bytes: 26057
+  - path: raw/mesopotamia-ob-problems-us/ybc-6504/hoyrup-2017-algebra-in-cuneiform.appendix-b.textbooks2ch12.pdf
+    content: raw
+    language: Akkadian (Old Babylonian), with Sumerian logograms; English
+    coverage: partial
+    coverage_note: Chapter PDF of Høyrup's Appendix B (shared with ybc-6504); YBC 6967 is on book p. 148.
+    edition: "J. Høyrup, Algebra in Cuneiform (Edition Open Access, 2017), Appendix B: Transliterated Texts, chapter PDF"
+    edition_year: 2017
+    source_url: https://www.mprl-series.mpg.de/media/textbooks/2/12/textbooks2ch12.pdf
+    license: Published under Creative Commons by-nc-sa 3.0 Germany Licence (stated on the chapter PDF's title page)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/3.0/de/
+    retrieved: 2026-12-13
+    sha256: 487e2e77ce2bae9769c458503598a667884bd3cde36a6040e1f57a7a2fe48f35
+    bytes: 903501
+links:
+  - citation: "Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, pp. 129-130, Text Ua (CDLI: MCT 129)."
+    url: https://babel.hathitrust.org/cgi/pt?id=mdp.39015026160013
+    content: edition+translation (transliteration, English translation, commentary, hand copy and photo plates)
+    license: "public domain in the US: US publication of 1945 (New Haven); no renewal found in the Catalog of Copyright Entries renewals for 1971-1974 (NYPL cce-renewals transcription, checked again 2026-12-13), and HathiTrust gives its University of Michigan copies the rights code pd (Full view)"
+    reason: other
+    note: The first edition, public domain in the US and in full view at Google Books (volume i-juAAAAMAAJ, https://books.google.com/books?id=i-juAAAAMAAJ&pg=PA129) and at HathiTrust (catalogue record https://catalog.hathitrust.org/Record/000167366; items mdp.39015026160013 and mdp.39015017376834, rights pd; babel.hathitrust.org refused scripted requests on 2026-12-13). Its page images are not stored because transliterations of the tablet is stored in machine-readable form.
+  - citation: Neugebauer and Sachs, Mathematical Cuneiform Texts (1945), Internet Archive copies mathematicalcune0000neug and mathematicalcune0029oneu
+    url: https://archive.org/details/mathematicalcune0000neug
+    content: edition+translation (scan)
+    license: "Internet Archive controlled lending only (access-restricted-item: true)"
+    reason: access-restricted
+  - citation: Høyrup, J. Algebra in Cuneiform (2017), translation and commentary of YBC 6967 on pp. 45-48
+    url: https://www.mprl-series.mpg.de/textbooks/2/4/index.html
+    content: translation+commentary
+    license: Creative Commons by-nc-sa 3.0 Germany
+    reason: other
+    note: Høyrup's 'conformal' English translation; not extracted, since the ORACC translation from the same source as the transliteration is stored.
+  - citation: "Høyrup, J. Lengths, Widths, Surfaces: A Portrait of Old Babylonian Algebra and Its Kin. New York: Springer, 2002."
+    url: null
+    content: edition+translation (with philological commentary)
+    license: copyright (2002)
+    reason: copyright
+  - citation: CDLI artifact record P255041 (MCT 129; catalogue data and images, no transliteration)
+    url: https://cdli.earth/artifacts/255041
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: No transliteration in the current CDLI record (checked 2026-12-13) or in the 2022 CDLI dump.
+  - citation: electronic Babylonian Library (eBL), YBC 6967
+    url: https://www.ebl.lmu.de/fragmentarium/YBC.6967
+    content: metadata
+    license: "eBL editions: CC BY-NC-SA 4.0"
+    reason: not-digitized
+    note: eBL's record (API checked 2026-12-13) has no transliteration.
+  - citation: Yale Peabody Museum collections record for YBC 6967
+    url: https://collections.peabody.yale.edu/search/Record/YPM-BC-021031
+    content: metadata
+    license: not checked
+    reason: other
+notes: |
+  Both transliterations go back to MCT Text Ua and agree in content; they differ in conventions (ORACC writes
+  logograms in upper case, Høyrup in letter-spaced lower case) and in a few readings of damaged signs (o 9: ORACC
+  '[1 A.ŠA₃]{+⸢la⸣-am}', Høyrup '[1 a.ša + superscript l] + superscript a-am'). Høyrup's translation is in chapter 3
+  of the book ('The Fundamental Techniques for the Second Degree'), which is page 4/ of the HTML edition.
+checked: true

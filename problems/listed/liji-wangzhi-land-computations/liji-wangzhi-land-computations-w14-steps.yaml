@@ -1,0 +1,32 @@
+id: "liji-wangzhi-land-computations-w14-steps"
+title: "Working: A lord's lower shi feeds 9 people, middle shi 18, upper shi 36, lower dafu 72, minister 288, ruler …"
+statement: "Each of these steps, as the text states it, holds: (1) 中士食十八人 [9*2 = 18]; (2) 上士食三十六人 [18*2 = 36]; (3) 下大夫食七十二人 [36*2 = 72]; (4) 卿食二百八十八人 [72*4 = 288]; (5) 君食二千八百八十人 [288*10 = 2880]; (6) 次國之卿食二百一十六人 [72*3 = 216]; (7) 君食二千一百六十人 [216*10 = 2160]; (8) 小國之卿食百四十四人 [72*2 = 144]; (9) 君食千四百四十人 [144*10 = 1440]."
+kind: "yes-no"
+date:
+  earliest: -300
+  latest: 50
+  note: "Composition date of the text (catalog liji-wangzhi-land-computations). The Shiji (ch. 28) says that Emperor Wen (r. 180-157 BCE) had the erudites \"compose the Wang zhi from the Six Classics\"; whether that is this chapter is debated, and some scholars place the chapter in the late Warring States. The Liji was compiled in the Western Han (traditionally by Dai Sheng, 1st …"
+source:
+  text: "liji-wangzhi-land-computations"
+  author: null
+  work: "Liji \"Wang zhi\" (Royal Regulations), computations of land areas, fiefs and salaries"
+  locus: "Liji 5 (Wang zhi), p. 21/33"
+  citation: "Liji \"Wang zhi\" (Royal Regulations), computations of land areas, fiefs and salaries, Liji 5 (Wang zhi), p. 21/33. Edition named in the catalog: Ruan Yuan 阮元 (ed.), Shisan jing zhushu 十三經注疏 (Liji zhushu). Nanchang, 1815-1816."
+  witness: "The received Liji with Zheng Xuan's commentary (late 2nd century CE) and Kong Yingda's subcommentary (7th century), in later manuscripts and prints."
+  original: "六〈重言天子之縣内封方百里者九又封方七十里者二十一又封方五十里者六十三並重見篇首但無又封字〉○諸\n侯之下士禄食九人中士食十八人上士食三十六人\n下大夫食七十二人卿食二百八十八人君食二千八\n百八十人次國之卿食二百一十六人君食二千一百\n六十人小國之卿食百四十四人君食千四百四十人"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.LijiWangzhiLandComputations.r014_steps_true)."
+  year: null
+  note: "Problem: A lord's lower shi feeds 9 people, middle shi 18, upper shi 36, lower dafu 72, minister 288, ruler 2,880; middle-state minister 216, ruler 2,160; small-state minister 144, ruler 1,440."
+lean:
+  statement: "OldestOpen.Calc.LijiWangzhiLandComputations.r014_steps"
+  resolution: "OldestOpen.Calc.LijiWangzhiLandComputations.r014_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: persons fed; ratios from w02 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

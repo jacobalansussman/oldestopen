@@ -1,0 +1,37 @@
+id: plutarch-de-facie-mathematical-passages-f24
+title: Is the earth's shadow a cone, so that eclipse boundaries are circular arcs?
+statement: "For balls S (radius R) and E (radius r), 0<r<R, disjoint: there are an apex p, half-angle 0<θ<π/2 and L>0 such that the umbra is exactly the points outside E with angle x p E ≤ θ (or x=p) and dist x p ≤ L."
+kind: yes-no
+date:
+  earliest: 75
+  latest: 120
+  note: Composition date of the text (catalog plutarch-de-facie-mathematical-passages). Within Plutarch's working life; Menelaus the mathematician (active 98 CE) is one of the speakers.
+source:
+  text: plutarch-de-facie-mathematical-passages
+  author: Plutarch of Chaeronea
+  work: Plutarch, On the Face in the Moon, mathematical and astronomical passages
+  locus: ch. 20, 932e-f
+  citation: "Plutarch, On the Face in the Moon, mathematical and astronomical passages, ch. 20, 932e-f. Edition named in the catalog: Bernardakis, G. N. (ed.) Plutarchi Chaeronensis Moralia, vol. V. Leipzig: Teubner, 1893."
+  witness: Byzantine manuscripts of the Moralia (not individually verified for this entry).
+  original: |-
+    [tlnum 5] ἔφη σχεδὸν μέντοι τῶν λεγομένων κυριώτατα ταῦτʼ ἐστί· πρόσλαβε δὲ πρῶτον, εἰ βούλει, τὸν ἀπὸ τοῦ σχήματος τῆς σκιᾶς λόγον· ἔστι γὰρ κῶνος,
+    ἅτε καὶ μεγάλου πυρὸς; ἢ φωτὸς σφαιροειδοῦς ἐλάττονα σφαιροειδῆ δὲ περιβάλλοντος ὄγκον· ὅθεν ἐν
+     [tlnum 10] ταῖς ἐκλείψεσι τῆς σελήνης αἱ περιγραφαὶ τῶν μελαινομένων πρὸς τὰ λαμπρὰ τὰς ἀποτομὰς περιφερεῖς
+    ἴσχουσιν· ἃς γὰρ ἂν στρογγύλῳ στρογγύλῳ
+     [stephpage 932f] προσμῖξαν ἢ δέξηται τομὰς ἢ παράσχῃ, πανταχόσε χωροῦσαι διʼ ὁμοιότητα γίγνονται κυκλοτερεῖς; δεύτερον
+  translation: "Take first the argument from the shape of the shadow: it is a cone, since a great spherical fire or light surrounds a smaller spherical mass; whence in eclipses of the moon the boundaries of the darkened parts against the bright have circular cuts; for the cuts that a round thing gives to or receives from a round thing are, going everywhere by similarity, circular."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: geometry of tangent cones to two spheres; Aristarchus"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u37.c38
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main left the record without Lean; the claim that the shadow is a cone is mathematics inside a physical passage (R9). Def added in r3u37a.lean (where umbra lives); unproved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u37.c38_equiv).'

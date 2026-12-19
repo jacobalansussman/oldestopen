@@ -1,0 +1,46 @@
+id: apollonius-arithmetical-work-on-large-numbers-p15
+title: What is the product of numbers less than a thousand and measured by a hundred when twice their count is measured by four?
+statement: "For n numbers 100·b_i (1 ≤ b_i ≤ 9) with 2n = 4K: their product equals the product of the hundreds times the product of the bases; the product of the hundreds is 10000^K; so the product is 10000^K times the product of the bases; and if the bases' product is 120 and K = 2, the product is 120·10000^2 (120 double myriads)."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-arithmetical-work-on-large-numbers). Dated with Apollonius (c. 240-190 BCE). Heiberg suggested the system belonged to the Okytokion; Heath thought this unproven.
+source:
+  text: apollonius-arithmetical-work-on-large-numbers
+  author: Apollonius of Perga
+  work: Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II)
+  locus: Pappus II ch.2 (prop. 15, Apollonius)
+  citation: "Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II), Pappus II ch.2 (prop. 15, Apollonius). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. I. Berlin, 1876."
+  witness: Pappus, Collection II (c. 320 CE; the surviving end of the book), Hultsch vol. I, which expounds Apollonius's method in a series of propositions and applies it to a hexameter line.
+  original: |-
+    2 ιε΄. Ἔστωσαν δὴ πάλιν ὁσοιδηποτοῦν ἀριθμοὶ ἐφʼ ὧν τὰ Β, ὧν ἕκαστος
+     ἐλάσσων μὲν χιλιάδος μετρείσθω δὲ ὑπὸ
+     ἑκατοντάδος, καὶ δέον
+     ἔστω τὸν ἐξ αὐτῶν στερεὸν εἰπεῖν μὴ πολλαπλασιάσαντα τοὺς ἀριθμούς.
+     Γεγονέτω, καὶ ὁ διπλάσιος τοῦ πλήθους αὐτῶν μετρείσθω πρότερον ὑπὸ
+     τετράδος, καὶ ὑποκείσθω ὑπὸ ἕκαστον τῶν Β ἑκατοντάς ἡ α΄, καὶ καθὸ
+     μετρεῖται ἕκαστος τῶν Β
+
+     1. ἐλάσσονος ASV, corr. BV2 2. αυτὸν (sine spir.)
+     A, corr. BS 4. οἱ — μ΄ λ΄ add. Wa 5. οἱ πυθμένες ente 4. ἔσονται ἄρα
+     ABS, transposuit Hu 6. μονάδων BS, μ, A 7. Ϛ΄ Wa pro κϚ 8. τῶν
+     δεκάδων del. Hu 9. τῶν δεκάτων A, corr. BS 11. μονάδας BS, μ A
+     γινόμεναι V1 Wa 12. νννμ μ λ A (S), distinxit B 14. ιε΄ add. Hu, ιϚ΄
+     Wa δὲ Wa ὅσοι δήπο …
+  translation: Let there be any numbers B, each less than a thousand and measured by a hundred, and let it be required to state their product without multiplying the numbers. Let twice their count first be measured by four, and let a hundred be set under each of the B; as each B is measured by the hundred, let the Γ be the bases. Let the product through the bases be E, that is 120 units. It is shown by lines that the product through the B is 120 double myriads, since the product through the B equals the product through the hundreds times the product of the bases, that is one double myriad times the 120 units.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Apollonius proved it by lines) Checked in Lean (OldestOpen.Listed.r3u17.c38_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u17.c38
+  resolution: OldestOpen.Listed.r3u17.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. General rule with K the quotient; the text's example (K = 2, E = 120) is kept as a clause. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u17.c38_equiv)."

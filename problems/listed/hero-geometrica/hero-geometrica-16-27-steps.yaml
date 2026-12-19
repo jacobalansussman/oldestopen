@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-27-steps"
+title: "Working: Isosceles trapezium with base 31, top 19, legs 10: triangle bases 6, height 8, triangles 24 each …"
+statement: "Each of these steps, as the text states it, holds: (1) 31 - 19 = 12, 1/2 = 6 [(31 - 19)/2 = 6] (16.27); (2) Senkrechte 8 [sqrt(10*10 - 6*6) = 8] (16.27); (3) 19 x 8 = 152 [19*8 = 152] (16.27); (4) 152 + 24 + 24 = 200 [152 + 24 + 24 = 200] (16.27); (5) 31 + 19 = 50, 1/2 = 25 [(31 + 19)/2 = 25] (16.28); (6) 25 x 8 = 200 [25*8 = 200] (16.28); (7) 1/2 x 200 = 100 [200/2 = 100] (16.28)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.27-28 (p. 318)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.27-28 (p. 318). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes gleichschenkliges Trapez, dessen Grundlinie :\n  = 31 Schoinien, die Scheitellinie aber = 19 Schoinien, und\n  die Schenkel je — 10 Schoinien; zu finden seinen Flüchen-\n  inhalt. Mache so: es seien Senkrechten von der Scheitellinie\n  auf die Grundlinie gezogen; so entstehen ein rechtwinkliges\n  Parallelogramm und zwei rechtwinklige Dreiecke. Und die\n  Seite des Vierecks, d. h. die Grundlinie, von 31 abgezogen,\nger[1]  bleiben 12 Schoinien; verteile diese an die beiden Grundlinien\n  der rechtwinkligen Dreiecke, so daB die Grundlinie eines\n  jeden derselben — 6 Schoinien wird. Da nun die Grund-\n  linie — 6 Schoinien und die Hypotenuse — 10 Schoinien,\n  wird auch die Senkrechte = 8 Sc …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r103_steps_true)."
+  year: null
+  note: "Problem: Isosceles trapezium with base 31, top 19, legs 10: triangle bases 6, height 8, triangles 24 each, rectangle 19 x 8 = 152, total 200; also (31 + 19)/2 x 8 = 200 = 100 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r103_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r103_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

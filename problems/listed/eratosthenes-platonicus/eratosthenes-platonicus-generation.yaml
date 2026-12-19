@@ -1,0 +1,48 @@
+id: eratosthenes-platonicus-generation
+title: Does the unit multiplied by itself, or the ratio of equals compounded, grow?
+statement: 1*1 = 1; every n >= 2 has n < n*n; sums of units exceed every number; for a row of equal positive magnitudes the product of consecutive ratios is 1.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-platonicus). Within Eratosthenes's adult life (born c. 284, died c. 194 BCE); no closer date is known.
+source:
+  text: eratosthenes-platonicus
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, Platonicus (lost)
+  locus: Theon Expos. 83.14-84.6 Hiller
+  citation: "Eratosthenes, Platonicus (lost), Theon Expos. 83.14-84.6 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei philosophi Platonici expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878."
+  witness: Theon of Smyrna, Expositio rerum mathematicarum ad legendum Platonem utilium (2nd century CE), which cites it twice by name (p. 2.3-12 Hiller for the Delian story) and quotes it on proportion.
+  original: |-
+    κον, οὕτε ἰσότητα εἰς πλείους λόγους. γίνεται δὲ ἀριθ-
+
+    μὸς μὲν ἐκ μονάδος, γραμμὴ δὲ ἐκ στιγμῆς, λόγος δὲ
+    καὶ ἀναλογία ἐξ ἰσότητος, τρόπον δὲ οὐ τὸν αὐτὸν ἕκα-
+    στον τούτων· ἀλλὰ μονὰς μὲν πολλαπλασιαζομένη ὑφʼ
+    ἑαυτῆς οὐδὲν γεννᾶ ὡς οἱ ἄλλοι ἀριθμοί, τὸ γὰρ ἅπαξ
+    Xν ἓν· κατὰ σύνθεσιν δὲ αὔξεται μέχρις εἰς ἄπειρον·
+
+    στιγμὴ δὲ οὔτε κατὰ πολλαπλασιασμὸν οὔτε κατὰ σύν-
+    θεσιν· ἀλλὰ κατὰ συνέχειαν ῥυεῖσά τε καὶ ἐνεχθεῖσα
+    γραμμμὴν ἀποτελεῖ, γραμμὴ δὲ ἐπιφάνειαν, ἐπιφάνεια
+    δὲ σῶμα. καὶ μὴν ὁ τῶν ἴσων λόγος οὐκ αὔξεται συν-
+    τιθέμενος· πλειόνων γὰρ ἴσων ἐξῆς τιθεμένων ὁ τῆς
+
+     [pb 84]
+    περιοχῆς λόγος ἐν ἰσότητι διαμένει. διὸ καὶ συμβαίνει,
+  translation: "The unit multiplied by itself generates nothing, as the other numbers do, for once one is one; but by addition it grows without limit. The point neither by multiplication nor by addition, but flowing and carried continuously makes a line, the line a surface, the surface a body. And the ratio of equals does not grow when compounded: when several equals are set in a row, the ratio of the extremes remains in equality."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 1*1 = 1 and (1:1)^n = 1:1 are immediate; the generation of magnitudes is a description Checked in Lean (OldestOpen.Listed.r3u16.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c29
+  resolution: OldestOpen.Listed.r3u16.c29_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The generation of line, surface and body by flowing is description, not stated. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted "as the other numbers do" (n < n*n for n >= 2), which the source asserts (R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c29_equiv).'

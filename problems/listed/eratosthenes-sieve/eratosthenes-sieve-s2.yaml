@@ -1,0 +1,60 @@
+id: eratosthenes-sieve-s2
+title: Which numbers does 3 measure, and how many times?
+statement: For j >= 1, the row number at index 3j equals 3 times the j-th row number, and successive such indices differ by 3.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.3 (Hoche p. 31-32)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.3 (Hoche p. 31-32). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    ἐπισκοπῶ, τίνας οἷός τέ ἐστι μετρεῖν, καὶ εὑρίσκω
+    δυνατὸν ὄντα τοὺς δύο μέσους παραλείποντας
+
+     μετρεῖν, μέχρις οὗ ἂν προχωρεῖν ἐθέλωμεν, οὐχ
+    ex eorum, quae in cod. reliquis reperiuntur, numero id suf-
+    ficiat adponere diagramma, quod cod. Ciz. praebet:
+    τὸ Ἐρατοσθένειον κόσκινον.
+    γ γ
+    γ ε ζ θ ια ιγ ιε ιζ
+    γ ε
+    γ ε γ γ
+    ιθ κα κγ κε κζ κθ λα λγ
+    ζ ε θ ια
+    ε γ γ ε ζ
+    λε λζ λθ μα μγ με μζ μθ
+    ζ ιγ ιε θ ζ
+    γ ε γ γ ζ ε
+    να νγ νε νζ νθ ξα ξγ ξε
+    ιζ ια ιθ κα θ ιγ
+    γ γ [ε] θ γ
+    ξζ ξθ οα ογ οε οζ οθ πα
+    κγ κε [ιγ] θ κζ
+    [ε] [γ] [ζ] [γ] [ε]
+    πγ πε πζ πθ ??α ??γ ??ε ??ς
+    [ιε] [κθ] [ιε] [λα] [ιθ]
+    uncis inclusa addidi. de cribro Eratosthenis conf. Mich.
+    Constantini Pselli σύνταγμα εἰς τὰς τέσσαρας μαθηματικὰς
+    ἐπιστήμας, ἀρι …
+  translation: "I find that it can measure those passing over two between, as far as we wish to go, not at random: the one placed first, passing over two, it measures by the quantity of the first in the row, that is its own, three times; the one leaving two from that, by the quantity of the second, five times; the next, again leaving two, by that of the third, seven times; the next by that of the fourth, nine times; and so on without end."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: every third odd number from 9 is 3*(2k+1) Checked in Lean (OldestOpen.Listed.r3u16.c31_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c31
+  resolution: OldestOpen.Listed.r3u16.c31_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main added that 3 divides only those numbers (iff); source does not assert "only" (R4). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c31_equiv).'

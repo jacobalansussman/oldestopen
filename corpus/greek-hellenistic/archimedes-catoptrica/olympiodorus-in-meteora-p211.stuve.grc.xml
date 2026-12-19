@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">    
+    <fileDesc>
+      <titleStmt><title xml:lang="lat">In Aristotelis meteora commentaria</title>
+        <editor>Wilhelm Stuve</editor>
+        <author xml:lang="lat">Olympiodorus</author>
+        <sponsor>University of Leipzig</sponsor>
+        <funder>European Social Fund Saxony</funder>
+        <principal>Gregory Crane</principal>
+        <principal>Monica Berti</principal>
+        <meeting/>
+        <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>University of Leipzig</authority>
+        <idno type="filename">tlg4019.tlg003.1st1K-grc1.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+            License</licence>
+        </availability>
+        <date>2016</date>
+        <publisher>University of Leipzig</publisher>
+        <pubPlace>Germany</pubPlace>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <biblStruct>
+            <monogr>
+              <title xml:lang="lat">Olympiodori in Aristotelis meteora commentaria</title>
+              <editor>Wilhelm Stuve</editor>
+              <author ref="urn:cts:greekLit:tlg4019" xml:lang="lat">Olympiodorus</author>
+              <imprint>
+                <publisher>Reimer</publisher>
+                <pubPlace>Berlin</pubPlace>
+                <date>1900</date>
+              </imprint>
+            </monogr>
+            <series>
+              <title level="s" xml:lang="lat">Commentaria in Aristotelem Graeca</title>
+              <biblScope unit="volume">12.2</biblScope>
+            </series>
+            <ref target="https://archive.org/stream/commentariaina12pt12akaduoft#page/n183/mode/2up">Internet Archive</ref>
+          </biblStruct>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+        <refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="grc">Greek</language>
+        <language ident="lat">Latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change/>
+    </revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt (testimonium for Archimedes, Catoptrica): Olympiodorus, In Aristotelis Meteora commentaria, CAG 12.2 p. 211 (Stuve 1900), the whole page with its apparatus, copied verbatim from First1KGreek data/tlg4019/tlg003/tlg4019.tlg003.1st1K-grc1.xml; Archimedes and the ring in the vessel are at p. 211.18-23. The rest of the work is omitted. -->
+<!-- source lines 8668-8712; the ancestor start tags below are copied from the source -->
+<text>
+<body>
+<div type="edition" n="urn:cts:greekLit:tlg4019.tlg003.1st1K-grc1" xml:lang="grc">
+<div type="textpart" subtype="chapter" n="3">
+<p>
+<pb n="211"/>
+νονται καὶ οὐ κτὰ διάκλασιν. ἀλλ’, εἰ δοκεῖ, πρῶτον ζητήσωμεν, εἰ αὐὸ <note type="marginal">47r</note>
+τοῦτο κλᾶται ἡ ὄψις, εἴτε κατὰ ἀνάκλασιν εἴτε κατὰ διάκλασιν. ὅτι γὰρ <lb n="51"/>
+κλᾶται ἡ ὄψις, δῆλον, ἐπειδὴ ὁρῶμεν πολλάκις, ἐφ’ ἃ μὴ βλέπομεν. οὕ.
+τὼς ἐν κατόπτρῳ ἐνορῶντες ὁρῶμεν ἕτερά τινα σώματα, ἐφ’ ἃ μὴ βλέπομεν,
+<lb n="5"/> δηλονότι τῆς ὄψεως ἀνακλωμένης πρὸς αὐτὰ ἀπὸ τοῦ κατόπτρου.
+ἀλλ’ ἐκεῖνα πάλιν ὁρῶμεν, ἃ μὴ δυνάμεθα ἰδεῖν, ὡς δηλοῦσι τὰ ὀπισθοφανῆ.
+ABBREV κάτοπτρα γὰρ ὀπίσθια λεγόμενα μὴ δυνάμενα χωρὶς κατόπτρου <note type="marginal">47v</note>
+θεάσασθαι, δηλονότι διὰ τὸ κλώμενον τῆς ὄψεως ὡς πρὸς ἐκεῖνα γίνεται
+αὐτῶν ἡ ἀντίληψις. πρὸς δὲ τούτοις κἀκ τούτου δῆλον, ὅτι ἐπειδὴ πολλάκις
+<lb n="10"/> περὶ λύχνον ὁρῶμεν πρασινοειδῆ χρώματα. τὸ γὰρ λαμπρὸν τὸ ἐκ
+τοῦ φωτὸς προσγενόμενον τῇ ὄψει μήπω ἀμυδρωθὲν φοινικοῦν χρῶμα ποιεῖ·
+ἐπεὶ δὲ ἀμυδρούμενον ὁδεύει ἐπὶ τὸ μέλαν, καὶ τὰ χρώματα δείκνυσιν. <lb n="5"/>
+οὕτω γοῦν μετὰ τὸ φοινικοῦν εὐθὺς πράσινον, εἶθ’ ἁλουργὸν χρῶμα δεί-
+κνυσιν ὡς ἤδη ἐξασθενῆσαν, ἢ καὶ ἴριδος σχῆμα, ἐπὰν ἀμελέστερον κατανοήσωμεν.
+<lb n="15"/> τοῦτο δὲ τὸ σημεῖόν ἐστιν ἐμφάσεως καὶ ἀνακλάσεως, καὶ ὅτι
+ἐν ἡλίῳ τινὸς ῥάναντος ὕδωρ, ὡς γενέσθαι πολλὰς ῥανίδας, ὁρῶμεν ἐν ταῖς
+ῥανίσι λαμπηδόνας ἀνακλωμένης τῆς ὄψεως ἀπὸ τῶν ῥανίδων πρὸς τὸν
+ἥλιον. ἄλλως τε καὶ Ἀρχιμήδης αὐτὸ τοῦτο δείκνυσιν, ὅτι κλᾶται ἡ ὄψις,
+ἐκ τοῦ δακτυλίου τοῦ ἐν ἀγγείῳ βαλλομένου. ἐὰν γὰρ δακτύλιον ἐμβάλῃς
+<lb n="20"/> ἐν ἀγγείῳ μὴ ἔχοντι ὕδωρ, οὐ φανήσεταί σοι διὰ τὸ ἐπιπροσθεῖν τὸ σῶμα <lb n="10"/>
+τοῦ ἀγγείου· εἰ δ’ ἐμβάλῃς ὕδωρ, παρ’ αὐτὰ φανήσεται τῆς ὄψεως ἐπὶ
+τὸ ὕδωρ προσπιπτούσης δίκην ἐνόπτρου καὶ ἐπὶ τὸν δακτύλιον ABBREV κυκλουμένου
+κατὰ διάκλασιν. οὕτω μὲν οὖν ἀποδεικτέον κλωμένην τὴν ὄψιν. ζητήσωμεν
+δὲ καὶ τὴν διαφορὰν ἀνακλάσεως τε καὶ διακλάσεως. διαφέρουσι
+<lb n="25"/> πρῶτον μέν, ὅτι ἐπὶ μὲν τῆς ἀνακλάσεως τὸ ὁρῶν καὶ τὸ ὁρώμενον ἐν ἑνὶ
+ὑπάρχουσιν ἐπιπέδῳ, τὸ δὲ κάτοπτρον κατὰ τὸν τὸν ἀντικείμενον τόπον, ἐπὶ <lb n="15"/>
+δὲ τῆς διακλάσεως μεταξὺ τοῦ τε ὁρῶντος καὶ τοῦ ὁρωμένου κεῖται τὸ
+κάτοπτρον. αὕτη μὲν φέρε πρώτη φυσικὴ διαφορά. φέρε δὲ καὶ μαθηματικὴν
+αὐτῶν ἐπιστήμην παραδώσομεν· ἡ μὲν γὰρ ἀνάκλασις κατὰ ἴσας
+<lb n="30"/> γίνεται γωνίας, ἡ διάκλασις δὲ κατὰ ἀμβλείας. καὶ ὅτι ἡ ἀνάκλασις κατὰ
+ἴσας γωνίας, δῆλον, ὅτι ἐπειδὴ τριῶν σημείων ὄντων, ἑνὸς μὲν ἔνθα ἐστὶ
+τὸ ὁρώμενον, ἑτέρου δὲ ἔνθα τὸ ὁρῶν, καὶ ἄλλου πάλιν ἔνθα τὸ κάτοπτρον,
+<note type="footnote">5 δηλονότι τῆς ὄψεως ἀνακλωμένης a: δηλονότι μὴ τῆς ὄψεως ἀνακλωμένης VG
+7 verba κάτοπτρα κτλ. haud dubie coriupta: τὰ ὀπισθοφανῆ. κάτοπτρα γὰρ ὁ. λέγομεν ἁ
+μὴ δυνάμεθα temptat Ideler: τὰ ὀπισθοφανῆ κάτοπτρα λεγόμενα· &lt;τὰ&gt; γὰρ ὀπίσθια μὴ δυνάμεθα
+Schneider, an corruptela latet in λεγόμενα et scribendum τὰ ὀπισθοφανῆ κάτοπτρα·
+&lt;τὰ&gt; γὰρ ὀπίσθια βλέπομεν, ἃ μὴ δυνάμεθα ? 9 ὅτι delet Schneider; ἐπειδὴ
+omitti mavult Ideler; sed cf. v. 31 et ρ. 212,3 11 προσγινόμενον a 12 exspectas
+τὰ &lt;ἓτερα&gt; χρώματα 14 post ἡ καὶ ἴριδος σχῆμα corruptelae signum appingit
+Camotius 16 ῥάνοντος G 18 Ἀρχιμήδης] sumptum exemplum ex libro
+deperdito Κατοπτρικά; cf. Archim. opp. t. II p. 466 Ileiberg 22. 23 κυκλουμένου
+κατὰ διάκλασιν a: κυκλουμένου κατὰ διάκρισιν VG. κυκλυμένου sine dubio corruptum :
+κυκλούμενον Schneider, quein sequitnr ideler; fort. κλωμένης vei κινουμένης ?
+25 τὸ ὁρῶν καὶ ὁρώμενον G</note>
+</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

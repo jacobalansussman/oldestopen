@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title>Memorabilia</title>
+                <author>Xenophon</author>
+                <editor role="translator">Edgar Carew Marchant</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" when="1996">Perseus 2.0</date> 
+                <idno type="filename">tlg0032.tlg002.perseus-eng2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note anchored="true">Text scanned at St. Olaf 1990.</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Xenophon</author>
+                        <title>Xenophon in Seven Volumes</title>
+                        <editor role="translator">Edgar Carew Marchant</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, MA</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <pubPlace>London</pubPlace>							
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <date>1923</date>
+                            <biblScope unit="volume">4</biblScope>
+                        </imprint>
+                    </monogr>
+                    <series>
+                        <title>Loeb Classical Library</title>
+                    </series>
+                    <ref target="https://archive.org/details/xenophon04xeno/page/2/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+
+        </fileDesc>
+        <encodingDesc>
+
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book and chapter and section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+            <!--<refsDecl doctype="TEI.2">
+<state unit="book"/>
+<state unit="chapter"/>
+<state unit="section"/>
+</refsDecl>-->
+
+            <editorialDecl>
+                <quotation marks="none"/>
+            </editorialDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2026-07-27" who="Alison Babeu">Updated header and other metadata</change>
+            <change when="2016-11-03" who="Lisa Cerrato">revise quotes and said tags</change>
+            <change when="2016-04-21" who="Lisa Cerrato">fixing Greek and quotes</change>
+            <change when="2016-03-08" who="Lisa Cerrato">bumped urn; CTS work</change>
+            <change when="1992-08-11" who="DAS">changed chapters to div2's</change>
+            <change when="1992-06-01" who="WPM and DAS">tagged text to conform with prose.e
+                dtd.</change>
+        </revisionDesc>
+    </teiHeader>
+
+<!-- Excerpt for Oldest Open (xenophon-memorabilia-socrates-on-mathematical-studies): Xenophon, Memorabilia IV.7, the whole chapter (sections 1-10), in E. C. Marchant's Loeb translation (1923). Copied verbatim from PerseusDL canonical-greekLit data/tlg0032/tlg002/tlg0032.tlg002.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 117, 118 and 119-120; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="eng">
+        <body xml:base="urn:cts:greekLit:tlg0032.tlg002.perseus-eng2">
+            <div n="urn:cts:greekLit:tlg0032.tlg002.perseus-eng2" type="translation" xml:lang="eng"
+                subtype="translation">
+<!-- source line 5705 -->
+                <div type="textpart" subtype="book" n="4">
+<!-- source lines 7520-7623 -->
+                    <div type="textpart" subtype="chapter" n="7">
+                        <div type="textpart" subtype="section" n="1">
+                            <p>
+                                <milestone unit="para" ed="P"/>I think that I have said enough to
+                                show that <persName><surname>Socrates</surname></persName> stated
+                                his own opinion plainly to those who consorted with him: I will now
+                                show that he also took pains to make them independent in doing the
+                                work that they were fitted for. For I never knew a man who was so
+                                careful to discover what each of his companions knew. Whatever it
+                                befits a gentleman to know he taught most zealously, so far as his
+                                own knowledge extended; if he was not entirely familiar with a
+                                subject, he took them to those who knew.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="2">
+                            <p> He also taught them how far a well-educated man should make himself
+                                familiar with any given subject.<milestone unit="para" ed="P"/>For
+                                instance, he said that the study of geometry should be pursued until
+                                the student was competent to measure a parcel of land accurately in
+                                case he wanted to take over, convey or divide it, or to compute the
+                                yield; and this knowledge was so easy to acquire, that anyone who
+                                gave his mind to mensuration knew the size of the piece and carried
+                                away a knowledge of the principles of land measurement.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="3">
+                            <p> He was against carrying the study of geometry so far as to include
+                                the more complicated figures, on the ground that he could not see
+                                the use of them. Not that he was himself unfamiliar with them, but
+                                he said that they were enough to occupy a lifetime, to the complete
+                                exclusion of many other useful studies.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="4">
+                            <p>
+                                <milestone unit="para" ed="P"/>Similarly he recommended them to make
+                                themselves familiar with astronomy, but only so far as to be able to
+                                find the time of night, month and year, in order to use reliable
+                                evidence when planning a journey by land or sea, or setting the
+                                watch, and in all other affairs that are done in the night or month
+                                or year, by distinguishing the times and seasons aforesaid. This
+                                knowledge, again, was easily to be had from night hunters and pilots
+                                and others who made it their business to know such things.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="5">
+                            <p> But he strongly deprecated studying astronomy so far as to include
+                                the knowledge of bodies revolving in different courses, and of
+                                planets and comets, and wearing oneself out with the calculation of
+                                their distance from the earth, their periods of revolution and the
+                                causes of these. Of such researches, again he said that he could not
+                                see what useful purpose they served. He had indeed attended lectures
+                                on these subjects too; but these again, he said, were enough to
+                                occupy a lifetime to the complete exclusion of many useful
+                                studies.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="6">
+                            <p>
+                                <milestone unit="para" ed="P"/>In general, with regard to the
+                                phenomena of the heavens, he deprecated curiosity to learn how the
+                                deity contrives them: he held that their secrets could not be
+                                discovered by man, and believed that any attempt to search out what
+                                the gods had not chosen to reveal must be displeasing to them. He
+                                said that he who meddles with these matters runs the risk of losing
+                                his sanity as completely as Anaxagoras, who took an insane pride in
+                                his explanation of the divine machinery.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="7">
+                            <p>
+                                <milestone unit="para" ed="P"/>For that sage, in declaring the sun
+                                to be fire, ignored the facts than men can look at fire without
+                                inconvenience, but cannot gaze steadily at the sun; that their skin
+                                is blackened by the sun’s rays, but not by fire. Further, he ignored
+                                the fact that sunlight is essential to the health of all vegetation,
+                                whereas if anything is heated by fire it withers. Again, when he
+                                pronounced the sun to be a red-hot stone, he ignored the fact that a
+                                stone in fire neither glows nor can resist it long, whereas the sun
+                                shines with unequalled brilliance for ever.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="8">
+                            <p>
+                                <milestone unit="para" ed="P"/>He also recommended the study of
+                                arithmetic. But in this case as in the others he recommended
+                                avoidance of vain application; and invariably, whether theories or
+                                ascertained facts formed the subject of his conversation, he limited
+                                it to what was useful.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="9">
+                            <p>
+                                <milestone unit="para" ed="P"/>He also strongly urged his companions
+                                to take care of their health. <said direct="true">You should find
+                                    out all you can,</said> he said, <said direct="true">from
+                                    those who know. Everyone should watch himself throughout his
+                                    life, and notice what sort of meat and drink and what form of
+                                    exercise suit his constitution, and how he should regulate them
+                                    in order to enjoy good health. For by such attention to
+                                    yourselves you can discover better than any doctor what suits
+                                    your constitution.</said></p>
+                        </div>
+                        <div type="textpart" subtype="section" n="10">
+                            <p>
+                                <milestone unit="para" ed="P"/>When anyone was in need of help that
+                                human wisdom was unable to give he advised him to resort to
+                                divination; for he who knew the means whereby the gods give guidance
+                                to men concerning their affairs never lacked divine counsel.</p>
+                        </div>
+
+                    </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

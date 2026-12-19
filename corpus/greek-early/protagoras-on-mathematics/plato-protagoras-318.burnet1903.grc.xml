@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+    <title xml:lang="grc">Πρωταγόρας</title>
+<author>Plato</author>
+    <editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+    
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+    <biblStruct>
+        <monogr>
+            <author>Plato</author>
+            <title xml:lang="lat">Platonis Opera</title>
+            <editor>John Burnet</editor>                       
+            <imprint>
+                <pubPlace>Oxford</pubPlace>
+                <publisher>Clarendon Press</publisher>
+                <date>1903</date>
+            </imprint>
+            <biblScope unit="volume">3</biblScope>
+        </monogr> 
+        <ref target="https://archive.org/details/operarecognovitb03platuoft/page/290/mode/1up">Internet Archive</ref>
+    </biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+            <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+    
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+    
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Ἑταῖρος</persName></person>
+        <person><persName>Σωκράτης</persName></person>
+        <person><persName>Ἱπποκράτης</persName></person>
+        <person><persName>Πρωταγόρας</persName></person>
+        <person><persName>Ἀλκιβιάδης</persName></person>
+        <person><persName>Καλλίας</persName></person>
+        <person><persName>Κριτίας</persName></person>
+        <person><persName>Πρόδικος</persName></person>
+        <person><persName>Ἱππίας</persName></person>
+    </particDesc>
+</profileDesc>
+        
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2017-06-19" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+    <change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+    <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Oldest Open excerpt: Plato, Protagoras, Stephanus page 318 only (Perseus section 318, 318a-319a), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg022/tlg0059.tlg022.perseus-grc2.xml; at 318d-e Protagoras scorns the other sophists for forcing the young back into arithmetic (λογισμοί), astronomy, geometry and music. The rest of the dialogue is omitted; the closing tags at the end were added. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg022.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg022.perseus-grc2" type="edition" xml:lang="grc"> 
+<!-- Oldest Open excerpt: section=318; source lines 237-248; last page/section milestone before this point: <milestone unit="section" resp="Stephanus" n="317e"/>; last milestone before this point: <milestone unit="para" ed="P"/> -->
+                <div type="textpart" subtype="section" resp="perseus" n="318">
+                    <p><said who="#Σωκράτης" rend="merge"><label>ΣΩ.</label> 
+<milestone n="318" unit="page"/><milestone unit="section" resp="Stephanus" n="318a"/>
+
+<milestone unit="para" ed="P"/>καὶ ἐγὼ εἶπον ὅτι ἡ αὐτή μοι ἀρχή ἐστιν, ὦ Πρωταγόρα, ἥπερ ἄρτι, περὶ ὧν ἀφικόμην. Ἱπποκράτης γὰρ ὅδε τυγχάνει ἐν ἐπιθυμίᾳ ὢν τῆς σῆς συνουσίας· ὅτι οὖν αὐτῷ ἀποβήσεται, ἐάν σοι συνῇ, ἡδέως ἄν φησι πυθέσθαι. τοσοῦτος ὅ γε ἡμέτερος λόγος.
+
+<milestone unit="para" ed="P"/>ὑπολαβὼν οὖν ὁ Πρωταγόρας εἶπεν· <said who="#Πρωταγόρας" direct="false">ὦ νεανίσκε, ἔσται τοίνυν σοι, ἐὰν ἐμοὶ συνῇς, ᾗ ἂν ἡμέρᾳ ἐμοὶ συγγένῃ, ἀπιέναι οἴκαδε βελτίονι γεγονότι, καὶ ἐν τῇ ὑστεραίᾳ ταὐτὰ ταῦτα· καὶ ἑκάστης ἡμέρας ἀεὶ ἐπὶ τὸ βέλτιον ἐπιδιδόναι.</said> <milestone unit="section" resp="Stephanus" n="318b"/> 
+
+<milestone unit="para" ed="P"/>καὶ ἐγὼ ἀκούσας εἶπον· ὦ Πρωταγόρα, τοῦτο μὲν οὐδὲν θαυμαστὸν λέγεις, ἀλλὰ εἰκός, ἐπεὶ κἂν σύ, καίπερ τηλικοῦτος ὢν καὶ οὕτως σοφός, εἴ τίς σε διδάξειεν ὃ μὴ τυγχάνοις ἐπιστάμενος, βελτίων ἂν γένοιο. ἀλλὰ μὴ οὕτως, ἀλλʼ ὥσπερ ἂν εἰ αὐτίκα μάλα μεταβαλὼν τὴν ἐπιθυμίαν Ἱπποκράτης ὅδε ἐπιθυμήσειεν τῆς συνουσίας τούτου τοῦ νεανίσκου τοῦ νῦν νεωστὶ ἐπιδημοῦντος, Ζευξίππου τοῦ Ἡρακλεώτου, καὶ ἀφικόμενος παρʼ αὐτόν, ὥσπερ παρὰ σὲ <milestone unit="section" resp="Stephanus" n="318c"/> νῦν, ἀκούσειεν αὐτοῦ ταὐτὰ ταῦτα ἅπερ σοῦ, ὅτι ἑκάστης ἡμέρας συνὼν αὐτῷ βελτίων ἔσται καὶ ἐπιδώσει, εἰ αὐτὸν ἐπανέροιτο· <q type="emph">τί δὴ φῂς βελτίω ἔσεσθαι καὶ εἰς τί ἐπιδώσειν;</q> εἴποι ἂν αὐτῷ ὁ Ζεύξιππος ὅτι πρὸς γραφικήν· κἂν εἰ Ὀρθαγόρᾳ τῷ Θηβαίῳ συγγενόμενος, ἀκούσας ἐκείνου ταὐτὰ ταῦτα ἅπερ σοῦ, ἐπανέροιτο αὐτὸν εἰς ὅτι βελτίων καθʼ ἡμέραν ἔσται συγγιγνόμενος ἐκείνῳ, εἴποι ἂν ὅτι εἰς αὔλησιν· οὕτω δὴ καὶ σὺ εἰπὲ τῷ νεανίσκῳ καὶ ἐμοὶ ὑπὲρ <milestone unit="section" resp="Stephanus" n="318d"/> τούτου ἐρωτῶντι, Ἱπποκράτης ὅδε Πρωταγόρᾳ συγγενόμενος, ᾗ ἂν αὐτῷ ἡμέρᾳ συγγένηται, βελτίων ἄπεισι γενόμενος καὶ τῶν ἄλλων ἡμερῶν ἑκάστης οὕτως ἐπιδώσει εἰς τί, ὦ Πρωταγόρα, καὶ περὶ τοῦ;
+
+<milestone unit="para" ed="P"/>καὶ ὁ Πρωταγόρας ἐμοῦ ταῦτα ἀκούσας, <said who="#Πρωταγόρας" direct="false">σύ τε καλῶς ἐρωτᾷς,</said> ἔφη, <said who="#Πρωταγόρας" direct="false">ὦ Σώκρατες, καὶ ἐγὼ τοῖς καλῶς ἐρωτῶσι χαίρω ἀποκρινόμενος. Ἱπποκράτης γὰρ παρʼ ἐμὲ ἀφικόμενος οὐ πείσεται ἅπερ ἂν ἔπαθεν ἄλλῳ τῳ συγγενόμενος τῶν σοφιστῶν. οἱ μὲν γὰρ ἄλλοι λωβῶνται τοὺς νέους· <milestone unit="section" resp="Stephanus" n="318e"/> τὰς γὰρ τέχνας αὐτοὺς πεφευγότας ἄκοντας πάλιν αὖ ἄγοντες ἐμβάλλουσιν εἰς τέχνας, λογισμούς τε καὶ ἀστρονομίαν καὶ γεωμετρίαν καὶ μουσικὴν διδάσκοντες</said>—καὶ ἅμα εἰς τὸν Ἱππίαν ἀπέβλεψεν—<said who="#Πρωταγόρας" direct="false">παρὰ δʼ ἐμὲ ἀφικόμενος μαθήσεται οὐ περὶ ἄλλου του ἢ περὶ οὗ ἥκει. τὸ δὲ μάθημά ἐστιν εὐβουλία περὶ τῶν οἰκείων, ὅπως ἂν ἄριστα τὴν αὑτοῦ οἰκίαν διοικοῖ,
+<milestone n="319" unit="page"/><milestone unit="section" resp="Stephanus" n="319a"/>καὶ περὶ τῶν τῆς πόλεως, ὅπως τὰ τῆς πόλεως δυνατώτατος ἂν εἴη καὶ πράττειν καὶ λέγειν.</said></said></p></div>
+</div></body></text></TEI>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Lives of Eminent Philosophers</title>
+				<author xml:lang="lat">Diogenes Laertius</author>
+				<editor>R. D. Hicks</editor>
+				
+			<principal>Gregory Crane</principal>
+			<respStmt>
+				<resp>Prepared under the supervision of</resp>
+				<name>Bridget Almas</name>
+				<name>Lisa Cerrato</name>
+				<name>Rashmi Singhal</name>
+			</respStmt>
+			<funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+			<publicationStmt>
+				<publisher>Cultural Heritage Langauge Technologies</publisher>
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date when="2005-11-01">November 1, 2005</date>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date cert="medium">2009</date>
+				<idno type="filename">tlg0004.tlg001.perseus-eng2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Diogenes Laertius</author>
+						<title rend="italic">Lives of Eminent Philosophers</title>
+						<editor role="translator">R. D. Hicks</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+						</imprint>
+						<extent>Two volumes</extent>
+					</monogr>
+					<ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="low"> <p>Data Entry</p> </correction>
+			</editorialDecl>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+					<p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p></cRefPattern>
+			</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="fre">French</language>
+			</langUsage>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change> 
+<change who="gcrane" when="2013-06-30">file tagging modified to bring it into easier conformance with CTS</change> 
+<change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+<change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+<change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+<change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+<change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+	</revisionDesc>
+	</teiHeader>
+	
+<!-- Excerpt for Oldest Open (xenocrates-mathematical-works): Diogenes Laertius, Lives IV.10-14 (from the life of Xenocrates, with the catalogue of his writings) in R. D. Hicks's Loeb translation (1925). Copied verbatim from PerseusDL canonical-greekLit data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 105, 106 and 108; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source line 1643 -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" n="4"> 
+<!-- source line 1692 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4" n="2"> 
+<!-- source lines 1704-1788 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4.2" n="10">  
+<p rend="align(indent)">When a little sparrow was pursued by a hawk and rushed into his bosom, he stroked it and let it go, declaring that a suppliant must not be betrayed. When bantered by Bion, he said he would make no reply. For neither, said he, does tragedy deign to answer the banter of comedy. To some one who had never learnt either music or geometry or astronomy, but nevertheless wished to attend his lectures, Xenocrates said, <q>Go your ways, for you offer philosophy nothing to lay hold of.</q> Others report him as saying, <q>It is not to me that you come for the carding of a fleece.</q></p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4.2" n="11">  
+<p rend="align(indent)">When Dionysius told Plato that he would lose his head, Xenocrates, who was present, pointed to his own and added, <q>No man shall touch it till he cut off mine.</q> They say too that, when Antipater came to Athens and greeted him, he did not address him in return until he had finished what he was saying. He was singularly free from pride; more than once <pb n="V1_387"/> a day he would retire into himself, and he assigned, it is said, a whole hour to silence.</p> 
+<p rend="align(indent)">He left a very large number of treatises, poems and addresses, of which I append a list:
+<l rend="align(indent)">On Nature, six books.</l> 
+	<l rend="align(indent)">On Wisdom, six books.</l> 
+	<l rend="align(indent)">On Wealth, one book.</l> 
+	<l rend="align(indent)">The Arcadian, one book.</l> 
+	<l rend="align(indent)">On the Indeterminate, one book.</l></p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4.2" n="12">  
+<p><l rend="align(indent)">On the Child, one book.</l> 
+<l rend="align(indent)">On Continence, one book.</l> 
+<l rend="align(indent)">On Utility, one book.</l> 
+<l rend="align(indent)">On Freedom, one book.</l> 
+<l rend="align(indent)">On Death, one book.<note resp="editor">Supposed by Marsilius Ficinus to be the extant dialogue <title rend="italic">Axiochus</title> attributed to Plato (<foreign xml:lang="lat">cf. supra</foreign>, iii. 62).</note></l> 
+<l rend="align(indent)">On the Voluntary, one book.</l> 
+<l rend="align(indent)">On Friendship, two books.</l> 
+<l rend="align(indent)">On Equity, one book.</l> 
+<l rend="align(indent)">On that which is Contrary, two books.</l> 
+<l rend="align(indent)">On Happiness, two books.</l> 
+<l rend="align(indent)">On Writing, one book.</l> 
+<l rend="align(indent)">On Memory, one book.</l> 
+<l rend="align(indent)">On Falsehood, one book.</l> 
+<l rend="align(indent)">Callicles, one book.</l> 
+<l rend="align(indent)">On Prudence, two books.</l> 
+<l rend="align(indent)">The Householder, one book.</l> 
+<l rend="align(indent)">On Temperance, one book.</l> 
+<l rend="align(indent)">On the Influence of Law, one book.</l> 
+<l rend="align(indent)">On the State, one book.</l> 
+<l rend="align(indent)">On Holiness, one book.</l> 
+<l rend="align(indent)">That Virtue can be taught, one book.</l> 
+<l rend="align(indent)">On Being, one book.</l> 
+<l rend="align(indent)">On Fate, one book.</l> <pb n="V1_389"/> 
+<l rend="align(indent)">On the Emotions, one book.</l> 
+<l rend="align(indent)">On Modes of Life, one book.</l> 
+<l rend="align(indent)">On Concord, one book.</l> 
+<l rend="align(indent)">On Students, two books.</l> 
+<l rend="align(indent)">On Justice, one book.</l> 
+<l rend="align(indent)">On Virtue, two books.</l> 
+<l rend="align(indent)">On Forms, one book.</l> 
+<l rend="align(indent)">On Pleasure, two books.</l> 
+<l rend="align(indent)">On Life, one book.</l> 
+<l rend="align(indent)">On Bravery, one book.</l> 
+<l rend="align(indent)">On the One, one book.</l> 
+<l rend="align(indent)">On Ideas, one book.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4.2" n="13">  
+<p><l rend="align(indent)">On Art, one book.</l> 
+<l rend="align(indent)">On the Gods, two books.</l> 
+<l rend="align(indent)">On the Soul, two books.</l> 
+<l rend="align(indent)">On Science, one book.</l> 
+<l rend="align(indent)">The Statesman, one book.</l> 
+<l rend="align(indent)">On Cognition, one book.</l> 
+<l rend="align(indent)">On Philosophy, one book.</l> 
+<l rend="align(indent)">On the Writings of Parmenides, one book.</l> 
+<l rend="align(indent)">Archedemus or Concerning Justice, one book.</l> 
+<l rend="align(indent)">On the Good, one book.</l> 
+<l rend="align(indent)">Things relating to the Understanding, eight books.</l> 
+<l rend="align(indent)">Solution of Logical Problems, ten books.</l> 
+<l rend="align(indent)">Physical Lectures, six books.</l> 
+<l rend="align(indent)">Summary, one book.</l> 
+<l rend="align(indent)">On Genera and Species, one book.</l> 
+<l rend="align(indent)">Things Pythagorean, one book.</l> 
+<l rend="align(indent)">Solutions, two books.</l> 
+<l rend="align(indent)">Divisions, eight books.</l> 
+<l rend="align(indent)">Theses, in twenty books, 30,000 lines.</l> 
+<l rend="align(indent)">The Study of Dialectic, in fourteen books, 12,740 lines.</l> <pb n="V1_391"/> 
+<l rend="align(indent)">After this come fifteen books, and then sixteen books of Studies relating to Style.</l> 
+<l rend="align(indent)">Nine books on Ratiocination.</l> 
+<l rend="align(indent)">Six books concerned with Mathematics.</l> 
+<l rend="align(indent)">Two other books entitled Things relating to the Intellect.</l> 
+<l rend="align(indent)">On Geometers, five books.</l> 
+<l rend="align(indent)">Commentaries, one book.</l> 
+<l rend="align(indent)">Contraries, one book.</l> 
+<l rend="align(indent)">On Numbers, one book.</l> 
+<l rend="align(indent)">Theory of Numbers, one book.</l> 
+<l rend="align(indent)">On Dimensions, one book.</l> 
+<l rend="align(indent)">On Astronomy, six books.</l> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:4.2" n="14">  
+<p><l rend="align(indent)">Elementary Principles of Monarchy, in four books, dedicated to Alexander.</l> 
+<l rend="align(indent)">To Arybas.</l> 
+<l rend="align(indent)">To Hephaestion.</l> 
+<l rend="align(indent)">On Geometry, two books.</l> </p>
+<p rend="align(indent)">These works comprise in all 224,239 lines.</p> 
+	<p rend="align(indent)">Such was his character, and yet, when he was unable to pay the tax levied on resident aliens, the Athenians put him up for sale. And Demetrius of Phalerum purchased him, thereby making twofold restitution, to Xenocrates of his liberty, and to the Athenians of their tax. This we learn from Myronianus of Amastris in the first book of his <title rend="italic">Chapters on Historical Parallels.</title> He succeeded Speusippus and was head of the school for twenty-five years from the archonship of Lysimachides, beginning in the second year of the 110th Olympiad.<note resp="editor">339-338 b.c.</note> He died in his 82nd year from the effects of a fall over some utensil in the night.</p> </div>
+<!-- added -->
+      </div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

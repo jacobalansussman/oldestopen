@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Musica</title>
+				<author xml:lang="lat">Claudius Ptolemaeus</author>
+				<editor>Karl von Jan</editor>
+				<funder>Harvard Library Arcadia Fund</funder>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<persName xml:id="DDD">Digital Divide Data</persName>
+					<resp>Corrected and encoded the text</resp>
+				</respStmt>
+				<respStmt>
+					<persName>Gregory Crane</persName>
+					<resp>Editor-in-Chief, Perseus Digital Library</resp>
+				</respStmt>
+				<respStmt>
+					<persName>Matt Munson</persName>
+					<resp>Project Manager (University of Leipzig)</resp>
+				</respStmt>
+				<respStmt>
+					<persName xml:lang="deu">Annette Geßner</persName>
+					<resp>Project Assistant (University of Leipzig)</resp>
+				</respStmt>
+				<respStmt>
+					<persName>Thibault Clérice</persName>
+					<resp>Lead Developer (University of Leipzig), 2015 - 2017</resp>
+				</respStmt>
+				<respStmt>
+					<persName>Bruce Robertson</persName>
+					<resp>Technical Advisor</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<authority>Harvard College Library</authority>
+				<idno type="filename">tlg0363.tlg011.1st1K-grc1.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+						License</licence>
+				</availability>
+				<date>2017</date>
+				<publisher>Harvard College Library</publisher>
+				<pubPlace>United States</pubPlace>
+			</publicationStmt>
+			<sourceDesc>
+				<listBibl>
+					<biblStruct>
+						<monogr>
+							<title xml:lang="lat">Musici scriptores Graeci</title>
+							<editor>
+								<persName>
+									<name>Karl von Jan</name>
+								</persName>
+							</editor>
+							<author ref="urn:cts:greekLit:tlg0363" xml:lang="lat">Claudius Ptolemaeus</author>
+							<imprint>
+								<publisher>Teubner</publisher>
+								<pubPlace>Leipzig</pubPlace>
+								<date>1895</date>
+							</imprint>
+						</monogr>
+						<ref target="http://catalog.hathitrust.org/Record/001227462">Hathi Trust</ref>
+					</biblStruct>
+				</listBibl>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<p>Text encoded in accordance with the latest EpiDoc standards</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+)" n="paragraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+			</refsDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="deu">German</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<change who="Charlotte Houghton" when="2018-06-14">formatted figures and layout of text</change>
+		</revisionDesc>
+	</teiHeader>
+<text>
+<body>
+	<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0363.tlg011.1st1K-grc1">
+<!-- Oldest Open excerpt (eratosthenes-canonic-divisions): Excerpta Neapolitana (printed by Jan under the manuscript title 'Ptolemaei Musica'), paragraphs 17-19 (Jan pp. 416-417), with the finding of tones, semitones and dieses 'according to Eratosthenes' at paragraph 19; divs copied verbatim from OGL First1KGreek tlg0363.tlg011.1st1K-grc1.xml; the rest of the excerpts is omitted. -->
+<pb n="416"/>
+<div type="textpart" subtype="paragraph" n="17"><p rend="merge">Δείκνυνται δὲ διʼ ἀριθμῶν αἱ
+χροαὶ τὸν τρόπον τοῦτον. ὑποτίθετει γὰρ τόνος ἐκ
+δώδεκά τινα ἐλάχιστα μόρια διαιρούμενος, ὧν ἕκαστον
+δωδεκατημόριον τόνου καλεῖται· ἀναλόγως δὲ τῷ τόνῳ <lb n="5"/>
+καὶ τὰ λοιπὰ διαστήματα, τὸ μὲν γὰρ ἡμιτόνιον εἰς ἓξ
+δωδεκατημόρια, ἡ δὲ δίεσις, ἡ μὲν τεταρτημόριος εἰς
+τρία, ἡ δὲ τριτημόριος εἰς τέσσαρα, ὅλον δὲ τὸ διὰ
+τεσσάρων εἰς τριάκοντα.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18"><p>Quae sequuntur v. supra in (Cleonidis) isagoge <lb n="10"/>
+p. 192, 19—193, 2 ad ιβ καὶ ιβ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19"><p>Ἔστι δὲ ἡ εὕρεσις τῶν τόνων καὶ τῶν ἡμιτονίων καὶ τῶν διέσεων κατὰ τὸν Ἐρατοσθένην 
+	<figure place="inline">
+		<graphic url="https://babel.hathitrust.org/cgi/pt?id=hvd.32044040570293;view=1up;seq=514"/>
+		<figDesc> η τόνος θ καὶ ταῦτα δὶς</figDesc>
+	</figure><lb n="15"/>
+	<figure>
+		<graphic url="https://babel.hathitrust.org/cgi/pt?id=hvd.32044040570293;view=1up;seq=514"/>					
+		<figDesc> ιϚ ἡμιτ. ιζ ἡμιτ. ιη τόνος καὶ μεταξὺ εὑρίσκεται ἀριθμὸς ὁ ιζ.</figDesc>
+	</figure>
+	<note type="footnote">2 Exstentne haec in P nescio. 7 δωδεκαμόρια N. 6 — 9
+							haec repetuntur in mg.: ὁ τόνος εἰς ιβ διαιρεῖται μόρια, τὸ δὲ ἡμιτόνιον
+							κτλ. (— τριάκοντα). p. 192, 19 μελωθήσεται N. 22 τέσσαρα ἥμισυ κ. τέσσ.
+							ἡμ. 23 τονιαῖον] τέλειον N. καὶ ἕξ, N aberrat ad κατὰ ἕξ p. 193, 1.
+							12—13 haec non habet Vincent, incipit a l. 14 Par. fol. 33 (Vinc. 236).
+							14—417, 12 omnia in mg. N. 14 τόνος] <hi rend="superscript">ο</hi>&#8260;<hi rend="subscript">τ</hi> NP. haec figura in N post 192,
+		19. 15 ita P, om. N. 16 ἡμιτ.]<hi rend="superscript">ο</hi>&#8260;<hi rend="subscript">τς</hi> N, sim. P. ιη] ξη N. 17 τόνος ut
+							supra.</note>
+	<note type="footnote">§ 17. Sumpta haec sunt ex (Cleonidis) Isagoge c. 7 p.
+		190 ss. Limmatis rationem <hi rend="superscript">18</hi>&#8260;<hi rend="subscript">17</hi> vel <hi rend="superscript">17</hi>&#8260;<hi rend="subscript">16</hi> ponunt Theo mus. 14 p.69,</note>
+<pb n="417"/>
+						<figure place="inline">
+							<graphic
+								url="https://babel.hathitrust.org/cgi/pt?id=hvd.32044040570293;view=1up;seq=515"/>
+							<figDesc> καὶ ταῦτα πάλιν δὶς δς. δς. δς. δς. λβ λγ. λδ λε λϚ ἡμιτ.
+								ἡμιτ. τόνος</figDesc>
+							<lb n="5"/>
+						</figure> εὑρίσκονται μεταξὺ ὡρισμένα λγ λε. — Καὶ πάλιν γίνεται δίτονον ὁ η
+						καὶ ὁ θ πολλαπλασιαζόμενοι· 
+						<figure place="inline">
+							<graphic
+								url="https://babel.hathitrust.org/cgi/pt?id=hvd.32044040570293;view=1up;seq=515"/>
+							<figDesc> ξδ οβ πα </figDesc>
+						</figure>
+						<lb n="10"/> ὁ γὰρ οβ εὑρίσκεται ἀνάλογον μεταξὺ καὶ ποεῖ αὐτὸ δίτονον.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

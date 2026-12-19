@@ -1,0 +1,47 @@
+id: nicomachus-introduction-to-arithmetic-ii-24-10
+title: Is a square times a square always a square, a square times a heteromecic never, and likewise for cubes, and for even and odd?
+statement: Square times square is a square; square times heteromecic (either order) is never a square; cube times cube is a cube; heteromecic times cube (either order) is never a cube; even times even is even, odd times odd is odd, odd times even (either order) is even and never odd (all numbers positive).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.24.10-11 (p.108-109)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.24.10-11 (p.108-109). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    γ δίς. ἐὰν μὲν οὖν καθόλου τετράγωνος τετράγωνον
+    λάβῃ, τουτέστι πολυπλασιάσῃ, τετράγωνον πάντως
+    ποιεῖ, ἂν δὲ τετράγωνος ἑτερομήκη ἢ ἑτερομήκης
+
+    τετράγωνον. οὐδέποτε τετράγωνος ἀποτελεῖται, κἂν
+    5. 6. οἷον . . . ἢ om. H — 6. οἷον om. C — ὁ δ καὶ
+    ὁ θ CS — δύο τετράγ. om. H — 9. διαφορὰ] πρὸς add.
+    PC — 10. ἑκατέρου C2SH — 11. ἰδίως C — αὐτὸν τόν Ϛ
+    om. τὸν Ϛ om. CS — ἀμφότερα G — 14. ὅρους] ἄκρους
+    C — 16. μίγδην o H — 17. δὶς δύο, τρὶς τρεῖς, δὶς P
+    τρὶς καὶ τρὶς τρία καὶ δὶς — 19. λάβης G — πολυπλα-
+    σιάζῃ — 20. 21. ἑτερομήκη . . . τετράγωνος om. G
+    ἐὰν δὲ τετράγωνος ἑτερομήκης, οὐδέπ. ἐὰν δὲ τετράγω-
+    νος ἑτερομήκη ἢ ἑτερομήκης ἑτερομήκη, οὐδέπ. CH (S ?)
+    nostram lectionem tuetur Boëth. ll, 35: sin …
+  translation: If in general a square takes, that is multiplies, a square, it always makes a square; but if a square a heteromecic or a heteromecic a square, a square is never produced; and if a cube a cube, a cube always results, but if a heteromecic a cube or a cube a heteromecic, never a cube; just as if an even multiplies an even, an even is always produced, and odd an odd always odd, but if odd an even or even an odd, the product is always even, never odd.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n(n+1) is never a square or cube (coprime factors); elementary Checked in Lean (OldestOpen.Listed.r3u40.c45_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c45
+  resolution: OldestOpen.Listed.r3u40.c45_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Some manuscripts add 'heteromecic times heteromecic, never'; the editor brackets it and it is not stated (it would be false: 6*24 = 144). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c45_equiv)."

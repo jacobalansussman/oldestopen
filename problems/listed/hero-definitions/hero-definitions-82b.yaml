@@ -1,0 +1,36 @@
+id: hero-definitions-82b
+title: Is the sphere the greatest of solid figures with the same surface?
+statement: A compact solid equal to the closure of its interior whose boundary has the same μH[2] as a sphere of radius ρ, if not a ball, has less volume than that ball.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: Def. 82 (p. 54)
+  citation: "Hero of Alexandria, Definitions (Definitiones), Def. 82 (p. 54). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: |-
+    gleichen Umfangs, so ist die Figur der Kugel die größte von
+      allen körperlichen Figuren, die mit ihr gleichen Umfangs
+      20 Sind, d.h. welche die gleiche Oberfläche haben; daher ist
+      sie im Stande alle übrige als die kleineren zu fassen.
+  translation: ... so the figure of the sphere is the greatest of all solid figures of equal perimeter with it, that is, having the same surface; hence it can contain all the others as the smaller.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: isoperimetric inequality in space (H. A. Schwarz 1884)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u46.c20
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Isoperimetric inequality in space: left unproved (not in Mathlib). Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind equates unnormalized μH[2] with 4πr^2, the wrong normalization, so compares with a different ball (R11). A fresh independent statement is still needed.'

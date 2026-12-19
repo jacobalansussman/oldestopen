@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Βίοι καὶ γνῶμαι τῶν ἐν φιλοσοφίᾳ εὐδοκιμησάντων</title>
+                <author xml:lang="lat">Diogenes Laertius</author>
+                <editor>R. D. Hicks</editor>
+                
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Bridget Almas</name>
+                    <name>Lisa Cerrato</name>
+                    <name>Rashmi Singhal</name>
+                </respStmt>
+                <funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+            <publicationStmt>
+                <publisher>Cultural Heritage Langauge Technologies</publisher>
+                <pubPlace>Kansas City Missouri</pubPlace>
+                <date when="2005-11-01">November 1, 2005</date>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Digital Library Project</authority>
+                <date cert="medium" type="release">2009</date>
+                <idno type="filename">tlg0004.tlg001.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Diogenes Laertius</author>
+                        <title rend="italic">Lives of Eminent Philosophers</title>
+                        <editor role="translator">R. D. Hicks</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, MA</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <date>1925</date>
+                        </imprint>
+                        <extent>Two volumes</extent>
+                    </monogr>
+                    <ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <editorialDecl>
+                <quotation marks="none"/>
+                <correction status="low"> <p>Data Entry</p> </correction>
+            </editorialDecl>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+                <cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+                <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book.</p></cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+                <language ident="lat">Latin</language>
+                <language ident="fre">French</language>
+            </langUsage>
+        </profileDesc>
+ 
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+            <change when="2016-10-03" who="Lisa Cerrato">removed superfluous note empty tags that actually represented sections; fixed Roman numerals in 10.139ff</change>
+            <change when="2010-06-24" who="gcrane">edits to improve named entities</change>
+             <change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+            <change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+            <change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+            <change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+            <change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+            <change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (hippasus-testimonia): Diogenes Laertius, Lives of Eminent Philosophers VIII.7 (the 'Mystic discourse' said to be Hippasus's, written to slander Pythagoras) and VIII.84 (the life of Hippasus; Demetrius says he left no writing). Text of R. D. Hicks, Diogenes Laertius, Lives of Eminent Philosophers, vol. II (Loeb Classical Library; London: Heinemann; Cambridge, MA: Harvard University Press, 1925), as encoded by the Perseus Digital Library (tlg0004.tlg001.perseus-grc2). The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div, the book 8 div and the chapter 1 div are copied from the source lines named in the spec (source lines 107, 108, 109, 5518 and 5520), and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+ <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2" n="8">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:8" n="1"> 
+<!-- source lines 5541-5544 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:8.1" n="7">
+<p> τὸ δὲ φερόμενον ὡς Πυθαγόρου Λύσιδός ἐστι τοῦ Ταραντίνου Πυθαγορικοῦ, φυγόντος εἰς Θήβας καὶ Ἐπαμεινώνδα καθηγησαμένου. φησὶ δʼ Ἡρακλείδης ὁ τοῦ Σαραπίωνος ἐν τῇ Σωτίωνος ἐπιτομῇ γεγραφέναι αὐτὸν καὶ Περὶ τοῦ ὅλου ἐν ἔπεσιν, δεύτερον τὸν Ἱερὸν λόγον, οὗ ἡ ἀρχή·
+<quote rend="blockquote">ὦ νέοι, ἀλλὰ σέβεσθε μεθʼ ἡσυχίης τάδε πάντα·</quote>
+τρίτον Περὶ ψυχῆς, τέταρτον Περὶ εὐσεβείας, πέμπτον Ἡλοθαλῆ τὸν Ἐπιχάρμου τοῦ Κῴου πατέρα, ἕκτον Κρότωνα καὶ ἄλλους. τὸν δὲ Μυστικὸν λόγον Ἱππάσου φησὶν εἶναι, γεγραμμένον ἐπὶ διαβολῇ Πυθαγόρου, πολλοὺς δὲ καὶ ὑπὸ Ἄστωνος τοῦ Κροτωνιάτου γραφέντας ἀνατεθῆναι Πυθαγόρᾳ. </p></div>
+</div>
+<!-- source lines 5955-5961 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:8" n="6"> 
+
+<head rend="align(center)">Κεφ. σ′. ΙΠΠΑΣΟΣ</head>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-grc2:8.6" n="84">
+<p rend="align(indent)">Ἵππασος Μεταποντῖνος καὶ αὐτὸς Πυθαγορικός. ἔφη δὲ χρόνον ὡρισμένον εἶναι τῆς τοῦ κόσμου <pb n="V2_398"/> μεταβολῆς καὶ πεπερασμένον εἶναι τὸ πᾶν καὶ ἀεικίνητον.</p>
+<p rend="align(indent)">Φησὶ δʼ αὐτὸν Δημήτριος ἐν Ὁμωνύμοις μηδὲν καταλιπεῖν σύγγραμμα. γεγόνασι δʼ Ἵππασοι δύο, οὗτός τε καὶ ἕτερος γεγραφὼς ἐν πέντε βιβλίοις Λακώνων πολιτείαν· ἦν δὲ καὶ αὐτὸς Λάκων.</p>
+</div></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

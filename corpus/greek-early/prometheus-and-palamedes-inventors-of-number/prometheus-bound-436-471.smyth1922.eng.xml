@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title>Prometheus Bound</title>
+            <title type="sub">Modernized by Perseus</title>
+            <author>Aeschylus</author>
+            <editor role="translator">Herbert Weir Smyth</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+		          <principal>Gregory Crane</principal>
+		          <respStmt>
+		             <resp>Prepared under the supervision of</resp>
+		             <name>Lisa Cerrato</name>
+		             <name>William Merrill</name>
+		             <name>Elli Mylonas</name>
+		             <name>David Smith</name>
+		          </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent>About 90Kb</extent>
+         <publicationStmt>
+		          <publisher>Trustees of Tufts University</publisher>
+		          <pubPlace>Medford, MA</pubPlace>
+		          <authority>Perseus Project</authority>
+		       	<availability>
+		       		<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+		       		<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		       	</availability>
+		       </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Aeschylus</author>
+                  <title>Aeschylus</title>
+                  <title type="sub">Suppliant Maidens Persians Prometheus Seven Against Thebes</title>
+                  <editor role="translator">Herbert Weir Smyth</editor>
+                  <imprint>
+                     <pubPlace>New York</pubPlace>
+                     <pubPlace>London</pubPlace>                     
+                     <publisher>William Heinemann</publisher>
+                     <publisher>G.P. Putnam's Sons</publisher>
+                     <date>1922</date>
+                  </imprint>
+                  <biblScope unit="volume">1</biblScope>
+               </monogr>
+               <ref target="https://hdl.handle.net/2027/uc1.32106006136839?urlappend=%3Bseq=261%3Bownerid=9007199263390187-265">HathiTrust</ref>               
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <editorialDecl><quotation marks="none"/></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="line"
+               matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+               <p>This pointer pattern extracts lines</p>
+            </cRefPattern>
+            
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="scene" delim=":" match="div/div[@type]" use="concat((.//l)[1]/@n, '-', (.//l)[last()]/@n)" n="chunk"/>
+        </citeStructure>
+      </refsDecl>
+
+            <refsDecl xml:id="CTS-card">
+                <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                        use="@n" n="chunk" />
+                </citeStructure>
+            </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+            <language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+         <change when="2017-02-24" who="Lisa Cerrato">adding line numbers and fixing markup inconsistencies</change>
+      <change who="TDBuck" when="2016-01-11">epidoc to cts</change>
+      <change when="2013-09-13" who="balmas01">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+         <change when="2013-06-30" who="gcrane">the card divs had had a line range but there was a problem with this, so we just have the start line in the n attribute.</change>
+         <change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+         <change when="2009-10-07" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+         <change when="2009-06-26" who="student">fixed Pindar bibl error - zr</change>
+         <change when="2009-06-22" who="student">edited entity tags CEH</change>
+         <change when="2009-02-27" who="rsingh04">fixed date, dateRange and dateStruct tags</change>
+         <change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+         <change when="2005-08-01" who="packel">really removed item tags</change>
+         <change when="2005-08-01" who="packel">removed stray item tags</change>
+         <change when="2005-07-25" who="packel">Converted to XML</change>
+         <change when="2004-04-21" who="mimno">added card 1s</change>
+         <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+         <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+         <change when="2000-02-17" who="amahoney">use n on sp for speeches interrupted by cardbreaks;  put cards at ends of such speeches after the close tag;  put sp and speaker tags on the divs of the choruses, which were not marked at all (but div2 closes sp, so we lost the speaker info)</change>
+<change when="2000-02-09" who="amahoney">bring up to P3</change>
+ <change when="1993-04-02" who="EM">Proofread notes.</change>
+<change when="1991-08-01" who="EM">Put in Gibert's revisions, and revise DTDs and recheck texts.</change>
+ <change when="1991-08-01" who="John Gilbert">Review and comment on modernization of translation.</change>
+<change when="1990-09-19" who="EM">Final check of cardbreaks, tags, and linenumbers.</change>
+<change when="1990-07-01" who="Jane Chaplin">Proofread text</change>
+<change when="1988" who="Nancy Sultan">This text was modernized by Nancy Sultan, so as to remove archaisms. It was reviewed by John Gibert, and revisions were made accordingly.</change>
+         <change when="1987" who="EM">Text scanned at U. Chicago in 1987. Basic SGML tagging by EM.</change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0085.tlg003.perseus-eng2">
+         <div n="urn:cts:greekLit:tlg0085.tlg003.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Smyth's English translation of Aeschylus (attributed), Prometheus Bound 436-471 (Prometheus's speech on the arts; number at 459-460), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml; the closing tag of the episode div was added; the rest of the play is omitted. -->
+<milestone unit="card" n="436"/>
+
+            <div type="textpart" subtype="episode">
+   <sp>
+               <speaker>Prometheus</speaker>
+<l n="436">No, do not think it is from pride or even from wilfulness that I am silent.  Painful thoughts devour my heart as I behold myself maltreated in this way.  And yet who else but I definitely assigned</l>
+<l n="440">their prerogatives to these upstart gods?  But I do not speak of this; for my tale would tell you nothing except what you know.  Still, listen to the miseries that beset mankind—how they were witless before and I made them have sense and endowed them with reason.</l>
+<l n="445">I will not speak to upbraid mankind  but to set forth the friendly purpose that inspired my blessing.
+   <milestone unit="para"/>First of all, though they had eyes to see, they saw to no avail; they had ears, but they did not understand ; but, just as shapes in dreams, throughout their length of days,</l>
+<l n="450">without purpose they wrought all things in confusion. They had neither knowledge of houses built of bricks and turned to face the sun nor yet of work in wood; but dwelt beneath the ground like swarming ants, in sunless caves.  They had no sign either of winter</l>
+<l n="455">or of flowery spring or of fruitful summer, on which they could depend but managed everything without judgment, until I taught them to discern the risings of the stars and their settings, which are difficult to distinguish.
+   <milestone unit="para"/>Yes, and numbers, too, chiefest of sciences,</l>
+<l n="460">I invented for them, and the combining of letters, creative mother of the Muses’ arts, with which to hold all things in memory.  I, too, first brought brute beasts beneath the yoke to be subject to the collar and the pack-saddle, so that they might bear in men’s stead their</l>
+<l n="465">heaviest burdens; and  to the chariot I harnessed horses and made them obedient to the rein, to be an image of wealth and luxury. It was I and no one else who invented the mariner’s flaxen-winged car that roams the sea.
+   <milestone unit="para"/>Wretched that I am—such are the arts I devised</l>
+<l n="470">for mankind, yet have myself no cunning means to rid me of my present suffering.
+            </l></sp>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+      </body>
+   </text>
+</TEI>

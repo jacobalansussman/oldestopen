@@ -1,0 +1,48 @@
+id: zeno-of-elea-paradoxes-achilles
+title: Will the slowest runner never be overtaken by the fastest?
+statement: "For uniform motions on a line: whenever the pursued starts d > 0 ahead with speed vs >= 0 and the pursuer has speed vf > vs, at every time t >= 0 the pursuer is still behind (vf t < d + vs t). Refuted: vf = 2, vs = 1, d = 1, t = 1 gives 2 = 2."
+kind: yes-no
+date:
+  earliest: -470
+  latest: -440
+  note: Composition date of the text (catalog zeno-of-elea-paradoxes). Plato's Parmenides (127b-128e) makes Zeno about forty at a meeting with the young Socrates and calls the book a youthful work; Zeno is usually taken to have been born c. 490 BCE.
+source:
+  text: zeno-of-elea-paradoxes
+  author: Zeno of Elea
+  work: Zeno of Elea, the book of arguments (paradoxes of plurality and motion)
+  locus: Aristotle, Physics VI.9 239b14-18
+  citation: "Zeno of Elea, the book of arguments (paradoxes of plurality and motion), Aristotle, Physics VI.9 239b14-18. Edition named in the catalog: Diels, H. (ed.) Simplicii in Aristotelis Physicorum libros quattuor priores commentaria (Commentaria in Aristotelem Graeca IX). Berlin, 1882."
+  witness: Plato, Parmenides 127c-128e (on the book, c. 370 BCE); Aristotle, Physics VI.9 239b5-240a18 and VI.2 233a21-31 (the four arguments on motion, c. 350-322 BCE); Simplicius, Commentary on the Physics 139-141 Diels (verbatim fragments B1-B3, 6th century CE).
+  original: |-
+    14 ρον λόγοις. δεύτερος δ’ ὁ καλούμενος Ἀχιλλεύς· ἔστι δ’
+    15 οὗτος, ὅτι τὸ βραδύτερον οὐδέποτε καταληφθήσεται θέον
+    16 ὑπὸ τοῦ ταχίστου· ἔμπροσθεν γὰρ ἀναγκαῖον ἐλθεῖν τὸ διῶ-
+    17 κον, ὅθεν ὥρμησε τὸ φεῦγον, ὥστ’ ἀεί τι προέχειν ἀναγ-
+    18 καῖον τὸ βραδύτερον. ἔστι δὲ καὶ οὗτος ὁ αὐτὸς λόγος τῷ
+    19 διχοτομεῖν, διαφέρει δ’ ἐν τῷ διαιρεῖν μὴ δίχα τὸ προσ-
+    20 λαμβανόμενον μέγεθος. τὸ μὲν οὖν μὴ καταλαμβάνε-
+    21 σθαι τὸ βραδύτερον συμβέβηκεν ἐκ τοῦ λόγου, γίνεται δὲ
+    22 παρὰ ταὐτὸ τῇ διχοτομίᾳ (ἐν ἀμφοτέροις γὰρ συμβαίνει
+  translation: "The second is the so-called Achilles: the slowest will never be overtaken in running by the swiftest; for the pursuer must first reach the point whence the pursued started, so that the slower must always be some way ahead."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: the catch-up times form a convergent geometric series; Aristotle 239b26-29 Checked in Lean (OldestOpen.Listed.r1u03.c39_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u03.c39
+  resolution: OldestOpen.Listed.r1u03.c39_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Uniform-motion model is a convention of this file; the pursuer catches up at t = d/(vf - vs). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u03.Fidelity.c39_equiv)."

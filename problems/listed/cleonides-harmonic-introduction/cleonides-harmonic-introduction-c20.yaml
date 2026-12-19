@@ -1,0 +1,38 @@
+id: cleonides-harmonic-introduction-c20
+title: Do figures made of the same parts differ when reordered?
+statement: "For any list of positive real magnitudes: if some two differ there is a different reordering; if all are equal every reordering is the same list."
+kind: yes-no
+date:
+  earliest: -300
+  latest: 400
+  note: Composition date of the text (catalog cleonides-harmonic-introduction). On internal evidence the date can be fixed only to between the 3rd century BCE and the 4th century CE. Solomon (New Grove, 2001) argued that the 1st century BCE is the most likely period, because treatises titled eisagoge generally began to appear then. The composition may therefore fall before or …
+source:
+  text: cleonides-harmonic-introduction
+  author: Cleonides
+  work: Cleonides, Harmonic Introduction (Eisagoge harmonike)
+  locus: sec. 9, p. 195
+  citation: "Cleonides, Harmonic Introduction (Eisagoge harmonike), sec. 9, p. 195. Edition named in the catalog: Jan, K. von (ed.) Musici scriptores Graeci. Leipzig: Teubner, 1895, text IV (Cleonidis isagoge), with prolegomena on the manuscripts."
+  witness: Byzantine manuscripts in several families, some naming Cleonides, others Euclid or Pappus (Jan 1895 used Marcianus, Vatican, Naples, Barberini, Riccardiana, Paris, Leipzig and Munich manuscripts); the oldest was not identified for this entry.
+  original: |-
+    Γίνεται δὲ καὶ σχήματα τοῦ αὐτοῦ μεγέθους
+
+     ἐκ τῶν αὐτῶν ἀσυνθέτων συγκείμενα καὶ ἀριθμοῦ,
+    εἰ ἡ τάξις αὐτῶν ἀλλοίωσιν λάβοι ἐνυπάρχοντός τινος
+    ἀνομοίου· τὰ γὰρ ἐξ ἴσων πάντων ἢ ὁμοίων σχημάτων
+    ἀλλοίωσιν (p. 14) οὐ ποιεῖ. τοῦ μὲν οὖν διὰ τεσσάρων
+  translation: Figures of the same magnitude, composed of the same incomposites and of the same number, arise if their order undergoes alteration, some unlike part being present; for those made of all equal or like parts produce no alteration.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary combinatorics: permuting equal parts gives the same sequence Checked in Lean (OldestOpen.Listed.r3u48.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u48.c16
+  resolution: OldestOpen.Listed.r3u48.c16_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Independent side quantifies over lists of naturals including 0; intervals are magnitudes, positive reals (R2). A fresh independent statement is still needed.'

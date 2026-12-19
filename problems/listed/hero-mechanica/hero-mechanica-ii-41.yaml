@@ -1,0 +1,81 @@
+id: hero-mechanica-ii-41
+title: Is the balance point of weights at a polygon's vertices found by combining them pairwise?
+statement: "For any five points α, β, γ, δ, ε with weights wα,...,wε > 0: if ζ on αβ with βζ·wβ = ζα·wα, η on δε with δη·wδ = ηε·wε, θ on ζη with ηθ·(wδ + wε) = θζ·(wα + wβ), κ on γθ with γκ·wγ = κθ·(wα + wβ + wδ + wε), then ζ balances α, β; η balances δ, ε; θ balances α, β, δ, ε; and κ balances all five (moments about κ vanish)."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.41, ed. p. 196-198
+  citation: "Hero of Alexandria, Mechanics, II.41, ed. p. 196-198. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    41 Wir wollen das-
+    Selbe für ein Viel-
+    eck zeigen. Sei die
+    Figur αβγδὲ ein
+
+    Vieleck. Hängen Ss
+
+    wir an den Punkten be
+
+    aByde bekannte | : /
+    Gewichte auf und à a i
+    teilen die Linie ef / /?
+    im Punkte & so, '
+
+    dafs sich die Linie \ δι, "
+    \
+    v
+    3
+
+    10
+
+    m
+    οι
+
+    8
+
+    BE zu £« verhült,
+    wie das Gewicht «
+    zum Gewichte B, so Fig. 46.
+
+    ist der Punkt £ der
+
+    Schwerpunkt für die beiden Gewichte bei « und ß. Teilen 35
+    wir auch die Linie de im Punkte m so, dafs sich die
+    Strecke δὴ zu ye verhält, wie die Last e zur Last ὃ, so
+
+    on
+
+    === page 245 ===
+    ΟἿ PLS ge RLU ULES 197
+
+    glbssl zu sus GAIUS Gy Sua DISB baa o
+
+    de il JussP ÖL Dyale | ous cdl all XI,
+    © Rb yale al
+
+    AL, zul ae οὐ SOS τ eed οἱ Oa [Fe]
+
+    5 helo Qu Rede Of …
+  translation: "We will show the same for a polygon. Let αβγδε be a polygon; hang known weights at α, β, γ, δ, ε and divide αβ at ζ so that βζ is to ζα as weight α to weight β: ζ is the centre of gravity of the two weights at α, β. Divide δε at η so that δη is to ηε as the load ε to the load δ: η is the point of the total weight of ε, δ. Draw ζη and divide it at θ so that (α + β) is to (δ + ε) as ηθ to θζ: θ is the point of the total weight of αβδε. Join γθ and divide it at κ so that γκ is to κθ as the total weight of αβδε to the weight of γ: κ is the point of the weight composed of all."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (lever law) Checked in Lean (OldestOpen.Listed.r3u35.c22_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c22
+  resolution: OldestOpen.Listed.r3u35.c22_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The construction is for the pentagon as in the text; the conclusion holds for any five points, so no non-degeneracy is assumed. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c22_equiv)."

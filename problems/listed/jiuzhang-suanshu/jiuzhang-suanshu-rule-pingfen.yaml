@@ -1,0 +1,42 @@
+id: jiuzhang-suanshu-rule-pingfen
+title: Does the averaging rule equalise fractions?
+statement: "For n ≥ 2 fractions with positive numerators: the average equals (sum of cross products)/(n·product); subtracting (n·cross_i - sum)/(n·product) from each gives the average; these amounts sum to zero."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 16
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 16. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰母互乘子〈齊其子也〉副并爲平實〈臣淳風等謹按〉
+    　　〈母互乘子副并爲平實者定此平實立限衆子所當損益如限爲平〉母相乘
+    　　爲法〈母相乘爲法者亦齊其子又同其母〉以列數乘未并者
+    [Page 0390/21]
+    　各自爲列實亦以列數乘法〈此當副并列數爲平實若〉
+    　　〈然則重有分故反以列數乘同齊　臣淳風等謹按問云所平之分多少不定或三〉
+    　〈或二列位無常平三知置位三重平二知置位二重凡此之例一凖平分不可預定〉
+    　　〈多少故直云列數而已〉以平實減列實餘約之爲所
+    　　減并所減以益於少以法命平實各得其
+    　　平
+  translation: "Rule: the denominators multiply the numerators crosswise; set aside and add for the average dividend; the denominators multiplied together are the divisor. Multiply the unsummed ones by the number of terms, each for its column dividend; also multiply the divisor by the number of terms. Subtract the average dividend from the column dividends; reduce the remainders: what is taken away. Add what is taken and give it to the lesser; name the average dividend by the divisor: each is equalised."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u43.c44_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c44
+  resolution: OldestOpen.Listed.r3u43.c44_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Signed reading (R8): one formula covers both taking from the greater and giving to the lesser. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same formulas; blind allows a single fraction and zero numerators (R2). A fresh independent statement is still needed.'

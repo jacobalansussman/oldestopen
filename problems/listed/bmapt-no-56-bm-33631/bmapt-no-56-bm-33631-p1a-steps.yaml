@@ -1,0 +1,32 @@
+id: "bmapt-no-56-bm-33631-p1a-steps"
+title: "Working: Zigzag rule: values up to the maximum 2,17;4,48,53,20 are reflected by subtracting from …"
+statement: "Each of these steps, as the text states it, holds: (1) 2.17.4.48.53#.[20] ... TA 4.34.9.37.46.40 [2*(137+4/60+48/60^2+53/60^3+20/60^4+0/60^5) = (274+9/60+37/60^2+46/60^3+40/60^4+0/60^5)] (Obv. 3); (2) 1.57.47.5[7.46.40] ... TA 3.55#.35#.[55.33.20] [2*(117+47/60+57/60^2+46/60^3+40/60^4+0/60^5) = (235+35/60+55/60^2+33/60^3+20/60^4+0/60^5)] (Obv. 4-5)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-56-bm-33631). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-56-bm-33631"
+  author: null
+  work: "BM 33582 + BM 33631, Babylonian procedure text for the Moon, System A (BMAPT No. 56)"
+  locus: "Obv. 1-6"
+  citation: "BM 33582 + BM 33631, Babylonian procedure text for the Moon, System A (BMAPT No. 56), Obv. 1-6. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 56."
+  witness: "The tablet itself, now BM 33582 + BM 33631 (join by Ossendrijver, SCIAMVS 24, 2024)."
+  original: "1. 2#.13#.[20? x x x x x x x x x x x x x x]\n#tr.en: 2,13 ;[20? ... You add and subtract 2;45,55,33,20.]\n2. EN 2.17#.[4.48.5.20 x x x x x x x x x ša₂ al-la]\n#tr.en: Until 2,1 7;[4,48,5,20 ... That which is less than]\n3. 2.17.4.48.53#.[20 x TA 4.34.9.37.46.40 x x x]\n#tr.en: 2,17;4,48,5[3,20you subtract from 4,34;9,37,46,40 ...]\n4. EN 1.57.47.5[7.46.40 x x ša₂ al-la 1.57.47.57.46.40 x]\n#tr.en: Until 1,57;47,5[7,46,40 ... That which exceeds 1,57;47,57,46,40 you subtract]\n5. TA 3.55#.35#.[55.33.20 x x x x x x x x x]\n#tr.en: from 3; 55 ,3 5 ,[55,30,20...]\n6. x# x# 2#? 10#? 3# x# 5# x# [x x x x x x x x x x x x]\n#tr.en:  ... 2? 10? 3 ... 5 ... [...]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo56Bm33631.r001_steps_true)."
+  year: null
+  note: "Problem: Zigzag rule: values up to the maximum 2,17;4,48,53,20 are reflected by subtracting from 4,34;9,37,46,40; below the minimum 1,57;47,57,46,40, from 3,55;35,55,33,20 (difference 2;45,55,33,20 restored)."
+lean:
+  statement: "OldestOpen.Calc.BmaptNo56Bm33631.r001_steps"
+  resolution: "OldestOpen.Calc.BmaptNo56Bm33631.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "absolute values as in the eBL translation; the reflection constants are twice the extremes; most of P1 lost; function not named in the surviving text Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

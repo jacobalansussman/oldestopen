@@ -1,0 +1,38 @@
+id: apollonius-plane-loci-i-6
+title: Where is a point whose lines drawn at given angles to any number of given lines satisfy a linear relation?
+statement: "For any number of given lines with given angles and given lengths g_i: the points where the sum over I of g_i times the signed drawn line equals the sum over the rest lie on one given line unless every point satisfies it."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 666.1-6 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 666.1-6 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    1 καὶ ἐὰν ὦσιν ὁποσαιοῦν εὐθεῖαι θέσει δεδομέναι, καὶ
+    2 ἐπ’ αὐτὰς ἀπό τινος σημείου καταχθῶσιν εὐθεῖαι ἐν δε-
+    3 δομέναις γωνίαις, ᾖ δὲ τὸ ὑπὸ δοθείσης καὶ κατηγμένης
+    4 μετὰ τοῦ ὑπὸ δοθείσης καὶ ἑτέρας κατηγμένης ἴσον τῷ ὑπὸ
+    5 δοθείσης καὶ ἄλλης κατηγμένης καὶ τῶν λοιπῶν ὁμοίως,
+    6 τὸ σημεῖον ἅψεται θέσει δεδομένης εὐθείας·
+  translation: And if there are any number of straight lines given in position, and straight lines are drawn to them from some point at given angles, and the rectangle under a given line and one drawn together with the rectangle under a given line and another drawn is equal to the rectangle under a given line and another drawn, and the rest likewise, the point will touch a straight line given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: linear condition in the distances gives a straight line"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c23
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Neighbourhood condition as in c22. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c23_equiv).'

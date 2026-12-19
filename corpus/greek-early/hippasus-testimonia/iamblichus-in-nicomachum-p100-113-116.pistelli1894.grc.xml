@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+     <teiHeader xml:lang="eng">
+          <fileDesc>
+               <titleStmt>
+                    <title xml:lang="grc">Περὶ τῆς Νικομάχου ἀριθμητικῆς εἰσαγωγῆς</title>
+                    <author>Iamblichus</author>
+                    <editor>Ermenegildo Pistelli</editor>
+                    <funder>Center for Hellenic Studies</funder>
+                    <respStmt>
+                         <resp>Published original versions of the electronic texts</resp>
+                         <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>
+                         <persName role="principal">Gregory Crane</persName>
+                         <persName role="principal">Leonard Muellner</persName>
+                         <persName role="principal">Bruce Robertson</persName>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Athanasia Astathonikou</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Dominique Couvet</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Eleni Mosiou</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Dora Profyri</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Erin Wentzell</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Charlotte Houghton</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital editor</resp>
+                    </respStmt>
+               </titleStmt>
+               <publicationStmt>
+                    <publisher>Open Greek and Latin</publisher>
+                    <idno type="filename">tlg2023.tlg004.1st1K-grc1.xml</idno>
+                    <pubPlace/>
+                    <availability>
+                         <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+                    </availability>
+                    <date when="2022-04-18"/>
+               </publicationStmt>
+               <sourceDesc>
+                    <biblStruct>
+                              <monogr>
+                                   <author>Iamblichus</author>
+                                   <title xml:lang="lat">In Nicomachi Arithmeticam Introductionem Liber</title>
+                                   <editor>Hermenegildus Pistelli</editor>
+                                   <imprint>
+                                        <pubPlace>Leipzig</pubPlace>
+                                        <publisher>Teubner</publisher>
+                                        <date>1894</date>
+                                   </imprint>
+                              </monogr>
+                         <ref target="https://hdl.handle.net/2027/coo.31924009211180?urlappend=%3Bseq=17%3Bownerid=13510798902194334-23">HathiTrust</ref>
+                    </biblStruct>
+               </sourceDesc>
+          </fileDesc>
+          <encodingDesc>
+               <editorialDecl>
+                    <correction><p>Lace v. 0.6.22 copyright 2013-2021, Bruce Robertson, Dept. of Classics, Mount Allison University.</p></correction>
+                     <p>Note that section breaks are based on Tennulius page and re irregular and can fall within sentences or words.</p>
+               </editorialDecl>
+               <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+               
+               <refsDecl n="CTS">
+                    <cRefPattern matchPattern="(\w+)" n="page" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts page.</p></cRefPattern>
+               </refsDecl>
+          </encodingDesc>
+          <profileDesc>
+               <langUsage>
+                    <language ident="grc">Greek</language>
+               </langUsage>
+          </profileDesc>
+          <revisionDesc>
+               <change when="2022-12-19" who="Lisa Cerrato">Markup review</change>
+               <change when="2022-09-02" who="Charlotte Houghton">initial markup of new file.</change>
+          </revisionDesc>
+     </teiHeader>
+<!-- Excerpt for Oldest Open (hippasus-testimonia): Iamblichus, In Nicomachi arithmeticam introductionem, the pages (numbered by the Tennulius edition, as in the source: 141-142, 159, 163) containing Pistelli p. 100.15-26 (the third mean, once called subcontrary, renamed harmonic 'by Archytas and Hippasus'), p. 113.12-22 (the three further means 'from the tradition of Archytas and Hippasus') and p. 116.1-4 (Archytas and Hippasus began their discovery). Text of H. Pistelli, Iamblichi in Nicomachi arithmeticam introductionem liber (Leipzig: Teubner, 1894), as digitized by the Open Greek and Latin Project (First1KGreek tlg2023.tlg004.1st1K-grc1). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from the source lines named in the spec (source lines 96, 97 and 99), and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+     <text>
+          <body>
+<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1">
+<!-- source lines 506-512 -->
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="141"> 
+<p>τῆς δὴ ἀναλογίας ἐν τρισὶν ὅροις γινομένης δεῖ ἔχειν τὸν πρῶτον ὅρον πρὸς τὸν δεύτερον λόγον ὃν ὁ δεύτερος ἔχει πρὸς τὸν τρίτον, ἢ ἀνάπαλιν, διὸ καὶ οὕτως ὠνομάσθαι· ἀνὰ γὰρ τὸν αὐτὸν λόγον ἔκκεινται οἱ ὅροι. ἔσονται δὲ καὶ διαφοραὶ αὐτῶν ἐν τῷ αὐτῷ λόγῳ· εἰ δὲ λόγος ἐστὶ καὶ ἐν ἰσότητι, δῆλον ὅτι καὶ ἀναλογία. καὶ ταύτης στοιχειωδεστάτη ἡ ἐν μονάσιν, ἵνα καὶ ἀναλογικὴ μονὰς ὑπάρχῃ, εἶτα ἡ ἐν δυάσι καὶ τρίτη ἡ ἐν τριάσι καὶ ἑξῆς ἀκολούθως, ἀφ’ ὧν κατὰ τὰ εἰρημένα ἔμπροσθεν τρία προστάγματα εὔτακτοι φύονται αἱ ἐν ἀνισότητι ἀναλογίαι.</p> 
+<p rend="indent">Προληπτέον δὲ ὅτι κυρίως ἀναλογίαν ἐκάλουν οἱ παλαιοὶ τὴν γεωμετρικήν, κοινότερον δὲ ἤδη καὶ τὰς λοιπὰς πάσας μὴν γενικῶς μεσότητας. ὅτι δὲ εὐλόγως συνεστάλη τὸ ὄνομα ἐπὶ τῆς γεωμετρικῆς, ἐν τῷ περὶ αὐτῆς ῥηθήσεται λόγῳ. μόναι δὲ τὸ παλαιὸν τρεῖς ἦσαν μεσότητες ἐπὶ Πυθαγόρου καὶ τῶν κατ’ αὐτὸν μαθηματικῶν, ἀριθμητική τε καὶ ἡ γεωμετρικὴ καὶ ἡ ποτὲ μὲν ὑπεναντία λεγομένη τῇ τάξει τρίτη, ὑπὸ δὲ τῶν περὶ Ἀρχύταν αὖθις καὶ Ἵππασον </p> </div> 
+
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="142"> 
+<p>ἁρμονικὴ μετακληθεῖσα, ὅτι τοὺς κατὰ τὸ ἡρμοσμένον καὶ ἐμμελὲς ἐφαίνετο λόγους περιέχουσα. ὑπεναντία δὲ πρότερον ἐκαλεῖτο, διότι ὑπεναντίον τι ἔπασχε τῇ ἀριθμητικῇ, <pb facs="coo-31924009211180-1639748287_0116"/>  ὡς δειχθήσεται. ἀλλαγέντος δὲ τοῦ ὀνόματος οἱ μετὰ ταῦτα περὶ Εὔδοξον μαθηματικοὶ ἄλλας τρεῖς προσανευρόντες μεσότητας τὴν τετάρτην ἰδίως ὑπεναντίαν ἐκάλεσαν, διὰ τὸ καὶ αὐτὴν ὑπεναντίον τι πάσχειν τῇ ἁρμονικῇ, ὡς δειχθήσεται· τὰς δὲ λοιπὰς δύο ἁπλῶς κατὰ τὴν τάξιν προσηγόρευσαν πέμπτην τε καὶ ἕκτην. οἱ μὲν παλαιοὶ καὶ οἱ μετ’ ἐκείνους τοσαύτας ᾤοντο δυνατὸν εἶναι συστῆσαι μεσότητας, τουτέστιν ἕξ· οἱ δὲ νεώτεροι τέσσαρας ἄλλας τινὰς προσανεῦρον, ἐκ τῶν ὅρων καὶ τῶν διαστημάτων προστεχνησάμενοι τὴν γένεσιν αὐτῶν.</p> 
+<p rend="indent">Ἡ μὲν οὖν πρώτη ἀριθμητικὴ μεσότης ἐστίν, ὅταν τῶν ὅρων ὁ μέσος ἔχῃ 〈ἴσον〉 διάστημα πρὸς τοὺς ἑκατέρωθεν ἄκρους καὶ ὑπερέχῃ καὶ ὑπερέχηται ἴσῳ ἀριθμῷ, λόγους δὲ ἔχῃ διαφόρους πρὸς τοὺς ἄκρους, καὶ μείζονα μὲν τὸν πρὸς τὸν ἐλάττονα ὅρον, ἐλάττονα δὲ 〈πρὸς〉 τὸν μείζονα,</p> </div> 
+<!-- source lines 565-567 -->
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="159"> 
+<p>αἴτιον δ’ ὅτι οἷον προσέλαβεν ὁ μείζων πρὸς 〈τὸν μέσον〉, τοσούτων ἀφῃρέθη ὁ ἐλάττων, ὥστε κατ’ ἴσην πάλιν ὑπεροχὴν τὸν μέσον ὑπερέχειν τε καὶ ὑπερέχεσθαι· τοῦτο γὰρ ἦν ἀριθμητικῆς ἴδιον. ὁ δὲ ιεʹ μεσεμβοληθεὶς γεωμετρικὴν ποιήσει, ὁ δὲ θʹ τὴν ἁρμονικήν. ἐλάττονας δὲ ἀριθμοὺς τῶν ἐκκειμένων ἄκρων κατά τε τὸ περισσὸν εἶδος καὶ τὸ ἄρτιον περιεκτικοὺς τῶν τριῶν μεσοτήτων οὐκ ἄν τις εὕροι, ἀλλ’ οὗτοι ἂν εἶεν οἱ πυθμενικοὶ καὶ ἐλάχιστοι.</p> 
+<p rend="indent">Καὶ αἵδε μὲν αἱ τρεῖς μεσότητες πρὸς τῶν παλαιῶν μόναι λόγου ἠξιοῦντο, διαφοραῖς χρώμεναι πρὸς ἀλλήλας καὶ ἰδιότησι καθ’ αὑτὰς ταῖς εἰρημέναις, ἐφηρμόζοντο δὲ ὑπ’ αὐτῶν καὶ τῇ κοσμικῇ συστάσει καὶ ἁρμονίᾳ, ὡς ἐν ἄλλοις δείξομεν. αἱ δὲ ἐπὶ ταύταις τρεῖς ἀπ’ Ἀρχύτου καὶ Ἱππάσου παραδοχῆς καὶ αὐταὶ ἠξιώθησαν, ὧν ἡ πρώτη, τετάρτη δὲ συναριθμουμένη τῶν ἐξ ἀρχῆς τριῶν, ἰδίως ὑπεναντία ὡς ἔφαμεν κέκληται, διὰ τὸ ὑπεναντίον τι πάσχειν τῇ ἁρμονικῇ διὰ τοὺς ἐνοφθέντας αὐτῇ τῶν συμφωνιῶν λόγους. ἔστι δ’ οὖν ἡ τετάρτη μεσότης τοιαύτη· τριῶν ὅρων ὡς ἔχει ὁ μείζων πρὸς </p> </div> 
+<!-- source lines 578-581 -->
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="163"> 
+<p>πρῶτος πρώτῳ ἴσος, δεύτερος δυσὶ πρώτοις δυσὶ δευτέροις, τρίτος ἐξ ἅπαξ πρώτου δὶς δευτέρου τρὶς τρίτου. ἡ μὲν οὖν πρωτότυπος ἀπὸ μονάδων ἐστίν, αἱ δὲ ταύτης πολλαπλάσιαι ἀπὸ δυάδων καὶ τριάδων καὶ τῶν ἑξῆς ἰσοτήτων.</p>
+  <pb facs="coo-31924009211180-1639748287_0131"/> 
+<p rend="indent">Εἴρηται καὶ περὶ τῶν ἑξῆς ταῖς πρώταις τριῶν μεσοτήτων, αἷς καὶ οἱ ἀπὸ Πλάτωνος μέχρις Ἐρατοσθένους ἐχρήσαντο, ἄρξαντος ὡς ἔφαμεν τῆς εὑρέσεως αὐτῶν Ἀρχύτα καὶ Ἱππάσου τῶν μαθηματικῶν. τὰς δ’ ὑπὸ τῶν μετὰ ταῦτα νεωτέρων περὶ τε Μυωνίδην καὶ Εὐφράνορα τοὺς Πυθαγορικοὺς προσφιλοτεχνηθείσας τέσσαρας οὔτε παραλείπειν ἄξιον· ἀφιλόκαλον γὰρ τὸ τοιοῦτον· οὔτε μὴν ἐπεκτείνειν τὸν περὶ αὐτῶν λόγον, διὰ τὸ μηδὲν οὕτω σεμνὸν αὐτὰς ἔχειν μηδὲ ποικίλον, ὡς τὰς πρὸ αὐτῶν. διόπερ ἐν ἐπιδρομῇ ῥητέον περὶ αὐτῶν στοχαζομένους ἅμα καὶ τῆς τοῦ βιβλίου συμμετρίας. ὠνομάσαμεν δ’ αὐτὰς ἁπλῶς οὕτως· ἑβδόμην καὶ ὀγδόην καὶ ἐνάτην καὶ δεκάτην.</p> </div> 
+</div>
+</body>
+</text>
+</TEI>

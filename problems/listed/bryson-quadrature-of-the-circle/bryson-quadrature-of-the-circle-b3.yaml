@@ -1,0 +1,34 @@
+id: bryson-quadrature-of-the-circle-b3
+title: Is the circle greater than all inscribed polygons and less than all circumscribed ones?
+statement: "For every circle (centre O, radius r > 0): every polygon (convex hull of finitely many points) with vertices on the circle has smaller area than the disk, and every polygon containing the disk has larger area."
+kind: yes-no
+date:
+  earliest: -400
+  latest: -350
+  note: Composition date of the text (catalog bryson-quadrature-of-the-circle). Bryson was a generation younger than Antiphon, a pupil of Socrates or of Euclid of Megara.
+source:
+  text: bryson-quadrature-of-the-circle
+  author: Bryson of Heraclea
+  work: Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia)
+  locus: Themistius in APo 20
+  citation: "Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia), Themistius in APo 20. Edition named in the catalog: Wallies, M. (ed.) Ioannis Philoponi in Aristotelis Analytica posteriora commentaria (Commentaria in Aristotelem Graeca XIII.3). Berlin, 1909."
+  witness: "Aristotle, Posterior Analytics I.9, 75b37-76a3 and Sophistical Refutations 11, 171b16-172a4 (c. 350-322 BCE); the method is described by Themistius (on An. Post. 19.11-20 Wallies), Philoponus (on An. Post. 111.20-114.17 Wallies) and the commentary on Soph. El. ascribed to Alexander (90.10-21 Wallies). That commentary is spurious: Wallies prints it as 'Alexandri quod fertur', OGL marks it '[Sp.]', and it is usually ascribed to Michael of Ephesus, so it is a 12th-century witness."
+  original: |-
+    εἰρήσθω. ὁ κύκλος, φησί, τῶν ἐγγραφομένων πολυγώνων ἁπάντων μείζων
+    ἐστί, τῶν περιγραφομένων δ’ ἐλάττων· ὁμοίως καὶ τὸ πολύγωνον τὸ μεταξὺ
+  translation: The circle, he says, is greater than all the inscribed polygons and less than the circumscribed.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: inscribed figures lie inside, circumscribed outside (cf. Elements XII.2) Checked in Lean (OldestOpen.Listed.r1u05.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c18
+  resolution: OldestOpen.Listed.r1u05.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated for regular polygons only. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main covered only regular n-gons; the source says all inscribed and circumscribed polygons (R3). Blind also admits degenerate and non-tangent containing polygons, harmless here since the claim holds for all of them. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c18_equiv).'

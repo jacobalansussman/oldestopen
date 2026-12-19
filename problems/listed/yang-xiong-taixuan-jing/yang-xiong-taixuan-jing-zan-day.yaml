@@ -1,0 +1,43 @@
+id: yang-xiong-taixuan-jing-zan-day
+title: Does nine times the head's number less Zhong's, plus the appraisal, halved, give the appraisal's day from the winter solstice?
+statement: "For head h (1..81) and appraisal a (1..9), with s = 9(h-1) + a: if s is even, slot s is the night of day s/2 (2*(s/2) = s); if s is odd, it is the daytime of day s/2 + 1 (2*(s/2+1) - 1 = s), each day having a daytime slot then a night slot."
+kind: yes-no
+date:
+  earliest: -7
+  latest: 1
+  note: Composition date of the text (catalog yang-xiong-taixuan-jing). Li Xian's commentary to the Hou Hanshu says Yang Xiong wrote the Taixuan under Emperor Ai (r. 7-1 BCE).
+source:
+  text: yang-xiong-taixuan-jing
+  author: Yang Xiong (53 BCE - 18 CE)
+  work: Yang Xiong, Taixuan jing (Canon of Supreme Mystery), numerical structure
+  locus: juan 8, 玄數, leaf 18b-19a
+  citation: "Yang Xiong, Taixuan jing (Canon of Supreme Mystery), numerical structure, juan 8, 玄數, leaf 18b-19a. Edition named in the catalog: Nylan, M. The Canon of Supreme Mystery by Yang Hsiung. Albany: SUNY Press, 1993."
+  witness: The received text with the commentary of Fan Wang (Jin dynasty) and later commentators, in later manuscripts and prints.
+  original: |-
+    二十七三増五十四(下筭轉/相放也)求表之賛(求玄/表賛)¶
+    (次第/之數)置玄姓去太始䇿數(姓謂家性之姓名/也太始謂中首也)¶
+    (假言令得應首姓/去中首四十一也)減而九之(如應首四十一/則減一以九乗)¶
+    (四十得三百六十欲求應一賛則増一二則/増二所求而増之也欲求表數者以三乗之)¶
+    (也)増賛(謂所乗得三百六十/増一三所求者也)去玄數半之則¶
+    得賛去冬至日數矣(謂乗應首三百六十半/除之得百八十又増一)¶
+    (日得百八十一是去/冬至日數之盡也)偶爲所得日之夜竒爲¶
+    所明日之晝也(君不増一則百八十爲偶故/是法首日之夜也加一則竒)¶
+    <pb:KR3g0001_SBCK_008-19a>¶
+    (乃是明日應首之/晝大率放此也)求星從牽牛始除筭盡則¶
+    是其日也(巳得日數則星在度數可知也以/星度除之筭盡則其日星度也如)¶
+  translation: "To find an appraisal: set the head's number, take away the Grand Beginning (Zhong); multiply the rest by nine; add the appraisal; halve: you get the appraisal's days from the winter solstice. Even is the night of the day obtained, odd the daytime of the next day. To find the star, count from Qianniu; when the count is used up, that is its day."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: follows from 9 appraisals per head and 2 appraisals (day, night) per day Checked in Lean (OldestOpen.Listed.r3u29.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c37
+  resolution: OldestOpen.Listed.r3u29.c37_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Counting the stars from Qianniu concerns the sky and is not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u29.c37_equiv)."

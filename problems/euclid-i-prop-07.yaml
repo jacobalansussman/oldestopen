@@ -1,0 +1,48 @@
+id: euclid-i-prop-07
+title: "On a given straight line, can two other straight lines, equal to two given ones from the same ends, meet at another point on the same side?"
+statement: |
+  On a straight line AB (A ≠ B) there cannot be two different meeting points on the same side: if C and D lie
+  strictly on the same side of AB, with CA = DA and CB = DB (each line equal to the one with the same end), then C
+  and D are the same point.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.7"
+  citation: "Euclid, Elements I.7, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 7, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐπὶ τῆς αὐτῆς εὐθείας δύο ταῖς αὐταῖς εὐθείαις ἄλλαι δύο εὐθεῖαι ἴσαι ἑκατέρα ἑκατέρᾳ οὐ συσταθήσονται πρὸς ἄλλῳ καὶ ἄλλῳ σημείῳ ἐπὶ τὰ αὐτὰ μέρη τὰ αὐτὰ πέρατα ἔχουσαι ταῖς ἐξ ἀρχῆς εὐθείαις.
+  translation: |
+    Given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there cannot be constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that which has the same extremity with it.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The Greek is compressed; the statement follows Heath's expanded rendering, whose glosses ('from its
+    extremities', 'meeting in a point') spell out the natural reading rather than words in the text. The pairing of
+    each new line with the old line that has the same end is fixed by τὰ αὐτὰ πέρατα ἔχουσαι with ἴσαι ἑκατέρα
+    ἑκατέρᾳ and spelled out in Euclid's setting-out; Proclus raises the crossed pairing as an objection and rejects
+    it from the words of the enunciation.
+status: "true"
+proof:
+  citation: "Euclid, Elements I.7 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), proving the case in which D lies outside triangle ACB; completed by Proclus, In primum Euclidis Elementorum librum commentarii, ed. G. Friedlein (Leipzig: Teubner, 1873), 262.3-263.13, who supplies the case in which D lies inside, using the second part of I.5."
+  year: null
+  note: |
+    The two cases are all of them: D cannot lie on the line AC or CB, and C inside ADB is the inside case with C and
+    D swapped. Proclus wrote in the 5th century CE; the year is not known. Euclid's comparisons of angles also rest
+    on order facts he does not state. The Lean proof covers every configuration: if C ≠ D, then A and B lie on the
+    perpendicular bisector of CD, so the line AB is that bisector and C and D lie on opposite sides of it.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop07
+  resolution: OldestOpen.Euclid.BookI.Prop07_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Both conditions matter: without 'on the same side' the mirror image across AB is a second point, and with the
+  crossed pairing (CA = DB, CB = DA) two different points exist.

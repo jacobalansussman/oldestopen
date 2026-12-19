@@ -1,0 +1,40 @@
+id: nicomachus-introduction-to-arithmetic-i-8-1
+title: Is every number half the sum of its neighbours on either side, unity alone being half of its one neighbour?
+statement: For whole numbers 1 ≤ k < n, 2n = (n−k) + (n+k); for n ≥ 1, n − 1 is a number (at least 1) exactly when n ≠ 1; and 2·1 = 2.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.8.1 (p.14)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.8.1 (p.14). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    η. Πᾶς ἀριθμὸς τῶν παῤ ἑκάτερα συντεθέντων
+    ἅμα ἥμισύς ἐστι καὶ τῶν ὑπὲρ ἕνα ἑκατέρωθεν κειμένων
+    ὁμοίως ἥμισύς ἐστι καὶ ἔτι τῶν ὑπὲρ ἐκείνους
+
+     καὶ τοῦτο μέχρις οὗ δυνατόν. μονωτάτη δὲ ἡ μονάς
+    διὰ τὸ μὴ ἔχειν ἑκατέρωθεν αὐτὴν δύο ἀριθμοὺς
+    ἑνὸς μόνου τοῦ παρακειμένου ἥμιούς ἐστιν· ἀρχὴ
+    ἄρα πάντων φυσικὴ ἡ μονάς. καθʼ ὑποδιαίρεσιν δὲ
+  translation: Every number is half the sum of the numbers on either side of it taken together, and likewise half of those one beyond on either side, and of those beyond them, as far as is possible. Unity alone, since it has not two numbers on either side, is half of the adjacent one only.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (n-k)+(n+k)=2n; elementary Checked in Lean (OldestOpen.Listed.r3u39.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c20
+  resolution: OldestOpen.Listed.r3u39.c20_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c20_equiv)."

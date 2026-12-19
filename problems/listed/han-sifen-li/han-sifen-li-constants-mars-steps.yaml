@@ -1,0 +1,32 @@
+id: "han-sifen-li-constants-mars-steps"
+title: "Working: Constants of Mars: zhoulu 879, rilu 1876, months 26 rem 6634/16701, new-moon day 47 rem 754, empty …"
+statement: "Each of these steps, as the text states it, holds: (1) 月法 [19*879 = 16701]; (2) 日度法 [4*879 = 3516]; (3) 合積月 月餘 [235*1876 = 26*16701+6634]; (4) 大餘 小餘 [26*27759 = 767*940+754]; (5) 大餘 [767-720 = 47]; (6) 虚分 [940-754 = 186]; (7) 積度 度餘 [(1876-879)*1461 - 365*3516 - 3516/4 = 49*3516+114]."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 268-273"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 268-273. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "火周率八百七十九　日率千八百七十六　合積月¶\n二十六　月餘六千六百三十四　月法萬六千七百¶\n一　大餘四十七　小餘七百五十四　虚分一百八¶\n<pb:KR2a0009_WYG_013-15b>¶\n十六　入月日十一　日餘千八百七十二　日度法¶\n三千五百一十六　積度四十九　度餘一百一十四¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r034_steps_true)."
+  year: null
+  note: "Problem: Constants of Mars: zhoulu 879, rilu 1876, months 26 rem 6634/16701, new-moon day 47 rem 754, empty 186, day in month 11 rem 1872/3516, degrees 49 rem 114."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r034_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r034_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "derivations reconstructed from the rule at ll.254-260 and 312; written column names the constant; for Venus and Mercury degrees = rilu x 1461; day-in-month (入月日) not checked: the ll.309-311 rule gives one day more than the table for Mars, Saturn, Venus, Mercury and a different remainder for Jupiter Listed by one reader in December 2026; the attribution and the status have not been checked independently."

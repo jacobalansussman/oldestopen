@@ -1,0 +1,32 @@
+id: "haddad-104-p03b-steps"
+title: "Working: If 5 ban (50 sila) of grain is trimmed from the base (0;05) of the log, how long is the piece? …"
+statement: "Each of these steps, as the text states it, holds: (1) pa-ni 6 na-aš-pa-ki-im pu-ṭur-ma 10 [1/21600 = 10/216000] (obv. i 38); (2) 10 a-na 50 še-im i-ši-ma 8.20 [10/216000*50 = 8/3600+20/216000] (obv. i 39); (3) 5 šu-bu-ra-am šu-ul-li-iš-ma 15 [3*5/60 = 15/60] (obv. i 40-41); (4) 15 šu-ta-ki-il-ma 3.45 [(15/60)^2 = 3/60+45/3600] (obv. i 41); (5) pa-ni 3.45 pu-ṭur-ma 16 [1/(3/60+45/3600) = 16] (obv. ii 1); (6) 16 a-na 8.20 ... 2.13.20 [16*(8/3600+20/216000) = 2/60+13/3600+20/216000] (obv. ii 1-2); (7) 2.13.20 ša-la-aš-ši-ri-iš u₂-ba-na-tim u₃ ša-li-iš-ti [(2/60+13/3600+20/216000)/(10/3600) = 13+1/3] (obv. ii 3); (8) 2.13.20 šu-pi₂-il-ma 26.40 [(2/60+13/3600+20/216000)*12 = 26/60+40/3600] (obv. ii 6); (9) 18.45 a-na 26.40 ... 8.20 SAHAR [(18/3600+45/216000)*(26/60+40/3600) = 8/3600+20/216000] (obv. ii 9-10); (10) 8.20 a-na 6 ... 50 [(8/3600+20/216000)*21600 = 50] (obv. ii 10-11)."
+kind: "yes-no"
+date:
+  earliest: -1785
+  latest: -1765
+  note: "Composition date of the text (catalog haddad-104). Høyrup: 'most likely from c. 1775' BCE, from its archaeological context."
+source:
+  text: "haddad-104"
+  author: null
+  work: "Tell Haddad 104: ten problems on practical computations"
+  locus: "obv. i 36 - ii 11"
+  citation: "Tell Haddad 104: ten problems on practical computations, obv. i 36 - ii 11. Edition named in the catalog: al-Rawi, F. N. H. and Roaf, M. Ten Old Babylonian mathematical problems from Tell Haddad, Himrin. Sumer 43 (1984, published 1987) 175-218 (pages as in the Keilschriftbibliographie, Melville's bibliography and the CDLI wiki; CDLI's artifact record and Høyrup give 195-218)."
+  witness: "The tablet itself."
+  original: "o i 36. na-aš-pa-ak 1 MA.NA KU₃.BABBAR tu-ur₂ ša-al-a\no i 37. šum-ma i-ṣu₂-um 5 šu-bu-ra-šu 5(BAN₂) ŠE mu-ra-ak-šu\no i 38. mi-nu-um-ma pa-ni 6 na-aš-pa-ki-im pu-ṭur-ma 10 i-li₂\no i 39. 10 a-na 50 še-im i-ši-ma 8.20 i-li₂ 8.20 re-eš-ka\no i 40. li-ki-il tu-ur₂ 5 šu-bu-ra-am šu-ul-li-iš-ma\no i 41. 15 ki-pa-at i-ṣi₂-im i-li₂ 15 šu-ta-ki-il-ma 3.45 i-li₂\n@column 2o o ii\no ii 1. pa-ni 3.45 pu-ṭur-ma 16 i-li₂ 16 a-na 8.20\no ii 2. ša re-eš-ka u₂-ki-il-lu i-ši-ma 2.13.20 i-li₂\no ii 3. 2.13.20 ša-la-aš-ši-ri-iš u₂-ba-na-tim u₃ ša-li-iš-ti u₂-ba-nim\no ii 4. mu-ra-ak i-ṣi₂-im te-el-li-ma ta-ša-ra-am-ma\no ii 5. a-na 1 MA.NA KU₃.BABBAR ta-na-ad-di-in tu-ur₂ na-aš-pa-ak-šu\no ii 6. šu-li 2.13.20 šu-pi₂-il-m …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Haddad104.r004_steps_true)."
+  year: null
+  note: "Problem: If 5 ban (50 sila) of grain is trimmed from the base (0;05) of the log, how long is the piece? Answer 0;02 13 20 rod, 13 1/3 fingers; check: it holds 50 sila."
+lean:
+  statement: "OldestOpen.Calc.Haddad104.r004_steps"
+  resolution: "OldestOpen.Calc.Haddad104.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "1 finger = 0;00 10 rod. The factor 0;05 and the conversion to cubits cancel and are left out of the first working. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

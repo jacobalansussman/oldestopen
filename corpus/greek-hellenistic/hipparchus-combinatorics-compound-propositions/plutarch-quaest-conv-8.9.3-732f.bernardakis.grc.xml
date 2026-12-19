@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+<title xml:lang="grc">Συμποσιακῶν προβλημάτων βιβλία</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+<name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+<respStmt>
+<persName>Lucy Parr</persName>
+<orgName>Center for Hellenic Studies</orgName>
+<resp>CTS conversion</resp>
+</respStmt>
+         </titleStmt>
+         <publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg112.perseus-grc2.xml</idno>
+           <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+         </publicationStmt>
+         <sourceDesc>
+<biblStruct>
+<monogr>
+   <author>Plutarch</author>
+   <title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+   <imprint>
+      <pubPlace>Leipzig</pubPlace>
+      <publisher>Teubner</publisher>
+      <date>1892</date>
+   </imprint>
+   <biblScope unit="volume">4</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia04plut/page/n61">The Internet Archive</ref>
+</biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+<quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+         </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+         <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book, chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="RS" when="2010-05">tagged and parsed</change>
+         <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" n="8">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8" n="9">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.9" n="3"><p rend="indent">ταῦτα τοῦ Διογενιανοῦ διελθόντος, ὁ Φίλων αὐτός τε μέτρια διελέχθη πρὸς τὸν λόγον αὐτοῦ, <milestone unit="tlnum" n="25"/> κἀμὲ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">κάμὲ</foreign> *: <foreign xml:lang="grc">καί με</foreign></note> συνειπεῖν παρεκάλει τοῖς ἀρχαίοις ἰατροῖς, <pb xml:id="v.4.p.346"/> ὡς ἀμελείας ἢ ἀγνοίας τῶν μεγίστων ὀφλισκάνουσιν, εἴ γε μὴ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">μὴ</foreign> Turnebus: <foreign xml:lang="grc">δὴ</foreign></note> ταῦτα τὰ πάθη νεώτερα φαίνεται τῆς ἐκείνων ἡλικίας. πρῶτον οὖν ὁ Διογενιανὸς οὐκ ὀρθῶς ἀξιοῦν ἔδοξεν ἡμῖν τὰς ἐπιτάσεις καὶ ἀνέσεις <milestone unit="tlnum" n="5"/> μὴ ποιεῖν διαφορὰς μηδὲ τοῦ γένους ἐκβιβάζειν· οὕτω γὰρ οὔτʼ ὄξος ὀξίνου φήσομεν διαφέρειν οὔτε πικρότητα στρυφνότητος; οὔτε πυρῶν αἴραν <milestone unit="stephpage" xml:id="stephpage-732c" n="732c"/> οὔτε μίνθον ἡδυόσμων. καίτοι περιφανῶς ἐκστάσεις αὗται καὶ μεταβολαὶ ποιοτήτων εἰσίν, αἱ μὲν <milestone unit="tlnum" n="10"/> ἀνέσεις μαραινομένων αἱ δʼ ἐπιτάσεις σφοδρυνομένων· ἢ μηδὲ φλόγα πνεύματος λεπτοῦ μηδὲ φλογὸς αὐγὴν μηδὲ πάχνην δρόσου μηδὲ χάλαζαν ὄμβρου διαφέρειν λέγωμεν, ἀλλʼ ἐπιτάσεις εἶναι ταῦτα πάντα καὶ σφοδρότητας· ὥρα δὲ καὶ τυφλότητα μηθὲν ἀμβλυωπίας <milestone unit="tlnum" n="15"/> φάναι διαφέρειν μηδὲ ναυτίας χολέραν, ἀλλὰ τῷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τῷ</foreign>] <foreign xml:lang="grc">τὸ</foreign> mei</note> μᾶλλον καὶ ἧττον παραλλάττειν. καίτοι <milestone unit="stephpage" xml:id="stephpage-732d" n="732d"/> ταῦτα πρὸς λόγον οὐθέν ἐστιν· ἂν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐστιν· ἂν</foreign>] <foreign xml:lang="grc">ἐστιᾶν</foreign> iidem</note> γὰρ αὐτὴν λέγωσι<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">λέγουσι</foreign> iidem</note> δεξάμενοι τὴν ἐπίτασιν καὶ τὴν σφοδρότητα νῦν γεγονέναι, πρῶτον, ἐν ποσῷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐν τῷ πόσῳ</foreign> iidem</note> γιγνομένης τῆς καινότητος<note xml:lang="lat" resp="editor" place="inline" anchored="true">ib. Basileensis: <foreign xml:lang="grc">κενότητος</foreign></note><milestone unit="tlnum" n="20"/> οὐκ ἐν ποιῷ, μένει τὸ παράδοξον ὁμοίως· ἔπειτα τοῦ Σοφοκλέους ἐπὶ τῶν, ὅτι μὴ πρότερον ἦν, ἀπιστουμένων, εἰ γέγονε νῦν, οὐ φαύλως εἰπόντος <quote rend="blockquote">ἅπαντα τἀγένητα<note xml:lang="lat" resp="editor" place="inline" anchored="true">Nauckius (p. 313): <foreign xml:lang="grc">τὰ γένη τοῦ</foreign></note> πρῶτον ἦλθʼ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἡλθʼ</foreign> Valckenarius: <foreign xml:lang="grc">ἦλθεν</foreign></note> ἅπαξ </quote><milestone unit="tlnum" n="25"/>δοκεῖ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δοκεῖ</foreign> W: <foreign xml:lang="grc">ἐδόκει</foreign></note> καὶ λόγον ἔχειν τὸ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τὸ</foreign>] <foreign xml:lang="grc">τοῦ</foreign> mei</note> μὴ δρόμῳ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δρόμῳ</foreign> R: <foreign xml:lang="grc">δρόμου</foreign></note>, καθάπερ <pb xml:id="v.4.p.347"/> ὕσπληγος μιᾶς πεσούσης, ἐκδραμεῖν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐκδρομὴν</foreign> mei</note> τὰ πάθη πρὸς τὴν γένεσιν, ἄλλων δʼ ἄλλοις ἀεὶ κατόπιν ἐπιγιγνομένων<note xml:lang="lat" resp="editor" place="inline" anchored="true">W: <foreign xml:lang="grc">ἐπιγινόμενον</foreign></note>, ἕκαστον ἐν χρόνῳ τινὶ λαβεῖν τὴν πρώτην <milestone unit="stephpage" xml:id="stephpage-732e" n="732e"/> γένεσιν. <q>εἰκάσαι δʼ ἄν τις</q> ἔφην ἐγὼ <q>τὰ μὲν ἀπʼ <milestone unit="tlnum" n="5"/> ἐνδείας ὅσα τε καῦμα προσπῖπτον ἢ ψῦχος ἐμποιεῖ, ταῦτα πρῶτον τοῖς σώμασι παραγενέσθαι· πλησμονὰς δὲ καὶ θρύψεις καὶ ἡδυπαθείας ὕστερον ἐπελθεῖν μετʼ ἀργίας καὶ σχολῆς διʼ ἀφθονίαν τῶν ἀναγκαίων πολὺ περίττωμα ποιούσας καὶ πονηρόν, <milestone unit="tlnum" n="10"/> ἐν ᾧ ποικίλα νοσημάτων εἴδη παντοδαπάς τε τούτων ἐπιπλοκὰς πρὸς ἀλλήλας καὶ μίξεις ἀεί τι νεωτερίζειν. τὸ μὲν γὰρ κατὰ φύσιν τέτακται καὶ διώρισται, τάξις γὰρ ἢ τάξεως ἔργον ἡ φύσις· ἡ δʼ ἀταξία καθάπερ ἡ Πινδαρικὴ ψάμμος<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Πινδαρικὴ ψάμμος</foreign>] fort. respicitur Bergk. 3 p. 719</note> ἀριθμὸν περιπέφευγε, <milestone unit="tlnum" n="15"/><milestone unit="stephpage" xml:id="stephpage-732f" n="732f"/> καὶ τὸ παρὰ τὴν φύσιν εὐθὺς ἀόριστον καὶ ἄπειρόν ἐστιν. ἀληθεύειν μὲν γὰρ ἁπλῶς ψεύδεσθαι δʼ ἀπειραχῶς παρέχει τὰ πράγματα· καὶ ῥυθμοὶ καὶ ἁρμονίαι λόγους ἔχουσιν· ἃ δὲ πλημμελοῦσιν ἄνθρωποι περὶ λύραν καὶ ᾠδὴν καὶ ὄρχησιν, <milestone unit="tlnum" n="20"/> οὐκ ἄν τις περιλάβοι,. καίτοι καὶ Φρύνιχος ὁ τῶν τραγῳδιῶν ποιητὴς περὶ αὑτοῦ φησιν ὅτι <quote rend="blockquote"><l> σχήματα δʼ ὄρχησις τόσα μοι πόρεν, ὅσσʼ ἐνὶ πόντῳ </l><l>κύματα ποιεῖται χείματι νὺξ ὀλοή.</l><note xml:lang="lat" resp="editor" place="inline" anchored="true">Bergk. 3 p. 561</note></quote> καὶ Χρύσιππος τὰς ἐκ δέκα μόνων ἀξιωμάτων συμπλοκὰς <milestone unit="tlnum" n="25"/> πλήθει φησὶν ἑκατὸν μυριάδας ὑπερβάλλειν. ἀλλὰ τοῦτο μὲν ἤλεγξεν Ἵππαρχος, ἀποδείξας ὅτι <pb xml:id="v.4.p.348"/> τὸ μὲν καταφατικὸν περιέχει συμπεπλεγμένων μυριάδας δέκα καὶ πρὸς ταύταις χίλια τεσσαράκοντα <milestone unit="stephpage" xml:id="stephpage-733a" n="733a"/> ἐννέα· τὸ δʼ ἀποφατικὸν αὐτοῦ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὐτοῦ</foreign>] <foreign xml:lang="grc">αὖ</foreign> R</note> μυριάδας τριάκοντα μίαν καὶ πρὸς ταύταις ἐνακόσια πεντήκοντα δύο. <milestone unit="tlnum" n="5"/>Ξενοκράτης δὲ τὸν τῶν συλλαβῶν ἀριθμόν, ὃν τὰ στοιχεῖα μιγνύμενα πρὸς ἄλληλα παρέχει, μυριάδων ἀπέφηνεν εἰκοσάκις καὶ μυριάκις μυρίων. τί δὴ θαυμαστόν ἐστιν εἰ, τοσαύτας μὲν ἐν ἑαυτῷ τοῦ σώματος δυνάμεις ἔχοντος<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἔχοντας</foreign> mei</note>, τοσαύτας δὲ διὰ σίτων <milestone unit="tlnum" n="10"/> καὶ ποτῶν ἐπεισαγομένου ποιότητας ἑκάστοτε, χρωμένου δὲ κινήσεσι καὶ μεταβολαῖς μήτε καιρὸν ἕνα μήτε τάξιν ἀεὶ μίαν ἐχούσαις, αἱ πρὸς ἀλλήλας συμπλοκαὶ <milestone unit="stephpage" xml:id="stephpage-733b" n="733b"/> τούτων ἁπάντων ἔστιν ὅτε καινὰ καὶ ἀσυνήθη νοσήματα φέρουσιν, οἷον ὁ Θουκυδίδης<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Θουκυδίδης</foreign>\ 2, 50</note> ἱστορεῖ <milestone unit="tlnum" n="15"/> τὸν Ἀθήνησι λοιμὸν γενέσθαι, τεκμαιρόμενος αὐτοῦ τὸ μὴ σύντροφον μάλιστα τῷ τὰ σαρκοφάγα μὴ γεύεσθαι τῶν νεκρῶν; οἱ δὲ περὶ τὴν Ἐρυθρὰν θάλασσαν νοσήσαντες, ὡς Ἀγαθαρχίδας<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Ἀγαθαρχίδας</foreign>] cf. Mueller. 3 p. 195</note> ἱστόρηκεν, ἄλλοις τε συμπτώμασιν ἐχρήσαντο καινοῖς καὶ ἀνιστορήτοις, <milestone unit="tlnum" n="20"/> καὶ δρακόντια μικρὰ τὰς κνήμας διεσθίοντα καὶ τοὺς βραχίονας ἐξέκυψεν, ἁψαμένων δʼ αὖθις ἀνεδύετο καὶ φλεγμονὰς ἀκαρτερήτους ἐνειλούμενα τοῖς μυώδεσι παρεῖχεν καὶ τοῦτο τὸ πάθος <milestone unit="stephpage" xml:id="stephpage-733c" n="733c"/> οὔτε πρότερον οἶδεν<note xml:lang="lat" resp="editor" place="inline" anchored="true">malim <foreign xml:lang="grc">εἶδεν</foreign></note> οὐδεὶς οὔτε ὕστερον ἄλλοις <milestone unit="tlnum" n="25"/> ἀλλʼ ἐκείνοις γε<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">γε</foreign> Turnebus: <foreign xml:lang="grc">τε</foreign></note> μόνοις γενόμενον, ὡς ἕτερα πολλά. καὶ γὰρ ἐν δυσουρίᾳ τις γενόμενος πολὺν χρόνον <pb xml:id="v.4.p.349"/> ἐξέδωκε κριθίνην καλάμην γόνατʼ ἔχουσαν. καὶ τὸν ἡμέτερον ξένον Ἔφηβον Ἀθήνησιν ἴσμεν ἐκβάλλοντα μετὰ πολλοῦ σπέρματος θηρίδιον δασὺ καὶ πολλοῖς ποσὶ ταχὺ βαδίζον. τὴν δὲ Τίμωνος ἐν Κιλικίᾳ <milestone unit="tlnum" n="5"/> τήθην Ἀριστοτέλης<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Ἀριστοτέλης</foreign>] Fragm. 43</note> ἱστόρηκε φωλεύειν τοῦ ἔτους ἑκάστου δύο μῆνας, μηδενὶ πλὴν μόνῳ τῷ ἀναπνεῖν, ὅτι ζῇ, διάδηλον οὖσαν. καὶ μὴν ἔν γε τοῖς Μενωνείοις<note xml:lang="lat" resp="editor" place="inline" anchored="true">Reinesius: <foreign xml:lang="grc">μελωνείοις</foreign> cf. Aristot. Fragm. 375</note> σημεῖον ἡπατικοῦ πάθους ἀναγέγραπται τὸ τοὺς κατοικιδίους μῦς ἐπιμελῶς· παραφυλάττειν καὶ <milestone unit="tlnum" n="10"/><milestone unit="stephpage" xml:id="stephpage-733d" n="733d"/> διώκειν· ὃ νῦν οὐδαμοῦ γιγνόμενον ὁρᾶται. διὸ μὴ θαυμάζωμεν, ἂν γένηταί τι τῶν οὐ πρότερον ὄντων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">μηδ’ - ὄντων</foreign> supplevit M nisi quod pro <foreign xml:lang="grc">ἂν</foreign> scripsi <foreign xml:lang="grc">εἰ</foreign></note>, μηδʼ εἴ τι τῶν πρότερον ὄντων ὕστερον ἐκλέλοιπεν· αἰτία γὰρ ἡ τῶν σωμάτων φύσις, ἄλλην ἄλλοτε λαμβάνουσα κρᾶσιν. τὸ μὲν οὖν ἀέρα καινὸν <milestone unit="tlnum" n="15"/> ἐπεισάγειν ἢ ξένον ὕδωρ, εἰ μὴ βούλεται Διογενιανός, ἐάσωμεν καίτοι τούς γε Δημοκριτείους<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δημοκρίτους</foreign> mei</note> ἴσμεν καὶ λέγοντας καὶ γράφοντας, ὅτι καὶ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὅτι καὶ</foreign>] <foreign xml:lang="grc">ὅτι</foreign> R</note> κόσμων ἐκτὸς φθαρέντων καὶ σωμάτων ἀλλοφύλων ἐκ τῆς ἀπορροῆς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἀπορροῆς</foreign> *: <foreign xml:lang="grc">ἀπορίας</foreign></note> ἐπιρρεόντων, ἐνταῦθα πολλάκις ἀρχαὶ παρεμπίπτουσι <milestone unit="tlnum" n="20"/> λοιμῶν καὶ παθῶν οὐ συνήθων. ἐάσωμεν δὲ καὶ τὰς φθορὰς τὰς κατὰ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τὰς κατὰ</foreign> W: <foreign xml:lang="grc">κατὰ</foreign></note> μέρος παρʼ ἡμῖν ὑπό τε σεισμῶν καὶ αὐχμῶν καὶ ὄμβρων, αἷς καὶ <milestone unit="stephpage" xml:id="stephpage-733e" n="733e"/> τὰ πνεύματα καὶ τὰ νάματα γηγενῆ φύσιν ἔχοντα συννοσεῖν ἀνάγκη καὶ συμμεταβάλλειν. ἀλλὰ περὶ <milestone unit="tlnum" n="25"/> τὰ· σιτία καὶ τὰ ὄψα καὶ τὰς ἄλλας διαίτας τοῦ <pb xml:id="v.4.p.350"/> σώματος ἐξαλλαγήν, ὅση γέγονεν, οὐ παραλειπτέον· πολλὰ γὰρ τῶν ἀγεύστων καὶ ἀβρώτων πρότερον ἥδιστα νῦν γέγονεν, ὥσπερ οἰνόμελι καὶ μήτρα· λέγουσι δὲ μηδʼ ἐγκέφαλον ἐσθίειν τοὺς παλαιούς· <milestone unit="tlnum" n="5"/> διὸ καὶ Ὅμηρον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Ὁμηρον</foreign>] I 378</note> εἰπεῖν <quote rend="blockquote"> τίω δέ μιν ἐν καρὸς αἴσῃ,</quote> τὸν ἐγκέφαλον οὕτω<note xml:lang="lat" resp="editor" place="inline" anchored="true">*: <foreign xml:lang="grc">οὕτως</foreign></note>, διὰ τὸ ῥίπτειν καὶ ἀποβάλλειν <milestone unit="stephpage" xml:id="stephpage-733f" n="733f"/> μυσαττομένους, προσειπόντα· σικύου δὲ πέπονος καὶ μήλου Μηδικοῦ καὶ πεπέρεως πολλοὺς ἴσμεν <milestone unit="tlnum" n="10"/> ἔτι τῶν πρεσβυτέρων γεύσασθαι μὴ δυναμένους. ὑπό τε δὴ τούτων εἰκός ἐστι ξενοπαθεῖν τὰ σώματα καὶ παραλλάττειν ταῖς κράσεσιν ἡσυχῆ ποιότητα καὶ περίττωμα ποιούντων ἴδιον, τήν τε<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τε</foreign> *: <foreign xml:lang="grc">δὲ</foreign></note> τάξιν αὖ τῶν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὖ τῶν</foreign>] <foreign xml:lang="grc">αὐτῶν</foreign> mei</note> ἐδεστῶν καὶ μετακόσμησιν οὐ μικρὰν ἔχειν <milestone unit="tlnum" n="15"/> διαφοράν. αἱ γὰρ καλούμεναι ψυχραὶ τράπεζαι πρότερον, ὀστρέων, ἐχίνων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐχίνων</foreign> Anonymus: <foreign xml:lang="grc">ἔχειν</foreign></note>, ὠμῶν λαχάνων, ὥσπερ ἐλαφρῶν ὁ Πλάτων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐλαφρῶν ὁ Πλάτων</foreign>] <foreign xml:lang="grc">ἐλαφρῶν ὁπλιτῶν</foreign> Turnebus. Fort. <foreign xml:lang="grc">ἐλαφρῶν</foreign> [<foreign xml:lang="grc">ὅπλων ἡ φησιν</foreign>] <foreign xml:lang="grc">ὁ Πλάτων</foreign> cf. de Legg. p. 625d</note>, ἀπʼ οὐρᾶς ἐπὶ στόμα μεταχθεῖσαι<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">μεταταχθεῖσαι</foreign> Doehnerus probabiliter</note><milestone unit="stephpage" xml:id="stephpage-734a" n="734a"/> τὴν πρώτην ἀντὶ τῆς ἐσχάτης τάξιν ἔχουσι. μέγα δὲ καὶ τὸ τῶν καλουμένων προπωμάτων<note xml:lang="lat" resp="editor" place="inline" anchored="true">*: <foreign xml:lang="grc">προπομάτων</foreign></note>· οὐδὲ γὰρ <milestone unit="tlnum" n="20"/> ὕδωρ οἱ παλαιοὶ πρὶν ἐντραγεῖν ἔπινον· οἱ δὲ νῦν ἄσιτοι προμεθυσθέντες ἅπτονται τῆς τροφῆς διαβρόχῳ τῷ σώματι<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">σώματι</foreign> Basileensis: <foreign xml:lang="grc">πόματι</foreign></note> καὶ ζέοντι, λεπτὰ καὶ τομὰ καὶ ὀξέα προσφέροντες ὑπέκκαυμα τῆς ὀρέξεως, εἶθʼ <pb xml:id="v.4.p.351"/> οὕτως ἐμφορούμενοι τῶν ἄλλων. οὐδενὸς δὲ πρὸς μεταβολὴν καὶ τὸ ποιῆσαι νοσημάτων καινῶν γένεσιν ἀσθενέστερόν ἐστιν ἡ περὶ τὰ λουτρὰ τῆς σαρκὸς πολυπάθεια καθάπερ σιδήρου πυρὶ μαλασσομένης <milestone unit="tlnum" n="5"/> καὶ ῥεούσης, εἶτα βαφὴν ὑπὸ ψυχροῦ καὶ στόμωσιν ἀναδεχομένης· <quote rend="blockquote"> ἔνθα μὲν εἰς Ἀχέροντα<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">εἰς Ἀχέροντα</foreign>] <foreign xml:lang="grc">εἰς ἀχέρων τε</foreign> vel <foreign xml:lang="grc">εἰσαχέροντες</foreign> mei</note> Πυριφλεγέθων τε ῥέουσι· </quote><note xml:lang="lat" resp="editor" place="inline" anchored="true">Hom. <foreign xml:lang="grc">κ</foreign> 513</note><milestone unit="stephpage" xml:id="stephpage-734b" n="734b"/>τοῦτο γὰρ ἄν τις εἰπεῖν μοι δοκεῖ τῶν ὀλίγον ἡμῶν ἔμπροσθεν γεγονότων, βαλανείου θύρας ἀνοιχθείσης. <milestone unit="tlnum" n="10"/> ἐκεῖνοι γὰρ οὕτως ἀνειμένοις ἐχρῶντο καὶ μαλακοῖς, ὥστʼ Ἀλέξανδρος μὲν ὁ βασιλεὺς ἐν τῷ λουτρῶνι πυρέττων ἐκάθευδεν αἱ δὲ Γαλατῶν γυναῖκες εἰς τὰ βαλανεῖα πόλτου χύτρας<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">κύτρας</foreign> iidem</note> εἰσφέρουσαι μετὰ τῶν παίδων ἤσθιον ὁμοῦ λουόμεναι. νῦν δὲ λυττῶσιν <milestone unit="tlnum" n="15"/> ἔοικε τὰ βαλανεῖα καὶ ὑλακτοῦσι καὶ σπαράττουσιν· ὁ δʼ ἑλκόμενος ἀὴρ ἐν αὐτοῖς, ὑγροῦ μῖγμα καὶ πυρὸς γεγονώς, οὐδὲν ἐᾷ τοῦ σώματος ἡσυχίαν ἄγειν, ἀλλὰ πᾶσαν ἄτομον κλονεῖ καὶ ταράσσει <milestone unit="stephpage" xml:id="stephpage-734c" n="734c"/> καὶ μεθίστησιν ἐξ ἕδρας, ἄχρι οὗ κατασβέσωμεν <milestone unit="tlnum" n="20"/> αὑτοὺς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὐτοὺς</foreign> *: <foreign xml:lang="grc">αὐτοὺς</foreign></note> πεπυρωμένους καὶ ζέοντας. οὐδὲν οὖν</q> ἔφην <q>ὦ Διογενιανέ, δεῖται ὁ λόγος αἰτιῶν ἐπεισοδίων ἔξωθεν οὐδὲ μετακοσμίων, ἀλλʼ αὐτόθεν ἡ περὶ τὴν δίαιταν μεταβολὴ τὰ μὲν συγγεννᾶν<note xml:lang="lat" resp="editor" place="inline" anchored="true">*: <foreign xml:lang="grc">οὖν γεννᾶν</foreign></note> τὰ δʼ ἀφανίζειν τῶν νοσημάτων οὐκ ἀδύνατὸς <milestone unit="tlnum" n="25"/> ἐστιν.</q><pb xml:id="v.4.p.352"/></p></div>
+</div>
+</div>
+</div>
+
+      </body>
+   </text>
+</TEI>

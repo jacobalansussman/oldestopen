@@ -1,0 +1,46 @@
+id: hero-metrica-iii-12
+title: Given a quadrilateral and any point E on a side, can EZ be drawn dividing it in a given ratio?
+statement: For a convex quadrilateral ABCD, a point E strictly inside AD and a ratio KL:MN, there is a constructible Z on AB, BC or CD, off AD, such that the part on A's side of EZ is to the other part as KL:MN.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.12
+  citation: "Hero of Alexandria, Metrica, III.12. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιβ. Τῶν αὐτῶν ὑποκειμένων δεδόσθω τι τυχὸν
+    σημεῖον τὸ Ε καὶ δέον ἔστω διαγαγεῖν τὴν ΕΖ διαιροῦσαν
+    τὸ τετράπλευρον ἐν λόγῳ τῷ δοθέντι. γεγονέτω·
+
+    καὶ διῃρήσθω ἡ Α∠ ἐν τῷ δοθέντι λόγῳ κατὰ
+    τὸ Η· καὶ διήχθω ἡ ΘΕ τῷ αὐτῷ λόγῳ τέμνουσα τὸ
+    τετράπλευρον. δοθέντα ἄρα τὰ Η, Θ. δοθὲν δὲ καὶ
+    fol. 105r τὸ Ε· θέσει | ἄρα ἡ ΕΖ. συντεθήσεται δὴ ἀκολούθως
+    τῇ ἀναλύσει οὕτως· διῃρήσθω ἡ Α∠ ἐν τῷ δοθέντι
+
+    λόγῳ κατὰ τὸ Η, καὶ διήχθω ἡ ΗΘ τέμνουσα τὸ τετράπλευρον
+    ἐν τῷ αὐτῷ λόγῳ· καὶ ἐπεζεύχθω ἡ ΕΘ
+    καὶ ταύτῃ παράλληλος ἡ ΗΖ· καὶ ἐπεζεύχθω ἡ ΖΕ.
+    ἔσται δὴ αὕτη ἡ ποιοῦσα τὸ πρόβλημα.
+  translation: "With the same suppositions let any point E be given, and let it be required to draw EZ dividing the quadrilateral in the given ratio. Suppose it done, and let AD be divided at H in the given ratio and HΘ drawn cutting the quadrilateral in the same ratio; so H, Θ are given; E is given; so EZ is given in position. The synthesis: divide AD at H in the given ratio, draw HΘ cutting the quadrilateral in the same ratio, join EΘ and draw HZ parallel to it, and join ZE. This will be the line that does the problem."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Metrica, III.12).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u35.c50
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. E taken on a side (the proof's figure); which part is first in the ratio is fixed by the orientation of EZ. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main let E lie on any side with an orientation-dependent split; \"the same being supposed\" and Hero's construction put E on AD and take A's part first, as in III.11 (R17). Unproved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u35.c50_equiv)."

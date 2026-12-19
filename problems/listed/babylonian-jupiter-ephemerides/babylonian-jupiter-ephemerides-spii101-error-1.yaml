@@ -1,0 +1,39 @@
+id: "babylonian-jupiter-ephemerides-spii101-error-1"
+title: "Wrong step (D 2-3): 0 25 akrabu -> 1 42 PA (rows 2-3)"
+statement: "As the source has it: 0 25 akrabu -> 1 42 PA (rows 2-3) [210+25/60 + (240-210-25/60) + (30-(240-210-25/60))*6/5 = 241+42/60] (D 2-3). Problem: Jupiter table (System A type): for years 134-161 SE, dates and longitudes of the second station (US) and heliacal setting (SU); longitudes advance 30 or 36 degrees per synodic arc, with transition values."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-jupiter-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-jupiter-ephemerides"
+  author: null
+  work: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions)"
+  locus: "Sp. II 101 (Kugler pp. 119-120), cols D and E, 26 rows"
+  citation: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions), Sp. II 101 (Kugler pp. 119-120), cols D and E, 26 rows. Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 600-655. Read in kugler-1907-sternkunde-und-sterndienst-i.ia-sternkundeundste01kugl.pdf.txt."
+  witness: "About 43 tablets linked to ACT nos. 600-655 in CDLI, one of which, AO 6481 (P363699), is a Mars table (ACT 501) that CDLI's publication field files as ACT 620; about 42 Jupiter tablets remain."
+  original: "a D: Zweiter Stillstand (Kehrpunkt) E: Heliakischer Untergarg\n\n= \"ar Datum Lange des Jupiter a Datum ae\n\n1. 134* Aire 22 0 25 sibänitu US 134%  Tisritu I 14 40 zibanitu SU\nMES Simannır 1 025 akrabu US tae Tisritu 13 14 40 akrabı SU\na, HA Düzu 16 142 PA US 136  Arah-samna 28 17 35, PA st\n4. 137°  Ulilu 4742 enzul?) US 137% Tebitu 16 23 36 zn SU\n5. 138 Ulile 22 13 42 GU US 135  Sabatu 4 24 36 GU st\n120) Arah-sanına 10 19 42 niiné (ZIB) US 139 Adaru 22 5 36 Kuf..] SU\n7. 140\"  Kislimu 28 25 42 Kul..] US 141 Nisannu 10 11 36 Mudmullu Su\n& 141 Tebrtu 16 1 42 tuame (MAS) US 142° Airu 2s 17 36 tuäme SU\n9. 142%  Adäru 3 5 35 pulukku CS HS Simunny 112 18 50 pulnkku SU\n10. 143 Adärn 15 5 35 Afri) US 14 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianJupiterEphemerides.r001_error1_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.BabylonianJupiterEphemerides.r001_error1"
+  resolution: "OldestOpen.Calc.BabylonianJupiterEphemerides.r001_error1_false"
+  fidelity: "unchecked"
+  reading: "restored"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: damaged, wrong as the source has it. degrees of absolute longitude (Aries 0 = 0); OCR of transliteration poor; scheme from 30 Sco to 25 Gem 36 deg, else 30 (editor's analysis); Kugler compares with computed positions (editor, not listed); rows 2-3: source 0;25 Sco to 1;42 Sgr does not follow the scheme (would give 0;30 Sgr; 1;25 Sco would fit)"
+other_formalizations: []
+notes: "degrees of absolute longitude (Aries 0 = 0); OCR of transliteration poor; scheme from 30 Sco to 25 Gem 36 deg, else 30 (editor's analysis); Kugler compares with computed positions (editor, not listed); rows 2-3: source 0;25 Sco to 1;42 Sgr does not follow the scheme (would give 0;30 Sgr; 1;25 Sco would fit) Flags on this record: damaged, restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,65 @@
+id: bm-13901-12-steps
+title: "Apart from the two slips, are the computations in problem 12's procedure right?"
+statement: |
+  Seven values stated in the procedure of problem 12 are right: (1) half of 0;21 40 is 0;10 50 (1/2 × 13/36 =
+  13/72); (2) 0;10 × 0;10 = 0;01 40 (1/36); (3) 0;01 57 46 40 − 0;01 40 = 0;00 17 46 40 (53/1620 − 1/36 = 2/405),
+  the subtraction as the tablet writes it, with its wrong 0;01 57 46 40; (4) 0;04 10 + 0;10 50 = 0;15 (5/72 + 13/72
+  = 1/4); (5) 0;30 is the square-side of 0;15 ((1/2)² = 1/4 and 1/2 ≥ 0); (6) 0;10 50 − 0;04 10 = 0;06 40 (13/72 −
+  5/72 = 1/9); (7) 0;20 is the square-side of 0;06 40 ((1/3)² = 1/9 and 1/3 ≥ 0). The two wrong values, the square
+  of 0;10 50 and the square-side of 0;00 17 46 40, are bm-13901-12-error-1 and bm-13901-12-error-2.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 12, obv. ii 29-35"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 29-35 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 29. ⸢ba⸣-ma-at 21.40 te-he-pe-ma 10.50 u₃ 10.50 tu-uš-ta-kal
+    o ii 30. 1.57.21!(46).40-E 10 u₃ 10 tu-uš-ta-kal 1.40
+    o ii 31. ŠA₃-BI 1.57.21!(46).40 ta-na-sa₃-ah-ma 17.46.40-E 4.10 IB₂.SI₈
+    o ii 32. 4.10 a-na 10.50 iš-te-en tu-ṣa-ab-ma 15-E 30 IB₂.SI₈
+    o ii 33. 30 mi-it-har-tum iš-ti-a-at
+    o ii 34. 4.10 ŠA₃-BI 10.50 ša-ni-im ta-na-sa₃-ah-ma 6.40-E 20 IB₂.SI₈
+    o ii 35. 20 mi-it-har-tum ša-ni-tum
+  translation: |
+    You break off half of 0;21 40 and you combine 0;10 50 and 0;10 50. It is 0;01 57 «46» <21> 40. You combine 0;10
+    and 0;10. You take away 0;01 40 from 0;01 57 «46» <21> 40 and 0;00 17 «46» <21> 40 squares 0;04 10. You add 0;04
+    10 to the first 0;10 50 and 0;15 squares 0;30. The first square-side is 0;30. You take away 0;04 10 from the
+    middle of the second 0;10 50 and 0;06 40 squares 0;20. The second square-side is 0;20.
+  emendation: |
+    Obv. ii 30-31: Robson transliterates 1.57.21!(46).40: the tablet has 46, which she corrects to 21 (translation
+    0;01 57 «46» <21> 40, and «46» <21> in 0;00 17 46 40). The tablet's 46 is formalized.
+  attribution: plain-meaning
+  attribution_note: |
+    Each relation is stated in the procedure, but the result of the halving is carried straight into the next step,
+    and the 0;01 40 taken away in obv. ii 31 is the result at the end of obv. ii 30, not repeated.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P12Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    All seven relations are exact rational identities. Step 3 holds with the tablet's 46 and would also hold with
+    the corrected 21 (169/5184 − 1/36 = 25/5184). No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P12Steps
+  resolution: OldestOpen.BM13901.P12Steps_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Step 3 uses the tablet's wrong 0;01 57 46 40 (correct: 0;01 57 21 40); the
+  subtraction itself is right. The first sign of ⸢ba⸣-ma-at ('half', obv. ii 29) is damaged. The entry is recorded
+  as written because it carries the emendation, and the damage decides nothing: te-he-pe ('you break') and 21.40 →
+  10.50 already give the halving.

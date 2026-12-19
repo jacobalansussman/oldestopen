@@ -1,0 +1,42 @@
+id: archimedes-catoptrica-c4
+title: Is the horn-like angle less than every acute angle?
+statement: "For a circle of centre O and radius r > 0 through P, a tangent PT at P (angle OPT right), and any acute rectilinear angle TPQ (0 < TPQ < right) whose arm PQ lies on the circle's side (angle OPQ acute): there is e > 0 such that every point of PQ at parameter s in (0, e) from P lies strictly inside the circle, so the arm PQ falls between the circle and the tangent and the horn angle is less than TPQ."
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-catoptrica). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-catoptrica
+  author: Archimedes of Syracuse
+  work: Archimedes, Catoptrica (lost)
+  locus: Scholia in Eucl. Catoptr. 8 (Heiberg pp. 348-349); Valla XV.23
+  citation: "Archimedes, Catoptrica (lost), Scholia in Eucl. Catoptr. 8 (Heiberg pp. 348-349); Valla XV.23. Edition named in the catalog: Halma, N. (ed. and trans.) Commentaire de Théon d'Alexandrie sur le premier livre de la Composition mathématique de Ptolémée, vol. I. Paris, 1821, p. 29."
+  witness: "Apuleius, Apologia 16 (c. 158-159 CE), the earliest testimonium: 'quae tractat uolumine ingenti Archimedes Syracusanus' (Heiberg's fragment 16). Then Theon of Alexandria, Commentary on Ptolemy's Syntaxis I (4th century CE); Olympiodorus on Aristotle's Meteorologica (6th century); a scholium to the pseudo-Euclidean Catoptrica."
+  original: |-
+    8. Ἀλλὰ καὶ ἡ Θ τῇ Λ p. 288, 16 ἢ ὅτι ἡ κερατοειδὴς
+     γωνία ἀπάσης ὀξείας γωνίας ἐλάττων ἐστίν, ἢ 4. V in
+     mg. inf., pq. 5. V in mg. inf., pq. 6. V pq. 7. Vp (ad prop. 1) (q). 8.
+     V p (q).
+     5. ὅ] om. q. 12. σχόλιον p, m. 2 V. 18. ἤ (pr.)] m. 2
+     V. ἢ (sec.)] m. 2. V. ἢ μείζων] m. 2 V. 19. μεῖζον V. 24. ὀξείας] ὀξίας
+     postea ins. m. 1 V, om. p.
+     [pb 349] ἐὰν ἀπὸ τοῦ κέντρου ἐπιζεύξωμεν ἐπὶ τὴν ἁρήν, ὅλῃ τῇ ὑπὸ Κ, Λ
+     ἴση ἔσται ἡ τοῦ ἡμικυκλίου τῇ τοῦ ἡμικυκλίου ἴση ἐφαρμοζομένου. λοιπὴ ἄρα ἡ
+     Θ τῇ Λ ἴση.
+  translation: But also Theta equals Lambda ... or because the horn-like angle is less than every acute angle; ... if we join from the centre to the point of contact, the whole angle K, Lambda will be equal to the angle of the semicircle, the angle of the semicircle being equal when fitted on; so the remaining Theta equals Lambda.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid, Elements III.16 Checked in Lean (OldestOpen.Listed.r3u08.c23_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c23
+  resolution: OldestOpen.Listed.r3u08.c23_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Valla's Latin runs this on from the Archimedes passage; attribution to Archimedes uncertain Listed by one reader in December 2026; the attribution and the status have not been checked independently. Euclid III.16. The second clause (Theta = Lambda) depends on the scholion's figure and is not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u08.Fid.c23_equiv)."

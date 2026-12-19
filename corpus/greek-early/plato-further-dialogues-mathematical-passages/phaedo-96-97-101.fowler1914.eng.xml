@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title>Phaedo</title>
+                <author>Plato</author> 
+                <editor role="translator">Harold North Fowler</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+		          <principal>Gregory Crane</principal>
+		          <respStmt>
+		             <resp>Prepared under the supervision of</resp>
+		             <name>Lisa Cerrato</name>
+		           <name>William Merrill</name>
+		             <name>Elli Mylonas</name>
+		             <name>David Smith</name>
+		          </respStmt> 
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder> 
+         </titleStmt>
+             
+         <publicationStmt>
+		          <publisher>Trustees of Tufts University</publisher>
+		          <pubPlace>Medford, MA</pubPlace>
+             <authority>Perseus Project</authority>
+             <date type="release">1996</date>
+             <availability>
+                 <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                 <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+             </availability>
+         </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title>Plato in Twelve Volumes</title>
+                        <editor role="translator">Harold North Fowler</editor>
+                        <editor>Walter Rangeley Maitland Lamb</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, MA</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <pubPlace>London</pubPlace>
+                            <publisher>William Heinemann Ltd.</publisher>
+                            <date>1914</date>
+                            <note>volumes renumbered in various printings</note>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/in.ernet.dli.2015.102296/page/n211/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+                    <p>This pointer pattern extracts section</p>
+                </cRefPattern>
+            </refsDecl>
+
+            <!--<refsDecl doctype="TEI.2">
+              
+                <state unit="section"/>
+            </refsDecl>
+           <<refsDecl doctype="TEI.2">
+                <state unit="text"/>
+                <state unit="page"/>
+            </refsDecl> -->
+
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+            <particDesc>
+                <person><persName>Echecrates</persName></person>
+                <person><persName>Phaedo</persName></person>
+                 <person><persName>Apollodorus</persName></person>
+                 <person><persName>Socrates</persName></person>
+                 <person><persName>Cebes</persName></person>
+                 <person><persName>Simmias</persName></person>
+                 <person><persName>Crito</persName></person>
+                 <person><persName>The Servant of the Eleven</persName></person>
+            </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+           <change when="2017-03-28" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags</change>
+           <change when="2013-10-01" who="Stella Dee">Converted section milestones to divs.</change>
+           <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+        </revisionDesc>
+
+    </teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): English translation of Plato, Phaedo, the Perseus sections 96-97 and 101 (H. N. Fowler, Plato in Twelve Volumes vol. I, Loeb Classical Library, 1914), copied verbatim from canonical-greekLit data/tlg0059/tlg004/tlg0059.tlg004.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 107, 109 and 110 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="eng">
+            <body xml:base="urn:cts:greekLit:tlg0059.tlg004.perseus-eng2">
+                <div n="urn:cts:greekLit:tlg0059.tlg004.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 2200-2307 -->
+<div type="textpart" subtype="section" resp="perseus" n="96">  
+<milestone unit="page" resp="Stephanus" n="96"/>
+<milestone unit="section" resp="Stephanus" n="96a"/>
+    <p><said who="#Phaedo" rend="merge"><label>Phaedo.</label> <q type="spoken" rend="merge">Now I will
+                    tell you my own experience in the matter, if you wish; then if anything I say
+                    seems to you to be of any use, you can employ it for the solution of your
+                        difficulty.</q><milestone ed="P" unit="para"/><q type="spoken">Certainly,</q>
+                    said Cebes, <q type="spoken">I wish to hear your experiences.</q><milestone ed="P" unit="para"/><q type="spoken">Listen then, and I will tell you. When I was young,
+                    Cebes, I was tremendously eager for the kind of wisdom which they call
+                    investigation of nature. I thought it was a glorious thing to know the causes of
+                    everything, why each thing comes into being and why it perishes and why it
+                    exists; 
+         
+         <milestone unit="section" resp="Stephanus" n="96b"/>
+            and I was always unsettling myself
+                    with such questions as these: Do heat and cold, by a sort of fermentation, bring
+                    about the organization of animals, as some people say? Is it the blood, or air,
+                    or fire by which we think? Or is it none of these, and does the brain furnish
+                    the sensations of hearing and sight and smell, and do memory and opinion arise
+                    from these, and does knowledge come from memory and opinion in a state of rest?
+                    And again I tried to find out 
+         
+         <milestone unit="section" resp="Stephanus" n="96c"/>
+            how these
+                    things perish, and I investigated the phenomena of heaven and earth until
+                    finally I made up my mind that I was by nature totally unfitted for this kind of
+                    investigation. And I will give you a sufficient proof of this. I was so
+                    completely blinded by these studies that I lost the knowledge that I, and others
+                    also, thought I had before; I forgot what I had formerly believed I knew about
+                    many things and even about the cause of man’s growth. For I had thought
+                    previously that it was plain to everyone that man grows through eating and
+                        
+         
+         <milestone unit="section" resp="Stephanus" n="96d"/>
+            drinking; for when, from the food he
+                    eats, flesh is added to his flesh and bones to his bones, and in the same way
+                    the appropriate thing is added to each of his other parts, then the small bulk
+                    becomes greater and the small man large. That is what I used to think. Doesn’t
+                    that seem to you reasonable?</q><milestone ed="P" unit="para"/><q type="spoken">Yes,</q> said Cebes.<milestone ed="P" unit="para"/><q type="spoken">Now listen
+                    to this, too. I thought I was sure enough, when I saw a tall man standing by a
+                    short one, that he was, say, taller by a head than the other, 
+         
+         <milestone unit="section" resp="Stephanus" n="96e"/>
+            and that one horse was larger by a head than another horse;
+                    and, to mention still clearer things than those, I thought ten were more than
+                    eight because two had been added to the eight, and I thought a two-cubit rule
+                    was longer than a one-cubit rule because it exceeded it by half its
+                        length.</q><milestone ed="P" unit="para"/><q type="spoken">And now,</q> said
+    Cebes, <q type="spoken">what do you think about them?</q></said></p></div>
+                    
+                    
+                    <div type="textpart" subtype="section" resp="perseus" n="97">  
+                        <p><said who="#Phaedo" rend="merge"><label>Phaedo.</label> 
+                            <milestone ed="P" unit="para"/><q type="spoken">By Zeus,</q> said he, <q type="spoken">I am far from thinking that I know the
+                    cause of any of these things, I who do not even dare to say, when one is added
+                    to one, whether the one to which the addition was made has become two, or the
+                    one which was added, or the one which was added and <milestone unit="page" resp="Stephanus" n="97"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="97a"/>
+            the one to which it was added
+                    became two by the addition of each to the other. I think it is wonderful that
+                    when each of them was separate from the other, each was one and they were not
+                    then two, and when they were brought near each other this juxtaposition was the
+                    cause of their becoming two. And I cannot yet believe that if one is divided,
+                    the division causes it to become two; for this is the opposite of 
+         
+         <milestone unit="section" resp="Stephanus" n="97b"/>
+            the cause which produced two in the former case; for
+                    then two arose because one was brought near and added to another one, and now
+                    because one is removed and separated from other. And I no longer believe that I
+                    know by this method even how one is generated or, in a word, how anything is
+                    generated or is destroyed or exists, and I no longer admit this method, but have
+                    another confused way of my own.<milestone ed="P" unit="para"/>Then one
+                    day I heard a man reading from a book, as he said, by Anaxagoras, 
+         
+         <milestone unit="section" resp="Stephanus" n="97c"/>
+            that it is the mind that arranges and causes all
+                    things. I was pleased with this theory of cause, and it seemed to me to be
+                    somehow right that the mind should be the cause of all things, and I thought,
+                    <q type="thought">If this is so, the mind in arranging things arranges everything and establishes
+                    each thing as it is best for it to be. So if anyone wishes to find the cause of
+                    the generation or destruction or existence of a particular thing, he must find
+                    out what sort of existence, or passive state of any kind, or activity is best
+                    for it. And therefore in respect to 
+         
+         <milestone unit="section" resp="Stephanus" n="97d"/>
+            that
+                    particular thing, and other things too, a man need examine nothing but what is
+                    best and most excellent; for then he will necessarily know also what is
+                    inferior, since the science of both is the same.</q> As I considered these things I
+                    was delighted to think that I had found in Anaxagoras a teacher of the cause of
+                    things quite to my mind, and I thought he would tell me whether the earth is
+                    flat or round, and when 
+         
+         <milestone unit="section" resp="Stephanus" n="97e"/>
+            he had told me that,
+                    would go on to explain the cause and the necessity of it, and would tell me the
+                    nature of the best and why it is best for the earth to be as it is; and if he
+                    said the earth was in the center, he would proceed to show that it is best for
+                    it to be in the center; and I had made up my mind that <milestone unit="page" resp="Stephanus" n="98"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="98a"/>
+            if he made those things clear to
+            me, I would no longer yearn for any other kind of cause.</q></said></p></div>
+                    
+                    
+<!-- source lines 2462-2524 -->
+                    <div type="textpart" subtype="section" resp="perseus" n="101">  
+                        <p><said who="#Phaedo" rend="merge"><label>Phaedo.</label> <milestone ed="P" unit="para"/><q type="spoken">And you would not
+                    accept the statement, if you were told that one man was greater or smaller than
+                    another by a head, <milestone unit="page" resp="Stephanus" n="101"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="101a"/>
+            but you would insist that you say only that every greater
+                    thing is greater than another by nothing else than greatness, and that it is
+                    greater by reason of greatness, and that which is smaller is smaller by nothing
+                    else than smallness and is smaller by reason of smallness. For you would, I
+                    think, be afraid of meeting with the retort, if you said that a man was greater
+                    or smaller than another by a head, first that the greater is greater and the
+                    smaller is smaller by the same thing, and secondly, that 
+         
+         <milestone unit="section" resp="Stephanus" n="101b"/>
+            the greater man is greater by a head, which is small, and
+                    that it is a monstrous thing that one is great by something that is small. Would
+                    you not be afraid of this?</q><milestone ed="P" unit="para"/>And Cebes
+                    laughed and said, <q type="spoken">Yes, I should.</q><milestone ed="P" unit="para"/><q type="spoken">Then,</q> he continued, <q type="spoken">you would be afraid to say that ten
+                    is more than eight by two and that this is the reason it is more. You would say
+                    it is more by number and by reason of number; and a two cubit measure is greater
+                    than a one-cubit measure not by half but by magnitude, would you not? For you
+                    would have the same fear.</q><milestone ed="P" unit="para"/><q type="spoken">Certainly,</q> said he.<milestone ed="P" unit="para"/><q type="spoken">Well,
+                    then, if one is added to one 
+         
+         <milestone unit="section" resp="Stephanus" n="101c"/>
+            or if one is
+                    divided, you would avoid saying that the addition or the division is the cause
+                    of two? You would exclaim loudly that you know no other way by which any thing
+                    can come into existence than by participating in the proper essence of each
+                    thing in which it participates, and therefore you accept no other cause of the
+                    existence of two than participation in duality, and things which are to be two
+                    must participate in duality, and whatever is to be one must participate in
+                    unity, and you would pay no attention to the divisions and additions and other
+                    such subtleties, leaving those for wiser men to explain. You would distrust
+                        
+         
+         <milestone unit="section" resp="Stephanus" n="101d"/>
+            your inexperience and would be afraid,
+                    as the saying goes, of your own shadow; so you would cling to that safe
+                    principle of ours and would reply as I have said. And if anyone attacked the
+                    principle, you would pay him no attention and you would not reply to him until
+                    you had examined the consequences to see whether they agreed with one another or
+                    not; and when you had to give an explanation of the principle, you would give it
+                    in the same way by assuming some other principle which seemed to you the best of
+                    the higher ones, and so on until 
+         
+         <milestone unit="section" resp="Stephanus" n="101e"/>
+            you reached
+                    one which was adequate. You would not mix things up, as disputants do, in
+                    talking about the beginning and its consequences, if you wished to discover any
+                    of the realities; for perhaps not one of them thinks or cares in the least about
+                    these things.
+                    
+                   They are so clever that they succeed in being well pleased with
+                    themselves even when they mix everything up; <milestone unit="page" resp="Stephanus" n="102"/>
+            
+         
+         <milestone unit="section" resp="Stephanus" n="102a"/>
+            but if you are a philosopher, I think
+                    you will do as I have said.</q></said></p></div>
+                            
+</div>
+</body>
+</text>
+</TEI>

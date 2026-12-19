@@ -1,0 +1,48 @@
+id: euclid-data-prop65
+title: If a triangle has a given acute angle, does the defect of the square on the opposite side from the squares on the containing sides have a given ratio to the triangle?
+statement: "For two triangles with the same acute angle at A, (AB^2 + AC^2 - BC^2) : area is the same."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 65 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 65 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν τρίγωνον ὀξεῖαν ἔχῃ γωνίαν δεδομένην, ᾧ
+    ἔλασσον δύναται ἡ τὴν ὀξεῖαν γωνίαν ὑποτείνουσα
+    2. τῶν] τῆς b. Δb, ΒΓ] ΓΒΑ b. ΑΒΓ] ΑΓ b. 3.
+    ἕξει] ἔχει b. 4. ἡ ὑπὸ τῶν ABΓ γωνία b. καί] καὶ ἡ
+    ἐφεξῆς ἄρα b. 5. τῶν (utrumque)] τῆς b. ἔστιν v. 6.
+    ΑΔ, ΔΒ P (ΑΔ in fine, ΔΒ init. lin) Vat.; ΑΔΒ Vat. m. 2.
+    καί] om. Vat. 8. ΑΔ] ΒΔ b. ΔΒ] Δ b. Post δο-
+    θείς add. ἐστιν P. ἐστιν] om. b. 10. τοῦ] τό b. τῶν(alt.)]
+    om. Vat., add. m. 2. 11. ΔΒ, ΒΓ] ΑΒΓ b. 12. καί)
+    ὥστε καί b. τοῦ] τό b. ΔΒ] ΔΑ b. ἄρα] om. b. τό]
+    τὸ δίς b. 13. ΑΔ] ΔΑ b ΒΓ| Γ om. b. λόγος — 14.
+    ΒΓ] om. b 13. ΔΑ] ΑΔ v. 15. ΔΒΓ] ΔΑ, ΒΓ b.
+
+     [pb 120]
+    πλευρὰ τῶν τὴν ὀξεῖαν γωνίαν περιεχουσῶν πλευρῶν,
+    ἐκεῖνο τὸ χωρίον πρὸς τὸ τρίγωνον λόγον ἕξει δεδομ …
+  translation: If a triangle have an acute angle given, the area by which the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle will have to the triangle a given ratio.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 65 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c34_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c34
+  resolution: OldestOpen.Listed.r2u03.c34_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u03.c34_equiv)."

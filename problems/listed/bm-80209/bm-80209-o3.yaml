@@ -1,0 +1,32 @@
+id: bm-80209-o3
+title: If a square has side 20, what is its dividing line (diagonal)?
+statement: No positive rational d has d^2 = 20^2 + 20^2; the only positive real one is 20 times the square root of 2.
+kind: find
+date:
+  earliest: -1700
+  latest: -1595
+  note: Composition date of the text (catalog bm-80209). Attributed to Sippar by CDLI; Friberg and Al-Rawi (2016, ch. 9) treat it among the Group 6 texts from late Old Babylonian Sippar. Goetze's 'group 6', which Høyrup locates in all probability at Sippar and dates later than the southern groups; Høyrup places the Sippar texts in the late 17th century …
+source:
+  text: bm-80209
+  author: null
+  work: BM 80209, Old Babylonian catalogue text with problems on squares and circles
+  locus: obv. 3
+  citation: "BM 80209, Old Babylonian catalogue text with problems on squares and circles, obv. 3. Edition named in the catalog: Pinches, T. G. (copies). Cuneiform Texts from Babylonian Tablets in the British Museum 44. London: British Museum, 1963, no. 39."
+  witness: The tablet itself.
+  original: o 3. [šum-ma] 20 im-ta-har DAL mi-nu-um
+  translation: If it squares 20 (each side), what is the dividing line?
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: diagonal is 20 times root 2 (first reader: catalogue problem without solution) Checked in Lean (OldestOpen.Listed.r1u02.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u02.c30
+  resolution: OldestOpen.Listed.r1u02.c30_true
+  fidelity: failed
+  reading: as-written
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The answer is not a rational (finite sexagesimal) number. Fidelity: only one of the two formalizers put this into Lean. main only (blind gives no Lean for question-only lines); main fixes the answer set (rational set empty, real set {20*sqrt2}) Fidelity: the independent statement differs. Differs: both say the positive real diagonal of a square of side 20 is 20√2, but main also asserts that no positive rational d has d^2 = 20^2+20^2; blind has no such clause. Same answer and place value. The source asks only for the diagonal, which both give; main's rational clause is an addition."

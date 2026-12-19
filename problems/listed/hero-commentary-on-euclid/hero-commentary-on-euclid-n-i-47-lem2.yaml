@@ -1,0 +1,49 @@
+id: hero-commentary-on-euclid-n-i-47-lem2
+title: If three lines through one point cross two parallels, and one bisects the segment on one parallel, does it bisect the other?
+statement: "Let ab and gd be distinct parallel lines (g not on ab), ad and bg crossing at h strictly between their ends, and a third line through h meeting ab at e and gd at z with h between e and z. Then: if hd < ah then hg < bh; if ah = hd then bh = hg; if ah < hd then bh < hg; and if gz = zd then ae = eb."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 80.1-81.24
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 80.1-81.24. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Intentio secunda. Si tres limee inter duas lineas ab
+    et gd pertransierint, que sini equidistantes, sese supra
+    unum punctum secantes, sicut linee ad, bg, ez se supra
+    punctum h secant, ergo si linea 93 fuerit equalis linee zd,
+
+    $linea ae erit equalis linee eb, quod etiam alia prius affe-
+    rendo explanabo: Cum fuerit linea ah maior linea hd,
+    tune linea bh erit maior linea hg; et si fuerit equalis ei,
+
+    k α
+    ] I"
+    ergo ipsa erit equalis ei; et si fuerit minor ea, tunc ipsa
+    erit minor ea. Ponam itaque, ut ah sit maior hd: dico
+    ioigitur, quod bA est minor hg. Quod si nom fuerit maior
+    ea, ergo erit aut equalis ei, aut minor ea. Pomam ergo,
+    ut sit ei equalis, et protraham bd usque ad m, donee sci-
+    licet …
+  translation: "The second proposition. If three lines pass between two lines ab and gd which are parallel, cutting one another at one point, as the lines ad, bg, ez cut at the point h, then if the line gz is equal to the line zd, the line ae will be equal to the line eb; which I will explain after first bringing in other things: when the line ah is greater than the line hd, then the line bh will be greater than the line hg; and if it is equal to it, it will be equal to it; and if less, less."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 80.1-81.24). Checked in Lean (OldestOpen.Listed.r4u05.c44_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u05.c44
+  resolution: OldestOpen.Listed.r4u05.c44_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The manuscript's 'I say that bh is less than hg' inside the proof contradicts its own enunciation and conclusion ('so it is greater'); the enunciation is stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u05.c44_equiv)."

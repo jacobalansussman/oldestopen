@@ -1,0 +1,35 @@
+id: euclid-data-prop29
+title: Is a straight line drawn at a given point on a line given in position, making a given angle, given in position?
+statement: If m is given in position, C on m is constructible, B is a point of m other than C, D != C, the angle BCD lies strictly between 0 and two right angles and equals an angle of constructible points, then the line CD is given in position.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 29 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 29 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν πρὸς θέσει δεδομένῃ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ
+    σημείῳ δεδομένῳ εὐθεῖα γραμμὴ ἀχθῇ δεδομένην ποι-
+    οῦσα γωνίαν, δέδοται ἡ ἀχθεῖσα τῇ θέσει.
+  translation: If to a straight line given in position, and at a given point on it, a straight line is drawn making a given angle, the line drawn is given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 29 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u02.c48_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u02.c48
+  resolution: OldestOpen.Listed.r2u02.c48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Given in position = constructible; both lines making the angle with the given line are constructible, so no side needs to be fixed. Fidelity: the independent statement differs (the checker judged the faithful side to be: main). R12: main reads 'given' by Data defs. 1-2/4 (constructible from the given points; ratio of constructible lengths); blind reads it as 'determined by the parameters', which is not the Data definition Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u02.c48_equiv)."

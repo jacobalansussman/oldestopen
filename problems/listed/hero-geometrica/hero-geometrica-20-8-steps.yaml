@@ -1,0 +1,32 @@
+id: "hero-geometrica-20-8-steps"
+title: "Working: Segment greater than a semicircle with base 20, height 30: small segment height 100/30 = 3 1/3 …"
+statement: "Each of these steps, as the text states it, holds: (1) 10 x 10 = 100, : 30 = 3 1/3 [10*10/30 = 3 + 1/3] (20.8); (2) 30 + 3 1/3 = 33 1/3 [30 + 10/3 = 33 + 1/3] (20.8)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "20.8-12 (p. 368-372)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 20.8-12 (p. 368-372). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es**) sei ein Abschnitt  Ein anderer Abschnitt\n  größer als ein Halbkreis mit größer als ein Halbkreis, des-\n  der Grundlinie = 20 Fuß,  sen Grundlinie = 20 Schoi-\n  der Senkrechten aber oder  nien, die Senkrechte aber =\n  der Höhe = 30 Fuß; zu fin- a 30 Schoinien ; zu finden seinen\n  den dessen Flächeninhalt. Ich Flächeninhalt. Mache so: da er\n  mache so: da er größer ist  größer ist als der Halbkreis,\n  als ein Halbkreis, ergänze  ergänze den Kreis; so wirst\n  ich den Kreis und finde die  du die Höhe der Senkrechten\n  Höhe deskleineren Abschnitts  des kleineren Abschnitts fin-\n  so: 22« Grundlinie — 10 Fu,  den. Nimm i >< Grundlinie\n  10:5«-10 — 100, 100 : 30  — 10, 10 »« 10 — 100, 100\n  d …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r128_steps_true)."
+  year: null
+  note: "Problem: Segment greater than a semicircle with base 20, height 30: small segment height 100/30 = 3 1/3, diameter 33 1/3; circle about 873 ...; small segment about 46 ...; arcs by the same rules."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r128_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r128_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "fractions largely garbled in OCR Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

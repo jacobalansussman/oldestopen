@@ -1,0 +1,39 @@
+id: euclid-conics-con-3b
+title: If N:M is as AZ squared to AK squared, the ordinates drawn from the section to DZ parallel to AE are equal in square to rectangles applied to a line equal to N, with widths the segments cut off toward D?
+statement: For a focus-directrix parabola with latus rectum M=2p, diameter through Delta, A on the parabola with ordinate AZ (parallel to the tangent at Delta) and perpendicular AK to the diameter, if N*AK^2 = M*AZ^2 then every ordinate QV to that diameter satisfies QV^2 = N*Delta V.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-conics). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-conics
+  author: Euclid
+  work: Euclid, Conics (lost)
+  locus: Archimedes, Con. et sph. 3 (fr. 13)
+  citation: "Euclid, Conics (lost), Archimedes, Con. et sph. 3 (fr. 13). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: "Pappus, Collection VII (c. 320 CE): 'The four books of Euclid's Conics were completed by Apollonius, who added four more'; also Apollonius, Conics I preface (c. 200 BCE), on Euclid's incomplete synthesis of the three- and four-line locus."
+  original: |-
+    Ὃν δὴ λόγον ἔχει τὸ τετράγωνον τὸ
+     ἀπὸ τᾶς ΑΖ ποτὶ τὸ
+     τετράγωνον τὸ ἀπὸ τᾶς ΑΚ, τοῦτον ἐχέτω ἁ Ν ποτὶ τὰν Μ. αἱ δὴ ἀπὸ τᾶς
+     τομᾶς ἐπὶ τὰν ∠Ζ ἀγόμεναι παρὰ τὰν ΑΕ δύνανται τὰ παρὰ τὰν ἴσαν τᾷ
+     Ν παραπίπτοντα
+     πλάτος ἔχοντα, ἃς αὐταὶ ἀπολαμβάνοντι ἀπὸ
+     τᾶς ∠ ποτὶ τὸ ∠ πέρας. δέδεικται γὰρ ἐν τοῖς κωνικοῖς.
+  translation: '"As the square on AZ is to the square on AK, let N be to M. Then the lines drawn from the section to ΔZ parallel to AE are equal in square to the rectangles applied to a line equal to N, having as width the lines they cut off from Δ toward the end Δ. For this has been shown in the conics."'
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: parameter property of the parabola for any diameter, Apollonius Conics I.49"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r2u02.c19
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main had no def; the claim (parameter of a diameter is N with N:M = AZ^2:AK^2) is statable from the proposition's figure, so main takes the blind statement (R13); not yet proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r2u02.c19_equiv)."

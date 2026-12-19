@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Χαρμίδης</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1903</date>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb03platuoft/page/136/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+	
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person xml:id="Σωκράτης">
+			<persName>Σωκράτης</persName>
+		</person>
+	</particDesc>
+</profileDesc>
+		
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-06-06" who="Lisa Cerrato">EpiDoc and CTS conversion.</change>
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+     <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): Plato, Charmides 165a-166e (J. Burnet, Platonis Opera vol. III, Oxford 1903), the Perseus sections 165-166, copied verbatim from canonical-greekLit data/tlg0059/tlg018/tlg0059.tlg018.perseus-grc2.xml. The catalogued passage is 165e-166a: logistic is the science of the odd and the even, how they stand in multitude to themselves and to each other. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 104-106 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg018.perseus-grc2"> 
+			<div n="urn:cts:greekLit:tlg0059.tlg018.perseus-grc2" type="edition" xml:lang="grc"> 
+<!-- source lines 328-364 -->
+			<div type="textpart" subtype="section" resp="perseus" n="165">
+				<p><said who="#Σωκράτης" rend="merge">
+					αἰνιγματωδέστερον δὲ δή, ὡς μάντις, λέγει· τὸ γὰρ Γνῶθι σαυτόν καὶ τὸ Σωφρόνει ἔστιν 
+				
+<milestone n="165" unit="page"/><milestone unit="section" resp="Stephanus" n="165a"/> μὲν ταὐτόν, ὡς τὰ γράμματά φησιν καὶ ἐγώ, τάχα δʼ ἄν τις οἰηθείη ἄλλο εἶναι, ὃ δή μοι δοκοῦσιν παθεῖν καὶ οἱ τὰ ὕστερον γράμματα ἀναθέντες, τό τε μηδὲν ἄγαν καὶ τὸ Ἐγγύη πάρα δʼ ἄτη. καὶ γὰρ οὗτοι συμβουλὴν ᾠήθησαν εἶναι τὸ Γνῶθι σαυτόν, ἀλλʼ οὐ τῶν εἰσιόντων <del>ἕνεκεν</del> ὑπὸ τοῦ θεοῦ πρόσρησιν· εἶθʼ ἵνα δὴ καὶ σφεῖς μηδὲν ἧττον συμβουλὰς χρησίμους ἀναθεῖεν, ταῦτα γράψαντες ἀνέθεσαν. οὗ δὴ οὖν ἕνεκα λέγω, ὦ Σώκρατες, ταῦτα πάντα, τόδʼ ἐστίν· τὰ μὲν  <milestone unit="section" resp="Stephanus" n="165b"/> ἔμπροσθέν σοι πάντα ἀφίημι—ἴσως μὲν γάρ τι σὺ ἔλεγες περὶ αὐτῶν ὀρθότερον, ἴσως δʼ ἐγώ, σαφὲς δʼ οὐδὲν πάνυ ἦν ὧν ἐλέγομεν—νῦν δʼ ἐθέλω τούτου σοι διδόναι λόγον, εἰ μὴ ὁμολογεῖς σωφροσύνην εἶναι τὸ γιγνώσκειν αὐτὸν ἑαυτόν. 
+<milestone unit="para" ed="P"/>ἀλλʼ, ἦν δʼ ἐγώ, ὦ Κριτία, σὺ μὲν ὡς φάσκοντος ἐμοῦ εἰδέναι περὶ ὧν ἐρωτῶ προσφέρῃ πρός με, καὶ ἐὰν δὴ βούλωμαι, ὁμολογήσοντός σοι· τὸ δʼ οὐχ οὕτως ἔχει, ἀλλὰ ζητῶ γὰρ μετὰ σοῦ ἀεὶ τὸ προτιθέμενον διὰ τὸ μὴ αὐτὸς  <milestone unit="section" resp="Stephanus" n="165c"/> εἰδέναι. σκεψάμενος οὖν ἐθέλω εἰπεῖν εἴτε ὁμολογῶ εἴτε μή. ἀλλʼ ἐπίσχες ἕως ἂν σκέψωμαι. 
+<milestone unit="para" ed="P"/>σκόπει δή, ἦ δʼ ὅς. 
+<milestone unit="para" ed="P"/>καὶ γάρ, ἦν δʼ ἐγώ, σκοπῶ. εἰ γὰρ δὴ γιγνώσκειν γέ τί ἐστιν ἡ σωφροσύνη, δῆλον ὅτι ἐπιστήμη τις ἂν εἴη καὶ τινός· ἢ οὔ; 
+<milestone unit="para" ed="P"/>ἔστιν, ἔφη, ἑαυτοῦ γε. 
+<milestone unit="para" ed="P"/>οὐκοῦν καὶ ἰατρική, ἔφην, ἐπιστήμη ἐστὶν τοῦ ὑγιεινοῦ; 
+<milestone unit="para" ed="P"/>πάνυ γε. 
+<milestone unit="para" ed="P"/>εἰ τοίνυν με, ἔφην, ἔροιο σύ· <q>ἰατρικὴ ὑγιεινοῦ ἐπιστήμη οὖσα τί ἡμῖν χρησίμη ἐστὶν καὶ τί ἀπεργάζεται,</q>  <milestone unit="section" resp="Stephanus" n="165d"/> εἴποιμʼ ἂν ὅτι οὐ σμικρὰν ὠφελίαν· τὴν γὰρ ὑγίειαν καλὸν ἡμῖν ἔργον ἀπεργάζεται, εἰ ἀποδέχῃ τοῦτο. 
+<milestone unit="para" ed="P"/>ἀποδέχομαι. 
+<milestone unit="para" ed="P"/>καὶ εἰ τοίνυν με ἔροιο τὴν οἰκοδομικήν, ἐπιστήμην οὖσαν τοῦ οἰκοδομεῖν, τί φημι ἔργον ἀπεργάζεσθαι, εἴποιμʼ ἂν ὅτι οἰκήσεις· ὡσαύτως δὲ καὶ τῶν ἄλλων τεχνῶν. χρὴ οὖν καὶ σὲ ὑπὲρ τῆς σωφροσύνης, ἐπειδὴ φῂς αὐτὴν ἑαυτοῦ ἐπιστήμην εἶναι, ἔχειν εἰπεῖν ἐρωτηθέντα, <q>ὦ Κριτία, σωφροσύνη,  <milestone unit="section" resp="Stephanus" n="165e"/> ἐπιστήμη οὖσα ἑαυτοῦ, τί καλὸν ἡμῖν ἔργον ἀπεργάζεται καὶ ἄξιον τοῦ ὀνόματος;</q> ἴθι οὖν, εἰπέ. 
+<milestone unit="para" ed="P"/>ἀλλʼ, ὦ Σώκρατες, ἔφη, οὐκ ὀρθῶς ζητεῖς. οὐ γὰρ ὁμοία αὕτη πέφυκεν ταῖς ἄλλαις ἐπιστήμαις, οὐδέ γε αἱ ἄλλαι ἀλλήλαις· σὺ δʼ ὡς ὁμοίων οὐσῶν ποιῇ τὴν ζήτησιν.</said></p></div> 
+			
+			<div type="textpart" subtype="section" resp="perseus" n="166">
+				<p><said who="#Σωκράτης" rend="merge">ἐπεὶ λέγε μοι, ἔφη, τῆς λογιστικῆς τέχνης ἢ τῆς γεωμετρικῆς τί ἐστιν τοιοῦτον ἔργον οἷον οἰκία οἰκοδομικῆς ἢ ἱμάτιον ὑφαντικῆς ἢ ἄλλα τοιαῦτʼ ἔργα, ἃ πολλὰ ἄν τις ἔχοι πολλῶν τεχνῶν 
+
+<milestone n="166" unit="page"/><milestone unit="section" resp="Stephanus" n="166a"/> δεῖξαι; ἔχεις οὖν μοι καὶ σὺ τούτων τοιοῦτόν τι ἔργον δεῖξαι; ἀλλʼ οὐχ ἕξεις. 
+<milestone unit="para" ed="P"/>καὶ ἐγὼ εἶπον ὅτι ἀληθῆ λέγεις· ἀλλὰ τόδε σοι ἔχω δεῖξαι, τίνος ἐστὶν ἐπιστήμη ἑκάστη τούτων τῶν ἐπιστημῶν, ὃ τυγχάνει ὂν ἄλλο αὐτῆς τῆς ἐπιστήμης. οἷον ἡ λογιστική ἐστίν που τοῦ ἀρτίου καὶ τοῦ περιττοῦ, πλήθους ὅπως ἔχει πρὸς αὑτὰ καὶ πρὸς ἄλληλα· ἦ γάρ; 
+<milestone unit="para" ed="P"/>πάνυ γε, ἔφη. 
+<milestone unit="para" ed="P"/>οὐκοῦν ἑτέρου ὄντος τοῦ περιττοῦ καὶ ἀρτίου αὐτῆς τῆς λογιστικῆς; 
+<milestone unit="para" ed="P"/>πῶς δʼ οὔ;  <milestone unit="section" resp="Stephanus" n="166b"/>  
+<milestone unit="para" ed="P"/>καὶ μὴν αὖ ἡ στατικὴ τοῦ βαρυτέρου τε καὶ κουφοτέρου σταθμοῦ ἐστιν στατική· ἕτερον δέ ἐστιν τὸ βαρύ τε καὶ κοῦφον τῆς στατικῆς αὐτῆς. συγχωρεῖς; 
+<milestone unit="para" ed="P"/>ἔγωγε. 
+<milestone unit="para" ed="P"/>λέγε δή, καὶ ἡ σωφροσύνη τίνος ἐστὶν ἐπιστήμη, ὃ τυγχάνει ἕτερον ὂν αὐτῆς τῆς σωφροσύνης; 
+<milestone unit="para" ed="P"/>τοῦτό ἐστιν ἐκεῖνο, ἔφη, ὦ Σώκρατες· ἐπʼ αὐτὸ ἥκεις ἐρευνῶν τὸ ᾧ διαφέρει πασῶν τῶν ἐπιστημῶν ἡ σωφροσύνη· σὺ δὲ ὁμοιότητά τινα ζητεῖς αὐτῆς ταῖς ἄλλαις. τὸ δʼ οὐκ  <milestone unit="section" resp="Stephanus" n="166c"/> ἔστιν οὕτως, ἀλλʼ αἱ μὲν ἄλλαι πᾶσαι ἄλλου εἰσὶν ἐπιστῆμαι, ἑαυτῶν δʼ οὔ, ἡ δὲ μόνη τῶν τε ἄλλων ἐπιστημῶν ἐπιστήμη ἐστὶ καὶ αὐτὴ ἑαυτῆς. καὶ ταῦτά σε πολλοῦ δεῖ λεληθέναι, ἀλλὰ γὰρ οἶμαι ὃ ἄρτι οὐκ ἔφησθα ποιεῖν, τοῦτο ποιεῖς· ἐμὲ γὰρ ἐπιχειρεῖς ἐλέγχειν, ἐάσας περὶ οὗ ὁ λόγος ἐστίν. 
+<milestone unit="para" ed="P"/>οἷον, ἦν δʼ ἐγώ, ποιεῖς ἡγούμενος, εἰ ὅτι μάλιστα σὲ ἐλέγχω, ἄλλου τινὸς ἕνεκα ἐλέγχειν ἢ οὗπερ ἕνεκα κἂν  <milestone unit="section" resp="Stephanus" n="166d"/> ἐμαυτὸν διερευνῴμην τί λέγω, φοβούμενος μή ποτε λάθω οἰόμενος μέν τι εἰδέναι, εἰδὼς δὲ μή. καὶ νῦν δὴ οὖν ἔγωγέ φημι τοῦτο ποιεῖν, τὸν λόγον σκοπεῖν μάλιστα μὲν ἐμαυτοῦ ἕνεκα, ἴσως δὲ δὴ καὶ τῶν ἄλλων ἐπιτηδείων· ἢ οὐ κοινὸν οἴει ἀγαθὸν εἶναι σχεδόν τι πᾶσιν ἀνθρώποις, γίγνεσθαι καταφανὲς ἕκαστον τῶν ὄντων ὅπῃ ἔχει; 
+<milestone unit="para" ed="P"/>καὶ μάλα, ἦ δʼ ὅς, ἔγωγε, ὦ Σώκρατες. 
+<milestone unit="para" ed="P"/>θαρρῶν τοίνυν, ἦν δʼ ἐγώ, ὦ μακάριε, ἀποκρινόμενος τὸ ἐρωτώμενον ὅπῃ σοι φαίνεται, ἔα χαίρειν εἴτε Κριτίας ἐστὶν  <milestone unit="section" resp="Stephanus" n="166e"/> εἴτε Σωκράτης ὁ ἐλεγχόμενος· ἀλλʼ αὐτῷ προσέχων τὸν νοῦν τῷ λόγῳ σκόπει ὅπῃ ποτὲ ἐκβήσεται ἐλεγχόμενος. 
+<milestone unit="para" ed="P"/>ἀλλά, ἔφη, ποιήσω οὕτω· δοκεῖς γάρ μοι μέτρια λέγειν. 
+<milestone unit="para" ed="P"/>λέγε τοίνυν, ἦν δʼ ἐγώ, περὶ τῆς σωφροσύνης πῶς λέγεις; 
+<milestone unit="para" ed="P"/>λέγω τοίνυν, ἦ δʼ ὅς, ὅτι μόνη τῶν ἄλλων ἐπιστημῶν αὐτή τε αὑτῆς ἐστιν καὶ τῶν ἄλλων ἐπιστημῶν ἐπιστήμη. 
+<milestone unit="para" ed="P"/>οὐκοῦν, ἦν δʼ ἐγώ, καὶ ἀνεπιστημοσύνης ἐπιστήμη ἂν εἴη, εἴπερ καὶ ἐπιστήμης; 
+<milestone unit="para" ed="P"/>πάνυ γε, ἔφη. </said></p></div>
+				
+</div>
+</body>
+</text>
+</TEI>

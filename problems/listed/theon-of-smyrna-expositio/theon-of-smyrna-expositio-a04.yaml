@@ -1,0 +1,47 @@
+id: theon-of-smyrna-expositio-a04
+title: Do the numbers from the monad, increasing by equal excess, diminish their ratios?
+statement: "For every n >= 1: (n+1) - n = 1, (n+1)/n = 1 + 1/n, and (n+2)/(n+1) < (n+1)/n."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.22-23 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.22-23 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    ἑπόμενοι τούτοις ὅροι ἀπὸ μονάδος ἐκτιθέμενοι τὰ αὐτὰ
+    αὔξονται μὲν τῇ ἴσῃ ὑπεροχῇ· μονάδι γὰρ ἕκαστος αὐ-
+    τῶν τοῦ προτέρου πλεονάζει· αὐξόμενοι δὲ τοὺς λόγους
+
+     τῆς πρὸς ἀλλήλους σχέσεως αὐτῶν μειοῦσιν. οἷον ἐκτε-
+    θέντων ἀριθμῶν αʹβʹ γʹ δ εʹ Ϛʹ ὁ μὲν τῆς δυάδος λόγος
+    πρὸς τὴν μονάδα ἐστὶ διπτλάσιος, ὁ δὲ τῆς τριάδος πρὸς
+    τὴν δυάδα ἡμιόλιος, ὁ δὲ τῆς τετράδος πρὸς τὴν τριάδα
+    ἐπίτριτος, ὁ δὲ τῆς πεντάδος πρὸς τὴν τετράδα ἐπιτέ.
+
+     ταρτος, ὁ δὲ τῆς ἑξάδος πρὸς τὴν πεντάδα ἐπίπεμπτος.
+    ἔστι δʼ ἐλάττων λόγος ὁ μὲν ἐπίπεμπτος τοῦ ἐπιτετάρτου,
+    5 Ἀριστοτέλης: ed. Berol.. fr 194 Rose Arist. pseudepigr.
+    fr. 184. Heitz fragm. Aristot. 115. cf. Zeller Ι p. 368, 4. II
+    22 p. 48 πυθαγορικῶ: ω corr ex ων ut v …
+  translation: "The terms set out from the monad increase by an equal excess, each exceeding the previous by a unit, but increasing they diminish the ratios to one another: 2 to 1 is double, 3 to 2 sesquialter, 4 to 3 sesquitertian, 5 to 4 sesquiquartan, 6 to 5 sesquiquintan; the sesquiquintan is less than the sesquiquartan, that than the sesquitertian, that than the sesquialter, that than the double; and the same for the remaining numbers."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (n+1)/n decreases in n Checked in Lean (OldestOpen.Listed.r3u41.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c28
+  resolution: OldestOpen.Listed.r3u41.c28_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c28_equiv)."

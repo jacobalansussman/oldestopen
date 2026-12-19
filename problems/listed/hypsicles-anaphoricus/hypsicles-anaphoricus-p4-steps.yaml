@@ -1,0 +1,32 @@
+id: "hypsicles-anaphoricus-p4-steps"
+title: "Working: At Alexandria (longest to shortest day 7:5), find the rising time of each zodiac sign in temporal …"
+statement: "Each of these steps, as the text states it, holds: (1) 7 ad 5; 360; 210 [360*7/(7+5) = 210] (p.14); (2) 150 [360*5/(7+5) = 150] (p.14); (3) 105 [210/2 = 105] (p.14); (4) 75 [150/2 = 75] (p.15); (5) 30 [105 - 75 = 30] (p.17); (6) quadratum a dimidio 9 [(6/2)^2 = 9] (p.17); (7) nona pars 30 est 3, 20 [30/9 = 3+20/60] (p.17); (8) tertia pars 105 est 35 [105/3 = 35] (p.18); (9) 25 [75/3 = 25] (p.18); (10) Aries 21, 40 [25 - (3+20/60) = 21+40/60] (p.18); (11) Gemini 28, 20 [25 + (3+20/60) = 28+20/60] (p.18); (12) Cancer 31, 40 [28+20/60 + 3+20/60 = 31+40/60] (p.18); (13) Virgo 38, 20 [35 + 3+20/60 = 38+20/60] (p.18)."
+kind: "yes-no"
+date:
+  earliest: -175
+  latest: -120
+  note: "Composition date of the text (catalog hypsicles-anaphoricus). Dated with Hypsicles (c. 190-120 BCE per MacTutor). Heath doubted whether the treatise as transmitted is by Hypsicles himself."
+source:
+  text: "hypsicles-anaphoricus"
+  author: "Hypsicles of Alexandria (attributed)"
+  work: "Hypsicles, Anaphoricus (On Rising-Times)"
+  locus: "Prop. IV, Mentel p. 13-18"
+  citation: "Hypsicles, Anaphoricus (On Rising-Times), Prop. IV, Mentel p. 13-18. Edition named in the catalog: Manitius, K. Des Hypsikles Schrift Anaphorikos nach Ueberlieferung und Inhalt kritisch behandelt. Dresden, 1888."
+  witness: "Byzantine manuscripts of the 'Little Astronomy' collection (including Vatican, Vat. gr. 204, 10th century); an Arabic translation exists."
+  original: "diem rationem habet vt 7, ad 5. &: cft ma¬\nximus dies tempus quo femicirculus poft\nCapricornum afcendit 5 hoc eft<^»iA. Bre-\nuiflTim^ vero dici tempus quo femicirculus\npoft Capricornum afeendit, hoc eft A, A\nI gitur tempus afccnfionis femicirculi  fi,\nA,ad tempus afccnfionis femicirculi A, ct,\n  rationem habet quam y^ad/. At circu¬\nlus integer afeendit in temporalibus par¬\ntibus 3V0'. Igitur femicirculus c^, A, af\ncendit in temporalibys partibus xio. fe¬\nmicirculus vero A,ct,  in temporalibus\npartibus ijo.atvero quadrans,<^M,asquali\ntempore afeendit ac quadrans n A. C^a-\ndrans vero Act jcquali tempore afeendit,\nac quadrans ct  asqualiter enim diftant\nab asquinodiali. Igitur quadrans  , af-\nc …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HypsiclesAnaphoricus.r007_steps_true)."
+  year: null
+  note: "Problem: At Alexandria (longest to shortest day 7:5), find the rising time of each zodiac sign in temporal degrees, assuming rising times grow in arithmetic progression from Aries to Virgo."
+lean:
+  statement: "OldestOpen.Calc.HypsiclesAnaphoricus.r007_steps"
+  resolution: "OldestOpen.Calc.HypsiclesAnaphoricus.r007_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: temporal degrees (1/360 of a day). The second half (Libra to Pisces) repeats the values in reverse; Latin OCR reads the first of them as '31. 10'. Greek OCR unreadable. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

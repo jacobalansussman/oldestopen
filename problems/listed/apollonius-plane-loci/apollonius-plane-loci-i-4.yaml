@@ -1,0 +1,36 @@
+id: apollonius-plane-loci-i-4
+title: If one end of a line of given length and direction lies on a given line, where is the other?
+statement: For constructible lines P1Q1 and P2Q2 and a given length d > 0, one given line contains every point Y = X + t(Q2 − P2), t > 0, with X on P1Q1 and XY = d.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 664.20-23 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 664.20-23 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    20 ἐὰν εὐθείας τῷ μεγέθει δεδομένης καὶ παρά τινα θέ-
+    21 σει δεδομένην εὐθεῖαν ἠγμένης τὸ ἓν πέρας ἅπτηται θέσει
+    22 δεδομένης εὐθείας, ἅψεται καὶ τὸ ἕτερον εὐθείας θέσει
+    23 δεδομένης·
+  translation: If of a straight line given in magnitude and drawn parallel to some straight line given in position one end touches a straight line given in position, the other will also touch a straight line given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: translation of a line is a parallel line Checked in Lean (OldestOpen.Listed.r3u23.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u23.c21
+  resolution: OldestOpen.Listed.r3u23.c21_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c21_equiv).'

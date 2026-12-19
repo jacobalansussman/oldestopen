@@ -1,0 +1,51 @@
+id: euclid-i-prop-48
+title: If the square on one side of a triangle equals the squares on the other two, is the angle they contain right?
+statement: |
+  Let ABC be a triangle and let BDEC, BFGA and AHKC be squares described on BC, BA and AC (each a four-sided figure
+  with that side as one of its sides, all four sides equal and all four angles right, lying on either side of it).
+  If the square on BC is equal in area to the squares on BA and AC taken together, then the angle BAC, contained by
+  BA and AC, is a right angle.
+caveat: |
+  Stated with areas of squares; equivalent to the length form: if BC² = BA² + AC², then the angle BAC is right.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.48"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 48, enunciation, ll. 1-4 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.48); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.48."
+  witness: null
+  original: |
+    ἐὰν τριγώνου τὸ ἀπὸ μιᾶς τῶν πλευρῶν τετράγωνον ἴσον ᾖ τοῖς ἀπὸ τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν
+    τετραγώνοις, ἡ περιεχομένη γωνία ὑπὸ τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν ὀρθή ἐστιν.
+  translation: |
+    If in a triangle the square on one of the sides be equal to the squares on the remaining two sides of the
+    triangle, the angle contained by the remaining two sides of the triangle is right.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    As in I.47, "in area" and "taken together" gloss "equal" said of figures and the plural "the squares". "One of
+    the sides" is named BC; the statement covers every triangle, so this loses nothing.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.48, by I.47 and I.8 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid erects AD
+    at right angles to AC with AD equal to AB, gets DC = BC from I.47 by the unstated step that equal squares have
+    equal sides, and concludes by I.8; the proof inherits the gaps of I.47 and I.8. The Lean proof reduces the
+    areas to BC² = BA² + AC² and uses the converse direction of Mathlib's Pythagorean theorem.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop48
+  resolution: OldestOpen.Euclid.BookI.Prop48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Euclid's proof draws no squares, but the enunciation speaks of them, so they are in the statement. "For any
+  squares on the sides" in the hypothesis is the same as "for the squares": squares exist on every segment, and all
+  squares on a segment have the same area. Heiberg brackets one word (ἐστιν) in the proof.

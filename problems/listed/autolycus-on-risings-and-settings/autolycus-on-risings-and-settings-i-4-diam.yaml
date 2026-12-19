@@ -1,0 +1,35 @@
+id: autolycus-on-risings-and-settings-i-4-diam
+title: Do diametrically opposite points of the zodiac rise and set together?
+statement: "For any family of rotations, horizon normal n and unit point p on a great circle orthogonal to z: p sets at t0 iff -p rises at t0, and p rises at t0 iff -p sets at t0."
+kind: yes-no
+date:
+  earliest: -335
+  latest: -295
+  note: Composition date of the text (catalog autolycus-on-risings-and-settings). Autolycus flourished c. 310-300 BCE, an elder contemporary of Euclid (Heath, DSB).
+source:
+  text: autolycus-on-risings-and-settings
+  author: Autolycus of Pitane
+  work: Autolycus of Pitane, On Risings and Settings (two books)
+  locus: Book 1, prop. 4 (p. 62)
+  citation: "Autolycus of Pitane, On Risings and Settings (two books), Book 1, prop. 4 (p. 62). Edition named in the catalog: Hultsch, F. (ed.) Autolyci De sphaera quae movetur liber; De ortibus et occasibus libri duo. Leipzig: Teubner, 1885. Read in autolycus-de-ortibus-et-occasibus.hultsch1885.grc.xml."
+  witness: Vatican, Vat. gr. 204 (9th-10th century CE), with the other works of the 'Little Astronomy'.
+  original: |-
+    τῶν ζῳδίων κύκλου ἄστρα τὰ κατὰ διάμετρον ὄντα
+    κατὰ συζυγίαν ἀνατέλλει τε καὶ δύνει, τοῦ ἄρα Α
+    δύνοντος τὸ κατὰ διάμετρον αὐτῷ τὸ Γ ἀνατέλλει,
+  translation: Since the stars on the zodiac that are diametrically opposite rise and set in pairs, when A sets the one diametrically opposite it, Γ, rises.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: the ecliptic is a great circle and bisects the horizon (Euclid, Phaenomena) Checked in Lean (OldestOpen.Listed.r1u10.c38_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u10.c38
+  resolution: OldestOpen.Listed.r1u10.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Used as a premise inside the proof of I.4; holds for any pair of antipodal points. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main stated only setting-implies-rising with the same window; the source premise 'diametrically opposite stars rise and set in pairs' covers both rising and setting, so blind's two-way form is faithful (R4 met: 'in pairs' asserts both). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r1u10.c38_equiv)."

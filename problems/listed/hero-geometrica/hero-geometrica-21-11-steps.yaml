@@ -1,0 +1,32 @@
+id: "hero-geometrica-21-11-steps"
+title: "Working: Circle of diameter 7 in a square: the four corner pieces outside it are 49 x (1/7 + 1/14) = 10 1/2 …"
+statement: "Each of these steps, as the text states it, holds: (1) 7 x 7 = 49 [7*7 = 49] (21.11); (2) (1/7 + 1/14) x 49 = 10 1/2 [(1/7 + 1/14)*49 = 10 + 1/2] (21.11); (3) 3 x 49 = 147, 1/14 x 147 = 10 1/2 [3*49/14 = 10 + 1/2] (21.12); (4) 1/4 x 10 1/2 = 2 5/8 [(10 + 1/2)/4 = 2 + 5/8] (21.13)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "21.11-13 (p. 382)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.11-13 (p. 382). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn ein Kreis innerhalb eines Quadrats gegeben ist,  e  L\n  und der Durchmesser — 7 ist, den Flücheninhalt zu finden\n  der 4 Stücke des Quadrats außerhalb des Kreises. Mache\n  so: 7 des Durchmessers X 7 — 49, (1 -- 1)2«49 — 101;\ne  so viel wird der Flücheninhalt sein der 4 Stücke des Quadrats\n  außerhalb des Kreises.\n  Auf andere Weise.  7 des Durchmessers  »« 7 — 49,\n  3 2« 49 — 147, 1,2« 147 — 101; so viel der Flücheninhalt\n  der 4 Stücke.\n  Den Flächeninhalt aber jedes einzelnen Stücks wirst du so  uk  3\n  finden: 3 >< Durchmesser = 31, 31x34 = 121,  3x 121\n  — 365 4; u  3654 = 211; so viel der Flächeninhalt jedes\n  einzelnen Stücks."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r135_steps_true)."
+  year: null
+  note: "Problem: Circle of diameter 7 in a square: the four corner pieces outside it are 49 x (1/7 + 1/14) = 10 1/2; each 2 5/8."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r135_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r135_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

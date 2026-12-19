@@ -1,0 +1,46 @@
+id: bryson-quadrature-of-the-circle-b1
+title: Is the circle equal to the square drawn between its inscribed and circumscribed squares?
+statement: For a circle of radius r and a square of area s^2 strictly between the inscribed square (2r^2) and the circumscribed square (4r^2), s^2 = pi r^2 (false).
+kind: yes-no
+date:
+  earliest: -400
+  latest: -350
+  note: Composition date of the text (catalog bryson-quadrature-of-the-circle). Bryson was a generation younger than Antiphon, a pupil of Socrates or of Euclid of Megara.
+source:
+  text: bryson-quadrature-of-the-circle
+  author: Bryson of Heraclea
+  work: Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia)
+  locus: ps.-Alexander in SE 90 (Wallies)
+  citation: "Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia), ps.-Alexander in SE 90 (Wallies). Edition named in the catalog: Wallies, M. (ed.) Ioannis Philoponi in Aristotelis Analytica posteriora commentaria (Commentaria in Aristotelem Graeca XIII.3). Berlin, 1909."
+  witness: "Aristotle, Posterior Analytics I.9, 75b37-76a3 and Sophistical Refutations 11, 171b16-172a4 (c. 350-322 BCE); the method is described by Themistius (on An. Post. 19.11-20 Wallies), Philoponus (on An. Post. 111.20-114.17 Wallies) and the commentary on Soph. El. ascribed to Alexander (90.10-21 Wallies). That commentary is spurious: Wallies prints it as 'Alexandri quod fertur', OGL marks it '[Sp.]', and it is usually ascribed to Michael of Ephesus, so it is a 12th-century witness."
+  original: |-
+    οἰκείας ἀρχὰς τῆς γεωμετρίας. ἀλλ’ ὁ τοῦ Βρύσωνος τετραγωνισμὸς τοῦ κύκλου ἐριστικός ἐστι καὶ
+     σοφιστικός, ὅτι οὐκ ἐκ τῶν οἰκείων ἀρχῶν τῆς γεωμετρίας ἀλλ’ ἔκ τινων κοινοτέρων. τὸ γὰρ
+     περιγράφειν ἐκτὸς τοῦ κύκλου τετράγωνον καὶ ἐντὸς ἐγγράφειν ἕτερον καὶ μεταξὺ τῶν δύο
+     τετραγώνων ἕτερον τετράγωνον, εἶτα λέγειν ὅτι ὁ μεταξὺ τῶν δύο τετραγώνων κύκλος,
+
+     ὁμοίως δὲ καὶ τὸ μεταξὺ τῶν δύο τετραγώνων τετράγωνον τοῦ μὲν ἐκτὸς τετραγώνου ἐλάττονά εἰσι
+     τοῦ δὲ ἐντὸς μείζονα, τὰ δὲ τῶν αὐτῶν μείζονα καὶ ἐλάττονα ἴσα ἐστίν, ἴσος ἄρα ὁ κύκλος καὶ τὸ
+  translation: To circumscribe a square about the circle, inscribe another within, and draw a square between the two, then say that the circle between the two squares, and likewise the square between them, is less than the outer square and greater than the inner, and things greater and less than the same are equal, so the circle equals the square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: invalid inference: 8 and 9 both lie between 7 and 10 yet are unequal (ps.-Alexander) Checked in Lean (OldestOpen.Listed.r1u05.c16_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c16
+  resolution: OldestOpen.Listed.r1u05.c16_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted with r = 1, s^2 = 3, since π > 3. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind lets the outer square be any square containing the disk; the source circumscribes a square about the circle (tangent), so main is faithful; both are false. A fresh independent statement is still needed.'

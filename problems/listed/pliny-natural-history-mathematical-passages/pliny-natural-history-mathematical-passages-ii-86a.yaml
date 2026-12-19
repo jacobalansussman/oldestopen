@@ -1,0 +1,43 @@
+id: pliny-natural-history-mathematical-passages-ii-86a
+title: Is the circumference of a circle a little less than three and a seventh diameters?
+statement: "For every circle of radius r, 2r = C/3 + x*(C/3) for some 0 < x < 1/7, where C = 2*pi*r (refuted: it forces C < 3 diameters)."
+kind: yes-no
+date:
+  earliest: 77
+  latest: 79
+  note: Composition date of the text (catalog pliny-natural-history-mathematical-passages). The work was dedicated to Titus in 77 CE; Pliny died in the eruption of Vesuvius in 79.
+source:
+  text: pliny-natural-history-mathematical-passages
+  author: Gaius Plinius Secundus (Pliny the Elder)
+  work: Pliny the Elder, Natural History, mathematical and astronomical passages (mainly Book II)
+  locus: NH II.86
+  citation: "Pliny the Elder, Natural History, mathematical and astronomical passages (mainly Book II), NH II.86. Edition named in the catalog: Mayhoff, K. and L. von Jan (eds.) C. Plini Secundi Naturalis historiae libri XXXVII. Leipzig: Teubner, 1892-1909."
+  witness: Medieval manuscripts from the Carolingian period onward, with some older fragments of other books; the oldest witness of Book II has not been identified for this entry.
+  original: |-
+    constet animo. [section 86] nam cum CCCLX et fere sex partibuspartibus om.FRd1T.huc transpos.patere circulum per quem meat P
+    orbis solis ex circuitu eius patere appareat circulum, per
+    quem meatcirculum — meat D, semperque dimetiens tertiam partem ambitus
+    ettertiae paulo minus septimam colligat, apparet dempta
+  translation: Since the circle along which the sun's orb moves extends about 366 parts, and the diameter always takes a third of the circumference and a little less than a seventh of the third ...
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: Archimedes, Measurement of a Circle 3 (pi < 3 1/7) Checked in Lean (OldestOpen.Listed.r3u32.c28_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u32.c28
+  resolution: OldestOpen.Listed.r3u32.c28_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Latin wording of the fraction is ambiguous Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pliny's words literally make the diameter a third plus almost a seventh of a third of the circumference; read (R8) as the classical bound 3 < π < 3 1/7 that they are known as. The 366 parts of the sun's circle is a claim about the world. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Pliny's words add the seventh to the diameter, inverting 3 1/7; that is a real mistake, not a technicality, so R7 over R8; equivalence needs Hausdorff length of the circle = 2*pi*r. A fresh independent statement is still needed."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

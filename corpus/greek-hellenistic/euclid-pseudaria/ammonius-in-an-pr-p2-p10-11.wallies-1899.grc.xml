@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">    
+    <fileDesc>
+            <titleStmt><title xml:lang="lat">In Aristotelis Analyticorum Priorum Librum I Commentarium</title>
+                       <author xml:lang="lat">Ammonius</author>
+                       <editor>Maximilian Wallies</editor>
+                <sponsor>University of Leipzig</sponsor>
+                <funder>European Social Fund Saxony</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+                <authority>University of Leipzig</authority>
+                <idno type="filename">tlg4016.tlg004.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+                </availability>
+                <date>2016</date>
+                <publisher>University of Leipzig</publisher>
+                <pubPlace>Germany</pubPlace>
+            </publicationStmt>
+            
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <editor>
+                                <persName>
+                                    <name>Maximillian Wallies</name>
+                                </persName>
+                            </editor> 
+                            <author ref="urn:cts:greekLit:tlg4016">Ammonius</author>  
+                            <title xml:lang="lat">Ammonii in Aristotelis analyticorum priorum librum i commentarium</title>
+                            <imprint>
+                                <publisher>Reimer</publisher>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1899</date>
+                            </imprint>
+                        </monogr>
+                      <series>
+          <title level="s">Commentaria in Aristotelem Graeca</title>
+        <biblScope unit="volume">4.6</biblScope>
+        </series>
+                        <ref target="https://archive.org/stream/commentariainari04akaduoft#page/n865/mode/2up">Internet Archive</ref>                
+                        </biblStruct>
+                </listBibl>
+            </sourceDesc>
+            
+        </fileDesc>
+        <encodingDesc>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the
+                CTS/CITE Architecture.</p>
+            <refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        
+</teiHeader>
+
+  <text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg4016.tlg004.1st1K-grc1" xml:lang="grc">
+                <!-- Oldest Open excerpt (euclid-pseudaria): Ammonius, In Analytica priora I, ed. Wallies (CAG IV.6, 1899): page 2 complete (Euclid's Pseudaria at p. 2,26 Wallies), and from the paragraph beginning 'Οἰ δὲ Περιπατητικοὶ ὄργανον' (so the digitization) on p. 10 to the end of p. 11 (Euclid's Pseudaria at p. 11,32 Wallies); lines copied verbatim from OGL First1KGreek tlg4016.tlg004.1st1K-grc1.xml; the front matter, p. 1, pp. 3-10 up to that paragraph, and everything after p. 11 omitted. In the OGL encoding the text of p. 2 lies inside a paragraph opened on p. 1, so it appears here without a p element. -->
+<div type="textpart" subtype="chapter" n="1">
+<pb n="2"/>
+καὶ σαφῶς λέγει· “ὁ δὲ ἀποφαντικὸς λόγος τῆς νῦν θεωρίας ἐστίν·”
+“ἀποφαντικὸς δὲ οὐ πᾶς, ἀλλ’ ἐν ᾧ τὸ ἀληθεύειν ἢ ψεύδεσθαι ὑπάρχει”. <lb n="5"/>
+ὥστε οὐ περὶ παντὸς λόγου ἐκεῖ διαλαμβάνει, οὔτε περὶ τοῦ εὐκτικοῦ οὔτε
+περὶ τοῦ προστακτικοῦ οὔτε ἄλλου τινὸς ἤτοι τῶν πέντε κατὰ τοὺς Περιπατητικοὺς
+<lb n="5"/> ἢ τῶν δέκα κατὰ τοὺς Στωικοὺς πλὴν τοῦ ἀποφαντικοῦ. ἀκόλουθον
+λουθον δέ ἐστιν μετὰ τὸ διαλαβεῖν περὶ ἑνὸς λόγου διαλαβεῖν καὶ περὶ
+δύο λόγων καὶ τριῶν καὶ ἀπλῶς συλλογῆς λόγων. ἡ δὲ τῶν λόγων συλλογὴ <lb n="10"/>
+συλλογισμός ἐστιν· ἀκολούθως οὖν μετὰ τὸ εἰπεῖν περὶ λόγου ἐρεῖ περὶ
+συλλογισμοῦ. καὶ εἰ μὲν μὴ διάφορα ἦν τὰ εἴδη τῶν συλλογισμῶν ἀλλὰ
+<lb n="10"/> πάντων ἓν ἦν εἶδος, ἤρκεσεν ἂν μία πραγματεία. νῦν δὲ διάφορά ἐστιν
+εἴδη συλλογισμῶν· οἱ μὲν γάρ εἰσιν ἀποδεικτικοί, οἱ δὲ διαλεκτικοί, οἱ δὲ <lb n="15"/>
+σοφιστικοί. καὶ ἀποδεικτικοὶ μέν εἰσιν οἱ ἐπιστημονικοί, οἷς οἱ ἀπιστήμονες
+κέχρηνται πρὸς τὰς ἀποδείξεις, ἀληθέστατοι ὄντες καὶ δι’ ἀληθεστάτων
+ὁδεύοντες· διαλεκτικοὶ δέ εἰσιν οἱ ποτὲ μὲν ἀληθεῖς ποτὲ δὲ ψευδεῖς
+<lb n="15"/> δι’ ἐνδόξων ὁδεύοντες, οἷς κέχρηνται πρὸς γυμνασίαν· σοφιστικοὶ δέ εἰσιν
+οἱ ψευδεῖς, δι’ ὧν οἱ σοφισταὶ ἀπατῶσιν. καὶ περὶ μὲν τῶν ἀποδεικτικῶν <lb n="20"/>
+διαλαμβάνει ἐν τοῖς Ὑστέροις ἀναλυτικοῖς, περὶ δὲ τῶν διαλεκτικῶν ἐν
+τοῖς τόποις, περὶ δὲ τῶν σοφιστικῶν ἐν τοῖς Σοφιστικοῖς ἐλέγχοις. ἔστιν
+δὲ καὶ ἄλλο εἶδος συλλογισμῶν τὸ καλούμενον πειραστικόν, ᾧ αὐτὸς μὲν
+<lb n="20"/> οὐ κέχρηται, ὁ δὲ Πλατῶν κέχρηται καὶ αὐτῷ. φασὶν δὲ τὸν πειραστικὸν <lb n="25"/>
+περιέχεσθαι ἐν τῷ σοφιστικῷ· τῇ γὰρ προαιρέσει μόνῃ διαφέρειν τὸν
+αὐτὸν ὄντα. ὁ μὲν γὰρ σοφιστικὸς μοχθηρὰν ἔχει προαίρεσιν, ὁ δὲ πειραστικὸς
+βελτίστην· ὁ γὰρ κεχρημένος αὐτῷ πειρᾶται τοῦ προσδιαλεγομένου,
+οὐχ ὡς ὁ σοφιστικὸς | ἵνα ἀπατήσῃ, ἀλλ’ ἵνα διδάξῃ μὴ ἀπατᾶσθαι, <note type="marginal">f. 89r</note>
+<lb n="25"/> καὶ τούτου πεῖραν λαμβάνει, εἴτε δύναται ἀπατᾶσθαι εἴτε μή, ἵνα διδάξῃ
+αὐτὸν μὴ ἀπατᾶσθαι, ὡς ὁ Εὐκλείδης διδάσκει ἡμᾶς διὰ τῶν ψευδαρίων
+μὴ ἀπατᾶσθαι ἐν τοῖς Θεωρήμασιν. οὕτως μὲν οὖν τοῖς διαφόροις εἴδεσι <lb n="5"/>
+τῶν συλλογισμῶν συνδιεῖλεν τὰς πραγματείας ὁ Ἀριστοτέλης, ὧν ἡ διαφορὰ
+ὡς τύπῳ εἰπεῖν εἴρηται. λάβοις δ’ ἂν ἀκριβῶς τὰς διαφορὰς αὐτῶν,
+<lb n="30"/> εἰ λαβὼν τὰ τρία ταῦτα, τὸ γιγνῶσκον, τὸ γιγνωσκόμενον, τὴν μεταξὺ
+τούτων γνῶσιν, ἀπὸ ἑκάστου δείξειας τὴν τῶν συλλογισμῶν διαφοράν. οἷον
+τὸ γιγνῶσκον ἐνταῦθα τὰ πράγματα διὰ τῶν συλλογισμῶν ἡ ψυχή ἐστιν <lb n="10"/>
+τριδύναμος οὖσα· ἔχει γὰρ τὸ διανοητικόν, τὸ δοξαστικόν, τὸ φανταστικόν.
+καὶ τῷ μὲν διανοητικῷ ἐπιστημονικῶς καὶ ἀπταίστως πάντα μετ’ αἰτίας
+<lb n="35"/> γιγνώσκει· τῷ δὲ δοξαστικῷ τινὰ μὲν ὀρθῶς τινὰ δὲ οὐκ ὀρθῶς· ἡ γὰρ
+δόξα οὐκ ἔχουσα τὸ σταθερὸν τῆς διανοίας ἀλλὰ καὶ πλησιάζουσα τῇ <lb n="15"/>
+φαντασίᾳ ποτὲ καὶ πταίει· ἡ δὲ φαντασία περὶ τὰ φαινόμενα ἔχει καὶ
+<note type="footnote">1 λέγει] De interpret, c. 4 p 17a6. 2 3 ἐφεκτικοῦ Waitz Organ. 143 ἐβκτικοῦ in P
+scriptum esse arbitratus) 5 στοϊκούς P 7 λόγον (post δύο) P 8 post οὖν
+superscr. τί P1 cf. p. 23,22 9 εἰ in ras. P1 μὴ] ἡ corr. ex ι P1 διάφορα
+scripsi: ἀδιάφορα P 19 ᾧ scripsi: ὃ P 21 περιέρχεσθαι P 22 σοφιστικῶς
+(sic) P 23 προδιαλεγομένου P 24 οὐχ ὡς ὁ scripsi: οὐχ’ ὣ corr. ex οὐχ’ ὁ P
+32 γιγνῶσκον scripsi: γιγνώσκειν P</note>
+<!-- omitted: p. 3 to the middle of p. 10 -->
+<p>Οἰ δὲ Περιπατητικοὶ ὄργανον αὐτὴν λέγουσιν· φασὶν γὰρ ὅτι &lt;οὐ&gt;
+<lb n="10"/> συντελεῖ τῇ φιλοσοφίᾳ πρὸς τὸ εἶναι· καὶ τῆς λογικῆς οὖν πραγματείας
+ἀνῃρημένης μένει τελεία ἡ φιλοσοφία. πρὸς δὲ τούτοις φασὶν ὅτι, ἐάν τι
+ᾖ πρᾶγμα ἄλλης μὲν τέχνης ἀποτέλεσμα ἄλλης δὲ ὄργανον, ἡ χρωμένη <lb n="25"/>
+αὐτῷ ὡς ὀργάνῳ κρείττων ἐστὶν τῆς ἀποτελούσης αὐτό· οἷον ἡ χαλινοποιικὴ
+καταδεεστέρα ἐστὶν τῆς ἱππικῆς· τῆς μὲν γὰρ ἀποτέλεσμά ἐστιν ὁ χαλινός,
+<lb n="15"/> τῆς δὲ ὄργανον. εἰ οὖν ἡ λογικὴ μέρος ἐστὶν καὶ ἀποτέλεσμα φιλοσοφίας,
+κέχρηται δὲ | αὐτῇ καὶ ἰατρικὴ καὶ ἄλλαι τέχναι, ὡς εἴρηται, κέχρηνται <note type="marginal">f. 94v</note>
+τῇ συλλογιστικῇ ὡς ὀργάνῳ, συμβαίνει αὐτὰς κρείττονας καὶ ὑπερτέρας
+εἶναι φιλοσοφίας, ὅπερ ἄτοπον· τέχνη γὰρ τεχνῶν ἐστιν καὶ ἐπιστήμη
+ἐπιστημῶν ἡ φιλοσοφία. οὐκ ἄρα μέρος ἐστὶν ἀλλ’ ὄργανον φιλοσοφίας ἡ <lb n="5"/>
+<lb n="20"/> λογική. ταῦτα καὶ οἱ ἐκ τοῦ Περιπάτου. τινὲς δὲ τῶν Πλατωνικῶν εἰρήκασιν
+ὅτι κατὰ Πλάτωνα μέρος ἐστὶν ἡ λογικὴ τιμιώτατον τῆς φιλοσοφίας.
+καὶ παραφέρουσιν τὰ ἐν Φαιδρῷ ῥηθέντα περὶ τῆς διαλεκτικῆς, ἐν οἷς ἀνυμνεῖ
+αὐτήν, καὶ τὰ ἐν Φιλήβῳ καὶ τὰ ἐν ἄλλοις ὡς ἀνάγουσαν τὰς ψυχὰς ἄχρι
+τοῦ ἀγαθοῦ καὶ τῆς γνώσεως τῶν πραγμάτων αἰτίαν. ἡμεῖς δέ φαμεν <lb n="10"/>
+<lb n="26"/> πρὸς τούτους, ὅτι ἔστω μέρος αὐτὴν εἶναι, οὐ μέντοι δύναται εἶναι τὸ
+τιμιώτατον· ὁρῶμεν γὰρ ὅτι αὐτῇ κεχρήμεθα πρὸς κατασκευὴν καὶ ἀπό-
+δειξιν τῶν τῆς φιλοσοφίας μερῶν, τοῦ θεωρητικοῦ καὶ τοῦ πρακτικοῦ.
+ὥστε κἄν ᾖ μέρος, οὐ τὸ τιμιώτατον ἔσται ἀλλὰ τῶν ἄλλων ἕνεκα μερῶν <lb n="15"/>
+εὑρημένον, ὡς καὶ ὑπὸ τῆς φύσεως ὁρῶμεν μέρη ἕνεκα μερῶν εὑρημένα·
+<lb n="30"/> οἷον ὁ πνεύμων λέγεται διὰ τὴν καρδίαν ὑπὸ τῆς φύσεως εὑρῆσθαι, ἵνα
+παρακείμενος αὐτῇ τὴν ὑπερβάλλουσαν αὐτῆς θερμότητα καταψύχῃ καὶ
+εὐκρασίαν ἀπεργάζηται, καὶ ὁ σπλὴν διὰ τὸ ἧπαρ, ἵνα τὸ ὅσον παχύτερον <lb n="20"/>
+καὶ οὐ πάνυ καθαρὸν τῆς τροφῆς ὑποδέχηται· ὅθεν καὶ σπλὴν καλεῖται
+παρὰ τὸ σπᾶν εἰς ἑαυτόν. ταῦτα καὶ πρὸς τούτους. καὶ τῷ ἀληθεῖ
+<lb n="35"/> λέγουσιν μέν τι οὗτοι, οὐ μέντοι τελείως καταδράττονται τῆς ἀληθείας.
+κατὰ γὰρ Πλάτωνα καὶ τὸν ἀληθῆ λόγον οὔτε μέρος ἐστίν, ὡς οἱ Στωικοί
+φασιν καὶ τινὲς τῶν Πλατωνικῶν, οὔτε μόνως ὄργανον, ὡς οἱ ἐκ τοῦ Περιπάτου <lb n="25"/>
+φασίν, ἀλλὰ καὶ μέρος ἐστὶν καὶ ὄργανον φιλοσοφίας· ἐὰν μὲν γὰρ
+<note type="footnote">4 προσθῆναι P 7 μένως P 9 οὐ addidl 13 κρίττων P χαλινοποιηκη
+pr. P, corr. P1 15 οὖν scripsi cf. p. 9,1. 20: ὅτι P 16 τέχναι, 003E; conicio
+22 ἐν Φαιδρῷ] cf. p. 8,11 23 ἐν Φιλήβῳ] cf. p. 8, 12 26 κατασκευὴν] ἡ
+in ras. P 33 τροφῆς scripsi: τρυφῆς P ὅθεν κτλ.] cf. Ind. Arist. sub
+v. σπλήν p. 695 b 33</note>
+
+<pb n="11"/>
+μετὰ τῶν πραγμάτων τῶν ὑποκειμένων | αὐτοῖς, μέρος ἐστίν, ἐὰν δὲ <note type="marginal">f. 95r</note>
+ψιλοὺς τοὺς κανόνας ἄνευ τῶν πραγμάτων, ὄργανον. ὥστε καλῶς οἱ ἐκ
+τοῦ Περιπάτου τὰ παρὰ Ἀριστοτέλει ἀφορῶντες ὄργανον αὐτήν φασιν·
+<lb n="5"/> ψιλοὺς γὰρ κανόνας παραδίδωσιν, οὐ πράγματα λαμβάνων ὑποκείμενα ἀλλὰ
+τοῖς στοιχείοις τοὺς κανόνας ἐφαρμόζων· οἷον τὸ Α κατὰ παντὸς τοῦ Β,
+τὸ Β κατὰ παντὸς τοῦ Γ, τὸ Α ἄρα κατὰ παντὸς τοὐ Γ. ὁ δὲ Πλάτων
+κέχρηται αὐτῇ καὶ ὡς μέρει καὶ ὡς ὀργάνῳ· ὅτε μὲν γὰρ τοὺς κανόνας
+τούτους τοῖς πράγμασιν ἐφαρμόζει καὶ κέχρηται συλλογισμοῖς ἐπὶ τῶν
+<lb n="10"/> πραγμάτων, οἷον ὅτε λέγει ἰὴ ψυχὴ αὐτοκίνητον, τοῦτο δὲ ἀεικίνητον, <lb n="10"/>
+τοῦτο δὲ ἀθάνατον, ἡ ψυχὴ ἄρα Ἀθάνατο᾿, τότε κεχρημένος τῇ λογικῇ
+μετὰ τῶν ὑποκειμένων αὐτῇ πραγμάτων ὡς μέρει αὐτῇ κέχρηται· ὅτε
+δὲ καὶ αὐτὸς μεθόδους μόνας καὶ κανόνας ψιλοὺς ἄνευ τῶν πραγμάτων
+παραδίδωσιν, ὡς ὀργάνῳ αὐτῇ κέχρηται. οὐδὲν δὲ θαυμαστὸν εἰ καὶ τὸ
+<lb n="15"/> ὡς ὄργανον καὶ τὸ ὡς μέρος ὁμωνύμως καλεῖται· πολλὰ γάρ ἐστιν τοι· <lb n="15"/>
+αὐτὰ· οἷον πῆχυς καλεῖται καὶ τὸ μέτρον καὶ τὸ μετρηθὲν τὸ πηχυαῖον
+ἢ ξύλον ἢ ἄλλο ὁτιοῦν πῆχυν καλοῦμεν καὶ τὸ μέτρον καὶ τὸ μετρηθέν],
+εἴτε ὑγρόν τι εἴη εἴτε ξηρόν. οὕτω καὶ τὴν λογικὴν πραγματείαν
+μετὰ μὲν πραγμάτων ὑποκειμένων σκοπῶν λέγε μέρος φιλοσοφίας, ἄνευ <lb n="20"/>
+<lb n="20"/> δὲ πραγμάτων ψιλοὺς τοὺς κανόνας λέγε ὄργανον. ταῦτα καὶ περὶ
+τούτου.</p>
+<p>Ἐπειδὴ δὲ εἴρηται ὅτι τρία ἐστὶν εἴδη συλλογισμοῦ, ἀποδεικτικόν, διαλεκτι-
+κόν, σοφιστικόν, καὶ περὶ μὲν τοῦ ἀποδεικτικοῦ διδάσκει ἐν τοῖς Ὑστέροις
+ἀναλυτικοῖς, περὶ δὲ διαλεκτικοῦ ἐν τοῖς τόποις, περὶ δὲ τοὐ σοφιστικοῦ
+<lb n="25"/> ἐν τοῖς Σοφιστικοῖς ἐλέγχοις, τὰς ᾿Ρητορικὰς τέχνας καὶ τὰ Περὶ τῆς ποιητικῆς <lb n="25"/>
+ποῦ χοροῦ τάξομεν; βούλεται γὰρ αὐτὰ τῆς λογικῆς εἶναι πραγματείας·
+ἢ λεκτέον τοῦτο, ὅπερ καὶ ἀληθέστατόν ἐστιν, ὅτι ἄλλο ἐστὶν ἡ
+πραγματεία καὶ ἄλλο λογική. εἰ μὲν οὖν τῆς συλλογιστικῆς |
+τὴν διαίρεσιν ποιοῖμεν, διαιροῦμεν, ὡς εἴρηται, εἰς τρία εἴδη τοῦ συλλογισμοῦ· <note type="marginal">f. 95v</note>
+<lb n="30"/> ὁ γὰρ πειραστικὸς ὁ αὐτός πώς ἐστιν τῷ σοφιστικῷ· ἀμφότεροι
+γὰρ ψευδῆ συλλογίζονται, ἀλλ’ ὁ μὲν μοχθηρᾷ συμποδίζων προαιρέσει, ὁ
+δὲ βελτίστη ὠφελῶν, ὡς ὁ Εὐκλείδης διὰ τῶν ψευδαρίων πειρᾶται καὶ
+γυμνάζει· καὶ οὐ παραληψόμεθα τὰς ᾿Ρητορικὰς τέχνας οὐδὲ τὸ Περὶ ποιητικῆς· <lb n="5"/>
+ἀσυλλόγιστα γὰρ ἐκεῖνα. εἰ δὲ τῆς λογικῆς τὴν διαίρεσιν ποιοῦμεν,
+<lb n="35"/> διαιροῦμεν οὕτως· τῆς λογικῆς τὸ μέν ἐστιν συλλογιστικόν, τὸ δὲ
+ἀσυλλόγιστον· τοῦ συλλογιστικοῦ τὸ μὲν ἀποδεικτικόν, τὸ δὲ διαλεκτικόν,
+τὸ δὲ σοφιστικόν· τοὺ ἀσυλλογίστου τὸ μὲν ἔμμετρον, τὸ δὲ ἄμετρον, ἔμμετρον
+μὲν τὸ Περὶ ποιητικῆς, ἄμετρον δὲ τὸ Περὶ τῶν ῥητορικῶν τεχνῶν.</p> <lb n="10"/>
+<note type="footnote">1 αὐτοὺς scripsi: αὐτὸς P 10 λέγει] cf. p. 6,5 sq. 14 αὐτῇ scripsi: αὐτὴν P cf.
+ό
+p. 9,31 17 ἄλλο ὁτιοῦν scripsi: ἄλλο τι et in mrg. ὅτι P cf. p. 9,1. 20 πῆχυν—
+μετρηθέν delevi 19 post ὑποκειμένων 2 litt. eras. P 24 fortasse &lt;τοῦ&gt;
+26 πραγματείας εἶναι P pr. 29 an ποιοῦμεν? ut vs. 34. 35</note></div>
+</div>
+</body>
+  </text>
+</TEI>

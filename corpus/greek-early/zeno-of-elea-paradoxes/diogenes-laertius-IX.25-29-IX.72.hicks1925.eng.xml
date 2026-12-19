@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Lives of Eminent Philosophers</title>
+				<author xml:lang="lat">Diogenes Laertius</author>
+				<editor>R. D. Hicks</editor>
+				
+			<principal>Gregory Crane</principal>
+			<respStmt>
+				<resp>Prepared under the supervision of</resp>
+				<name>Bridget Almas</name>
+				<name>Lisa Cerrato</name>
+				<name>Rashmi Singhal</name>
+			</respStmt>
+			<funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+			<publicationStmt>
+				<publisher>Cultural Heritage Langauge Technologies</publisher>
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date when="2005-11-01">November 1, 2005</date>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date cert="medium">2009</date>
+				<idno type="filename">tlg0004.tlg001.perseus-eng2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Diogenes Laertius</author>
+						<title rend="italic">Lives of Eminent Philosophers</title>
+						<editor role="translator">R. D. Hicks</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+						</imprint>
+						<extent>Two volumes</extent>
+					</monogr>
+					<ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="low"> <p>Data Entry</p> </correction>
+			</editorialDecl>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+					<p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p></cRefPattern>
+			</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="fre">French</language>
+			</langUsage>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change> 
+<change who="gcrane" when="2013-06-30">file tagging modified to bring it into easier conformance with CTS</change> 
+<change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+<change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+<change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+<change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+<change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+	</revisionDesc>
+	</teiHeader>
+	
+<!-- Excerpt for Oldest Open (zeno-of-elea-paradoxes): Diogenes Laertius, Lives IX.25-29 (the whole life of Zeno of Elea) and IX.72, in R. D. Hicks's Loeb translation (1925). Chapter 5 is copied whole, with its own closing tags; of chapter 11 only its opening tag and section 72 are copied. Copied verbatim from PerseusDL canonical-greekLit data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements are copied from source lines 105, 106, 108, 4513, and the matching closing tags were added at the end, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" n="9">
+<!-- source lines 4613-4633 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9" n="5">
+<head rend="align(center)">Chapter 5. ZENO OF ELEA</head> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.5" n="25"> 
+	<p rend="align(indent)">Zeno was a citizen of Elea. Apollodorus in his <title rend="italic">Chronology</title> says that he was the son of Teleutagoras by birth, but of Parmenides by adoption, while Parmenides was the son of Pyres. Of Zeno and Melissus Timon <note resp="editor">Fr. 45 D.</note> speaks thus<note resp="editor"><foreign xml:lang="lat">Cf.</foreign> <title rend="italic">Il.</title>xxiii 827; v. 783.</note>:  
+<quote rend="blockquote">Great Zeno’s strength which, never known to fail,  
+<l/>On each side urged, on each side could prevail.  
+<l/>In marshalling arguments Melissus too,  
+<l/>More skilled than many a one, and matched by few.</quote></p> 
+	<p rend="align(indent)">Zeno, then, was all through a pupil of Parmenides and his bosom friend. He was tall in stature, as Plato says in his <title rend="italic">Parmenides.</title><note resp="editor">127 b.</note> The same philosopher [mentions him] in his <title rend="italic">Sophist,</title><note resp="editor">p. 216 a.</note> [and <title rend="italic">Phaedrus</title>,]<note resp="editor">261 d.</note> and calls him the Eleatic Palamedes. Aristotle says that Zeno was the inventor of dialectic, as Empedocles was of rhetoric. </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.5" n="26">  
+<p rend="align(indent)">He was a truly noble character both as philosopher and as politician; at all events, his extant books are brimful of intellect. Again, he plotted to overthrow Nearchus the tyrant (or, according to others, Diomedon) but was arrested: so Heraclides in his epitome of Satyrus. On that occasion he was crossexamined as to his accomplices and about the arms <pb n="V2_437"/> which he was conveying to Lipara; he denounced all the tyrant’s own friends, wishing to make him destitute of supporters. Then, saying that he had something to tell him about certain people in his private ear, he laid hold of it with his teeth and did not let go until stabbed to death, meeting the same fate as Aristogiton the tyrannicide. </p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.5" n="27">  
+	<p rend="align(indent)">Demetrius in his work on <title rend="italic">Men of the Same Name</title> says that he bit off, not the ear, but the nose. According to Antisthenes in his <title rend="italic">Successions of Philosophers,</title> after informing against the tyrant’s friends, he was asked by the tyrant whether there was anyone else in the plot; whereupon he replied, <q>Yes, you, the curse of the city!</q>; and to the bystanders he said, <q>I marvel at your cowardice, that, for fear of any of those things which I am now enduring, you should be the tyrant’s slaves.</q> And at last he bit off his tongue and spat it at him; and his fellow-citizens were so worked upon that they forthwith stoned the tyrant to death.<note resp="editor">The heroic death of Zeno and his defiance of the tyrant furnished a theme for various writers; <foreign xml:lang="lat">cf.</foreign> Plutarch, <title rend="italic">Adv. Col.</title> p. 1126 d; <title rend="italic">De garrulitate</title>, p. 505 d; <title rend="italic">De Stoicorum repugn.</title> p. 1051 c, where he is ranked with Socrates, Pythagoras and Antiphon. <foreign xml:lang="lat">Cf.</foreign> also Clem. Alex. <title rend="italic">Strom.</title> iv. 57, citing Eratosthenes.</note> In this version of the story most authors nearly agree, but Hermippus says he was cast into a mortar and beaten to death. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.5" n="28">  
+<p rend="align(indent)">Of him also I have written as follows<note resp="editor"><title rend="italic">Anth. Pal.</title> vii. 129.</note>:  
+<quote rend="blockquote">You wished, Zeno, and noble was your wish, to slay the tyrant and set Elea free from bondage. But you were crushed; for, as all know, the tyrant caught you and beat you in a mortar. But what is this that I say? It was your body that he beat, and not you.</quote> </p> 
+<p rend="align(indent)">In all other respects Zeno was a gallant man; and in particular he despised the great no less than <pb n="V2_439"/> Heraclitus. For example, his native place, the Phocaean colony, once known as Hyele and afterwards as Elea, a city of moderate size, skilled in nothing but to rear brave men, he preferred before all the splendour of Athens, hardly paying the Athenians a visit, but living all his life at home. </p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.5" n="29">  
+<p rend="align(indent)">He was the first to propound the argument of the <q>Achilles,</q> which Favorinus attributes to Parmenides, and many other arguments. His views are as follows. There are worlds, but there is no empty space. The substance of all things came from hot and cold, and dry and moist, which change into one another. The generation of man proceeds from earth, and the soul is formed by a union of all the foregoing, so blended that no one element predominates. </p> 
+<p rend="align(indent)">We are told that once when he was reviled he lost his temper, and, in reply to some one who blamed him for this, he said, <q>If when I am abused I pretend that I am not, then neither shall I be aware of it if I am praised.</q><note resp="editor">A similar answer is ascribed to Empedocles in <title rend="italic">Gnomologion Parisinum</title>, n. 153.</note> </p> 
+<p rend="align(indent)">The fact that there were eight men of the name of Zeno we have already mentioned under Zeno of Citium.<note resp="editor">vii. 35.</note> Our philosopher flourished in the 79th Olympiad.<note resp="editor">464-460 b.c.</note> </p></div></div> 
+<!-- source lines 4828-4828 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9" n="11">
+<!-- source lines 4880-4883 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:9.11" n="72">  
+<p rend="align(indent)">Furthermore, they find Xenophanes, Zeno of Elea, and Democritus to be sceptics: Xenophanes because he says,<note resp="editor">Fr. 34 D.</note> 
+<quote rend="blockquote">Clear truth hath no man seen nor e’er shall know;</quote> 
+and Zeno because he would destroy motion, saying, <q>A moving body moves neither where it is nor where it is not</q>; Democritus because he rejects qualities, saying, <q>Opinion says hot or cold, but the reality is atoms and empty space,</q> and again, <q>Of a truth we know nothing, for truth is in a well.</q><note resp="editor">This proverbial expression is inadequate; a more literal rendering of <foreign xml:lang="grc">ἐν βύθῳ</foreign> would be <q>in an abyss.</q></note> Plato, too, leaves the truth to gods and sons of gods, and seeks after the probable explanation.<note resp="editor"><title rend="italic">Tim.</title> 40 d.</note> Euripides says<note resp="editor">Nauck, <title rend="italic">T.G.F.</title><hi rend="super">2</hi>, <title rend="italic">Eur.</title> 638; <title rend="italic">Polyid.</title> Fr. 7.</note>: </p> </div><pb n="V2_487"/> 
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,48 @@
+id: nicomachus-introduction-to-arithmetic-i-9-2
+title: Has every part of an even-times-odd number a name of opposite parity to its value?
+statement: "For every even number n whose half is odd, and every d >= 2 dividing n: d is even exactly when n/d is odd. Also 18 is such a number, and 18/2 = 9, 18/3 = 6, 18/6 = 3, 18/9 = 2."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.9.2-3 (p.19-20)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.9.2-3 (p.19-20). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    αὐτῷ πᾶν, ὃ ἐὰν εὑρεθῇ μέρος ἔχων, ἐναντιώνυμον
+    τῇ δυνάμει εἶναι καὶ πᾶσαν μέρους ποσότητα ἐναντιοδύναμον
+
+     τῷ ὀνόματι, μηδέποτε δὲ μηδενὶ τρόπῳ
+    IX. Io. Phil. οθ— πη. — lambl. p. 29—31. — Theon.
+    9. — Boëth. l. 7. — Schol. NΓ Nobb. p. 6.
+    1. ἔστι S — ὑπὸ] ἀπὸ P — 3. ὁ ρκη PC — ἐν ἀρτ.]
+    ἐναντίαις H — 4. ἴσος PC — 7. πάλιν om. H — 8. μόνον
+    G μόνου τοῦ ceteri — ἑαυτὸ μ — πολλαπλασιαζ. P, ante
+    μόνον G2, πολυπλ. ΗΓ, om. G1mCμS
+    IX. Περὶ ἀρτιοπερίσσου mCμ H Περὶ τοῦ ἀρ-
+    τιοπ. S — 10. εἰδικῶς CSH — 13. ἑκάτερον G2 [α ?] —
+    εὐθὺς om. S — 15. ὁ Ϛ, ὁ ι om. H — 16. καὶ οἱ ὅμ. CH —
+    17. εὑρεθήσεται (εὑρίσκ. in mrg.) — 18. ἂν CSH —
+    ἔχον Gm — 19. εἶναι om. H — πᾶσαν μέρ. mCS πᾶσαν
+    τὴν τοῦ μ. G πᾶσαν τῆν τοῦ μ. …
+  translation: "Every part found in it has a name of opposite parity to its value, and never of the same kind: in 18 the half, evenly named, is 9, odd in value; the third, oddly named, is 6, even; conversely the sixth is 3 and the ninth 2."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: for n=2m, m odd: n/d is odd iff d even; elementary Checked in Lean (OldestOpen.Listed.r3u39.c26_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c26
+  resolution: OldestOpen.Listed.r3u39.c26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c26_equiv)."

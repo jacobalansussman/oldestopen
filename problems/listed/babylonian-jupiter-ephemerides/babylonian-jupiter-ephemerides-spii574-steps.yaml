@@ -1,0 +1,32 @@
+id: "babylonian-jupiter-ephemerides-spii574-steps"
+title: "Working: Large Jupiter table for 180-251 SE (71 years): dates and longitudes of heliacal rising, first …"
+statement: "Each of these steps, as the text states it, holds: (1) 6 40 -> 11 3 45 Il (rows 8-9) [36+40/60 + (47-36-40/60) + (36-(47-36-40/60))*15/16 = 71+3/60+45/3600] (A 8-9); (2) 11 3 45 Il -> 14 10 (rows 9-10) [71+3/60+45/3600 + (99-71-3/60-45/3600) + (33+45/60-(99-71-3/60-45/3600))*8/9 = 104+10/60] (A 9-10); (3) 18 20 -> 18 20 (rows 23-24) [168+20/60 + 30 = 198+20/60] (A 23-24); (4) 18 20 -> 19 30 (rows 24-25) [198+20/60 + (219-198-20/60) + (30-(219-198-20/60))*9/8 = 229+30/60] (A 24-25); (5) 19 30 -> 23 15 (rows 25-26) [229+30/60 + 33+45/60 = 263+15/60] (A 25-26); (6) 23 15 -> 28 40 (rows 26-27) [263+15/60 + (272-263-15/60) + (33+45/60-(272-263-15/60))*16/15 = 298+40/60] (A 26-27); (7) 28 40 -> 4 40 (rows 27-28) [298+40/60 + 36 = 334+40/60] (A 27-28); (8) 26 3 45 -> 29 48 45 Il (rows 52-53) [56+3/60+45/3600 + 33+45/60 = 89+48/60+45/3600] (A 52-53); (9) 29 48 45 Il -> 0 50 (rows 53-54) [89+48/60+45/3600 + (99-89-48/60-45/3600) + (33+45/60-(99-89-48/60-45/3600))*8/9 = 120+50/60] (A 53-54); (10) 0 50 -> 0 50 ny (rows 54-55) [120+50/60 + 30 = 150+50/60] (A 54-55)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-jupiter-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-jupiter-ephemerides"
+  author: null
+  work: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions)"
+  locus: "Sp. II 574+42+107+68+876 = Tafel Sigma (Kugler pp. 126-131), cols A, B, C, 66 rows"
+  citation: "Babylonian Jupiter ephemerides (ACT 600-655 and later additions), Sp. II 574+42+107+68+876 = Tafel Sigma (Kugler pp. 126-131), cols A, B, C, 66 rows. Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 600-655. Read in kugler-1907-sternkunde-und-sterndienst-i.ia-sternkundeundste01kugl.pdf.txt."
+  witness: "About 43 tablets linked to ACT nos. 600-655 in CDLI, one of which, AO 6481 (P363699), is a Mars table (ACT 501) that CDLI's publication field files as ACT 620; about 42 Jupiter tablets remain."
+  original: "Zeile Länge Differenzen Zeile Länge Ditferenzen\nder des der der des der\nTafel: | Jupiter : Längen: Tafel: Jupiter : Längen:\n1 LOU ny =\" #1 M 25. 19° 30° # m 31° 10°\n2. 10 woe 30 26. 23 15 ” 33 45\n3 1738 m 30 7 30 21. 28 40 7 34 25\n4 13 52 30 ie 33 45 28. 4 40 ( 36\n5 18 40 a 34 47 80 29. 10 40 f 36\n6. 24 40 ay 089 30. 16 40 = en\n7. u 40 ad 20 31. 20 55 15 i) wae 457 15\n8. 6 40 ce BS 32. 22 30 ; 32 4 45\n9. 11 3 45 Il 34 23 45 33. 22 30 - 30\n10. 14 10 ce, 33 6 15 doc dao ie\n11. 14 10 : ONG p00 200 We 2\n12. 14 10 ny 30 50. 14 40 x TT\n5l. 20 40 6\nJE Ra 52. 26 3 45 = 35 23 45\ner ET 53. 29 48 45 Il 33 45\n54. 0 50 9) 31 115\nDE Tre - : 55. 0 50 ny 30\n18. 5 40 T an 006 900 oo .\n19. 11 4 = 36 Doo Fr 5: …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianJupiterEphemerides.r005_steps_true)."
+  year: null
+  note: "Problem: Large Jupiter table for 180-251 SE (71 years): dates and longitudes of heliacal rising, first station and opposition, with synodic arcs 30, 33;45, 36, 33;45 in four zones bounded at 9 Cnc, 9 Sco, 2 Cap, 17 Tau."
+lean:
+  statement: "OldestOpen.Calc.BabylonianJupiterEphemerides.r005_steps"
+  resolution: "OldestOpen.Calc.BabylonianJupiterEphemerides.r005_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "absolute longitude in degrees; the printed transliteration (pp. 128-129) is rotated and unreadable in OCR; steps taken from Kugler's listing of col. A longitudes; table partly restored by editor; signs of some rows inferred Flags on this record: damaged, restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+             <title>Eclogues</title>
+             <author>P. Vergilius Maro</author>
+             <editor>J. B. Greenough</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+              <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <extent/>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">1997-10-28</date>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Vergil</author>
+                  <title>The Bucolics, Aeneid, and Georgics Of Virgil</title>
+                  <editor>J. B. Greenough</editor>
+                  <imprint>
+                     <pubPlace>Boston</pubPlace>
+                     <publisher>Ginn and Company</publisher>
+                     <date>1881</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://hdl.handle.net/2027/uc1.a0000339325">HathiTrust</ref>                  
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+    
+      <encodingDesc>
+        <refsDecl n="CTS">
+          <cRefPattern n="line" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']//tei:l[@n='$2'])">
+            <p>This pointer pattern extracts poem and line</p>
+          </cRefPattern>
+          <cRefPattern n="poem" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts poem</p>
+          </cRefPattern>
+        </refsDecl>
+         <refsDecl n="TEI">
+            <refState unit="poem"/>
+            <refState unit="line"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="poem" delim=":" match="div/div[@subtype='poem']" use="@n">
+                  <citeStructure unit="line" delim="." match="l" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+    
+     <profileDesc>
+        <langUsage>
+           <language ident="lat">Latin
+           </language>
+        </langUsage>
+     </profileDesc>
+    
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change when="2014-11-06" who="Thibault Clerice">Moving to Epidoc with new URN</change>
+        <change when="2011-10-31" who="lcerrato">fixed typo at start of line 68 of ecl 1</change>
+        <change when="2011-01-17" who="gcrane">base SDL files</change>
+        <change when="2009-12-09" who="rsingh04">moved more xml files around based on copyright status</change>
+        <change when="2009-03-17" who="rsingh04">is now well-formed</change>
+        <change when="2009-01-21" who="lcerrato">fixed two typos checked against source</change>
+        <change when="2005-11-21" who="lcerrato">changed pallelltis to pallentis 2.47</change>
+        <change when="2005-08-01" who="packel">removed stray item tags</change>
+        <change when="2005-07-25" who="packel">Converted to XML</change>
+        <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+        <change when="2003-05-21" who="lcerrato">added missing first word of 5.1: cur; confirmed with source</change>
+        <change when="2003-02-06" who="lcerrato">fixed typo calaunos 8.24 to calamos</change>
+        <change when="2003-02-04" who="lcerrato">fixed typo in 10.77: te to Ite</change>
+        <change when="2003-02-04" who="gcrane">missing period</change>
+        <change when="2001-03-12" who="amahoney">add line numbers</change>
+        <change when="2000-03-06" who="amahoney">remove headers so poem numbers get into short toc</change>
+        <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+        <change when="1999-08-04" who="textgod">Changed header.</change>
+        <change when="1997-09-24" who="textgod">Changed names and redid headers.</change>
+        <change when="1996-11-01" who="WM">Mark up public domain text downloaded from Libellus; did diereses; needs line nos.</change>
+      </revisionDesc>
+  </teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="lat">
+<!-- EXCERPT. Vergil, Eclogue 3.32-43 (Greenough 1881), speech of Menalcas: the carved cups show two figures, Conon and another who described the whole sky with his rod. Text copied verbatim; only enclosing tags were added where a range starts or ends inside an element. -->
+<!-- source lines 369-382 -->
+            <sp>
+               <speaker>Menalcas</speaker>
+               <l n="32">De grege non ausim quicquam deponere tecum.</l>
+               <l n="33">Est mihi namque domi pater, est iniusta noverca;</l>
+               <l n="34">bisque die numerant ambo pecus, alter et haedos.</l>
+               <l n="35">Verum, id quod multo tute ipse fatebere maius,</l>
+               <l n="36">insanire libet quoniam tibi, pocula ponam</l>
+               <l n="37">fagina, caelatum divini opus Alcimedontis;</l>
+               <l n="38">lenta quibus torno facili superaddita vitis</l>
+               <l n="39">diffusos hedera vestit pallente corymbos:</l>
+               <l n="40">in medio duo signa, Conon, et—quis fuit alter,</l>
+               <l n="41">descripsit radio totum qui gentibus orbem,</l>
+               <l n="42">tempora quae messor, quae curvus arator haberet?</l>
+               <l n="43">Necdum illis labra admovi, sed condita servo.</l></sp>
+</div>
+</body>
+</text>
+</TEI>

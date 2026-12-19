@@ -1,0 +1,41 @@
+id: jiuzhang-suanshu-rule-jinchui
+title: If the weights of a 5-chi gold rod's sections are in arithmetic progression, is each one the root weight times (4·root − k·(root−tip)) over 4·root?
+statement: For 0<T<R and any arithmetic progression w with w₀=R, w₄=T, each w_k (k≤4) equals R(4R−k(R−T))/(4R).
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: VI, after 17
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VI, after 17. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰令末重減本重餘卽差率也又置本
+    　　重以四間乘之爲下第一衰副置以差率
+    　　減之每尺各自爲衰〈按此術五尺有四間者有四差也令本末〉
+    　　〈相減餘卽四差之凡數也以四約之卽得每尺之差以差數減本重餘卽次尺之重〉
+    [Page 0391/80]
+    　　〈也爲術所置如是而已今此率以四爲母故令母乘本爲衰通其率也亦可置末重〉
+    　　〈以四問乘之爲上第一衰以差重率加之爲次下衰也〉副置下第一
+    　　衰以爲法以本重四斤徧乘列衰各自爲
+    　　實實如法得一斤〈以下第一衰爲法以本重乘其分母之數而又〉
+  translation: "The rule: subtract the tip's weight from the root's weight; the remainder is the rate of difference. Set out the root's weight, multiply by the 4 intervals: the first lower share; set it aside and subtract the rate of difference successively, each chi making its share. Take the first lower share as divisor; multiply the root's weight, 4 jin, by each listed share as dividend; divide: jin."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u44.c44_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c44
+  resolution: OldestOpen.Listed.r3u44.c44_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Text subtracts tip from base, so tip < base (R17), and the claim is that the procedure yields the progression's terms; blind states only the algebraic identity. A fresh independent statement is still needed."

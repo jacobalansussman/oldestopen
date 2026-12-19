@@ -1,0 +1,32 @@
+id: "ybc-7302-c1-steps"
+title: "Working: A circle with circumference 3: its square 9 and the area 45 (that is 0;45) are written; the area is …"
+statement: "Each of these steps, as the text states it, holds: (1) 3 (circumference), 9 [3^2 = 9] (fig. 6); (2) area = 0;05 . 9 = 0;45 [(5/60)*9 = 45/60] (fig. 6)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog ybc-7302). Old Babylonian by script, language and tablet format (CDLI period: ca. 1900-1600 BCE, middle chronology). The tablet has no date formula, so the range is the whole period."
+source:
+  text: "ybc-7302"
+  author: null
+  work: "YBC 7302 (circle with circumference 3 and area 45)"
+  locus: "MCT p. 44 (c. Circle), fig. 6"
+  citation: "YBC 7302 (circle with circumference 3 and area 45), MCT p. 44 (c. Circle), fig. 6. Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, p. 44."
+  witness: "The tablet itself (an original Old Babylonian clay tablet, not a later copy)."
+  original: "YBC 7302:2 gives the figure of a circle whose circum-\nference c = 3. We therefore have €? = 9 and for the\n\n181 The tablet measures 7 by 8 cm.\n435) The shape of the tablet is roughly circular; diameter 8 cm.;\nthe reverse is uninscribed.\n\n3 \\\n\nFic. 6.\narea |\nea €\nde ™ 12 = 05° 9 = 048"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ybc7302.r001_steps_true)."
+  year: null
+  note: "Problem: A circle with circumference 3: its square 9 and the area 45 (that is 0;45) are written; the area is the square of the circumference times 0;05, i.e. A = c^2/12 (pi taken as 3)."
+lean:
+  statement: "OldestOpen.Calc.Ybc7302.r001_steps"
+  resolution: "OldestOpen.Calc.Ybc7302.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Absolute values from Neugebauer (MCT): c = 3, c^2 = 9, area 0;45; the OCR of that line is garbled (\"05 9 = 048\"), read as 0;05 . 9 = 0;45. The tablet itself has only the numbers 3, 9, 45 in a diagram (no units). Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

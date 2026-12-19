@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+  <fileDesc>
+   <titleStmt>
+    <title xml:lang="lat">De utilitate mathematicae</title>
+    <author xml:lang="lat">Theon Smyrnaeus</author>
+    <editor xml:lang="lat">Eduardus Hiller</editor>
+    <funder>Harvard Library Arcadia Fund</funder>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+     <persName xml:id="DDD">Digital Divide Data</persName>
+     <resp>Corrected and encoded the text</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Gregory Crane</persName>
+     <resp>Editor-in-Chief, Perseus Digital Library</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Matt Munson</persName>
+     <resp>Project Manager (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Annette Gessner</persName>
+     <resp>Project Assistant (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Thibault Clérice</persName>
+     <resp>Lead Developer (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+     <persName>Bruce Robertson</persName>
+     <resp>Technical Advisor</resp>
+    </respStmt>
+   </titleStmt>
+   <publicationStmt>
+    <authority>Harvard College Library</authority>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+    </availability>
+    <date>2016</date>
+    <publisher>Harvard College Library</publisher>
+    <pubPlace>United States</pubPlace>
+    <idno type="filename">tlg1724.tlg001.1st1K-grc1.xml</idno>
+   </publicationStmt>
+   <sourceDesc>
+    <listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Theonis Smyrnaei philosophi platonici Expositio rerum mathematicarum ad legendum Platonem utilium</title>
+       <editor>
+        <persName>
+         <name>Eduard Hiller</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg1724" xml:lang="lat">Theon Smyrnaeus</author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1878</date>
+       </imprint>
+      </monogr>
+      <ref target="http://www.archive.org/stream/autolycidesphaer00autouoft#page/n661/mode/2up">Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+     <refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+)" n="paragraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+   </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+   <langUsage>
+    <language ident="grc">Greek</language>
+    <language ident="lat">Latin</language>
+   </langUsage>
+  </profileDesc>
+  <revisionDesc>
+   <change/>
+  </revisionDesc>
+ </teiHeader>
+<!-- Oldest Open excerpt: Theon of Smyrna, Expositio, OGL paragraphs 1-3 (Hiller pp. 1.1-2.21): paragraph 2 (p. 2.3-12) is Eratosthenes, Platonicus, on the Delian oracle and Plato; paragraphs 1 and 3 are context. Source lines 89-140 copied verbatim from First1KGreek tlg1724.tlg001.1st1K-grc1.xml, inside the source teiHeader and wrapper tags. -->
+<text>
+	<body>
+	 <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg1724.tlg001.1st1K-grc1">
+<!-- source lines 89-140 -->
+<head>THEO SMYRNAEUS</head>
+<pb n="1"/>
+<div type="textpart" subtype="paragraph" n="1"><p>Ὅτι μὲν οὐχ οἷόν τε συνεῖναι τῶν μαθηματικῶς
+λεγομένων παρὰ Πλάτωνι μὴ καὶ αὐτὸν ἠσκημένον ἐν
+τῇ θεωρίᾳ ταύτῃ, πᾶς ἄν που ὁμολογήσειεν· ὡς δὲ
+οὐδὲ τὰ ἄλλα ἀνωφελὴς οὐδὲ ἀνόνητος ἡ περὶ ταῦτα
+ἐμπειρία, διὰ πολλῶν αὐτὸς ἐμφανίζειν ἔοικε. τὸ μὲν <lb n="5"/>
+οὖν συμπάσης γεωμετρίας καὶ συμπάσης μουσικῆς καὶ
+ἀστρονομίας ἔμπειρον γενόμενον τοῖς Πλάτωνος συγ-
+γράμμασιν ἐντυγχάνειν μακαριστὸν μὲν εἴ τῳ γένοιτο,
+οὐ μὴν εὔπορον οὐδὲ ῥᾴδιον ἀλλὰ πάνυ πολλοῦ τοῦ
+ἐκ παίδων πόνου δεόμενον. ὥστε δὲ τοὺς διημαρτηκό- <lb n="10"/>
+τας τοῦ ἐν τοῖς μαθήμασιν ἀσκηθῆναι, ὀρεγομένους δὲ
+τῆς γνώσεως τῶν συγγραμμάτων αὐτοῦ μὴ παντάπασιν
+ὧν ποθοῦσι διαμαρτεῖν, κεφαλαιώδη καὶ σύντομον
+ποιησόμεθα τῶν ἀναγκαίων καὶ ὧν δεῖ μάλιστα τοῖς
+ἐντευξομένοις Πλάτωνι μαθηματικῶν θεωρημάτων παρά- <lb n="15"/>
+δοσιν, ἀριθμητικῶν τε καὶ μουσικῶν καὶ γεωμετρικῶν
+τῶν τε κατὰ στερεομετρίαν καὶ ἀστρονομίαν, ὧν χωρὶς
+<note type="footnote">Inscr. Θέωνος Σμυρναίου Πλατωνικοῦ τῶν κατὰ τὸ
+(τὸ supra vs.) μαθηματικὸυ χρησίμων εἰς τὴν Πλάτωνος
+ἀνάγνωσιν A 1 inser. ὅτι ἀναγκαῖα τὰ μαθήματα A.</note>
+<note type="footnote">2 ἠσκημένον: ον corr. ex ων A 4 οὐδὲ τὰ ἄ.] οὔτε τὰ ἄ. A.</note>
+<note type="footnote">5 τὸ corr. ex τὸν A 6 γεωμετρίας: καὶ ἀριθμητικῆς add.
+recentior manus in apogr. fort. recte 10 σκοπὸς τοῦ βιβλίου
+mg. A</note>
+
+<pb n="2"/>
+οὐχ οἷόν τε εἶναί φησι τυχεῖν τοῦ ἀρίστου βίου, διὰ πολ-
+λῶν πάνυ δηλώσας ὡς οὐ χρὴ τῶν μαθημάτων ἀμελεῖν.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2"><p>Ἐρατοσθένης μὲν γὰρ ἐν τῷ ἐπιγραφομένῳ Πλα-
+τωνικῷ φησιν ὅτι, Δηλίοις τοῦ θεοῦ χρήσαντος ἐπὶ
+<lb n="5"/> ἀπαλλαγῇ λοιμοῦ βωμὸν τοῦ ὄντος διπλασίονα κατα-
+σκευάσαι, πολλὴν ἀρχιτέκτοσιν ἐμπεσεῖν ἀπορίαν ζη-
+τοῦσιν ὅπως χρὴ στερεὸν στερεοῦ γενέσθαι διπλάσιον,
+ἀφικέσθαι τε πευσομένους περὶ τούτου Πλάτωνος. τὸν
+δὲ φάναι αὐτοῖς, ὡς ἄρα οὐ διπλασίου βωμοῦ ὁ θεὸς
+<lb n="10"/> δεόμενος τοῦτο Δηλίοις ἐμαντεύσατο, προφέρων δὲ καὶ
+ὀνειδίζων τοῖς Ἕλλησιν ἀμελοῦσι μαθημάτων καὶ γεω-
+μετρίας ὠλιγωρηκόσιν.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3"><p>ἀκολούθως δὲ τῇ τοῦ Πυθίου παραινέσει πολλὰ καὶ
+αὐτὸς διέξεισιν ὑπὲρ τοῦ ἐν τοῖς μαθήμασι χρησίμου. ἔν
+<lb n="15"/> τε γὰρ τῇ Ἐπινομίδι προτρέπων ἐπὶ τὰ μαθήματάφησιν·
+οὐ γὰρ ἄνευ τούτων ποτέ τις ἐν πόλει εὐδαιμόνων
+γενήσεται φύσις,· ἀλλʼ οὗτος ὁ τρόπος, αὕτη ἡ τροφή,
+ταῦτα τὰ μαθήματα, εἴτε χαλεπὰ εἴτε ῥᾴδια, διὰ ταύ-
+της ἰτέον· ἀμελῆσαι δὲ οὐ θεμιτόν ἐστι θεῶν. καὶ ἐν
+<lb n="20"/> τοῖς ἐφεξῆς τὸν τοιοῦτόν φησιν ἐκ πολλῶν ἕνα γεγονότα
+εὐδαίμονά τε ἔσεσθαι καὶ σοφώτατον ἅμα καὶ μακάριον.</p>
+</div>
+</div></body></text>
+</TEI>

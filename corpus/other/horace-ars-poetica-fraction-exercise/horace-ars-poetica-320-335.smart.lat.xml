@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.22/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.22/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">De Arte Poetica liber</title>
+            <author>Q. Horatius Flaccus</author>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+		          <principal>Gregory Crane</principal>
+		          <respStmt>
+		             <resp>Prepared under the supervision of</resp>
+		             <name>Bridget Almas</name>
+		             <name>Lisa Cerrato</name>
+		             <name>David Smith</name>
+		          </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <extent>about 112Kb</extent>
+         <publicationStmt>
+		          <publisher>Trustees of Tufts University</publisher>
+		          <pubPlace>Medford, MA</pubPlace>
+		          <authority>Perseus Project</authority>
+            <date type="release">2000-08-01</date>
+		       </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Horace</author>
+                  <title>The Works of Horace</title>
+                  <editor role="translator">Christopher Smart</editor>
+                  <imprint>
+                     <pubPlace>Philadelphia</pubPlace>
+                     <publisher>Joseph Whetham</publisher>
+                     <date>1836</date>
+                  </imprint>
+                  <biblScope unit="volume">2</biblScope>
+               </monogr>
+               <ref target="https://hdl.handle.net/2027/hvd.hxiisl?urlappend=%3Bseq=389">Hathi Trust</ref>               
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+               <p>This pointer pattern extracts line</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="line"/>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState n="chunk" unit="card"/>
+         </refsDecl>
+
+
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="line" delim=":" match="l" use="@n"/>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+            <language ident="ger">German</language>
+            <language ident="fre">French</language>
+         </langUsage>
+      </profileDesc>
+
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change who="Thibault Clérice" when="2016-11-16">CapiTainS, Epidoc and Bump</change>
+        <change who="gcrane" when="2011-01-15">base file for sdl</change> 
+        <change who="rsingh04" when="2009-11-24">moved more xml files around based on copyright status</change> 
+        <change who="lcerrato" when="2008-11-14">fixed author name for consistent sorting</change> 
+        <change who="packel" when="2005-08-01">removed stray item tags</change> 
+        <change who="packel" when="2005-07-25">Converted to XML</change> 
+        <change who="packel" when="2005-07-21">added a milestone at the beginning of the text</change> 
+        <change who="yorkc" when="2003-07-01">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change> 
+        <change who="amahoney" when="2000-06-09">new texts (they parse but haven't been proofread yet)</change> 
+      </revisionDesc>
+   </teiHeader>
+
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi0893.phi006.perseus-lat2">
+         <div xml:lang="lat" type="edition">
+            <!-- Excerpt for Oldest Open: Ars poetica 320-335 (the fraction exercise is 325-330). Source lines 1-94 and 442-457 copied unchanged from phi0893.phi006.perseus-lat2.xml; this comment and the closing tags added. -->
+            <l n="320">fabula nullius veneris, sine pondere et arte, </l>
+            <l n="321">valdius oblectat populum meliusque moratur </l>
+            <l n="322">quam versus inopes rerum nugaeque canorae. </l>
+            <l n="323">Graiis ingenium, Graiis dedit ore rotundo </l>
+            <l n="324">Musa loqui, praeter laudem nullius avaris. </l>
+            <l n="325">Romani pueri longis rationibus assem </l>
+            <l n="326">discunt in partis centum diducere. 'dicat </l>
+            <l n="327">filius Albini: si de quincunce remota est </l>
+            <l n="328">uncia, quid superat? poteras dixisse.' 'triens.' 'eu, </l>
+            <l n="329">rem poteris servare tuam. redit uncia, quid fit?' </l>
+            <l n="330">'semis.' an, haec animos aerugo et cura peculi </l>
+            <l n="331">cum semel imbuerit, speremus carmina fingi </l>
+            <l n="332">posse linenda cedro et levi servanda cupresso? </l>
+            <l n="333">aut prodesse volunt aut delectare poetae </l>
+            <l n="334">aut simul et iucunda et idonea dicere vitae. </l>
+            <l n="335">quidquid praecipies, esto brevis, ut cito dicta </l>
+         </div>
+      </body>
+   </text>
+</TEI>

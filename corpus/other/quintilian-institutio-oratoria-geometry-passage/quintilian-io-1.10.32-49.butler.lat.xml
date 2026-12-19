@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<!-- Excerpt for Oldest Open (catalog id quintilian-institutio-oratoria-geometry-passage): Institutio oratoria 1.10.32-49 (the geometry passage 1.10.34-49 with 1.10.32-33 as context; 1.10.49 ends the chapter), section divs of urn:cts:latinLit:phi1002.phi001.perseus-lat2 copied unchanged from the source file; omissions are marked [...]; the closing tags at the end were added. Source: PerseusDL canonical-latinLit, data/phi1002/phi001/phi1002.phi001.perseus-lat2.xml (repository licence CC BY-SA 4.0). -->
+   <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Institutio Oratoria</title>                
+                <author>Quintilian</author>
+                <editor>Harold Edgeworth Butler</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Bridget Almas</name>
+                    <name>Lisa Cerrato</name>
+                    <name>David Mimno</name>
+                    <name>Rashmi Singhal</name>
+                </respStmt>
+                <respStmt>
+                    <persName>Zach Himes</persName>
+                    <orgName>Tufts University</orgName>
+                    <resp>CTS and EpiDoc conversion</resp>
+                </respStmt>
+                <funder n="org:Tufts">Tufts University</funder>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">2009-10-07</date>
+            </publicationStmt>
+            <sourceDesc default="false">
+                <biblStruct default="false">
+                    <monogr>
+                        <author>Quintilian</author>
+                        <title>The Institutio Oratoria of Quintilian</title>
+                        <editor>Harold Edgeworth Butler</editor>
+                        <imprint>
+                            <pubPlace>Cambridge, Mass.</pubPlace>
+                            <pubPlace>London</pubPlace>
+                            <publisher>Harvard University Press</publisher>
+                            <publisher> William Heinemann, Ltd.</publisher>
+                            <date>1920-1922</date>
+                        </imprint>
+                        <biblScope unit="volume">1-4</biblScope>
+                    </monogr>
+                    <series>
+                        <title>Loeb Classical Library</title>
+                    </series>
+                    <ref target="http://www.archive.org/details/institutioorator00quin">Internet Archive</ref><!-- Volume 1 -->
+                    <ref target="http://www.archive.org/details/institutooratori02quinuoft">Internet Archive</ref><!-- Volume 2 -->
+                    <ref target="http://www.archive.org/details/institutioorator03quinuoft">Internet Archive</ref><!-- Volume 3 -->
+                    <ref target="http://www.archive.org/details/institutioorator04quinuoft">Interent Archive</ref><!-- Volume 4 -->
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts Book and Chapter and Section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts Book and Chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts Book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book"/>
+                <refState unit="chapter"/>
+                <refState unit="section"/>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="page"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+                  <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                      </citeStructure>
+                    </citeStructure>
+                  </citeStructure>
+                </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage default="false">
+                <language ident="lat">Latin</language>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2006" who="GRC">tagging</change>
+            <change when="2014-08-01" who="Stella Dee">edited markup</change>
+            <change who="Zach Himes" when="2015-11-16">Edited teiHeader, converted to TEI P5 and
+                EpiDoc</change>
+            <change who="Thibault Clérice" when="2015-12-11">Merging</change>
+            <change who="Bridget Almas" when="2015-12-14">Bumging URN for P5 (phi1002.phi001.perseus-lat1 to phi1002.phi001.perseus-lat2)</change>
+        </revisionDesc>
+    </teiHeader>
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi1002.phi001.perseus-lat2">
+         <div type="edition" xml:lang="lat">
+<!-- [...] -->
+            <div n="1" type="textpart" subtype="book">
+                <head>Liber I</head>
+<!-- [...] -->
+                <div n="10" type="textpart" subtype="chapter">
+<!-- [...] -->
+                    <div n="32" type="textpart" subtype="section">
+                        <p>
+                        <reg>nam</reg> et Pythagoran accepimus concitatos ad vim pudicae domui
+                            adferendam iuvenes, iussa mutare in spondeum modos tibicina,
+                            composuisse; et Chrysippus etiam nutricum illi, quae adhibetur
+                            infantibus, adlectationi suum quoddam carmen assignat. </p>
+                    </div>
+                    <div n="33" type="textpart" subtype="section">
+                        <p>
+                        <reg>est</reg> etiam non inerudite ad declamandum ficta materia, in qua
+                            ponitur tibicen, qui sacrificanti Phrygium cecinerat, acto illo in
+                            insaniam et per praecipitia delato accusari, quod causa mortis
+                            extiterit; quae si dici debet ab oratore nec dici citra scientiam <pb n="v1-3 p.176"/> musices potest, quomodo non hanc quoque artem
+                            necessariam esse operi nostro vel iniqui consentient? </p>
+                    </div>
+                    <div n="34" type="textpart" subtype="section">
+                        <p>
+                        <reg>in</reg> geometria partem fatentur esse utilem teneris aetatibus.
+                                <reg>agitari</reg> namque animos et acui ingenia et celeritatem
+                            percipiendi venire inde concedunt, sed prodesse eam non ut ceteras
+                            artes, cum perceptae sint, sed cum discatur, existimant: ea vulgaris
+                            opinio est. </p>
+                    </div>
+                    <div n="35" type="textpart" subtype="section">
+                        <p>
+                        <reg>nec</reg> sine causa summi viri etiam impensam huic scientiae operam
+                            dederunt. <reg>nam</reg> cum sit geometria divisa in numeros atque
+                            formas, numerorum quidem notitia non oratori modo, sed cuicunque saltem 
+                            primis litteris erudito necessaria est. <reg>in</reg> causis vero vel
+                            frequentissime versari solet; in quibus actor, non dico, si circa summas
+                            trepidat, sed si digitorum saltem incerto aut indecoro gestu a
+                            computatione dissentit, iudicatur indoctus. </p>
+                    </div>
+                    <div n="36" type="textpart" subtype="section">
+                        <p>
+                        <reg>ilia</reg> vero linearis ratio et ipsa quidem cadit frequenter in
+                            causas (nam de terminis mensurisque sunt lites), sed habet maiorem
+                            quandam aliam cum arte oratoria cognationem. </p>
+                    </div>
+                    <div n="37" type="textpart" subtype="section">
+                        <p>
+                        <reg>iam</reg> primum ordo est geometriae necessarius; nonne et
+                            eloquentiae? <reg>ex</reg> prioribus geometria probat insequentia, ex
+                            certis incerta; nonne id in dicendo facimus? <reg>quid</reg> ? illa
+                            propositarum quaestionum conclusio non fere tota constat <pb n="v1-3 p.178"/> syllogismis? <reg>propter</reg> quod plures
+                            invenias, qui dialecticae similem quam qui rhetoricae fateantur hanc
+                            artem. <reg>verum</reg> et orator etiamsi raro non tamen nunquam
+                            probabit dialectice. </p>
+                    </div>
+                    <div n="38" type="textpart" subtype="section">
+                        <p>
+                        <reg>nam</reg> et syllogismo, si res poscet, utetur et certe enthymemate,
+                            qui rhetoricus est syllogismus. <reg>denique</reg> probationum quae sunt
+                            potentissimae <foreign xml:lang="grc">γραμμικαὶ ἀποδείξεις</foreign>
+                            vulgo dicuntur: quid autem magis oratio quam probationem petit? </p>
+                    </div>
+                    <div n="39" type="textpart" subtype="section">
+                        <p>
+                        <reg>falsa</reg> quoque veris similia geometrica ratione deprehendit.
+                                <reg>fit</reg> hoc et in numeris per quasdam, quas <foreign xml:lang="grc">ψευδογραφίας</foreign> vocant, quibus pueri ludere
+                            solebamus. <reg>sed</reg> alia maiora sunt. <reg>nam</reg> quis non ita
+                            proponenti credat? <quote>
+                           <reg>quorum</reg> locorum extremae lineae
+                                eandem mensuram colligunt, eorum spatium quoque, quod iis lineis
+                                continetur, par sit necesse est. </quote>
+                     </p>
+                    </div>
+                    <div n="40" type="textpart" subtype="section">
+                        <p>
+                        <reg>at</reg> id falsum est. <reg>nam</reg> plurimum refert, cuius sit
+                            formae ille circuitus; reprehensique a geometris sunt historici, qui
+                            magnitudinem insularum satis significari navigationis ambitu
+                            crediderunt. <reg>nam</reg> ut quaeque forma perfectissima ita
+                            capacissima est. </p>
+                    </div>
+                    <div n="41" type="textpart" subtype="section">
+                        <p>
+                        <reg>ideoque</reg> illa circumcurrens linea si efficiet orbem, quae forma
+                            est in planis maxime perfecta, amplius spatium complectetur quam si
+                            quadratum paribus oris efficiat, rursus quadrata triangulis, triangula
+                            ipsa plus aequis lateribus quam inaequalibus. </p>
+                    </div>
+                    <div n="42" type="textpart" subtype="section">
+                        <p>
+                        <reg>sed</reg> alia forsitan obscuriora; <pb n="v1-3 p.180"/> nos
+                            facillimum etiam imperitis sequamur experimentum. lugeri mensuram
+                            ducentos et quadraginta longitudinis pedes esse dimidioque in
+                            latitudinem patere, non fere quisquam est qui ignoret, et qui sit
+                            circuitus et quantum campi claudat, colligere expeditum. </p>
+                    </div>
+                    <div n="43" type="textpart" subtype="section">
+                        <p>
+                        <reg>at</reg> centeni et octogeni in quamque partem pedes idem spatium
+                            extremitatis sed multo amplius clausae quattuor lineis areae faciunt.
+                                <reg>id</reg> si computare quem piget, brevioribus numeris idem
+                            discat. <reg>nam</reg> deni in quadram pedes, quadraginta per oram,
+                            intra centum erunt. <reg>at</reg> si quini deni per latera, quini in
+                            fronte sint, ex illo, quod amplectuntur, quartam deducent eodem
+                            circumductu. </p>
+                    </div>
+                    <div n="44" type="textpart" subtype="section">
+                        <p>
+                        <reg>si</reg> vero porrecti utrinque undeviceni singulis distent, non
+                            plures intus quadratos habebunt, quam per quot longitudo ducetur; quae
+                            circumibit autem linea, eiusdem spatii erit, cuius ea quae centum
+                            continet. <reg>ita</reg> quidquid formae quadrati detraxeris,
+                            amplitudini quoque peribit. </p>
+                    </div>
+                    <div n="45" type="textpart" subtype="section">
+                        <p>
+                        <reg>ergo</reg> etiam id fieri potest, ut maiore circuitu minor loci
+                            amplitudo claudatur. <reg>haec</reg> in planis. <reg>nam</reg> in
+                            collibus vallibusque etiam imperito patet plus soli esse quam caeli.
+                        </p>
+                    </div>
+                    <div n="46" type="textpart" subtype="section">
+                        <p>
+                        <reg>quid</reg> quod se eadem geometria tollit ad rationem usque mundi?
+                            in qua, cum siderum certos constitutosque cursus numeris docet, discimus
+                            nihil esse inordinatum atque fortuitum; quod ipsum nonnunquam pertinere
+                            ad oratorem potest. </p>
+                    </div>
+                    <div n="47" type="textpart" subtype="section">
+                        <p>
+                        <reg>an</reg> vero, cum Pericles <pb n="v1-3 p.182"/> Athenienses solis
+                            obscuratione territos redditis eius rei causis metu liberavit, aut cum
+                            Sulpicius ille Gallus in exercitu L. Paulli de lunae defectione
+                            disseruit, ne velut prodigio divinitus facto militum animi terrerentur,
+                            non videtur usus esse oratoris officio? </p>
+                    </div>
+                    <div n="48" type="textpart" subtype="section">
+                        <p>
+                        <reg>quod</reg> si Nicias in Sicilia scisset, non eodem confusus metu
+                            pulcherrimum Atheniensium exercitum perdidisset; sicut Dion, cum ad
+                            destruendam Dionysii tyrannidem venit, non est tali casu deterritus.
+                                <reg>sint</reg> extra licet usus bellici, transeamusque, quod
+                            Archimedes unus obsidionem Syracusarum in longius traxit. </p>
+                    </div>
+                    <div n="49" type="textpart" subtype="section">
+                        <p>
+                        <reg>illud</reg> utique iam proprium ad efficiendum quod intendimus,
+                            plurimas quaestiones, quibus difficilior alia ratione explicatio est, ut
+                            de ratione dividendi, de sectione in infinitum, de celeritate augenda,
+                            linearibus illis probationibus solvi solere; ut, si est oratori (quod
+                            proximus demonstrabit liber) de omnibus rebus dicendum, nullo modo sine
+                            geometria esse possit orator. </p>
+                    </div>
+                </div>
+<!-- [...] -->
+            </div>
+<!-- [...] -->
+         </div>
+      </body>
+   </text>
+</TEI>

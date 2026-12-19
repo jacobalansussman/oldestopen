@@ -1,0 +1,41 @@
+id: eratosthenes-sieve-s5
+title: What is the general rule of the sieve?
+statement: For the measurer in place k >= 1, struck indices (k-1)+(2k+1)j are 2k+1 apart and the (j+1)-th struck number is row(k-1)*(2(j+1)+1).
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.4 (Hoche p. 33)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.4 (Hoche p. 33). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    κατὰ τὴν αὐτὴν ἀναλογίαν διόλου ἀπαρεμπόδιστον
+    προχωρήσει σοι τοῦτο, ὥςτε τὸ μὲν μετρεῖν διαδέξονται
+    κατὰ τὴν ἐν τῷ στίχῳ αὐτῶν ἐγκειμένην τάξιν,
+    τὸ δὲ πόσους διαλείποντας κατὰ τὴν ἀπὸ δυάδος
+
+     ἐπʼ ἄπειρον εὔτακτον τῶν ἀρτίων προκοπὴν ἢ κατὰ
+    τὴν τῆς χώρας διπλασίασιν, καθʼ ἣν ὁ μετρῶν τέτακται,
+    τὸ δὲ ποσάκις κατὰ τὴν τῶν ἀπὸ τριάδος
+    περισσῶν εὔτακτον προχώρησιν. ἐὰν οὖν σημείοις
+  translation: And in the same proportion it will go on unhindered throughout, so that the measurers succeed in the order of their place in the row; how many they leave between follows the orderly progression of the even numbers from 2 without end, or the doubling of the place in which the measurer stands; and how many times, the orderly progression of the odd numbers from 3.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: the k-th odd number 2k+1 recurs every 2k+1 places, skipping 2k Checked in Lean (OldestOpen.Listed.r3u16.c34_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c34
+  resolution: OldestOpen.Listed.r3u16.c34_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main added the "only those" direction (iff), not asserted (R4); spacing and multiplier kept. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c34_equiv).'

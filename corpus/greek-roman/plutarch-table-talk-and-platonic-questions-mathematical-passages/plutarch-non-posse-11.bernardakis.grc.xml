@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Ὅτι οὐδ' ἡδέως ζῆν ἔστι κατ' Ἐπίκουρον</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>    
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Sophia Elzie</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg139.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/362">The Internet Archive</ref></biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+    <normalization>
+        <p>Notes are not included.</p>
+    </normalization>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+ 
+<refsDecl n="CTS">
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Sophia Elzie" when="2019-07-25">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg139/tlg0007.tlg139.perseus-grc2.xml with its teiHeader: Non posse suaviter vivi secundum Epicurum section 11 complete (1093D-1094D). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg139.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg139.perseus-grc2" type="edition" xml:lang="grc">
+<div n="11" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg139.perseus-grc2" type="textpart"> <p rend="indent"> <q>ἀλλὰ ταῦτα <gap reason="lost" /> τῆς ψυχῆς, ἐξωθοῦσι δὲ καὶ <milestone n="1093d" unit="stephpage" xml:id="stephpage-1093d" /> τὰς ἀπὸ τῶν μαθημάτων. καίτοι ταῖς μὲν ἱστορίαις ἁπλοῦν τι καὶ λεῖον ἔστιν, αἱ δʼ ἀπὸ γεωμετρίας καὶ ἀστρολογίας καὶ ἁρμονικῆς δριμὺ καὶ ποικίλον <milestone n="15" unit="tlnum" /> ἔχουσαι τὸ δέλεαρ οὐδενὸς τῶν ἀγωγίμων ἀποδέουσιν, ἕλκουσαι καθάπερ ἴυγξι τοῖς διαγράμμασιν ὧν ὁ γευσάμενος, ἄνπερ ἔμπειρος ᾖ, τὰ Σοφοκλέους περίεισιν ᾅδων <quote rend="blockquote"> <l>μουσομανεῖ δʼ ἐλᾷ φρὴν δακέτῳ ποτὶ δειράν, <milestone n="20" unit="tlnum" /> </l> <l> εὔχομαι δʼ ἔκ τε λύρας ἔκ τε νόμων, </l> <l> οὓς Θαμύρας περίαλλα μουσοποιεῖ</l> </quote> <pb xml:id="v.6.p.383" /> καὶ νὴ Δίʼ Εὔδοξος καὶ Ἀρίσταρχος καὶ Ἀρχιμήδης ὅπου γὰρ οἱ φιλογραφοῦντες οὕτως ἄγονται τῇ <milestone n="1093e" unit="stephpage" xml:id="stephpage-1093e" /> πιθανότητι τῶν ἔργων, ὥστε Νικίαν γράφοντα τὴν Νεκυίαν ἐρωτᾶν πολλάκις τοὺς οἰκέτας εἰ ἠρίστηκε, <milestone n="5" unit="tlnum" />Πτολεμαίου δὲ τοῦ βασιλέως ἑξήκοντα τάλαντα τῆς γραφῆς συντελεσθείσης πέμψαντος αὐτῷ, μὴ λαβεῖν μηδʼ ἀποδόσθαι τοὔργον· τίνας οἰόμεθα καὶ πηλίκας ἡδονὰς ἀπὸ γεωμετρίας δρέπεσθαι καὶ ἀστρολογίας Εὐκλείδην γράφοντα τὰ διοπτρικὰ καὶ Φίλιππον <milestone n="10" unit="tlnum" /> ἀποδεικνύντα περὶ τοῦ σχήματος τῆς σελήνης καὶ Ἀρχιμήδην ἀνευρόντα τῇ γωνίᾳ τὴν διάμετρον τοῦ ἡλίου τηλικοῦτον τοῦ μεγίστου κύκλου μέρος οὖσαν, ἡλίκον ἡ γωνία τῶν τεσσάρων ὀρθῶν· καὶ <milestone n="1093f" unit="stephpage" xml:id="stephpage-1093f" />Ἀπολλώνιον καὶ Ἀρίσταρχον, ἑτέρων τοιούτων εὑρετὰς; <milestone n="15" unit="tlnum" /> γενομένους, ὧν νῦν ἡ θέα καὶ κατανόησις ἡδονάς τε μεγάλας καὶ φρόνημα θαυμάσιον ἐμποιεῖ τοῖς μανθάνουσι; καὶ οὐκ ἄξιον οὐδαμῇ τὰς ἐκ τῶν <milestone n="1094a" unit="stephpage" xml:id="stephpage-1094a" /> ὀπτανείων καὶ ματρυλείων ἡδονὰς ἐκείνας; παραβάλλοντας ταύταις καταισχύνειν τὸν Ἑλικῶνα καὶ <milestone n="20" unit="tlnum" /> τὰς Μούσας <quote rend="blockquote"> <l> ἔνθʼ οὔτε ποιμὴν ἀξιοῖ φέρβειν βοτὰ </l> <l>οὔτʼ ἦλθέ πω σίδηρος·</l> </quote> ἀλλʼ αὗται μὲν εἰσιν ὡς ἀληθῶς ἀκήρατοι νομαὶ μελισσῶν, ἐκεῖνα δὲ συῶν καὶ τράγων κνησμοῖς <milestone n="25" unit="tlnum" /> ἔοικε, προσαναπιμπλάντα τῆς ψυχῆς τὸ παθητικώτατον. ἔστι μὲν οὖν ποικίλον καὶ ἰταμὸν τὸ <pb xml:id="v.6.p.384" /> φιλήδονον· οὔπω δέ τις ἐρωμένῃ πλησιάσας ὑπὸ χαρᾶς ἐβουθύτησεν οὐδʼ εὔξατό τις ἐμπλησθεὶς ὄψων ἢ πεμμάτων βασιλικῶν εὐθὺς ἀποθανεῖν. Εὔδοξος <milestone n="1094b" unit="stephpage" xml:id="stephpage-1094b" /> δʼ εὔχετο παραστὰς τῷ ἡλίῳ καὶ καταμαθὼν τὸ <milestone n="5" unit="tlnum" /> σχῆμα τοῦ ἄστρου καὶ τὸ μέγεθος καὶ τὸ εἶδος ὡς ὁ Φαέθων καταφλεγῆναι· καὶ Πυθαγόρας ἐπὶ τῷ διαγράμματι βοῦν ἔθυσεν, ὥς φησιν Ἀπολλόδωρος· <quote rend="blockquote"> <l>ἡνίκα Πυθαγόρης τὸ περικλεὲς εὕρετο γράμμα </l> <l>κεῖν’ ἐφʼ ὅτῳ λαμπρὴν ἤγετο βουθυσίην.</l> </quote> <milestone n="10" unit="tlnum" /> εἴτε περὶ τῆς ὑποτεινούσης ὡς ἴσον δύναται ταῖς περιεχούσαις τὴν ὀρθήν; εἴτε πρόβλημα περὶ τοῦ χωρίου τῆς παραβολῆς. Ἀρχιμήδην δὲ βίᾳ τῶν διαγραμμάτων ἀποσπῶντες ὑπήλειφον οἱ θεράποντες· ὁ δʼ ἐπὶ τῆς κοιλίας ἔγραφε τὰ σχήματα τῇ <milestone n="15" unit="tlnum" /> <milestone n="1094c" unit="stephpage" xml:id="stephpage-1094c" /> στλεγγίδι, καὶ λουόμενος ὥς φασιν ἐκ τῆς ὑπερχύσεως ἐννοήσας τὴν τοῦ στεφάνου μέτρησιν οἷον ἔκ τινος κατοχῆς ἢ ἐπιπνοίας ἐξήλατο βοῶν <q>εὕρηκα,</q> καὶ τοῦτο πολλάκις φθεγγόμενος ἐβάδιζεν. οὐδενὸς δʼ ἀκηκόαμεν οὔτε γαστριμάργου περιπαθῶς οὕτω <milestone n="20" unit="tlnum" /> <q>βέβρωκα</q> βοῶντος οὔτʼ ἐρωτικοῦ <q>πεφίληκα,</q> μυρίων μυριάκις ἀκολάστων γεγονότων καὶ ὄντων· ἀλλὰ καὶ βδελυττόμεθα τοὺς μεμνημένους δείπνων ἐμπαθέστερον, ὡς ἐφʼ ἡδοναῖς μικραῖς καὶ μηδενὸς ἀξίαις ὑπερασμενίζοντας· Εὐδόξῳ δὲ καὶ Ἀρχιμήδει <pb xml:id="v.6.p.385" /> καὶ Ἱππάρχῳ συνενθουσιῶμεν καὶ Πλάτωνι πειθόμεθα περὶ τῶν μαθημάτων, ὡς ἀμελούμενα διʼ <milestone n="1094d" unit="stephpage" xml:id="stephpage-1094d" /> ἄγνοιαν καὶ ἀπειρίαν ὅμως; βίᾳ ὑπὸ χάριτος αὐξάνεται.</q> </p> </div>
+</div>
+</body>
+</text>
+</TEI>

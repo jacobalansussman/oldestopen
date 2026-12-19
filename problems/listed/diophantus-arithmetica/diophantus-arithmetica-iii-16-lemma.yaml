@@ -1,0 +1,52 @@
+id: diophantus-arithmetica-iii-16-lemma
+title: If a number is 4 times another less 3, are the two diminished by 1 as square to square?
+statement: For rationals a > 0, b > 1 with a = 4b - 3, (a-1)/(b-1) = p^2/q^2 for some positive whole numbers p, q.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: III.16
+  citation: "Diophantus of Alexandria, Arithmetica, III.16. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Et quoniam si numerus numeri est 4!“ minus 3,
+    numeri illi, unitate deminuti, inter se in ratione fiunt
+
+    coves αὐτῶν πρὸς ἀλλήλους λόγον ἔχωσιν ὃν τετράγωνος πρὸς
+    τετράγωνον (20) suppl. Ba, quae mutavi ex seq. (22, 178, 1).
+    DiornaxTUs, ed, Tannery. 12
+    === page 196 ===
+    118 APIOMHTIKQN I.
+
+    λόγον ἔχουσιν ὃν L5 ἀρυιϑμὸς πρὸς D" ἀριϑμόν,
+    [ἐπειδήπερ καὶ τῆς Ma ἀφ᾽’ ἑκατέρου ἀφαιρουμένης
+    γίνεται ἐλάττωσις MO καὶ ἃ, καὶ δῆλόν ἐστιν ὡς ἀπὸ
+    τετραπλασίων λόγου τετραπλασίων ἀφαιρουμένου, καὶ
+    56 καταλειπόμενος ἔσται τετραπλασίων, τουτέστι O
+    πρὸς DO], τάσσω οὖν τὸν μὲν a” su Μᾶ, τὸν δὲ
+    B" οὃ Ma: καὶ μένει ὃ ὑπ’ αὐτῶν λείψας συναμφό-
+    τερον, γί. ATI A Mà, ἴσος Dr, τῷ ἀπὸ πλευρᾶς
+
+    m I: So 7
+    5B AM, τουτέστι 41 …
+  translation: And since, if a number is 4 times a number less 3, those numbers, diminished by unity, are to one another in the ratio of a square number to a square number [for unity being subtracted from each, the diminutions are as 4 and 1].
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (4x-3) - 1 = 4(x-1) Checked in Lean (OldestOpen.Listed.r4u09.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c18
+  resolution: OldestOpen.Listed.r4u09.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. b > 1 so that the diminished numbers are numbers. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c18_equiv)."

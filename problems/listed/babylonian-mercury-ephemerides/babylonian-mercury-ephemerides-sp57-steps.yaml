@@ -1,0 +1,32 @@
+id: "babylonian-mercury-ephemerides-sp57-steps"
+title: "Working: Computed dates and longitudes of Mercury's first visibility (C, NUM) and last visibility (D) as …"
+statement: "Each of these steps, as the text states it, holds: (1) Ululu 11 NUM 25 22 30 Leo; Kislimu 1 NUM 11 22 30 [Sag.] [(240 + 11 + 22/60 + 30/3600) - (120 + 25 + 22/60 + 30/3600) = 106] (obv. 1-2); (2) Adar 23 NUM 8 10 Pisces; Simanu 28 NUM 9 40 [Cancer] [(360 - (330 + 8 + 10/60)) + (90 + 9 + 40/60) = 121 + 30/60] (obv. 9-10 (Kugler p. 192)); (3) C 25 22 30 Leo; D Ululu 11 25 55 30 Virgo [25 + 22/60 + 30/3600 + 30 + 33/60 = 30 + 25 + 55/60 + 30/3600] (obv. 1); (4) C 11 37 30; D 7 10 40 Virgo [11 + 37/60 + 30/3600 + 25 + 33/60 + 10/3600 = 30 + 7 + 10/60 + 40/3600] (rev. 11)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-mercury-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-mercury-ephemerides"
+  author: null
+  work: "Babylonian Mercury ephemerides (ACT 300-315 and later additions)"
+  locus: "Kugler 1907 p. 201, Sp. II 57 + 59, obv. 1-20 (SE 170-176), rev. 1-15 (SE 180-186), cols. C, D"
+  citation: "Babylonian Mercury ephemerides (ACT 300-315 and later additions), Kugler 1907 p. 201, Sp. II 57 + 59, obv. 1-20 (SE 170-176), rev. 1-15 (SE 180-186), cols. C, D. Edition named in the catalog: Kugler, F. X. Sternkunde und Sterndienst in Babel. I. Buch. Münster: Aschendorff, 1907 (first edition of ACT 301 = BM 45980 and ACT 302 = BM 34585 + Sp. II 59). Read in kugler-1907-sternkunde-und-sterndienst-in-babel-1.pdf.txt."
+  witness: "About 20 tablets, Ossendrijver (2026) nos. 103-121 and 212 as cited in the eBL, among them BM 48147, BM 37179, BM 42736 and the early BM 36651+ (+) 37162; CDLI links about 15 records to ACT nos. 300-315."
+  original: "Vorderseite (Z. 1\n\nMerkurtafelu: SH. 423 (81-7-6, und Sp. 11 57 -\n\nSp. I 57 + 59.\n\nRechte Seite einer groBen Tafel über berechnete heliakische Anf- und Unter-\ngänge des Merkur\n(aus der Mitte des 2. Jahrh. v. Chr.).\n\nUmschrift\n\nder für die astronomische Untersuchung brauchbaren Stellen (Sp. II 57).\n\nZ. 7 der vereinigten Fragmente),\n\nay.\n\n201\n\n2 amen gaan B D: Heliakischer Unterzang\n‘3 (heliak. Unter- U: Heliakischer Aufgang am Morgen ‘ : —\nN am Morgen\n\ngang am Abend)\nIE À SU Uhin 11 NUM 25022:80/Q) SI, Ulnlu II 10125° 55! 39% ny SU\n2., (SUR Kislior INUM 11 22 30 © SI Tebitu 17 25 22 50 2 NU\n3. OOS 171 Nisonne LE NUM 21 10 SI Nisannı ?S 3 40 Su\n4. à (UE Abu GNUM 915 SI Ulile i 6 od N) SU\n5. N° …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianMercuryEphemerides.r004_steps_true)."
+  year: null
+  note: "Problem: Computed dates and longitudes of Mercury's first visibility (C, NUM) and last visibility (D) as morning star, one row per synodic event; successive C longitudes differ by synodic arcs set by zodiacal zone (e.g. 106 degrees from Cancer to Scorpio)."
+lean:
+  statement: "OldestOpen.Calc.BabylonianMercuryEphemerides.r004_steps"
+  resolution: "OldestOpen.Calc.BabylonianMercuryEphemerides.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Longitudes in degrees; zodiac signs restored from Kugler's checking table (lines 12352-12371) where the OCR drops them; the D-minus-C amounts (30;33, 25;33,10) are Kugler's. Kugler finds several copying errors in dates and longitudes (e.g. obv. 5, 15, 19; rev. 7, 8, 10, 12, 13). 35 rows, two columns. Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

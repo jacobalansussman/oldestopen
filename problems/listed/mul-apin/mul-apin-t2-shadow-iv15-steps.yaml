@@ -1,0 +1,32 @@
+id: "mul-apin-t2-shadow-iv15-steps"
+title: "Working: Gnomon table for IV 15 (day 4, night 2 minas): for shadows of 1, 2, 3 ... cubits, the time of …"
+statement: "Each of these steps, as the text states it, holds: (1) 1 ... 2 DANNA [1 * (2*30) = 60] (T2 113-118); (2) 2 ... 1 DANNA [2 * (30) = 60] (T2 113-118); (3) 3 ... 2/3 DANNA [3 * (2/3*30) = 60] (T2 113-118); (4) 4 ... 1/2 DANNA [4 * (1/2*30) = 60] (T2 113-118); (5) 5 ... 12 US [5 * (12) = 60] (T2 113-118); (6) 6 ... 10 US [6 * (10) = 60] (T2 113-118); (7) 8 ... 7 US 30 NINDA [8 * (7 + 30/60) = 60] (T2 113-118); (8) 9 ... 6 US 40 NINDA [9 * (6 + 40/60) = 60] (T2 113-118); (9) 10 ... 6 US [10 * (6) = 60] (T2 113-118)."
+kind: "yes-no"
+date:
+  earliest: -1400
+  latest: -686
+  note: "Composition date of the text (catalog mul-apin). Most scholars date the compilation to around 1000 BCE; Schaefer (1370 +/- 100 BCE) and de Jong (1400-1100 BCE) dated the star data astronomically. 686 BCE is the date of the earliest dated copy."
+source:
+  text: "mul-apin"
+  author: null
+  work: "MUL.APIN, Babylonian astronomical compendium"
+  locus: "Tablet 2 composite lines 113-118"
+  citation: "MUL.APIN, Babylonian astronomical compendium, Tablet 2 composite lines 113-118. Edition named in the catalog: King, L. W. Cuneiform Texts from Babylonian Tablets in the British Museum, Part 33. London: British Museum, 1912, pls. 1-8 (copy of BM 86378, Tablet 1)."
+  witness: "The earliest dated copy, 686 BCE (Neo-Assyrian); copies continue to about 300 BCE."
+  original: "113. * ina {iti}ŠU U₄ 15-KAM 4 MA.NA EN.NUN u₄-mi 2 MA.NA EN.NUN GE₆\n114. 1 ina 1 KUŠ₃ GISSU 2 DANNA u₄-mu 2 ina 1 KUŠ₃ GISSU 1 DANNA u₄-mu\n115. 3 ina 1 KUŠ₃ GISSU 2/3 DANNA u₄-mu 4 ina 1 KUŠ₃ GISSU 1/2 DANNA u₄-mu\n116. 5 ina 1 KUŠ₃ GISSU 12 UŠ u₄-mu 6 ina 1 KUŠ₃ GISSU 10 UŠ u₄-mu\n117. 8 ina 1 KUŠ₃ GISSU 7 UŠ 30 NINDA u₄-mu\n118. 9 ina 1 KUŠ₃ GISSU 6 UŠ 40 NINDA u₄-mu 10 ina 1 KUŠ₃ GISSU 6 UŠ u₄-mu"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.MulApin.r036_steps_true)."
+  year: null
+  note: "Problem: Gnomon table for IV 15 (day 4, night 2 minas): for shadows of 1, 2, 3 ... cubits, the time of daytime (in beru/US/NINDA); time is inversely proportional to shadow length."
+lean:
+  statement: "OldestOpen.Calc.MulApin.r036_steps"
+  resolution: "OldestOpen.Calc.MulApin.r036_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Time in US (1 beru = 30 US, 1 US = 60 NINDA); each row checked as shadow * time = constant of the first row. No row for 7 cubits. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

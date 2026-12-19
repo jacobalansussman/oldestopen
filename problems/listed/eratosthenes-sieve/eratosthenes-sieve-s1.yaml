@@ -1,0 +1,53 @@
+id: eratosthenes-sieve-s1
+title: Does the sieve separate the primes?
+statement: In the row of odd numbers from 3, a number is prime exactly when no measurer strikes it (measurer 2i+3 striking, from itself, every (2i+3)-th term).
+kind: construction
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: Nicomachus, Intr. Arith. I.13.2 (Hoche p. 29-31)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), Nicomachus, Intr. Arith. I.13.2 (Hoche p. 29-31). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    Ἡ δὲ τούτων γένεσις ὑπὸ Ἐρατοσθένους καλεῖται
+
+    κόσκινον, ἐπειδὴ ἀναπεφυρμένους τοὺς περισσοὺς
+    λαβόντες καὶ ἀδιακρίτους ἐξ αὐτῶν τῇ τῆς
+
+     γενέσεως μεθόδῳ ταύτῃ διαχωρίζομεν, ὡς διʼ ὀργάνου
+    ἢ κοσκίνου τινὸς καὶ ἰδίᾳ μὲν τοὺς πρώτους
+    καὶ ἀσυνθέτους, ἰδίᾳ δὲ τοὺς δευτέρους καὶ συνθέτριάδος
+    2. κατʼ αὐτὸ m — 4. κοινῷ μ.] μέτρῳ om. S — 5. ἔτι
+    om. H — μετρῆται C μετρούμενος — τινὶ μ.] μέτρῳ
+    om. C — 8. παρεξεταζόμενος S ἐξεταζ. — εὑρίσκη-
+    ται C — 9. 10. τὸ αὐτὸ om. CS — 10. παρώνυμον S —
+    ἔχειν SH — τοῖν ἁπλ. P — 11. ἑκάτερ G1 ος G2 —
+    15. 16. ἐν τούτῳ om. H
+    XIII. 2. Περὶ τῆς γενέσεως τῶν τρίων τούτων
+    εἰδῶν τοῦ περισσοῦ μ — 19. λαβόντον P λαμβάνοντες
+    S — 21. μὲν G2 ex ἐς
+
+     [pb 30]
+
+     τους, χωρὶς δὲ τοὺς …
+  translation: "Their generation is called by Eratosthenes the sieve, since we take the odd numbers mixed and undistinguished and by this method of generation separate them, as by an instrument or sieve, the prime and incomposite apart, the secondary and composite apart, and find the mixed ones separately. The manner of the sieve is this: setting out all the odd numbers in order from 3 in as long a row as possible, and beginning from the first, I see which numbers it can measure."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: sieve of Eratosthenes, standard Checked in Lean (OldestOpen.Listed.r3u16.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c30
+  resolution: OldestOpen.Listed.r3u16.c30_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u16.c30_equiv)."

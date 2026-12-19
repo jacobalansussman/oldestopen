@@ -1,0 +1,49 @@
+id: adrastus-of-aphrodisias-mathematical-fragments-h18
+title: Is the leimma 256:243 less than a semitone?
+statement: 18·13 < 243, 1/18 < 1/16, 256/243 < 17/16; no positive rational squares to 9/8; 4/3 = (9/8)^2 · 256/243; and 4/3 < (9/8)^2 · 17/16.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 160
+  note: Composition date of the text (catalog adrastus-of-aphrodisias-mathematical-fragments). Adrastus is placed in the first half of the 2nd century CE (Wikipedia) or its middle (Heath). Since Theon of Smyrna, who wrote probably c. 115-140, quotes him at length, the earlier part of the range is more likely.
+source:
+  text: adrastus-of-aphrodisias-mathematical-fragments
+  author: Adrastus of Aphrodisias
+  work: Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments)
+  locus: Theon, Expositio p. 69-70 Hiller
+  citation: "Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments), Theon, Expositio p. 69-70 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (source text). Read in theon-smyrnaeus-expositio-adrastus-harmonics-ratio-means.hiller.grc.xml."
+  witness: Long quotations in Theon of Smyrna's Expositio (especially the astronomy section, pp. 120 ff. Hiller); further quotations in Porphyry's commentary on Ptolemy's Harmonics (3rd century).
+  original: |-
+    υπϚ΄ τῶν σμγ΄. ὅτι δὲ τοῦτο τὸ διάστημα τὸ τῶν σνϚ΄
+    πρὸς σμγ΄, τουτέστι τὰ ιγ΄, ἔλαττόν ἐστιν ἡμιτονίου,
+    δῆλον. τοῦ γὰρ τόνου ἐπογδόου ὄντος τὸ ἡμιτόνιον
+    δὶς ἐπόγδοον ἔσται, τουτέστιν ἐφεκκαιδέκατον. τὰ δὲ
+
+    ιγ΄ τῶν σμγ΄ ἐστιν ἐν λόγῳ πλείονι ὀκτωκαιδεκάτου, ὅ
+    ἐστι μέρος ἔλαττον ἑκκαιδεκάτου. οὐδὲ γὰρ οἷόν τε τὸ
+    ἐπόγδοον διαίρεσιν ἐπιδέξασθαι, εἰ καὶ οἱ μὴ λόγῳ
+    1 οὑ] οὓς A1, ὧν A2 16 ὀκτω post πλείονι del. et ἢ
+    supra vs, add., tum ἐποκτοκαιδεκάτω, π corr. ex φ, supra πο
+    ras. A, ὀκτωκαιδεκάτφ Bull.
+
+     [pb 70]
+    ἀλλὰ τῇ ἀκοῇ ταῦτα κρίνοντες νομίζουσιν. ἀμέλει τοῦ
+    ἐπογδόου πυθμένος τὸ διάστημα τουτέστι τῶν θʹ πρὸς
+    τὰ ηʹ ἡ μονὰς οὐ τέμνεται. τὸ δὲ λεγόμενον λεῖμμα εἰ
+    τις ἐρωτῴη τίνος ἐστὶ λεῖμμα, δε …
+  translation: That this interval of 256 to 243, that is the 13, is less than a semitone is clear. For the tone being sesquioctave, the semitone will be twice-sesquioctave, that is sesquisextadecimal. But 13 of 243 is in a ratio greater than an eighteenth, which is a smaller part than a sixteenth. For the sesquioctave cannot even admit division…
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 256/243 < sqrt(9/8) Checked in Lean (OldestOpen.Listed.r3u43.c21_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c21
+  resolution: OldestOpen.Listed.r3u43.c21_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "taking 17:16 as half the tone is only approximate (sqrt(9/8) is about 1.0607) Listed by one reader in December 2026; the attribution and the status have not been checked independently. The text's semitone 17:16 halves the excess part 1/8; it is not an exact half of 9:8 (the text then says the tone cannot be halved). The comparison is stated both with 17:16 and with the exact half. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main added (256/243)^2 < 9/8, which the text does not say (its semitone is 17:16), and omitted 'the epogdoon cannot be divided' (R3, R10); blind lacked 'the fourth falls short of two and a half tones'. Main now states the text's clauses. A fresh independent statement is still needed."

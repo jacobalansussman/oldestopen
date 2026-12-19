@@ -1,0 +1,32 @@
+id: bm-80209-o10
+title: "I add (the tablet's word; meant: take away) 1/2 length to the area of the circle and get 8,15: what is the circle?"
+statement: With a circle's area taken as (circumference)^2/12, the only positive rational circumference c with c^2/12 + c/2 = 8,15,0 (= 29700) is 594.
+kind: find
+date:
+  earliest: -1700
+  latest: -1595
+  note: Composition date of the text (catalog bm-80209). Attributed to Sippar by CDLI; Friberg and Al-Rawi (2016, ch. 9) treat it among the Group 6 texts from late Old Babylonian Sippar. Goetze's 'group 6', which Høyrup locates in all probability at Sippar and dates later than the southern groups; Høyrup places the Sippar texts in the late 17th century …
+source:
+  text: bm-80209
+  author: null
+  work: BM 80209, Old Babylonian catalogue text with problems on squares and circles
+  locus: obv. 10
+  citation: "BM 80209, Old Babylonian catalogue text with problems on squares and circles, obv. 10. Edition named in the catalog: Pinches, T. G. (copies). Cuneiform Texts from Babylonian Tablets in the British Museum 44. London: British Museum, 1963, no. 39."
+  witness: The tablet itself.
+  original: o 10. i-na A.ŠA₃ GUR₂ 1/2 US₂ <<DAH>> <BA.ZI> 8.15
+  translation: "From the area of the circle I <<added>> <took away> 1/2 length: 8,15."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: fits circumference 10, area 8 20 (first reader: catalogue problem without solution) Checked in Lean (OldestOpen.Listed.r1u02.c36_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u02.c36
+  resolution: OldestOpen.Listed.r1u02.c36_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: "Tablet has DAH 'add'; edition corrects to BA.ZI 'take away'. Flags on this record: corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as the tablet writes it ('add'); the intended subtraction gives 600 (10,0). Place value 8,15,0. Fidelity: the independent statement differs. sign: main c^2/12 + c/2 = 8,15,0 (tablet's DAH 'add', solution 594); blind C^2/12 - C/2 = 8,15*60^k (edition's emendation BA.ZI 'take away'). Line reads 'i-na ... <<DAH>> <BA.ZI>' (from ... take away), so blind matches the edited text, main the scribe's written verb. Also main fixed-scale uniqueness vs blind existence. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r1u02.c36_equiv)."

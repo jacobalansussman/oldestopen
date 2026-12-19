@@ -1,0 +1,79 @@
+id: hero-catoptrica
+status: partial
+summary: "In the repo: the only surviving Greek passage of the Catoptrica (the least-path proof of equal angles of reflection, quoted by Olympiodorus, In Meteorologica), as printed in Nix and Schmidt's Teubner volume of 1900 and encoded by Open Greek and Latin (CC BY-SA 4.0). The work itself survives only in William of Moerbeke's Latin De speculis; its text is in the store as page images of the same public-domain 1900 volume (Latin with German translation, pp. 316-365), and as Jones's 2001 re-edition from William's autograph (local-only). No machine-readable open Latin text was found."
+files:
+  - path: catoptrica-greek-fragment-olympiodorus.nix-schmidt1900.ogl.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: partial
+    coverage_note: "Only the Greek fragment, Nix-Schmidt pp. 368-372 ('ΚΑΤΟΠΤΡΙΚΑ. FRAGMENTUM'): nature does nothing in vain, so reflection is at equal angles, with the proof that the broken path from eye to mirror to object is shortest when the angles are equal (cf. De speculis ch. 4). Schmidt's apparatus is kept as footnotes. The Latin De speculis, which carries the whole work, is not in this file."
+    edition: "L. Nix and W. Schmidt (eds.), Herons von Alexandria Mechanik und Katoptrik (Heronis Alexandrini opera quae supersunt omnia II.1), Leipzig: Teubner, 1900, pp. 368-372, after Olympiodorus, In Aristotelis Meteora III.2 (ed. Stüve, CAG XII.2, 212.5-213.20); TEI by Open Greek and Latin, First1KGreek urn:cts:greekLit:tlg0559.tlg005.1st1K-grc1"
+    edition_year: 1900
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg005/tlg0559.tlg005.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License (teiHeader); the printed edition (1900) is in the public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg0559/tlg005/tlg0559.tlg005.1st1K-grc1.xml
+    note: Verbatim copy of the mirror file. Its title 'Catoptrica' covers only this Greek fragment. The letter Δ of the figure is encoded throughout as U+2220 (ANGLE, &#8736;), an OCR slip of the source; left as found. Whether Olympiodorus quotes Hero word for word or paraphrases him is not settled by this file.
+    sha256: 8e1b5dd18b877ebcc82a0184570a2abeb4b0089514d2ce701bb930dbf52362b9
+    bytes: 10030
+store:
+  - path: scans/greek-roman/hero-catoptrica/nix-schmidt-1900-heronis-opera-II-1-mechanica-catoptrica.pdf
+    content: scan
+    language: Latin, Ancient Greek, German
+    script: Latin, Greek
+    coverage: complete
+    coverage_note: "The whole volume (467 PDF pages). The Catoptrica: Schmidt's introduction pp. 301-315 (PDF pp. 349-363); the Latin De speculis with German translation on facing pages, chapters 1-18, pp. 316-365 (PDF pp. 364-413); the Greek fragment pp. 368-372 (PDF pp. 416-420); Schmidt's late corrigenda to the Catoptrica, from his check of the Ottobonian manuscript, are in the Nachträge at the end of the volume."
+    edition: "L. Nix and W. Schmidt (eds.), Herons von Alexandria Mechanik und Katoptrik (Heronis Alexandrini opera quae supersunt omnia II.1), Leipzig: Teubner, 1900 (Google scan, Internet Archive heronisalexandr02schogoog)"
+    edition_year: 1900
+    source_url: https://archive.org/details/heronisalexandr02schogoog
+    license: Public domain (published 1900); Internet Archive marks it NOT_IN_COPYRIGHT
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: https://archive.org/download/heronisalexandr02schogoog/heronisalexandr02schogoog.pdf
+    sha256: c48dd8b8bd43867ff72c440f28234694cf6f6a2802afb3e2c31a4a7f97a53adc
+    bytes: 17012858
+  - path: local-only/greek-roman/hero-catoptrica/jones-2001-sciamvs-2-pseudo-ptolemy-de-speculis.pdf
+    content: text
+    language: Latin (William of Moerbeke's translation), with English translation and commentary
+    script: Latin
+    coverage: complete
+    coverage_note: New critical edition of the whole Latin De speculis, transcribed from William of Moerbeke's autograph (Vat. Ottob. lat. 1850), with English translation, introduction and notes (born-digital PDF, 42 pages).
+    edition: A. Jones, 'Pseudo-Ptolemy De Speculis', SCIAMVS 2 (2001), 145-186
+    edition_year: 2001
+    source_url: https://www.sciamvs.org/files/SCIAMVS_02_145-186_Jones.pdf
+    license: No licence stated; copyright of the author or journal. Free download from the journal's own website.
+    license_class: restricted
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: https://www.sciamvs.org/files/SCIAMVS_02_145-186_Jones.pdf
+    note: Jones argues that the text is not demonstrably Hero's and calls it Pseudo-Ptolemy De speculis; his text corrects Schmidt's in many places.
+    sha256: 10a8a73518c334697958e8c0c9f2e68651845a62b74cbbb0e170ee7446d4fb84
+    bytes: 286072
+links:
+  - citation: Rose, V. Anecdota Graeca et Graecolatina, vol. II. Berlin, 1870 (first modern edition of De speculis, from the Erfurt manuscript, Amplonianus Qu. 387).
+    url: https://archive.org/details/10994831bsb
+    content: edition
+    license: public domain (1870)
+    reason: other
+    note: Superseded by Schmidt (1900) and Jones (2001); not downloaded. The Internet Archive item is the Bayerische Staatsbibliothek scan of vol. 2; its contents were not checked page by page.
+  - citation: Jones, A. 'Pseudo-Ptolemy De Speculis.' SCIAMVS 2 (2001), 145-186 (the store copy above).
+    url: https://www.sciamvs.org/files/SCIAMVS_02_145-186_Jones.pdf
+    content: edition+translation
+    license: copyright (no open licence stated)
+    reason: copyright
+  - citation: Scaife Viewer (Perseus), Hero, Catoptrica (the Greek fragment only).
+    url: https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0559.tlg005.1st1K-grc1/
+    content: text
+    license: CC BY-SA 4.0
+    reason: duplicate
+notes: |
+  The catalog gives the language as Latin: the work survives complete only in the 13th-century Latin translation
+  (De speculis, transmitted under Ptolemy's name). The Internet Archive's OCR of the 1900 volume interleaves the Latin
+  with Schmidt's German translation and apparatus and is not usable as a text, so the Latin is kept as page images.
+  Nix and Schmidt print the Olympiodorus passage as the one Greek fragment of the Catoptrica; the attribution rests
+  on their judgement and was not rechecked against Olympiodorus's own wording. Damianus's report of a proposition
+  from 'Heron the mechanician's Catoptrica' (On hypotheses in optics, ch. 14) is not stored here.
+checked: false

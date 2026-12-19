@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Why the Oracles Cease to Give Answers</title>
+				<author>Plutarch</author>
+				<editor>William W. Goodwin</editor>
+				<editor role="translator">Robert Midgley</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>Rashmi Singhal</name> 
+					<name>Bridget Almas</name>
+					<name>Angelia Hanhardt</name>
+				</respStmt>
+				<funder n="org:NEH">The National Endowment for the Humanities</funder>
+				<respStmt>
+					<persName>Sophia Elzie</persName>
+					<orgName>Center for Hellenic Studies</orgName>
+					<resp>CTS conversion</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="2010-12-13">Perseus 4.0</date>
+				<idno type="filename">tlg0007.tlg092.perseus-eng4.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Plutarch</author>
+						<title>Plutarch's Morals.</title>
+						<editor>William W. Goodwin</editor>
+						<imprint>
+							<pubPlace>Boston</pubPlace>
+							<publisher>Little, Brown, and Company</publisher>
+							<pubPlace>Cambridge</pubPlace>
+							<publisher>Press of John Wilson and Son</publisher>
+							<date>1874</date>
+						</imprint>
+						<biblScope unit="volume">4</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/plutarchsmoralst04plutuoft/page/n21">The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<correction method="silent">
+					<p>optical character recognition</p>
+				</correction>
+				<quotation marks="none"/>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts section.</p>
+				</cRefPattern>
+				<!--<refState unit="section"/>-->
+			</refsDecl>
+			<!--<refsDecl>
+				<refState unit="stephpage" n="chunk"/>
+				</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change when="2015" who="Stella Dee">converted to EpiDoc</change>
+			<change who="Sophia Elzie" when="2019-07-11">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (hesiod-fragment-lifespans-crow-to-nymphs): English translation of Plutarch, De defectu oraculorum, sections 11-12, 'Why the Oracles Cease to Give Answers', translated by Robert Midgley, corrected and revised by W. W. Goodwin, Plutarch's Morals vol. IV (Boston: Little, Brown, 1874). The Hesiodic verses are rendered as eight rhymed lines. Copied verbatim from PerseusDL canonical-greekLit data/tlg0007/tlg092/tlg0007.tlg092.perseus-eng4.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the translation div are copied from source lines 94, 95 and 96, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-eng4"> 
+<div n="urn:cts:greekLit:tlg0007.tlg092.perseus-eng4" type="translation" xml:lang="eng"> 
+<!-- source lines 109-110 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-eng4" n="11"> <p rend="indent">And moreover, Hesiod imagines that the Daemons themselves, after certain revolutions of time, do at length die. For, introducing a Nymph speaking, he marks the time wherein they expire: <quote rend="blockquote"> <lg> <l>Nine ages of men in their flower doth live </l> <l>The railing crow; four times the stags surmount </l> <l>The life of crows; to ravens doth Nature give </l> <l>A threefold age of stags, by true account; </l> <l>One phoenix lives as long as ravens nine. </l> <l>But you, fair Nymphs, as the daughters verily </l> <l>Of mighty Jove and of Nature divine, </l> <l>The phoenix’s years tenfold do multiply.</l> </lg> </quote> Now those which do not well understand what the poet means by this word <foreign xml:lang="grc">γενεά</foreign> (<emph>age</emph>) do cause this computation of time to amount to a great number of years. For the word means a year; so that the total sum makes but 9720 years, which is the space of the age of Daemons. And there are several mathematicians who make it shorter than this. Pindar himself does not make it longer when he says, Destiny has given Nymphs an equal life with trees; and therefore they are called Hamadryades, because they spring up and die with oaks. He was going on, when Demetrius interrupting him thus said: How is it possible, Cleombrotus, that you should maintain that a year was called by this poet the age of a man, seeing it is not the space of his flower and youth, nor of his old age? For there are divers readings of this place, some reading <foreign xml:lang="grc">ἡβώτων</foreign>, others <foreign xml:lang="grc">γηρώντων</foreign>,—one signifying <emph >flourishing,</emph> the other <emph>aged.</emph> Now those that understand hereby <q> flourishing</q> reckon thirty years for the age of man’s life, according to the opinion of Heraclitus; this being the space of time in which a father has begotten a son who then is apt and able to beget another. And those that read <q> aged</q> allow to the age of man a hundred and eight years, saying that fifty-four years are just the half part of a man’s life, which number consists of unity, the first two plane numbers, two squares, and two cubes (i. e. 1 + 2 + 3 + 4+ 9 + 8 + 27); which numbers Plato <pb xml:id="v.4.p.16"/> himself has appropriated to the procreation of the soul. And it seems also that Hesiod by these words intimated the consummation of the world by fire; at which time it is likely the Nymphs, with the rivers, marshes, and woods where they inhabit, shall be consumed, <quote rend="blockquote"> <lg> <l>Such as in woods, or grotto’s shady cell, </l> <l>Near sacred springs and verdant meadows dwell.</l> <note resp="editor" place="inline" anchored="true"><title>Il</title>. XX. 8.</note> </lg> </quote> </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg092.perseus-eng4" n="12"> <p rend="indent">I have heard, says Cleombrotus, this alleged by several, and find that the Stoical conflagration hath intruded itself not only upon the works of Heraclitus and Orpheus, but also upon Hesiod’s, imposing such meanings on their words as they never thought of. But I cannot approve of the consummation of the world which they maintain, nor of the other impossible matters; and especially what they say about the crow and the stag would force us to believe in the most excessive numbers. Moreover, the year, containing in itself the beginning and end of all things which the seasons bring and the earth produces, may, in my opinion, be not impertinently called the age of man. For you yourselves confess that Hesiod does somewhere call the life of man <foreign xml:lang="grc">γενεά</foreign> (<emph >age</emph>). What say you, does he not? Which Demetrius confessing, he proceeded in this manner: It is also certain that we call the vessels whereby we measure things by the names of the things measured in them; as a pint, a quart, or a bushel. As we then call a unit a number, though it be but the least part and measure and the beginning of a number; so has he called a year the age of man, because it is the measure wherewith it is measured. As for those numbers which those others describe, they be not of such singularity and importance. But the sum of 9920 is thus composed. The four numbers arising in order from one, being added together and multiplied by four, amount to forty; this forty being tripled five times makes up the total of the forecited number. But as to that it is <pb n="v.4.p.17"/> not necessary to enter into a debate with Demetrius; for whether it be a short or a long time, certain or uncertain, wherewith Hesiod limits the soul of a Daemon and the life of a Demi-god, either of those will prove, by ancient and evident testimonies, that there are natures neuter and mean, and as it were in the confines of the Gods and men, subject to mortal passions and necessary changes; which natures, according to the tradition and example of our predecessors, it is fitting we should call Daemons, giving them all due honor.</p> </div> 
+</div>
+</body>
+</text>
+</TEI>

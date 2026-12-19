@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Of common conceptions, against the Stoics</title>
+				<author>Plutarch</author>
+				<editor>William W. Goodwin</editor>
+				<editor role="translator">Samuel White</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>Rashmi Singhal</name>
+					<name>Bridget Almas</name>
+					<name>Angelia Hanhardt</name>
+				</respStmt>
+				<funder n="org:NEH">The National Endowment for the Humanities</funder>
+				<respStmt>
+					<persName>Lucy Parr</persName>
+					<orgName>Center for Hellenic Studies</orgName>
+					<resp>CTS conversion</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="2010-12-13">Perseus 4.0</date>
+				<idno type="filename">tlg0007.tlg138.perseus-eng2.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Plutarch</author>
+						<title>Plutarch's Morals.</title>
+						<respStmt>
+							<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+							<name>William W. Goodwin, PH. D.</name>
+						</respStmt>
+						<imprint>
+							<pubPlace>Boston</pubPlace>
+							<publisher>Little, Brown, and Company</publisher>
+							<pubPlace>Cambridge</pubPlace>
+							<publisher>Press of John Wilson and Son</publisher>
+							<date>1874</date>
+						</imprint>
+						<biblScope unit="volume">4</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/plutarchsmoralst04plutuoft/page/372">The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="high" method="silent">
+					<p>optical character recognition</p>
+				</correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+				CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts section.</p>
+				</cRefPattern>
+				<!-- <refsDecl doctype="TEI.2">
+				<state unit="section"/> -->
+			</refsDecl>
+			<!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+			<particDesc>
+				<person>
+					<persName>Lamprias</persName>
+				</person>
+				<person>
+					<persName>Diadumenus</persName>
+				</person>
+			</particDesc>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-25">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+	<!-- Oldest Open excerpt: Plutarch, De communibus notitiis adversus Stoicos chapters 38-40 in the Goodwin edition's English (trans. S. White), copied verbatim from canonical-greekLit data/tlg0007/tlg138/tlg0007.tlg138.perseus-eng2.xml with its teiHeader; only the section divs outside this range were omitted. -->
+<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" n="38"><p rend="indent"><said  rend="merge" who="#Diadumenus"><label resp="perseus">DIADUMENUS.</label> And this also is against sense, that there is not in the nature of bodies any thing either supreme or first or last, in which the magnitude of the body may terminate; but that there is always some phenomenon beyond the <pb xml:id="v.4.p.413"/> assumed body, and that this still going on carries the subject to infinity and undeterminateness. For one body cannot be imagined greater or less than another, if both of them may by their parts proceed <foreign xml:lang="lat">in infinitum;</foreign> but the nature of inequality is taken away. For of things that are esteemed unequal, the one falls short in its last parts, and the other goes on and exceeds. Now if there is no inequality, it follows that there is no unevenness nor roughness of bodies; for unevenness is the inequality of the same superficies with itself, and roughness is an unevenness joined with hardness; neither of which is left us by those who terminate no body in its last part, but extend them all by the multitude of their parts unto an infinity. And yet is it not evident that a man consists of more parts than a finger, and the world of more than a man? This indeed all men know and understand, unless they become Stoics; but if they are once Stoics, they on the contrary say and think that a man has no more parts than a finger, nor the world than a man. For division reduces bodies to an infinity; and of infinites neither is more or less or exceeds in multitude, or the parts of the remainder will cease to be divided and to afford a multitude of themselves.</said></p> 
+<p rend="indent"><said who="#Lamprias"><label>LAMPRIAS.</label>  How then do they extricate themselves out of these difficulties?</said></p> 
+<p rend="indent"><said who="#Diadumenus"><label>DIADUMENUS.</label>  Surely with very great cunning and courage. For Chrysippus says: <q>If we are asked, if we have any parts, and how many, and of what and how many parts they consist, we are to use a distinction, making it a position that the whole body is compacted of the head, trunk, and legs, as if that were all which is enquired and doubted of. But if they extend their interrogation to the last parts, no such thing is to be undertaken, but we are to say that they consist not of any certain parts, nor yet of so many, nor of infinite, nor of finite.</q> And I seem to <pb xml:id="v.4.p.414"/> myself to have used his very words, that you may perceive how he maintains the common notions, forbidding us to think of what or how many parts every body is compacted, and whether of infinite or finite. For if there were any medium between finite and infinite, as the indifferent is between good and evil, he should, by telling us what that is, have solved the difficulty. But if—as that which is not equal is presently understood to be unequal, and that which is not mortal to be immortal—we also understand that which is not finite to be immediately infinite, to say that a body consists of parts neither finite nor infinite is, in my opinion, the same thing as to affirm that an argument is compacted of positions neither true nor false <gap reason="lost" rend="..."/> </said></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" n="39"><p rend="indent"><said  rend="merge" who="#Diadumenus"><label resp="perseus">DIADUMENUS.</label> To this he with a certain youthful rashness adds, that in a pyramid consisting of triangles, the sides inclining to the juncture are unequal, and yet do not exceed one another in that they are greater. Thus does he keep the common notions. For if there is any thing greater and not exceeding, there will be also something less and not deficient, and so also something unequal which neither exceeds nor is deficient; that is, there will be an unequal thing equal, a greater not greater, and a less not less. See it yet farther, in what manner he answered Democritus, enquiring philosophically and properly, if a cone is divided by a plane parallel with its base, what is to be thought of the superficies of its segments, whether they are equal or unequal; for if they are unequal, they will render the cone uneven, receiving many step-like incisions and roughnesses; but if they are equal, the sections will be equal, and the cone will seem to have the same qualities as the cylinder, to wit, to be composed not of unequal but of equal circles; which is most absurd. Here, that he may convince Democritus of ignorance, he says, that the superficies are neither equal or unequal, but that the bodies are unequal, because the superficies are neither equal nor unequal. <pb xml:id="v.4.p.415"/> Indeed to assert this for a law, that bodies are unequal while the superficies are not unequal, is the part of a man who takes to himself a wonderful liberty of writing whatever comes into his head. For reason and manifest evidence, on the contrary, give us to understand, that the superficies of unequal bodies are unequal, and that the bigger the body is, the greater also is the superficies, unless the excess, by which it is the greater, is void of a superficies. For if the superficies of the greater bodies do not exceed those of the less, but sooner fail, a part of that body which has an end will be without an end and infinite. For if he says that he is compelled to this, <gap reason="lost" rend="..."/> For those rabbeted incisions, which he suspects in a cone, are made by the inequality of the body, and not of the superficies. It is ridiculous therefore to take the superficies out of the account, and after all to leave the inequality in the bodies themselves. But to persist still in this matter, what is more repugnant to sense than the imagining of such things? For if we admit that one superficies is neither equal nor unequal to another, we may say also of magnitude and of number, that one is neither equal nor unequal to another; and this, not having any thing that we can call or think to be a neuter or medium between equal and unequal. Besides, if there are superficies neither equal nor unequal, what hinders but there may be also circles neither equal nor unequal? For indeed these superficies of conic sections are circles. And if circles, why may not also their diameters be neither equal nor unequal? And if so, why not also angles, triangles, parallelograms, parallelepipeds, and bodies? For if the longitudes are neither equal nor unequal to one another, so will the weight, percussion, and bodies be neither equal nor unequal. How then dare these men inveigh against those who introduce vacuities, and suppose that there are some indivisible atoms, and who say that motion and rest <pb xml:id="v.4.p.416"/> are not inconsistent with each other, when themselves affirm such axioms as these to be false: If any things are not equal to one another, they are unequal to one another; and the same things are not equal and unequal to one another? But when he says that there is something greater and yet not exceeding, it were worth the while to ask, whether these things quadrate with one another. For if they quadrate, how is either the greater? And if they do not quadrate, how can it be but the one must exceed and the other fall short? For if neither of these be, the other both will and will not quadrate with the greater. For those who keep not the common conceptions must of necessity fall into such perplexities.</said></p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" n="40"><p rend="indent"><said  rend="merge" who="#Diadumenus"><label resp="perseus">DIADUMENUS.</label> It is moreover against sense to say that nothing touches another; nor is this less absurd, that bodies touch one another, but touch by nothing. For they are necessitated to admit these things, who allow not the least parts of a body, but assume something which is before that which seems to touch, and never cease to proceed still farther. What, therefore, these men principally object to the patrons of those indivisible bodies called atoms is this, that there is neither a touching of the whole by the whole, nor of the parts by the parts; for that the one makes not a touching but a mixture, and that the other is not possible, these individuals having no parts. How then do not they themselves fall into the same inconvenience, leaving no first or last part, whilst they say, that whole bodies mutually touch one another by a term or extremity and not by a part? But this term is not a body; therefore one body shall touch one another by that which is incorporeal, and again shall not touch, that which is incorporeal coming between them. And if it shall touch, the body shall both do and suffer something by that which is incorporeal. For it is the nature of bodies mutually to do and suffer, and to touch. But if the body has a touching by that <pb xml:id="v.4.p.417"/> which is incorporeal, it will have also a contact, and a mixture, and a coalition. Again, in these contacts and mixtures the extremities of the bodies must either remain, or not remain but be corrupted. Now both of these are against sense. For neither do they themselves admit corruptions and generations of incorporeal things; nor can there be a mixture and coalition of bodies retaining their own extremities. For the extremity determines and constitutes the nature of the body; and mixtions, unless the mutual laying of parts by parts are thereby understood, wholly confound all those that are mixed. And, as these men say, we must admit the corruption of extremities in mixtures, and their generation again in the separation of them. But this none can easily understand. Now by what bodies mutually touch each other, by the same they press, thrust, and crush each other. Now that this should be done or suffered by things that are incorporeal, is impossible and not so much as to be imagined. But yet this they would constrain us to conceive. For if a sphere touch a plane by a point, it is manifest that it may be also drawn over the plane upon a point; and if the superficies of it is painted with vermilion, it will imprint a red line on the plane; and if it is fiery hot, it will burn the plane. Now for an incorporeal thing to color, or a body to be burned by that which is incorporeal, is against sense. But if we should imagine an earthen or glassy sphere to fall from on high upon a plane of stone, it were against reason to think it would not be broken, being struck against that which is hard and solid; but it would be more absurd that it should be broken, falling upon an extremity or point that is incorporeal. So that the presumptions concerning things incorporeal and corporeal are wholly disturbed, or rather taken away, by their joining to them many impossibilities.</said></p> </div>
+</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,32 @@
+id: "han-frontier-multiplication-table-slips-table-1-steps"
+title: "Working: Nine-nines multiplication table, descending from 9x9=81 to 1x1=1 in five registers (37 products …"
+statement: "Each of these steps, as the text states it, holds: (1) 九九八十一 [9*9 = 81] (reg. 0, l.37); (2) 八九七十二 [8*9 = 72] (reg. 0, l.38); (3) 七九六十三 [7*9 = 63] (reg. 0, l.39); (4) 六*九*五*十*四* [6*9 = 54] (reg. 0, l.40); (5) 五*九*卌*五* [5*9 = 45] (reg. 0, l.41); (6) 四*九*卅*六* [4*9 = 36] (reg. 0, l.42); (7) 三*九*廿*七* [3*9 = 27] (reg. 0, l.43); (8) 二*九*十*八* [2*9 = 18] (reg. 0, l.44); (9) 八八六十四 [8*8 = 64] (reg. 1, l.47); (10) 七八五十六 [7*8 = 56] (reg. 1, l.48); (11) 六八卌八 [6*8 = 48] (reg. 1, l.49); (12) 五八卌 [5*8 = 40] (reg. 1, l.50); (13) 四*八*卅*二* [4*8 = 32] (reg. 1, l.51); (14) 三*八*廿*四* [3*8 = 24] (reg. 1, l.52); (15) 二*八*十*六* [2*8 = 16] (reg. 1, l.53); (16) 七*七*卌*九* [7*7 = 49] (reg. 1, l.54); (17) 六*七*卌*二* [6*7 = 42] (reg. 1, l.55); (18) 五七卅五 [5*7 = 35] (reg. 2, l.58); (19) 四七廿八 [4*7 = 28] (reg. 2, l.59); (20) 三七廿一 [3*7 = 21] (reg. 2, l.60); (21) 二*七*十*四* [2*7 = 14] (reg. 2, l.61); (22) 六*六*卅*六* [6*6 = 36] (reg. 2, l.62); (23) 五*六*卅* [5*6 = 30] (reg. 2, l.63); (24) 四*六*廿*四* [4*6 = 24] (reg. 2, l.64); (25) 三*六*十*八* [3*6 = 18] (reg. 2, l.65); (26) 二六十二 [2*6 = 12] (reg. 3, l.68); (27) 五五廿五 [5*5 = 25] (reg. 3, l.69); (28) 四五廿 [4*5 = 20] (reg. 3, l.70); (29) 三五十五 [3*5 = 15] (reg. 3, l.71); (30) 二*五*十* [2*5 = 10] (reg. 3, l.72); (31) 四*四*十*六* [4*4 = 16] (reg. 3, l.73); (32) 三*四*十*二* [3*4 = 12] (reg. 3, l.74); (33) 二*四*八* [2*4 = 8] (reg. 3, l.75); (34) 三*三*九* [3*3 = 9] (reg. 3, l.76); (35) 二三而六 [2*3 = 6] (reg. 4, l.79); (36) 二二而四 [2*2 = 4] (reg. 4, l.80); (37) 一一而一 [1*1 = 1] (reg. 4, l.81)."
+kind: "yes-no"
+date:
+  earliest: -110
+  latest: 150
+  note: "Composition date of the text (catalog han-frontier-multiplication-table-slips). Approximate span of the Han frontier documents from the Juyan and Dunhuang garrisons, which were set up under Emperor Wu and used into the Eastern Han. Individual slips need to be dated from their find-spots; the range is a placeholder."
+source:
+  text: "han-frontier-multiplication-table-slips"
+  author: null
+  work: "Multiplication-table (\"jiujiu shu\") slips from the Han northwestern frontier (Juyan, Dunhuang and others)"
+  locus: "Chavannes 1913 no. 702 (T. xxvi. 1), registers 1-5"
+  citation: "Multiplication-table (\"jiujiu shu\") slips from the Han northwestern frontier (Juyan, Dunhuang and others), Chavannes 1913 no. 702 (T. xxvi. 1), registers 1-5. Edition named in the catalog: Chavannes, É. Les documents chinois découverts par Aurel Stein dans les sables du Turkestan oriental. Oxford, 1913."
+  witness: "The slips themselves."
+  original: "九九八十一\n八九七十二\n七九六十三\n六*九*五*十*四*\n五*九*卌*五*\n四*九*卅*六*\n三*九*廿*七*\n二*九*十*八*\n\n第二欄\n八八六十四\n七八五十六\n六八卌八\n五八卌\n四*八*卅*二*\n三*八*廿*四*\n二*八*十*六*\n七*七*卌*九*\n六*七*卌*二*\n\n第三欄\n五七卅五\n四七廿八\n三七廿一\n二*七*十*四*\n六*六*卅*六*\n五*六*卅*\n四*六*廿*四*\n三*六*十*八*\n\n第四欄\n二六十二\n五五廿五\n四五廿\n三五十五\n二*五*十*\n四*四*十*六*\n三*四*十*二*\n二*四*八*\n三*三*九*\n\n第五欄\n二三而六\n二二而四\n一一而一"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanFrontierMultiplicationTableSlips.r001_steps_true)."
+  year: null
+  note: "Problem: Nine-nines multiplication table, descending from 9x9=81 to 1x1=1 in five registers (37 products, each pair once, no products by 1 except 1x1)."
+lean:
+  statement: "OldestOpen.Calc.HanFrontierMultiplicationTableSlips.r001_steps"
+  resolution: "OldestOpen.Calc.HanFrontierMultiplicationTableSlips.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "asterisked entries (left part of registers 1-4) are Chavannes's restorations; products 2-6 in register 5 written with 而 Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

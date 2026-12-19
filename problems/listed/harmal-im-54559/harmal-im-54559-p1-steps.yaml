@@ -1,0 +1,32 @@
+id: "harmal-im-54559-p1-steps"
+title: "Working: Two-thirds of a rectangle [...]; I added 0;10 to the width; the area is 0;20. What are the length …"
+statement: "Each of these steps, as the text states it, holds: (1) ša-na-pí a-na 10 i-ši-ma 6.40 [2/3*10/60 = 6/60+40/3600] (obv. 5); (2) 10 a-⸢na⸣ 1 i-ši-ma 10 [10/60*1 = 10/60] (obv. 6); (3) 10 e-li 6.40 ... ⸢3⸣.20 wa-ta-ar [10/60-(6/60+40/3600) = 3/60+20/3600] (obv. 7-8); (4) 3.20 ḫe-pé-ma [1].40 [(3/60+20/3600)/2 = 1/60+40/3600] (obv. 8-9); (5) 1.40 šu-ta-ki-il-ma 2.46.40 [(1/60+40/3600)^2 = 2/3600+46/216000+40/12960000] (obv. 9-10); (6) 2.46.40 a-na 13.20 ṣí-im-ma 13.22.46.40 [2/3600+46/216000+40/12960000+13/60+20/3600 = 13/60+22/3600+46/216000+40/12960000] (obv. 10 - b.e. 2); (7) 13.22.46.40 ... 28.20 ÍB.SI.E [sqrt(13/60+22/3600+46/216000+40/12960000) = 28/60+20/3600] (rev. 1-2); (8) 1.40 ... a-na iš-te-en ṣí-ib ... 30 [28/60+20/3600+1/60+40/3600 = 30/60] (rev. 3-5); (9) i-na iš-te-en ḫu-ru-úṣ ... ⸢26.40⸣ [28/60+20/3600-(1/60+40/3600) = 26/60+40/3600] (rev. 4-5)."
+kind: "yes-no"
+date:
+  earliest: -1800
+  latest: -1761
+  note: "Composition date of the text (catalog harmal-im-54559). Høyrup dates most of the Eshnunna-region problem texts by their findspots to c. 1790-1775 BCE; the tradition ended when Hammurabi conquered Eshnunna (c. 1761 BCE)."
+source:
+  text: "harmal-im-54559"
+  author: null
+  work: "Tell Harmal problem text IM 54559: a rectangle of given form"
+  locus: "obv. 1 - rev. 6"
+  citation: "Tell Harmal problem text IM 54559: a rectangle of given form, obv. 1 - rev. 6. Edition named in the catalog: Baqir, T. Some more mathematical texts from Tell Harmal. Sumer 7 (1951) 28-45, 5 pl. (no. 8, pp. 41-42)."
+  witness: "The tablet itself, Iraq Museum, Baghdad."
+  original: "o 1. šum-ma ⸢ki⸣-a-am i-ša-al um-ma šu-ú-⸢ma⸣\no 2. ši-ni-ip UŠ.SAG.KI a-na [...]\no 3. a-na SAG.⸢KI⸣ 10 ⸢ú-ṣí-ib⸣ A.ŠÀ 20 ÚS ⸢SAG.KI⸣\no 4. mi-nu-um ⸢at-ta⸣ i-na e-pé-ši-ka\no 5. ša-na-pí a-na 10 i-ši-ma 6.40 ta-⸢mar⸣\no 6. na-ás-ḫi-⸢ir⸣ 10 a-⸢na⸣ 1 i-ši-ma 10 ta-mar\no 7. 10 e-li 6.40 mi-na-am wa-ta-⸢ar⸣\no 8. ⸢3⸣.20 wa-ta-ar na-ás-ḫi-ir-ma 3.20 ḫe-pé-ma\no 9. [1].40 ta-mar 1.40 šu-ta-ki-il-ma\no 10. 2.46.40 i-li 2.46.40\n@ Bottom\nb.e. 1. a-na 13.20 ṣí-im-ma\nb.e. 2. 13.22.46.40 i-li\n@ Reverse\nr 1. 13.22.46.40 mi-na-am ÍB.SI.[E]\nr 2. 28.20 ÍB.SI.E 28.20 me-eḫ-ra-am [i-di-ma]\nr 3. 1.40 ša tu-<uš>-ta-ki-lu a-na iš-te-en\nr 4. ṣí-ib i-na iš-te-en ⸢ḫu-ru-úṣ⸣\nr 5. ⸢iš⸣-te-en 30 <<i-li>> ⸢iš-te⸣-[en] ⸢26.40 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HarmalIm54559.r001_steps_true)."
+  year: null
+  note: "Problem: Two-thirds of a rectangle [...]; I added 0;10 to the width; the area is 0;20. What are the length and the width? Answer length 0;40, width 0;30."
+lean:
+  statement: "OldestOpen.Calc.HarmalIm54559.r001_steps"
+  resolution: "OldestOpen.Calc.HarmalIm54559.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Absolute values from the DCCMT translation; Baqir gives 20,0 for the area (floating). The statement is broken, so the conditions cannot be checked; 0;13 20 is 2/3 of the area 0;20. The final step from 0;26 40 to the length 0;40 is not written. Friberg and al-Rawi report many errors; none affects the numbers as transliterated by DCCMT. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

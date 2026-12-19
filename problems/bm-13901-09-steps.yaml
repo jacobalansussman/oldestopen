@@ -1,0 +1,57 @@
+id: bm-13901-09-steps
+title: "Are the computations in the procedure of problem 9 right?"
+statement: |
+  Each value stated in the procedure of problem 9 is right: (1) half of 0;21 40 is 0;10 50 (1/2 × 13/36 = 13/72);
+  (2) half of 0;10 is 0;05 (1/2 × 1/6 = 1/12); (3) 0;05 × 0;05 = 0;00 25 (1/144); (4) 0;10 50 − 0;00 25 = 0;10 25
+  (13/72 − 1/144 = 25/144); (5) 0;25 is the square-side of 0;10 25 ((5/12)² = 25/144 and 5/12 ≥ 0); (6) 0;05 + 0;25
+  = 0;30 (1/12 + 5/12 = 1/2); (7) 0;25 − 0;05 = 0;20 (5/12 − 1/12 = 1/3).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 9, obv. ii 5-10"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 5-10 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 5. ba-ma-at 21.40 te-he-pe-ma 10.50 ta-la-pa-at
+    o ii 6. ba-ma-at 10 te-he-pe-ma 5 u₃ 5 tu-uš-ta-⸢kal⸣
+    o ii 7. 25 ŠA₃-BI 10.50 ta-na-sa₃-ah-ma 10.25-E 25 IB₂.SI₈
+    o ii 8. 25 a-di ši-ni-šu ta-la-pa-at 5 ša tu-uš-ta-ki;lu
+    o ii 9. a-na 25 iš-te-en tu-ṣa-ab-ma 30 mi-it-har-tum
+    o ii 10. 5 ŠA₃-BI 25 ša-ni-im ta-na-sa₃-ah-ma 20 mi-it-har-tum; ša-ni-tum
+  translation: |
+    You break off half of 0;21 40 and you write down 0;10 50. You break off half of 0;10 and you combine 0;05 and
+    0;05. You take away 0;00 25 from the middle of 0;10 50 and 0;10 25 squares 0;25. You write down 0;25 twice. You
+    add 0;05 that you combined to the first 0;25 and the square-side is 0;30. You take away 0;05 from the middle of
+    the second 0;25 and the second square-side is 0;20.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Every value is on the tablet, but 'break off half', 'combine' and 'squares' are the scribe's idiom for halving,
+    multiplying and the square-side, and two results (0;05 and 0;00 25) appear only as the inputs of the next step.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P09Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    All seven relations are exact rational identities. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P09Steps
+  resolution: OldestOpen.BM13901.P09Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. All numbers are preserved; only the last sign of tu-uš-ta-⸢kal⸣ ('you
+  combine', obv. ii 6), on which step 3 depends, is damaged. 'You write down 0;25 twice' states no result.

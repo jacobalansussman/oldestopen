@@ -1,0 +1,53 @@
+id: eratosthenes-sieve
+title: Eratosthenes, the Sieve (method for finding prime numbers)
+aliases: [Sieve of Eratosthenes, Koskinon, Cribrum Eratosthenis]
+region: greek
+culture: Hellenistic Greek, Ptolemaic Alexandria
+languages: [Ancient Greek]
+scripts: [Greek]
+author: Eratosthenes of Cyrene
+kind: testimonium
+status: lost
+transmission: indirect
+composition:
+  earliest: -265
+  latest: -194
+  note: >-
+    Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not
+    known, so the range is his adult working life.
+earliest_witness:
+  description: >-
+    Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and
+    names Eratosthenes; Iamblichus repeats it.
+  earliest: 60
+  latest: 120
+contents:
+  summary: >-
+    A procedure for separating the primes among the odd numbers: write the odd numbers from 3 in order; from 3 strike
+    out every third term (the multiples of 3), from 5 every fifth term, and so on, so that for a prime n its multiples
+    are found by passing over n-1 terms at a time; the numbers left are prime. Nicomachus uses it to illustrate his
+    classes of odd numbers (prime, composite, and prime relative to one another).
+  topics: [prime numbers, number theory, algorithms, odd numbers]
+  contains_claims: "yes"
+editions:
+  - citation: "Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+    year: 1866
+    type: edition (source of the testimonium)
+    public_domain: "yes"
+  - citation: "D'Ooge, M. L. (trans.) Nicomachus of Gerasa: Introduction to Arithmetic. New York: Macmillan, 1926."
+    year: 1926
+    type: translation (source of the testimonium)
+    public_domain: "yes"
+lost_note: >-
+    No text by Eratosthenes on the sieve survives; the method is known from Nicomachus's paraphrase (and later
+    Iamblichus and Boethius's Latin adaptation of Nicomachus), which may be simplified from the original.
+history: |
+  The sieve is the earliest attested algorithm for generating prime numbers and one of the few examples of
+  Greek number theory treated without geometrical form, as Heath notes. Through Nicomachus and Boethius it entered
+  the medieval arithmetic curriculum, and the name 'sieve of Eratosthenes' is now used for a family of methods in
+  analytic number theory.
+references:
+  - "Heath, T. L. A History of Greek Mathematics, vol. I. Oxford, 1921, pp. 16, 99-100."
+  - https://archive.org/details/historyofgreekma01heat
+  - https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes
+confidence: high

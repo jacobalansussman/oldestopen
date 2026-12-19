@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            
+            <title>Marcellus</title>
+            <author>Plutarch</author>
+            <editor role="translator">Bernadotte Perrin</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+		<principal>Gregory Crane</principal>
+		<respStmt>
+		<resp>Prepared under the supervision of</resp>
+		   <name>Bridget Almas</name>
+		   <name>Lisa Cerrato</name>
+		   <name>Rashmi Singhal</name>
+		</respStmt>
+         <funder n="org:Tufts">Tufts University</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+            <date type="release" when="2009-03-16">Perseus 4.0</date>
+            <idno type="filename">tlg0007.tlg022.perseus-eng2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+               <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+		</publicationStmt><sourceDesc>
+            <biblStruct>
+               
+               <monogr>
+                  <author>Plutarch</author>
+                  <title>Plutarch's Lives</title>
+                  <editor role="translator">Bernadotte Perrin</editor>
+                  <imprint>
+                     <pubPlace>Cambridge, MA</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <pubPlace>London</pubPlace>
+                     <publisher>William Heinemann Ltd.</publisher>
+                     <date>1917</date>
+                  </imprint>
+                  <biblScope unit="volume">5</biblScope>
+               </monogr>
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>
+               <ref target="https://archive.org/details/plutarchslives05plut/page/436/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+         	<quotation marks="none"/>
+            <correction status="high" method="silent">
+               <p>optical character recognition</p>
+            </correction>
+         </editorialDecl>
+      	<refsDecl n="CTS">
+      		<cRefPattern n="section"
+      			matchPattern="(\w+).(\w+)"
+      			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+      			<p>This pointer pattern extracts chapter and section.</p>
+      		</cRefPattern>
+      		<cRefPattern n="chapter"
+      			matchPattern="(\w+)"
+      			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      			<p>This pointer pattern extracts chapter.</p>
+      		</cRefPattern>
+      	</refsDecl>
+      	<refsDecl>
+      		<refState unit="chapter" delim="."/>
+      		<refState unit="section"/>
+      	</refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+            <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+            <language ident="xgreek">Transliterated Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      	<change when="2018-02-20" who="Lisa Cerrato">EpiDoc and CTS file conversion work</change>
+      	<change when="1999-09-01" who="LMC">tagged and parsed</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg022/tlg0007.tlg022.perseus-eng2.xml with its teiHeader: Marcellus chapters 14-19 complete (Perrin's English). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2">
+      	<div n="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="14">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="1"><p>But in Sicily, at the time of which I speak, his first proceeding, after wrong had been done him by Hippocrates, the commander of the Syracusans (who, to gratify the Carthaginians and acquire the tyranny for himself, had killed many Romans at Leontini), was to take the city of Leontini by storm. He did no harm, however, to its citizens, but all the deserters whom he took he ordered to be beaten with rods and put to death.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="2"><p>Hippocrates first sent a report to Syracuse that Marcellus was putting all the men of Leontini to the sword, and then, when the city was in a tumult at the news, fell suddenly upon it and made himself master of it. Upon this, Marcellus set out with his whole army and came to Syracuse. He encamped near by, and sent ambassadors into the city to tell the people what had really happened at Leontini; but when this was of no avail and the Syracusans would not listen to him, the power being now in the hands of Hippocrates, </p></div>
+	<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="3"><p>he proceeded to attack the city by land and sea, Appius leading up the land forces, and he himself having a fleet of sixty quinqueremes filled with all sorts of arms and missiles. Moreover, he had erected an engine of artillery on a huge platform supported by eight galleys fastened together,<note resp="editor" place="inline" anchored="true">See <bibl n="Plut. Marc. 15.3">chapter xv. 3.</bibl> According to <bibl n="Plb. 8.6">Polybius (viii. 6)</bibl>. Marcellus had eight quinqueremes in pairs, and on each pair, lashed together, a <foreign xml:lang="lat">sambuca</foreign> (or <gloss>harp</gloss>) had been constructed. This was a pent-house for raising armed men on to the battlements of the besieged city.</note> and with this sailed up to the city wall, confidently relying on the extent and splendour of his equipment and his own great fame. But all this proved to be of no account in the eyes of Archimedes and in comparison with the engines of Archimedes.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="4"><p>To these he had by no means devoted himself as work worthy of his serious effort, but most of them were mere accessories of a geometry practised for amusement, since in bygone days Hiero the king had eagerly desired and at last persuaded him to turn his art somewhat from abstract notions to material things, and by applying his philosophy somehow to the needs which make themselves felt, to render it more evident to the common mind.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="5"><p>For the art of mechanics, now so celebrated and admired, was first originated by Eudoxus and Archytas, who embellished geometry with its subtleties, and gave to problems incapable of proof by word and diagram, a support derived from mechanical illustrations that were patent to the senses. For instance, in solving the problem of finding two mean proportional lines, a necessary requisite for many geometrical figures, both mathematicians had recourse to mechanical arrangements, adapting to their purposes certain intermediate portions of curved lines and sections.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="6"><p>But Plato was incensed at this, and inveighed against them as corrupters and destroyers of the pure excellence of geometry, which thus turned her back upon the incorporeal things of abstract thought and descended to the things of sense, making use, moreover, of objects which required much mean and manual labour. For this reason mechanics was made entirely distinct from geometry, and being for a long time ignored by philosophers, came to be regarded as one of the military arts.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="7"><p>And yet even Archimedes, who was a kinsman and friend of King Hiero, wrote to him that with any given force it was possible to move any given weight; and emboldened, as we are told, by the strength of his demonstration, he declared that, if there were another world, and he could go to it, he could move this.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="8"><p>Hiero was astonished, and begged him to put his proposition into execution, and show him some great weight moved by a slight force. Archimedes therefore fixed upon a three-masted merchantman of the royal fleet, which had been dragged ashore by the great labours of many men, and after putting on board many passengers and the customary freight, he seated himself at a distance from her, and without any great effort, but quietly setting in motion with his hand a system of compound pulleys, drew her towards him smoothly and evenly, as though she were gliding through the water.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:14" n="9"><p>Amazed at this, then, and comprehending the power of his art, the king persuaded Archimedes to prepare for him offensive and defensive engines to be used in every kind of siege warfare. These he had never used himself, because he spent the greater part of his life in freedom from war and amid the festal rites of peace; but at the present time his apparatus stood the Syracusans in good stead, and, with the apparatus, its fabricator.<note resp="editor" place="inline" anchored="true">Cf. <bibl n="Plb. 8.5.3">Polybius, viii. 5, 3-5</bibl>; <bibl n="Plb. 8.9.2">9, 2</bibl>; <bibl n="Liv. 24.34">Livy, xxiv. 34.</bibl> </note> </p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="15">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:15" n="1"><p>When, therefore the Romans assaulted them by sea and land, the Syracusans were stricken dumb with terror; they thought that nothing could withstand so furious an onset by such forces. But Archimedes began to ply his engines, and shot against the land forces of the assailants all sorts of missiles and immense masses of stones, which came down with incredible din and speed; nothing whatever could ward off their weight, but they knocked down in heaps those who stood in their way, and threw their ranks into confusion.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:15" n="2"><p> At the same time huge beams were suddenly projected over the ships from the walls, which sank some of them with great weights plunging down from on high; others were seized at the prow by iron claws, or beaks like the beaks of cranes, drawn straight up into the air, and then plunged stern foremost into the depths, or were turned round and round by means of enginery within the city, and dashed upon the steep cliffs that jutted out beneath the wall of the city, with great destruction of the fighting men on board, who perished in the wrecks.</p></div>
+	<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:15" n="3"><p>Frequently, too, a ship would be lifted out of the water into mid-air, whirled hither and thither as it hung there, a dreadful spectacle, until its crew had been thrown out and hurled in all directions, when it would fall empty upon the walls, or slip away from the clutch that had held it. As for the engine which Marcellus was bringing up on the bridge of ships, and which was called <foreign xml:lang="lat">sambuca</foreign> from some resemblance it had to the musical instrument of that name,<note resp="editor" place="inline" anchored="true">See <bibl n="Plut. Marc. 14.3">chapter xiv. 3.</bibl> </note> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:15" n="4"><p>while it was still some distance off in its approach to the wall, a stone of ten talents’ weight<note resp="editor" place="inline" anchored="true">A talent’s weight was something over fifty pounds.</note> was discharged at it, then a second and a third; some of these, falling upon it with great din and surge of wave, crushed the foundation of the engine, shattered its frame-work, and dislodged it from the platform, so that Marcellus, in perplexity, ordered his ships to sail back as fast as they could, and his land forces to retire.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:15" n="5"><p>Then, in a council of war, it was decided to come up under the walls while it was still night, if they could; for the ropes which Archimedes used in his engines, since they imparted great impetus to the missiles cast, would, they thought, send them flying over their heads, but would be ineffective at close quarters, where there was no space for the cast. Archimedes, however, as it seemed, had long before prepared for such an emergency engines with a range adapted to any interval and missiles of short flight, and through many small and contiguous openings in the wall short-range engines called scorpions could be brought to bear on objects close at hand without being seen by the enemy.</p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="16">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:16" n="1"><p>When, therefore, the Romans came up under the walls, thinking themselves unnoticed, once more they encountered a great storm of missiles; huge stones came tumbling down upon them almost perpendicularly, and the wall shot out arrows at them from every point; they therefore retired.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:16" n="2"><p>And here again, when they were some distance off, missiles darted forth and fell upon them as they were going away, and there was a great slaughter among them; many of their ships, too, were dashed together, and they could not retaliate in any way upon their foes. For Archimedes had built most of his engines close behind the wall, and the Romans seemed to be fighting against the gods, now that countless mischiefs were poured out upon them from an invisible source.</p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="17">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="1"><p>However, Marcellus made his escape, and jesting with his own artificers and engineers, <q type="spoken">Let us stop,</q> said he, <q type="spoken">fighting against this geometrical Briareus, who uses our ships like cups to ladle water from the sea, and has whipped and driven off in disgrace our sambuca, and with the many missiles which he shoots against us all at once, outdoes the hundred-handed monsters of mythology.</q> </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="2"><p>For in reality all the rest of the Syracusans were but a body for the designs of Archimedes, and his the one soul moving and managing everything; for all other weapons lay idle, and his alone were then employed by the city both in offence and defence.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="3"><p>At last the Romans became so fearful that, whenever they saw a bit of rope or a stick of timber projecting a little over the wall, <q type="spoken">There it is,</q> they cried, <q type="spoken">Archimedes is training some engine upon us,</q> and turned their backs and fled. Seeing this, Marcellus desisted from all fighting and assault, and thenceforth depended on a long siege.<milestone unit="para" resp="editor"/>And yet Archimedes possessed such a lofty spirit, so profound a soul, and such a wealth of scientific theory, that although his inventions had won for him a name and fame for superhuman sagacity, </p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="4"><p>he would not consent to leave behind him any treatise on this subject, but regarding the work of an engineer and every art that ministers to the needs of life as ignoble and vulgar, he devoted his earnest efforts only to those studies the subtlety and charm of which are not affected by the claims of necessity. These studies, he thought, are not to be compared with any others; in them the subject matter vies with the demonstration, the former supplying grandeur and beauty, the latter precision and surpassing power.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="5"><p>For it is not possible to find in geometry more profound and difficult questions treated in simpler and purer terms. Some attribute this success to his natural endowments; others think it due to excessive labour that everything he did seemed to have been performed without labour and with ease. For no one could by his own efforts discover the proof, and yet as soon as he learns it from him, he thinks he might have discovered it himself; so smooth and rapid is the path by which he leads one to the desired conclusion.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="6"><p>And therefore we may not disbelieve the stories told about him, how, under the lasting charm of some familiar and domestic Siren, he forgot even his food and neglected the care of his person; and how, when he was dragged by main force, as he often was, to the place for bathing and anointing his body, he would trace geometrical figures in the ashes, and draw lines with his finger in the oil with which his body was anointed, being possessed by a great delight, and in very truth a captive of the Muses.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:17" n="7"><p>And although he made many excellent discoveries, he is said to have asked his kinsmen and friends to place over the grave where he should be buried a cylinder enclosing a sphere, with an inscription giving the proportion by which the containing solid exceeds the contained.<note resp="editor" place="inline" anchored="true">When Cicero was quaestor in Sicily (75 B.C.), he found this tomb, which had been neglected and forgotten by the Syracusans (<bibl n="Cic. Tusc. 5.64"> <title>Tusc. Disp.</title> v. 64 ff.</bibl>).</note> </p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="18">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:18" n="1"><p>Such, then, was Archimedes, and, so far as he himself was concerned, he maintained himself and his city unconquered. But during the progress of the siege Marcellus captured Megara, one of the most ancient cities of Sicily; he also captured the camp of Hippocrates at Acrillae and killed more than eight thousand men, having attacked them as they were throwing up entrenchments; furthermore, he overran a great part of Sicily, brought cities over from the Carthaginians, and was everywhere victorious over those who ventured to oppose him.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:18" n="2"><p>Some time afterwards he made a prisoner of a certain Damippus, a Spartan who tried to sail away from Syracuse. The Syracusans sought to ransom this man back, and during the frequent meetings and conferences which he held with them about the matter, Marcellus noticed a certain tower that was carelessly guarded, into which men could be secretly introduced, since the wall near it was easy to surmount.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:18" n="3"><p>When, therefore, in his frequent approaches to it for holding these conferences, the height of the tower had been carefully estimated, and ladders had been prepared, he seized his opportunity when the Syracusans were celebrating a festival in honour of Artemis and were given over to wine and sport, and before they knew of his attempt not only got possession of the tower, but also filled the wall round about with armed men, before the break of day, and cut his way through the Hexapyla.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:18" n="4"><p>When the Syracusans perceived this and began to run about confusedly, he ordered the trumpets to sound on all sides at once and thus put them to flight in great terror, believing as they did that no part of the city remained uncaptured.<note resp="editor" place="inline" anchored="true">Cf. <bibl n="Plb. 8.37">Polybius, viii. 37</bibl>; <bibl n="Liv. 25.23.1">Livy, xxv. 23 f.</bibl> </note> There remained, however, the strongest, most beautiful, and largest part (called Achradina), because it had been fortified on the side towards the outer city, one part of which they call Neapolis, and another Tyche.</p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2" n="19">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="1"><p>When these parts also were in his possession, at break of day Marcellus went down into the city through the Hexapyla, congratulated by the officers under him. He himself, however, as he looked down from the heights and surveyed the great and beautiful city, is said to have wept much in commiseration of its impending fate, bearing in mind how greatly its form and appearance would change in a little while, after his army had sacked it.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="2"><p>For among his officers there was not a man who had the courage to oppose the soldiers’ demand for a harvest of plunder, nay, many of them actually urged that the city should be burned and razed to the ground. This proposal, however, Marcellus would not tolerate at all, but much against his will, and under compulsion, he permitted booty to be made of property and slaves, although he forbade his men to lay hands on the free citizens, and strictly ordered them neither to kill nor outrage nor enslave any Syracusan.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="3"><p>However, although he seems to have acted with such moderation, he thought that the city suffered a lamentable fate, and amidst the great rejoicing of his followers his spirit nevertheless evinced its sympathy and commiseration when he saw a great and glorious prosperity vanishing in a brief time. For it is said that no less wealth was carried away from Syracuse now than at a later time from Carthage; for not long afterwards<note resp="editor" place="inline" anchored="true">In 212 B.C., the siege having lasted nearly three years. Cf. <bibl n="Liv. 25.24.1">Livy, xxv. 24-31.</bibl> </note> the rest of the city was betrayed and taken and subjected to pillage, excepting the royal treasure; this was converted into the public treasury.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="4"><p>But what most of all afflicted Marcellus was the death of Archimedes. For it chanced that he was by himself, working out some problem with the aid of a diagram, and having fixed his thoughts and his eyes as well upon the matter of his study, he was not aware of the incursion of the Romans or of the capture of the city. Suddenly a soldier came upon him and ordered him to go with him to Marcellus. This Archimedes refused to do until he had worked out his problem and established his demonstration, whereupon the soldier flew into a passion, drew his sword, and dispatched him.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="5"><p>Others, however, say that the Roman came upon him with drawn sword threatening to kill him at once, and that Archimedes, when he saw him, earnestly besought him to wait a little while, that he might not leave the result that he was seeking incomplete and without demonstration; but the soldier paid no heed to him and made an end of him.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-eng2:19" n="6"><p>There is also a third story, that as Archimedes was carrying to Marcellus some of his mathematical instruments, such as sun-dials and spheres and quadrants, by means of which he made the magnitude of the sun appreciable to the eye, some soldiers fell in with him, and thinking that he was carrying gold in the box, slew him. However, it is generally agreed that Marcellus was afflicted at his death, and turned away from his slayer as from a polluted person, and sought out the kindred of Archimedes and paid them honour.</p></div></div>
+      	</div>
+      </body>
+   </text>
+</TEI>

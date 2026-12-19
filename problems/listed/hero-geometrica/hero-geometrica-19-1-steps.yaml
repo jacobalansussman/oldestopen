@@ -1,0 +1,32 @@
+id: "hero-geometrica-19-1-steps"
+title: "Working: Segment less than a semicircle with base 16, height 6: area by (base + height)/2 x height + (half …"
+statement: "Each of these steps, as the text states it, holds: (1) 8 x 8 = 64, 1/14 x 64 = 4 4/7 [64/14 = 4 + 4/7] (19.1); (2) 66 + 4 4/7 = 70 4/7 [(16 + 6)/2*6 + 64/14 = 70 + 4/7] (19.1); (3) V400 = 20 [sqrt(16*16 + 4*6*6) = 20] (19.2); (4) 20 + 1 1/2 = 21 1/2 [20 + 6/4 = 21 + 1/2] (19.2)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "19.1-2 (p. 356-358)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 19.1-2 (p. 356-358). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "20  Ein  Kreisabschnitt  kleiner  als ein Halbkreis,  dessen 1\n  Grundlinie — 16 Schoinien, die Höhe = 6 Schoinien; zu\n  finden dessen Flächeninhalt.*) Mache so: Höhe + Grundlinie\n  — 92. 2»€29 — 11, 11 x Höhe oder 11 »« 6 — 66;\n  8-64,  1»«64—4ii;  66 +\n  + >  Grundlinie —8,82«\n\n\n  \"P Formel\n  DRE\n  9,\n  sq (bNt\n  h 4- 14 (5) :\n\n\n\n\n  A vocoórov] C, voco?rov A.  6 ro6ostov] C, ToGo0rov A.\n  23 duwxvxAiov éAevróvov] C, xóxiov irróvov fuwxvxMov A\n  26 viv f&ciw «xoci viv] C, Bacıv xo A.\n\f=== page 390 ===\n358  HERONIS\nylvovraı o [' i1Ó'* vocoóvov oyoıvlov TO Eußadov Tod\ntunuarog. Gv v0 4juucv' yplvovıcı AsÓ' an x«i Eorı\nyije uodiwv vocoUrov.\n  '\"Eàv 08 Being xci TV zsgupégeuxv TOO voLtoUrov\nTur …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r122_steps_true)."
+  year: null
+  note: "Problem: Segment less than a semicircle with base 16, height 6: area by (base + height)/2 x height + (half base)^2/14 = 66 + 4 4/7 = 70 4/7; arc root of 16^2 + 4 x 6^2 = 20, plus 1/4 of the height, 21 1/2."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r122_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r122_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "approximate segment rule (Heron, Metrica I.31-32) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

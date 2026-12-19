@@ -1,0 +1,59 @@
+id: qumran-4q317-lunisolar-calendar
+status: collected
+summary: Hebrew text of 4Q317 (written in the Cryptic A script), all fragments that Martin Abegg transcribed (f1ai to f75), in his own transcription into square script as distributed by the ETCBC/dss dataset under CC BY-NC 4.0. The partial edition of Jacobus (2013) is linked, not stored; no translation is stored.
+files:
+  - path: 4Q317.abegg-etcbc-dss.hbo.txt
+    content: text
+    language: Hebrew (Qumran Hebrew)
+    script: Cryptic A script, transcribed into Hebrew square letters, consonantal, with editorial brackets and uncertainty flags (ETCBC Unicode rendering of Abegg's transcription)
+    coverage: complete
+    coverage_note: "All fragments in Abegg's data: f1ai (lines 18-33), f1+1aii (1-33), f2 (lines 21-33), f3 and f4 (lines 25-33), f5-f67 and f75 (347 lines in all), including the many very small fragments. The text is a day-by-day lunar table: on day n the moon 'is covered' (תכסה) or 'is revealed' (תגלה) by so many parts, 'and so it enters the day/night' (וכן תבוא ליום / ללילה), with fourteen parts (ארבע עשרא) as the full count, a figure that survives mostly in restored text (for example f1+1aii 1-9). Much of the text is the editor's reconstruction in square brackets, filled in from the repeating formula; the fragment numbering and arrangement are Abegg's and may differ from Jacobus (2013)."
+    edition: "Abegg, M. G., Jr., transcription of 4Q317 prepared for The Dead Sea Scrolls Concordance I (Leiden: Brill, 2003) (Abegg's read-me lists 'Abegg' as the source for 4Q317), as converted to Text-Fabric by the CACCHT project (J. Jacobs, M. Naaijer, D. Roorda), ETCBC/dss data version 2.0.10"
+    edition_year: null
+    source_url: https://github.com/ETCBC/dss/tree/5aac3a753d0a3628848e156609e56dcaca40e35d/tf/2.0.10
+    license: Creative Commons Attribution-NonCommercial 4.0 International License (ETCBC/dss README and the @license line of every feature file); 'Martin Abegg graciously gave permission to Jarod Jacobs to use his data and to distribute the results under a CC-BY-NC license' (docs/about.md)
+    license_class: cc-by-nc
+    license_url: https://creativecommons.org/licenses/by-nc/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/etcbc-dss/tf/2.0.10/
+    note: "Extracted without Text-Fabric by reading the feature files directly: every line node of scroll 4Q317, each row being the concatenation of the full and after values of the words on that line (the corpus's text-orig-extra format), in the order of the source data. A comment header and a '#' heading per fragment or column were added; the text was not changed."
+    sha256: c2aa7232b054cc1f77b42814e99f39928e3f62e25d9c244139065f79d3447772
+    bytes: 17629
+store:
+  - path: mirror/etcbc-dss/
+    content: raw
+    language: Hebrew and Aramaic (with English documentation)
+    script: Hebrew square script (Unicode), ETCBC transliteration and Abegg's source encoding
+    coverage: complete
+    coverage_note: "The Text-Fabric features of ETCBC/dss data version 2.0.10 needed to read the text (tf/2.0.10: otype, oslots, otext, scroll, fragment, line, full, fullo, fulle, glyph, glypho, punc, punco, after, type, rec, unc, cor, rem, alt, vac, srcLn, lang, script, intl, biblical), with the repository LICENSE, README.md, docs/about.md, docs/feature_documentation.md, Abegg's read-me files (docs/assets/readme-qumran.pdf, readme-dssb.pdf) and programs/tfFromAbegg.py, all at commit 5aac3a753d0a3628848e156609e56dcaca40e35d (COMMIT.txt). Shared by the five Qumran entries collected from this dataset."
+    edition: ETCBC/dss (CACCHT project), Dead Sea Scrolls in Text-Fabric format based on Abegg's data, version 2.0.10
+    source_url: https://github.com/ETCBC/dss/tree/5aac3a753d0a3628848e156609e56dcaca40e35d
+    license: Creative Commons Attribution-NonCommercial 4.0 International License (README and every feature file's @license)
+    license_class: cc-by-nc
+    license_url: https://creativecommons.org/licenses/by-nc/4.0/
+    retrieved: 2026-12-13
+links:
+  - citation: "Jacobus, H. R. 'Qumran Calendars and the Creation: A Study of 4QcryptA Lunisolar Calendar (4Q317).' Journal of Ancient Judaism 4.1 (2013) 48-104."
+    url: https://orion-bibliography.huji.ac.il/node/64752
+    content: edition+commentary
+    license: copyright
+    reason: copyright
+    note: The first edition of the largest fragments in Cryptic A, with a new arrangement of the dates (the URL is the Orion bibliography record). Not looked for as an open-access copy.
+  - citation: "Ben-Dov, J. Head of All Years: Astronomy and Calendars at Qumran in their Ancient Context. Leiden: Brill, 2008."
+    url: null
+    content: study
+    license: copyright
+    reason: copyright
+  - citation: Leon Levy Dead Sea Scrolls Digital Library, 4Q317 (4Q Cryptic A Lunisolar Calendar) (photographs and record).
+    url: https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q317-1
+    content: images
+    license: © Israel Antiquities Authority; site terms at /terms
+    reason: terms
+    note: Photographs of the manuscript; not downloaded.
+notes: |
+  No official (DJD) edition of 4Q317 was found, and Abegg's source list names only his own transcription for it,
+  so the stored file is the only open text and is a scholar's working transcription rather than a critical
+  edition. Translations of the larger fragments appeared in the 1990s (for example in M. Wise, M. Abegg and
+  E. Cook's translation of the scrolls, 1996) and are in copyright. The lunar scheme (the moon's light counted in fourteenths, with halves) is the one of the
+  Aramaic Astronomical Book of Enoch.
+checked: false

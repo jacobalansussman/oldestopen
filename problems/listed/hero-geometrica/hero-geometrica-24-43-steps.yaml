@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-43-steps"
+title: "Working: Diameter + circumference 58: 7 x 58 / 29 = 14, circumference 44; 14 x 22 / 7 = 44; 3 x 14 + 2 = 44 …"
+statement: "Each of these steps, as the text states it, holds: (1) 7 x 58 = 406 [7*58 = 406] (24.43); (2) 1/29 x 406 = 14 [406/29 = 14] (24.43); (3) 14 + 44 = 58 [14 + 44 = 58] (24.43); (4) Durchmesser x 22 = 308, 1/7 = 44 [14*22/7 = 44] (24.44); (5) 42 + 2 = 44 [3*14 + 14/7 = 44] (24.45); (6) 212 x 154 = 32648 [212*154 = 32648] (24.46); (7) V(32648 + 841) = 183 [sqrt(32648 + 841) = 183] (24.46); (8) 675 x 154 = 10395 [(67 + 1/2)*154 = 10395] (24.47); (9) 10395 + 841 = 11236 [10395 + 841 = 11236] (24.47); (10) V11236 = 106 [sqrt(11236) = 106] (24.47); (11) 106 - 29 = 77, 1/11 = 7 [(106 - 29)/11 = 7] (24.47)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.43-47 (p. 444-446)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.43-47 (p. 444-446). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn  du aber Durchmesser und  üó  43\n  Umkreis vereinigen willst und *) den\n  Durchmesser  vom  Umkreis  ausson-\n  dern willst, machst du so: wenn beide\n 5 zusammen — 58 Fuß, nimmst du  m)\n  immer  7 »« 58 — 406 Fuß.  Dann\n  teile ich: wahre\n  xz. »« 406 = 14 Fuß;\n  es***) sei doo. Durchmesser — 14\n  Fuß und der Umkreis = 44 Fuß.\n10 14 + 44 = 58 Fub; so viel sei der  Fig. 57.\n  Kreis.T)\n  Wenn du aber aus dem Durchmesser den Umkreis fin- 44\n  den willst, nimmst du, wenn der Durchmesser = 14 Fuß,\n  immer Durchmesser > 22 = 308 Fuß.  Dann teile ich:**)\n15  »« 308 — 44; es sei der Umkreis = 44 Fuß.***)\n  Wiederum auf“andere Weise: wenn der Durchmesser — 45\n  14 Fuß, nimm immer 3 >< Durchmesser …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r174_steps_true)."
+  year: null
+  note: "Problem: Diameter + circumference 58: 7 x 58 / 29 = 14, circumference 44; 14 x 22 / 7 = 44; 3 x 14 + 2 = 44; diameter + circumference + area 212 gives 14 (as in 21.9); sum 67 1/2 gives 67 1/2 x 154 + 841 = 11236, root 106, (106 - 29)/11 = 7."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r174_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r174_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

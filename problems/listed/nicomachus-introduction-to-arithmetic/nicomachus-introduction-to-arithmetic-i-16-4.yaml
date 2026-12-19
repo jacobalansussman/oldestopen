@@ -1,0 +1,49 @@
+id: nicomachus-introduction-to-arithmetic-i-16-4
+title: Does adding the doubles until the sum is prime, and multiplying by the last, give exactly all perfect numbers?
+statement: A number is perfect exactly when it equals (1+2+...+2^k)*2^k for some k with 1+2+...+2^k prime.
+kind: construction
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.16.4-5 (p.40-41)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.16.4-5 (p.40-41). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    Γένεσις δὲ αὐτῶν γλαφυρά τε καὶ ἀσφαλὴς οὔτε
+    2. ἅπερ συγ.] ἃ P ἃ καὶ — 5. εἰκοστοόγδοον S —
+    γίνεται] εἰσὶ C γίνονται S — 7. ὑφʼ ἐν . . . κη] συγκεφα-
+    λαιωθέντα ὑφ᾿ ἓν συντελεῖ αὐτὸν τὸν κη ὑφ᾿ ἓν κεφά-
+    λαιον ἀθροισθέντα ποιεῖ τὸν κη — 9. ἥπερ SH — 12.
+    εἶναι] ὑπάρχοντα H — 14. τελείου G1mP — 15. μετὰ τοῦ
+    πρ. S — ἐν προςήκοντι κόσμῳ — 18. ἑκατοντάδος Gm PH
+    — 19. τουτέστιν . . . μυρ. om. C μοριάδος S — 20. παρὰ
+    μίαν] κατάληξιν add. CSH — 21. ἐν om. CSH — 22. ἀρ-
+    τίους SH
+    XVI. 4. Περὶ γενέσεως [τῶν μ] τελείων Cμ Τε-
+    λείων γένεσις S — 23. τε] τις C
+
+     [pb 41]
+    παραλείπουσά τινα τῶν τελείων οὔτε ἀδιαφοροϋσά
+    τινα τῶν μὴ τοιούτων τούτῳ γινομένη τῷ τρόπῳ.
+    ἐκθέσθαι δεῖ τοὺς ἀπὸ μονάδος ἀρτιάκις ἀρτίους …
+  translation: "Their generation neither passes over any perfect number nor includes any that are not: set out 1, 2, 4, 8, ...; add them one at a time; when the sum is prime, multiply it by the last added and the product is perfect; when composite, add the next and look again; so you produce all perfect numbers in order, none passed over."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid IX.36"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u39.c40
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved: the direction 'perfect implies of this form' for odd numbers is the open question whether an odd perfect number exists. The converse (Euclid IX.36) and the even case (Euler) are known. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c40_equiv)."

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    
+    <fileDesc>
+      <titleStmt><title xml:lang="grc">Ἀριθμοί</title>
+  <author xml:lang="lat">Septuaginta</author>
+<editor>Henry Barclay Swete</editor>
+  <sponsor>University of Leipzig</sponsor>
+  <funder>European Social Fund Saxony</funder>
+  <principal>Gregory Crane</principal>
+  <principal>Monica Berti</principal>
+  <meeting/>
+  <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+  <authority>University of Leipzig</authority>
+<idno type="filename">tlg0527.tlg004.1st1K-grc1.xml</idno>
+  <availability>
+    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+      License</licence>
+  </availability>
+  <date>2015</date>
+  <publisher>University of Leipzig</publisher>
+  <pubPlace>Germany</pubPlace>
+</publicationStmt>
+<sourceDesc>
+  <listBibl>
+    <biblStruct>
+      <monogr>
+      <title>The Old Testament in Greek</title>
+      <title>Genesis - IV Kings</title>
+        <editor>
+          <persName>
+            <name>Henry Barclay Swete</name>
+          </persName>
+        </editor>
+        <author ref="urn:cts:greekLit:tlg0527">Septuaginta</author>
+        <imprint>
+          <publisher>University Press</publisher>
+          <pubPlace>Cambridge</pubPlace>
+          <date>1901</date>
+        </imprint>
+        <biblScope unit="volume">1</biblScope>
+      </monogr>
+      <ref target="https://archive.org/details/oldtestamentingr01swetuoft/page/n281/mode/2up">The Internet Archive</ref>
+    </biblStruct>
+  </listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+    <refsDecl n="CTS">
+        <cRefPattern n="verse" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+<profileDesc>
+<langUsage>
+  <language ident="grc">Greek</language>
+  <language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+    <!-- Oldest Open excerpt: Septuagint, Numbers 35:1-19 only, copied verbatim (header and markup unchanged) from First1KGreek data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml; the rest of the book is omitted. Swete's apparatus for 34:13-35:4 (foot of p. 334) is the footnote inside 35:4, and that for 35:4-19 (foot of p. 335) is the footnote inside 35:19. Page numbers (pb) are those of Swete, The Old Testament in Greek, vol. I. Known encoding errors (checked against the Internet Archive scan text of Swete): in 35:5 words at line ends are missing; Swete prints 'τὸ πρὸς ἀνατολὰς δισχιλίους πήχεις ... τὸ κλίτος τὸ πρὸς θάλασσαν δισχιλίους πήχεις, καὶ τὸ κλίτος τὸ πρὸς βορρᾶν δισχιλίους πήχεις ... καὶ τὰ ὅμορα τῶν πόλεων'. -->
+<text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg0527.tlg004.1st1K-grc1" xml:lang="grc">
+<head>ΑΡΙΘΜΟΙ</head>
+<pb n="334"/>
+<div type="textpart" subtype="chapter" n="35">
+<div type="textpart" subtype="verse" n="1">
+<p> Καὶ ἐλάλησεν κύριος πρὸς Μωυσῆν ἐπὶ δυσμῶν Μωὰβ παρὰ <lb n="1"/> 
+τὸν Ἰορδάνην κατὰ Ἰερειχὼ λέγων</p></div>
+
+<div type="textpart" subtype="verse" n="2">
+<p>Σύνταξον τοῖς υἱοῖς Ἰσραὴλ <lb n="2"/>
+καὶ δώσουσιν τοῖς Λευείταις ἀπὸ τῶν κλήρων κατασχέσεως αὐτῶν
+πόλεις κατοικεῖν, καὶ τὰ προάστια τῶν πόλεων κύκλω αὐτῶν δώσουσιν
+τοῖς Λευείταις·</p></div>
+
+<div type="textpart" subtype="verse" n="3">
+<p>καὶ ἔσονται αὐτοῖς αἱ πόλεις κατοικεῖν, καὶ τὰ <lb n="3"/>
+ἀφορίσματα αὐτῶν ἔσται τοῖς κτήνεσιν αὐτῶν καὶ πᾶσι τοῖς τετράποσιν
+αὐτῶν.</p></div>
+
+<div type="textpart" subtype="verse" n="4">
+<p>καὶ τὰ συνκυροῦντα τῶν πόλεων ὃς δώσετε τοῖς Λευείταις <lb n="4"/>
+<note type="marginal">AF</note> <note type="footnote">13 om τὼ Μωυση BabAF | ημισει] ημισυ F 13—14 Μαννασση Α
+15 om ἀυτῶν F | Ιεριχω BbA | κατ’ Ανατ.] πρὸς ανατ. Α κάτα ανατ. F
+17 om ὕμιν Α | ο του Ναυη] ὑίος Ναυη Α 19 ὑίος Ιεφ.] ο του Ιεφ. F
+20 Σεμιουδ] Εμιουδ BabAF 22 Βακχειρ] Βοκκι Α Βαχχι F | Εγλει] Εκλι
+Α Ιεκαι F 23 Μαννασση Α | Ανιηλ AF | Σουφι] Ουφιδ AF 24 Σαβαθαν
+Α Σαφαταν F 25 Ελισαφαν AF 26 Φαλτιηλ AFvid
+Φα.τιηλ) 27 Αχιωρ] Αχιωβ Α | Σελεμει] λεμ sup ras Ba Σελεμι AF
+28 Βενιαμειουδ] Βενιαμιουδ Bb Αμιουδ AF 29 τούτοις] οὔτοι ὄις AF I
+καταμερισαι] AF | τοῖς υἱοῖς] τοὺς υἵους Α | γῆ] pr τῆ γῆ F
+XXXV 1 #x772; πρὸς Μωυσην sup ras Aa | Ιεριχω BbA 2 Λευίταις (1°)
+BbAa (sup ras) F | Λευίταις (2°) BbAF item infra pluries 3
++ τοῖς Λευίταις F | αἰ πολεις αὐτοῖς AF | ἔσται] ἔσονται F | κτήνεσιν αὐτ’
+σιν ἀυτῶν sup ras 33 circ litt Aa + κατοικεῖν F | om καὶ πάσι τοῖς τετρ. αυτων
+Α | πᾶσιν F 4 δωσετε] δωσεται Α (ita infra vv. 7, 8, 13, 14 bis)</note>
+
+<pb n="335"/>
+<lb n="5"/> ἀπὸ τείχους τῆς πόλεως καὶ ἔξω δισχιλίους πήχεις κύκλῳ·</p></div>
+
+<div type="textpart" subtype="verse" n="5">
+<p>καὶ μετρήσεις <note type="marginal">Β</note>
+ἔξω τῆς πόλεως τὸ κλίτος τὸ πρὸς ἀνατολὰς δισχιλίους
+καὶ τὸ κλίτος τὸ πρὸς λίβα δισχιλίους πήχεις, καὶ τὸ κλίτος τὸ
+θάλασσαν δισχιλίους πήχεις, καὶ τὸ κλίτος τὸ πμὸς βορρᾶν
+πήχεις. καὶ ἡ πόλις μέσον τούτου ἔσται ὑμῖν, καὶ τὰ ὅμορα τῶν
+<lb n="6"/></p></div>
+
+<div type="textpart" subtype="verse" n="6">
+<p>καὶ τὰς πόλεις δώσετε τοῖς Λευείταις, τὰς ἓξ πόλεις τῶν φυγαδευ-
+τηρίων ἃς δώσετε φεύγειν ἐκεῖ τῷ φονεύσαντι, καὶ πρὸς ταύταις
+<lb n="7"/> τεσσεράκοντα καὶ δύο πόλεις·</p></div>
+
+<div type="textpart" subtype="verse" n="7">
+<p>πάσας τὰς πόλεις δώσετε τοῖς Λευείταις
+καὶ τεσσεράκοντα καὶ ὀκτὼ πόλεις, ταύτας καὶ τὰ π ροάστια
+<lb n="8"/> αὐτῶν.</p></div>
+
+<div type="textpart" subtype="verse" n="8">
+<p>καὶ τὰς πόλεις ἃς δώσετε ἀπὸ τῆς κατασχέσεως υἱῶν Ἰσραήλ,
+ἀπὸ τῶν τὰ πολλὰ πολλά, καὶ ἀπὸ τῶν ἐλαττόνων ἐλάττω· ἕκαστος
+κατὰ τὴν κληρονομίαν αὐτοῦ ἣν κληρονομήσουσιν, δώσουσιν ἃ
+τῶν πόλεων τοῖς Λευείταις.</p>
+<lb n="9.10"/> </div>
+
+<div type="textpart" subtype="verse" n="9">
+<p>Καὶ ἐλάλησεν κύριος πρὸς Μωυσῆν λέγων</p></div>
+
+<div type="textpart" subtype="verse" n="10">
+<p>Λάλησον τοῖς υἱοῖς
+Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Ὑμεῖς διαβαίνετε τὸν Ἰορδάνην εἰς
+<lb n="11"/> γῆν χανάαν, καὶ διαστελεῖτε ὑμῖν αὐτοῖς πόλεις·</p></div>
+
+<div type="textpart" subtype="verse" n="11">
+<p>φυγαδευτήρια
+ἔσται ὑμῖν, φυγεῖν ἐκεῖ τὸν φονευτήν, πᾶς ὁ πατάξας ψυχὴν ἀκουσίως.
+<lb n="12"/></p></div>
+
+<div type="textpart" subtype="verse" n="12">
+<p>καὶ ἔσονται αἱ πόλεις ὑμῖν φυγαδευτήρια ἀπὸ ἀγχιστεύοντος
+τὸ αἷμα, καὶ οὐ μὴ ἀποθάνῃ ὁ φονεύων ἕως ἂν στῇ ἔναντι τῆς συναγωγῆς
+<lb n="13"/> εἰς κρίσιν.</p></div>
+
+<div type="textpart" subtype="verse" n="13">
+<p>καὶ αἱ πόλεις ἃς δώσετε, τὰς ἓξ πόλεις, φυγαδευτήρια
+<lb n="14"/> ἔσονται ὑμῖν·</p></div>
+
+<div type="textpart" subtype="verse" n="14">
+<p>τρεῖς πόλεις δώσετε πέραν τοῦ Ἰορδάνου, καὶ τὰς
+<lb n="15"/> τρεῖς πόλεις δώσετε ἐν τῆ γῇ Χανάαν.</p></div>
+
+<div type="textpart" subtype="verse" n="15">
+<p>φυγάδιον ἔσται τοῖς υἱοῖς·
+Ἰσραήλ, καὶ τῷ π ροσηλύτῳ τῷ παροίκῳ τῷ ἐν ὑμῖν· ἔσονται αἱ πόλεις
+αὗται εἰς φυγαδευτήριον, φυγεῖν ἐκεῖ παντὶ πατάξαντι ψυχὴν ἀκουσίως.
+<lb n="16"/> σίως.</p></div>
+
+<div type="textpart" subtype="verse" n="16">
+<p>ἐὰν δὲ ἐν σκεύει σιδήρου πατάξῃ αὐτὸν καὶ τελευτήσῃ,
+<lb n="17"/> φονευτής ἐστιν· θανάτῳ θανατούσθω ὁ φονευτής.</p></div>
+
+<div type="textpart" subtype="verse" n="17">
+<p>ἐὰν δὲ ἐν λίθω
+ἐκ χειρὸς ἐν ᾧ ἀποθανεῖται ἐν αὐτῷ πατάξῃ αὐτόν, καὶ ἀποθάνῃ,
+<lb n="18"/> φονευτής ἐστιν· θανάτῳ θανατούσθω ὁ φονευτής.</p></div>
+
+<div type="textpart" subtype="verse" n="18">
+<p>ἐὰν δὲ ἐν σκεύει
+ξυλίνῳ ἐκ χειρὸς ἐξ οὗ ἀποθανεῖται ἐν αὐτῷ πατάξῃ αὐτόν, καὶ
+<lb n="19"/> ἀποθάνῃ, φονευτής ἐστιν· θανάτῳ θανατούσθω ὁ φονευτής·</p></div>
+
+<div type="textpart" subtype="verse" n="19">
+<p>ὁ ἀγχιστεύων
+τὸ αἷμα, οὕτος ἀποκτενεῖ τὸν φονεύσαντα· ὅταν συναντήσῃ
+<note type="footnote">4 om κύκλω F 5 ἀνατολὰς] ανατο sup ras Aa | om καὶ τὰ ὅμορα τῶν AF
+F 6 δώσετε 1°] pr ας AF | φυγειν BabF 7 δώσετε] pr ἃς AF
+om κα 1° BabAF 8 ὑιῶν] pr τῶν AF | κατακληρ. AF 10
+Α 11 εαυτοις F | ο πατάξας] om om Α 13 τὰς ἐξ] om τὰς F
+14 τρεῖς 1°] pr τὰς BabAF | πέραν] pr ἐν τὼ AF | τῆ γῆ] om τῆ
+15 τὼ καὶ παροικῶ Bab καὶ τὼ π. AF | φεύγειν Α | παντὶ πατάξαντι] πάντα
+’τον φονεύοντα F πατὰ. (sic) Ylms) 17 ’δε] τε F 18 om ἐν ἀυτῶ A*F
+(hab BAa?) | θανατούσθω] αποθανειτε Α ἀποθανεῖται F 19 οὕτος °] αὐτὸς F</note>
+
+<pb n="336"/>
+<note type="marginal">B</note> αὐτῷ οὗτος, ἀποκτενεῖ αὐτόν.</p></div>
+</div>
+    </div>
+  </body>
+</text>
+</TEI>

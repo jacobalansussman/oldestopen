@@ -1,0 +1,43 @@
+id: jiuzhang-suanshu-rule-shaoguang
+title: Does clearing the fractions of the width 1 + 1/2 + ... + 1/n give the length?
+statement: "For n≥1, any common multiple M>0 of 1..n and area A>0 (rational): L·(1+1/2+…+1/n) = A iff L = A·M/Σ(M/k)."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IV, opening
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IV, opening. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰置全步及分母子以最下分母徧乘
+    　　諸分子及全步〈臣淳風等謹按以分母乘全步者通其分也以母乘〉
+    　　〈子者齊其子也〉各以其母除其子置之於左命通
+    [Page 0390/117]
+    　　分者又以分母徧乘諸分子及已通者皆
+    　　通而同之并之爲法〈臣淳風等謹按諸子悉通故可并之爲法〉
+    　　〈亦不宜用合分術列數尤多若用乘則算數至䌓故别制此術從省約〉置所
+    　　求步數以全步積分乘之爲實〈此以田廣爲法以畝〉
+    　　〈積步爲實法有分者當同其母齊其子以同乘法實而并齊於法今以分母乘全步〉
+    　　〈及子子如母而一竝以并全法則法實俱長意亦等也故如法而一得從步數〉實
+    　　如法而一得從步
+  translation: "Rule: set out the whole bu with the denominators and numerators; multiply the numerators and the whole bu by the lowest denominator; ... again multiply by the denominators until all are the same; add for the divisor; multiply the area by the [same] multiplier for the dividend; divide to get the length."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u44.c17_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c17
+  resolution: OldestOpen.Listed.r3u44.c17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Multiplier taken as the product of all denominators n! (the text's successive multiplication, before any reduction). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main fixed the multiplier n!; the successive multiplications give some common multiple, not n! (R3, R17); also ℚ (R2). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u44.c17_equiv)."

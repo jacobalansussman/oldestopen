@@ -1,0 +1,32 @@
+id: pku-qin-suan-shu-jia-p01-answer
+title: "Answer: A field of 1 mu (240 square bu) has width 1 + 1/2 + ... + 1/n bu, for n = 2 to 10; find the length …"
+statement: "The text's answer (x2 = 160; x3 = 130 + 10/11; x4 = 115 + 5/25; x5 = 105 + 15/137; x6 = 97 + 141/147; x7 = 92 + 612/1089; x8 = 88 + 696/2283; x9 = 84 + 5964/7129; x10 = 81 + 6939/7381) satisfies the stated conditions (x2 * (1 + 1/2) = 240; x3 * (1 + 1/2 + 1/3) = 240; x4 * (1 + 1/2 + 1/3 + 1/4) = 240; x5 * (1 + 1/2 + 1/3 + 1/4 + 1/5) = 240; x6 * (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6) = 240; x7 * (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6 + 1/7) = 240; x8 * (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6 + 1/7 + 1/8) = 240; x9 * (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6 + 1/7 + 1/8 + 1/9) = 240; x10 * (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6 + 1/7 + 1/8 + 1/9 + 1/10) = 240). Problem: A field of 1 mu (240 square bu) has width 1 + 1/2 + ... + 1/n bu, for n = 2 to 10; find the length, by scaling all terms to whole numbers."
+kind: yes-no
+date:
+  earliest: -260
+  latest: -210
+  note: Composition date of the text (catalog pku-qin-suan-shu-jia). The editors date the copying of the Peking University Qin slips to the end of the Warring States period and the reign of the First Emperor (to 210 BCE). The range is that of the copy.
+source:
+  text: pku-qin-suan-shu-jia
+  author: null
+  work: Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers")
+  locus: problem [1] (shaoguang), slips 41-59
+  citation: 'Peking University Qin slips, Suan shu A (with "Lu Jiuci asks Chen Qi about numbers"), problem [1] (shaoguang), slips 41-59. Edition named in the catalog: Beijing daxue chutu wenxian yu gudai wenming yanjiusuo 北京大學出土文獻與古代文明研究所 (ed.), Beijing daxue cang Qin jiandu 北京大學藏秦簡牘, 5 vols. Shanghai: Shanghai guji chubanshe, May 2023. Read in tamura-2024-pku-qin-suanshu-yakuchu-2-jia-jiujiu-and-problems-1-17.pdf.'
+  witness: Bamboo-slip bundle 4 (juan 4) of the Peking University Qin slips, front side.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.PkuQinSuanShuJia.r015_answer_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Calc.PkuQinSuanShuJia.r015_answer
+  resolution: OldestOpen.Calc.PkuQinSuanShuJia.r015_answer_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "unit bu; 1 mu = 240 square bu. Source writes 1/6 -> 160 (n=8, editor: 140) and 1/6 -> 460, 1/7 -> 370 (n=9,10, editor: 420, 360); the stated sums and answers are those of the correct terms Flags on this record: corrected by the editor (the source reading is kept), wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

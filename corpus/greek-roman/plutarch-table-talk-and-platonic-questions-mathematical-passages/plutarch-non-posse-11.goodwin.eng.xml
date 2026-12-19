@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+         	<title>That it is Not Possible to Live Pleasurably According to the Doctrine of Epicurus</title>
+            <author>Plutarch</author>
+            <editor>William W. Goodwin</editor>
+         	<editor role="translator">William Baxter</editor>
+         		<principal>Gregory Crane</principal>
+         		<respStmt>
+         			<resp>Prepared under the supervision of</resp>
+         			<name>Lisa Cerrato</name>
+         			<name>Rashmi Singhal</name>
+         			<name>Bridget Almas</name>
+         		   <name>Angelia Hanhardt</name>
+         		</respStmt>
+         		<funder n="org:NEH">The National Endowment for the Humanities</funder>
+            <respStmt>
+               <persName>Sophia Elzie</persName>
+               <orgName>Center for Hellenic Studies</orgName>
+               <resp>CTS conversion</resp>
+            </respStmt>
+         </titleStmt>
+      	<publicationStmt>
+      		<publisher>Trustees of Tufts University</publisher>
+      		<pubPlace>Medford, MA</pubPlace>
+      		<authority>Perseus Project</authority>
+      		<date type="release" when="2010-12-13">Perseus 4.0</date>
+      	   <idno type="filename">tlg0007.tlg139.perseus-eng2.xml</idno>
+      	  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+      	</publicationStmt>
+<sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Plutarch</author>
+                  <title>Plutarch's Morals.</title>
+                  <editor>William W. Goodwin</editor>
+                  <imprint>
+                     <pubPlace>Boston</pubPlace>
+                     <publisher>Little, Brown, and Company</publisher>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>Press of John Wilson and Son</publisher>
+                     <date>1874</date>
+                  </imprint>
+                  <biblScope unit="volume">2</biblScope>
+               </monogr>
+            	<ref target="https://archive.org/details/plutarchsmoralst02plutuoft/page/156">The Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      	<editorialDecl><quotation marks="none"/></editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+         <refsDecl n="CTS">
+         	<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+         	   <p>This pointer pattern extracts section.</p></cRefPattern>
+            
+         </refsDecl><!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>--><refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      	<change who="GRC" when="2006">tagging</change>
+      	<change who="Sophia Elzie" when="2019-07-26">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg139/tlg0007.tlg139.perseus-eng2.xml with its teiHeader: Non posse suaviter vivi secundum Epicurum section 11 complete (Goodwin 1874 English). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+   <text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg139.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0007.tlg139.perseus-eng2" type="translation" xml:lang="eng">
+<div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg139.perseus-eng2" type="textpart" n="11"> 
+<p rend="indent">But now these appertain all solely to the mind. But they chase away from them the delights that accrue from the mathematics also. Though the satisfactions we receive from history have in them something simple and equal, but those that come from geometry, astronomy, and music inveigle and allure us with a sort of nimbleness and variety, and want nothing that is tempting and engaging; their figures attracting us as so many charms, whereof whoever <pb xml:id="v.2.p.173"/> hath once tasted, if he be but competently skilled, will run about singing that in Sophocles, <quote rend="blockquote"> <lg> <l>I’m mad; the Muses with new rage inspire me. </l> <l>I’ll mount the hill; my lyre, my numbers fire me.</l><note resp="editor" place="inline" anchored="true">From the Thamyras of Sophocles, Frag. 225.</note> </lg> </quote> Nor doth Thamyras break out into poetic raptures upon any other score; nor, by Jove, Eudoxus, Aristarchus, or Archimedes. And when the lovers of the art of painting are so enamored with the charmingness of their own performances, that Nicias, as he was drawing the Evocation of Ghosts in Homer, often asked his servants whether he had dined or no, and when King Ptolemy had sent him threescore talents for his piece, after it was finished, he neither would accept the money nor part with his work; what and how great satisfactions may we then suppose to have been reaped from geometry and astronomy by Euclid when he wrote his Dioptrics, by Philippus when he had perfected his demonstration of the figure of the moon, by Archimedes when with the help of a certain angle he had found the sun’s diameter to make the same part of the largest circle that that angle made of four right angles, and by Apollonius and Aristarchus who were the inventors of some other things of the like nature? The bare contemplating and comprehending of these now engender in the learners both unspeakable delights and a marvellous height of spirit. And it doth in no wise beseem me, by comparing with these the fulsome debauchees of victualling-houses and stews, to contaminate Helicon and the Muses,— <quote rend="blockquote"> <lg> <l>Where swain his flock ne’er fed, </l> <l>Nor tree by hatchet bled.</l><note resp="editor" place="inline" anchored="true">Eurip. Hippol. 75.</note> </lg> </quote> But these are the verdant and untrampled pastures of ingenious bees; but those are more like the mange of lecherous boars and he-goats. And though a voluptuous temper of mind be naturally fantastic and precipitate, yet <pb xml:id="v.2.p.174"/> never any yet sacrificed an ox for joy that he had gained his will of his mistress; nor did any ever wish to die immediately, might he but once satiate himself with the costly dishes and comfits at the table of his prince. But now Eudoxus wished he might stand by the sun, and inform himself of the figure, magnitude, and beauty of that luminary, though he were, like Phaethon, consumed by it. And Pythagoras offered an ox in sacrifice for having completed the lines of a certain geometric diagram; as Apollodotus tells us, <quote rend="blockquote"> <lg> <l>When the famed lines Pythagoras devised, </l> <l>For which a splendid ox he sacrificed.</l> </lg> </quote> Whether it was that by which he showed that the [square of the] line that regards the right angle in a triangle is equivalent to the [squares of the] two lines that contain that angle, or the problem about the area of the parabolic section of a cone. And Archimedes’s servants were forced to hale him away from his draughts, to be anointed in the bath; but he notwithstanding drew the lines upon his belly with his strigil. And when, as he was washing (as the story goes of him), he thought of a manner of computing the proportion of gold in King Hiero’s crown by seeing the water flowing over the bathing-stool, he leaped up as one possessed or inspired, crying, <q>I have found it</q> (<foreign xml:lang="grc">εὕρηκα</foreign>); which after he had several times repeated, he went his way. But we never yet heard of a glutton that exclaimed with such vehemence, <q>I have eaten,</q> or of an amorous gallant that ever cried, <q>I have kissed,</q> among the many millions of dissolute debauchees that both this and preceding ages have produced. Yea, we abominate those that make mention of their great suppers with too luscious a gust, as men overmuch taken with mean and abject delights. But we find ourselves in one and the same ecstasy with Eudoxus, Archimedes, and Hipparchus; and we readily give assent to Plato when he saith of the mathematics, that while ignorance <pb xml:id="v.2.p.175"/> and unskilledness make men despise them, they still thrive notwithstanding by reason of their charming ness, in despite of contempt.</p> </div>
+</div>
+</body>
+   </text>
+</TEI>

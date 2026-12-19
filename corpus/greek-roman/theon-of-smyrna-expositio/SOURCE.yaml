@@ -1,0 +1,52 @@
+id: theon-of-smyrna-expositio
+status: collected
+summary: The whole Expositio in Hiller's Teubner edition (1878), pp. 1-205 (arithmetic, music and astronomy), as the complete OGL First1KGreek TEI file (CC BY-SA 4.0), copied verbatim. No openly licensed or public-domain English translation is in the same source.
+files:
+  - path: theon-smyrnaeus-expositio.hiller.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "Hiller's whole text, pages 1-205 marked by <pb/> (206 page breaks), in 218 paragraph divs: the introduction, the arithmetic (with the side- and diameter-numbers), the music (with Thrasyllus's division of the canon), the decad and tetraktys, and the astronomy (mainly from Adrastus) to the end. Hiller's apparatus (manuscript sigla A and B, with editors' emendations) is encoded as <note type=\"footnote\"> elements at the foot of each page, and a few OCR errors remain in the diagram labels on the last page."
+    edition: "Hiller, E. (ed.) Theonis Smyrnaei philosophi Platonici expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878; digital text Open Greek and Latin, First1KGreek urn:cts:greekLit:tlg1724.tlg001.1st1K-grc1"
+    edition_year: 1878
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1724/tlg001/tlg1724.tlg001.1st1K-grc1.xml
+    license: Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg1724/tlg001/tlg1724.tlg001.1st1K-grc1.xml
+    note: Copied byte for byte from the mirror (First1KGreek commit ed91552c).
+    sha256: 35647e3bc8ff97832ff19ed8425305c1783afb63645570c9f4814abcb9069c9f
+    bytes: 605560
+links:
+  - citation: "Hiller, E. (ed.) Theonis Smyrnaei Expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (scan)."
+    url: https://archive.org/details/theonissmyrnaei00theogoog
+    content: edition
+    license: public domain (1878)
+    reason: duplicate
+    note: The printed source of the stored text. First1KGreek's sourceDesc points to another copy, archive.org autolycidesphaer00autouoft, a bound volume containing Autolycus (1885), Manetho, Nicomachus (1866) and Hiller's Theon.
+  - citation: "Dupuis, J. (ed. and trans.) Théon de Smyrne, philosophe platonicien: Exposition des connaissances mathématiques utiles pour la lecture de Platon. Paris: Hachette, 1892 (scan)."
+    url: https://archive.org/details/thenossmyrnaioup00theo
+    content: edition+translation
+    license: public domain (1892)
+    reason: duplicate
+    note: Greek text with facing French translation; Hiller's text is already stored.
+  - citation: Martin, T. H. (ed.) Theonis Smyrnaei Platonici liber de astronomia cum Sereni fragmento. Paris, 1849 (scan).
+    url: https://archive.org/details/theonissmyrnaei00calcgoog
+    content: edition
+    license: public domain (1849)
+    reason: duplicate
+    note: First edition of the astronomical part, with Latin translation.
+  - citation: "Lawlor, R. and Lawlor, D. (trans.) Theon of Smyrna: Mathematics Useful for Understanding Plato. San Diego: Wizards Bookshelf, 1979 (English translation of Dupuis's French)."
+    url: null
+    content: translation
+    license: copyright
+    reason: copyright
+notes: |
+  The catalog lists no digital text; the complete Greek is in OGL First1KGreek (tlg1724.tlg001.1st1K-grc1). The file
+  is cited by paragraph (div n = 1-218, a First1KGreek division, not Hiller's), and Hiller's page numbers are the <pb n>
+  values, which are the standard references (e.g. the side- and diameter-numbers on Hiller pp. 43-44, the division of the
+  canon pp. 87-93). Hiller's apparatus is in the file as <note type="footnote"> elements at each page foot, so a
+  plain-text extraction that does not drop the notes mixes it with the Greek. The text is corrected OCR (Digital Divide Data) and has not been collated with the scan here.
+checked: false

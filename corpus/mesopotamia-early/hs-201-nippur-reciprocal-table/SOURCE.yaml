@@ -1,0 +1,69 @@
+id: hs-201-nippur-reciprocal-table
+status: collected
+summary: "The ORACC DCCMT edition of the whole table HS 201 (P254568) as displayed on its edition page (CC BY-SA): 31 lines from \"⸢géš⸣-da ⸢igi 2 ŋál⸣-bi 30\" to \"32 igi 1.52.30\", with \"igi nu\" for the non-regular numbers. DCCMT's English translation is stored too. CDLI has no transliteration. The editions of Neugebauer (MKT 1, 1935), Oelsner (2001) and Proust (TMH 8, 2008) are in copyright."
+files:
+  - path: P254568.oracc-dccmt.page.txt
+    content: transliteration
+    language: Sumerian (igi formulae with sexagesimal place-value numbers)
+    script: cuneiform, in Latin transliteration (ORACC display conventions)
+    coverage: complete
+    coverage_note: "Obverse 1-15 (60 : 2 = 30, then 3 ... 16) and reverse 1-16 (17 ... 32), with ORACC's line labels and its marks for lost [ ] and damaged ⸢ ⸣ signs. 7-9, 17-19 and 27-29 are written subtractively (e.g. ⸢10⸣-lá+⸢1(diš) igi⸣ 6.40). The table ends with 32."
+    edition: E. Robson (ed.), ORACC DCCMT (Digital Corpus of Cuneiform Mathematical Texts), edition page of P254568 (HS 0201; MKT 1, 010)
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254568/html
+    license: "DCCMT: 'Unless otherwise stated, all Oracc content is licensed under a Creative Commons Attribution Share-Alike 3.0 Unported License' (https://oracc.museum.upenn.edu/dccmt/about/)"
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-early/hs-201-nippur-reciprocal-table/P254568.oracc-dccmt.html
+    note: Taken from the edition page, not from the CC0 open data, because the store's extract of the open data (raw/oracc/dccmt/P254568.txt) loses opening brackets on numbers. It shows, e.g., "3 igi 20" for "[3] igi 20", "6 igi] 10" for "[6 igi] 10" and "16 igi (3.45)" for "⸢16⸣ igi 3.45" (10 of 31 lines differ). ORACC's corpusjson 'frag' strings omit these brackets, but its sign-level data marks the signs as missing or damaged, as the page shows.
+    sha256: 9df2b7086884ba8c4deb11f2a80eff0569b0c10704d93c982e6776f57b8262ec
+    bytes: 1283
+  - path: P254568.oracc-dccmt.translation.en.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: 'Line-by-line translation of all 31 lines ("Sixty: its 2nd part is 30." ... "32 is the inverse of 1;52 30."). On the page the translation of r 16 sits in an unlabelled table row just before line r 16; it is labelled r 16 here. The translation of r 2 gives 3;30 where the transliteration has 3.20; kept verbatim.'
+    edition: E. Robson (ed.), ORACC DCCMT edition page of P254568, English translation
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254568/html
+    license: "DCCMT: 'Unless otherwise stated, all Oracc content is licensed under a Creative Commons Attribution Share-Alike 3.0 Unported License' (https://oracc.museum.upenn.edu/dccmt/about/)"
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-early/hs-201-nippur-reciprocal-table/P254568.oracc-dccmt.html
+    sha256: 8359a46b0dd7c2cbf9f6a342acb4d4c381b637b193b7d3a0f9d9da504bee6f40
+    bytes: 1508
+links:
+  - citation: "Neugebauer, O. Mathematische Keilschrift-Texte I (Quellen und Studien zur Geschichte der Mathematik A 3). Berlin: Springer, 1935, p. 10."
+    url: null
+    content: edition
+    license: copyright (German publication 1935; restored in the US under the URAA, protected until the end of 2030)
+    reason: copyright
+  - citation: Oelsner, J. "HS 201 - Eine Reziprokentabelle der Ur III-Zeit." In J. Høyrup and P. Damerow (eds.), Changing Views on Ancient Near Eastern Mathematics (BBVO 19). Berlin, 2001, 53-59.
+    url: null
+    content: edition+study
+    license: copyright (2001)
+    reason: copyright
+  - citation: Proust, C. Tablettes mathématiques de la collection Hilprecht (TMH 8). 2008, no. 2.
+    url: null
+    content: edition
+    license: copyright (2008)
+    reason: copyright
+  - citation: Friberg, J. "A Geometric Algorithm with Solutions to Quadratic Equations in a Sumerian Juridical Document from Ur III Umma." Cuneiform Digital Library Journal 2009:3, §4.2.1, §4.2.4 and fig. 9.
+    url: https://cdli.earth/articles/cdlj/2009-3.pdf
+    content: study (describes the table; fig. 9 gives its incipit only)
+    license: © Cuneiform Digital Library Initiative; free to read, no open licence
+    reason: copyright
+  - citation: "CDLI artifact record P254568 (MKT 1, 010, HS 0201): catalogue data only."
+    url: https://cdli.earth/P254568
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: No transliteration in CDLI (checked 2026-12-13) or in the 2022 CDLI dump.
+notes: |
+  The DCCMT page writes sexagesimal numbers with "." between places (3.45, 2.13.20) and uses accented sign values
+  (géš, ŋál, lá); the corresponding ATF values are geš₂, ŋal₂, la₂. The companion tables Ist Ni 374 and ITT 4, 7375
+  (Ist L 7375) have their own entries.
+checked: true

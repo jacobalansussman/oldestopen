@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">De Natura Deorum</title>
+            <author>M. Tullius Cicero</author>
+            <editor>Otto Plasberg</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+             <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi050.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <title xml:lang="lat">Scripta Quae Manserunt Omnia, Fasc. 45</title>
+                  <title xml:lang="lat" type="subtitle">De Natura Deorum</title>
+                  <author>M. Tullius Cicero</author>
+                  <editor>Otto Plasberg</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1917</date>
+                     <biblScope unit="volume"/>
+                     <biblScope n="contents"/>
+                  </imprint>
+               </monogr>
+               <series xml:lang="lat">Scripta Quae Manserunt Omnia</series>
+<ref target="https://www.google.com/books/edition/Scripta_quae_manserunt_omnia_De_natura_d/nXZQ6GcE_icC?hl=en&amp;gbpv=1&amp;pg=PA1&amp;printsec=frontcover">Google Books</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><p>Indentation and milestones appear not to have been captured. Quotation marks were sporadically tagged.</p></editorialDecl>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section.</p>
+            </cRefPattern>
+           <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+   <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+            <language ident="eng">English</language>
+         </langUsage>
+      </profileDesc>
+      
+<revisionDesc>
+<change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+<change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>       
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change who="gcrane" when="2013-06-08">TEI XML converted to facilitate CTS compatibility</change>
+<change who="gcrane" when="2011-01-15">base SDL file</change>
+<change who="rsingh04" when="2009-10-09">more reorganizing of texts module by collection</change>
+<change who="rsingh04" when="2009-09-15">added a bunch of cicero texts, removed old cicero files that aren't used</change>
+<change who="ajones06" when="2009-09-10">Fixed some of the metadata for the Cicero philosophical works.</change>
+<change who="gcrane" when="2009-09-09">base files</change>
+<change who="gcrane" when="2006-04-28">this now includes the fragments</change>
+<change who="gcrane" when="2006-04-28">base file added to repository NB: this does not have the fragments and should have them added</change>
+<change who="gcrane" when="2006-04-26">added to repository</change>
+</revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt: Cicero, De natura deorum III.88 only (Perseus book 3, section 88), copied verbatim (header and markup unchanged) from canonical-latinLit data/phi0474/phi050/phi0474.phi050.perseus-lat2.xml. The rest of the work is omitted; the closing tags at the end were added. -->
+   
+<text xml:lang="lat">
+<body xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi050.perseus-lat2">
+<!-- Oldest Open excerpt: opening tag and heading of book 3; source lines 756-757; last page break before this point: <pb n="p.118"/> -->
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2" n="3"> 
+<head rend="align(center)">LIBER TERTIUS</head> 
+<!-- Oldest Open excerpt: book=3/section=88; source lines 985-987; last page break before this point: <pb n="p.156"/> -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi050.perseus-lat2:3" n="88"> 
+<p><q rend="single; merge">neque Herculi quisquam decumam vovit umquam, si sapiens factus esset—quamquam Pythagoras, cum in geometria quiddam novi invenisset, Musis bovem immolavisse dicitur; sed id quidem non credo, quoniam ille ne Apollini quidem Deli hostiam immolare voluit, ne aram sanguine aspergeret. ad rem autem ut redeam, iudicium hoc omnium mortalium est, fortunam a deo petendam, a se ipso sumendam esse sapientiam. quamvis licet Menti delubra et Virtuti et Fidei consecremus, tamen haec in nobis ipsis sita videmus; spei salutis opis victoriae facultas a dis expetenda est.</q></p> 
+<p rend="align(indent)"><q rend="single; merge">Inproborum igitur prosperitates secundaeque res redarguunt, ut Diogenes dicebat, vim omnem deorum ac potestatem. </q></p> </div> 
+</div></div></body></text></TEI>

@@ -1,0 +1,84 @@
+id: susa-tms-05
+status: partial
+summary: Heydari and Muroi's transliteration (arXiv 2023, CC BY 4.0) of Parts 6-11 of the problem catalogue (obverse III 1-46, reverse I 2-47, reverse II 1-21). Parts 1-5 and the colophon are not in any open source; Bruins and Rutten (1961) and Friberg and al-Rawi (2016) are under copyright and only linked.
+files:
+  - path: P254837.heydari-muroi-2023.translit.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: cuneiform, in Latin transliteration (Heydari and Muroi's conventions; Sumerian logograms in lower case)
+    coverage: partial
+    coverage_note: "Parts 6-11 only, as given in sections 3.1-3.7: Part 6 (ax² = b), Part 7 ((ax)² = b), Part 8 (x² + (ax)² = b), Part 9 (x² - (ax)² = b), Part 10 (x² + ax = b), Part 11-a and 11-b (x² - ax = b, ax - x² = b); obverse III 1-46, reverse I 2-47, reverse II 1-21. Parts 1-5, the rest of the tablet and the colophon are not transliterated in the article."
+    edition: N. Heydari and K. Muroi, "Quadratic Equations in Elamite Mathematics", arXiv:2310.06101v1 (2023), sections 3.1-3.7
+    edition_year: 2023
+    source_url: https://arxiv.org/abs/2310.06101v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2310.06101 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/susa-tms-05/heydari-muroi-2023.arXiv-2310.06101v1.src.tar.gz
+    note: "From QuadraticEquations.tex in the arXiv source, lines 386-416, 503-537, 671-687, 800-819, 927-954, 1128-1145, 1246-1250. Converted by the collector with a small LaTeX-to-text converter: accents to precomposed Unicode (the source's own cedilla letters ş ţ kept), \\frac to ½ ⅓ ⅔, \\cdots to ⋯, LaTeX quotes to “ ”, layout commands dropped. Compared with the pdftotext output of the PDF: every character, spaces, line labels and stacked fractions aside, occurs in the PDF in the same order (no differences). A comment header gives source, licence and conventions. Numbers printed in bold (which the authors translate as reciprocals) are enclosed in asterisks. The article gives no line-by-line translation of these lines, only the equation each states, so no translation is stored."
+    sha256: aee83c473c8c06e07d2cc508f279c340c770dd99eb673e1b5d71d4491253b3d1
+    bytes: 6378
+store:
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-05/heydari-muroi-2023.arXiv-2310.06101v1.pdf
+    content: raw
+    language: English; Akkadian in transliteration
+    script: PDF
+    coverage: partial
+    coverage_note: The whole article (37 pages); SMT No. 5 is treated in sections 3.1-3.7, SMT No. 6 in 3.8-3.9.
+    edition: N. Heydari and K. Muroi, "Quadratic Equations in Elamite Mathematics", arXiv:2310.06101v1 (2023), PDF
+    edition_year: 2023
+    source_url: https://arxiv.org/pdf/2310.06101v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2310.06101 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: 314ebd79f83ae26c40d4d5078c7766e5d36754996754c871f11a3e1a3ebb1b60
+    bytes: 458123
+  - path: raw/mesopotamia-ob-problems-excavated/susa-tms-05/heydari-muroi-2023.arXiv-2310.06101v1.src.tar.gz
+    content: raw
+    language: English; Akkadian in transliteration
+    script: LaTeX source (gzipped tar)
+    coverage: partial
+    coverage_note: The arXiv source package of the whole article (main file QuadraticEquations.tex, with the figures); SMT No. 5 is treated in sections 3.1-3.7, SMT No. 6 in 3.8-3.9.
+    edition: N. Heydari and K. Muroi, "Quadratic Equations in Elamite Mathematics", arXiv:2310.06101v1 (2023), LaTeX source
+    edition_year: 2023
+    source_url: https://arxiv.org/e-print/2310.06101v1
+    license: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the arXiv record https://arxiv.org/abs/2310.06101 (licence link http://creativecommons.org/licenses/by/4.0/)
+    license_class: cc-by
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    retrieved: 2026-12-13
+    sha256: 003d9b6f80d31610487da484d2417480e379524e2ccc70b2c22a5483f966d38f
+    bytes: 2538511
+links:
+  - citation: "Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 5, pp. 35-49, pl. V-VII, IX."
+    url: null
+    content: edition+translation (French; transliteration, translation, commentary, hand copy)
+    license: copyright (published in France in 1961; Bruins died in 1990, so the work was protected in France in 1996 and its US copyright was restored)
+    reason: copyright
+    note: The first edition (MDP 34). Later scholars, Høyrup and Heydari-Muroi among them, treat many of its readings and interpretations with caution.
+  - citation: "Friberg, J. and al-Rawi, F. N. H. New Mathematical Cuneiform Texts. Cham: Springer, 2016, §10.3 (catalog entry)."
+    url: null
+    content: edition+commentary (English)
+    license: copyright (Springer, 2016)
+    reason: copyright
+  - citation: Musée du Louvre, collections database, Sb 13091
+    url: https://collections.louvre.fr/ark:/53355/cl010185655
+    content: images
+    license: Louvre terms of use (photographs not openly licensed; not checked in detail)
+    reason: other
+    note: Photographs of the tablet and catalogue data (dimensions, find-spot, bibliography); no transliteration.
+  - citation: CDLI artifact record P254837 (MDP 34, 05; catalogue data, no transliteration)
+    url: https://cdli.earth/artifacts/254837
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: No transliteration in the current CDLI record (JSON checked 2026-12-13 for TMS 10 and 12, the others in this batch earlier the same day) or in the 2022 CDLI ATF dump (mirror/cdli-2022).
+  - citation: "Malayeri, M. Schülertexte aus Susa. Tübingen: Universitätsbibliothek Tübingen, 2014, p. 269, 391, T. 394 (cited in the Louvre record)."
+    url: null
+    content: study
+    license: not checked
+    reason: other
+    note: Not consulted; cited by the Louvre record.
+notes: The tablet is a catalogue of problem statements without solutions; according to Heydari and Muroi's reading of the colophon it held 262 problems. Their article deals with the quadratic problems of Parts 6-11 only.
+checked: false

@@ -1,0 +1,37 @@
+id: apollonius-plane-loci-eut-circle
+title: Given two points and a ratio of unequal lines, can a circle be drawn on which the lines from the points have that ratio?
+statement: For A ≠ B and given unequal lengths G1G2 > D1D2 there are constructible O, X ≠ O such that every point of the circle (O, OX) has PA:PB = G1G2:D1D2.
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Eutocius In Conica p. 180.11-184.2 Heiberg
+  citation: "Apollonius of Perga, Plane Loci (lost), Eutocius In Conica p. 180.11-184.2 Heiberg. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    13 δύο δοθέντων [εὐθειῶν] ἐν ἐπιπέδῳ [καὶ] σημείων
+    14 καὶ λόγου δοθέντος ἀνίσων εὐθειῶν δυνατόν ἐστιν
+    15 ἐν τῷ ἐπιπέδῳ γράψαι κύκλον ὥστε τὰς ἀπὸ τῶν
+    16 δοθέντων σημείων ἐπὶ τὴν περιφέρειαν τοῦ κύκλου
+    17 κλωμένας εὐθείας λόγον ἔχειν τὸν αὐτὸν τῷ δοθέντι.
+  translation: Given two points in a plane and a ratio of unequal straight lines, it is possible to draw in the plane a circle such that the straight lines inflected from the given points to the circumference of the circle have the same ratio as the given one.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Eutocius's proof, said to follow Apollonius's Treasury of Analysis)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c30
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved: requires carrying out the straightedge-and-compass construction of the Apollonian circle in the Constructible framework. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same claim; blind uses a general data set and radius as a given length; conversion needs compass transfer and the order swap; left. A fresh independent statement is still needed.'

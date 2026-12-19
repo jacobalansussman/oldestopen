@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+     <titleStmt><title xml:lang="lat">In Aristotelis quattuor libros de caelo commentaria</title>
+      <author xml:lang="lat">Simplicius</author>
+<editor>J.L. Heiberg</editor>
+<sponsor>University of Leipzig</sponsor>
+<funder>European Social Fund Saxony</funder>
+<principal>Gregory Crane</principal>
+<principal>Monica Berti</principal>
+<meeting/>
+<respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+<authority>University of Leipzig</authority>
+<idno type="filename">tlg4013.tlg001.1st1K-grc1.xml</idno>
+<availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+ License</licence>
+</availability>
+<date>2016</date>
+<publisher>University of Leipzig</publisher>
+<pubPlace>Germany</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+   <title xml:lang="lat">Simplicii in Aristotelis De Caelo Commentaria</title>
+ <editor>
+	<persName>
+	 <name>I.L. Heiberg</name>
+	</persName>
+ </editor>
+   <author ref="urn:cts:greekLit:tlg4013" xml:lang="lat">Simplicius</author>
+ <imprint>
+	<publisher>Reimer</publisher>
+	<pubPlace>Berlin</pubPlace>
+	<date>1894</date>
+ </imprint>
+ </monogr>
+   <series>
+     <title level="s" xml:lang="lat">Commentaria in Aristotelem Graeca</title>
+     <biblScope unit="volume">7</biblScope>
+   </series>
+   <ref target="https://archive.org/details/commentariaina07akaduoft/page/n21/mode/2up">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+    <refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Simplicius, In Aristotelis De caelo II.12, Heiberg p. 488.3-30 with its apparatus: Eudoxus was the first of the Greeks to deal with such hypotheses, as Eudemus recorded in the second book of his Astronomical History (488.18-24, after Sosigenes). Source lines 21826-21867 copied verbatim from First1KGreek tlg4013.tlg001.1st1K-grc1.xml, inside the source teiHeader and wrapper tags; the paragraph that begins at source line 21848 continues on p. 489 and is closed here by an added </p>. -->
+  <text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg4013.tlg001.1st1K-grc1" xml:lang="grc">
+<div type="textpart" subtype="chapter" n="2">
+<!-- source lines 21826-21867 -->
+<p>οὕτω μὲν οὖν ὁ Ἀριστοτέλης τὴν λύσιν τῆς ἀπορίας ἀποδέδωκεν
+ἐνδοὺς τῇ ἀπορίᾳ καὶ συγχωρήσας τοὺς πλάνητας πολλὰς κινεῖσθαι κινήσεις <lb n="20"/>
+<lb n="5"/> τῷ εἴδει διὰ τοὺς φαινομένους αὐτῶν οὐ μόνον προποδισμούς, ἀλλὰ καὶ
+ὑποποδισμοὺς καὶ στηριγμοὺς καὶ φάσεις διαφόρους καὶ προηγήσεις καὶ
+ἀκολουθήσεις καὶ πολυειδεῖς ἀνωμαλίας· διὰ γὰρ τὸ ταύτας σώζεσθαι
+πλείονας καθ’ ἕκαστον κινήσεις παραλαμβάνουσιν, οἱ μὲν ἐκκέντρους καὶ <lb n="25"/>
+ἐπικύκλους, οἱ δὲ ὁμοκέντρους τὰς ἀνελιττούσας καλουμένας ὑποτιθέμενοι.
+<lb n="10"/> ὁ δέ γε ἀληθὴς λόγος οὔτε στηριγμοὺς αὐτῶν ἢ ὑποποδισμοὺς αὐτῶν οὔτε
+προσθέσεις ἢ ἀφαιρέσεις τῶν ἐν ταῖς κινήσεσιν ἀριθμῶν παραδεχόμενος,
+κἄν οὕτω φαίνωνται κινούμενοι, οὐδὲ τὰς ὑποθέσεις ὡς οὕτως ἐχούσας <lb n="30"/>
+προσίεται, ἀλλὰ ἁπλᾶς καὶ ἐγκυκλίους καὶ ὁμαλεῖς καὶ τεταγμένας τὰς
+οὐρανίας κινήσεις ἀπὸ τῆς οὐσίας αὐτῶν τεκμαιρόμενος ἀποδείκνυσι.· μὴ
+<lb n="15"/> δυνάμενοι δὲ δι’ ἀκριβείας ἑλεῖν, πῶς αὐτῶν διακειμένων φαντασία μόνον
+ἐστὶ καὶ οὐκ ἀλήθεια τὰ συμβαίνοντα, ἠγάπησαν εὑρεῖν, τίνων ὑποτεθέντων <lb n="35"/>
+δι’ ὁμαλῶν καὶ τεταγμένων καὶ ἐγκυκλίων κινήσεων δυνήσεται διασωθῆναι
+τὰ περὶ τὰς κινήσεις τῶν πλανᾶσθαι λεγομένων φαινόμενα. καὶ πρῶτος
+τῶν ῾Ελλήνων Εὔδοξος ὁ Κνίδιος, ὡς Εὔδημός τε ἐν τῷ δευτέρῳ τῆς
+<lb n="20"/> ’Αστρολογικῆς ἱστορίας ἀπεμνημόνευσε καὶ Σωσιγένης παρὰ Εὐδήμου τοῦτο <lb n="40"/>
+λαβών, ἅψασθαι λέγεται τῶν τοιούτων ὑποθέσεων Πλάτωνος, ὥς φησι
+Σωσιγένης, πρόβλημα τοῦτο ποιησαμένου τοῖς περὶ ταῦτα ἐσπουδακόσι,
+τίνων ὑποτεθεισῶν ὁμαλῶν καὶ τεταγμένων κινήσεων διασωθῇ τὰ περὶ τὰς
+κινήσεις τῶν πλανωμένων φαινόμενα.</p>
+<lb n="25"/> <p>Εἰ οὖν ὑποθέσεις εἰσὶν αἱ πλείονες καθ’ ἕκαστον τῶν πλανωμένων <lb n="45"/>
+πλειόνων οὖσαι σωμάτων κινήσεις καὶ οὐχ ὡς κατὰ ἀλήθειαν οὕτως ἔχουσαι
+ἀπο|δείκνυνται, ὡς δηλοῖ τὸ ἄλλον ἄλλως αὐτὰς ὑποθέσθαι, τίς ἀνάγκη <note type="marginal">219b</note>
+ὡς κατὰ ἀλήθειαν πλειόνων ὄντων σωμάτων περὶ ἕκαστον τῶν ἀπλανῶν
+καὶ διὰ τοῦτο πλειόνων κινήσεων οὕτως αἰτίαν ζητεῖν, διὰ τί οἱ προσεχεῖς
+<lb n="30"/> τῇ ἀπλανεῖ πλάνητες πλείονας φέρονται φορὰς τῶν ἐσχάτων; μήποτε δέ, <lb n="5"/>
+εἰ χρὴ τολμᾶν ὅλως ἡμᾶς τοιαύτας ποιεῖσθαι συγκρίσεις, οὐ πρὸς τὴν τῶν
+τόπων διαφορὰν τὰς ἀξίας αὐτῶν ἀφορίζειν ἀνάγκη, ἀλλ’ ἐκεῖ λέγειν
+<note type="footnote">1 οὐ] καὶ Ε: μὴ E2 κινουμένους] κινουμε Α: κινουμένας F αὐτῆς] αὐτοῖς
+Fc o οὕτως c ὁ Ἀριστοτέλης τὴν λύσιν AFb: τὴν λύσιν ὁ Ἀριστοτέλης DE
+τῆς ἀπορίας om. D 4 κινήσεις] seq. ras. 4 litt. Ε 5 διὰ] corr. ex δὲ ἁ Α
+7 ταῦτα D 9 οἱ] coir, ex ὁ E καλουμένας ADb: σφαίρας EFc: del. F 10 ἢ]
+postea ius. Α αὐτῶν (alt.) Ab: om. DEFc 11 προθέσεις Α 12 οὕτως c
+τὰς ora. Α 13 ἀλλὰ] ἀλλὰ καὶ Fc 14 ἀποδίκνυσι A 15 δυνάμενος E
+20 παρὰ Α: παρ’ DEFc ἀπεμνημόνευσε] fr. UG Spengel 22 τοῖς περὶ ταῦτα] bis
+Ε, ised corr. ταῦτα] τὰ τοιαῦτα Fc 23 τὰ] corr. ex τὸ Ε2 25 αἱ] del. E2
+μν΄
+post πλανωμένων add. φαινο Α 26 οὖσαι] corr. ex οὔτε E2: ὄντων c 27 ἄλλως]
+ἄλλος Α 28 ὄντων—πλείονων (29) om. DE 29 post κινήσεων add. οὐσῶν E2
+διὰ τί] corr. ex διότι Ε2 30 πλάνητες] πλάνη Α</note>
+</p></div></div></body></text>
+</TEI>

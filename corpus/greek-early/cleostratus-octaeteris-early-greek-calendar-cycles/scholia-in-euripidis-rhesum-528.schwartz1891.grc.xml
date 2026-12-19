@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+  <fileDesc>
+    <titleStmt>
+      <title xml:lang="lat">Scholia in Euripidem (scholia vetera)</title>
+      <author xml:lang="lat">Scholia in Euripidem</author>
+      <editor>Eduard Schwartz</editor>
+      <funder/>
+     
+      <respStmt>
+        <resp>Published original versions of the electronic texts</resp> 
+        <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>
+        <persName role="principal">Gregory Crane</persName>
+        <persName role="principal">Leonard Muellner</persName>
+        <persName role="principal">Bruce Robertson</persName>
+      </respStmt>
+      <respStmt>
+        <persName>Katherine Chisholm</persName>
+	<orgName ref="http://mta.ca">Mount Allison University</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <persName>Leif Nielson</persName>
+	<orgName ref="http://mta.ca">Mount Allison University</orgName>
+        <resp>Digital conversion and editing</resp>
+      </respStmt>
+      <respStmt>
+        <resp>CTS conversion</resp>
+	<orgName ref="http://mta.ca"> Mount Allison University </orgName>
+       <persName>Bruce Robertson</persName>
+      </respStmt>
+      <respStmt>
+        <resp>Digital editor</resp>
+        <orgName>Perseus Digital Library</orgName>
+        <persName>Lisa M. Cerrato</persName>
+      </respStmt>
+    </titleStmt>
+    
+    <publicationStmt>
+      <publisher>Open Greek and Latin</publisher>
+      <idno type="filename">tlg5023.tlg001.1st1K-grc1.xml</idno>
+      <pubPlace />
+      <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+      </availability>
+      <date when="2021-06-16" />
+    </publicationStmt>
+    
+    <sourceDesc>
+      <biblStruct>
+        <monogr>
+          <author xml:lang="lat">Scholia in Euripidem</author>
+          <title xml:lang="lat">Scholia in Euripidem</title>
+	  <editor>Eduard Schwartz</editor>
+          <imprint>
+            <pubPlace>Berlin</pubPlace>
+            <publisher>G. Reimer</publisher>
+            <date>1887</date>
+          </imprint>
+        </monogr>
+        <ref target="https://archive.org/details/scholiaineuripi00schwgoog/page/n21/mode/1up"> Internet Archive </ref>
+      </biblStruct>
+    </sourceDesc>
+  </fileDesc>
+    
+  <encodingDesc>
+    <editorialDecl>
+     <correction> <p>Lace v. 0.6.20 copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison University.</p> </correction>
+      <p>Note that this edition of scholia uses a three-level pattern to label scholia; these correspond to their referants in the following manner.
+        If the levels are A.B.C, A is the TLG work number of the play of Euripides to which the scholion refer; B is the line number
+        of the play (specified in A) to which the scholion refers; and C is a counter of scholia that refer to that line. For vitae, A is not a number
+        but rather 'vita', followed by a count and section number. (NB TLG work number replaced by short work name with arg or sch preceding.)</p>
+    </editorialDecl>
+    
+    <p>The following text is encoded in accordance with EpiDoc standards and with the
+    CTS/CITE Architecture</p>
+    
+    
+    <refsDecl n="CTS">
+      <cRefPattern n="part" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+        <p>This pointer pattern extracts work, line and part.</p></cRefPattern>
+      <cRefPattern n="line" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+        <p>This pointer pattern extracts work and line.</p></cRefPattern>
+      <cRefPattern n="work" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+        <p>This pointer pattern extracts work.</p></cRefPattern>
+    </refsDecl>
+  </encodingDesc>
+    
+  <profileDesc>
+    <langUsage>
+      <language ident="grc">Greek</language>
+      <language ident="lat">Latin</language>
+    </langUsage>
+    
+  </profileDesc>
+  <revisionDesc>
+    <change when="2021-09-24" who="Lisa Cerrato">Markup review</change>
+   <change when="2021-06-21" who="Bruce Robertson">initial markup of new file.</change>
+  </revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (cleostratus-octaeteris-early-greek-calendar-cycles): Scholia on Euripides, Rhesus 528, complete (E. Schwartz, Scholia in Euripidem, vol. II, Berlin: Reimer 1891; the OGL header dates the digitized work 1887, the year of vol. I), copied verbatim from OGL First1KGreek data/tlg5023/tlg001/tlg5023.tlg001.1st1K-grc1.xml, line div n=528 of the work div sch_Rh. Parmeniscus, explaining 'πρῶτα σημεῖα', cites 'Κλεόστρατον γοῦν τὸν Τενέδιον ἀρχαῖον ⟨ὄντα ἀστρολόγον⟩' and two hexameters of his on the setting of the first degrees of Scorpius. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 104, 105, 106, 20225, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text>
+  <body>
+    <div type="edition" n="urn:cts:greekLit:tlg5023.tlg001.1st1K-grc1" xml:lang="grc">
+<div type="textpart" subtype="work" xml:base="urn:cts:greekLit:tlg5023.tlg001.1st1K-grc1" n="sch_Rh">
+<!-- source lines 20420-20424 -->
+<div type="textpart" subtype="line" xml:base="urn:cts:greekLit:tlg5023.tlg001.1st1K-grc1:sch_Rh" n="528"> 
+<div type="textpart" subtype="part" xml:base="urn:cts:greekLit:tlg5023.tlg001.1st1K-grc1:sch_Rh.528" n="1"> 
+<p rend="indent">πρῶτα δύεται σημεῖα: Κράτης ἀγνοεῖν φησι τὸν Εὐριπίδην τὴν περὶ τὰ μετέωρα θεωρίαν διὰ τὸ νέον ἔτι εἶναι ὅτε τὸν Ῥῆσον ἐδίδασκε. μὴ γὰρ δύνασθαι Πλειάδων καταδυομένων ⟨τὰ⟩ τοῦ ἀετοῦ μεσουρανεῖν. ὑπὸ γῆν γάρ ἐστι τότε ὁ αἰγόκερως, ἐφ’ οὗ ὁ ἀετὸς ἵδρυται, διότι Πλειάδων δυομένων ὑπὲρ μὲν γῆς εἰσὶ ζῴδια τάδε, ταῦρος δίδυμοι καρκίνος λέων παρθένος ζυγός· ὑπὸ γῆν δὲ τάδε, σκορπίος τοξότης αἰγόκερως ὑδροχόος ἰχθύες κριός. καὶ ταῦτα μὲν ὁ Κράτης. ἔοικε δὲ ὑπὸ τῆς φράσεως ἀμφιβόλου ⟨οὔσης⟩ κεκρατῆσθαι· τὰ γὰρ πρῶτα σημεῖα καὶ τὰς Πλειάδας ᾠήθη καταδύεσθαι λέγειν τὸν Εὐριπίδην. τὸ δὲ οὐχ οὕτως ἔχει, ἀλλὰ τὰ μὲν πρῶτα σημεῖα [τῆς φυλακῆς] φησι δύεσθαι, τὰς δὲ Πλειάδας ἀνατέλλειν. πῶς γὰρ ⟨ἂν⟩ ἐπὶ καταδυομένων εἶπεν αἰθερίας [αὐτάς]; ὥστε τριχόθεν τὸν καιρὸν ὑπὸ ⟨τῶν⟩ φυλάκων δηλοῦσθαι, ἀπὸ τῆς δύσεως, ἀνατολῆς καὶ μεσουρανήματος. ὁ μὲν οὖν Παρμενίσκος πρῶτα σημεῖα φησὶ λέγεσθαι τὰς τοῦ σκορπίου πρώτας μοίρας διὰ τὸ ὑπὸ τῶν ἀρχαίων οὕτως αὐτὰς λέγεσθαι, διότι ταύταις ὁ Βοώτης ἅμα ἄρχεται καταδύεσθαι. Κλεόστρατον γοῦν τὸν Τενέδιον ἀρχαῖον ⟨ὄντα ἀστρολόγον, γράφειν⟩ οὕτως· <q rend="single">ἀλλ’ ὁπόταν τρίτον ἦμαρ ἐπ’ ὀγδώκοντα πέλῃσι σκορπίου, εἰς ἅλα πίπτει ἅμ’ ἠοῖ φαινομένηφι</q>. τοῦτο δὲ παραδείξας ὁ Παρμενίσκος ὅτι καταδύεται τὰ πρῶτα σημεῖα τοῦ σκορπίου, καὶ τὰ περὶ τῆς Πλειάδων ἐπιτολῆς ἐπέξεισιν· <q rend="single">ὅταν γάρ</q>, φησὶν, Εὐριπίδης λέγῃ καὶ ἑπτάποροι Πλειάδες αἰθέριαι, οὐ ⟨λέγει⟩ δύεσθαι τότε αὐτὰς, ἀλλ’ ἔμπαλιν ἀνατέλλειν ἐκ τοῦ ὑπὸ ⟨γῆν⟩ τμήματος εἰς τὸ ὑπὲρ ⟨τὸν⟩ ὁρίζοντα ἀνιούσας· καὶ τοῦτο εἶναι τὸ καὶ ἑπτάποροι Πλειάδες ⟨αἰθέριαι⟩, οἷον· εἰς τὸν ὡς πρὸς ἡμᾶς οὐρανὸν ἀφικνού <pb facs="scholiaineuripi00schwgoog_0806"/> μέναι. ταῦτα δὲ καταστησαμένων ὁμολογεῖ, φησὶ, τοῖς Εὐριπίδου τὰ φαινόμενα * * τὰ μὲν πρῶτα σημεῖα [τῆς ὥρας] εἰς δύσιν κεχώρηκεν, ἡ δὲ Πλειὰς ἀνατέλλει, ὁ δὲ ἀετὸς πρὸς τὸ μέσον κεχώρηκε. λοιπὸν οὖν τῆς φυλακῆς ὁ καιρός· ἔγρεσθε, τί μέλλετε. ἑπτάπορον δὲ τὴν Πλειάδα, ὅτι ἐξ ἑπτὰ ἀστέρων σύγκεινται αἱ Πλειάδες. ἀετὸς δὲ ὁ τὸ ἧπαρ τοῦ Προμηθέως, ὥς φασί τινες: — </p> </div> 
+<div type="textpart" subtype="part" xml:base="urn:cts:greekLit:tlg5023.tlg001.1st1K-grc1:sch_Rh.528" n="2"> 
+<p rend="indent">ἄλλως: τῶν περὶ τὸν Μενεκράτην ἐν διδύμοις τὸν ἥλιον λεγόντων, ἐν ᾧ τὰ τῆς καταστάσεως τῶν φαινομένων ὅπως εἶχε πρόκειται, εἰσὶν [δὲ] οἳ φασι περὶ τὰς ἐσχάτας μοίρας τοῦ καρκίνου εἶναι τότε τὸν ἥλιον. οὐ γὰρ ἂν μόνως τὴν σελήνην πρὸς * * ἀνατολὴν ἔσεσθαι * * συνάγουσιν οὕτως ἃ βούλονται. εἰ μὲν γὰρ πάλαι τὴν σελήνην ὡς ἐν τρισὶν ἡμέραις τοῦτον * * οἱ φύλακες εὐήθεις ἱκανῶς ἔσονται. εὔλογον γάρ * *: — </p> </div> </div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,57 @@
+id: bm-13901-16-answer
+title: Is 0;30 the side of the square in problem 16?
+statement: |
+  The text's answer, side 0;30 (= 1/2), satisfies the condition of problem 16: 0;30² − 0;30/3 = 0;05
+  (0;15 − 0;10 = 0;05; 1/4 − 1/6 = 1/12).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 16, rev. i 20' and 24'-25'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 20' (the condition) and 24'-25' (the answer) (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 20'. [ša-lu-uš-ti mi-it-har]-tim ŠA₃-BA A.ŠA₃ as-su₂-⸢uh⸣-ma 5
+    ...
+    r i 24'. [6.40-E 20 IB₂.SI₈] 10 ša tu-uš-ta-ki-lu a-na 20 tu-ṣa-ab-ma
+    r i 25'. [30] mi-it-har-tum
+  translation: |
+    I took away [a third of the square-side] from inside the area and (it was) 0;05.
+    ...
+    [0;06 40 squares 0;20]. You add 0;10 that you combined to 0;20 and
+    the square-side is 0;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The text gives 0;30 as "the square-side" at the end of the procedure for the problem of rev. i 20'. That it meets
+    the condition is the plain meaning of giving it as the answer; the text never checks it.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P16Answer_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    0;30² = 0;15 and 0;30/3 = 0;10, so the difference is 0;05. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P16Answer
+  resolution: OldestOpen.BM13901.P16Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value.
+
+  The answer number [30] at the start of rev. i 25' is restored by the editor; "the square-side" is preserved, and
+  the preserved addends 10 and 20 of rev. i 24' force the sum 0;30. The condition's "a third of the square-side"
+  (rev. i 20') is also restored. Robson's translation places the bracket on "0;06 40 squares 0;20" only; the [30] of
+  the transliteration is not marked in her English.

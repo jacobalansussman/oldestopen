@@ -1,0 +1,34 @@
+id: zenodorus-on-isometric-figures-v-11
+title: Of isoperimetric triangles on the same base, is the isosceles greatest and the more nearly isosceles greater?
+statement: "For triangles XBC, YBC on the same base with XB + XC = YB + YC: if XB = XC, then area YBC ≤ area XBC; and if |XB − XC| < |YB − YC|, then area YBC < area XBC."
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.11 prop. 5 (p. 318)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.11 prop. 5 (p. 318). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    11 ε΄. Τῶν ἰσοπεριμέτρων τριγώνων καὶ τὴν αὐτὴν βάσιν ἐχόντων τὸ
+     ἰσοσκελὲς μέγιστόν ἐστιν, καὶ ἀεὶ τὸ ἰσοσκελέστερον μεῖζον.
+  translation: Of isoperimetric triangles having the same base, the isosceles is greatest, and the more nearly isosceles is always greater.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (part of the proof lost, pp. 320-322) Checked in Lean (OldestOpen.Listed.r3u24.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c20
+  resolution: OldestOpen.Listed.r3u24.c20_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved by Heron's formula: 16·area² = (a² − (p − q)²)((p + q)² − a²). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u24.Fid.c20_equiv)."

@@ -1,0 +1,32 @@
+id: "ybc-8600-rev-steps"
+title: "Working: What is the circumference of the log (of thickness 2 sila)? Reciprocal of 4,48 is 0;0,12,30; times 2 …"
+statement: "Each of these steps, as the text states it, holds: (1) IGI 4,48 12,30 [1/288 = 12/3600 + 30/216000] (bottom 8-9); (2) ana 2 SILA₃ i-ši-ma 25 [(12/3600 + 30/216000) * 2 = 25/3600] (rev. 10-11); (3) 25 IB₂.SI₈ 5 [sqrt(25/3600) = 5/60] (rev. 11-12)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog ybc-8600). Old Babylonian by script, language and tablet format (CDLI period: ca. 1900-1600 BCE, middle chronology). The tablet has no date formula, so the range is the whole period."
+source:
+  text: "ybc-8600"
+  author: null
+  work: "YBC 8600 (the thickness of a log from its circumference, MCT Text Ec)"
+  locus: "bottom 7 - rev. 12"
+  citation: "YBC 8600 (the thickness of a log from its circumference, MCT Text Ec), bottom 7 - rev. 12. Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, pp. 57-58, Text Ec, pls. 21 and 47."
+  witness: "The tablet itself (an original Old Babylonian clay tablet, not a later copy)."
+  original: "7. [ki-ip-pa-a]t GIŠ mi-nu-u₂\n#tr.en: What is the [circumference] of (that) log?\n\n$ bottom\n8. [a]t?-<ta> IGI 4,48\n#tr.en.(9): @i{You}, the reciprocal of 4,48, (i.e.) 0;0,12,30\n9. 12,30\n\n$ reverse\n10. ana 2 SILA₃ i-ši-ma\n#tr.en: Multiply it by 2 @i{sìla}(, which equals)\n11. 25 IB₂.SI₈ 25\n#tr.en: 0;0,25. The square root of 0;0,25\n12. 5 1 KUŠ₃ ki-pa-at GIŠ\n#tr.en: is 0;5 (nindan). (Therefore,) 1 cubit is the circumference of (that log)."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ybc8600.r002_steps_true)."
+  year: null
+  note: "Problem: What is the circumference of the log (of thickness 2 sila)? Reciprocal of 4,48 is 0;0,12,30; times 2 is 0;0,25; its square root is 0;5: the circumference is 1 cubit."
+lean:
+  statement: "OldestOpen.Calc.Ybc8600.r002_steps"
+  resolution: "OldestOpen.Calc.Ybc8600.r002_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Length unit nindan; 0;5 nindan = 1 cubit. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

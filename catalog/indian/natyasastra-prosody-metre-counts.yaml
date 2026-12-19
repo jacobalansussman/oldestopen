@@ -1,0 +1,82 @@
+id: natyasastra-prosody-metre-counts
+title: Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules
+aliases: [Natyashastra prosody chapter, Natyasastra 14.48-83 (GRETIL numbering), Natyasastra chapter 14 (chandovidhana), Bharata's count of 134217726 metres]
+region: indian
+culture: Classical Sanskrit theatre (natya) tradition
+languages: [Sanskrit]
+scripts: [Indic scripts (manuscripts); Devanagari in printed editions]
+author: Bharata (traditional attribution)
+kind: passage
+status: published
+transmission: manuscript-tradition
+composition:
+  earliest: -200
+  latest: 500
+  note: >-
+    Wikipedia summarizes the scholarly estimates: Lidova dates the first complete compilation to between 200 BCE
+    and 200 CE, and other estimates range from 500 BCE to 500 CE. Kane held that the text was altered and expanded
+    between the 3rd and 8th centuries CE, and it was revised in 9th-century Kashmir. The metre chapter has not been
+    dated separately. Borderline.
+earliest_witness:
+  description: >-
+    Manuscripts of several recensions, which differ in chapter numbering (not individually checked here). The work
+    was commented on by Abhinavagupta in Kashmir (Abhinavabharati, c. 1000 CE).
+contents:
+  summary: >-
+    The chapter on metres (chapter 14, chandovidhana, in Ramakrishna Kavi's Baroda edition and in the GRETIL e-text;
+    Wikipedia, following another numbering, puts prosody in chapters 15-16) names the 26 classes of metre by the
+    number of syllables in a
+    quarter-verse, from ukta (1 syllable) to utkrti (26). It then states, class by class from gayatri (6 syllables)
+    to utkrti, how many metres can be formed from heavy and light syllables: 64, 128, 256, 512, 1,024 and so on, up
+    to 33,554,432 for abhikrti and 67,108,864 for utkrti. That is 2^n for n syllables, each value spelled out in
+    words with koti, laksa (lakh) and thousands. It gives the total for all 26 classes as 13 koti, 42 lakh, 17
+    thousand, 7 hundred and 26, which is 134,217,726 = 2^27 - 2 (verses 14.55-83 in the GRETIL e-text; the Baroda
+    edition numbers them slightly differently and records variant readings of the totals). The chapter then defines the
+    eight trisyllabic feet (gana) and gives rules for the prastara (the systematic table of all patterns of heavy
+    and light syllables), for nasta and uddista (finding a pattern from its serial number and the reverse), and for
+    reckoning the half-equal and unequal metres from the number of equal ones (verses 14.112-129). These run parallel
+    to the procedures in Pingala's Chandahsutra.
+  topics: [combinatorics, powers of two, enumeration of binary sequences, sum of a geometric series, large number words, prosody]
+  approx_items: 22
+  item_unit: stated counts (21 metre classes from gayatri to utkrti, and the grand total), followed by enumeration rules
+  contains_claims: "yes"
+editions:
+  - citation: "Ramakrishna Kavi, M. and others (eds.) Natyasastra with the Commentary of Abhinavagupta. 4 vols. Gaekwad's Oriental Series 36, 68, 124, 145. Baroda: Oriental Institute, 1926-1964. The metre chapter (ch. 14, with the counts and variant readings) is in vol. 2 (GOS 68, 1934)."
+    year: 1934
+    type: edition+commentary
+    public_domain: unknown
+  - citation: "Sivadatta and Parab, Kasinath Pandurang (eds.) The Natyasastra of Bharatamuni. Kavyamala 42. Bombay: Nirnaya Sagar Press, 1894. Its chapter 14 (chandovidhana) has the prastara rules and the grand total of 13 koti, 42 lakh, 17,726 metres (about vv. 66-67 as printed), but a search of the OCR text did not find the class-by-class counts, so its recension appears to lack them."
+    year: 1894
+    type: edition
+    public_domain: "yes"
+  - citation: "Ghosh, Manomohan (trans.) The Natyasastra, vol. I (chapters I-XXVII). Calcutta: Asiatic Society of Bengal, 1951."
+    year: 1951
+    type: translation
+    public_domain: unknown
+digital:
+  - name: GRETIL, Bharata, Natyasastra 1-16, 18-30, 33, 35-37 (adapted from the Sanskrit Documents e-text; source edition not stated)
+    url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bharata-nATyazAstra-1-1618-303335-37.txt
+    content: text
+    license: CC BY-NC-SA 4.0
+  - name: Internet Archive, Natyasastra with the commentary of Abhinavagupta, vol. 2 (Baroda, 1934), Digital Library of India scan
+    url: https://archive.org/details/in.ernet.dli.2015.368408
+    content: images
+  - name: Internet Archive, Kavyamala edition (1894, reprint scan)
+    url: https://archive.org/details/natyasastrakasinathpandurangparabpanditsivadattanirnayasagarpresskm42mula_202002
+    content: images
+history: |
+  The Natyasastra is the foundational Sanskrit treatise on theatre, covering the stage, acting, dance, music and the
+  language of drama. It treats metre because the verses of a play were recited and sung in fixed metres. Like
+  Pingala, it treats each metre as a sequence of heavy and light syllables, so the number of possible metres of n
+  syllables doubles with each added syllable. The Natyasastra spells out each doubling up to 26 syllables and their
+  grand total in the Indian decimal number words, a large-number computation embedded in a handbook for actors and
+  poets. The text survives in recensions with differing chapter numbering, and its date and composite character
+  are debated, so the relative priority of its rules and Pingala's is uncertain.
+references:
+  - https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bharata-nATyazAstra-1-1618-303335-37.txt
+  - https://en.wikipedia.org/wiki/Natya_Shastra
+  - https://archive.org/details/natyasastrakasinathpandurangparabpanditsivadattanirnayasagarpresskm42mula_202002
+  - https://archive.org/details/in.ernet.dli.2015.368408
+  - https://archive.org/details/natyasastravoligos36
+  - https://archive.org/details/natyasastragoshvol1manmohangoshasiaticsociety1951
+confidence: medium

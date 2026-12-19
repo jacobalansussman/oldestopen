@@ -1,0 +1,44 @@
+id: hero-stereometrica-i-41-r
+title: Is every sphere 1/2 + 1/42 of the cube of its diameter?
+statement: A sphere's volume is (1/2 + 1/42) of the cube on its diameter (refuted).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. I 41.4
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. I 41.4. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    Τμήματος σφαίρας, τουτέστιν ἰσαρίθμου, πάντα
+    ποίησον διʼ ἀλλήλων, καὶ τῶν γενομένων καθόλου τὸ
+    U+2220΄ καὶ τὸ μβ΄, ἐπειδήπερ πάσης σφαίρας τοῦ κυβισθέντος
+    τῆς διαμέτρου μέρος U+2220΄ καὶ μβ΄ ἴσον ἐστὶ τῇ
+    σφαίρᾳ.
+  translation: Of a segment of a sphere, multiply all through one another and of the result take in general the 1/2 and the 1/42, since of every sphere the 1/2 and 1/42 part of the cube of the diameter is equal to the sphere.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: sphere = pi/6 d^3 ~ 0.5236 d^3; 1/2 + 1/42 = 11/21 holds only with pi = 22/7 Checked in Lean (OldestOpen.Listed.r3u52.c50_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c50
+  resolution: OldestOpen.Listed.r3u52.c50_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Hultsch deleted this paragraph Listed by one reader in December 2026; the attribution and the status have not been checked independently. The segment rule does not say which lines to multiply; only the stated reason (the sphere clause) is formalized. False: holds only with π = 22/7. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same claim, solids in R x Pt vs E3; bridged via both ball-volume formulas. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c50_equiv).'

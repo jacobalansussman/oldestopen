@@ -1,0 +1,32 @@
+id: "pythagoras-testimonia-proclus-428-steps"
+title: "Working: Pythagorean rule for right triangles in numbers: take a given odd number as the smaller side, square …"
+statement: "Each of these steps, as the text states it, holds: (1) τὸν τρία λαβοῦσα καὶ τετραγωνίσασα [3^2 = 9] (p.428,17); (2) ἀφελοῦσα τοῦ ἐννέα μονάδα τοῦ η̅ [9 - 1 = 8] (p.428,17-18); (3) λαμβάνει τὸ ἥμισυ τὸν δ̅ [8/2 = 4] (p.428,18-19); (4) προστίθησι πάλιν μονάδα καὶ ποιεῖ τὸν ε̅ [4 + 1 = 5] (p.428,19-20)."
+kind: "yes-no"
+date:
+  earliest: -540
+  latest: -490
+  note: "Composition date of the text (catalog pythagoras-testimonia). Pythagoras lived c. 570 to c. 495 BCE and moved from Samos to Croton around 530 BCE. He left no writings; the range is his period of teaching."
+source:
+  text: "pythagoras-testimonia"
+  author: "Pythagoras of Samos"
+  work: "Pythagoras of Samos, mathematical discoveries (testimonia)"
+  locus: "Proclus in Eucl. p.428,7-21"
+  citation: "Pythagoras of Samos, mathematical discoveries (testimonia), Proclus in Eucl. p.428,7-21. Edition named in the catalog: Diels, H. and Kranz, W. Die Fragmente der Vorsokratiker, 6th ed., vol. I, ch. 14 (Pythagoras). Berlin: Weidmann, 1951."
+  witness: "The attributions of particular theorems are late: Vitruvius IX preface (1st century BCE) links the sacrifice story to the 3-4-5 triangle; Plutarch, Athenaeus and Diogenes Laertius (VIII.12) quote the verses of Apollodorus 'the calculator' on the sacrifice; Proclus, Commentary on Euclid I (5th century CE) gives the theorem (426), the rule for right-angled triangles in whole numbers (428.7-21), and the summary statement (65.15-21)."
+  original: "7\tΣαφὲς οὖν τὸ λεγόμενον ἐπὶ τῶν ἀριθμῶν· παρα-\n8\tδέδονται δὲ καὶ μέθοδοί τινες τῆς εὑρέσεως τῶν τοι-\n9\tούτων τριγώνων, ὧν τὴν μὲν εἰς Πλάτωνα ἀναπέμ-\n10\tπουσι, τὴν δὲ εἰς Πυθαγόραν. [καὶ ἡ μὲν Πυθαγο-\n11\tρικὴ] ἀπὸ τῶν περιττῶν ἐστιν ἀριθμῶν. τίθησι γὰρ\n12\tτὸν δοθέντα περιττὸν ὡς ἐλάσσονα τῶν περὶ τὴν ὀρ-\n13\tθήν, καὶ λαβοῦσα τὸν ἀπ' αὐτοῦ τετράγωνον ‖ καὶ\n14\tτούτου μονάδα ἀφελοῦσα τοῦ λοιποῦ τὸ ἥμισυ τί-\n15\tθησι τῶν περὶ τὴν ὀρθὴν τὸν μείζονα· προσθεῖσα δὲ\n16\tκαὶ τούτῳ μονάδα τὴν λοιπὴν ποιεῖ τὴν ὑποτείνουσαν·\n17\tοἷον τὸν τρία λαβοῦσα καὶ τετραγωνίσασα καὶ ἀφε-\n18\tλοῦσα τοῦ ἐννέα μονάδα τοῦ η̅ λαμβάνει τὸ ἥμισυ\n19\tτὸν δ̅, καὶ τούτῳ προστίθησι πάλιν μονάδα καὶ ποιεῖ\n20\tτὸν ε̅, καὶ εὕρηται τρί …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.PythagorasTestimonia.r003_steps_true)."
+  year: null
+  note: "Problem: Pythagorean rule for right triangles in numbers: take a given odd number as the smaller side, square it, subtract a unit and halve for the larger side, add a unit for the hypotenuse; from 3: 9, 8, 4, 5, giving the triangle 3, 4, 5."
+lean:
+  statement: "OldestOpen.Calc.PythagorasTestimonia.r003_steps"
+  resolution: "OldestOpen.Calc.PythagorasTestimonia.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the general rule (m, (m^2-1)/2, (m^2+1)/2) is true for every odd m; 'καὶ ἡ μὲν Πυθαγορικὴ' bracketed by the editor Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">Res Rustica, Books I-IX</title>
+              <author>Columella</author>
+            <editor>Harrison Boyd Ash</editor>
+            <editor>E.S. Forster</editor>
+            <editor>Edward H. Heffner</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:Mellon">The Mellon Foundation</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">2011-03-14</date>
+         </publicationStmt>
+         <notesStmt> 
+            <note anchored="true">Keyboarding. Volume 3 missing.</note></notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Columella</author>
+                  <title>On Agriculture</title>
+                  <editor>Harrison Boyd Ash</editor>
+                  <editor>E. S. Forster</editor>
+                  <editor>Edward H. Heffner</editor>
+                  <imprint>
+                     <biblScope unit="volume">1-2</biblScope>
+                     <pubPlace>London</pubPlace>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>William Heinemann</publisher>
+                     <publisher>Harvard University</publisher>
+                     <date from="1941" to="1955" type="print">1941-1955</date>
+                  </imprint>
+               </monogr>
+               <ref target="http://www.archive.org/details/onagriculturewit01coluuof">Internet Archive</ref>
+               <ref target="http://www.archive.org/details/onagriculturewit02coluuoft">Internet Archive</ref>
+            </biblStruct>
+          
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\d+).(\w+).(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\d+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="chapter" n="chunk"/>
+            <refState unit="section"/>
+         </refsDecl>
+
+
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                    <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                  </citeStructure>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+              <language ident="lat">Latin</language>
+              <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2017-10-31" who="Lisa Cerrato">Header changes to reflect information from two volumes.</change>
+         <change when="2016-11-16" who="Thibault Clérice">CapiTainS, Epidoc and Bumped URN</change>
+         <change when="2016-11-16" who="Thibault Clérice">Merged with ./phi0845.phi002.perseus-lat2 as composite work</change>
+      </revisionDesc>
+  </teiHeader>
+
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi0845.phi002.perseus-lat3">
+         <div xml:lang="lat" type="edition">
+            <!-- Excerpt for Oldest Open: Res rustica V.1-3 complete (land units, the table of parts of the iugerum, worked area computations, vine-counting rules), with V.4.1 as context. Lines copied verbatim from the Perseus file (including its apparatus notes and the Loeb editors English footnotes, encoded as note elements); only this comment and the closing tags were added. -->
+            <div type="textpart" n="5" subtype="book">
+               <div type="textpart" n="1" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>Prioribus libris, quos ad te de constituendis colendisque vineis, Silvine, scripseram, nonnulla defuisse dixisti, quae agrestium operum studiosi desiderarent; neque ego infitior aliqua me praeteriisse, quamvis inquirentem sedulo, quae nostri saeculi cultores quaeque veteres literarum monumentis prodiderunt: sed cum sim professus 1 rusticae rei praecepta, nisi fallor, asseveraveram, quae vastitas 2 eius scientiae contineret, non cuncta me dicturum, sed plurima. Nam illud in unius hominis
+prudentiam cadere non poterat.</p>
+                  </div>
+
+                  <div type="textpart" n="2" subtype="section">
+                     <p>Neque enim est ulla disciplina, non ars, quae singulari <note target="#n.v.2.p.2.3"/>consummata sit ingenio. Quapropter ut in magna silva boni venatoris est indagantem feras quamplurimas capere; nec cuiquam culpae fuit non omnes cepisse: ita nobis
+
+<note xml:id="n.v.2.p.2.1">sim professus c: sum professus a: summo festus SA.
+</note>
+                        <note xml:id="n.v.2.p.2.2">vastitas ac: unitas SA.
+</note>
+                        <note xml:id="n.v.2.p.2.3">singulari ac: consulari SA.
+
+</note>
+                        <pb n="v.2.p.4"/>
+
+abunde est, tam diffusae materiae, quam suscepimus, maximam partem tradidisse. Quippe cum ea velut omissa desiderentur, quae non sunt propria nostrae professionis, ut proxime, cum de commetiendis agris rationem M. Trebellius noster requireret a me, vicinum atque adeo coniunctum esse censebat demonstranti, quemadmodum agrum pastinemus, praecipere etiam pastinatum quemadmodum metiri debeamus.</p>
+                  </div>
+
+                  <div type="textpart" n="3" subtype="section">
+                     <p>Quod ego non agricolae sed mensoris officium esse dicebam: cum praesertim ne architecti quidem, quibus necesse est mensurarum nosse rationem, dignentur consummatorum aedificiorum, quae ipsi disposuerint, modum comprehendere, sed aliud existiment professioni suae convenire, aliud eorum, qui iam exstructa <note target="#n.v.2.p.4.1"/>metiuntur, et <note target="#n.v.2.p.4.2"/>imposito <note target="#n.v.2.p.4.3"/>calculo perfecti operis rationem computant. Quo magis veniam tribuendam esse nostrae disciplinae censeo, <note target="#n.v.2.p.4.4"/>si eatenus progreditur, ut dicat, qua quidque ratione faciendum, non quantum id sit quod effecerit.</p>
+                  </div>
+
+                  <div type="textpart" n="4" subtype="section">
+                     <p>Verum quoniam familiariter a nobis tu quoque, Silvine, praecepta mensurarum desideras, obsequar voluntati tuae, cum eo, ne dubites id opus geometrarum magis esse quam rusticorum, desque veniam, si quid in eo fuerit erratum, cuius scientiam mihi non vindice
+Sed ut ad rem redeam, modus omnis areae pedali mensura comprehenditur, qui <note target="#n.v.2.p.4.5"/>digitorum est XVI.
+
+<note xml:id="n.v.2.p.4.1">exstructa ac: exstructam S: extrunctam A.
+</note>
+                        <note xml:id="n.v.2.p.4.2">post et add. SA iuncturae: om. ac.
+</note>
+                        <note xml:id="n.v.2.p.4.3">imposito Aac: posito S.
+</note>
+                        <note xml:id="n.v.2.p.4.4">censeo add. edd.
+</note>
+                        <note xml:id="n.v.2.p.4.5">qui Aac: quia S.
+
+</note>
+                        <pb n="v.2.p.6"/>
+
+Pes multiplicatus in passus et actus et climata et iugera et stadia centuriasque mox etiam in maiora spatia procedit. Passus pedes habet V. Actus minimus (ut ait M. Varro) latitudinis <note target="#n.v.2.p.6.1"/>pedes quattuor, longitudinis habet pedes CXX. Clima quoquo versus
+pedum est LX.</p>
+                  </div>
+
+                  <div type="textpart" n="5" subtype="section">
+                     <p>Actus quadratus undique finitur pedibus CXX. Hoc duplicatum facit iugerum, et ab eo, quod erat iunctum, nomen iugeri usurpavit: sed hunc actum provinciae Baeticae rustici acnuam <note target="#n.v.2.p.6.2"/>vocant: itemque triginta pedum latitudinem et
+CLXXX longitudinem porcam dicunt.</p>
+                  </div>
+
+                  <div type="textpart" n="6" subtype="section">
+                     <p>At Galli candetum <note target="#n.v.2.p.6.3"/>appellant in areis urbanis spatium centum pedum, in agrestibus autem pedum CL.. <note target="#n.v.2.p.6.4"/>Semi-iugerum quoque arepennem vocant. Ergo (ut dixi) duo actus iugerum efficiunt longitudinem pedum CCXL, latitudinem pedum CXX. Quae utraeque summae in se multiplicatae quadratorum faciunt pedum milia viginti octo et octingentos. Stadium deinde habet passus CXXV, id est pedes DCXXV, quae mensura octies efficit mille passus, sic veniunt quinque milia
+pedum.</p>
+                  </div>
+
+                  <div type="textpart" n="7" subtype="section">
+                     <p>
+                        <note target="#n.v.2.p.6.5"/>Centuriam nunc dicimus (ut idem Varro ait) ducentorum iugerum modum. Olim autem ab centum iugeribus vocabatur centuria, sed mox duplicata nomen retinuit: sicuti tribus dictae primum a partibus populi tripartito divisi, quae tamen nunc
+multiplicatae pristinum nomen possident.</p>
+                  </div>
+
+                  <div type="textpart" n="8" subtype="section">
+                     <p>Haec non aliena, nec procul a ratiocinio, quod tradituri sumus, breviter praefari oportuit.
+
+<note xml:id="n.v.2.p.6.1">latitudinis ac: latitudinem A: latitudine S.
+</note>
+                        <note xml:id="n.v.2.p.6.2">agnuam S Aac.
+</note>
+                        <note xml:id="n.v.2.p.6.3">candetum Aa: candentum c: gandetum S.
+</note>
+                        <note xml:id="n.v.2.p.6.4">post CL add. quod aratores candetum nominant S Aac.
+</note>
+                        <note xml:id="n.v.2.p.6.5">sic veniunt quinque millia pedum ac: sunt campum SA.
+
+</note>
+                        <pb n="v.2.p.8"/>
+
+Nunc veniamus ad propositum. Iugeri partes non omnes posuimus,<note target="#n.v.2.p.8.1"/>sed eas, quae cadunt in aestimationem facti operis. Nam minores persequi supervacuum fuit, pro quibus nulla merces dependitur.<note target="#n.v.2.p.8.2"/>Igitur (ut diximus) iugerum habet quadratorum pedum viginti octo milia et octingentos: qui pedes
+efficiunt scripula CCLXXXVIII.</p>
+                  </div>
+
+                  <div type="textpart" n="9" subtype="section">
+                     <p>Ut autem a minima parte, id <note target="#n.v.2.p.8.3"/>est, ab dimidio scripulo incipiam, pars quingentesima septuagesima sexta pedes efficit quinquaginta; id est iugeri dimidium scripulum. Pars ducentesima octogesima octava pedes centum; hoc est scripulum.<note target="#n.v.2.p.8.4"/>Pars CXLIV pedes ec, hoc est scripula duo. Pars septuagesima et secunda pedes ecce, hoc est <note target="#n.v.2.p.8.5"/>sextula in qua sunt scripula quattuor. Pars quadragesimo octava <note target="#n.v.2.p.8.6"/>pedes DC, hoc est sici-
+
+<note xml:id="n.v.2.p.8.1">posuimus edd.: possumus SAac.
+</note>
+                        <note xml:id="n.v.2.p.8.2">dependitur SAc: deprehenditur a.
+</note>
+                        <note xml:id="n.v.2.p.8.3">ut autem—id om. A: autem om. Sac.
+</note>
+                        <note xml:id="n.v.2.p.8.4">post est scripulum add. pars septuagesima et secunda SAac.
+</note>
+                        <note xml:id="n.v.2.p.8.5">sextula Aac: sextulam S.
+</note>
+                        <note xml:id="n.v.2.p.8.6">quadragesima octava om. a.
+
+
+</note>
+                        <pb n="v.2.p.10"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="10" subtype="section">
+                     <p>licus, in quo sunt scripula sex. Pars vigesima quarta pedes mille ducentos, hoe est semuncia, in qua scripula xii. Pars duodecima duo milia et quadris gentos, hoc est uncia, in qua sunt scripula xxiv. Pars sexta pedes quattuor milia et octingentos, hoc est sextans, in quo sunt scripula XXIV. Pars quarta pedes<note target="#n.v.2.p.10.1"/>septem milia et ducentos, hoc est quadrans, in
+quo sunt scripula LXXII.</p>
+                  </div>
+
+                  <div type="textpart" n="11" subtype="section">
+                     <p>Pars tertia pedes novem milia, et sexcentos, hoc est triens, in quo sunt scripula XCVI. Pars tertia et duodecima pedes duodecim milia hoc est quincunx, in quo sunt scripula CXX. Pars dimidia pedes quattuordecim milia et quadris gentos, hoc est semis, in quo sunt scripula CXLIV. Pars dimidia et duodecima, pedes sexdecim milia et octingentos, hoc est septunx, in quo sunt scripula CLXVIII. Partes duae tertiae pedes decem novem milia et ducentos, hoc est bes, in quo sunt scripula CXCII. Partes tres quartae pedes unum et viginti milia et sexcentos, hoc est dodrans, in quo sunt
+scripula CCXVI.</p>
+                  </div>
+
+                  <div type="textpart" n="12" subtype="section">
+                     <p>Pars dimidia et tertia ped. viginti quattuor milia, hoc est dextans,<note target="#n.v.2.p.10.2"/>in quo sunt scripula CCXL.<note target="#n.v.2.p.10.3"/>Partes duae tertiae<note target="#n.v.2.p.10.4"/>et una quarta pedes viginti sex milia et quadringentos, hoc est deunx, in quo sunt seripula CCLXIV. Iugerum pedes viginti octo milia et octingentos, hoc est as,<note target="#n.v.2.p.10.5"/>in quo sunt
+scripula CCXXXXVIII.</p>
+                  </div>
+
+                  <div type="textpart" n="13" subtype="section">
+                     <p>Iugeri autem modus <note target="#n.v.2.p.10.6"/>si semper quadraret, et in agendis mensuris in longitudinem haberet pedes CCXL,<note target="#n.v.2.p.10.7"/>in<note target="#n.v.2.p.10.8"/>latitudinem pedes cxx, expeditissimum esset eius ratiocinium. Sed quoniam diversae formae agrorum veniunt in disputa-
+
+<note xml:id="n.v.2.p.10.1">pedes om. A.
+</note>
+                        <note xml:id="n.v.2.p.10.2">destas SA.
+</note>
+                        <note xml:id="n.v.2.p.10.3">pars dimidia—CCXL om. ac.
+</note>
+                        <note xml:id="n.v.2.p.10.4">tertiae et II SA: duae tertiae et ac.
+</note>
+                        <note xml:id="n.v.2.p.10.5"> as SAc: axis a.
+</note>
+                        <note xml:id="n.v.2.p.10.6"> modus ac: modum SA.
+</note>
+                        <note xml:id="n.v.2.p.10.7"> CCXL a: CXL C: CCXLVIII SA.
+</note>
+                        <note xml:id="n.v.2.p.10.8"> in add. edd.
+</note>
+                        <pb n="v.2.p.12"/>
+
+tionem, cuiusque generis species subiciemus, quibus quasi formulis utemur.
+</p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="2" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>Omnis ager aut quadratus, aut longus, aut cuneatus, aut triquetrus, aut rotundus, aut etiam semicirculi vel arcus, nonnunquam etiam plurium angulorum formam exhibet.1 Quadrati mensura facillima est. Nam cum sit undique pedum totidem, multiplicantur in se duo latera, et quae summa ex multiplicatione effecta est, eam dicemus esse quadratorum pedum. Tanquam est locus quoquo versus C pedum: ducimus centies centenos, fiunt decem
+milia.</p>
+                  </div>
+
+                  <div type="textpart" n="2" subtype="section">
+                     <p>Dicemus igitur eum locum habere decem milia pedum quadratorum, quae efficiunt iugeri trientem, et sextulam, pro qua portione operis effecti numerationem facere oportebit.</p>
+                  </div>
+
+                  <div type="textpart" n="3" subtype="section">
+                     <p>At si longior fuerit, quam latior, ut exempli causa iugeri forma pedes habeat longitudinis CCXL, latitudinis pedes CXX, ita ut paulo ante dixi, latitudinis pedes cum longitudinis pedibus sic multiplicans. Centies vicies duceni quadrageni fiunt viginti octo milia et octingenti. Dicemus iugerum agri tot
+
+<note xml:id="n.v.2.p.12.1">exibet ac: exiget SA.
+a I.e. 9600 + 400 Roman square feet = 10,000 square feet.
+
+</note>
+                        <pb n="v.2.p.14"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="4" subtype="section">
+                     <p>pedes quadratos habere. Similiterque omnis longitudinis pedes cum pedibus latitudinis multiplicabimus.<note target="#n.v.2.p.14.1"/>Sin autem cuneatus ager fuerit, ut puta longus pedes centum, latus ex una parte pedes XX, et ex altera pedes X: tunc duas latitudines componemus, fiet utraque summa pedes XXX. Huius pars dimidia est quindecim; <note target="#n.v.2.p.14.2"/>decies et quinquies longitudinem multiplicando efficiemus pedes mille et quingentos. Hos igitur in eo cuneo quadratos pedes esse dicemus, quae pars erit iugeri semuncia et scripula tria.</p>
+                  </div>
+
+                  <div type="textpart" n="5" subtype="section">
+                     <p>At si tribus paribus <note target="#n.v.2.p.14.3"/>lateribus triquetrum metiri debueris, hanc formam sequeris. Esto ager tri-angulus pedum quoquo versus tricentorum. Hunc numerum in se multiplicate. Fiunt pedum nonaginta milia. Huius summae partem tertiam sumite,
+
+<note xml:id="n.v.2.p.14.1">omnis longitudinis pedes eum pedibus latitudinis multiplicabimus SAac: fiet de omnibus agris, quorum longitudo maior sit latitudine Schneider.
+</note>
+                        <note xml:id="n.v.2.p.14.2">quindecim edd.: decus quinquies SA: om. ac.
+</note>
+                        <note xml:id="n.v.2.p.14.3">paribus ac: om. SA.
+a I.e. 1200 + 300 Roman square feet = 1500 square feet.
+
+</note>
+                        <pb n="v.2.p.16"/>
+
+id est triginta milia. Item sumito decumam, id est novem milia. Utramque summam componito. Fiunt pedes triginta novem milia. Dicemus hanc summam pedum quadratorum esse in eo triquetro, quae mensura efficit iugerum, et trientem, et <note target="#n.v.2.p.16.1"/>sicilicum.
+Sed si triangulus disparibus fuerit lateribus ager, tanquam in subiecta forma, quae habet rectum
+angulum, aliter ratiocinium ordinabitur.</p>
+                  </div>
+
+                  <div type="textpart" n="6" subtype="section">
+                     <p>Esto unius lateris linea, pedum <note target="#n.v.2.p.16.2"/>quinquaginta, et alterius pedum centum. Has duas summas in se multiplicate;<note target="#n.v.2.p.16.3"/>quinquagies centeni fiunt quinque milia. Horum pars dimidia duo milia quingeni, quae pars iugeri unciam et scripulum efficit. Si rotundus ager erit, ut circuli speciem habeat, sic pedes sumito.<note target="#n.v.2.p.16.4"/>Esto<note target="#n.v.2.p.16.5"/>area
+
+<note xml:id="n.v.2.p.16.1">et ac: om. SA.
+</note>
+                        <note xml:id="n.v.2.p.16.2">pedum edd.: pedes SAac.
+</note>
+                        <note xml:id="n.v.2.p.16.3">multiplicate c: multiplico SAa.
+</note>
+                        <note xml:id="n.v.2.p.16.4">pedes sumito edd.: podis minito SA: sic pedis muminito a.
+</note>
+                        <note xml:id="n.v.2.p.16.5">esto om. S.
+b I.e. 28,800 + 9600 + 600 (Roman) square feet = 39,000 square feet.
+b I.e. 2400 + 100 (Roman) square feet = 2500 square feet.
+
+</note>
+                        <pb n="v.2.p.18"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="7" subtype="section">
+                     <p>rotunda, cuius diametros,<note target="#n.v.2.p.18.1"/>id est dimensio, habeat pedes LXX. Hoc in se multiplicate,<note target="#n.v.2.p.18.2"/>septuagies septuageni fiunt <note target="#n.v.2.p.18.3"/>quattuor milia et nongenti. Hanc summam undecies multiplicate, fiunt pedes quinquaginta tria milia nongenti. Huius summae quartam decimam subduco, scilicet pedes tria milia octingenti et quinquaginta. Hos esse quadratos in eo circulo dico, quae summa efficit iugeri sexcunciam, scripula duo et dimidium.</p>
+                  </div>
+
+                  <div type="textpart" n="8" subtype="section">
+                     <p>Si semicirculus fuerit ager, cuius basis habeat pedes CXL, curvaturae autem latitudo <note target="#n.v.2.p.18.4"/>pedes LXX: oportebit multiplicare latitudinem cum basi. Septuagies centeni quadrageni fiunt novem milia et octingenti. Haec undecies multiplicata fiunt centum septem milia et octingenti: Huius summae quarta decima est septem milia et septingenti. Hos pedes esse dicemus in semicirculo, qui efficiunt iugeri quadrantem scripula quinque.
+
+<note xml:id="n.v.2.p.18.1">diametros ac: dimidia metros SA.
+</note>
+                        <note xml:id="n.v.2.p.18.2">multiplicato c: multiplico SAa. </note>
+                        <note xml:id="n.v.2.p.18.3">fiunt oro. SAac.
+</note>
+                        <note xml:id="n.v.2.p.18.4">latitudo ac: latitudinem SA;
+a I.e. a sexcuncia (36 scripula) and 2 ½ scripula = 38 ½ scripula = 3850 square feet.
+b A quadratis (72 scripula) and 5 scripula = 77 scripula = 7700 square feet.
+
+</note>
+                        <pb n="v.2.p.20"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="9" subtype="section">
+                     <p>Si autem minus quam semicirculus erit, arcum sic metiemur. Esto arcus, cuius basis habeat pedes xvi, latitudo autem pedes iv. Latitudinem cum basi pono. Fit utrumque pedes XX. Hoc duco quater. Fiunt LXXX. Horum pars dimidia est XL. Item sedecim pedum, qui sunt basis, pars dimidia VIII. Hi viii in se multiplicati, fiunt LXIV.<note target="#n.v.2.p.20.1"/>Quartam decimam partem duco,<note target="#n.v.2.p.20.2"/>ea efficit pedes iv paulo amplius. Hos adicies ad quadraginta.<note target="#n.v.2.p.20.3"/>Fit utraque <note target="#n.v.2.p.20.4"/>summa pedes XLIV. Hos in. arcu quadratos<note target="#n.v.2.p.20.5"/>esse dico, qui faciunt iugeri dimidium scripulum, quinta et vigesima <note target="#n.v.2.p.20.6"/>parte minus.</p>
+                  </div>
+
+                  <div type="textpart" n="10" subtype="section">
+                     <p>Si fuerit sex angulorum, in quadratos pedes sic redigitur. Esto hexagonum quoquo versus lineis pedum XXX. Latus unum in se multiplico. Tricies triceni fiunt DCCCC. Huius summae tertiam partem statuo CCC, eiusdem partem decumam XC. Fiunt CCCXC.
+
+<note xml:id="n.v.2.p.20.1">Hi VIII in se multiplicati fiunt LXIV om. A.
+</note>
+                        <note xml:id="n.v.2.p.20.2">duco edd.: dico SAac.
+</note>
+                        <note xml:id="n.v.2.p.20.3">quadraginta ac: quadragies SA.
+</note>
+                        <note xml:id="n.v.2.p.20.4">utraque ac: utrumque SA.
+</note>
+                        <note xml:id="n.v.2.p.20.5">quadratos edd.: quadratus SA: quadrato ac.
+</note>
+                        <note xml:id="n.v.2.p.20.6">quinta et vigesima ac: nona SA.
+a Actually 4-57.
+b Half a scripulum is 50 square feet, 1/28 of a scripulum is 4 square feet, whereas the actual total is 44 square feet.
+
+</note>
+                        <pb n="v.2.p.22"/>
+
+Hoc sexies ducendum est, quoniam sex latera sunt, quae consummata efficiunt duo milia trecenteni et quadraginta. Tot igitur pedes quadratos esse dicemus. Itaque <note target="#n.v.2.p.22.1"/>erit iugeri uncia dimidio scripulo et decima parte scripuli minus.
+</p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="3" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>His igitur velut primordiis talis ratiocinii perceptis non difficiliter mensuras inibimus agrorum, quorum nunc omnes persequi species et longum et arduum est. Duas etiam nune formulas praepositis adiciam,2 quibus frequenter utuntur agricolae in disponendis seminibus.
+Esto ager longus pedes mille ducentos, latus pedes cxx. In eo vites disponendae sunt ita, ut quini pedes inter ordines relinquantur. Quaero <note target="#n.v.2.p.22.3"/>quot <note target="#n.v.2.p.22.4"/>seminibus opus sit, eum quinum pedum spatia inter semina
+desiderantur.</p>
+                  </div>
+
+                  <div type="textpart" n="2" subtype="section">
+                     <p>Duco quintam partem longitudinis, fiunt CCXL; et quintam partem latitudinis, hoc est XXIV. His utrisque summis semper singulos asses adicito, qui efficiunt extremos ordines, quos vocant angulares. Fit ergo altera summa ducentorum quadraginta unius, altera viginti quinque. Has summas sic multiplicate. Quinquies et vicies duceni quadrageni singuli, fiunt sex milia et viginti quinque. Totidem dices opus esse seminibus.</p>
+                  </div>
+
+                  <div type="textpart" n="3" subtype="section">
+                     <p>Similiter inter <note target="#n.v.2.p.22.5"/>senos pedes si voles ponere, duces sextam partem longitudinis <note target="#n.v.2.p.22.6"/>mille ducentorum, fiunt ec, et sextam latitudinis <note target="#n.v.2.p.22.7"/>CXX, id est XX. His summis singulos asses adicies quos dixi angulares esse. Fiunt
+
+<note xml:id="n.v.2.p.22.1">itaque ac, ex. inque cor. A: inque S.
+</note>
+                        <note xml:id="n.v.2.p.22.2">adiciam ac: indiciam SA.
+</note>
+                        <note xml:id="n.v.2.p.22.3">quaero om. S.
+</note>
+                        <note xml:id="n.v.2.p.22.4">quod SAac.
+</note>
+                        <note xml:id="n.v.2.p.22.5">inter ac: om. SA.
+</note>
+                        <note xml:id="n.v.2.p.22.6">sextam partem longitudinis Aac: longi S.
+</note>
+                        <note xml:id="n.v.2.p.22.7">sextam partem post latitudinis add. S.
+
+</note>
+                        <pb n="v.2.p.24"/>
+
+CCI, et XXI. Has summas inter se multiplicabis, vicies et semel ducentos et unum, atque ita efficies quattuor milia ducentos et viginti unum.<note target="#n.v.2.p.24.1"/>Totidem seminibus opus esse dices.</p>
+                  </div>
+
+                  <div type="textpart" n="4" subtype="section">
+                     <p>Similiter si inter septenos pedes ponere voles, septimam partem longitudinis et latitudinis duces, et adicies asses angulares, eodem modo eodemque <note target="#n.v.2.p.24.2"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="5" subtype="section">
+                     <p>ordine <note target="#n.v.2.p.24.3"/>consummatis numerum seminum. Denique quotcunque pedum spatia facienda censueris,<note target="#n.v.2.p.24.4"/>totam partem longitudinis et latitudinis duces, et prae-dictos asses adicies. Haec cum ita sint, sequitur ut iugerum agri, quod habet pedes CCXL longitudinis et latitudinis pedes <note target="#n.v.2.p.24.5"/>cxx, recipiat inter pedes ternos (hoc enim spatium minimum esse placet vitibus ponendis) per longitudinem semina LXXXI, per latitudinem inter quinos pedes semina XXV. Qui numeri inter se multiplicati fiunt seminum duo milia et viginti quinque.</p>
+                  </div>
+
+                  <div type="textpart" n="6" subtype="section">
+                     <p>Vel si <note target="#n.v.2.p.24.6"/>quoquo versus inter quaternos pedes vinea erit disposita, longitudinis ordo habebit semina lxi, latitudinis XXXI, qui numeri efficiunt in iugero vites mille octingentas et nonaginta unam. Vel si in longitudinem per quaternos pedes, in latitudinem per quinos pedes fuerit disposita, ordo longitudinis
+habebit semina LXI, latitudinis XXV.</p>
+                  </div>
+
+                  <div type="textpart" n="7" subtype="section">
+                     <p>Quod si <note target="#n.v.2.p.24.7"/>inter quinos pedes consitio fuerit, per longitudinem ordinis habebit semina xlix, et rursus per latitudinem semina xxv. Qui numeri duo inter se multiplicati efficiunt mille ducentum et viginti quinque. At si per senos
+
+<note xml:id="n.v.2.p.24.1">XXI ac: XI SA.
+</note>
+                        <note xml:id="n.v.2.p.24.2">-que Aac: quae S.
+</note>
+                        <note xml:id="n.v.2.p.24.3">ordine ac: ordines SA.
+</note>
+                        <note xml:id="n.v.2.p.24.4">censueris Aac: censeris S.
+</note>
+                        <note xml:id="n.v.2.p.24.5">CCXL, longitudinis et latitudinis pedes ac: om. SA.
+</note>
+                        <note xml:id="n.v.2.p.24.6">vel si XXV a: versi XXV SA: om. c.
+</note>
+                        <note xml:id="n.v.2.p.24.7"> si ac: om. SA.
+</note>
+                        <pb n="v.2.p.26"/>
+
+pedes eundem vitibus locum placuerit ordinare, nihil dubium est quin longitudini dandae sint XLI vites,</p>
+                  </div>
+
+                  <div type="textpart" n="8" subtype="section">
+                     <p>latitudini autem viginti una. Quae inter se multiplicatae efficiunt numerum DCCCLXI. Sin autem inter septenos pedes vinea fuerit constituenda, ordo per longitudinem recipiet capita triginta quinque, per latitudinem XVIII. Qui numeri inter se multiplicati efficiunt DCXXX. Totidem dicemus semina prae-paranda. At si inter octonos pedes vinea conseretur, ordo per longitudinem recipiet semina XXXI, per latitudinem autem xvi. Qui numeri inter se multiplicati
+efficiunt CCCCXCVI.</p>
+                  </div>
+
+                  <div type="textpart" n="9" subtype="section">
+                     <p>At si inter novenos pedes, ordo in longitudinem recipiet semina viginti septem, et in latitudinem quattuordecim. Qui numeri inter se multiplicati faciunt CCCLXXVIII. Vel inter denos pedes, ordo longitudinis recipiet semina XXV, latitudinis XIII. Hi numeri inter se multiplicati faciunt CCCXXV, Et ne in infinitum procedat disputatio nostra, eadem portione, ut cuique placuerint<note target="#n.v.2.p.26.1"/>laxiora spatia, semina faciemus. Ac de mensuris agrorum numerisque seminum dixisse abunde sit. Nunc ad ordinem redeo.
+</p>
+                  </div>
+               </div>
+
+               <div type="textpart" n="4" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>Vinearum provincialium plura genera esse comperi. Sed ex iis, quas ipse incognovi,2 maxime pro-bantur velut arbusculae brevi crure sine adminiculo per se stantes: deinde quae pedaminibus adnixae singulis iugis imponuntur: eas rustici canteriatas appellant. Mox quae defixis arundinibus circum-
+
+<note xml:id="n.v.2.p.26.1">placuerit SAac.
+</note>
+                        <note xml:id="n.v.2.p.26.2">incognovi SA: cognovi ac.
+a See note on Book IV. 12. 2.
+
+</note>
+                        <pb n="v.2.p.28"/>
+
+vinctae <note target="#n.v.2.p.28.1"/>per statumina calamorum materiis ligatis in orbiculos gyrosque fleetuntur 2: eas non nulli
+characatas vocant.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>

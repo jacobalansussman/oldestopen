@@ -1,0 +1,32 @@
+id: "w-23021-factorization-algorithm-col-r-ii-steps"
+title: "Working: Column r ii: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by …"
+statement: "Each of these steps, as the text states it, holds: (4) igi 7.24.26.40 : 8.06 [1600000*486=60^5] (r ii 3); (6) igi 22.13.20 : 2.42 [80000*162=60^4] (r ii 4); (7) x 3 = 22.13.20 [1600000*3=80000*60^1] (r ii 4); (8) igi 1.06.40 : 54 [4000*54=60^3] (r ii 5); (9) x 3 = 1.06.40 [80000*3=4000*60^1] (r ii 5); (10) igi 3.20 : 18 [200*18=60^2] (r ii 6); (11) x 3 = 3.20 [4000*3=200*60^1] (r ii 6); (12) igi 10 : 6 [10*6=60^1] (r ii 7); (13) x 3 = 10 [200*3=10*60^1] (r ii 7); (14) igi 1 : 1 [1*1=60^0] (r ii 8); (15) x 6 = 1 [10*6=1*60^1] (r ii 8)."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23021-factorization-algorithm). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both."
+source:
+  text: "w-23021-factorization-algorithm"
+  author: null
+  work: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk"
+  locus: "r ii"
+  citation: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk, r ii. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 176."
+  witness: "The tablet itself."
+  original: "r ii 1. 49.12.57.46.40 & 1.12.54\nr ii 2. 2.28.08.53 & 24.18\nr ii 3. 7.24.26.40 & 8.06\nr ii 4. 22.13.20 & 2.42\nr ii 5. 1.06.40 & 54\nr ii 6. 3.20 & 18\nr ii 7. 10 & 6\nr ii 8. 1 IGI & 1"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23021FactorizationAlgorithm.r006_steps_true)."
+  year: null
+  note: "Problem: Column r ii: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by 2, 3 or 5 from a many-place regular number down to 1 (igi 1 is 1)."
+lean:
+  statement: "OldestOpen.Calc.W23021FactorizationAlgorithm.r006_steps"
+  resolution: "OldestOpen.Calc.W23021FactorizationAlgorithm.r006_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating place values: each pair multiplies to a power of 60; chain steps (x 3, / 2 ...) are the operations given in the ORACC translation, applied to the left-hand number. Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

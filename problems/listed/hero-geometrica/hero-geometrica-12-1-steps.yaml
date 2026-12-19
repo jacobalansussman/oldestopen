@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-1-steps"
+title: "Working: Acute scalene triangle 13, 14 (base), 15: segment (196 + 225 - 169)/2/14 = 9, height root of 225 - …"
+statement: "Each of these steps, as the text states it, holds: (1) 13 x 13 = 169 [13*13 = 169] (12.1); (2) 14 x 14 = 196 [14*14 = 196] (12.1); (3) 15 x 15 = 225 [15*15 = 225] (12.1); (4) 196 + 225 = 421 [196 + 225 = 421] (12.1); (5) 421 - 169 = 252 [421 - 169 = 252] (12.1); (6) 1/2 x 252 = 126 [252/2 = 126] (12.1); (7) 126 : 14 = 9 [126/14 = 9] (12.1); (8) 225 - 81 = 144 [225 - 9*9 = 144] (12.1); (9) V144 = 12 [sqrt(144) = 12] (12.1); (10) 196 + 169 = 365 [196 + 169 = 365] (12.2); (11) 365 - 225 = 140 [365 - 225 = 140] (12.2); (12) 1/2 x 140 = 70, 70 : 14 = 5 [140/2/14 = 5] (12.2); (13) 169 - 25 = 144 [169 - 25 = 144] (12.2); (14) 7 x 12 = 84 [7*12 = 84] (12.3); (15) 1/2 x 84 = 42 [84/2 = 42] (12.3)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.1-3 (p. 234)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.1-3 (p. 234). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei ein ungleichschenkliges spitzwinkliges Dreieck,  je\n\n  dessen kleinere Seite — 13 Schoinien, die Grundlinie — 14\n  Schoinien, die Hypotenuse — 15 Schoinien; zu finden seine\n  5 Kathete.  Mache so: 13 der kleineren Seite »2« 13 = 169;\n  14 der Grundlinie x 14 — 196; 15 der Hypotenuse > 15\n  — 225. Addiere dann das Produkt der Grundlinie und das\n  der Hypotenuse, d. h. 196 + 225 = 421; subtrahiere davon\n  das Produkt der kleineren Seite, 421-169 —252; 4>< 252\ni$ eo —  126; 126:14 der Grundlinie — 9; so viel Schoinien der\n  Abschnitt.)  9 2« 9 = 81; subtrahiere  vom  Produkt  der\n  Hypotenuse 81, d.h. 225 —- 81 — 144; 1/144 — 12; so\n  viel Schoinien ist die Kathete.\n  Auf andere Weise. A …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r057_steps_true)."
+  year: null
+  note: "Problem: Acute scalene triangle 13, 14 (base), 15: segment (196 + 225 - 169)/2/14 = 9, height root of 225 - 81 = 12; also from the other side segment 5; area 7 x 12 = 84 = 42 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r057_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r057_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

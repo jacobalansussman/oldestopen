@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-40-steps"
+title: "Working: A quadrilateral cut into a right trapezium (9, 15, height 6: 72) and a right triangle (3, 15: 22 …"
+statement: "Each of these steps, as the text states it, holds: (1) 9 + 15 = 24, 1/2 = 12 [(9 + 15)/2 = 12] (16.40); (2) 12 x 6 = 72 [12*6 = 72] (16.40); (3) 3 x 15 = 45, 1/2 = 22 1/2 [3*15/2 = 22 + 1/2] (16.41); (4) 6 x 6 = 36 [12/2*6 = 36] (16.43); (5) 9 + 3 = 12, 1/2 = 6, 6 x 6 = 36 [(9 + 3)/2*6 = 36] (16.44); (6) 3 x 3 = 9, 1/2 = 4 1/2 [3*3/2 = 4 + 1/2] (16.45); (7) 22 1/2 - 4 1/2 = 18 [(22 + 1/2) - (4 + 1/2) = 18] (16.45); (8) 36 + 36 + 4 1/2 + 18 = 94 1/2 [36 + 36 + 9/2 + 18 = 94 + 1/2] (16.46)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.40-46 (p. 328-330)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.40-46 (p. 328-330). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes Trapez, in dem die zwei Seiten des rechten 40\n s Winkels gleich groB, die anderen zwei aber ungleich. Auch\n  dieses wird nun nach der es teilenden Geraden in zwei Stücke\n  geschnitten und bildet ein anderes rechtwinkliges Trapez\n  und ein rechtwinkliges Dreieck;\n  deren Vermessung geschieht folgen-\n10 dermaDen  :dieScheitellinie des recht-  >\n  winkligen Trapezes = 9 Schoinien,\n  die Grundlinie — 15 Schoinien, und NL\n  die senkrechte Seite — 6 Schoinien.  ]\n  9 der Scheitellinie + 15 der Grund-  wi\n15 linie — 24; 3 »« 24 — 12; 12 2« 6 der Senkrechten = 72;\n  und es ist der Flächeninhalt des erwähnten Trapezes = 72\n  Schoinien. 12« 72 — 36; und er ist 36 Modien Land. Im 41\n  recht …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r108_steps_true)."
+  year: null
+  note: "Problem: A quadrilateral cut into a right trapezium (9, 15, height 6: 72) and a right triangle (3, 15: 22 1/2), total 94 1/2 = 47 modii 10 litra; cut differently into an isosceles triangle 36, a right trapezium 36, a right triangle 4 1/2 and an obtuse triangle 18."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r108_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r108_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the obtuse triangle is said to be four times the small right one (18 = 4 x 4 1/2) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,68 @@
+id: archimedes-sand-reckoner
+status: collected
+summary: "No text in the repo. The store holds the whole Greek text in Mugler's 1971 Bude edition as encoded by Open Greek and Latin (local-only: the print edition is in copyright, whatever the OGL header says), and page images of Heiberg's public-domain 1881 edition (vol. II pp. 242-291, Greek with Latin). Heiberg's 2nd edition (1913) was not found as an open scan."
+store:
+  - path: local-only/greek-hellenistic/archimedes-sand-reckoner/archimedes-arenarius.mugler1971.ogl.grc.xml
+    content: text
+    language: Ancient Greek (Doric)
+    script: Greek
+    coverage: complete
+    coverage_note: Chapters I-IV, Mugler pp. 134-157, without apparatus.
+    edition: "C. Mugler (ed.), Archimede, tome II (Paris: Les Belles Lettres, 1971), Arenarius pp. 134-157; TEI by Open Greek and Latin, First1KGreek, urn:cts:greekLit:tlg0552.tlg006.1st1K-grc1"
+    edition_year: 1971
+    source_url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg006/tlg0552.tlg006.1st1K-grc1.xml
+    license: "teiHeader: \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\"; the text is that of Mugler's 1971 Bude edition, which is in copyright, and OGL's right to license it is not shown"
+    license_class: restricted
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: mirror/First1KGreek/data/tlg0552/tlg006/tlg0552.tlg006.1st1K-grc1.xml
+    note: Verbatim copy of the mirror file (commit ed91552c). Kept out of the repo under the rule against copying a text out of a copyrighted edition.
+    sha256: 7d65e870a9603ddefff906d1e4eb3b9ea8425455b4d4bc6cdd1fe733e6991a66
+    bytes: 64630
+  - path: scans/greek-hellenistic/archimedes-sand-reckoner/heiberg-1881-archimedis-opera-vol2.pdf
+    content: scan
+    language: Ancient Greek (Doric), Latin
+    script: Greek, Latin
+    coverage: complete
+    coverage_note: Whole volume II of Heiberg's 1st edition (488 PDF pages, with archive.org's OCR layer); the Sand-Reckoner, Greek with facing Latin translation and apparatus, is on printed pp. 242-291 (PDF pages 256-305).
+    edition: "J. L. Heiberg (ed.), Archimedis opera omnia cum commentariis Eutocii, vol. II (Leipzig: Teubner, 1881)"
+    edition_year: 1881
+    source_url: https://archive.org/download/archimedisoperao02arch/archimedisoperao02arch.pdf
+    license: Public domain (published 1881)
+    license_class: pd
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: null
+    note: "Also used by archimedes-principles-naming-of-numbers and aristarchus-heliocentric-hypotheses, whose testimonia were transcribed from it. Other archive.org copies of the same volume: archimedisopera03eutogoog, archimedisopera04eutogoog (Google scans, mis-dated 1910)."
+    sha256: 3a83d6d52a1e51ea2c852eedb0673232e0ed1a01d3ef078eb89f11e8eae4a5bf
+    bytes: 24821668
+links:
+  - citation: "Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913, pp. 216-259."
+    url: null
+    content: edition+translation
+    license: public domain (1913)
+    reason: not-digitized
+    note: The standard critical text. No scan of the 2nd-edition vol. II was found on archive.org (of the 2nd edition only vol. III, 1915, archimedisoperao0000jlhe, was found); HathiTrust may hold one but blocks automated access, so it was not checked.
+  - citation: "Mugler, C. (ed.) Archimede, tome II: Des spirales, De l'equilibre des figures planes, L'arenaire, La quadrature de la parabole. Paris: Les Belles Lettres, 1971."
+    url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg006/tlg0552.tlg006.1st1K-grc1.xml
+    content: edition+translation
+    license: copyright (Les Belles Lettres 1971); the OGL encoding claims CC BY-SA 4.0
+    reason: copyright
+    note: Kept local-only (see store).
+  - citation: Heath, T. L. (trans.) The Works of Archimedes. Cambridge, 1897, pp. 221-232 (The Sand-Reckoner, English paraphrase).
+    url: https://archive.org/details/worksofarchimede00arch
+    content: translation
+    license: public domain (1897)
+    reason: other
+    note: English only; not stored.
+notes: |
+  Status "collected" rests on the local-only Mugler text; the repo itself holds nothing for this entry. If the project
+  accepts OGL's CC BY-SA statement for Mugler's text (other Archimedes entries in this slice were committed that
+  way), the local-only file can be moved into the repo unchanged. Otherwise a machine-readable public-domain text
+  would have to be made from the Heiberg scan (the archive.org OCR of the Greek is unreliable in accents and
+  breathings).
+  Heiberg 1881 and Mugler differ in many readings (e.g. I.4 Heiberg ταῦτα γάρ ἐντι τὰ γραφόμενα, ὡς παρὰ τῶν
+  ἀστρολόγων διάκουσας, Mugler ταῦτα γὰρ ἐν ταῖς γραφομέναις παρὰ τῶν ἀστρολόγων δείξεσι διάκουσας; I.7 Heiberg
+  ἐν Ἀρχαῖς, Mugler ἐν ἀρχᾷ). Transcribed public-domain excerpts (I.1-8, III.1-2) are in the corpus folders of
+  archimedes-principles-naming-of-numbers and aristarchus-heliocentric-hypotheses.
+checked: false

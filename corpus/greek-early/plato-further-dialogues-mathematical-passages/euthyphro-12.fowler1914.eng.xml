@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+
+<titleStmt>
+<title>Euthyphro</title>
+<author>Plato</author>
+<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+        <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+<sourceDesc>
+<biblStruct>
+	<monogr>
+		<author>Plato</author>
+	    <title>Plato in Twelve Volumes</title>
+	    <editor role="translator">Harold North Fowler</editor>
+	    <editor>Walter Rangeley Maitland Lamb</editor>
+		<imprint>
+		    <pubPlace>Cambridge, MA</pubPlace>
+		    <publisher>Harvard University Press</publisher>
+		    <pubPlace>London</pubPlace>
+		       <publisher>William Heinemann Ltd.</publisher>
+		    <date>1914</date>
+		    <note>volumes renumbered in various printings</note>
+		</imprint>
+	    <biblScope unit="volume">1</biblScope>
+	</monogr>
+    <ref target="https://archive.org/details/in.ernet.dli.2015.102296/page/6/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+<p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+    <state unit="text"/>
+    <state unit="section" resp="Stephanus"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+    <state unit="text"/>
+    <state unit="page"/>
+</refsDecl>-->
+
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Euthyphro</persName></person>
+        <person><persName>Socrates</persName></person>
+    </particDesc>
+</profileDesc>
+        
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-03-13" who="Lisa Cerrato">CTS and EpiDoc file conversion</change>
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): English translation of Plato, Euthyphro 12a-12e (H. N. Fowler, Plato in Twelve Volumes vol. I, Loeb Classical Library, 1914), the Perseus section 12, copied verbatim from canonical-greekLit data/tlg0059/tlg001/tlg0059.tlg001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 104-106 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0059.tlg001.perseus-eng2">
+    <div n="urn:cts:greekLit:tlg0059.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 596-647 -->
+<div type="textpart" subtype="section" n="12" resp="perseus">
+
+<p><said who="#Socrates"><label>Socrates.</label> But is everything that is right also holy?
+<milestone unit="page" n="12" resp="Stephanus"/><milestone n="12a" unit="section" resp="Stephanus"/>Or is all which is holy right, and not all which is right holy, but part of it holy and part something else?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> I can’t follow you, Socrates.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> And yet you are as much younger than I as you are wiser;  but, as I said, you are indolent on account of your wealth of wisdom.  But exert yourself, my friend;  for it is not hard to understand what I mean.  What I mean is the opposite of what the poet said, who wrote:<quote type="verse"><l met="dactylic">Zeus the creator, him who made all things,</l></quote>
+<milestone n="12b" unit="section" resp="Stephanus"/><cit><quote type="verse">thou wilt not name;  for where fear is, there also is reverence.</quote><bibl>Stasinus, author of the <title>Cypria</title> (Fragm. 20, ed. Kinkel)</bibl></cit> Now I disagree with the poet.  Shall I tell you how?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> By all means.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> It does not seem to me true that where fear is, there also is reverence;  for many who fear diseases and poverty and other such things seem to me to fear, but not to reverence at all these things which they fear.  Don’t you think so, too?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> Certainly.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> But I think that where reverence is, there also is fear;  for does not everyone who has a feeling of reverence and shame about any act
+<milestone n="12c" unit="section" resp="Stephanus"/>also dread and fear the reputation for wickedness?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> Yes, he does fear.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> Then it is not correct to say <q type="spoken">where fear is, there also is reverence.</q>  On the contrary, where reverence is, there also is fear;  but reverence is not everywhere where fear is, since, as I think, fear is more comprehensive than reverence;  for reverence is a part of fear, just as the odd is a part of number, so that it is not true that where number is, there also is the odd, but that where the odd is, there also is number.  Perhaps you follow me now?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> Perfectly.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> It was something of this sort that I meant before, when I asked whether where the right is, there also is holiness, or where holiness is,
+<milestone n="12d" unit="section" resp="Stephanus"/>there also is the right;  but holiness is not everywhere where the right is, for holiness is a part of the right.  Do we agree to this, or do you dissent?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> No, I agree;  for I think the statement is correct.</said></p>
+
+
+<p><said who="#Socrates"><label>Socrates.</label> Now observe the next point.  If holiness is a part of the right, we must, apparently, find out what part of the right holiness is.  Now if you asked me about one of the things I just mentioned, as, for example, what part of number the even was, and what kind of a number it was I should say, <q type="spoken">that which is not indivisible by two, but divisible by two</q>;  or don’t you agree?</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> I agree.</said></p>
+    
+<p><milestone n="12e" unit="section" resp="Stephanus"/><said who="#Socrates"><label>Socrates.</label> Now try in your turn to teach me what part of the right holiness is, that I may tell Meletus not to wrong me any more or bring suits against me for impiety, since I have now been duly instructed by you about what is, and what is not, pious and holy.</said></p>
+
+
+<p><said who="#Euthyphro"><label>Euthyphro.</label> This then is my opinion, Socrates, that the part of the right which has to do with attention to the gods constitutes piety and holiness, and that the remaining part of the right is that which has to do with the service of men.</said></p></div>
+
+</div>
+</body>
+</text>
+</TEI>

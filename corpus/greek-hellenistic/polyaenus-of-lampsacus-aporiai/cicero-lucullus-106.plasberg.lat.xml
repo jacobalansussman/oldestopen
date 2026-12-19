@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc >
+         <titleStmt>
+            <title>Lucullus</title>
+            <author>M. Tullius Cicero</author>
+            <editor>Otto Plasberg</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi046.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+       
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <title xml:lang="lat">Scripta Quae Manserunt Omnia, Fasc. 42</title>
+                  <title xml:lang="lat" type="subtitle">Academicorum reliquiae cum Lucullo</title>
+                  <author>M. Tullius Cicero</author>
+                  <editor>Otto Plasberg</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1922</date>
+                     <biblScope unit="volume"/>
+                     <biblScope n="contents"/>
+                  </imprint>
+               </monogr>
+               <series xml:lang="lat">Scripta Quae Manserunt Omnia</series>
+               <ref target="https://babel.hathitrust.org/cgi/pt?id=coo.31924006752632&amp;seq=58">HathiTrust</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+       
+      <encodingDesc>
+         <refsDecl n="CTS">
+          <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts section.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="section"/>
+         </refsDecl>
+         <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+            </citeStructure>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-08" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change who="gcrane" when="2013-06-08">TEI XML converted to facilitate CTS compatibility</change>
+<change who="gcrane" when="2011-01-15">base SDL file</change>
+<change who="rsingh04" when="2009-10-09">more reorganizing of texts module by collection</change>
+<change who="rsingh04" when="2009-09-14">added a bunch of cicero texts, removed old cicero files that aren't used</change>
+<change who="ajones06" when="2009-09-10">Fixed some of the metadata for the Cicero philosophical works.</change>
+<change who="gcrane" when="2009-09-09">base files</change>
+<change who="gcrane" when="2006-05-05">fixed the page numbers and the tei header</change>
+<change who="gcrane" when="2006-05-04">entered repository</change>
+<change who="gcrane" when="2006-05-04">added to repository</change>
+</revisionDesc>
+   </teiHeader>
+   
+   <text xml:lang="lat">
+      <body xml:base="phi0474.phi046.perseus-lat2.xml">
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi046.perseus-lat2">
+<!-- EXCERPT. Cicero, Lucullus (Academica priora II) 106: Polyaenus, who is said to have been a great mathematician, came to believe, after agreeing with Epicurus, that the whole of geometry was false. The whole of section 106, with Plasberg's apparatus as encoded by Perseus. Source lines copied verbatim. -->
+<!-- source lines 427-428 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi046.perseus-lat2" n="106"> 
+<p><q rend="single; merge"><q rend="single">Unde memoria, si nihil percipimus?</q> sic<note> <hi rend="italic">cf. p. 38, 12</hi> </note> enim quaerebas. quid<note>quid <hi rend="italic">A</hi> <hi rend="sup">1</hi>NB<hi rend="sup">1</hi> quod B<hi rend="sup">2</hi> quasi A<hi rend="sup">3</hi> </note> meminisse visa nisi conprensa non possumus? quid Polyaenus,<note>polienus N -nius AB<hi rend="sup">2</hi> polsaemus <hi rend="italic">B</hi> <hi rend="sup">1</hi> </note> qui magnus mathematicus fuisse dicitur, is postea quam Epicuro adsentiens totam geometriam falsam esse credidit, num illa etiam quae sciebat oblitus est? atqui falsum quod est id percipi non potest, ut vobismet ipsis placet. si igitur memoria perceptarum conprensarumque rerum est, omnia quae quisque meminit <pb n="p.80"/> habet ea conprensa atque percepta; falsi autem conprendi nihil potest; et omnia meminit Seiron<note>seiron A<hi rend="sup">2</hi>NB (<hi rend="italic">om.</hi>A<hi rend="sup">1</hi>) Siron <hi rend="italic">Mue.</hi> </note> Epicuri dogmata; vera igitur illa sunt nunc omnia.<note>meminit ... omnia (3) <hi rend="italic">om.</hi> A<hi rend="sup">1</hi> </note> hoc per me licet; sed tibi aut concedendum est ita esse, quod minime vis, aut memoriam mihi remittas oportet et fateare<note>fateare <hi rend="italic">Dav.</hi> facere <hi rend="italic">A</hi> <hi rend="sup">1</hi>N (esse <hi rend="italic">om.</hi> N) -rem B<hi rend="sup">1</hi> facile A<hi rend="sup">2</hi>B<hi rend="sup">2</hi> </note> esse ei locum etiam si conprehensio perceptioque nulla sit. </q></p> </div> 
+</div>
+      </body>
+   </text>
+</TEI>

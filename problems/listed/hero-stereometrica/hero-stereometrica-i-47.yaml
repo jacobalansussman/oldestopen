@@ -1,0 +1,49 @@
+id: hero-stereometrica-i-47
+title: Does length times breadth times depth give the volume of a pool, well, wall, beam or any figure?
+statement: "Every bounded measurable solid in space with interior points has volume equal to the product of its widths along any three perpendicular directions (refuted: a ball and a ball with a smaller concentric ball removed have the same widths, different volumes)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. I 47
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. I 47. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    Κολυμβήθρας καὶ φρέατος καὶ γουβικῶν ἀνοιγμάτων
+    καὶ τοίχων καὶ λίθον καὶ πηλῶν καὶ δοκῶν καὶ
+
+    οἱωνδηποτοῦν σχημάτων ἐὰν μάθῃς τὸ μῆκος καὶ τὸ
+    πλάτος καὶ τὸ βάθος ἢ τὸ ὕψος, θέλῃς δὲ γνῶναι,
+    πόσα κεράμια χωρεῖ, ἢ πόσοι πόδες στερεοὶ γίνονται,
+    ποίει οὕτως· πολυπλασίαζε τὸ μῆκος ἐπὶ τὸ πλάτος καὶ
+    τὰ γινόμενα ἐπὶ τὸ βάθος ἢ τὸ ὕψος· καὶ τοσαῦτα
+
+    κεράμια ἔσονται ἢ πόδες στερεοί.
+  translation: "Of a pool, a well, openings of vaults, walls, stones, bricks, beams and figures of any kind, if you learn the length, breadth and depth or height and wish to know how many keramia it holds or how many solid feet it makes: multiply the length by the breadth and the result by the depth or height; so many keramia or solid feet there will be."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: volume rule exact only for rectangular boxes (first reader: exact for rectangular boxes only; applied to 'any figure') Checked in Lean (OldestOpen.Listed.r3u52.c51_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c51
+  resolution: OldestOpen.Listed.r3u52.c51_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. False: a cylindrical well of diameter 2 and depth 2 has volume 2π, not 8. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main allowed only axis-parallel boxes and degenerate sets; 'any figure' means any solid in any orientation (R3, R1). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c51_equiv)."

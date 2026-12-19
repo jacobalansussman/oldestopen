@@ -1,0 +1,42 @@
+id: euclid-optics-32
+title: Does an eye on the common section of the two tangent planes always see the same part of the cone?
+statement: For a right cone and an eye D in its base plane, from every point of the ray from the vertex through D the part of the curved surface seen has the same measure as from D.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 32
+  citation: "Euclid, Optics, Prop. 32. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Ἐὰν ἀπὸ τοῦ ὄμματος πρὸς τὴν τοῦ κώνου βάσιν προσπίπτωσιν ἀκτῖνες,
+     ἀπὸ δὲ τῶν προσπιπτουσῶν ἀκτίνων καὶ ἐφαπτομένων ἀπὸ τῶν ἁφῶν
+     εὐθεῖαι ἀχθῶσι
+     διὰ τῆς ἐπιφανείας τοῦ κώνου πρὸς τὴν
+     κορυφὴν αὐτοῦ, διὰ δὲ τῶν ἀχθεισῶν καὶ τῶν ἀπὸ τοῦ ὄμματος πρὸς τὴν
+     βάσιν τοῦ κώνου προσπιπτουσῶν ἐπίπεδα ἐκβληθῇ, ἐπὶ δὲ τῆς συναφῆς
+     αὐτῶν, τουτέστιν ἐπὶ τῆς κοινῆς τομῆς τῶν ἐπιπέδων, τὸ ὄμμα τεθῇ, τὸ
+     ὁρώμενον τοῦ
+     κώνου διὰ παντὸς ἴσον ὀφθήσεται τῆς ὄψεως
+     ἐπὶ παραλλήλου ἐπιπέδου τῷ προϋποκειμένῳ ἐπιπέδῳ ὑπαρχούσης.
+  translation: If rays fall from the eye on the base of the cone, and from the points of contact of the touching rays straight lines are drawn through the surface of the cone to its vertex, and planes are produced through these lines and the rays falling from the eye on the base, and the eye is placed on their junction, that is on the common section of the planes, the part of the cone seen will always be seen equal, the eye being on a plane parallel to the underlying plane.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Optics, Prop. 32).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u04.c50
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. The two tangent planes both contain the vertex and D, so their common section is line VD; positions below the base plane (l > 1) are excluded because from there the base disc is also seen. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". 'Seen equal' compares magnitudes (R11) and the common section is the whole line beyond the vertex, not only the segment to D (R3); not proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u04.Fid.c50_equiv)."

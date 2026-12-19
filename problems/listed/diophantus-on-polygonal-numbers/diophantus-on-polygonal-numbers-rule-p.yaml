@@ -1,0 +1,49 @@
+id: diophantus-on-polygonal-numbers-rule-p
+title: Given the side and the number of angles, does Diophantus' rule give the polygonal number?
+statement: For every a >= 3 and n >= 1, the polygonal number with a angles and side n equals (((2n-1)(a-2)+2)^2 - (a-4)^2) / (8(a-2)) (computed in the rationals).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers (Tannery I pp. 472-474)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers (Tannery I pp. 472-474). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    modo dato latere propositus polygonus invenitur.
+
+    Habentes latus datum 79 cuiusdam polygoni, ha-
+    bentes et quotum angulorum ipsius, habemus quoque
+    xp datum. Ita (59 -]- 94) x8 habebimus datum, nempe
+
+    τοῦ ἐλάσσονος τῆς ὑπεροχῆς τουτέστιν ἐπὶ τὸν ἢ ἔσται τὸν Mi
+    AB, αὐτοῦ ἐλάσσονα, τουτέστι ἐπὶ τὸν xB Ba. 12 wol suppl.
+    Ba. 18 ἀπὸ τοῦ τετράδι] αὐτοῦ τετράδι AB, ἀπὸ τοῦ «τε-
+    τράδι αὐτοῦ Ba. ἐλάσσονα A, ἐλάττονα B, (item ἐλάτε. B,,
+    17 et 18) 14 τὸν] τοῦ ΑΒ,. 18 ἐλάσσονα Βα. 19 yo-
+    25] τριῶν AB,. 21 τούτου scripsi, τούτων AB. 22 ὁ
+    ἐπὶ ὁ AB,. 23 δοθεῖσαν scripsi, δοϑέντος AB. 34 τὸν
+    τοῦ AB. τῶν om. Ba. 26 τὴν] τὸν Ba, fortasse mel.
+
+    δοθέντων] δοθέντα Ba. 25/26 συναμφότερον A. 26 ηϑμ AB,.
+    === page 49 …
+  translation: Taking the side of the polygon, we always double it and subtract a unit; multiplying the remainder by the number less by two than the number of angles, we always add 2 to the product; taking the square of the sum, we subtract from it the square of the number less by four than the number of angles, and dividing the remainder by 8 times the number less by two than the number of angles we shall find the polygonal number sought.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, from the new definition Checked in Lean (OldestOpen.Listed.r4u10.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c02
+  resolution: OldestOpen.Listed.r4u10.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c02_equiv)."

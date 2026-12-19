@@ -1,0 +1,39 @@
+id: ps-aristotle-on-indivisible-lines-s24b
+title: Is the breadth of the area of the squares on the atom and the foot, applied to two feet, less than the atom?
+statement: For every length u with 0 < u < 1, (u^2 + 1^2)/2 < u.
+kind: yes-no
+date:
+  earliest: -340
+  latest: -285
+  note: Composition date of the text (catalog ps-aristotle-on-indivisible-lines). Written against Xenocrates (head of the Academy 339-314 BCE) by a member of Aristotle's school; Simplicius and Philoponus report an attribution to Theophrastus (died c. 287 BCE), whose works included 'On indivisible lines, one book' (Diogenes Laertius).
+source:
+  text: ps-aristotle-on-indivisible-lines
+  author: Anonymous Peripatetic (attributed by some ancient sources to Theophrastus)
+  work: Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines
+  locus: section 24, Bekker p. 970a
+  citation: "Pseudo-Aristotle (probably Theophrastus), On Indivisible Lines, section 24, Bekker p. 970a. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: Αἱ δὲ ἄτομοι σύμμετροι πᾶσαι μήκει· ἴσαι γάρ· ὥστε καὶ δυνάμει. Εἰ δὲ τοῦτο, διαιρετὸν ἔσται τὸ τετράγωνον. Ἔτι εἰ ἡ περὶ τὴν μείζω τὸ πλάτος ποιεῖ παραβαλλομένη, τὸ ἴσον τῶν ἀπὸ τῆς ἀτόμου καὶ τῆς ποδιαίας παραβαλλομένων περὶ τὴν δίπουν ἔλαττον ποιήσει τὸ πλάτος τῆς ἀμεροῦς· ἔσται ἔλαττον τὸ περὶ τῆς ἀτόμου.
+  translation: Further, if the area applied to the greater makes the breadth, the area equal to the squares on the indivisible line and the one-foot line, applied to the two-foot line, will make the breadth less than the partless line.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: as written (a^2+1)/2 >= a for every a; true if read as the rectangle of the atom and one foot (a*1/2 = a/2); text probably corrupt Checked in Lean (OldestOpen.Listed.r2u01.c47_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u01.c47
+  resolution: OldestOpen.Listed.r2u01.c47_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: (u^2+1)/2 >= u always (u = 1/2 gives 5/8). Read as the rectangle of the atom and the foot (breadth u/2) it would hold; the text is probably corrupt; the written squares are followed (R7). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". the 'if' premise (greater line, smaller breadth) is not asserted; blind adds it as a conjunct (R10, R4); main refutes the scribe's written claim (R7) A fresh independent statement is still needed."

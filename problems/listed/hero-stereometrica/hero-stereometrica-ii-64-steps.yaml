@@ -1,0 +1,32 @@
+id: "hero-stereometrica-ii-64-steps"
+title: "Working: Hexagonal pyramid of side 12 with edges 35: height sqrt(1225 - 144) about 32 1/2 1/4 1/8 1/64 …"
+statement: "Each of these steps, as the text states it, holds: (1) ρμδ [12*12 = 144] (Stereom. II 64); (2) ,σακε [35*35 = 1225] (Stereom. II 64); (3) απα [1225 - 144 = 1081] (Stereom. II 64); (5) μη [144/3 = 48] (Stereom. II 64); (6) ιδ γʹ ιεʹ [144/10 = 14 + 1/3 + 1/15] (Stereom. II 64); (7) ξβ γʹ ιε΄ [48 + 14 + 1/3 + 1/15 = 62 + 1/3 + 1/15] (Stereom. II 64); (8) τοδ γʹ ιε΄ [(62 + 1/3 + 1/15)*6 = 374 + 1/3 + 1/15] (Stereom. II 64); (10) ,βνβ γʹ [12314/6 = 2052 + 1/3] (Stereom. II 64)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath)."
+source:
+  text: "hero-stereometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Stereometrica I and II"
+  locus: "Stereom. II 64"
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. II 64. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: "Byzantine manuscripts (not individually verified for this entry)."
+  original: "Καὶ τὴν ἑξάγωνον μετρήσεις οὕτως οὐκέτι ζητῶν\nτὴν διάμετρον· οἶον ἔστω πυραμὶς ἑξάγωνος, ἧς ἑκάστη\nτῶν πλευρῶν ἀνὰ ποδῶν ιβ, τὰ δὲ κλίματα ἐκ ποδῶν\nλε· εὑρεῖν τὴν κάθετον καὶ τὸ στερεόν. ποιῶ οὕτως·\nτὰ ιβ ἐφʼ ἑαυτά· γίνονται ρμδ· καὶ τὰ λε ἐφʼ ἑαυτά·\n\nγίνονται ,σακε. ὕφελε ἀπὸ τούτων τὰ ρμδ· λοιπὸν\nαπα· ὧν πλευρὰ τετραγωνικὴ γίνεται ποδῶν λβ U+2220ʹ  δ΄\nηʹ ξδʹ.\n\n[section 2]\n\nσυντείνει τοσούτου ἡ κάθετος. ταύτην ποίησον\nἐπὶ τὸ ἐμβαδὸν τοῦ ἑξαγώνου, λήψῃ δὲ οὕτως· ἐπεὶ ἓξ\nτρίγωνα ἰσόπλευρα ἔχει τὸ ἑξάγωνον, τοῦ ἑνὸς τριγώνου\n\nτὸ ἐμβαδὸν λαβὼν ἑξάκι ποιήσεις, καὶ εὑρήσεις\nτὸ ἐμβαδὸν τοῦ ἑξαγώνου τοῦ ἰσοπλεύρου· ποιήσεις δὲ\n\n[section 3]\n\nοὕτως τὴν α αὐτοῦ πλευρὰν ἐφʼ ἑαυτήν· γίνονται\nρμδ. τούτων …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroStereometrica.r185_steps_true)."
+  year: null
+  note: "Problem: Hexagonal pyramid of side 12 with edges 35: height sqrt(1225 - 144) about 32 1/2 1/4 1/8 1/64; hexagon 6 x 62 1/3 1/15 = 374 1/3 1/15; times the height 12314, a sixth 2052 1/3."
+lean:
+  statement: "OldestOpen.Calc.HeroStereometrica.r185_steps"
+  resolution: "OldestOpen.Calc.HeroStereometrica.r185_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "feet; the base side is used as the lateral distance (edge^2 - side^2), and a sixth is taken of area x height, half the true volume Listed by one reader in December 2026; the attribution and the status have not been checked independently."

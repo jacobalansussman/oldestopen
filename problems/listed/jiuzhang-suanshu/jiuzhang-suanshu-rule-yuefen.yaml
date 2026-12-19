@@ -1,0 +1,35 @@
+id: jiuzhang-suanshu-rule-yuefen
+title: Does halving, then reducing by the equal number found by repeated subtraction, reduce a fraction?
+statement: Halving both terms of a fraction m/d when both are even keeps its value; the equal number found by subtracting in turn divides both m and d, and dividing both by it keeps the value.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 6
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 6. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰可半者半之不可半者副置分母子
+    　　之數以少減多更相減損求其等也以等
+    　　數約之〈等數約之卽除也其所以相減者皆等數之重疊故以等數約之〉
+  translation: "Rule: if it can be halved, halve it. If it cannot, set out the numbers of denominator and numerator, subtract the lesser from the greater, reduce each by the other in turn to seek their equal; reduce them by the equal number."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclidean algorithm (Elements VII.2) Checked in Lean (OldestOpen.Listed.r3u43.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c40
+  resolution: OldestOpen.Listed.r3u43.c40_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Halving is applied repeatedly while both are even; the equal number is proved to be the gcd. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main asserted the whole procedure ends in lowest terms (coprime), which the rule does not say; the rule only asserts halving and reducing by the equal number (R3). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u43.c40_equiv).'

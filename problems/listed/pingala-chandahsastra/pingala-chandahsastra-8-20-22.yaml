@@ -1,0 +1,32 @@
+id: pingala-chandahsastra-8-20-22
+title: Does the prastara list every pattern of n syllables once?
+statement: For n ≥ 1 the prastara (g, l for one syllable; each table extended by g, then by l) has no repeated row and its rows are exactly the patterns of length n.
+kind: construction
+date:
+  earliest: -400
+  latest: 200
+  note: Composition date of the text (catalog pingala-chandahsastra). Usually dated to the 3rd-2nd century BCE (Pingala is traditionally associated with Panini; Hall gives c. 200 BCE), sometimes more loosely to 'the final centuries BCE'; Mylius regards it as very late within the Vedanga literature. The latest date is set generously; borderline.
+source:
+  text: pingala-chandahsastra
+  author: Pingala
+  work: Pingala, Chandahsastra (Chandahsutra), combinatorial procedures of chapter 8
+  locus: Chandahsutra 8.20-22 (Weber p. 426; R 18.2-4)
+  citation: "Pingala, Chandahsastra (Chandahsutra), combinatorial procedures of chapter 8, Chandahsutra 8.20-22 (Weber p. 426; R 18.2-4). Edition named in the catalog: Weber, A. 'Über die Metrik der Inder', Indische Studien 8. Leipzig, 1863 (edition of Pingala's text with study)."
+  witness: Manuscripts of the second millennium CE; the earliest full commentary is Halayudha's Mrtasanjivani (10th century CE).
+  original: 20 (18, 2) dvikau glau | 21 (18, 3) miçrau ca | 22 (18, 4) pṛithag lâ miçrâḥ | 23 (18, 5) vasavas trikâḥ |
+  translation: "For two [i.e. one syllable]: g, l. And combined. Separately the l's combined."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard recursion; each step doubles the table, giving all 2^n patterns Checked in Lean (OldestOpen.Listed.r3u45.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c15
+  resolution: OldestOpen.Listed.r3u45.c15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Prastara construction read as standard (Halayudha): the new syllable is appended, g-block before l-block. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u45.Fidelity.c15_equiv)."

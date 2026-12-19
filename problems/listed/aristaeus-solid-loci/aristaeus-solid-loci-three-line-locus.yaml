@@ -1,0 +1,39 @@
+id: aristaeus-solid-loci-three-line-locus
+title: Does the three-line locus lie on a single conic given in position?
+statement: For three distinct lines, angles in (0, pi) and k > 0, the points whose signed drawn lines satisfy d0 d1 = k d2^2 all lie on one conic (nonzero degree-2 polynomial zero set).
+kind: yes-no
+date:
+  earliest: -350
+  latest: -300
+  note: Composition date of the text (catalog aristaeus-solid-loci). Aristaeus flourished c. 350-330 BCE (DSB); he was later than Menaechmus and an older contemporary of Euclid.
+source:
+  text: aristaeus-solid-loci
+  author: Aristaeus the Elder
+  work: Aristaeus the Elder, Solid Loci (five books, lost)
+  locus: Pappus VII.36, Hultsch p. 678.15-21
+  citation: "Aristaeus the Elder, Solid Loci (five books, lost), Pappus VII.36, Hultsch p. 678.15-21. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin: Weidmann, 1877."
+  witness: Pappus, Collection VII (Treasury of Analysis, c. 320 CE), pp. 672 and 676-678 Hultsch, who had the work and describes it; Apollonius, Conics I preface (c. 200 BCE), alludes to the incomplete treatment of the three- and four-line locus before him.
+  original: |-
+    86 οὗτός ἐστιν.) ἐὰν γάρ, . ϑέσει δεδομένων τριῶν et Fay, 15
+    ἀπό τινος (τοῦ αὐτοῦ) σημείου καταχϑῶσιν ἐπὶ τὰς τρεῖς
+    ἐν δεδομέναις γωνίαις εὐϑεῖαι, καὶ λόγος ἢ δοϑεὶς τοῦ ὑπὸ
+    δυο κατηγμένων περιεχομένου ὀρϑογωνίου πρὸς τὸ ἀπὸ τῆς
+    λοιχτῆς τετράγωνον, τὸ σημεῖον ἅψεται ϑέσει δεδομένον
+    στερδοῦ τόπου, τουτέστιν μιᾶς τῶν τριῶν κωνικῶν γραμ- 20
+    μῶν. καὶ ἐὰν ἐπὶ δ΄ εὐϑείας ϑέσει δεδομένας χαταχϑῶσιν
+  translation: If from one point straight lines are drawn at given angles to three straight lines given in position, and the ratio of the rectangle of two of the drawn lines to the square on the remaining one is given, the point will lie on a solid locus given in position, that is, on one of the three conic lines.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius Conics III.53-56; analytic proof (Descartes) Checked in Lean (OldestOpen.Listed.r1u09.c44_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u09.c44
+  resolution: OldestOpen.Listed.r1u09.c44_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the locus on three and four lines, credited by Apollonius as left incomplete by Euclid; the catalogue assigns it to Aristaeus's work Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: with unsigned lengths the locus is the union of two conics (|xy| = (x+y-1)^2 for lines x=0, y=0, x+y=1); six of its points lie on no conic. The classical result holds for the points within one region (signed lengths). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main used unsigned distances, which made the classical three-line locus false (union of two conics); signed lengths make it the known theorem (R8); lines distinct (R1). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u09.c44_equiv)."

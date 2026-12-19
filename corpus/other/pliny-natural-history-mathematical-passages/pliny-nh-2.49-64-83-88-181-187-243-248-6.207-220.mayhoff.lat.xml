@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<!-- Excerpt for Oldest Open (catalog id pliny-natural-history-mathematical-passages): Naturalis historia II sections 49-64, 83-88, 181-187, 243-248 (end of book II) and VI sections 207-220 (end of book VI), i.e. the Perseus chapter divs II.11-15, II.21-23, II.71-75, II.108-109 and VI.33-34 of urn:cts:latinLit:phi0978.phi001.perseus-lat2, copied unchanged from the source file; omissions are marked [...]; the closing tags at the end were added. Source: PerseusDL canonical-latinLit, data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml (repository licence CC BY-SA 4.0). -->
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+        <div type="textpart" subtype="book" n="2">
+          <head>C. PLINI SECVNDI</head>
+          <head>NATVRALIS HISTORIAE</head>
+          <head>LIBER II</head>
+          <note place="unspecified">Lib. II.</note>
+<!-- [...] -->
+          <div type="textpart" subtype="chapter" n="11">
+            <p><milestone unit="section" n="49"/><note place="unspecified">Beda n. r. 22.</note><milestone unit="paragraph" n="8" /> Haec ratio mortales animos subducit in
+caelum ac velut inde contemplantibus trium maximarum
+rerum naturae partium magnitudinem detegit. non posset
+quippe totus sol adimi terris intercedente luna, si<note place="unspecified">si—
+25 luna <hi rend="italics">om.</hi><hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> terra
+maior esset quam luna. tertia<note place="unspecified">tertia <hi rend="italics">ll.v</hi>(<hi rend="italics">H</hi>). certior <hi rend="italics">B cum Beda</hi></note> ex utroque<note place="unspecified">utraque <hi rend="italics">va.H</hi></note> vastitas
+
+<pb xml:id="v.1.p.142"/>
+
+solis<note place="unspecified">solis <hi rend="bold">d</hi><hi rend="sup">1</hi><hi rend="bold">y</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>). solis oculorum argumentis <hi rend="italics">r</hi>(<hi rend="italics">J</hi>)</note> aperietur<note place="unspecified">aperietur
+(<hi rend="italics">sc. § 51</hi>) <hi rend="bold">REp</hi><hi rend="italics">J.</hi> -iretur <hi rend="bold">da.</hi> -itur <hi rend="bold">Foy</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>)</note>, ut non sit<note place="unspecified">non sit ut <hi rend="bold">R</hi><hi rend="italics">S. an</hi>
+non ut sit? <hi rend="italics">cfr. VII 1</hi></note> necesse amplitudinem eius oculorum
+ argumentis atque<note place="unspecified">aut (<hi rend="italics">pro</hi> atque) <hi rend="bold">y</hi></note> coniectura animi scrutari:<milestone unit="section" n="50"/><note place="unspecified">(10. 11) cfr. Diodor. XVII 7, 5-7. (Mela 1 94. Sol. 11, 6.)</note> inmenlsum<note place="unspecified">immensam <hi rend="bold">Eaop</hi></note>
+esse, quia<note place="unspecified">qui <hi rend="bold">FRdy.</hi> que <hi rend="bold">a</hi></note> arborum in limitibus porrectarum in quotlibet<note place="unspecified">quodlibet <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">a</hi><hi rend="italics">C.</hi> quol-<hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">y.</hi> quael-<hi rend="bold">p</hi></note>
+passuum milia<note place="unspecified">milia??? <hi rend="bold">R.</hi> -arum <hi rend="bold">d.</hi> -arium <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> umbras paribus iaciat intervallis, tamquam
+toto spatio medius, et quia per aequinoctium omnibus in
+meridiana plaga habitantibus simul fiat a vertice, item
+quia circa<note place="unspecified">circa <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">py</hi><hi rend="italics">v.</hi>
+citra <hi rend="bold">z.</hi><hi rend="italics">om.r</hi></note> solstitialem circulum habitantium meridie ad
+septentrionem umbrae cadant, ortu vero ad occasum, quae
+fieri nullo modo possent, nisi multo quam terra maior
+esset, nec non<note place="unspecified">nec non <hi rend="bold">z.</hi> nec <hi rend="italics">ll.H.</hi> et <hi rend="italics">v</hi>(<hi rend="italics">D</hi>)</note> quod montem Idam exoriens latitudine
+exsuperet, dextra laevaque large amplectens, praesertim
+tanto discretus intervallo.</p>
+            <p><milestone unit="section" n="51"/>Defectus lunae magnitudinem eius haut dubia ratione
+declarat, sicut terrae parvitatenm ipse<note place="unspecified">ipse <hi rend="bold">Fd</hi><hi rend="sup">2</hi><hi rend="bold">Ra</hi><hi rend="italics">B.</hi> -sa <hi rend="bold">Epz</hi><hi rend="italics">v.om.</hi><hi rend="bold">d</hi><hi rend="sup">1</hi></note> deficiens. namque
+cum sint tres umbrarum figurae constetque, si par lumini
+sit materia quae<note place="unspecified">quae <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">dpy</hi><hi rend="italics">v. om.r</hi></note> iaciat<note place="unspecified">iaciat
+<hi rend="italics">J.</hi> iactat <hi rend="bold">dE</hi><hi rend="sup">1</hi><hi rend="bold">y</hi><hi rend="italics">v.</hi> -tatu <hi rend="bold">a.</hi> -ta??? <hi rend="bold">F</hi><hi rend="sup">1</hi> -tā <hi rend="bold">F</hi><hi rend="sup">2</hi>. -tans <hi rend="bold">f.</hi> -tet <hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">p.</hi>
+faciat <hi rend="bold">R</hi><hi rend="sup">2</hi></note>, umbram columnae effigie iaci<note place="unspecified">iacere <hi rend="bold">y</hi></note> nec
+habere finem, si vero maior materia quam lumen, turbinis
+recti, ut sit imum eius angustissimum et simili modo
+infinita longitudo, si minor materia quam lux, metae
+existere effigiem in cacuminis finem<note place="unspecified">fine <hi rend="bold">py</hi><hi rend="italics">va.G</hi></note> desinentem talemque
+cerni umbram deficiente luna:<milestone unit="section" n="52"/> palam fit<note place="unspecified">fit <hi rend="bold">Fa.</hi> est <hi rend="bold">y</hi></note>, ut nulla<note place="unspecified">ut nulla <hi rend="bold">Eap</hi><hi rend="italics">v.</hi> haut (aut <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi>) ulla <hi rend="bold">FRd</hi><hi rend="sup">2</hi><hi rend="bold">Ty.</hi> nulla <hi rend="bold">d</hi><hi rend="sup">1</hi></note> amplius
+relinquatur<note place="unspecified">relinquatur <hi rend="bold">Eap</hi><hi rend="italics">v.</hi> -uetur <hi rend="bold">d.</hi> -uitur <hi rend="bold">FRy</hi></note> dubitatio, superari<note place="unspecified">solem superare <hi rend="bold">y</hi><hi rend="italics">D</hi></note> magnitudinem<note place="unspecified">magnitudinem terrae <hi rend="bold">dTy</hi><hi rend="italics">S.</hi> -ne terrae <hi rend="bold">FRa.</hi> -ne terram
+<hi rend="bold">E</hi>(?)<hi rend="bold">p</hi><hi rend="italics">v</hi></note> terrae. id<note place="unspecified">hic (<hi rend="italics">pro</hi> id) <hi rend="bold">Eaz.</hi> hec <hi rend="bold">R</hi><hi rend="sup">1</hi>. ??? <hi rend="bold">F</hi><hi rend="sup">1</hi></note>
+quidem et tacitis naturae ipsius<note place="unspecified">ipsius naturae indiciis <hi rend="bold">p</hi><hi rend="italics">va.J.</hi> nat- ind- ips- <hi rend="bold">R</hi></note> indiciis: cur enim partitis
+
+<pb xml:id="v.1.p.143"/>
+
+vicibus anni brumalis abscedit aut noctium opacitate terras
+reficit?<note place="unspecified"><hi rend="italics">dist. J</hi></note> exusturus haut dubie, et sic quoque exurens quadam
+in parte. tanta magnitudo est.</p>
+            <p>
+              <milestone unit="section" n="53"/>
+              <note place="unspecified">cfr. Liv. XLIV 37, 5. Val. Max. VIII 11, 1. Quintil.
+I 10, 47. Lyd. ost. 9 p. 30<hi rend="sup">b</hi>.—(10) Herodot. I 74. Lyd. ost. 9
+p. 30<hi rend="sup">ab</hi>.—Ptolem. geogr. 14. Lyd. ost. 7 p. 24<hi rend="sup">c</hi>.</note>
+            </p>
+          </div>
+          <div type="textpart" subtype="chapter" n="12">
+            <p> <milestone unit="paragraph" n="9" /> Et rationem quidem defectus utriusque
+primus Romani genesis in vulgum<note place="unspecified">uulgus <hi rend="bold">opyz</hi><hi rend="italics">va.S. sed cfr. VIII 43. XXX V 84</hi></note> extulit Sulpicius
+Gallus, qui consul cum M. Marcello fuit, sed tum<note place="unspecified">tum <hi rend="bold">E</hi><hi rend="italics">v. cum r</hi></note> tribunus
+militum, sollicitudine exercitu liberato pridie quam Perses<note place="unspecified">perses (pre- <hi rend="bold">a</hi><hi rend="sup">1</hi>) <hi rend="bold">FRa</hi><hi rend="sup">2</hi><hi rend="bold">dp</hi><hi rend="italics">v</hi> (<hi rend="italics">S</hi>). Perseus <hi rend="bold">E</hi>(?)<hi rend="bold">a</hi><hi rend="sup">3</hi><hi rend="italics">ad marg.G</hi>(<hi rend="italics">D</hi>)</note>
+rex superatus a Paulo est in concionem ab imperatore
+productus ad praedicendam eclipsim, mox et composito
+volumine. apud Graecos autem investigavit primus omnium
+Thales Milesius Olympiadis XLVIII anno quarto praedicto
+solis defectu, qui Alyatte rege factus est urbis conditae
+anno CLXX<note place="unspecified">CLXX <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">ay</hi><hi rend="italics">v</hi>(<hi rend="italics">Brot.</hi>). CLXXX <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">fz.</hi>
+CXX <hi rend="italics">r.</hi> CLX <hi rend="italics">H</hi></note>. post eos utriusque sideris cursum<note place="unspecified">cursum <hi rend="italics">om.</hi><hi rend="bold">FRd</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> in sexcentos
+annos praececinit<note place="unspecified">praececinit <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">D.</hi>
+praec???nit <hi rend="bold">R</hi><hi rend="sup">1</hi>. -cinit <hi rend="italics">r.</hi> -cinuit <hi rend="italics">v</hi></note> Hipparchus, menses gentium diesque et
+horas ac situs locorum et visus<note place="unspecified">uisos <hi rend="bold">F</hi><hi rend="sup">2</hi>. uicos <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">va.H</hi></note> populorum complexus,
+aevo teste baut alio modo quam consiliorum naturae particeps
+.<milestone unit="section" n="54"/><note place="unspecified">(20) Plut.
+de fac. in orbe lunae p. 931<hi rend="sup">e</hi>. Pind. fragm. 74 (Bergk<hi rend="sup">2</hi>).—(144, 1)
+Plut. Nic. 23. Quintil. I 10, 48.</note> viri ingentes supraque mortalia<note place="unspecified">mortalia <hi rend="italics">ll.Brot.</hi> -lium naturam <hi rend="italics">v</hi>(<hi rend="italics">S</hi>)</note>, tantorum numinum
+lege deprehensa et misera hominum mente iam soluta<note place="unspecified">iam soluta <hi rend="italics">ego.</hi> inso- <hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> abso- <hi rend="italics">rv.</hi> labe sol- <hi rend="italics">D</hi></note>, in
+defectibus<note place="unspecified">defectibus stellarum <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">va.H.</hi> -bus siderum <hi rend="italics">D</hi></note> scelera aut<note place="unspecified">aut <hi rend="bold">d</hi><hi rend="italics">v.</hi> ut <hi rend="italics">r</hi></note> mortem aliquam siderum<note place="unspecified">siderum
+<hi rend="italics">del.D</hi></note> pavente
+—quo in metu<note place="unspecified">metu <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="italics">v.</hi> mente <hi rend="bold">pz.</hi> -nse <hi rend="italics">r</hi></note> fuisse Stesichori et Pindari vatum sublimia
+ ora palam est deliquio solis—aut<note place="unspecified">aut <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">z.</hi>
+at (ad <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="italics">e corr.</hi>) <hi rend="italics">r Brot.</hi> et <hi rend="bold">p</hi><hi rend="italics">v</hi></note> in luna<note place="unspecified">luna??? <hi rend="bold">F.</hi> -nae <hi rend="bold">az.</hi><hi rend="italics">an recte?</hi></note> veneficia
+ arguente mortalitate et ob id<note place="unspecified">id <hi rend="italics">om.</hi><hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> crepitu dissono auxiliante
+
+<pb xml:id="v.1.p.144"/>
+
+—quo pavore ignarus causae Nicias Atheniensium imperator
+ veritus classem portu<note place="unspecified">parte (-tē <hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a</hi>) seducere <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> educere opes eorum adflixit
+—: macte<note place="unspecified">macte <hi rend="bold">Fd</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">az.</hi>
+-ti <hi rend="italics">r. cfr. Fels p. 76</hi></note> ingenio este, caeli interpretes rerumque naturae<note place="unspecified">naturae <hi rend="italics">om.</hi><hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note>
+capaces,<milestone unit="section" n="55?"/><note place="unspecified">(6) Verg. Aen. I 742.</note> argumenti repertores, quo deos hominesque vicistis!
+quis enim haec cernens et<note place="unspecified">et <hi rend="italics">om.</hi><hi rend="bold">FE</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> statos<note place="unspecified">status
+<hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">Rap</hi></note> siderum (quoniam ita
+appellate placuit) labores non suae necessitati mortales
+genitos ignoscat?</p>
+            <p>Nunc<note place="unspecified">Nonne <hi rend="bold">Fa.</hi> N??? <hi rend="bold">R</hi><hi rend="sup">1</hi></note> confessa de iisdem breviter atque capitulatim
+attingam ratione admodum necessariis locis strictimque
+reddita, nam neque instituti operis talis argumentatio est
+neque omnium rerum afferri posse causas minus mirum
+est quam constare in aliquis.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="13">
+            <p><milestone unit="section" n="56"/><note place="unspecified">Beda tp. r. 27.
+n. r. 22</note><milestone unit="paragraph" n="10" /> Defectus CCXXIII<note place="unspecified">CCXIII <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> CC. XCIII
+<hi rend="bold">F</hi><hi rend="sup">1</hi>. CCXXII <hi rend="italics">va. H.</hi> (CCXXXV <hi rend="italics">M Cap.VII 868</hi>)</note> mensibus redire in suos
+orbes certum est,solis defectus<note place="unspecified">defec- tum <hi rend="bold">d</hi>(<hi rend="italics">Beda</hi>)<hi rend="italics">va.S</hi></note> non nisi novissima primave
+fieri luna, quod vocant coitum, lunae autem non nisi
+plena, semperque citra quam proxime fuerint<note place="unspecified">fuerit <hi rend="bold">dop</hi>(<hi rend="italics">Beda</hi>)<hi rend="italics">va.S</hi></note>; omnibus
+autem annis fieri utriusque sideris defectus statis<note place="unspecified">statis <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">d</hi><hi rend="sup">1</hi><hi rend="italics">v.</hi>
+-tutis <hi rend="italics">r Beda</hi></note> diebus
+horisque sub terra nec tamen, cum superne fiant<note place="unspecified">fiant superne <hi rend="bold">op</hi><hi rend="italics">va.H</hi></note><note place="unspecified">fiunt <hi rend="bold">y</hi><hi rend="italics">H Brot.</hi></note>, ubique
+cerni, aliquando propter nubila<note place="unspecified">nebula <hi rend="bold">y.</hi> -lam <hi rend="bold">i</hi><hi rend="italics">Beda</hi></note>, saepius globo terrae
+obstante convexitatibus mundi.<milestone unit="section" n="57"/><note place="unspecified">(145, 4) Lydus ost. 9 p. 30<hi rend="sup">b</hi>.</note> intra ducentos annos
+Hipparchi sagacitate compertum est et lunae defectum
+aliquando quinto<note place="unspecified">quoto <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note> mense a priore fieri, solis vero septimo,
+eundem bis in XXX diebus super<note place="unspecified">super <hi rend="bold">Epy</hi><hi rend="italics">Beda.</hi> supra <hi rend="italics">rv</hi></note> terras occultari, sed ab
+aliis hoc cerni, quaeque sunt in hoc miraculo maxime
+mira, cum conveniat umbra terrae lunam hebetari, nunc
+ab occasus parte hoc ei accidere, nunc ab exortus, quanam<note place="unspecified">et quanam <hi rend="italics">va.S</hi></note>
+ratione, cum solis exortu umbra illa hebetatrix sub terra
+
+<pb xml:id="v.1.p.145"/>
+
+esse debeat, semel iam accident ut in occasu luna deficeret
+utroque super terram<note place="unspecified">terras <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">T</hi></note> conspicuo sidere. nam ut XV<note place="unspecified">in XV <hi rend="bold">Fad.</hi> XII <hi rend="italics">va.H</hi></note> diebus
+utrumque sidus quaereretur, et nostro aevo accidit imperatoribus
+ Vespasianis patre III<note place="unspecified">IV <hi rend="italics">H cum Petavio.</hi>
+ac <hi rend="bold">Ea.</hi> &amp; <hi rend="bold">p</hi></note>. filio<note place="unspecified">filio <hi rend="bold">Eap</hi><hi rend="italics">D.</hi> -10 II <hi rend="bold">FR</hi><hi rend="sup">1</hi>. -10 iterum <hi rend="bold">dR</hi><hi rend="sup">2</hi><hi rend="italics">v</hi></note> consulibus<note place="unspecified">eos (<hi rend="italics">pro</hi>cos.)<hi rend="bold">F.</hi> eius <hi rend="bold">Eap</hi></note>.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="14">
+            <p><milestone unit="section" n="58"/><note place="unspecified">(11) Beda n. r. 13 extr.</note><milestone unit="paragraph" n="11" /> Lunam semper aversis a sole cornibus, si
+crescat, ortus spectare, si minuatur, occasus, haut dubium
+est; lucere dodrantes semuncias<note place="unspecified">semiuncias <hi rend="bold">py</hi></note> horarum ab<note place="unspecified">ad <hi rend="bold">a.</hi> a <hi rend="bold">py</hi></note> secunda
+adicientem usque ad plenum orbem detrahentemque in
+deminutionem<note place="unspecified">di- minutionem <hi rend="bold">Rapy</hi><hi rend="italics">va.S</hi></note>; intra XIIII autem partes solis semper occultam
+esse. quo argumento amplior errantium stellarum quam
+lunae magnitude colligitur, quando illae et a<note place="unspecified">a <hi rend="italics">om.</hi><hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="bold">Eapz</hi></note> septenis
+interdum partibus emergant. sed altitudo cogit minores
+videri, sicut adfixas caelo solis fulgor<note place="unspecified">fulgor
+<hi rend="bold">Rf</hi><hi rend="italics">H</hi>(<hi rend="italics">sc.</hi> cogit).-ore <hi rend="italics">rv</hi>(<hi rend="italics">J</hi>)</note> interdiu non cerni,
+cum aeque<note place="unspecified">aeque <hi rend="italics">ll.H</hi>(<hi rend="italics">J</hi>). -que die <hi rend="bold">p</hi><hi rend="italics">v.</hi>
+-que diu <hi rend="italics">C</hi>(<hi rend="italics">S</hi>)</note> ac noctu<note place="unspecified">nocte <hi rend="bold">p</hi></note> luceant idque manifestum fiat defectu
+solis et praealtis puteis.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="15">
+            <p><milestone unit="section" n="59"/><note place="unspecified">(17. 18) Beda n. r.
+13.—MCap. VIII 886. 887.—cfr. Vitr. IX 4, 6. 12.</note><milestone unit="paragraph" n="12" /> Errantium autem tres, quas supra solem
+diximus sitas, occultantur meantes cum eo, exoriuntur vero<note type="margin" place="unspecified">32 sqq.</note>
+matutino discedentes<note place="unspecified">discedentes <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">z</hi><hi rend="italics">v.</hi> -dente sole <hi rend="bold">m.</hi>
+-dunt <hi rend="bold">R</hi><hi rend="sup">3</hi>. descendentes <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">p.</hi> -te <hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">d</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">a.</hi> -te a <hi rend="bold">R</hi><hi rend="sup">2</hi>. discente <hi rend="bold">F</hi><hi rend="sup">1</hi>.
+descente <hi rend="bold">E</hi><hi rend="sup">1</hi></note> partibus numquam amplius undenis.
+postea radiorum eius contact<note place="unspecified">contractu <hi rend="bold">p</hi><hi rend="italics">va.C</hi></note> reguntur<note place="unspecified">teguntur <hi rend="bold">p</hi><hi rend="italics">va.H.</hi> regre-
+diuntur <hi rend="italics">D coll. § 61. 69 sqq. et Vitr.</hi></note> et in triquetro
+a partibus CXX stationes matutinas faciunt, quae et primae
+vocantur, mox in adverso<note place="unspecified">aduerso <hi rend="bold">pm</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). auerso
+<hi rend="italics">ll. Brot.</hi></note> a partibus CLXXX exortus
+vespertinos, iterumque in CXX ab alio latere appropin<note place="unspecified">appropinquantes <hi rend="bold">p</hi><hi rend="italics">H.</hi> -te <hi rend="italics">ll.v</hi></note>-
+quantes stationes vespertinas, quas et<note place="unspecified">et <hi rend="italics">errore om. HSJ</hi></note> secundas vocant,
+donec assecutus<note place="unspecified"><hi rend="italics">post</hi> assecutus (<hi rend="italics">sc.</hi> contactus radiorum solis) <hi rend="italics">inse-
+runt</hi> sol <hi rend="bold">m</hi><hi rend="italics">D,</hi> radius <hi rend="italics">M Cap.</hi></note> in partibus duodenis occultet illas, qui
+
+<pb xml:id="v.1.p.146"/>
+
+vespertini occasus appellantur.<milestone unit="section" n="60"/><note place="unspecified">(2) MCap. VIII 884.</note> Martis stella, ut propior,
+etiam ex quadrato sentit radios, a<note place="unspecified">a <hi rend="italics">del.</hi><hi rend="bold">F</hi><hi rend="sup">2</hi></note> XC<note place="unspecified">XC <hi rend="bold">m</hi><hi rend="italics">B.</hi> LXXX <hi rend="italics">ll.v</hi></note> partibus, unde et
+nomen accepit motus<note place="unspecified">is motus <hi rend="bold">d</hi>(?)<hi rend="italics">va.S</hi></note> primus et secundus nonagenarius
+dictus ab utroque exortu. eadem stationalis senis mensibus
+commoratur<note place="unspecified">cū moratur <hi rend="bold">F.</hi> moratur <hi rend="bold">m</hi></note> in signis, alioqui bimenstris, cum<note place="unspecified">cum <hi rend="bold">dp</hi><hi rend="italics">v.</hi> et cum <hi rend="italics">ll</hi></note> ceterae
+utraque statione quaternos menses non inpleant.<milestone unit="section" n="61"/> inferiores
+autem duae occultantur in coitu vespertino simili<note place="unspecified">si- miliū modo <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note> modo,
+relictaeque<note place="unspecified">relictaeque a <hi rend="bold">dTfz</hi><hi rend="italics">S.</hi> -tae quae a <hi rend="italics">ll.</hi>
+-toque v</note> a sole totidem in partibus faciunt exortus
+matutinos, ad quos<note place="unspecified">ad quos <hi rend="italics">ll.S.</hi> atque <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">f.</hi> -ue a v</note> longissimis distantiae suae metis solem
+insequuntur adeptaeque occasu matutino conduntur ac
+praetereunt. mox eodem intervallo vespere exoriuntur
+usque ad quos diximus terminos. ab his retrogradiuntur<note type="margin" place="unspecified">38</note>
+ad solem et occasu vespertino delitescunt. Veneris stella
+et stationes duas, matutinam vespertinamque, ab utroque
+exortu facit a longissimis distantiae suae finibus, Mercurii
+stationum<note place="unspecified">station Fa.
+-nē <hi rend="bold">RdT.</hi> -nes <hi rend="bold">E</hi>(?)<hi rend="bold">p</hi><hi rend="italics">v</hi></note> breviore momento quam ut deprehendi possint.</p>
+            <p><milestone unit="section" n="62"/><milestone unit="paragraph" n="13" /> Haec est luminum<note place="unspecified">hominum <hi rend="bold">Fa</hi></note> occultationumque ratio,per-<note place="unspecified">perplexiori <hi rend="bold">p.</hi> -ore
+<hi rend="bold">z</hi><hi rend="italics">va.H</hi></note>
+plexior motu<note place="unspecified">moti <hi rend="bold">R</hi><hi rend="sup">1</hi>. -tus <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">Ea.</hi> -tis <hi rend="bold">F</hi><hi rend="sup">1</hi></note> multisque involuta miraculis, siquidem magnitudines
+ suas et colores mutant<note place="unspecified">mutent <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi> eadem <hi rend="bold">Ff</hi></note>, et eaedem ad septentrionem<note place="unspecified">septem triones <hi rend="bold">FdT</hi></note>
+accedunt abeuntque ad austrum terrisque propiores aut
+caelo repente cernuntur. in quibus aliter multa quam
+priores tradituri fatemur ea quoque illorum esse muneris
+qui primi vias quaerendi<note place="unspecified">quaerendi uias <hi rend="bold">p</hi><hi rend="italics">va.s</hi>(<hi rend="italics">J</hi>)
+demonstrauerunt <hi rend="bold">ap</hi><hi rend="italics">va.H</hi></note> demonstraverint, modo ne quis
+desperet saecula proficere semper.<milestone unit="section" n="63"/><note place="unspecified">Beda n.r. 14.</note> pluribus de causis
+haec<note place="unspecified">hapsidas <hi rend="bold">Fdm</hi> (<hi rend="italics">fere semper</hi>)</note> omnia accidunt: prima circulorum, quos Graeci <foreign xml:lang="grc">ἀψῖδας</foreign>
+in stellis vocant; etenim Graecis utendum erit vocabulis
+. sunt autem hi sui cuique earum aliique quam mundo,
+
+<pb xml:id="v.1.p.147"/>
+
+quoniam terra a<note place="unspecified">a <hi rend="italics">om.</hi><hi rend="bold">FaT.</hi> inter <hi rend="bold">m</hi></note> verticibus<note place="unspecified">uertices duos <hi rend="bold">m</hi></note> duobus, quos appellaverunt
+polos, centrum caeli nec non<note place="unspecified">nec non et <hi rend="bold">dT</hi> (<hi rend="italics">Beda</hi>) <hi rend="italics">S.</hi> non et <hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="italics">D.</hi> ???&amp; <hi rend="bold">E</hi><hi rend="sup">1</hi>. nā et <hi rend="bold">a.</hi> non est <hi rend="bold">R</hi><hi rend="sup">2</hi>.
+&amp; <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">epm.</hi> est nec non <hi rend="italics">B.</hi> est non <hi rend="italics">v</hi></note> et signiferi est<note place="unspecified">est <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> et <hi rend="italics">r. del.v</hi></note> oblique<note place="unspecified">oblique <hi rend="bold">R</hi><hi rend="italics">v.</hi> -ui <hi rend="italics">r</hi></note> inter
+eos siti. omnia autem haec constant ratione circini semper
+indubitata<note place="unspecified">omnia—
+4 indubitata <hi rend="italics">uncis inclusit D</hi></note>. ergo ab alio cuique centro apsides suae exsurgunt
+ ideoque diversos habent orbes motusque dissimiles,
+quoniam interiores apsidas necesse est breviores esse.
+<milestone unit="section" n="64"/><note place="unspecified">cfr. MCap. VIII 886. 885. 884.</note></p>
+          </div>
+<!-- [...] -->
+          <div type="textpart" subtype="chapter" n="21">
+            <p><milestone unit="section" n="83"/><note place="unspecified">Beda tp. r. 26. Censorin. d. nat. 13, 3. - Plut. plac. philos. II 31.</note><milestone unit="paragraph" n="19" /> Intervalla quoque siderum a terra multi
+
+<pb xml:id="v.1.p.154"/>
+
+indagare temptarunt<note place="unspecified">temptauerunt <hi rend="bold">do.</hi> tent- <hi rend="italics">va.S</hi></note>, et solem abesse a luna undeviginti<note place="unspecified">duodeuiginti <hi rend="italics">coni. H coll.Plut. deplac.phil. 2,31</hi></note>
+partes quantam<note place="unspecified">quantam <hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="italics">J.</hi> -tas <hi rend="bold">R</hi><hi rend="sup">2</hi> (<hi rend="italics">Beda</hi>). -tum <hi rend="italics">opmrv</hi></note> lunam ipsam a terra prodiderunt. Pythagoras
+ vero, vir sagacis animi, a terra ad lunam <hi rend="overline">CXXVI</hi><note place="unspecified"><hi rend="overline">CXXVI</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">E</hi>(?)<hi rend="bold">dTyfz</hi>(<hi rend="italics">Beda</hi>)<hi rend="italics">C.</hi> CXXV <hi rend="bold">opm</hi><hi rend="italics">rv</hi></note>
+stadiorum esse collegit<note place="unspecified">collegit <hi rend="bold">domy</hi><hi rend="sup">1</hi> (<hi rend="italics">Beda</hi>)<hi rend="italics">v</hi>(<hi rend="italics">D</hi>). -lligit <hi rend="italics">ll.</hi><hi rend="bold">y</hi><hi rend="sup">2</hi><hi rend="bold">ipfz</hi><hi rend="italics">S</hi></note>, ad solem ab ea duplum, inde ad
+duodecim signa triplicatum, in qua sententia et Gallus
+Sulpicius fuit noster<note place="unspecified">noster fuit <hi rend="bold">y</hi><hi rend="italics">va.S</hi></note>.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="22">
+            <p><milestone unit="section" n="84"/><note place="unspecified">Censorin. d. nat. 13, 3. 4</note><milestone unit="paragraph" n="20" /> Sed Pythagoras interdum et<note place="unspecified">et <hi rend="bold">FfEamp.</hi> ex <hi rend="bold">R</hi>(?)<hi rend="bold">dz</hi><hi rend="italics">v</hi></note> musica ratione
+appellat tonum quantum absit a terra luna, ab ea ad
+Mercurium dimidium spatii<note place="unspecified">eius spatii <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="italics">S.</hi>spatii eius <hi rend="italics">v.</hi> spatii hoc est semitonium <hi rend="bold">m</hi></note> et ab eo ad Veneris<note place="unspecified">ueneris <hi rend="bold">FfRTz</hi><hi rend="italics">S.</hi> -rem <hi rend="bold">Eadp</hi><hi rend="italics">v.</hi> -rem tantundem <hi rend="bold">m</hi><hi rend="italics">D.</hi> -rem fere tantundem <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">C</hi></note>, a quo<note place="unspecified">qua (<hi rend="italics">pro</hi> quo <hi rend="italics">sc.</hi> sidere) <hi rend="bold">m</hi>(<hi rend="italics">partim</hi>)<hi rend="italics">va.S</hi>(<hi rend="italics">D</hi>)</note>
+ad<note place="unspecified"><hi rend="italics">un cos posui coll. Censorino</hi></note> solem sescuplum<note place="unspecified">sescuplum id est tria semitonia <hi rend="bold">m.</hi> sesquiplum <hi rend="bold">FRfz</hi><hi rend="italics">B</hi> (<hi rend="italics">item infra</hi>)</note>, a sole ad Martem tonum [id est
+quantum ad lunam a terra], ab eo ad Iovem dimidium
+et ab eo ad<note place="unspecified">ad <hi rend="italics">om.</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> et <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi></note> Saturni<note place="unspecified">saturnum <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">dm</hi><hi rend="italics">va.S</hi> (<hi rend="italics">D</hi>). <hi rend="italics">add.</hi> dimidium <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">adE</hi><hi rend="sup">3</hi><hi rend="italics">v.</hi> tantundem spatii <hi rend="bold">m</hi></note>, et inde<note place="unspecified">index <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">dmfzE</hi><hi rend="sup">3</hi><hi rend="italics">v.</hi> de eo <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">e.</hi> de <hi rend="italics">r</hi></note> sescuplum ad signiferum;
+<note place="unspecified">harmonian (arm- <hi rend="bold">R</hi>) <hi rend="bold">FR.</hi> -iam (arm- <hi rend="bold">am</hi>) <hi rend="italics">rv</hi></note>ita septem tonis<note place="unspecified">tonos <hi rend="bold">R</hi>(?)<hi rend="bold">p</hi><hi rend="italics">va. S</hi></note> effici quam <foreign xml:lang="grc">διὰ πασῶν ἁρμονίαϝ</foreign> vocant,
+hoc est universitatem concentus<note place="unspecified">contectus <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note>; in ea Saturnum Dorio
+moveri<note place="unspecified">moueri mercurium <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">va.H</hi></note> p<add>h</add>thongo<note place="unspecified">thongo <hi rend="bold">Fd.</hi> to- <hi rend="bold">a</hi></note>, Iovem Phrygio et in reliquis similia, iucunda
+ magis quam necessaria subtilitate.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="23">
+            <p><milestone unit="section" n="85"/><note place="unspecified">init.: cfr. Censorin.
+d. nat. 13, 2.</note><milestone unit="paragraph" n="21" /> Stadium XXV nostros efficit passus, hoc
+est<note place="unspecified">hoc est pedes (passus <hi rend="bold">Ea</hi>) DCXXV <hi rend="italics">del. U13</hi></note> pedes DCXXV. Posidonius non<note place="unspecified">non <hi rend="bold">E</hi>(?)<hi rend="bold">op</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>). <hi rend="italics">om.</hi><hi rend="bold">y</hi><hi rend="italics">rS</hi></note> minus XL stadiorum
+a terra altitudinem esse, in quam<note place="unspecified">quam <hi rend="bold">aopz</hi><hi rend="italics">D.</hi> qua <hi rend="bold">y</hi><hi rend="italics">rv</hi></note> nubila ac venti nubesque
+perveniant<note place="unspecified">perueniant (-iunt <hi rend="bold">y</hi>) <hi rend="italics">ll.</hi><hi rend="bold">yz</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>). proueniunt <hi rend="bold">p.</hi> -iant <hi rend="italics">C</hi></note>, inde purum liquidumque<note place="unspecified">lucidumque <hi rend="bold">y</hi></note> et inperturbatae lucis
+
+<pb xml:id="v.1.p.155"/>
+
+aëra<note place="unspecified">aera <hi rend="bold">FfRTa</hi><hi rend="italics">S.</hi> -rem <hi rend="bold">Ed</hi>(?)<hi rend="bold">op</hi><hi rend="italics">v.</hi> -re <hi rend="bold">y</hi></note>, sed a turbido ad lunam viciens C milia stadiorum<note place="unspecified">centum (<hi rend="italics">pro</hi> centena) <hi rend="italics">ll.v</hi></note>,
+inde ad solem quinquiens miliens, et<note place="unspecified">eo (<hi rend="italics">pro</hi> et) <hi rend="bold">d</hi>(?)<hi rend="bold">pF</hi><hi rend="sup">3</hi><hi rend="italics">va. S</hi>(<hi rend="italics">D</hi>)</note> spatio fieri, ut tam
+inmensa eius magnitudo non exurat terras. plures autem<note place="unspecified">autem nubes <hi rend="italics">va. Brot.</hi>(<hi rend="italics">S</hi>)</note>
+DCCCC<note place="unspecified">DCCC <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">y.</hi> nongentis op<hi rend="bold">E</hi>(?)<hi rend="italics">v. add.</hi> mil.<hi rend="bold">y.</hi>passus <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi>. stadiis <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">va.S</hi></note> in altitudinem nubes subire prodiderunt. inconperta
+ haec et inextricabilia, sed<note place="unspecified">sed <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">inras.</hi><hi rend="bold">ydT</hi><hi rend="italics">S.</hi> sunt <hi rend="bold">Ea.</hi>stam <hi rend="bold">R</hi><hi rend="sup">1</hi>. sunt tam <hi rend="bold">op.</hi> sed tam <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">v. an</hi> sed iam?</note> prodenda, quia<note place="unspecified">quia <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">Ed</hi><hi rend="italics">S.</hi> qua <hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> quae <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi><hi rend="bold">y.</hi> quam <hi rend="bold">op</hi><hi rend="italics">v. cfr. XXX 137. XI 273</hi></note> sunt prodita
+, in quis<note place="unspecified">in quis <hi rend="italics">ll.v.</hi> initis <hi rend="bold">y.</hi> nimis i. quamuis (<hi rend="italics">om.</hi> tamen) <hi rend="bold">p</hi></note> tamen una ratio geometricae collectionis
+numquam fallacis possit non repudiari, si cui libeat altius
+ista persequi, nec ut mensura — id enim velle paene
+dementis otii est —, sed ut tantum aestimatio coniectanti<note place="unspecified">coniectandi <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">G</hi></note>
+constet animo.<milestone unit="section" n="86"/> nam cum CCCLX et fere sex partibus<note place="unspecified">partibus <hi rend="italics">om.</hi><hi rend="bold">FRd</hi><hi rend="sup">1</hi><hi rend="bold">T.</hi><hi rend="italics">huc transpos.</hi>patere circulum per quem meat <hi rend="italics">P</hi></note>
+orbis solis ex circuitu eius patere appareat circulum, per
+quem meat<note place="unspecified">circulum — meat <hi rend="italics">D</hi></note>, semperque dimetiens tertiam partem ambitus
+ettertiae paulo minus septimam colligat, apparet dempta
+eius dimidia, quoniam terra centralis interveniat, sextam
+fere partem huius inmensi spatii, quod<note place="unspecified">quod — spatio <hi rend="italics">om.</hi><hi rend="bold">E</hi><hi rend="sup">1</hi></note> circa terram circuli spatio <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="italics">v.</hi> -tii <hi rend="italics">r</hi>
+solaris animo conprehenditur, inesse altitudinis spatio<note place="unspecified"/>, lunae
+vero duodecimam, quoniam tanto<note place="unspecified">quanto <hi rend="bold">F</hi><hi rend="sup">2</hi></note> breviore quam sol ambitu
+currit.<milestone unit="section" n="87"/> ita fieri eam<note place="unspecified">ferri eam <hi rend="bold">E</hi>(?)<hi rend="italics">va.S</hi></note> in<note place="unspecified">in p<hi rend="italics">v</hi>(<hi rend="italics">D</hi>). <hi rend="italics">om. ll.S</hi></note> medio solis ac terrae. miror<note place="unspecified">miror <hi rend="bold">Eaopz.</hi> mir??? <hi rend="bold">F</hi><hi rend="sup">1</hi>. -rū <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi>(?)<hi rend="bold">d</hi><hi rend="italics">v</hi></note>
+quo procedat inprobitas cordis humani parvolo aliquo invitata
+ successu, sicut in supra dictis occasionem inpudentiae
+ratio largitur. ausique divinare solis ad terrain spatia
+eadem ad<note place="unspecified">ad (<hi rend="italics">pro</hi> in) <hi rend="bold">R</hi>(?)<hi rend="italics">v</hi></note> caelum agunt, quoniam sit medius sol, ut protinus
+ mundi quoque ipsius mensura veniat in digitos.
+quantas enim dimetiens habeat septimas, tantas habere
+circulum<note place="unspecified"><hi rend="italics">an</hi> a <hi rend="italics">delendum?</hi></note> duoetvicesimas, tamquam plane a perpendiculo
+mensura caeli constet.<milestone unit="section" n="88"/> Aegyptia ratio, quam Petosiris
+
+<pb xml:id="v.1.p.156"/>
+
+et Nechepsos<note place="unspecified">nec ipsos <hi rend="bold">a.</hi> Necepsos <hi rend="italics">va.S</hi></note> ostendere, singulas partes in lunari circulo,
+ut dictum est, minimo XXXIII stadiis<note place="unspecified">stadiis <hi rend="bold">Eap</hi><hi rend="italics">v.</hi> -io <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R.</hi>-ios <hi rend="bold">F</hi><hi rend="sup">2</hi>. -iorum <hi rend="bold">d</hi></note> paulo amplius patere<note type="margin" place="unspecified">44</note>
+colligit, in Saturni amplissimo duplum, in solis, quem
+medium esse diximus, utriusque mensurae dimidium. quae<note type="margin" place="unspecified">35</note>
+computatio plurimum habet pudoris, quoniam ad Saturni
+circulum addito signiferi ipsius<note place="unspecified">signiferi circulo ipsius <hi rend="bold">a</hi></note> intervallo nec numerabilis<note place="unspecified">nec numera bilis (muner- <hi rend="bold">F</hi>) <hi rend="bold">FdRa</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). nec innum- p. innum- <hi rend="bold">E</hi>(?)<hi rend="italics">C</hi></note>
+multiplicatio efficitur.</p>
+          </div>
+<!-- [...] -->
+          <div type="textpart" subtype="chapter" n="71">
+            <p><milestone unit="section" n="181"/><note place="unspecified">(14. 15) Beda n. r. 23.</note><milestone unit="paragraph" n="73" /> Ideo nec nox diesque<note place="unspecified"><hi rend="italics">an</hi> diesue?</note>, quamvis<note place="unspecified">quamuis <hi rend="bold">FdRap</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>).
+quaeuis <hi rend="bold">E</hi>(?)<hi rend="italics">C</hi></note> eadem<note place="unspecified">eadem <hi rend="italics">om.</hi><hi rend="bold">a</hi></note>, toto
+orbe simul<note place="unspecified">similis <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">p</hi></note> est, oppositu<note place="unspecified">opposito <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">p</hi></note> globi noctem aut ambitu diem
+adferente. multis hoc cognitum experimentis, in Africa
+Hispaniaque turrium Hannibalis, in Asia vero propter piraticos
+ terrores simili specularum praesidio excitato, in
+quis praenuntios<note place="unspecified">praenuntios <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> -tio??? <hi rend="bold">d</hi><hi rend="sup">1</hi>. -tio ē <hi rend="bold">d</hi><hi rend="sup">2</hi>. -tiatiuos <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="italics">G.</hi> -tia-
+tos <hi rend="italics">v.</hi> pr???n???ciatio sidiosos <hi rend="bold">F</hi><hi rend="sup">2</hi>. praesidio <hi rend="italics">r</hi></note> ignes<note place="unspecified">signis <hi rend="bold">R</hi><hi rend="sup">1</hi>. -ni <hi rend="bold">F</hi><hi rend="sup">1</hi></note> sexta hora diei accensos saepe conpertum
+ est tertia noctis a tergo ultimis visos. eiusdem
+Alexandri cursor Philonides ex Sicyone<note place="unspecified">sitione o. iicyonē <hi rend="bold">F</hi><hi rend="sup">1</hi>. icione <hi rend="bold">a.</hi> -n??? (iic- <hi rend="bold">R</hi><hi rend="sup">1</hi>) <hi rend="bold">R</hi></note> Elin<note place="unspecified">elin <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="italics">G. om.r.</hi> ad helin (elin <hi rend="italics">v</hi>) <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi><hi rend="bold">op</hi><hi rend="italics">v</hi></note> mille et ducenta
+ stadia novem diei confecit horis indeque<note place="unspecified">indeque <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">v.</hi> inde <hi rend="italics">r.om.</hi><hi rend="bold">d</hi></note>, quamvis
+declivi itinere, tertia noctis hora remensus est<note place="unspecified">reuersus est (<hi rend="italics">om.</hi>saepius) <hi rend="bold">opz</hi></note> saepius.
+
+<pb xml:id="v.1.p.197"/>
+
+causa<note place="unspecified">causae <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note>, quod eunti cum sole iter erat, eundem<note place="unspecified">eundemque <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">opz</hi><hi rend="italics">va.G</hi></note> remeans
+obvium contrario praetervertebat<note place="unspecified">p??????uertebat<hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">o</hi><hi rend="italics">va. G</hi></note> occursu. qua de causa
+ad occasum navigantes, quamvis brevissimo die<note place="unspecified">diei <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note>, vincunt<note place="unspecified">iungunt <hi rend="bold">Ea</hi></note>
+spatia nocturnae navigationis, ut solem ipsum comitantes.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="72">
+            <p><milestone unit="section" n="182"/><note place="unspecified">Beda tp. r. 31.</note><note place="unspecified">MCap. VI 595. Beda
+n. r. 48. — (10) cfr. Plin. VI 217. 218.</note> <milestone unit="paragraph" n="74" /> Vasaque horoscopa<note place="unspecified">horoscopa <hi rend="italics">v</hi>(<hi rend="italics">S</hi>).pica <hi rend="italics">J.</hi> -pii <hi rend="italics">Beda.</hi> oroscopia <hi rend="bold">R</hi><hi rend="sup">2</hi>. orospica <hi rend="bold">a.</hi> oro??? <hi rend="bold">R</hi><hi rend="sup">1</hi>. horo-spica <hi rend="bold">dEp</hi><hi rend="italics">H.</hi> horisp- <hi rend="bold">FT</hi></note> non ubique eadem sunt
+usui, in trecenis stadiis aut, ut longissime, in quingenis<note place="unspecified">quingenis <hi rend="italics">U30.</hi> -entis <hi rend="italics">ll.v</hi></note><note place="unspecified"><hi rend="italics">dist.P</hi></note> mutantibus semet<note place="unspecified">semitū (-tā <hi rend="bold">a</hi>) maris <hi rend="bold">Fea</hi></note> umbris solis. itaque umbilici, quem
+gnomonem appellant, umbra in Aegypto meridiano tempore
+aequinoctii die paulo plus quam dimidiam gnomonis mensuram
+ efficit, in urbe Roma nona pars gnomonis deest umbrae
+, in oppido Ancona superest quinta<note place="unspecified">quinta <hi rend="italics">om.</hi><hi rend="bold">a.</hi> (Quinta, decima <hi rend="italics">H</hi>)</note> tricesima, in
+parte Italiae, quae Venetia appellatur, isdem horis umbra
+gnomoni par fit.</p>
+            <p>
+              <milestone unit="section" n="183"/>
+              <note place="unspecified">cfr. Berger
+Eratosth. fragm. p. 124.</note>
+              <note place="unspecified">Beda n. r. 48. — (14) cfr. Plin.
+VI 183. V 59. Strabo I p. 114.— Lucan. II 587.—(20) Plin. VI 171.</note>
+            </p>
+          </div>
+          <div type="textpart" subtype="chapter" n="73">
+            <p> <milestone unit="paragraph" n="75" /> Simili<note place="unspecified">simili quidem <hi rend="italics">Beda</hi></note> modo tradunt in Syene oppido, quod
+est supra<note place="unspecified">super <hi rend="italics">Beda</hi></note> Alexandriam quinque milibus stadium<note place="unspecified">stadio rum <hi rend="bold">E</hi>(?)<hi rend="bold">do</hi><hi rend="italics">va.S</hi>(<hi rend="italics">D</hi>)</note>, solstiti die
+medio nullam umbram iaci puteumque eius experimenti
+gratia factum totum inluminari. ex quo apparere<note place="unspecified">appareret <hi rend="italics">Beda</hi></note> tum<note place="unspecified">tum <hi rend="italics">om.</hi><hi rend="bold">o</hi></note>
+solem illi loco supra verticem esse, quod et in India supra
+flumen Hypasim fieri tempore eodem Onesicritus scribit<note place="unspecified">scripsit <hi rend="bold">d</hi>(<hi rend="italics">Beda</hi>) <hi rend="italics">va. S. cfr. p. 198,11</hi></note>.
+constatque in Berenice urbe Trogodytarum, et inde<note place="unspecified">et inde <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>).unde <hi rend="italics">rS</hi></note> stadiis
+<hi rend="overline">IIII</hi>.DCCCXX in eadem gente Ptolemaide oppido, quod in
+margine Rubri maris ad primos<note place="unspecified">primos <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">dR</hi><hi rend="sup">2</hi><hi rend="bold">o</hi><hi rend="italics">v.</hi> -mum <hi rend="italics">r</hi></note> elephantorum venatus
+conditum est, hoc idem ante solstitium quadragenis quinis
+diebus totidemque postea<note place="unspecified">post (p<hi rend="sup">1</hi><hi rend="bold">F</hi><hi rend="sup">2</hi>) eos<hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">o</hi> (<hi rend="italics">Beda</hi>)</note> fieri, et per eos XC dies in
+
+<pb xml:id="v.1.p.198"/>
+
+meridiem umbras iaci.<milestone unit="section" n="184"/><note place="unspecified">cfr. Strabo I p. 32. II p. 77. Ammian. XXII 15, 31.
+MCap. VI 593. — cfr. —Plin. VI 69.</note> rursus in Merö— insula haec<note place="unspecified">haec <hi rend="italics">om.</hi><hi rend="bold">d</hi><hi rend="sup">1</hi>. quae <hi rend="italics">Beda.</hi> quae est <hi rend="bold">o</hi><hi rend="italics">va.H</hi></note>
+caputque<note place="unspecified">caput quęę<hi rend="bold">F</hi><hi rend="sup">2</hi>. apudque <hi rend="bold">d</hi><hi rend="sup">1</hi>. apud <hi rend="bold">y.</hi> caput <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="bold">o</hi> (<hi rend="italics">Beda</hi>)<hi rend="italics">va.H</hi></note> gentis Aethiopum<note place="unspecified">et quinqueo<hi rend="italics">va. H</hi></note> V milibus stadium<note place="unspecified">stadiorum <hi rend="bold">R</hi> (?) <hi rend="bold">oy</hi><hi rend="italics">va. S</hi></note> a Syene in
+amne Nilo habitatur — bis anno<note place="unspecified">in anno <hi rend="bold">y</hi> (<hi rend="italics">Beda</hi>)</note> absumi umbras, sole
+duodevicesimam tauri partem et quartam decimam leonis
+tunc<note place="unspecified">tunc<hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">D.</hi> hunc <hi rend="italics">r. om.dopv</hi></note> obtinente. in Indiae<note place="unspecified">india <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">va.G</hi>(<hi rend="italics">S</hi>)</note> gente Oretum mons est Maleus
+nomine, iuxta quem umbrae aestate in austrum, hieme<note place="unspecified">hieme ad <hi rend="bold">opy</hi>(<hi rend="italics">Beda</hi>)<hi rend="italics">va.G</hi></note> in
+septentrionem<note place="unspecified">VII triones iaciunt <hi rend="bold">y</hi></note> iaciuntur. quindecim tantum noctibus ibi
+apparet septentrio. in eadem India Patalis, celeberrimo
+portu, sol dexter oritur, umbrae in meridiem cadunt.<milestone unit="section" n="185"/> septentrionem
+<note place="unspecified">septentrionū <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> ibi Alexandro morante adnotatum prima tantum
+parte noctis aspici. Onesicritus, dux eius, scripsit,
+quibus in locis Indiae umbrae non sint, septentrionem
+non conspici, et ea<note place="unspecified">et ea <hi rend="bold">Edop</hi><hi rend="italics">v</hi>(<hi rend="italics">J</hi>). ex ea <hi rend="bold">y.</hi> ea <hi rend="bold">FR</hi><hi rend="sup">2</hi><hi rend="bold">a</hi><hi rend="italics">S.</hi> a <hi rend="bold">R</hi><hi rend="sup">1</hi>. ex eo (<hi rend="italics">Beda</hi>)<hi rend="italics">D</hi><hi rend="sup">2</hi></note> loca appellari ascia, nec horas dinumerari
+<note place="unspecified">denumerari <hi rend="bold">y</hi></note> ibi.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="74">
+            <p> <milestone unit="paragraph" n="76" /> et<note place="unspecified">et <hi rend="bold">FdTE</hi><hi rend="sup">1</hi><hi rend="bold">ay</hi>(<hi rend="italics">Beda</hi>)<hi rend="italics">S.</hi> ex <hi rend="bold">R.</hi> et in <hi rend="bold">op</hi><hi rend="italics">v.</hi>at in <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">C</hi>(<hi rend="italics">D</hi>)</note> tota Trogodytice umbras bis quadrag
+<add>e</add>n<add>is</add><note place="unspecified">XLV <hi rend="bold">Fa.</hi> quadraginta quinque r<hi rend="bold">op</hi><hi rend="italics">v. cfr. p. 197,23</hi></note> quin<add>is</add> diebus in anno Eratosthenes in contrarium
+ cadere prodidit.<milestone unit="section" n="186"/><note place="unspecified">MCap. VI 695.
+Beda tp. r. 31. — cfr. Strabo II p. 133. — Plin. IV 104. Caes.
+BG V 13, 3. cfr. Berger Eratosth. fragm. p. 124.</note></p>
+          </div>
+          <div type="textpart" subtype="chapter" n="75">
+            <p> <milestone unit="paragraph" n="77" /> sic fit, ut vario lucis
+incremento in Meroë longissimus dies XII<note place="unspecified">XV <hi rend="bold">y</hi></note> horas<note place="unspecified">horas <hi rend="italics">om.</hi><hi rend="bold">Ead</hi><hi rend="sup">1</hi><hi rend="bold">Ty</hi></note> aequinoctiales
+ et octo partes unius horae colligat, Alexandriae vero
+XIIII horas<note place="unspecified">XIII horas <hi rend="bold">o</hi></note>, in Italia XV, in Britannia<note place="unspecified">brit tania (-nnica <hi rend="bold">a</hi>) hispania <hi rend="bold">Fra</hi></note> XVII<note place="unspecified">XVIII <hi rend="bold">y</hi></note>, ubi aestate
+lucidae noctes haut dubie<note place="unspecified">dubi <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">R.</hi> -bia<hi rend="bold">d</hi><hi rend="sup">1</hi><hi rend="bold">T.</hi> -bitare <hi rend="italics">D</hi></note> se promittunt<note place="unspecified">fe promittunt <hi rend="italics">ego. cfr. XV 1107.</hi>(<hi rend="italics">X 82</hi>). repromittunt (???e pro- <hi rend="bold">R</hi>) <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">dTRop</hi><hi rend="italics">v.</hi> -itiū . -ittit <hi rend="bold">y.</hi> promunt <hi rend="bold">Ea.</hi>promittunt <hi rend="italics">S.</hi> perm- <hi rend="italics">D</hi></note>, id quod cogit
+ratio credi, solstiti diebus accedente sole propius verticem
+
+<pb xml:id="v.1.p.199"/>
+
+mundi angusto lucis ambitu subiecta terrae continuos dies
+habere senis mensibus noctesque e diverso ad brumam
+remoto.<milestone unit="section" n="187"/><note place="unspecified">Dicuil 7, 7. — (cfr. Diog. Lae. II 1).</note> quod fieri in insula Thyle Pytheas Massiliensis
+scribit<note place="unspecified">qui (quaes <hi rend="bold">F</hi><hi rend="sup">1</hi>) scribit <hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> scribsit <hi rend="bold">y</hi><hi rend="sup">2</hi><hi rend="bold">i.</hi> -psit <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">va.S</hi></note>, sex dierum navigatione<note place="unspecified">nauigationem <hi rend="bold">y</hi></note> in septentrionem<note place="unspecified">septentrionali <hi rend="bold">Fa.</hi> -on??? <hi rend="bold">R</hi><hi rend="sup">1</hi></note> a Britannia
+ distante, quidam<note place="unspecified">quaedam <hi rend="bold">FR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> vero et in Mona, quae distat a Camaloduno
+ Britanniae oppido circiter <hi rend="overline">CC</hi><note place="unspecified">CC milia <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> -libus <hi rend="bold">E</hi> (?)<hi rend="bold">d o</hi><hi rend="italics">v</hi> (<hi rend="italics">J</hi>)</note>, adfirmant.</p>
+          </div>
+<!-- [...] -->
+          <div type="textpart" subtype="chapter" n="108">
+            <p> <milestone unit="paragraph" n="112" /> Pars nostra terrarum, de qua memoro,
+ambienti, ut dictum est, oceano velut innatans<note place="unspecified">innatrans <hi rend="bold">R</hi><hi rend="sup">1</hi>. -ta <hi rend="bold">Ad.</hi> inata <hi rend="bold">y.</hi> maria <hi rend="bold">i</hi></note> longissime<note type="margin" place="unspecified">170</note>
+ab ortu ad occasum<note place="unspecified">ad occasum <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">d</hi>(<hi rend="bold">E?</hi>) <hi rend="italics">C</hi>(<hi rend="italics">item MCap. Dic.</hi>). ab (a??? <hi rend="bold">F</hi><hi rend="sup">1</hi>) occasu
+(-sus <hi rend="bold">R</hi><hi rend="sup">1</hi>) <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">Ra.</hi> et occ- (-ssus <hi rend="bold">A</hi>) <hi rend="bold">Ay.</hi> atq. (et <hi rend="italics">v</hi>) ab occ- <hi rend="bold">p</hi><hi rend="italics">v</hi></note> patet, hoc est ab India ad Herculis
+columnas Gadibus sacratas <hi rend="overline">LXXXV</hi><note place="unspecified">LXXX <hi rend="bold">y.</hi> LXXXVIII <hi rend="bold">R</hi><hi rend="sup">2</hi></note>. <hi rend="overline">LXXVIII</hi><note place="unspecified">LXXVIIII <hi rend="bold">R</hi><hi rend="sup">2</hi>. -VII <hi rend="italics">MCap.</hi>
+LXXV <hi rend="bold">a.</hi> LXX <hi rend="bold">dT.</hi><hi rend="italics">om.</hi><hi rend="bold">p.</hi> LXVIII <hi rend="italics">H coll. § 243 extr.</hi> (<hi rend="italics">numeros hos et seqq. antiquo more primus scripsit D</hi>)</note> p., ut Artemidoro
+ auctori placet, ut vero Isidoro, <hi rend="overline">XCVIII</hi><note place="unspecified"><hi rend="overline">LXCVIII</hi><hi rend="bold">Ay</hi></note>. <hi rend="overline">XVIII</hi><note place="unspecified">LXVIII
+<hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">y</hi></note>.
+Artemidorus adicit<note place="unspecified">adiecit <hi rend="bold">y</hi></note> amplius a Gadibus circuitu Sacri<note place="unspecified">circuitus agri <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">y.</hi> -tu agri <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -tura
+agri <hi rend="bold">R</hi><hi rend="sup">1</hi> (<hi rend="bold">E?</hi>)</note>
+promunturii ad promunturium Artabrum, quo longissime
+frons<note place="unspecified">fons <hi rend="bold">DFR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> procurrat<note place="unspecified">procurat <hi rend="bold">DF</hi><hi rend="sup">1</hi>. -rsat <hi rend="bold">R</hi><hi rend="sup">1</hi>. -rrit
+<hi rend="bold">E</hi>(?)<hi rend="italics">va.S</hi></note> Hispaniae, <hi rend="overline">DCCCCXCI</hi><note place="unspecified"><hi rend="overline">DCCCC</hi>. XC.ID <hi rend="bold">Ay.</hi><hi rend="italics">cfr. D M E p. 2.</hi> -XCI <hi rend="italics">MCap.</hi><hi rend="overline">DCCC</hi>. XC id <hi rend="italics">r.</hi> CCCCXCI. id <hi rend="italics">H</hi></note>. D.<milestone unit="section" n="243"/> mensura<note place="unspecified">mensurae <hi rend="bold">R</hi>(?)<hi rend="bold">p</hi><hi rend="italics">va.D</hi></note> currit
+
+<pb xml:id="v.1.p.225"/>
+
+duplici via: a Gange amne ostioque eius<note place="unspecified">eoum <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">ve MCap.</hi> eum <hi rend="italics">ll</hi></note>, quo se in Eoum
+oceanum effundit, per Indiam Parth<add>y</add>enenque<note place="unspecified">partienenque <hi rend="bold">AR</hi><hi rend="sup">1</hi>. -te-
+nienenque <hi rend="bold">R</hi><hi rend="sup">2</hi>. -thiensemque <hi rend="italics">r.</hi> -thię neque <hi rend="bold">d.</hi> -thiamque <hi rend="bold">y.</hi>
+-tyenemque <hi rend="italics">codd. MCap.</hi></note> ad Myriandrum<note place="unspecified">miriandrum <hi rend="bold">F</hi><hi rend="sup">2</hi>.. -dram <hi rend="bold">y.</hi> mirandum
+<hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note>
+urbem Syriae in Issico sinu positam <hi rend="overline">LII</hi>.<hi rend="overline">XV</hi><note place="unspecified"><hi rend="overline">LIII</hi><hi rend="bold">R.</hi><hi rend="overline">LV</hi><hi rend="bold">dT</hi></note>, inde proxima
+ navigatione Cyprum insulam, Patara Lyciae, Rhodum,
+Astypalaeam in Carpathio<note place="unspecified">carpathio <hi rend="bold">E</hi>(?)<hi rend="italics">v</hi> -tio <hi rend="bold">FRa.</hi> -tro <hi rend="bold">AD</hi> mari <hi rend="bold">R</hi>(?)<hi rend="italics">C.</hi> -ri in <hi rend="italics">rv</hi></note> mari insulam<note place="unspecified">insulam <hi rend="bold">DFEa</hi><hi rend="italics">D.</hi> -la <hi rend="bold">Adep.</hi>
+-las <hi rend="bold">R</hi> (?)<hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v</hi></note>, Taenarum Laconicae
+, Lilybaeum Siciliae, Caralim<note place="unspecified">caralim <hi rend="italics">ll. S.</hi> -lium <hi rend="italics">v.</hi> calarim (<hi rend="italics">B</hi>)<hi rend="italics">C</hi></note> Sardiniae <hi rend="overline">XXI</hi>.<hi rend="overline">XIII</hi><note place="unspecified"><hi rend="overline">XXI</hi>. <hi rend="overline">XIII</hi><hi rend="italics">ego.</hi> XXXIIII <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">y</hi><hi rend="italics">v.</hi> -III <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi> -IIII. L <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">B e MCap.</hi> XXX
+(<hi rend="italics">om.</hi> IIII deinde gades X) <hi rend="italics">r.</hi><hi rend="overline">XXI</hi> -<hi rend="overline">III</hi><hi rend="italics">H</hi></note>,
+deinde Gades<note place="unspecified">deinde gades
+<hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">V.</hi> -de eadem <hi rend="bold">y.</hi> D In.... (<hi rend="italics">reliquis absc.</hi>) <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi></note><hi rend="overline">XII</hi><note place="unspecified"><hi rend="overline">XII</hi> .L
+<hi rend="italics">H.</hi> XII m. L <hi rend="italics">va.B.</hi> XLII. L <hi rend="bold">Ay</hi><hi rend="italics">MCap.</hi> XXII p. L <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi>
+II . L (V. L <hi rend="bold">R</hi>) <hi rend="italics">r.</hi> L e. IIII decies centena et quinquaginta Milia
+pass. <hi rend="bold">E</hi><hi rend="sup">3</hi>(<hi rend="italics">B</hi>)<hi rend="italics">C. cfr. III 84</hi></note> .L???, quae<note place="unspecified">quae <hi rend="italics">om.</hi><hi rend="bold">Ay</hi></note> mensura universa ab Eoo<note place="unspecified">eoo <hi rend="italics">D.</hi> eo <hi rend="italics">ll.v</hi></note> mari
+efficit <hi rend="overline">LXXXV</hi><note place="unspecified">LXXXII <hi rend="bold">R</hi><hi rend="sup">1</hi>. XCV <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi> LXXX <hi rend="bold">y.</hi> XCVIII <hi rend="italics">v a. B</hi></note>.<hi rend="overline">LXXVIII</hi><note place="unspecified">LXXVIII
+<hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">B e MCap.</hi> -VII. L <hi rend="bold">y.</hi> -IIII i. LXVIII <hi rend="italics">r H.</hi> -VIIII <hi rend="bold">p</hi><hi rend="italics">v</hi></note>. <milestone unit="section" n="244"/><note place="unspecified">Agathem. IV 17 (GGm II p. 476). MCap. VI 613.</note> alia via, quae<note place="unspecified">qua <hi rend="bold">y</hi></note> certior <add>e</add>t iniri<note place="unspecified">et iniri <hi rend="italics">ego.</hi> iteneri <hi rend="bold">A.</hi> inirie <hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">Eead</hi><hi rend="sup">2</hi>. -riae <hi rend="bold">F</hi><hi rend="sup">1</hi>. inrie <hi rend="bold">a.</hi> iniri
+<hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="sup">1</hi>. itinere <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="bold">y</hi><hi rend="italics">v</hi></note>
+terreno<note place="unspecified">terreno <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="bold">y</hi><hi rend="italics">v.</hi> -raeno <hi rend="bold">A.</hi> -re (-rę
+<hi rend="bold">DEe</hi>) non <hi rend="italics">r</hi></note> maxime potest<note place="unspecified">potest <hi rend="italics">ll.</hi> patet p<hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v. dist.ego</hi></note>, a Gange ad Eu<add>ph</add>raten amnem
+<hi rend="overline">LI</hi><note place="unspecified">LI <hi rend="italics">om.</hi><hi rend="bold">y.</hi><hi rend="overline">II</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi> L <hi rend="bold">F</hi><hi rend="sup">2</hi>. <hi rend="bold">DF</hi><hi rend="sup">1</hi>. LC <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v</hi></note>.<hi rend="overline">LXIX</hi><note place="unspecified"><hi rend="overline">LXIX</hi><hi rend="italics">H.</hi><hi rend="overline">LXI</hi>.X <hi rend="bold">A.</hi> LXVIII
+<hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg,</hi><hi rend="overline">XIX</hi><hi rend="italics">r.</hi> XXI p<hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">C.</hi> XVIII <hi rend="italics">v. om.</hi><hi rend="bold">y</hi> (<hi rend="italics">item sqq. numeros</hi>)</note>, inde Cappadociae Mazaca <hi rend="overline">CCXLIIII</hi><note place="unspecified">CCXLVII <hi rend="bold">A.</hi><hi rend="overline">CCLXLIIII</hi><hi rend="bold">D</hi><hi rend="sup">1</hi>. <hi rend="overline">CCCXIX</hi><hi rend="italics">H</hi></note>, inde per
+Phrygiam<note place="unspecified">phrygiam <hi rend="bold">E</hi>(?)<hi rend="italics">v.</hi>
+fryg- <hi rend="bold">DF.</hi> frug- <hi rend="bold">A.</hi> frig- <hi rend="italics">r</hi></note>, Cariam, Ephesum <hi rend="overline">CCCCXCVIIII</hi><note place="unspecified"><hi rend="overline">CCCCXCVIIII</hi><hi rend="bold">Ap</hi><hi rend="italics">J.</hi> -<hi rend="overline">XCVIII</hi> (-<hi rend="overline">CXLVIII</hi><hi rend="bold">R</hi>) <hi rend="italics">rv.</hi><hi rend="overline">CCCCXV</hi><hi rend="italics">H</hi></note>, ab Epheso per
+Aeg<add>a</add>eum pelagus Delum <hi rend="overline">CC</hi>, Isthmum <hi rend="overline">CCXII</hi><note place="unspecified"><hi rend="overline">CCXII</hi><hi rend="italics">om.</hi><hi rend="bold">p.</hi> CCCII <hi rend="bold">R</hi></note>.D, inde<note place="unspecified">D inde <hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">dTREa</hi><hi rend="italics">H.</hi> inde <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="italics">D</hi><hi rend="sup">1</hi>. Deinde <hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">v</hi></note> terra<note place="unspecified">terra—226, 1 mari et
+<hi rend="italics">om.</hi><hi rend="bold">y</hi></note><pb xml:id="v.1.p.226"/><note place="unspecified"><hi rend="italics">uncos posui cum D MEp. 3</hi></note>[et Laconico<note place="unspecified">laconico <hi rend="italics">ll.v.</hi> lechaico <hi rend="bold">f</hi>(<hi rend="italics">P</hi>)<hi rend="italics">H.</hi>
+alcyonio <hi rend="italics">J</hi></note> mari] et Corinthiaco sinu Patras<note place="unspecified">patros <hi rend="bold">Ay</hi></note> Peloponnesi<note place="unspecified">peloponensi <hi rend="bold">AE</hi><hi rend="sup">2</hi><hi rend="bold">y.</hi> pol- <hi rend="bold">i.</hi> pell- <hi rend="bold">a.</hi> pelo-
+ponnensessi <hi rend="bold">DF</hi><hi rend="sup">1</hi></note>
+XC<note place="unspecified"><hi rend="overline">XC</hi><hi rend="italics">H ex Agathem. IV 17 coll. Plin.IV 9. 11.</hi><hi rend="overline">CCII</hi>.D <hi rend="italics">ll.v.</hi><hi rend="overline">CII</hi> .D <hi rend="italics">D</hi><hi rend="sup">1</hi></note>, Leucadem <hi rend="overline">LXXXVII</hi><note place="unspecified">LXXXVII.d <hi rend="bold">A</hi><hi rend="italics">H.</hi> -VI.id <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">da.</hi> -VI
+Ad <hi rend="bold">F</hi><hi rend="sup">2</hi>. -III. id <hi rend="bold">R.</hi> -VI-D <hi rend="bold">E</hi>(?)<hi rend="bold">p</hi><hi rend="italics">v</hi></note>. D, Corcyram totidem, Acroceraunia
+ <hi rend="overline"><add>L</add>XXXII</hi><note place="unspecified"><hi rend="overline">LXXXII</hi>.D <hi rend="italics">MGG m II p. 477.</hi>
+CXXXII. D <hi rend="bold">AE</hi>(?)<hi rend="bold">dp</hi><hi rend="italics">v.</hi> -II.id (ad <hi rend="bold">R</hi>) <hi rend="italics">r. cfr. IV 52</hi></note> .D, Brundisium <hi rend="overline">LXXXVII</hi><note place="unspecified"><hi rend="overline">LXXXVII</hi> .d
+<hi rend="bold">AFH.</hi> -VI-id <hi rend="bold">D.</hi> -VI-D <hi rend="italics">rv</hi></note>. D, Romam <hi rend="overline">CCCLX</hi>,
+Alpes usque ad Scingomagum<note place="unspecified">ad Scingomagum <hi rend="italics">H ex Agath. l. l. coll. Strab.p. 179.</hi> ad cinco- <hi rend="bold">A</hi><hi rend="italics">G.</hi> -ngomacū <hi rend="bold">F</hi><hi rend="sup">2</hi>. -neomachum
+<hi rend="bold">Rd.</hi> calcineo- <hi rend="italics">rv</hi></note> vicum <hi rend="overline">DXVIIII</hi><note place="unspecified">DXVIIII <hi rend="bold">AR</hi>(?)<hi rend="italics">H.</hi> -VIII <hi rend="italics">rv</hi></note>, per Galliam
+ad Pyrenaeos montes Illiberim<note place="unspecified">illiberium <hi rend="bold">R</hi><hi rend="sup">1</hi>.
+-birium <hi rend="bold">DFE</hi><hi rend="sup">1</hi><hi rend="bold">ad.</hi> -brium <hi rend="italics">va.B</hi></note><hi rend="overline">CCCCL<add>X</add>VI<add>II</add></hi><note place="unspecified"><hi rend="overline">CCCCLXVIII</hi><hi rend="italics">MGG m II p. 478.</hi>
+-LVI <hi rend="bold">Ad</hi><hi rend="italics">D.</hi><hi rend="overline">CCCCC</hi>. LVI (-LIII <hi rend="bold">R</hi><hi rend="sup">1</hi>) <hi rend="italics">rv.</hi><hi rend="overline">DCCCCXXVII</hi><hi rend="italics">H</hi></note>, ad oceanum
+et Hispaniae oram <hi rend="overline">DCCCXXXI</hi><note place="unspecified">DCCCXXXI <hi rend="italics">D ME p. 3.</hi> -II <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="italics">D</hi><hi rend="sup">1</hi>. CCCXXXII <hi rend="italics">rv.</hi> -I <hi rend="italics">H</hi></note>, traiectu Gadis <hi rend="overline">VII</hi>. D, quae
+mensura Artemidori ratione <hi rend="overline">LXXXIX</hi><note place="unspecified"><hi rend="overline">LXXXIX</hi>.<hi rend="overline">XLV</hi><hi rend="italics">H ex Agath. l. l.</hi> -<hi rend="overline">XCV</hi><hi rend="italics">D</hi><hi rend="sup">1</hi>. <hi rend="overline">LXXX</hi>. <hi rend="overline">LX</hi>.<hi rend="overline">XCV</hi><hi rend="bold">Ay.</hi>
+.... et XCV <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">in marg.</hi><hi rend="overline">LXXX</hi>.<hi rend="overline">IX</hi>.<hi rend="overline">XC</hi><hi rend="italics">r.</hi><hi rend="overline">LXXXVI</hi> (-VII <hi rend="bold">E</hi><hi rend="sup">3</hi>)
+LXXXV <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">C e MCap.</hi></note><hi rend="overline">X<add>L</add>V</hi>efficit.</p>
+            <p><milestone unit="section" n="245"/><note place="unspecified">MCap. VI 614. Dicuil 5, 2. — (227, lsqq.) Agathem.
+IV 18. 19 (GGm II p. 478-481). MCap. VI 615.</note> Latitudo autem terrae a<note place="unspecified">a <hi rend="italics">om.</hi><hi rend="bold">DFEea</hi> (<hi rend="italics">add.</hi><hi rend="bold">E</hi><hi rend="sup">3</hi>)</note> meridiano situ ad septentriones
+<note place="unspecified">septemtrio-
+nem <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va.S</hi></note>, dimidio<note place="unspecified">dimedio <hi rend="bold">Ay.</hi> medio <hi rend="bold">R</hi><hi rend="sup">2</hi></note> fere<note place="unspecified">fere <hi rend="bold">RE</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">v.</hi> -rme <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">a</hi><hi rend="italics">Dic. D</hi><hi rend="sup">1</hi>. feri <hi rend="italics">r.</hi> fieri <hi rend="bold">y</hi></note> min<add>or</add>, <add>Isid</add>oro<note place="unspecified">minor Isidoro <hi rend="italics">ego coll. D MEp. 6.</hi> minoro
+<hi rend="bold">AE</hi><hi rend="sup">2</hi>. -re <hi rend="bold">y.</hi> -rj <hi rend="bold">E</hi><hi rend="sup">3</hi>. minor <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">v. om.</hi><hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">a</hi>(<hi rend="italics">Dic.</hi>). mi <hi rend="italics">r.</hi> Isidoro <hi rend="italics">D</hi><hi rend="sup">1</hi></note> colligit<note place="unspecified">collegit <hi rend="bold">y.</hi> -lligitur <hi rend="bold">RE</hi>(?)<hi rend="italics">v</hi></note><hi rend="overline">LIIII</hi>.<hi rend="overline">LXII</hi><note place="unspecified"><hi rend="overline">LIIII</hi>. <hi rend="overline">LXII</hi> (-LXXII <hi rend="bold">R</hi><hi rend="sup">1</hi>. -LXI <hi rend="bold">i</hi>)
+<hi rend="italics">ll.MCap. v</hi> (<hi rend="italics">D</hi>). <hi rend="overline">XLIIII</hi> . LXXXX mil. <hi rend="italics">H</hi></note>,
+quo palam fit quantum<note place="unspecified">quorum <hi rend="bold">y</hi></note> et hinc vapor abstulerit et illinc<note place="unspecified">et illinc
+<hi rend="bold">Ay</hi>(<hi rend="bold">E?</hi>)<hi rend="italics">v.</hi> ill- <hi rend="italics">r</hi></note>
+rigor<note place="unspecified">liquor <hi rend="bold">DFRE</hi><hi rend="sup">1</hi><hi rend="bold">aT</hi><hi rend="italics">Dic.</hi></note>. neque enim deesse terris arbitror aut non esse<note place="unspecified">aut motis non
+esse et <hi rend="bold">R</hi><hi rend="sup">2</hi></note>
+globi formam, sed inhabitabilia utrimque inconperta<note place="unspecified">incomrepta <hi rend="bold">F</hi><hi rend="sup">1</hi>. -orrepta <hi rend="bold">DE</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -orrupta <hi rend="bold">R</hi><hi rend="sup">1</hi></note> esse.
+
+<pb xml:id="v.1.p.227"/>
+
+haec mensura currit a litore<note place="unspecified">a litore <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">v.</hi> altiore (-rē <hi rend="bold">D</hi><hi rend="sup">1</hi>. -ra <hi rend="bold">R</hi><hi rend="sup">1</hi>) <hi rend="italics">r</hi></note> Aethiopici oceani, qua modo
+habitatur, ad Meroen <hi rend="overline">DCXXV</hi><note place="unspecified"><hi rend="overline">DCXXV</hi>&gt; <hi rend="italics">MGGm II p. 479. cfr. VI 196.</hi> DXXV <hi rend="bold">A.</hi><hi rend="overline">DCCCV </hi> (DCCCCV <hi rend="bold">R</hi>) <hi rend="italics">r.</hi>
+DL mil. <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v.</hi> decies centena mil. <hi rend="italics">H.</hi><hi rend="overline">DCCV</hi><hi rend="italics">D</hi><hi rend="sup">1</hi></note>, inde Alexandriam <hi rend="overline">XII</hi><note place="unspecified"><hi rend="overline">XII</hi><hi rend="bold">R</hi></note>. L???
+Rhodum <hi rend="overline">DLXXXIIII</hi><note place="unspecified"><hi rend="overline">DLXXXIIII</hi> (-III <hi rend="bold">Ad</hi><hi rend="italics">v</hi>) <hi rend="italics">ll. D. cfr. V 132.</hi><hi rend="overline">DLXIII</hi><hi rend="italics">H</hi></note>, Cnidum <hi rend="overline">LXXXVII</hi><note place="unspecified"><hi rend="overline">LXXXVII.</hi> D <hi rend="italics">H.</hi>
+-VI (-III <hi rend="bold">DdT</hi>) D <hi rend="italics">ll. D.</hi> -VI <hi rend="bold">p.</hi> -V. D <hi rend="bold">f.</hi> -IIII. D <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v</hi></note>. D, Coum<note place="unspecified">coum <hi rend="italics">ll. S.</hi>
+con <hi rend="italics">C cum Sabell.</hi> cum <hi rend="italics">v</hi></note><hi rend="overline">XXV</hi>,
+Samum C???, Chium <hi rend="overline">XCIIII</hi><note place="unspecified"><hi rend="overline">LXXXIIII</hi><hi rend="bold">p</hi><hi rend="italics">va.H. cfr. V 136</hi></note>, Mytilenen<note place="unspecified">mitylenen <hi rend="bold">ADF</hi><hi rend="italics">C.</hi> mitil- <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">a</hi><hi rend="italics">Ven.</hi> -lonen <hi rend="bold">R</hi><hi rend="sup">1</hi></note><hi rend="overline">LXV</hi>, Tenedum <hi rend="overline">CXIX</hi><note place="unspecified"><hi rend="overline">CXIX</hi><hi rend="bold">f</hi><hi rend="italics">MGGm l. l.</hi><hi rend="overline">XC</hi>.<hi rend="overline">IX</hi> (-LX <hi rend="bold">A</hi>) <hi rend="italics">11.</hi><hi rend="overline">XLIX</hi>i&gt; <hi rend="italics">D</hi><hi rend="sup">1</hi>. <hi rend="overline">XLIV</hi><hi rend="italics">H.</hi><hi rend="overline">XXVIII</hi><hi rend="italics">C.</hi><hi rend="overline">XXIX</hi><hi rend="italics">v</hi></note>,
+Sigeum promunturium <hi rend="overline">XII</hi>. D, os Ponti <hi rend="overline">CCCXII</hi>. D<note place="unspecified">D <hi rend="italics">om.</hi><hi rend="bold">p</hi></note>, Cara<add>m</add>-
+bin<note place="unspecified">carambin <hi rend="italics">v.</hi> -abin <hi rend="bold">A.</hi> -abim <hi rend="italics">r</hi></note> promunturium <hi rend="overline">CCCL</hi>, os Maeotis<note place="unspecified">maeotidis <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va. D e MCap.</hi> -dos <hi rend="bold">R</hi><hi rend="sup">2</hi>. memis <hi rend="bold">R</hi><hi rend="sup">1</hi></note><hi rend="overline">CCCXII</hi>. D<note place="unspecified">D <hi rend="italics">om.</hi><hi rend="bold">p.</hi> CCCXVI-D <hi rend="bold">A</hi>
+natanais <hi rend="bold">Rad.</hi> -naeis <hi rend="bold">D</hi></note>, ostium Tanais
+ <hi rend="overline">CCLXXV</hi><note place="unspecified"><hi rend="overline">CCLXXV</hi><hi rend="bold">R</hi>(?) <hi rend="italics">H.</hi> -LXV <hi rend="bold">ADEap</hi><hi rend="italics">v.</hi>
+-LXII <hi rend="bold">FfdT.</hi> -LXVI <hi rend="italics">D</hi><hi rend="sup">1</hi>. <hi rend="italics">cfr. IV 78</hi></note>, qui cursus conpendiis maris brevior<note place="unspecified">breuioris <hi rend="bold">R</hi><hi rend="sup">2</hi></note> fieri
+potest <hi rend="overline">LXXIX</hi><note place="unspecified"><hi rend="overline">LXX</hi>.<hi rend="overline">IX</hi><hi rend="italics">ll.
+cfr. MGG m l. l.</hi><hi rend="overline">LXXIIX</hi><hi rend="bold">y.</hi> LXXXI <hi rend="bold">p.</hi> -IX <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v.</hi><hi rend="overline">XXI</hi>. X??? <hi rend="bold">D</hi><hi rend="sup">1</hi>
+(<hi rend="italics">ad sqq. referens</hi>)</note>. <milestone unit="section" n="246"/><note place="unspecified">MCap. VI 616. 614. 616.</note> ab ostio Tanais nihil <add>in</add>modicum<note place="unspecified">nihil inmodicum <hi rend="italics">ego.</hi> nihil mod- <hi rend="italics">ll.v.</hi> nihil-
+dum modi <hi rend="italics">coni.D ME p. 4.</hi> nihil modi quam <hi rend="italics">coni.S.</hi> Nili Cano-
+picum <hi rend="italics">D</hi><hi rend="sup">1</hi></note> diligentissimi
+ auctores fecere<note place="unspecified">facere <hi rend="bold">A</hi></note>. Artemidorus ulteriora inconperta
+existimavit, cum circa Tanain<note place="unspecified">tanais <hi rend="bold">R</hi><hi rend="sup">2</hi>. -im <hi rend="italics">C</hi></note> Sarmatarum gentes<note place="unspecified">gentem <hi rend="bold">y</hi></note> degere
+fateretur ad septentriones versus<note place="unspecified">uersas <hi rend="italics">va. S</hi></note>; Isidorus adiecit <hi rend="overline">XII</hi>.L???<note place="unspecified">XXII-L <hi rend="bold">R</hi></note>
+usque ad Thylen<note place="unspecified">thylen <hi rend="italics">J.</hi> tylen <hi rend="bold">A.</hi> -lin <hi rend="bold">y.</hi>
+thilen <hi rend="bold">F</hi><hi rend="sup">2</hi>. ti- <hi rend="italics">v.</hi> thulen <hi rend="italics">C.</hi> mithelen <hi rend="bold">R.</hi> mitthilenen <hi rend="bold">F</hi><hi rend="sup">1</hi>. mythel- <hi rend="bold">D.</hi>
+mitel- <hi rend="italics">r</hi></note>, quae coniectura divinationis est. ego
+non minore quam proxime<note place="unspecified">proxime dicto (-ta p) <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">v.</hi> -mo dicte (-to <hi rend="bold">R</hi>) <hi rend="italics">r</hi></note> dicto spatio Sarmatarum fines
+nosci intellego. et alioqui<note place="unspecified">alioquin <hi rend="bold">p</hi><hi rend="italics">va.J.</hi> alio <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi>. ali <hi rend="bold">a</hi></note> quantum<note place="unspecified">quintum <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">E</hi><hi rend="sup">1</hi></note> esse debet quod innumerabiles
+ gentes subinde sedem mutantes capiat? unde
+
+<pb xml:id="v.1.p.228"/>
+
+ulteriorem mensuram inhabitabilis plagae multo esse maiorem
+ arbitror. nam et a<note place="unspecified">a <hi rend="italics">om.</hi><hi rend="bold">A</hi><hi rend="sup">1</hi><hi rend="bold">y.</hi> in <hi rend="bold">p</hi></note> Germania inmensas insulas non
+pridem conpertas cognitum<note place="unspecified">cognitas compertum <hi rend="bold">R</hi><hi rend="italics">S.</hi> cōpertas
+conpertas <hi rend="bold">a</hi></note> habeo.</p>
+            <p><milestone unit="section" n="247"/><note place="unspecified">Vitr. I 6, 9. Censorin. d. nat. 13, 2. MCap. VI 596. 609.
+cfr. Berger Eratosth. fragm. p. 121.— (11) cfr. Berger Hipparchi
+geogr. fragm. p. 27.</note> De longitudine ac latitudine haec sunt, quae digna
+memoratu putem. universum autem<note place="unspecified">autem hunc <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va.S</hi></note> circuitum Erato-5
+sthenes, in<note place="unspecified">in <hi rend="italics">om.</hi><hi rend="bold">eap</hi></note> omnium quidem litterarum subtilitate, set<note place="unspecified">set <hi rend="italics">ego.</hi>
+et <hi rend="bold">p</hi><hi rend="italics">v. om. ll. D</hi></note> in<note place="unspecified">in <hi rend="italics">om. p</hi></note>
+hac utique<note place="unspecified">???ui???e <hi rend="bold">F</hi><hi rend="sup">1</hi>. quippe <hi rend="bold">a</hi></note> praeter ceteros<note place="unspecified">ceteras <hi rend="bold">Ay</hi></note> solers, quem cunctis probari
+video, CCLII milium stadiorum prodidit, quae mensura
+Romana conputatione efficit<note place="unspecified">effecit <hi rend="bold">AFRea</hi></note> trecentiens<note place="unspecified">trecenties (tric- <hi rend="bold">y</hi>)
+et <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">y</hi></note> quindeciens centena
+milia passuum: inprobum ausum, verum<note place="unspecified">uero <hi rend="bold">R</hi></note> ita subtili argumentatione
+<note place="unspecified">argumentatione <hi rend="bold">DFdREapz</hi><hi rend="italics">v</hi>(<hi rend="italics">H</hi>). con-
+putat- <hi rend="bold">AR</hi><hi rend="sup">2</hi><hi rend="italics">inmarg.y G</hi></note> conprehensum, ut pudeat non credere. Hipparchus
+, et in coarguendo eo et in reliqua omni<note place="unspecified">omni <hi rend="italics">om.</hi><hi rend="bold">DFR</hi><hi rend="sup">1</hi></note> diligentia
+ mirus, adicit<note place="unspecified">adiecit <hi rend="bold">y</hi></note> stadiorum paulo minus <hi rend="overline">XXVI</hi><note place="unspecified"><hi rend="overline">XXVI</hi><hi rend="bold">ARTy</hi><hi rend="italics">S.</hi><hi rend="overline">XXV</hi><hi rend="italics">rv</hi></note>. <milestone unit="section" n="248"/><note place="unspecified">cfr. Berger Eratosth. fragm. p. 124.</note></p>
+          </div>
+          <div type="textpart" subtype="chapter" n="109">
+            <p> alia
+Dionysodoro<note place="unspecified">dionysodoro <hi rend="bold">E</hi>(?)<hi rend="italics">G.</hi> -siodoro <hi rend="italics">rv</hi></note> fides. neque enim subtraham exemplum
+vanitatis Graecae<note place="unspecified">grecię <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">Eap.</hi> gratie <hi rend="bold">R</hi><hi rend="sup">1</hi></note> maximum. Melius<note place="unspecified">melius <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">dRa</hi><hi rend="italics">v</hi>(<hi rend="italics">G</hi>). aelius <hi rend="bold">A</hi><hi rend="sup">1</hi>.
+cae- <hi rend="bold">A</hi><hi rend="sup">2</hi>. elius <hi rend="bold">F</hi><hi rend="sup">2</hi>. ???el- <hi rend="bold">E</hi><hi rend="sup">1</hi>. Cel- <hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="bold">e.</hi> chius <hi rend="bold">z.</hi> cidius <hi rend="bold">p.</hi> cydnius <hi rend="italics">B</hi></note> hic fuit, geometricae<note place="unspecified">geometriae <hi rend="bold">DFR</hi><hi rend="sup">1</hi>. -ica <hi rend="italics">va.S</hi></note>
+scientia<note place="unspecified">scientiae <hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">R</hi><hi rend="sup">1</hi><hi rend="bold">Ea</hi></note> nobilis<note place="unspecified">nobilis
+<hi rend="italics">om.</hi><hi rend="bold">D</hi></note>; senecta<note place="unspecified">senectā <hi rend="bold">Da.</hi> -tu <hi rend="bold">R</hi></note> diem obiit<note place="unspecified">obit <hi rend="bold">ADF</hi><hi rend="sup">1</hi><hi rend="bold">R</hi></note> in patria<note place="unspecified">patriae <hi rend="bold">A</hi></note>. funus duxere
+ ei<note place="unspecified">et
+(<hi rend="italics">pro</hi> ei) <hi rend="bold">A</hi></note> propinquae, adquas<note place="unspecified">adque <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> atq; <hi rend="bold">D</hi></note> pertinebat hereditas. hae<note place="unspecified">hec <hi rend="bold">a.</hi> heę <hi rend="bold">d.</hi> eae <hi rend="italics">va. S</hi></note>,
+cum secutis diebus iusta<note place="unspecified">iuxta <hi rend="bold">DFR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> peragerent, invenisse dicuntur
+in sepulchre epistulam<note place="unspecified">epistula <hi rend="bold">A</hi></note> Dionysodori<note place="unspecified">dionysidori <hi rend="bold">F.</hi> -siodori <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">va. G</hi></note> nomine ad superos
+scriptam: pervenisse eum a sepulchre ad<note place="unspecified">ab <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> ad <hi rend="bold">R</hi><hi rend="sup">1</hi></note> infimam terram;
+esse<note place="unspecified">esseque <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va S</hi></note> eo stadiorum <hi rend="overline">XLII</hi><note place="unspecified">XLII <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi>
+(<hi rend="bold">RE?</hi>)<hi rend="italics">v.</hi> alii <hi rend="bold">Dad</hi></note>. nec defuere geometrae qui interpretarentur
+
+<pb xml:id="v.1.p.229"/>
+
+, significare epistulam a<note place="unspecified">a <hi rend="italics">om.</hi><hi rend="bold">R</hi></note> medio terrarum orbe<note place="unspecified">orbem <hi rend="bold">D</hi></note>
+missam<note place="unspecified">missa <hi rend="bold">Da</hi></note>, quod<note place="unspecified">quo <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va.D.</hi> quae <hi rend="bold">p</hi></note> deorsum ab summo longissimum esset<note place="unspecified">esse <hi rend="bold">ADFap</hi><hi rend="italics">va. C</hi></note> spatium
+ et idem pilae medium. ex quo consecuta conputatio
+est, ut circuitum<note place="unspecified">circuitu <hi rend="bold">E</hi>(?)<hi rend="italics">va. S</hi> (<hi rend="italics">J</hi>)</note> esse <hi rend="overline">CCLII</hi><note place="unspecified">C???CLII <hi rend="bold">AR</hi><hi rend="sup">2</hi><hi rend="bold">fp</hi>(<hi rend="italics">P</hi>) <hi rend="italics">H.</hi>
+-LV <hi rend="italics">rv</hi></note> stadiorum pronuntiarent<note place="unspecified">pronuntiaret <hi rend="bold">F</hi><hi rend="sup">2</hi></note>.</p>
+            <p><milestone unit="paragraph" n="113" /> Harmonica ratio, quae cogit rerum naturam
+sibi ipsam congruere, addit<note place="unspecified">addita <hi rend="bold">AF</hi><hi rend="sup">2</hi></note> huic mensurae stadiorum<note place="unspecified">stadia <hi rend="italics">va. S</hi></note><hi rend="overline">XII</hi><note place="unspecified"><hi rend="overline">XII</hi><hi rend="bold">z</hi>(<hi rend="italics">P</hi>)<hi rend="italics">H. cfr. § 87.</hi><hi rend="overline">VII</hi><hi rend="italics">ll.v</hi></note> terramque<note place="unspecified">terram <hi rend="bold">A</hi></note> XCVI<note place="unspecified">XCVI <hi rend="bold">DFdR</hi><hi rend="italics">H.</hi><hi rend="overline">XC.</hi> VI
+<hi rend="bold">Eeapl.</hi> XCVI mil. <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">v.</hi><hi rend="overline">XC.V </hi><hi rend="bold">A.</hi> XCV <hi rend="italics">D</hi></note> partem totius mundi facit.</p>
+          </div>
+        </div>
+        <div type="textpart" subtype="book" n="6">
+          <head>C. PLINI SECVNDI</head>
+          <head>NATVRALIS HISTORIAE</head>
+          <head>LIBER VI</head>
+<!-- [...] -->
+          <div type="textpart" subtype="chapter" n="33">
+            <p> Polybius
+ a Gaditano freto longitudinem directo cursu ad os
+Maeotis |<hi rend="overline">XXXIII</hi>|.<hi rend="overline">XXXVII</hi>.D<note place="unspecified">D <hi rend="italics">om.MCap.</hi></note> prodidit, ab eodem initio<note place="unspecified">initio
+<hi rend="bold">DF</hi><hi rend="sup">1</hi><hi rend="bold">dR</hi><hi rend="sup">1</hi><hi rend="bold">a</hi><hi rend="italics">J. add.</hi> ad orientem recto (dire- <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">S</hi>) cursu <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">p</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>)</note>
+Siciliam |<hi rend="overline">XII</hi>|<note place="unspecified"><hi rend="overline">XII.LX.</hi> D <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="italics">va.S</hi></note>.L???, Cretam <hi rend="overline">CCCLXXV</hi><note place="unspecified"><hi rend="overline">CCCCLXXV</hi><hi rend="bold">F</hi><hi rend="sup">s</hi></note>, Rhodum <hi rend="overline">CLXXXVII</hi>.D,
+Chelidonias tantundem, Cyprum <hi rend="overline">CC<add>C</add>XXV</hi><note place="unspecified"><hi rend="overline">CCCXXV</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi><hi rend="sup">2</hi>).
+<hi rend="overline">CCXXV</hi><hi rend="bold">DFdRa</hi><hi rend="italics">S.</hi> -XXII <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">H. cfr. D ME p. 8 n.2</hi></note>, inde Syriae
+Seleuciam Pieriam <hi rend="overline">CXV</hi>, quae computatio efficit |<hi rend="overline">XXIIII</hi>|.<hi rend="overline">XL</hi>.
+<milestone unit="section" n="207"/><note place="unspecified">Agrippa fr. 36 Riese. — (10) MCap. l.l. Marcian. Heracl. I 5
+(GGm I p. 520) Agathem. III 10 (GGm II p. 474).</note>Agrippa hoc idem intervallum a freto Gaditano ad sinum
+Issicum per longitudinem derectam<note place="unspecified">derectam
+<hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">F.</hi> dir- <hi rend="italics">rv</hi></note> |<hi rend="overline">XXXXIIII</hi>|<note place="unspecified"><hi rend="overline">XXIIII</hi><hi rend="overline">XL</hi><hi rend="bold">DFdap</hi><hi rend="italics">D</hi><hi rend="sup">2</hi>. <hi rend="overline">XXIII.XL</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">R</hi>(?)<hi rend="italics">v.cfr. Dl.l.n.3</hi></note>.<hi rend="overline">XL</hi> taxat<note place="unspecified"><hi rend="overline">XXXXIIII</hi>.<hi rend="overline">XL</hi><hi rend="bold">E</hi><hi rend="sup">s</hi></note>,
+in quo haud scio an sit error numeri, quoniam idem a
+Siculo freto Alexandriam cursus<note place="unspecified">cursu <hi rend="bold">FTRap</hi><hi rend="italics">Brot.</hi></note> |<hi rend="overline">XIIII</hi>|.L???<note place="unspecified">XIIII.L
+<hi rend="bold">a.</hi><hi rend="overline">XII</hi>.L <hi rend="bold">E</hi><hi rend="sup">s</hi>(<hi rend="bold">p</hi>)<hi rend="italics">va.S</hi></note> tradidit. universus
+autem circuitus per sinus dictos<note place="unspecified">dictus <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">DF</hi></note> ab eodem exordio colligit
+intra<note place="unspecified">ad (<hi rend="italics">pro</hi> intra)
+<hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">G</hi>(<hi rend="italics">D</hi><hi rend="sup">1</hi>)</note> Maeotim lacum |<hi rend="overline">CLV</hi>|.<hi rend="overline">VIIII</hi><note place="unspecified"><hi rend="overline">CLV</hi>.<hi rend="overline">VIIII</hi><hi rend="italics">D. cfr. ME p. 8.9.</hi><hi rend="overline">CLVIIII</hi><hi rend="bold">DFdRap</hi><hi rend="italics">S.</hi>
+-<hi rend="overline">VII</hi><hi rend="italics">MCap.</hi><hi rend="overline">CLIII</hi><hi rend="bold">E</hi><hi rend="sup">s</hi>. -<hi rend="overline">VI</hi><hi rend="italics">v.</hi> (<hi rend="italics">numeri Agathemeri efficient</hi> |<hi rend="overline">CLV</hi>|.<hi rend="overline">III</hi>)</note>, Artemidorus adicit
+<hi rend="overline">DCCLVI</hi><note place="unspecified"><hi rend="overline">DCCLIII</hi><hi rend="bold">p</hi></note>, idem cum Maeotide<note place="unspecified">meotidem <hi rend="bold">E</hi><hi rend="sup">s</hi></note> |<hi rend="overline">CLXXIII</hi>|<note place="unspecified"><hi rend="overline">CLXXVII</hi><hi rend="bold">p.</hi><hi rend="overline">CLXXXII</hi>.<hi rend="overline">XC</hi><hi rend="italics">MCap.</hi></note>.<hi rend="overline">XC</hi> p. esse tradidit<note place="unspecified"><hi rend="italics">an</hi> tradit?</note>.
+<milestone unit="section" n="208"/><note place="unspecified">(1-4) MCap. VI 703. Die. 3, 3.—</note>haec est mensura inermium et pacata audacia<note place="unspecified">audacta <hi rend="bold">DF.</hi> auda <hi rend="bold">E</hi><hi rend="sup">s</hi></note> fortunam<note place="unspecified">fortuna <hi rend="bold">DFR</hi></note>
+provocantium hominum.</p>
+            <p>Nunc ipsarum partium magnitudo conparabitur<note place="unspecified">conparabit <hi rend="bold">E</hi><hi rend="sup">s</hi>. -retur <hi rend="bold">o</hi></note>, utcumque
+<note place="unspecified">cumque <hi rend="bold">DF</hi></note> difficultatem adferet auctorum diversitas<note place="unspecified">siuersitas <hi rend="bold">DF.</hi>
+diersi- <hi rend="bold">E</hi><hi rend="sup">s</hi></note>, aptissime
+tamen spectabitur ad longitudinem latitudine<note place="unspecified">latitudinē <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">DF</hi></note> addita. est
+
+<pb xml:id="v.1.p.517"/>
+
+ergo<note place="unspecified"><hi rend="italics">lacunam</hi> (<hi rend="italics">a P detectam</hi>) <hi rend="italics">D MEp. 14.15 spplevit his:</hi> |<hi rend="overline">CII</hi>|. <hi rend="overline">LXXI</hi>, latitudo enim ab Arsia per Varum ad
+ostium Rheni |<hi rend="overline">XVI</hi>|.<hi rend="overline">LIII</hi>, longitudo. <hi rend="italics">sed numeri non certi</hi></note> ad hoc praescriptum Europae magnitude .... <hi rend="italics">lon-</hi><hi rend="italics">gitudo</hi><note place="unspecified">longitudo<hi rend="italics">coni.P</hi></note> |<hi rend="overline">LXXX<add>V</add>II</hi>|.<hi rend="overline">XIIII</hi><note place="unspecified">|<hi rend="overline">LXXXVII</hi>|. <hi rend="overline">XIIII</hi><hi rend="italics">ego ex Agath. cfr. IV 121.</hi> |<hi rend="overline">LXXXVI</hi>| XVIII
+<hi rend="italics">D</hi><hi rend="sup">2</hi><hi rend="italics">ME p. 13.</hi><hi rend="overline">LXXXI</hi>.<hi rend="overline">XLVIII</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi><hi rend="sup">1</hi>). <hi rend="overline">LXXII</hi> (-V <hi rend="bold">a</hi>)<hi rend="overline">XI.XCIIII</hi><hi rend="bold">DFa.</hi><hi rend="overline">LXXXII</hi>. <hi rend="overline">XII</hi>. <hi rend="overline">XCIIII</hi><hi rend="bold">RdT.</hi><hi rend="overline">LXXXII</hi>.<hi rend="overline">XCIIII</hi><hi rend="italics">MCap.H</hi></note>. Africae - ut media ex omni
+varietate prodentium sumatur computatio - efficit longitude
+|<hi rend="overline">XXXVII</hi>|<note place="unspecified">XXXVI <hi rend="bold">a</hi></note>.<hi rend="overline">XCVIII</hi><note place="unspecified"><hi rend="overline">XCVIII</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">Salmant.H</hi>(<hi rend="italics">D</hi>). <hi rend="overline">XCIIII</hi><hi rend="italics">r M Cap.S.</hi><hi rend="overline">XLVIII</hi><hi rend="italics">v</hi></note>; latitudo, qua colitur, nusquam <hi rend="overline">CCL</hi> excedit
+<note place="unspecified">a (<hi rend="italics">pro</hi> in) <hi rend="bold">R</hi>(?)<hi rend="italics">va.D</hi></note>.<milestone unit="section" n="209"/><note place="unspecified">Agrippa fr. 37 Riese. — (8-11) MCap. l. l.</note> sed quoniam in Cyrenaica eius parte <hi rend="overline">DCCCCX</hi><note place="unspecified">DCCC.X <hi rend="bold">T.</hi><hi rend="italics">cfr. V 38</hi></note>
+eam fecit Agrippa, deserta eius ad Garamantas usque,
+qua noscebantur, complectens, universa mensura, quae
+veniet in comparationem<note place="unspecified">computationem <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">v a.S</hi>(<hi rend="italics">D</hi>).<hi rend="italics">cfr. p. 516,16 de mendo VIII 132 extr.</hi></note>, |<hi rend="overline">XLVI<add>I</add></hi>|<note place="unspecified"><hi rend="overline">XLVII</hi><hi rend="italics">D ME p. 12.</hi><hi rend="overline">XLVI</hi><hi rend="italics">ll.v.</hi> -III<hi rend="bold">p</hi></note>.<hi rend="overline">VIII</hi> efficit. Asiae longitudo
+ in confesso est L???.<hi rend="overline">XIII</hi>.DCCL<note place="unspecified">|<hi rend="overline">L</hi>|. <hi rend="overline">XIII</hi> DCCL <hi rend="italics">D</hi><hi rend="sup">2</hi><hi rend="italics">l.l. p. 10..</hi><hi rend="overline">LX</hi>. <hi rend="overline">III</hi>.DCCL <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="italics">D</hi><hi rend="sup">1</hi>. <hi rend="overline">LXIII</hi>. <hi rend="overline">DCCL</hi> (L <hi rend="italics">om.</hi><hi rend="bold">R.</hi> CCCL <hi rend="bold">p</hi>) <hi rend="italics">r</hi><hi rend="italics">MCap.v.</hi><hi rend="overline">LXIII</hi>. LXXV <hi rend="italics">H</hi></note>; latitudo sane computetur
+ ab Aethiopico mari Alexandriam iuxta Nilum sitam,
+ut per Meroen et<note place="unspecified">et <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">Dd</hi>(?)<hi rend="italics">v</hi>(<hi rend="italics">D</hi>). et per<hi rend="bold">FTRa</hi><hi rend="italics">S</hi></note> Syenen<note place="unspecified">syenem <hi rend="bold">R.</hi> my- <hi rend="bold">d.</hi> miennē <hi rend="bold">Fa</hi></note> mensura currat, |<hi rend="overline">XVIII</hi>|<note place="unspecified"><hi rend="overline">XVIII</hi>. <hi rend="overline">XXV</hi><hi rend="italics">MCap.</hi></note>.<hi rend="overline">LXXV</hi>.
+<milestone unit="section" n="210"/>apparet ergo Europam<note place="unspecified">europae
+<hi rend="bold">FdR</hi></note> paulo minus dimidia Asiae parte
+maiorem esse quam Asiam<note place="unspecified">asiae <hi rend="bold">FdR</hi></note>, eandem altero tanto et sexta
+parte Africae ampliorem quam Africam. quod si misceantur
+ omnes summae, liquido patebit Europam totius
+terrae tertiam esse partem et octavam paulo amplius,
+Asiam vero quartam et quartam decimam, Africam autem
+quintam<note place="unspecified">africam autem quintam <hi rend="italics">om.</hi><hi rend="bold">FdR</hi><hi rend="sup">1</hi></note> et insuper sexagesimam.</p>
+            <p><milestone unit="section" n="211"/><milestone unit="paragraph" n="39" /> His addemus etiamnum unam Graecae inventionis
+
+<pb xml:id="v.1.p.518"/>
+
+ scientiam<note place="unspecified">sententiam <hi rend="bold">d</hi>(?)<hi rend="italics">va.S</hi>(<hi rend="italics">J</hi>)</note> vel exquisitissimae subtilitatis, ut nihil
+desit in spectando<note place="unspecified">spectato <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o.</hi> -tio<hi rend="bold">p.</hi><hi rend="italics">cfr. Rück 3 p. 247</hi></note> terrarum situ indicatisque regionibus
+noscatur et<note place="unspecified">et <hi rend="italics">om.</hi><hi rend="bold">p</hi></note> cum qua<note place="unspecified">cum qua <hi rend="bold">DFdTRa</hi><hi rend="italics">H</hi> quam <hi rend="bold">E</hi><hi rend="sup">s</hi>.
+que <hi rend="bold">o.</hi> quae <hi rend="bold">p</hi><hi rend="italics">v</hi></note> cuique <add>side</add>rum<note place="unspecified">siderum (<hi rend="italics">vel</hi> caeli) <hi rend="italics">ego.</hi> eorum <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o.</hi> earum <hi rend="bold">p</hi><hi rend="italics">v</hi>(<hi rend="italics">D</hi>).
+<hi rend="italics">om.rS.cfr. XVIII 216.273.II 95. XXXVII 100</hi></note> societas sit sive
+cognatio dierum ac noctium quibusque inter se pares
+umbrae et aequa mundi convexitas. ergo reddetur hoc
+etiam, terraeque<note place="unspecified">terraque
+uniuersa <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="italics">va.H</hi>(<hi rend="italics">D</hi><hi rend="sup">1</hi>).<hi rend="italics">cfr. ind. VI</hi> (<hi rend="italics">38</hi>)</note> universae in membra caeli digerentur<note place="unspecified">digeretur <hi rend="italics">va.H</hi>(<hi rend="italics">D</hi><hi rend="sup">1</hi>)</note>.
+plura sunt<note place="unspecified">sint <hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">FR</hi></note> autem<note place="unspecified">autem o<hi rend="italics">S.</hi> haec <hi rend="italics">ll.</hi> antem haec <hi rend="bold">p</hi><hi rend="italics">v</hi></note> segmenta munrdi, quae nostri circulos
+appellavere, Graeci parallelos.</p>
+          </div>
+          <div type="textpart" subtype="chapter" n="34">
+            <p><milestone unit="section" n="212"/><note place="unspecified"><hi rend="italics">exscripsit</hi> Beda t. r. 33, <hi rend="italics">excerpta in artum contraxit</hi> idem n. r. 47.</note>Principium habet Indiae pars versa ad austrum.
+patet usque Arabiam<note place="unspecified"><hi rend="italics">an</hi> usque
+ad Arabiam?</note> et Rubri maris accolas. continentur
+Gedrosi<note place="unspecified">gedrosie <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o.</hi> cedrosi (caed- <hi rend="bold">F</hi>) <hi rend="italics">r</hi></note>, Carmani<note place="unspecified">carminii
+<hi rend="bold">DF.</hi><hi rend="italics">om.</hi><hi rend="bold">R</hi> naria <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi></note>, Persae, Elymaei, Parthyene, Aria, Susiane,
+Mesopotamia, Seleucia cognominata Babylonia, Arabia ad
+Petras usque, Syria Coele, Pelusium<note place="unspecified">pelusiae <hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">FR</hi></note>, Aegypti inferiora,
+quae Chora<note place="unspecified">cora <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi><hi rend="italics">Beda.</hi> chorani <hi rend="bold">p</hi></note> vocatur, Alexandria<note place="unspecified">alexandriae <hi rend="bold">Ra</hi><hi rend="italics">va.D</hi></note>, Africae maritima<note place="unspecified">africae mauritania <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi></note>, Cyrenaica
+ oppida omnia, Thapsus, Hadrumetum, Clupea<note place="unspecified">Thapsus - Clupea <hi rend="italics">om.</hi><hi rend="bold">o,</hi><hi rend="italics">qui etiam in seqq. plura omisit, quae omnia adnotare non attinet; item in reliquorrum scriptura orthogra-phicas minutias praetermisi</hi></note>, Carthago,
+Vtica, uterque Hippo<note place="unspecified">utraque Hippo <hi rend="italics">Beda va.H</hi>(<hi rend="italics">D</hi><hi rend="sup">2</hi>)</note>, Numidia, Mauretania utraque, Atlanticum
+ mare, columnae Herculis. in hoc caeli circumplexu
+<note place="unspecified">circumflexu <hi rend="bold">p</hi><hi rend="italics">Dal.</hi></note> aequinoctii die medio<note place="unspecified">die medio (-ia <hi rend="italics">Beda v</hi>) <hi rend="bold">RadTo</hi><hi rend="italics">S.</hi>
+-diae medior (-io <hi rend="bold">D</hi><hi rend="sup">2</hi>) <hi rend="bold">DF.</hi> dimidio <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">Ox.</hi></note> umbilicus, quem gnomonem
+vocant<note place="unspecified">quat-
+tuor <hi rend="italics">ll.v. recte</hi> quaternos</note>, VII<note place="unspecified">VII <hi rend="italics">vel</hi> VIII
+<hi rend="italics">codd. Beda</hi></note> pedes longus umbram<note place="unspecified">umbrarum <hi rend="bold">E</hi><hi rend="sup">s</hi></note> non amplius IIII pedes
+longam reddit<note place="unspecified">umbram -
+20 reddit <hi rend="italics">om.</hi><hi rend="bold">R</hi><hi rend="sup">1</hi></note>, noctis vero dieique longissima spatia XIIII
+horas<note place="unspecified">breui <hi rend="bold">E</hi><hi rend="sup">s</hi></note> aequinoctiales habent, brevissima ex contrario X<note place="unspecified">X <hi rend="italics">om.</hi><hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">F</hi><hi rend="sup">1</hi></note>.</p>
+            <pb xml:id="v.1.p.519"/>
+            <p><milestone unit="section" n="213"/>Sequens circulus incipit ab India vergente ad occasum,
+vadit per medios<note place="unspecified">medos <hi rend="bold">FTo</hi><hi rend="italics">Beda</hi></note> Parthos, Persepolim, citima Persidis,
+Arabiam citeriorem, Iudaeam, Libani montis accolas, amplectitur
+ Babylonem, Idumaeam, Samariam, Hierosolyma<note place="unspecified">hierosolimā <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="italics">Beda.</hi> ier- <hi rend="bold">ao.</hi> -ly-
+mam <hi rend="italics">va.S</hi></note>,
+Ascalonem, Iopen<note place="unspecified">iopem <hi rend="bold">p.</hi> ioppen <hi rend="bold">o</hi><hi rend="italics">Beda va.S</hi></note>, Caesaream, Phoenicen<note place="unspecified">phenicē <hi rend="bold">ao.</hi> phoe-
+nices <hi rend="bold">R</hi><hi rend="italics">SJ</hi></note>, Ptolemaidem,
+Sidonem, Tyrum, Berytum, Botr<add>yn</add><note place="unspecified">botryn <hi rend="italics">Bas.</hi> bothrim <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi><hi rend="italics">Beda.</hi> -trim <hi rend="italics">r.</hi> -trin <hi rend="italics">v</hi></note>, Tripolim, Byblum,
+Antiochiam, Laodiceam, Seleuciam, Ciliciae maritima, Cypri
+austrina<note place="unspecified">austrinam <hi rend="bold">E</hi><hi rend="sup">s</hi>. -na austrinam <hi rend="italics">Beda</hi></note>, Cretam, Lilybaeum in Sicilia, septentrionalia<note place="unspecified">septentrionale <hi rend="italics">Beda</hi></note>
+Africae et Numidiae. umbilicus, aequinoctio XXXV<note place="unspecified">XXXII <hi rend="bold">E</hi><hi rend="sup">s</hi></note> pedum,
+umbram XXIIII<note place="unspecified">XXIIII <hi rend="bold">DFdTRp</hi><hi rend="italics">v.</hi> -III <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">ao</hi><hi rend="italics">Beda</hi></note> pedes<note place="unspecified">pedes —11 XIIII <hi rend="italics">om.</hi><hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">FR</hi><hi rend="sup">1</hi></note><note place="unspecified">pedum <hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi></note> longam facit, dies autem noxque
+maxima XIIII horarum aequinoctialium est accedente<note place="unspecified">accedente bis <hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="italics">in ras.R</hi><hi rend="sup">2</hi><hi rend="bold">ao</hi><hi rend="italics">Ox. Beda D.</hi> -te his (iis <hi rend="italics">v</hi>) <hi rend="bold">p</hi><hi rend="italics">v.</hi> -tes bis <hi rend="bold">E</hi><hi rend="sup">s</hi>. -te <hi rend="bold">d</hi>(?)<hi rend="italics">S.</hi>
+-tibus <hi rend="italics">r</hi></note> bis
+quinta parte unius horae.</p>
+            <p><milestone unit="section" n="214"/>Tertius circulus ab Indis Imavo<note place="unspecified">imao <hi rend="italics">B</hi></note> proximis<note place="unspecified">proximus <hi rend="bold">o</hi></note> oritur.
+tendit per Caspias Portas<note place="unspecified">partes <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi></note>, Mediae<note place="unspecified">mediae-
+que <hi rend="bold">op</hi><hi rend="italics">S</hi></note> proxima<note place="unspecified">proxima <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">ao</hi><hi rend="italics">S.</hi> -mas <hi rend="italics">Beda v.</hi> -mae <hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi> -mā
+<hi rend="bold">FdTRp.</hi> -xuma??? <hi rend="bold">D</hi><hi rend="sup">1</hi></note>, Cataoniam<note place="unspecified">cataoniam<hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi><hi rend="italics">Ox. Beda v.</hi> -iae <hi rend="italics">r.</hi> -aioniā <hi rend="bold">a.</hi>
+chaioniam <hi rend="bold">p</hi></note>,
+Cappadociam, Taurum, Amanum, Issum, Cilicias<note place="unspecified">cilias <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="sup">o</hi></note> Portas,
+Solos, Tarsum, Cyprum, Pisidiam, Pamphyliam<note place="unspecified">pamphyliae <hi rend="italics">B</hi></note>, Siden,
+Lycaoniam, Lyciam<note place="unspecified">lyciae <hi rend="italics">B</hi></note>,Patara<note place="unspecified">patara (<hi rend="italics">P</hi>)<hi rend="italics">H.</hi> -ram <hi rend="italics">ll.v</hi>(<hi rend="bold">D</hi><hi rend="sup">2</hi>). -rum <hi rend="italics">Beda. om.o. cfr. II 243</hi></note>, Xanthum, Caunum, Rhodum,
+Coum, Halicarnassum, Cnidum, Dorida, Chium, Delum,
+Cycladas medias, Gythium<note place="unspecified">gythium <hi rend="bold">d</hi>(?)<hi rend="italics">B.</hi> cyth- <hi rend="bold">o</hi><hi rend="italics">Beda.</hi> cynth- <hi rend="bold">p.</hi> scith- <hi rend="bold">R.</hi> cith- <hi rend="italics">v.</hi>
+chiti- <hi rend="bold">DF.</hi> citi-<hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">a</hi></note>, Malean, Argos, Laconicam<note place="unspecified">laconiam <hi rend="bold">R</hi>(?)<hi rend="bold">o</hi><hi rend="italics">va.S.</hi> lachao- <hi rend="bold">p</hi></note>, Elim,
+Olympiam, Messaniam<note place="unspecified">messa-
+niam <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">Ro</hi><hi rend="italics">D</hi><hi rend="sup">2</hi>. -nam <hi rend="italics">r Beda G.</hi> -sseniam <hi rend="italics">v</hi>(<hi rend="italics">H</hi>). -nen <hi rend="italics">L</hi></note> Peloponnesi, Syracusas, Catinam,
+Siliciam mediam<note place="unspecified">me-
+diae <hi rend="bold">E</hi><hi rend="sup">s</hi></note>, Sardiniae austrina, Carteiam<note place="unspecified">carteziam <hi rend="bold">a.</hi> -zam <hi rend="bold">E</hi><hi rend="sup">s</hi>. -egiam <hi rend="italics">Beda. om. o</hi></note>, Gadis<note place="unspecified">gades <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">D</hi>(?)
+<hi rend="italics">v a.S</hi>(<hi rend="italics">D</hi>).<hi rend="italics">om.</hi><hi rend="bold">o</hi></note>.
+gnomonis C unciae<note place="unspecified">C unciae <hi rend="italics">B.</hi> cunctae <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">p</hi><hi rend="italics">v.</hi> -te <hi rend="bold">ao</hi><hi rend="italics">Ox. Beda.</hi>
+cuuniciae (-cie <hi rend="bold">R</hi>) <hi rend="italics">r</hi></note> unmbram LXXVII<note place="unspecified">LXXIIII <hi rend="bold">op.</hi> XXXIIII <hi rend="bold">E</hi><hi rend="sup">s</hi>. -VIII <hi rend="bold">a</hi><hi rend="italics">Beda</hi></note> unciarum faciunt.
+
+<pb xml:id="v.1.p.520"/>
+
+longissimus<note place="unspecified">longisslme <hi rend="bold">Rd.</hi> -mae <hi rend="bold">F</hi><hi rend="sup">1</hi>. -ma <hi rend="bold">F</hi><hi rend="sup">2</hi></note> dies est aequinoctialium horarum XIIII atque
+dimidiae cum tricesima<note place="unspecified">trigesima parte <hi rend="italics">va. S.</hi>
+-ma <hi rend="bold">op</hi></note> unius horae<note place="unspecified">horae <hi rend="italics">ll.v.</hi> horae parte <hi rend="bold">op</hi><hi rend="italics">D</hi><hi rend="sup">2</hi></note>.</p>
+            <p><milestone unit="section" n="215"/>Quarto subiacent circulo<note place="unspecified">circulo <hi rend="italics">om.</hi><hi rend="bold">E</hi><hi rend="sup">s</hi></note> quae sunt ab altero latere
+Imavi<note place="unspecified">Imai <hi rend="italics">B.</hi> intuitu <hi rend="bold">E</hi><hi rend="sup">s</hi></note>, Cappadociae austrina, Galatia<note place="unspecified">galicia <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi></note>, Mysia, Sardis, Zmyrna,
+Sipylus<note place="unspecified">sipalus <hi rend="bold">FR.</hi> sipulus <hi rend="bold">o</hi></note>, Tmolus<note place="unspecified">imolus <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">DF</hi><hi rend="italics">Beda</hi></note> mons, Lydia<note place="unspecified">Lydiae <hi rend="italics">Beda B</hi></note>, Caria, Ionia, Trallis, Colophon,
+Ephesus, Miletus, Chios, Samos, Icarium mare, Cycladum<note place="unspecified">Cyclades <hi rend="italics">Beda va. H</hi></note>
+septentrio<note place="unspecified">septentrionales <hi rend="italics">Beda va.D</hi></note>, Athenae, Megara, Corinthus, Sicyon, Achaia,
+Patrae, Isthmus<note place="unspecified">isthumus <hi rend="bold">F.</hi> istu- <hi rend="bold">o</hi></note>, Epirus, septentrionalia Siciliae, Narbonensis
+Galliae exortiva, Hispaniae maritima a Carthagine Nova
+et inde ad occasum. gnomoni XXI pedum respondent
+umbrae XVI<note place="unspecified">XIII <hi rend="bold">op.</hi> XVII <hi rend="italics">va.H</hi></note> pedum. longissimus dies habet aequinoctiales
+horas XIIII et tertias duas unius horae.</p>
+            <p><milestone unit="section" n="216"/>Quinto continentur segmento ab introitu Caspii maris
+Bactri<note place="unspecified">bactria (-ra <hi rend="italics">L</hi>) <hi rend="italics">Beda va.S</hi></note>, Hiberia, Armenia, Mysia, Phrygia, Hellespontus,
+Troas, Tenedus, Abydos, Scepsis, Ilium, Ida mons, Cyzicum,
+Lampsacum, Sinope, Amisum, Heraclea in Ponto, Paphlagonia
+, Lemnus, Imbrus, Thasus, Cassandria, Thessalia,
+Macedonia, Larisa<note place="unspecified">Larisa-20 Del[phi] <hi rend="italics">om.</hi><hi rend="bold">a</hi></note><note place="unspecified">larissa <hi rend="bold">o</hi><hi rend="italics">Beda va.S</hi></note>, Amphipolis, Thessalonice, Pella, Edesus<note place="unspecified">edessa <hi rend="italics">G</hi></note>,
+Beroea<note place="unspecified">boeotia <hi rend="italics">G.</hi> -ti <hi rend="italics">L</hi></note>, Pharsalia, Carystum, Euboea Boeotum, Chalcis,
+Delphi, Acarnania, Aetolia, Apollonia, Brundisium<note place="unspecified">brundusium <hi rend="bold">o</hi><hi rend="italics">Beda va.L</hi></note>, Tarentum
+, Thurii, Locri, Regium, Lucani, Neapolis, Puteoli,
+Tuscum mare, Corsica, Baliares<note place="unspecified">baleares <hi rend="bold">o</hi><hi rend="italics">va.S</hi></note>, Hispania media. gnomoni<note place="unspecified">gnomonis <hi rend="bold">FdRao</hi><hi rend="italics">S</hi></note>
+septem pedes, umbris sex. magnitudo diei summa horarum
+aequinoctialium XV<note place="unspecified">XII <hi rend="bold">op</hi></note>.</p>
+            <p><milestone unit="section" n="217"/>Sexta comprehensio, qua continetur urbs Roma, amplectitur
+ Caspias gentes, Caucasum, septentrionalia Armeniae,
+Apolloniam supra Rhyndacum<note place="unspecified">rhin-
+dacum <hi rend="bold">a.</hi> rin- <hi rend="bold">op.</hi> harin- <hi rend="bold">FdR</hi></note>, Nicomediam, Nicaeam, Cal<note place="unspecified">calchadonem <hi rend="italics">D.cfr. V 149 sqq.</hi>
+chalchad-<hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">F.</hi> chalchaed-<hi rend="bold">D</hi><hi rend="sup">2</hi>. calced- <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">aop</hi><hi rend="italics">Beda.</hi> chalced-<hi rend="bold">R</hi> (?)<hi rend="italics">v</hi></note>-
+
+<pb xml:id="v.1.p.521"/>
+
+chadonem, Byzantium, Lysimacheam<note place="unspecified">lysimachiam <hi rend="bold">R</hi>(?)<hi rend="italics">va.D</hi></note>, Cherronesum, Melanem
+sinum, Abderam, Samothraciam, Maroneam<note place="unspecified">maroniam <hi rend="bold">FRa</hi></note>, Aenum<note place="unspecified">aenum-3 paeoniam <hi rend="italics">om.</hi><hi rend="bold">DFdR</hi><hi rend="sup">1</hi></note><note place="unspecified">Oenum <hi rend="italics">Beda</hi></note>, Bessicam<note place="unspecified">bessiā <hi rend="bold">aT</hi></note>, Thraciam<note place="unspecified">tra-
+chiam <hi rend="bold">o</hi></note>, Maedicam,<note place="unspecified">maedicam <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="italics">B</hi>(<hi rend="italics">S</hi>). medicam <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">a</hi><hi rend="italics">v</hi>(<hi rend="italics">H</hi>). -iam (<hi rend="italics">Beda</hi>) <hi rend="italics">C.</hi><hi rend="italics">om.</hi><hi rend="bold">o</hi></note> Paeoniam, Illyrios<note place="unspecified">Illyricos <hi rend="italics">Beda. om.</hi><hi rend="bold">a</hi></note>, Durrachium<note place="unspecified">dirrachium <hi rend="bold">a.</hi> dara- <hi rend="bold">F.</hi><hi rend="italics">om.</hi><hi rend="bold">o</hi></note>,
+Canusium, Apuliae extuma, Campaniam, Etruriam, Pisas,
+Lunam, Lucam, Genuam, Liguriam, Antipolim, Massiliam,
+Narbonem, Tarraconem<note place="unspecified">tarraconem <hi rend="bold">Ra</hi><hi rend="italics">v.</hi> terr- <hi rend="italics">r</hi> (<hi rend="italics">item seq.</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">o</hi><hi rend="italics">Beda</hi>)</note>, Hispaniam Tarraconensem mediam et
+inde per Lusitaniam. gnomoni pedes<note place="unspecified">pedes sex <hi rend="bold">o</hi></note> VIII, umbrae VIII. longissima
+ <hi rend="italics">diei</hi><note place="unspecified">diei <hi rend="italics">Beda va. S</hi>(<hi rend="italics">D</hi><hi rend="sup">2</hi>).<hi rend="italics">om.ll.</hi><hi rend="bold">op</hi></note> spatia horarum aequinoctialium<note place="unspecified">equinoctialia <hi rend="bold">o</hi></note> XV<note place="unspecified">XII <hi rend="bold">o.</hi> XVI <hi rend="bold">p</hi></note> addita
+VIIII<note place="unspecified">VIII <hi rend="bold">a</hi></note> parte unius horae aut<note place="unspecified">aut <hi rend="italics">om.</hi><hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">op</hi><hi rend="italics">D</hi><hi rend="sup">2</hi></note>, ut Nigidio placuit, quinta.</p>
+            <p><milestone unit="section" n="218"/>Septima divisio ab altera Caspii maris<note place="unspecified">maris <hi rend="italics">om.</hi><hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">FdR</hi><hi rend="sup">1</hi></note> ora incipit,
+vadit<note place="unspecified">uadit <hi rend="italics">ll.S.</hi> -itque <hi rend="bold">dT</hi><hi rend="italics">Beda H.</hi> caditque <hi rend="italics">v</hi></note> super Callatim, Bosporum, Borysthenen, Tomos<note place="unspecified">stomos <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="italics">Beda v a.B.</hi> stromos <hi rend="bold">DFd.</hi> mons <hi rend="bold">a.</hi> samos <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="italics">ex corr.om.</hi><hi rend="bold">o</hi></note>,
+Thraciae aversa<note place="unspecified">aduersa
+<hi rend="bold">FdTRa.</hi><hi rend="italics">om.o</hi></note>, Triballos, Illyrici reliqua, Hadriaticum
+mare<note place="unspecified">niceciā <hi rend="bold">a.</hi><hi rend="italics">om.</hi><hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">FdR</hi><hi rend="sup">1</hi><hi rend="bold">o.</hi> uicentiam <hi rend="bold">p</hi><hi rend="italics">va.L</hi></note>, Aquileiam, Altinum, Venetiam, Vicetiam, Patavium,
+Veronam, Cremonam, Ravennam, Anconam, Picenum, Marsos,
+Paelignos, Sabinos, Vmbriam, Ariminum, Bononiam, Placentiam
+, Mediolanum omniaque<note place="unspecified">omnia quae <hi rend="bold">op</hi></note> ab<note place="unspecified">ab <hi rend="bold">o</hi><hi rend="italics">Ox. Beda v.om.ll.p</hi></note> Appennino, transque Alpis<note place="unspecified">alpes <hi rend="bold">FRaop</hi><hi rend="italics">v a.S.</hi> (transalpinam <hi rend="italics">Beda</hi>)</note>
+Galliam<note place="unspecified">gallie <hi rend="bold">a</hi></note> Aquitanicam<note place="unspecified">aquitanicam <hi rend="bold">DRd</hi> (?) <hi rend="italics">G.</hi>
+-iam <hi rend="bold">rop</hi><hi rend="italics">Beda v</hi></note>, Viennam, Pyrenaeum, Celtiberiam.
+umbilico XXXV<note place="unspecified">XXXII <hi rend="bold">op</hi></note> pedum<note place="unspecified">pedum <hi rend="italics">om.</hi><hi rend="bold">F</hi></note> umbrae XXXVI<note place="unspecified">XXXIII <hi rend="bold">o</hi></note>, ut tamen in parte
+Venetiae exaequetur<note place="unspecified">exequetur <hi rend="bold">o.</hi> -quitur <hi rend="bold">E</hi><hi rend="sup">s</hi></note> umbra gnomoni. amplissima die<add>i</add><note place="unspecified">diei spatia <hi rend="italics">ego.</hi> dies <hi rend="italics">ll.v</hi></note><hi rend="italics">spatia</hi> horarum aequinoctialium XV<note place="unspecified">XII <hi rend="bold">o</hi></note> et quintarum<note place="unspecified">quartarum <hi rend="bold">p</hi></note> partium
+horae<note place="unspecified">horarum <hi rend="bold">op</hi><hi rend="italics">Beda</hi></note> trium.</p>
+            <p><milestone unit="section" n="219"/>Hactenus antiquorum exacta celebravimus. sequentium
+diligentissimi<note place="unspecified">dili-
+gentissime <hi rend="bold">FdRa</hi></note> quod superest terrarum supra<note place="unspecified">supra <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">D</hi><hi rend="sup">2</hi><hi rend="bold">op</hi><hi rend="italics">Salmant.Ox. Beda</hi>(<hi rend="italics">P</hi>)<hi rend="italics">D. om.rv</hi></note> tribus adsignavere
+
+<pb xml:id="v.1.p.522"/>
+
+<note place="unspecified">octauus a Tanai (<hi rend="italics">Beda</hi>)</note> segmentis<note place="unspecified">tegmentis <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">F</hi></note>, a Tanai per Maeotim<note place="unspecified">meotium <hi rend="bold">o.</hi>
+meocu <hi rend="bold">E</hi><hi rend="sup">s</hi></note> lacum et Sarmatas<note place="unspecified">sarmatis <hi rend="bold">o</hi></note>
+usque Borysthenen atque ita per Dacos<note place="unspecified">dacos <hi rend="italics">ll.o Beda v.</hi> dachos <hi rend="bold">p.</hi> daicos <hi rend="italics">Ox.add.falsa iteratione</hi> pardalos <hi rend="bold">a.</hi> par- <hi rend="bold">DFdT.</hi> -dulos <hi rend="bold">R</hi></note> partemque Germaniae
+, Gallias<note place="unspecified">Gal-
+lias ingreditur (<hi rend="italics">Beda</hi>)</note> oceani litora amplexi, quod esset horarum
+XVI<note place="unspecified">XIII <hi rend="bold">op</hi></note>, alterum per Hyperboreos et Britanniam horarum
+XVII<note place="unspecified">XIIII <hi rend="bold">op</hi></note>, postremum Scythicum a Ripaeis<note place="unspecified">ripalis <hi rend="bold">F.</hi>
+riphaeis <hi rend="italics">Beda v a. S.</hi> -heis <hi rend="bold">aop</hi></note> iugis in Thylen<note place="unspecified">thylen <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">D</hi><hi rend="italics">J.</hi> thilen <hi rend="bold">op</hi><hi rend="italics">v.</hi> tylaen <hi rend="bold">F.</hi>
+tilen <hi rend="bold">Ra.</hi> thulen <hi rend="bold">d</hi>(?) <hi rend="italics">Beda C</hi></note>,
+in quo dies continuarentur<note place="unspecified">continui orientur <hi rend="bold">E</hi><hi rend="sup">s</hi>. -iuntur <hi rend="bold">op.</hi><hi rend="italics">cfr. Rück 3 p. 247</hi></note>, ut diximus, noctesque per<note type="margin" place="unspecified">4, 104</note>
+vices.<milestone unit="section" n="220"/><add>i</add>idem et ante principia quae fecimus posuere circulos
+ duos: primum per insulam<note place="unspecified">insulas <hi rend="bold">FdR</hi></note> Meroen et Ptolemaidem
+in Rubro mari ad elephantorum venatus conditam<note place="unspecified">condita <hi rend="bold">DFR.</hi> -tum <hi rend="bold">E</hi><hi rend="sup">s</hi></note>, ubi
+longissimus dies XII horarum esset dimidia hora amplior,
+secundum per Syenen Aegypti euntem, qui esset horarum
+XIII<note place="unspecified">XIII <hi rend="bold">E</hi><hi rend="sup">s</hi><hi rend="bold">Ra</hi><hi rend="italics">Beda v.</hi> XIIII <hi rend="italics">r</hi><hi rend="bold">p</hi></note>, <add>i</add>idemque singulis dimidia horarum spatia usque ad
+ultimum adiecere circulis.</p>
+            <p>Et hactenus de terris.</p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

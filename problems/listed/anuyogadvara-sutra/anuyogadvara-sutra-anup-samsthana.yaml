@@ -1,0 +1,34 @@
+id: anuyogadvara-sutra-anup-samsthana
+title: Do the non-sequential orders of the six body shapes number 1·2·…·6 less two?
+statement: The number of permutations of 6 items other than the identity and the reversal equals (1·2·3·4·5·6) − 2.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 466
+  note: Composition date of the text (catalog anuyogadvara-sutra). Datta and Singh date it c. 100 BCE; other surveys give 200 BCE-100 CE or the early centuries CE (it is ascribed to Aryaraksita). Fixed at Valabhi (c. 453 or 466 CE). Borderline.
+source:
+  text: anuyogadvara-sutra
+  author: Aryaraksita (traditional)
+  work: Anuyogadvara Sutra (Anuogaddaraim), numbers, measures and infinities
+  locus: sutra 117 (samsthananupurvi), p.208
+  citation: "Anuyogadvara Sutra (Anuogaddaraim), numbers, measures and infinities, sutra 117 (samsthananupurvi), p.208. Edition named in the catalog: Punyavijaya, Muni, Malvania, D. and Bhojak, A. M. (eds.) Nandisuttam and Anuogaddaraim. Jaina-Agama-Series 1. Bombay: Mahavira Jaina Vidyalaya, 1968. Read in anuyogadvara-hemacandra-vrtti.agamodaya-1924.pdf.txt."
+  witness: Manuscripts of the second millennium CE, with the commentaries of Jinadasa (curni), Haribhadra and Maladhari Hemacandra.
+  original: |-
+    | से त पच्छाणुपुव्यी । से कि त अणाणुुव्यी ), २ एआए चेव एगाइआए एशुत्तरि-
+    | आप छगच्छगयाएं सेदीए अन्नमन्नव्भासो seq, से त अणाणुपुठ्वी । से त स-
+  translation: What is the non-sequential order? The mutual multiplication of this same series, beginning with one, increasing by one, reaching six terms, less two.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: number of permutations of n things is n!; removing the forward and reverse orders leaves n!-2 Checked in Lean (OldestOpen.Listed.r3u50.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u50.c28
+  resolution: OldestOpen.Listed.r3u50.c28_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Arrangements are permutations of Fin n; the forward order is the identity, the reverse order Fin.revPerm. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u50.Fidelity.c28_equiv)."

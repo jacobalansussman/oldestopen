@@ -1,0 +1,44 @@
+id: euclid-i-prop-13
+title: "Does a straight line set up on a straight line make two right angles or angles equal to two right angles?"
+statement: |
+  If a straight line BA is set up on a straight line CD at a point B strictly between C and D, with A not on CD, the
+  two angles it makes, CBA and ABD, are together equal to two right angles. This covers both of Euclid's cases: when
+  the two angles are equal, each is right.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.13"
+  citation: "Euclid, Elements I.13, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 13, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν εὐθεῖα ἐπʼ εὐθεῖαν σταθεῖσα γωνίας ποιῇ, ἤτοι δύο ὀρθὰς ἢ δυσὶν ὀρθαῖς ἴσας ποιήσει.
+  translation: |
+    If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is Heath's translation of the enunciation, with the verbs in the present. 'Makes angles' (plural)
+    means two angles at the foot, so the foot lies inside CD and A is off the line.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.13 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid takes from the figure that BA falls inside the right angle CBE (the other case is the same with C and D
+    swapped) and uses betweenness and angle addition he does not state. The Lean proof uses ∠CBD = π.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop13
+  resolution: OldestOpen.Euclid.BookI.Prop13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The Lean conclusion is the sum, which is equivalent to Euclid's disjunction ('either two right angles or angles
+  equal to two right angles'); the literal disjunction and the fact that equal angles are each right are also proved
+  (Prop13_disj, Prop13_right_of_eq).

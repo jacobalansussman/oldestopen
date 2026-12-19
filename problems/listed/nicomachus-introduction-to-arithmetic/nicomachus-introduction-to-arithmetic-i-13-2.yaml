@@ -1,0 +1,53 @@
+id: nicomachus-introduction-to-arithmetic-i-13-2
+title: Does the sieve of Eratosthenes separate the prime odd numbers from the composite?
+statement: "The sieve of I.13: which row members each measurer hits and by which multiple, no number measured by all earlier ones, some escape all, some measured by one only, some by two, the unmeasured are exactly the primes, those measured have parts of other names, and 9 and 25 are prime to each other."
+kind: construction
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.13.2-4 (p.29-34)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.13.2-4 (p.29-34). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    Ἡ δὲ τούτων γένεσις ὑπὸ Ἐρατοσθένους καλεῖται
+
+    κόσκινον, ἐπειδὴ ἀναπεφυρμένους τοὺς περισσοὺς
+    λαβόντες καὶ ἀδιακρίτους ἐξ αὐτῶν τῇ τῆς
+
+     γενέσεως μεθόδῳ ταύτῃ διαχωρίζομεν, ὡς διʼ ὀργάνου
+    ἢ κοσκίνου τινὸς καὶ ἰδίᾳ μὲν τοὺς πρώτους
+    καὶ ἀσυνθέτους, ἰδίᾳ δὲ τοὺς δευτέρους καὶ συνθέτριάδος
+    2. κατʼ αὐτὸ m — 4. κοινῷ μ.] μέτρῳ om. S — 5. ἔτι
+    om. H — μετρῆται C μετρούμενος — τινὶ μ.] μέτρῳ
+    om. C — 8. παρεξεταζόμενος S ἐξεταζ. — εὑρίσκη-
+    ται C — 9. 10. τὸ αὐτὸ om. CS — 10. παρώνυμον S —
+    ἔχειν SH — τοῖν ἁπλ. P — 11. ἑκάτερ G1 ος G2 —
+    15. 16. ἐν τούτῳ om. H
+    XIII. 2. Περὶ τῆς γενέσεως τῶν τρίων τούτων
+    εἰδῶν τοῦ περισσοῦ μ — 19. λαβόντον P λαμβάνοντες
+    S — 21. μὲν G2 ex ἐς
+
+     [pb 30]
+
+     τους, χωρὶς δὲ τοὺς …
+  translation: Set out the odd numbers from 3 in a row; the first, 3, measures those skipping two, by 3, 5, 7, 9 times; 5 those skipping four; 7 those skipping six ... The measurers never all measure the same number, sometimes not even two; some escape every measure, some are measured by one, some by two or more. Those never measured are prime; those measured by one only, by its own quantity, have one part of another name; those by one with another's quantity or by two have more, and are composite. The third kind are those made by a prime measuring by its own quantity, compared with another so made, as 9 and 25, whose common measure is only the unit.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; standard sieve Checked in Lean (OldestOpen.Listed.r3u39.c35_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c35
+  resolution: OldestOpen.Listed.r3u39.c35_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Measured by one with another's quantity' is read as 2j+3 = (2i+3)*c with c > 1, c != 2i+3. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main states the clauses of I.13.2-9 in full; blind only some (R10). A fresh independent statement is still needed."

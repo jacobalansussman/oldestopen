@@ -1,0 +1,40 @@
+id: hero-geometrica-9-1-rule
+title: Does Plato's rule from an even number give a right triangle?
+statement: "For every even n > 2: n² + ((n/2)² − 1)² = ((n/2)² − 1 + 2)²."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 9.1 (p. 220)
+  citation: "Hero of Alexandria (attributed), Geometrica, 9.1 (p. 220). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    15  Die Methode Platons vom rechtwinkligen Dreieck.
+      Wenn verlangt wird, daß du ein rechtwinkliges Dreieck  E
+
+      konstruieren sollst nach Platon von einer geraden Zahl aus,
+      eu du so machen: es sei der Kathete die Zahl 8 gegeben;
+      3x8=4 4x4=16, 16 —1 — 15; so viel die Grund-
+    20 linie. Oruudlinié +2 = 17; gib diese ds i PAPER und
+      die Konstruktion ist möglich.
+  translation: "If you are asked to construct a right-angled triangle according to Plato from an even number, do thus: let the leg be given as 8; half of 8 = 4, 4 × 4 = 16, 16 − 1 = 15, so much the base; base + 2 = 17, the hypotenuse."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (m^2-1)^2 + (2m)^2 = (m^2+1)^2, algebraic identity Checked in Lean (OldestOpen.Listed.r3u52.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c10
+  resolution: OldestOpen.Listed.r3u52.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source adds 2 to the base (17 = 15 + 2), i.e. half the number squared plus one. n = 2 excluded (zero leg). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u52.c10_equiv)."

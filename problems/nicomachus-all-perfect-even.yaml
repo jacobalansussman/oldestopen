@@ -1,0 +1,51 @@
+id: nicomachus-all-perfect-even
+title: Is every perfect number even?
+statement: |
+  Every perfect number is even. Equivalently, no odd number equals the sum of its proper divisors.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: Composition date of the Introduction to Arithmetic (catalog; Robbins 1926 puts Nicomachus's life between the mid-1st and mid-2nd century CE).
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Introduction to Arithmetic
+  locus: "I.16.3"
+  citation: "Nicomachus, Introduction to Arithmetic I.16.3. Greek: R. Hoche (Teubner, 1866), p. 40, lines 20–22. English: M. L. D'Ooge (1926), p. 210."
+  witness: null
+  original: |
+    καὶ παρέπεται αὐτοῖς μίαν παρὰ μίαν εἰς ἑξάδα ἢ ὀγδοάδα καταλήγειν καὶ πάντως εἶναι ἐν ἀρτίοις.
+  translation: |
+    And it is their accompanying characteristic to end alternately in 6 or 8, and always to be even.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Nicomachus states directly that perfect numbers are "always... even" as a class. He reinforces this in I.16.4,
+    claiming that Euclid's rule—which produces only even numbers—generates all perfect numbers, "overlooking none."
+    Although he first introduces perfect numbers as a subdivision of the even numbers (I.14.1), he defines them for
+    any number (I.16.2) and asserts evenness here as a separate property.
+status: open
+lean:
+  statement: OldestOpen.Nicomachus.AllPerfectEven
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The same sentence also says that perfect numbers end alternately in 6 and 8. That is false: the fifth and sixth,
+  33,550,336 and 8,589,869,056, both end in 6. It gets its own entry.
+
+  Hoche's printing reads "νὲ ἀρτίοις", a misprint for "ἐν ἀρτίοις". Manuscripts C, S and H omit ἐν, and S and H
+  read ἀρτίους. The meaning is the same in every reading.
+
+  Euler proved that every even perfect number has the form Euclid gave (Elements IX.36). Whether an odd perfect
+  number exists is open.
+
+  Attribution checked against the page images of Hoche's edition in the December 2026 attribution audit
+  (docs/attribution-audits.md).
+
+  Fidelity check (December 2026): an independent statement was written from the Greek alone, with "perfect" defined
+  from Nicomachus's own words (a number equal to the sum of its parts) instead of Mathlib's definition. Lean proves it
+  equivalent to this entry's statement (OldestOpen.Nicomachus.AllPerfectEven_equiv). The independent grader also
+  graded the attribution word-for-word.

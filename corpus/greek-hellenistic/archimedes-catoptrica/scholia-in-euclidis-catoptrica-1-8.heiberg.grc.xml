@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Scholia in Euclidis catoptrica (scholia vetera)</title>
+                <author xml:lang="lat">Scholia in Euclidem</author>
+                <editor>Johan Ludvig Heiberg</editor>
+                <editor>H. Menge</editor>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig) 2015 - 2017</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg5022.tlg005.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2018</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>I. L. Heiberg</name>
+                                </persName>
+                                <persName>
+                                    <name>H. Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg5022" xml:lang="lat">Scholia in
+                                Euclidem</author>
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <date>1895</date>
+                            </imprint>
+                            <biblScope unit="volume">7</biblScope>
+                        </monogr>
+                        <ref target="http://hdl.handle.net/2027/mdp.39015025979074 ">Hathi
+                            Trust</ref>
+                        <ref target="http://www.archive.org/details/euclidisoperaomn07eucluoft"
+                            >Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="section"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+<!-- Oldest Open excerpt (testimonium for Archimedes, Catoptrica): Scholia in Euclidis Catoptrica 1-8 (Heiberg, Euclidis opera omnia vol. 7, 1895, pp. 347-349), copied verbatim from First1KGreek data/tlg5022/tlg005/tlg5022.tlg005.1st1K-grc1.xml; scholium 7 (p. 348.18-22) gives the proof attributed to Archimedes. The rest of the scholia are omitted. -->
+<!-- source lines 101-165; the ancestor start tags below are copied from the source -->
+<text>
+<body>
+<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg5022.tlg005.1st1K-grc1">
+                <pb n="347"/>
+                <head>CHOLIA IN CATOPTRICA.</head>
+
+                <div type="textpart" subtype="section" n="1">
+                    <p>1. Θεωρουμένου τινὸς ὕψους p. 286, <del status="error">4</del> ἢ πάλιν ἑτέρου
+                        τινὸς σώματος πρὸς ὀρθὰς γωνίας ἱσταμένου τῷ ἐπιπέδῳ, ἐν ᾧ καὶ τὸ ἔνοπτρον
+                        κεῖται.</p>
+                </div>
+                <div type="textpart" subtype="section" n="2">
+                    <p>2. Τῆς σφαίρας p. 286, <del status="error">15</del> εἶπε δὲ τὸ κέντρον τῆς
+                        σφαίρας καὶ οὐ τὸ κέντρον τοῦ ἐνόπτρου, ἐπειδὴ <lb n="5"/> σφαιροειδές ἐστι
+                        τὸ κυρτὸν ἔνοπτρον. ὥσπερ οὖν ἐπὶ τῆς σφαίρας ἔχει, ὅτι, ὅθεν ἂν νοήσῃ τις
+                        ἐπʼ αὐτὴν ἐκβαλλόμενόν τι βάρος ἀπὸ τῆς ἐπιφανείας τῆς σφαίρας, ἐκεῖνο τὸ
+                        βάρος διὰ τοῦ κέντρου ἐλεύσεται· νεύσει γὰρ ἀεὶ φυσικῶς πρὸς τὸ μέσον, καθὰ
+                        καὶ τῷ Θεοδοσίῳ <lb n="10"/> ἀποδέδεικται ἐν τοῖς Σφαιρικοῖς· οὕτω δὴ καὶ
+                        ἐπὶ τοῦ σφαιροειδοῦς ἐνόπτρου ἐὰν πρὸς ὀρθὰς γωνίας ἀπό τινος ὁρωμένου ἀφεθῇ
+                        τις εὐθεῖα, πρὸς τὸ κέντρον τοῦ ἐνόπτρου πεσεῖται.</p>
+                </div>
+                <div type="textpart" subtype="section" n="3">
+                    <p>3. Οὐκέτι ὁρᾶται p. 286, <del status="error">12</del> οὐκοῦν ἐν τοῖς
+                        ἐπιπέδοις <lb n="15"/> ἐνόπτροις ἕκαστον τῶν ὁρωμένων ὁρᾶται κατʼ ἐκεῖνο τὸ
+                        μέρος, καθʼ ὃ σύμπτωσις γίνεται ἐκβαλλομένων τῆς τε ὄψεως καὶ τῆς ἀπὸ τοῦ
+                        ὁρωμένου καθέτου, ὥσπερ ἐπὶ τοῦ ὑποκειμένου ὑποδείγματος τὸ &#8736; <note
+                            type="footnote">1. p. 2. V1 p. 3. V pq.</note>
+                        <note type="footnote">7. αὐτήν] p, αὐτόν V. 8. τι] p, om. V. 9. ἐκεῖνο] V,
+                            ἐκεῖ p. νεύσει] dubium. in V in p. 12. σφαιροειδοῦς] V, σφαιρικοῦ p. 15.
+                            σχόλιον add. m. 2 V. 19. ὑποκειμένου] u. nr. 4. &#8736; τό] V q, δέ
+                            p.</note>
+                        <pb n="348"/> τὸ ὁρώμενον ἔξω δοκεῖ ἔσω ὁρᾶσθαι ἐν τῷ ἐσόπτρῳ κατὰ τὴν
+                        σύμπτωσιν.</p>
+                </div>
+                <div type="textpart" subtype="section" n="4">
+                    <p>4. Τοῦ Ε καταληφθέντοςοὐκέτι ὁρᾶται τὸ ὁρώμενον, <lb n="5"/> ὃ κατὰ μὲν τὸ
+                        ἀληθὲς ἔξω ὁρᾶται τὸ &#8736;, δοκοῦν δὲ ὁρᾶσθαι πρὸς τῇ συμπτώσει.</p>
+                </div>
+                <div type="textpart" subtype="section" n="5">
+                    <p>5. Τοῦ Ε καταληφθέντος οὐκέτι ὁρᾶται τὸ ὁρώμενον, ὅ ἐστι τὸ &#8736;, ὃ κατὰ
+                        μὲν τὸ ἀληθὲς ὁρᾶται <lb n="10"/> πρὸς τῷ τόπῳ τῷ ἀντικρὺ τοῦ Β, φαινόμενον
+                        δὲ πρὸς τῇ συμπτώσει.</p>
+                </div>
+                <div type="textpart" subtype="section" n="6">
+                    <p>6. Οὐκέτι ὁρᾶται p. 286, <del status="error">15</del> οὐκοῦν ἐν τοῖς κυρτοῖς
+                        ἐνόπτροις ἕκαστον τῶν ὁρωμένων ὁρᾶται κατʼ ἐκεῖνο τὸ μέρος, καθʼ ὃ σύμπτωσις
+                        γίνεται ἐκβαλλομένων <lb n="15"/> τῆς τε ὄψεως καὶ τῆς ἀπὸ τοῦ ὁρωμένου ἐπὶ
+                        τὸ κέντρον ἐπιζευγνυμένης εὐθείας.</p>
+                </div>
+                <div type="textpart" subtype="section" n="7">
+                    <p>7. Ὁ δὲ Ἀρχιμήδης οὕτω λέγει, ὅτι ἡ γωνία τῇ Ε ἢ ἴση ἐστὶν ἢ ἐλάττων ἢ
+                        μείζων. ἔστω πρότερον μείζων ἡ τῆς Ε ἐλάττων ἄρα ἡ Ε. ὑποκείσθω οὖν <lb
+                            n="20"/> πάλιν ὄμμα τὸ &#8736;, καὶ ἀπὸ τοῦ ὄμματος πάλιν ἀνακεκλάσθω
+                        ἐπὶ τὸ ὁρώμενον τὸ Β. ἔσται ἄρα ἡ Ε γωνία μείζων τῆς Ζ. ἦν δὲ καὶ ἐλάττων·
+                        ὅπερ ἄτοπον.</p>
+                </div>
+                <div type="textpart" subtype="section" n="8">
+                    <p>8. Ἀλλὰ καὶ ἡ Θ τῇ Λ p. 288, <del status="error">16</del> ἢ ὅτι ἡ κερατοειδὴς
+                        γωνία ἀπάσης ὀξείας γωνίας ἐλάττων ἐστίν, ἢ <note type="footnote">4. V in
+                            mg. inf., pq. 5. V in mg. inf., pq. 6. V pq. 7. Vp (ad prop. 1) (q). 8.
+                            V p (q).</note>
+                        <note type="footnote">5. ὅ] om. q. 12. σχόλιον p, m. 2 V. 18. ἤ (pr.)] m. 2
+                            V. ἢ (sec.)] m. 2. V. ἢ μείζων] m. 2 V. 19. μεῖζον V. 24. ὀξείας] ὀξίας
+                            postea ins. m. 1 V, om. p.</note>
+                        <pb n="349"/> ἐὰν ἀπὸ τοῦ κέντρου ἐπιζεύξωμεν ἐπὶ τὴν ἁρήν, ὅλῃ τῇ ὑπὸ Κ, Λ
+                        ἴση ἔσται ἡ τοῦ ἡμικυκλίου τῇ τοῦ ἡμικυκλίου ἴση ἐφαρμοζομένου. λοιπὴ ἄρα ἡ
+                        Θ τῇ Λ ἴση.</p>
+                </div>
+</div>
+</body>
+</text>
+</TEI>

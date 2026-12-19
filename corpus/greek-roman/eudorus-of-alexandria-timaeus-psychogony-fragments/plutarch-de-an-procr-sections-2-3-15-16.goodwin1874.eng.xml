@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+         	<title>Concerning the procreation of the soul as discoursed in Timaeus</title>
+            <author>Plutarch</author>
+            <editor>William W. Goodwin</editor>
+         	<editor role="translator">John Philips</editor>
+         	<sponsor>Perseus Project, Tufts University</sponsor>
+         	<principal>Gregory Crane</principal>
+         	<respStmt>
+         		<resp>Prepared under the supervision of</resp>
+         		<name>Lisa Cerrato</name>
+         		<name>Rashmi Singhal</name>
+         		<name>Bridget Almas</name>
+         		<name>Angelia Hanhardt</name>
+         	         <name>Michael Konieczny</name>
+         	</respStmt>
+         	<funder n="org:NEH">The National Endowment for the Humanities</funder>
+            <respStmt>
+               <persName>Sophia Elzie</persName>
+               <orgName>Center for Hellenic Studies</orgName>
+               <resp>CTS conversion</resp>
+            </respStmt>
+         </titleStmt>
+      	<publicationStmt>
+      		<publisher>Trustees of Tufts University</publisher>
+      		<pubPlace>Medford, MA</pubPlace>
+      		<authority>Perseus Project</authority>
+      		<date type="release" when="2010-12-13">Perseus 4.0</date>
+      	   <idno type="filename">tlg0007.tlg134.perseus-eng2.xml</idno>
+      	  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+      	</publicationStmt>
+<sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Plutarch</author>
+                  <title>Plutarch's Morals.</title>
+                  <editor>William W. Goodwin</editor>
+                  <imprint>
+                     <pubPlace>Boston</pubPlace>
+                     <publisher>Little, Brown, and Company</publisher>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>Press of John Wilson and Son</publisher>
+                     <date>1874</date>
+                  </imprint>
+                  <biblScope unit="volume">2</biblScope>
+               </monogr>
+            	<ref target="https://archive.org/details/plutarchsmoralst02plutuoft/page/326">The Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      	<editorialDecl><quotation marks="none"/></editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+         <refsDecl n="CTS">
+         	<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+         	   <p>This pointer pattern extracts section.</p>
+         	</cRefPattern>
+            
+         </refsDecl><!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>--><refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+         	<language ident="deu">German</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      	<change who="GRC" when="2006">tagging</change>
+      	<change who="Sophia Elzie" when="2019-07-24">EpiDoc and CTS Conversion</change>
+         <change who="Michael Konieczny" when="2019-12-23">edits</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2">
+      	<div n="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: sections 2-3 and 15-16 of Goodwin's revision of the 'Philips' translation (the same sections as the Greek excerpt, 1012E-1013E and 1019C-1020E), copied line for line from canonical-greekLit data/tlg0007/tlg134/tlg0007.tlg134.perseus-eng2.xml with its teiHeader; only closing tags were added. -->
+         <div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2" type="textpart" n="2"><p rend="indent">Nor does either of the two conjectures require many words of explanation. For the one side pretends that by the mixture of the’ divisible and indivisible substance no other thing is meant than the generation or original of number, seeing that the unit is undividable but multitude is subject to division; however, that out of these is begot number, unity terminating plurality and putting a period to infinity, which they call the unlimited binary. This binary Zaratas, the scholar of Pythagoras, named the mother, but the unit the father of number; and therefore he believed those numbers were the best which approached nearest in resemblance to the unit. Nevertheless, this number cannot be said to be the soul; for it neither has the power to move, neither can it be moved. But the Same and the <pb xml:id="v.2.p.328"/> Other being blended together, of which one is the original of motion and mutation, the other of rest and stability, from these two springs the soul, which is no less active or passive itself to stay or to be stayed, than to move or to be moved.</p> 
+<p rend="indent">But the followers of Crantor, supposing the proper function of the soul to consist in judging of those things which are discernible to the understanding and those which are liable to sense, as also of the differences and similitudes of these things, as well in themselves as in reference one to another, allege the soul to be composed of all, to the end she may have a true knowledge of the whole. Now the things of which the All is composed are fourfold,—the intelligible nature, always immutable and still the same, and the sensitive nature, which is passive and subject to alteration; and also the nature of the Same, and the nature of the Other, in regard the two former in some measure participate also of diversity and identity.</p> </div>
+         <div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2" type="textpart" n="3"><p rend="indent">All these philosophers likewise equally hold that the soul neither derives its beginning from time nor is the product of generation, but that it is endued with several faculties and virtues, into which Plato, as it were, melting and dissolving its substance for contemplation’s sake, supposes it in his discourse to have had its original from procreation and mixture.</p> 
+<p rend="indent">The same was his opinion concerning the world; for he knew it to be uncreated and without end, but not perceiving it so easy to apprehend how the structure was reared, or by what order and government supported, unless by admitting its beginning and the causes thereto concurring, he followed that method to instruct himself. These things being thus generally by them laid down, Eudorus will allow to neither side any share of probability; and indeed to me they both seem to have wandered from the opinion of Plato, if we intend to make the most likely rule our <pb xml:id="v.2.p.329"/> guide,—which is not to advance our own conceits, but to come as close as we can to his sense and meaning. Now as to this same mixture (as they call it) of the intelligible and sensitive substance, no reason appears why it should be more the original of the soul than of any other thing that ye can name. For the whole world itself and every one of its parts pretend to no other composition than of a sensitive and an intelligible substance, of which the one affords matter and foundation, the other form and figure to the whole mass. And then again, whate’er there is of material substance, framed and structured by participation and assimilation of the intelligible nature is not only to be felt but visible to the eye; whenas the soul still soars above the reach of all natural apprehension. Neither did Plato ever assert the soul to be number, but a perpetually self-moving nature, the fountain and principle of motion. Only he embellished and adorned the substance of it with number, proportion, and harmony; as being a subject capable of receiving the most goodly form which those ornaments could produce. So that I cannot believe it to be the same thing to compose the soul according to number, and to affirm the soul to be number itself. Nor can it be said to be harmony because harmoniously composed, as he has clearly demonstrated in his Treatise of the Soul. But plain it is, that those philosophers understood not the meaning of the Same and the Other. For they tell us how the Same contributes rest, the Other motion toward the generation of the soul. Though Plato himself, in his treatise entitled the Sophist, disposes and distinguishes Essence, the Same, the Other, together with Motion and Rest, as being five things altogether differing one from another and void of mutual affinity.</p> </div>
+         <div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2" type="textpart" n="15"><p rend="indent">But since the numbers proposed did not afford space <pb xml:id="v.2.p.343"/> sufficient for the middle intervals, therefore there was a necessity to allow larger bounds for the proportions. And now we are to tell you what those bounds and middle spaces are. And first, concerning the medieties (or mean terms); of which that which equally exceeds and is exceeded by the same number is called arithmetical; the other, which exceeds and is exceeded by the same proportional part of the extremes, is called sub-contrary. Now the extremes and the middle of an arithmetical mediety are 6, 9, 12. For 9 exceeds 6 as it is exceeded by 12, that is to say, by the number three. The extremes and middle of the sub-contrary are 6, 8, 12, where 8 exceeds 6 by 2, and 12 exceeds 8 by 4; yet 2 is equally the third of 6, as 4 is the third of 12. So that in the arithmetical mediety the middle exceeds and is exceeded by the same number; but in the sub-contrary mediety, the middle term wants of one of the extremes, and exceeds the other by the same part of each extreme; for in the first 3 is the third part of the mean; but in the latter 4 and 2 are third parts each of a different extreme. Whence it is called sub-contrary. This they also call harmonic, as being that whose middle and extremes afford the first concords; that is to say, between the highest and lowermost lies the diapason, between the highest and the middle lies the diapente, and between the middle and lowermost lies the fourth or diatessaron. For suppose the highest extreme to be placed at nete and the lowermost at hypate, the middle will fall upon mese, making a fifth to the uppermost extreme, but a fourth to the lowermost. So that nete answers to 12, mese to 8, and hypate to 6.</p> </div>
+         <div subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-eng2" type="textpart" n="16"><p rend="indent">Now the more readily to find out these means Eudorus hath taught us an easy method. For after you have proposed the extremities, if you take the half part of each and add them together, the product shall be the middle, alike in both duple and triple proportions, in arithmetical mediety. <pb xml:id="v.2.p.344"/> But as for sub-contrary mediety, in duple proportion, first having fixed the extremes, take the third part of the lesser and the half of the larger extreme, and the addition of both together shall be the middle; in triple proportion, the half of the lesser and the third part of the larger extreme shall be the mean. As for example, in triple proportion, let 6 be the least extreme, and 18 the biggest; if you take 3 which is the half of 6, and 6 which is the third part of 18, the product by addition will be 9, exceeding and exceeded by the same proportional parts of the extremes. In this manner the mediums are found out; and these are so to be disposed and placed as to fill up the duple and triple intervals. Now of these proposed numbers, some have no middle space, others have not sufficient. Being therefore so augmented that the same proportions may remain, they will afford sufficient space for the aforesaid mediums. To which purpose, instead of a unit they choose the six, as being the first number including in itself a half and third part, and so multiplying all the figures below it and above it by 6, they make sufficient room to receive the mediums, both in double and triple distances, as in the example below:— <!--<figure><head>[see figure on page]</head></figure>--></p> 
+<p rend="indent">Now Plato laid down this for a position, that the intervals of sesquialters, sesquiterces, and sesquioctaves having once arisen from these connections in the first spaces, the Deity filled up all the sesquiterce intervals with sesquioctaves, leaving a part of each, so that the interval left of the part should bear the numerical proportion of 256 to 243.<note resp="editor" place="inline" anchored="true"><title>Timaeus</title>, p. 36 A.</note> From these words of Plato they were constrained to enlarge their numbers and make them bigger. Now there must be two numbers following in order in sesquioctave proportion. <pb xml:id="v.2.p.345"/> But the six does not contain a sesquioctave; and if it should be cut up into parts and the units bruised into fractions, this would strangely perplex the study of these things. Therefore the occasion itself advised multiplication; so that, as in changes in the musical scale, the whole scheme was extended in agreement with the first (or base) number. Eudorus therefore, imitating Crantor, made choice of 384 for his first number, being the product of 64 multiplied by 6; which way of proceeding the number 64 led them to having for its sesquioctave 72. But it is more agreeable to the words of Plato to introduce the half of 384. For the remainder of that will bear a sesquioctave proportion in those numbers which Plato mentions, 256 and 243, if we make use of 192 for the first number. But if the same number be made choice of doubled, the remainder (or leimma) will have the same proportion, but the numbers will be doubled, i.e. 512 and 486. For 256 is in sesquiterce proportion to 192, as 512 to 384. Neither was Crantor’s reduction of the proportions to this number without reason, which made his followers willing to pursue it; in regard that 64 is both the square of the first cube, and the cube of the first square; and being multiplied by 3, the first odd and trigonal, and the first perfect and sesquialter number, it produces 192, which also has its sesquioctave, as we shall demonstrate.</p> </div>
+</div>
+</body>
+</text>
+</TEI>

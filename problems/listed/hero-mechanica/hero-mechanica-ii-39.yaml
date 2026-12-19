@@ -1,0 +1,45 @@
+id: hero-mechanica-ii-39
+title: How much of a weight laid anywhere on a triangle does each vertex support carry?
+statement: For a triangle αβγ, δ on βγ, ε on αδ and weight W>0, loads split as Hero says (δ:α = αε:εδ, γ:β = βδ:γδ) take up W at ε, and they are the only loads that do.
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.39, ed. p. 194
+  citation: "Hero of Alexandria, Mechanics, II.39, ed. p. 194. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    Sei weiter das Dreieck «f gleichmäfsig schwer und 20
+    dick, auf Stützen von gleicher Lage, und sei im Punkte
+    ε irgend ein Gewicht aufgelegt oder aufgehängt, und zwar
+    möge der Punkt ¢ eine ganz beliebige Lage haben, so
+    wollen wir finden, wieviel von dem Gewichte s eine jede
+    der Stützen trägt. Ziehen wir «e und verlängern es nach 25
+    6, teilen das Gewicht in s so, dafs, wenn das Dreieck auf
+    der Linie αβ im Gleichgewicht liegt, sich die Last bei ὃ
+    zur Last bei α verhält, wie die Linie we zur Linie ed.
+    Teilen wir ferner das Gewicht bei à so, dafs By, wenn
+    es aufgehüngt wird, sich in Gleichgewichtslage befindet, 80
+    so verhült sich das Gewicht von y zum Gewichte von f
+    wie die Linie 6d zur Linie yd. …
+  translation: "Let the triangle αβγ be uniform and rest on supports of equal height, and let some weight be laid or hung at ε, in any position whatever; we will find how much of the weight at ε each support carries. Draw αε and produce it to δ; divide the weight at ε so that, the triangle balancing on αβ, the load at δ is to the load at α as αε to εδ. Divide the weight at δ so that βγ hung up is in equilibrium: the weight at γ is to that at β as βδ to γδ. The weight at δ is determined, so the weights at γ, β are determined; the weight at α is determined too; so the weights on the supports are determined."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (lever law) Checked in Lean (OldestOpen.Listed.r3u35.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c20
+  resolution: OldestOpen.Listed.r3u35.c20_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Only the added weight at ε is distributed (as in the text). Support loads are read by force and moment balance. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind states only a necessary condition and restricts ε to the interior though the text says "any position whatever"; main states the answer and its uniqueness (R5). A fresh independent statement is still needed.'

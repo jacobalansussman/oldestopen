@@ -1,0 +1,32 @@
+id: "jiuzhang-suanshu-6-4-steps"
+title: "Working: Six counties with given taxpayers, grain prices, wages and distances deliver 60000 hu to county A; 6 …"
+statement: "Each of these steps, as the text states it, holds: (1) 乙 致一斛之費 [((50+70)*70/(50*70)+2)*6*10/25+18 = 2856/100] (VI.4); (2) 丙 [((50+70)*140/(50*70)+2)*6*5/25+16 = 2416/100] (VI.4); (3) 丁 [((50+70)*175/(50*70)+2)*6*5/25+14 = 236/10] (VI.4); (4) 戊 [((50+70)*210/(50*70)+2)*6*5/25+12 = 2304/100] (VI.4); (5) 己 [((50+70)*280/(50*70)+2)*6*5/25+10 = 2392/100] (VI.4); (6) 衰 甲42 乙24 [42000/20 / (34272/(2856/100)) = 42/24] (VI.4); (7) 甲縣一萬八千九百四十七斛一百三十三分斛之四十九 [60000*42/133 = 18947+49/133] (VI.4); (8) 乙縣一萬八百二十七斛一百三十三分斛之九 [60000*24/133 = 10827+9/133] (VI.4); (9) 丙縣七千二百一十八斛一百三十三分斛之六 [60000*16/133 = 7218+6/133] (VI.4); (10) 丁縣六千七百六十六斛一百三十三分斛之一百二十二 [60000*15/133 = 6766+122/133] (VI.4); (11) 戊縣九千二十二斛一百三十三分斛之七十四 [60000*20/133 = 9022+74/133] (VI.4)."
+kind: "yes-no"
+date:
+  earliest: -200
+  latest: 179
+  note: "Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: \"its latest stage being from the 1st century CE\") …"
+source:
+  text: "jiuzhang-suanshu"
+  author: null
+  work: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)"
+  locus: "VI.4"
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VI.4. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: "Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues."
+  original: "今有均賦粟甲縣四萬二千算粟一斛二十傭\n[Page 0391/56]\n價一日一錢自輸其縣乙縣三萬四千二百七\n十二算粟一斛十八傭價一日十錢到輸所七\n十里丙縣一萬九千三百二十八算粟一斛十\n六傭價一日五錢到輸所一百四十里丁縣一\n萬七千七百算粟一斛十四傭價一日五錢到\n輸所一百七十五里戊縣二萬三千四十算粟\n一斛十二傭價一日五錢到輸所二百一十里\n已縣一萬九千一百三十六算粟一斛一十傭\n價一日五錢到輸所二百八十里凡六縣賦粟\n[Page 0391/57]\n六萬斛皆輸甲縣六人共車車載二十五斛重\n車日行五十里空車日行七十里載輸之間各\n一日粟有貴賤傭各别價以算出錢令費勞等\n問縣各粟幾何\n　　　　荅曰\n　　　　甲縣一萬八千九百四十七斛一百\n　　　　三十三分斛之四十九\n　　　　乙縣一萬八百二十七斛一百三十\n　　　　三分斛之九\n[Page 0391/58]\n　　　　丙縣七千二百一十八斛一百三十\n　　　　三分斛之六\n　　　　丁縣六千七百六十六斛一百三十\n　　　　三分斛之一百二十二\n　　　　戊縣九千二十二斛一百三十三分\n　　　　斛之七十四\n　　　　己縣七千二百一十八斛一百三十\n　　　　三分斛之六"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.JiuzhangSuanshu.r219_steps_true)."
+  year: null
+  note: "Problem: Six counties with given taxpayers, grain prices, wages and distances deliver 60000 hu to county A; 6 men per cart of 25 hu, loaded 50 li a day, empty 70, a day each for loading and unloading. Answer: 18947 49/133, 10827 9/133, 7218 6/133, 6766 122/133, 9022 74/133, 7218 6/133 hu."
+lean:
+  statement: "OldestOpen.Calc.JiuzhangSuanshu.r219_steps"
+  resolution: "OldestOpen.Calc.JiuzhangSuanshu.r219_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: hu; weights 42, 24, 16, 15, 20, 16 (given in the commentary, computed here from the rule) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

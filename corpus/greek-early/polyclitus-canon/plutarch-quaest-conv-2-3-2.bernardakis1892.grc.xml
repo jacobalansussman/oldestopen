@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+<title xml:lang="grc">Συμποσιακῶν προβλημάτων βιβλία</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+<name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+<respStmt>
+<persName>Lucy Parr</persName>
+<orgName>Center for Hellenic Studies</orgName>
+<resp>CTS conversion</resp>
+</respStmt>
+         </titleStmt>
+         <publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg112.perseus-grc2.xml</idno>
+           <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+         </publicationStmt>
+         <sourceDesc>
+<biblStruct>
+<monogr>
+   <author>Plutarch</author>
+   <title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+   <imprint>
+      <pubPlace>Leipzig</pubPlace>
+      <publisher>Teubner</publisher>
+      <date>1892</date>
+   </imprint>
+   <biblScope unit="volume">4</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia04plut/page/n61">The Internet Archive</ref>
+</biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+<quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+         </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+         <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book, chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="RS" when="2010-05">tagged and parsed</change>
+         <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plutarch, Quaestiones convivales II.3 (whether the hen or the egg came first), section 2 (Moralia 636a-e), with Polyclitus's saying that the work is hardest when the clay is at the nail (636c), copied verbatim (header, chapter head and markup unchanged) from canonical-greekLit data/tlg0007/tlg112/tlg0007.tlg112.perseus-grc2.xml; the start tags of the book-2 and chapter-3 divs are copied and their closing tags added; the rest of the work is omitted. -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" n="2">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:2" n="3">
+   <head> Πότερον ἡ ὄρνις πρότερον ἢ τὸ ᾠὸν ἐγένετο.</head>
+   
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:2.3" n="2"><p rend="indent"><milestone unit="stephpage" xml:id="stephpage-636a" n="636a"/> ἐκ δὲ τούτου τὸ ἄπορον καὶ πολλὰ πράγματα τοῖς ζητητικοῖς παρέχον εἰς μέσον εἷλκε πρόβλημα περὶ τοῦ ᾠοῦ καὶ τῆς ὄρνιθος, ὁπότερον γένοιτο <milestone unit="tlnum" n="10"/> πρότερον αὐτῶν. καὶ Σύλλας μὲν ὁ ἑταῖρος εἰπὼν ὅτι μικρῷ προβλήματι καθάπερ ὀργάνῳ μέγα καὶ βαρὺ σαλεύομεν τὸ περὶ τῆς τοῦ κόσμου<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τῆς τοῦ κόσμου</foreign> W: <foreign xml:lang="grc">τοῦ κόσμου τῆς</foreign> libri. <foreign xml:lang="grc">τοῦ κόσμου καὶ τῆς</foreign> Doehnerus</note> γενέσεως, ἀπηγόρευσε. τοῦ δʼ Ἀλεξάνδρου τῆς ζητήσεως ὡς μηδὲν προσφυὲς φερούσης καταγελάσαντος, ὁ γαμβρὸς <milestone unit="tlnum" n="15"/> ἡμῶν Φίρμος <q>ἐμοὶ τοίνυν</q> ἔφη <q>χρῆσον ἐν τῷ παρόντι τὰς ἀτόμους<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. R: <foreign xml:lang="grc">τοῖς ἀτόμοις</foreign></note>. εἰ γὰρ τὰ μικρὰ δεῖ στοιχεῖα <milestone unit="stephpage" xml:id="stephpage-636b" n="636b"/> τῶν μεγάλων ἀρχὰς ὑποτίθεσθαι, πρῶτον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">πρότερον</foreign> R</note> εἰκὸς ἐστι τὸ ᾠὸν γεγονέναι τῆς ὄρνιθος· ἔστι γὰρ καὶ ἁπλοῦν, ὡς ἐν αἰσθητοῖς· ποικίλον δὲ καὶ μεμιγμένον <milestone unit="tlnum" n="20"/> μᾶλλον ἡ ὄρνις. καθόλου δʼ ἡ μὲν ἀρχὴ πρῶτον ἀρχὴ δὲ τὸ σπέρμα, τὸ δʼ ᾠὸν σπέρματος; μὲν πλέον ζῴου δὲ μικρότερον. ὡς γὰρ ἡ προκοπὴ μέσον εὐφυΐας εἶναι δοκεῖ καὶ ἀρετῆς, οὕτω τὸ ᾠὸν προκοπὴ τίς ἐστι τῆς φύσεως ἐπὶ τὸ ἔμψυχον ἀπὸ <milestone unit="tlnum" n="25"/> τοῦ σπέρματος πορευομένης. ἔτι δʼ, ὥσπερ ἐν τῷ ζῴῳ πρῶτα γίγνεσθαι λέγουσιν ἀρτηρίας καὶ <pb xml:id="v.4.p.70"/> φλέβας, οὕτω λόγον ἔχει καὶ τοῦ ζῴου τὸ ᾠὸν γεγονέναι πρῶτον, ὡς περιέχον ἐμπεριεχομένου<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. Turnebus: <foreign xml:lang="grc">ἐν περιεχομένῳ</foreign></note>. καὶ γὰρ αἱ <milestone unit="stephpage" xml:id="stephpage-636c" n="636c"/> τέχναι πρῶτον ἀτύπωτα καὶ ἄμορφα πλάττουσιν, εἶθʼ ὕστερον ἕκαστα τοῖς εἴδεσι διαρθροῦσιν ᾕ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ᾕ</foreign>] <foreign xml:lang="grc">ἢ</foreign> mei</note> Πολύκλειτος <milestone unit="tlnum" n="5"/> ὁ πλάστης εἶπε χαλεπώτατον εἶναι τοὔργον<note xml:lang="lat" resp="editor" place="inline" anchored="true">*: <foreign xml:lang="grc">τὸ ἔργον</foreign></note>, ὅταν ἐν ὄνυχι ὁ πηλὸς γένηται. διὸ καὶ τῇ φύσει τὸ πρῶτον εἰκός ἐστιν ἀτρέμα κινούσῃ τὴν ὕλην ἀργοτέραν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἀγρότερον</foreign> R</note> ὑπακούειν, τύπους ἀμόρφους καὶ ἀορίστους ἐκφέρουσαν ὥσπερ τὰ ᾠά· μορφουμένων <milestone unit="tlnum" n="10"/> δὲ τούτων καὶ διαχαρασσομένων, ὕστερον ἐνδημιουργεῖσθαι<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐκδημιουργεῖσθαι</foreign> idem</note> τὸ ζῷον. ὡς δὲ κάμπη γίγνεται τὸ πρῶτον, εἶτʼ ἐκπαγεῖσα διὰ ξηρότητα καὶ περιρραγεῖσα ἕτερον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἕτερον</foreign>] <foreign xml:lang="grc">ἔντομον</foreign> W. <foreign xml:lang="grc">ἕτερόν τι</foreign> Doehnerus <foreign xml:lang="grc">πτερωτὸν ἐξ αὑτῆς</foreign>?</note> πτερωθὲν διʼ αὑτῆς τὴν καλουμένην ψυχὴν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ψυχὴν</foreign>] <foreign xml:lang="grc">νύμφην</foreign> Leonicus</note><milestone unit="stephpage" xml:id="stephpage-636d" n="636d"/> μεθίησι, τὸν αὐτὸν τρόπον ἐνταῦθα προϋφίσταται <milestone unit="tlnum" n="15"/> τὸ ᾠὸν οἷον ὕλη τῆς γενέσεως. ἀνάγκη γὰρ ἐν πάσῃ μεταβολῇ πρότερον εἶναι τοῦ μεταβάλλοντος τὸ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τὸ</foreign> M</note> ἐξ οὗ μετέβαλε. σκόπει δʼ ὅτι σκνῖπες ἐν δένδρῳ καὶ τερηδόνες ἐμφύονται ξύλῳ κατὰ σῆψιν ὑγρότητος ἢ πέψιν· ὧν οὐδεὶς ἂν ἀξιώσειεν μὴ προϋποκεῖσθαι <milestone unit="tlnum" n="20"/> μηδὲ πρεσβύτερον εἶναι φύσει τὸ γεννῶν. ἡ γὰρ ὕλη λόγον ἔχει πρὸς τὰ γιγνόμενα μητρὸς ὥς φησι Πλάτων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Πλάτων</foreign>] <title>Tim.</title> p. 52d</note> καὶ τιθήνης ὕλη δὲ πᾶν, ἐξ οὗ σύστασιν ἔχει τὸ γεννώμενον <q>τὸ δʼ ἐπὶ τούτοις</q> ἔφη γελάσας <milestone unit="tlnum" n="25"/><quote rend="blockquote"><q>ἀείσω ξυνετοῖσι</q><note xml:lang="lat" resp="editor" place="inline" anchored="true">cf. p. 391 d</note><pb xml:id="v.4.p.71"/> τὸν Ὀρφικὸν καὶ ἱερὸν λόγον, ὃς οὐκ ὄρνιθος μόνον τὸ ᾠὸν ἀποφαίνει πρεσβύτερον, ἀλλὰ καὶ συλλαβὼν <milestone unit="stephpage" xml:id="stephpage-636e" n="636e"/> ἅπασαν αὐτῷ τὴν ἁπάντων ὁμοῦ πρεσβυγένειαν ἀνατίθησι. καὶ τἄλλα μὲν <q>εὔστομα κείσθω</q> καθʼ Ἡρόδοτον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Ἡρόδοτον</foreign>] 2, 171</note>· <milestone unit="tlnum" n="5"/> ἔστι γὰρ μυστικώτερα· ζῴων δὲ πολλὰς φύσεις τοῦ κόσμου περιέχοντος, οὐδὲν ὡς εἰπεῖν γένος ἄμοιρόν ἐστι τῆς ἐξ ᾠοῦ γενέσεως· ἀλλὰ καὶ πτηνὰ γεννᾷ καὶ νηκτὰ μυρία καὶ χερσαῖα, σαύρας, καὶ ἀμφίβια<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἀμφίβια</foreign> Basileensis: <foreign xml:lang="grc">ἀμφίβια καὶ</foreign> mei</note>, κροκοδείλους, καὶ δίποδα, τὸν ὄρνιν, καὶ <milestone unit="tlnum" n="10"/> ἄποδα, τὸν ὄφιν, καὶ πολύποδα, τὸν ἀττέλεβον<note xml:lang="lat" resp="editor" place="inline" anchored="true">malim <foreign xml:lang="grc">ἀττέλαβον</foreign> hic et infra</note>· ὅθεν οὐκ ἀπὸ τρόπου τοῖς περὶ τὸν Διόνυσον ὀργιασμοῖς ὡς μίμημα τοῦ τὰ πάντα γεννῶντος καὶ περιέχοντος ἐν ἑαυτῷ συγκαθωσίωται.</quote></q></p></div>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+      </body>
+   </text>
+</TEI>

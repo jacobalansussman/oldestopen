@@ -1,0 +1,32 @@
+id: "yuelu-qin-shu-p11-22-steps"
+title: "Working: Tax field 16 bu, large hemp 5 chi, 3 bu per bundle, tax 8 jin 5 liang 8 zhu; re-taxed with bundle …"
+statement: "Each of these steps, as the text states it, holds: (1) 租八斤五兩八朱 [16/3*25*24 = 8*384+5*24+8]; (2) 當三步又百九十六分步之八十七而一束 [30*30*3/(28*28) = 3+87/196]; (3) 租七斤四兩三束〈朱〉九分朱五 [16/(3+87/196)*25*24 = 7*384+4*24+3+5/9]."
+kind: "yes-no"
+date:
+  earliest: -250
+  latest: -206
+  note: "Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …"
+source:
+  text: "yuelu-qin-shu"
+  author: null
+  work: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers)"
+  locus: "Zhou-Dauben 2025 Problem 11.22, slip 32(0841)-34(0824)"
+  citation: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers), Zhou-Dauben 2025 Problem 11.22, slip 32(0841)-34(0824). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011."
+  witness: "The bamboo slips themselves."
+  original: "枲兑(税)田十六步，大枲高五尺，三步一束，租八斤五兩八朱(銖)。今復租之，三步廿八寸，\n  當三步有(又)百九十六分步 32(0841)之八十七而一束，租七斤四兩三束〈朱(銖)〉九分朱(銖)五。\n  投此之述(術)曰：直(置)一束寸數，耤(藉)，令相乘也，以一束步數乘之以爲𬥒(實)，33(0805)亦\n  直(置)所新得寸數，耤(藉)，令相乘也以爲法，𬥒(實)如法得一步。  34(0824)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YueluQinShu.r119_steps_true)."
+  year: null
+  note: "Problem: Tax field 16 bu, large hemp 5 chi, 3 bu per bundle, tax 8 jin 5 liang 8 zhu; re-taxed with bundle circumference 28 cun: 3 87/196 bu per bundle, tax 7 jin 4 liang 3 5/9 zhu. Method: bundle cun squared times bundle bu over new cun squared."
+lean:
+  statement: "OldestOpen.Calc.YueluQinShu.r119_steps"
+  resolution: "OldestOpen.Calc.YueluQinShu.r119_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "tax in zhu, bundle in bu; original bundle circumference 30 cun is implied (not written); editors correct 束 to 朱 Flags on this record: corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently."

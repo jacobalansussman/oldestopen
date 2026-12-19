@@ -1,0 +1,47 @@
+id: hero-metrica-iii-15
+title: Can a line through a point on no side of a polygon divide it in a given ratio?
+statement: "For a convex polygon, a point H not on its boundary and a given ratio of two lengths: if some line through H divides the polygon in that ratio (both parts positive), then one does through a point constructible from the data."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: III.15
+  citation: "Hero of Alexandria, Metrica, III.15. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ιε. | Τῶν αὐτῶν ὑποκειμένων ἔστω τὸ δοθὲν σημεῖον
+
+    ἐπὶ μηδεμιᾶς πλευρᾶς, καὶ ἔστω τὸ Η· καὶ διήχθω
+    ἡ ΗΘ, ὥστε ἐν δοθέντι λόγῳ διαιρεῖν τὸ χωρίον·
+    δοθὲν ἄρα ἔσται τὸ ΚΘΓ∠Ε. καὶ εἰ μὲν παράλληλός
+    ἐστι ἡ ΒΓ τῇ ΕΖ, ἐπεζεύχθω ἡ ΓΕ· ἔσται λοιπὸν
+    τὸ ΘΓΕΚ· ὥσ??ε θέσει ἐστὶν ἡ ΗΘ. εἰ δὲ οὔκ εἰσι
+
+    παράλληλοι, συμπιπτέτωσαν κατὰ τὸ Λ· δοθὲν ἄρα τὸ
+    Γ∠ΕΛ· καὶ ὅλον ἄρα τὸ ΘΚΛ τρίγωνον δοθέν
+
+     [pb 170]
+    ἐστιν. καὶ ἔστι δοθεῖσα ἡ Η Λ γωνία· δοθὲν ἄρα
+    τὸ ὑπὸ ΚΛΘ· ἀπῆκται ἄρα πρὸς τὴν τοῦ χωρίου ἀποτομὴν·
+    θέσει ἄρα ἡ ΗΘ.
+  translation: The same being supposed, let the given point be on no side, and let it be H; and let HΘ be drawn so as to divide the area in a given ratio ... if BΓ is parallel to EZ ... HΘ is given in position; if not, let them meet at Λ ... it is reduced to the cutting off of an area; HΘ is therefore given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, via Apollonius"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u36.c03
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". As c01: main's unconditional existence fails for interior points and extreme ratios; Hero's analysis presupposes the line (R8, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u36.Fidelity.c03_equiv)."

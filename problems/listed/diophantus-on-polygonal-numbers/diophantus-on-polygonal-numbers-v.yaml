@@ -1,0 +1,52 @@
+id: diophantus-on-polygonal-numbers-v
+title: Is the sum of numbers from unity in any difference a polygonal number with difference + 2 angles and side the count?
+statement: For d >= 1 and N >= 2, 1 + (1+d) + ... + (1+(N-1)d) equals the polygonal number with d+2 angles and side N, N + d*N(N-1)/2.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, prop. 5 (Tannery I pp. 468-472)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, prop. 5 (Tannery I pp. 468-472). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Si sint numeri ab unitate quotlibet in quavis
+    differentia, omnium summa polygonus est; etenim tot
+    habet angulos quotus est numerus binario maior quam
+    differentia illorum, et latus ipsius est quotum exposi-
+    torum cum unitate.
+
+    et
+    === page 488 ===
+    410 ΠΕΡῚ NOATTRNQN APIOMRN.
+
+    "End γὰρ ἐδείξαμεν τὸν σύμπαντα τῶν ἐκκειμένων
+    πάντων, γενόμενον ἐπὶ ἢ τοὺς KB, καὶ προσλαβόντα
+    τὸν ἀπὸ τοῦ NB Li", ποιοῦντα τὸν ἀπὸ τοῦ EK D",
+    ἀλλὰ καὶ ἐὰν ἄλλην μονάδα ϑῶμεν τὴν AO, ἕξομεν
+
+    δτὴν ΚΟ δυάδα, καὶ ἔστιν δὲ ὁμοίως καὶ ὃ ΚΝ δυάς"
+    ἔσονται ἄρα οἵ ΟΒ, ΒΚ, ΒΝ τῷ ἴσῳ ἀλλήλων ὑπερ-
+    ἔχοντες" ὃ ἄρα q"5 ὑπὸ τοῦ μεγίστου τοῦ OB καὶ τοῦ
+    μέσου τοῦ ΒΚ, προσλαβὼν τὸν ἀπὸ τοῦ ἐλαχέστου τοῦ
+    ΒΝ D, ποιεῖ 0” πλευρὰν ἔχοντα τὸν σ …
+  translation: If there are numbers from unity, any number of them, in any difference, the sum of all is a polygonal number; for it has as many angles as the number two greater than their difference, and its side is the count of the numbers set out with the unity.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, from props. 1 and 4 Checked in Lean (OldestOpen.Listed.r4u09.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c48
+  resolution: OldestOpen.Listed.r4u09.c48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Polygonal number taken in closed form so the claim is not true by definition. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c48_equiv)."

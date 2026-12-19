@@ -1,0 +1,32 @@
+id: diophantus-porisms-por2
+title: Do two consecutive squares and twice their sum plus two give three numbers with every pairwise product plus the sum, or plus the third, a square?
+statement: "For every positive rational m, with a = m^2, b = (m+1)^2, c = 2(a+b)+2: c is greater than a and b, and ab+a+b, ab+c, ac+a+c, ac+b, bc+b+c, bc+a are all squares of rationals."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-porisms). Dated with the Arithmetica (see diophantus-arithmetica).
+source:
+  text: diophantus-porisms
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Porisms (lost)
+  locus: Arithmetica V.5 (Tannery I p.320)
+  citation: Diophantus of Alexandria, Porisms (lost), Arithmetica V.5 (Tannery I p.320).
+  witness: Diophantus's own citations in Arithmetica V.3, V.5 and V.16 ('We have it in the Porisms that ...').
+  original: Καὶ ἔχομεν πάλιν ἐν τοῖς Πορίσμασιν ὅτι ‘Πᾶσι δύο τετραγώνοις τοῖς κατὰ τὸ ἑξῆς προσευρίσκεται ἕτερος ἀριθμός, ὁ ὢν δὶς συναμφότερος καὶ δυάδι μείζων, ὅστις τὸν ἀριθμὸν μείζονα τριῶν ἀριθμῶν ποιεῖ, ⟨ὥστε⟩ τὸν ὑπὸ δύο ὁποιωνοῦν, ἐάν τε προσλάβῃ συναμφότερον, ἐάν τε τὸν λοιπόν, ποιεῖν τετράγωνον’. [...]
+  translation: And again we have in the Porisms that 'to any two consecutive squares another number is found, which is twice their sum and greater by two, which makes the greatest of three numbers, such that the product of any two, whether it takes in their sum or the remaining one, makes a square'.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: algebraic identity: with m^2,(m+1)^2,4(m^2+m+1) all six expressions are squares, e.g. ab+a+b=(m^2+m+1)^2 Checked in Lean (OldestOpen.Listed.r3u47.c13_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u47.c13
+  resolution: OldestOpen.Listed.r3u47.c13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u47.Fidelity.c13_equiv)."

@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0"> 
+<teiHeader xml:lang="eng"> 
+<fileDesc> 
+<titleStmt> 
+ <title xml:lang="lat">Vita Pythagorae</title> 
+ <author xml:lang="lat">Porphyrius</author> 
+<editor>August Nauck</editor> 
+ <funder>Harvard Library Arcadia Fund</funder> 
+ <principal>Gregory Crane</principal> 
+ <respStmt> 
+  <persName xml:id="DDD">Digital Divide Data</persName> 
+  <resp>Corrected and encoded the text</resp> 
+ </respStmt> 
+ <respStmt> 
+  <persName>Gregory Crane</persName> 
+  <resp>Editor-in-Chief, Perseus Digital Library</resp> 
+ </respStmt> 
+ <respStmt> 
+  <persName>Matt Munson</persName> 
+  <resp>Project Manager (University of Leipzig)</resp> 
+ </respStmt> 
+ <respStmt> 
+  <persName>Annette Gessner</persName> 
+  <resp>Project Assistant (University of Leipzig)</resp> 
+ </respStmt> 
+ <respStmt> 
+  <persName>Thibault Clérice</persName> 
+  <resp>Lead Developer (University of Leipzig) 2015 - 2017</resp> 
+ </respStmt> 
+ <respStmt> 
+  <persName>Bruce Robertson</persName> 
+  <resp>Technical Advisor</resp> 
+ </respStmt> 
+</titleStmt> 
+<publicationStmt> 
+<authority>Harvard College Library</authority> 
+<idno type="filename">tlg2034.tlg002.1st1K-grc1.xml</idno> 
+<availability> 
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International 
+ License</licence> 
+</availability> 
+<date>2017</date> 
+<publisher>Harvard College Library</publisher> 
+<pubPlace>United States</pubPlace> 
+</publicationStmt> 
+<sourceDesc> 
+<listBibl> 
+ <biblStruct> 
+ <monogr> 
+  <title xml:lang="lat">Opuscula Tria</title> 
+  <editor> 
+	<persName> 
+	 <name>August Nauck</name> 
+	</persName> 
+  </editor> 
+  <author ref="urn:cts:greekLit:tlg2034" xml:lang="lat">Porphyrius</author> 
+  <imprint> 
+	<publisher>Teubner</publisher> 
+	<pubPlace>Leipzig</pubPlace> 
+	<date>1860</date> 
+  </imprint> 
+ </monogr> 
+  <ref target="https://archive.org/details/porphyriiphilos03naucgoog">The Internet Archive</ref> 
+ </biblStruct> 
+</listBibl> 
+</sourceDesc> 
+</fileDesc> 
+<encodingDesc> 
+ <p>Text encoded in accordance with the latest EpiDoc standards</p> 
+ <refsDecl n="CTS"> 
+  <cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/> 
+ </refsDecl> 
+</encodingDesc> 
+<profileDesc> 
+<langUsage> 
+<language ident="grc">Greek</language> 
+<language ident="lat">Latin</language> 
+</langUsage> 
+</profileDesc> 
+<revisionDesc> 
+<change/> 
+</revisionDesc> 
+</teiHeader> 
+<!-- Oldest Open excerpt: Porphyry, Vita Pythagorae 47-53 (Nauck sections; 48-53 summarize Moderatus of Gades), copied verbatim from First1KGreek data/tlg2034/tlg002/tlg2034.tlg002.1st1K-grc1.xml with its teiHeader; only closing tags kept from the source. -->
+<text> 
+	<body> 
+<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2034.tlg002.1st1K-grc1"> 
+<pb n="14"/> 
+<head>ΠΥΘΑΓΟΡΟΥ ΒΙΟΣ</head> 
+<div type="textpart" subtype="section" n="47"> 
+<p rend="merge">μαθήμασι τοίνυνκαὶ τοῖς ἐν μεταιχμίῳ σωμάτων τε καὶ ἀσωμάτων θεωρήμιασι προεγύμναζε κατὰ βραχὺ πρὸς τὰ ὄντως <lb n="30"/> <note type="footnote">30. τριχῇ μὲν διαστατὰ ὡς σώματα, ἄνευ δʼ ἀντιτυπίας ὡς ἀσώματα.</note> <pb n="33"/> ὄντα ἀπὸ τῶν μηδέποτε κατὰ ταὐτὰ καὶ ὡσαύτως ἐν ταὐτῷ μηδʼ ἐφʼ ὅσον οὖν διαμενόντων σωματικῶν τὰ τῆς ψυχῆς ὄμματα μετὰ τεχνικῆς ἀγωγῆς εἰς τὴν ἔφεσιν τῶν τροφῶν προσάγων. διʼ ὧν ἀντεισάγων τὴν τῶν <lb n="5"/> ὄντως ὄντων θέαν μακαρίους ἀπετέλει. ἡ μὲν οὖν περὶ τὰ μαθήματα γυμνασία εἰς τοῦτο παρείληπτο.</p></div>
+<div type="textpart" subtype="section" n="48"> 
+<p rend="merge">ἡ δὲ περὶ τῶν ἀριθμῶν πραγματεία, ὡς ἄλλοι τε φασὶ καὶ Μοδέρατος ὁ ἐκ Γαδείρων πάνυ συνετῶς ἐν δέκα βιβλίοις συναγαγὼν τὸ ἀρέσκον τοῖς ἀνδράσι διὰ τοῦτο <lb n="10"/> ἐσπουδάσθη. μὴ δυνάμενοι γάρ, φησί, τὰ πρῶτα εἴδη καὶ τὰς πρώτας ἀρχὰς σαφῶς τῷ λόγῳ παραδοῦναι διά τε τὸ δυσπερινόητον αὐτῶν καὶ δυσέξοιστον, παρεγένοντο ἐπὶ τοὺς ἀριθμοὺς εὐσήμου διδασκαλίας χάριν μιμησάμενοι τοὺς γεωμέτρας καὶ τοὺς γραμματιστάς. <lb n="15"/> ὡς γὰρ οὗτοι, τὰς δυνάμεις τῶν στοιχείων καὶ αὐτὰ ταῦτα βουλόμενοι παραδοῦναι, παρεγένοντο ἐπὶ τοὺς χαρακτῆρας,τούτους λέγοντες ὡς πρὸς τὴν πρώτην διδασκαλίαν στοιχεῖα εἶναι, ὕστερον μέντοι διδάσκουσιν ὅτι οὐχ οὗτοι στοιχεῖά εἰσιν οἱ χαρακτῆρες, ἀλλὰ <lb n="20"/> διὰ τούτων ἔννοια γίνεται τῶν πρὸς ἀλήθειαν στοιχείων· </p></div>
+<div type="textpart" subtype="section" n="49"> 
+<p rend="merge">καὶ οἱ γεωμέτραι μὴ ἰσχύοντες τὰ ἀσώματα εἴδη λόγῳ παραστῆσαι παραγίνονται ἐπὶ τὰς διαγραφὰς τῶν σχημάτων, λέγοντες εἶναι τρίγωνον τόδε, οὐ τοῦτο βουλόμενοι τρίγωνον εἶναι τὸ ὑπὸ τὴν ὅψιν ὑποπῖπτον, <lb n="25"/> ἀλλὰ τὸ τοιοῦτο, καὶ διὰ τούτου τὴν ἔννοιαν τοῦ τριγώνου παριστᾶσι. καὶ ἐπὶ τῶν πρώτων οὖν λόγων καὶ εἰδῶν τὸ αὐτὸ ἐποίησαν οἱ Πυθαγόρειοι, μὴ ἰσχύοντες λόγῳ παραδιδόναι τὰ ἀσώματα εἴδη καὶ τὰς πρώτας ἀρχάς, παρεγένοντο ἐπὶ τὴν διὰ τῶν ἀριθμῶν <lb n="30"/> δήλωσιν. καὶ οὕτως τὸν μὲν τῆς ἑνότητος λόγον καὶ τὸν τῆς ταυτότητος καὶ τὸν τῆς ἰσότητος καὶ τὸ σἴτιον τῆς συμπνοίας καὶ τῆς συμπαθείας τῶν ὅλων <pb n="34"/> κοὶ τῆς σωτηρίας τοῦ κατὰ ταὐτὰ καὶ ὡσαύτως ἔχοντος ἓν προσηγόρευσαν· καὶ γὰρ τὸ ἐν τοῖς κατὰ μέρος ἓν τοιοῦτο ὑπάρχει ἡνωμένον τοῖς μέρεσι καὶ σύμπνουν κατὰ μετουσίαν τοῦ πρώτου αἰτίου.</p></div>
+<div type="textpart" subtype="section" n="50"> 
+<p rend="merge">τὸν δὲ τῆς ἑτερότητος καὶ ἀνισότητος καὶ παντὸς τοῦ μεριστοῦ καὶ <lb n="5"/> ἐν μεταβολῇ καὶ ἄλλοτε ἄλλως ἔχοντος δυοειδῆ λόγον καὶ δυάδα προσηγόρευσαν· τοιαύτη γὰρ κἀν τοῖς κατὰ μέρος ἡ τῶν δύο φύσις. καὶ οὗτοι οἱ λόγοι οὐ κατὰ τούτους μὲν εἰσί, κατὰ δὲ τοὺς λοιποὺς οὐκ ἔτι, ἀλλʼ ἔστιν ἰδεῖν καὶ τοὺς ἄλλους φιλοσόφους <lb n="10"/> δυνάμεις τινὰς ἀπολιπόντας ἑνοποιοὺς καὶ διακρατητικὰς τῶν ὅλων οὔσας, καὶ εἰσί τινες καὶ παῤ ἐκείνοις λόγοι ἰσότητος καὶ ἀνομοιότητος καὶ ἑτερότητος. τούτους οὖν τοὺς λόγους εὐσήμου χάριν διδασκαλίας τῷ τοῦ ἑνὸς ὀνόματι προσαγορεύουσι καὶ <lb n="15"/> τῷ τῆς δυάδος· οὐ διαφέρει δέ γε τοῖς αὐτοῖς ἢ δυοειδὲς ἢ ἀνισοειδὲς εἰπεῖν ἢ ἑτεροειδές.</p></div>
+<div type="textpart" subtype="section" n="51"> 
+<p rend="merge">ὁμοίως δὲ ἐπὶτῶν ἄλλων ἀριθμῶν ὁ αὐτὸς λόγος· πᾶς γὰρ κατά τινων δυνάμεων τέτακται. πάλιν γὰρ ἔστι τι ἐν τῇ φύσει τῶν πραγμάτων ἔχον ἀρχὴν καὶ μέσον καὶ τελευτήν. <lb n="20"/> κατὰ τοῦ τοιούτου εἴδους καὶ κατὰ τῆς τοιαύτης φύσεως τὸν τρία ἀριθμὸν κατηγόρησαν. διὸ καὶ πᾶν τὸ μεσότητι προσκεχρημένον τριοειδὲς εἶναι φασίν. οὕτως δὲ καὶ πᾶν τὸ τέλειον προσηγόρευσαν. καὶ εἴ τί ἐστι τέλειον, τοῦτο φασὶν ἐκείνῃ τῇ ἀρχῇ <lb n="25"/> προσκεχρῆσθαι καὶ κατʼ ἐκείνην κεκοσμῆσθαι. ἣν ἄλλως μὴ δυνάμενοι ὀνομάσαι τῷ τῆς τριάδος ὀνόματι ἐπʼ αὐτῆς ἐχρήσαντο· καὶ εἰς ἔννοιαν αὐτῆς βουλόμενοι εἰσαγαγεῖν ἡμᾶς διὰ τοῦ εἴδους τούτου ταύτῃ εἰσήγαγον. καὶ ἐπὶ τῶν ἄλλων δʼ ἀριθμῶν ὁ <lb n="30"/> αὐτὸς λόγος. οὗτοι οὖν οἱ λόγοι καθʼ οὓς οἱ ῥηθέντες ἀριθμοὶ ἐτάγησαν.</p></div>
+<div type="textpart" subtype="section" n="52"> 
+<p rend="merge">καὶ οἱ ἑξῆς περιέχονται ὑπὸ μιᾶς <pb n="35"/> τινὸς ἰδέας καὶ δυνάμεως· ταύτην δεκάδα οἷον δεχάδα προσηγόρευσαν. διʼ ὅ καὶ τέλειον ἀριθμὸν τὸν δέκα εἶναι λέγουσι, μᾶλλον δὲ τελειότατον ἀπάντων, πᾶσαν διαφορὰν ἀριθμοῦ καὶ πᾶν εἶδος λόγου καὶ <lb n="5"/> ἀναλογίαν ἐν ἑαυτῷ περιειληφότα. εἰ γὰρ ἡ τοῦ παντὸς φύσις κατʼ ἀριθμῶν λόγους τε καὶ ἀναλογίας περατοῦται καὶ πᾶν τὸ γεννώμενον καὶ αὐξανόμενον καὶ τελειούμενον κατʼ ἀριθμῶν λόγους διεξάγει, πάντα δὲ λόγον καὶ πᾶσαν ἀναλογίαν καὶ πᾶν εἶδος <lb n="10"/> ἀριθμοῦ περιέχει ἡ δεκάς, πῶς οὐκ ἂν τέλειος ἀριθμὸς λέγοιτο αὕτη; </p></div>
+<div type="textpart" subtype="section" n="53"> 
+ <p rend="merge">ἡ μὲν δὴ περὶ τῶν ἀριθμῶν πραγματεία τοιαύτη τοῖς Πυθαγορείοις. καὶ διὰ ταύτην πρωτίστην οὖσαν τὴν φιλοσοφίαν ταύτην συνέβη σβεσθῆναι, πρῶτον μὲν διὰ τὸ αἰνιγματῶδες, ἔπειτα <lb n="15"/> διὰ τὸ καὶ τὰ γεγραμμένα δωριστὶ γεγράφθαι, ἐχούσης τι καὶ ἀσαφὲς τῆς διαλέκτου καὶ μηδὲν διὰ τοῦτο ὑπονοεῖσθαι καὶ τὰ ὑπʼ αὐτῆς ἀνιστορούμενα δόγματα ὡς νόθα καὶ παρηκουσμένα τῷ μὴ ἄντικρυς Πυθαγορικοὺς εἶναι τοὺς ἐκφέροντας ταῦτα. πρὸς δὲ <lb n="20"/> τούτοις τὸν Πλάτωνα καὶ Ἀριστοτέλη Σπεύσιππόν τε καὶ Ἀριστόξενον καὶ Ξενοκράτη, ὡς φασὶν οἱ Πυθαγόρειοι, τὰ μὲν κάρπιμα σφετερίσασθαι διὰ βραχείας ἐπισκευῆς, τὰ δʼ ἐπιπόλαια καὶ ἐλαφρὰ καὶ ὅσα πρὸς διασκευὴν καὶ χλευασμὸν τοῦ διδασκαλείου <lb n="25"/> ὑπὸ τῶν βασκάνων ὕστερον συκοφαντούντων προβάλλεται συναγαγεῖν καὶ ὡς ἴδια τῆς αἱρέσεως καταχωρίσαι. ἀλλὰ ταῦτα μὲν ἀπέβη ὕστερον.</p></div> 
+ 
+</div> 
+	</body> 
+</text> 
+</TEI>

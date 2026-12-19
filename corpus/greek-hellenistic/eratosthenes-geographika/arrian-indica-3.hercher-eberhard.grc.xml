@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἰνδική</title>
+<author>Arrian</author>
+<editor>Rudolf Hercher</editor>
+<editor >Alfred Eberhard</editor>
+ <sponsor>Perseus Project, Tufts University</sponsor>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <resp>Prepared under the supervision of</resp>
+  <name>Bridget Almas</name>
+  <name>Lisa Cerrato</name>
+  <name>Rashmi Singhal</name>
+ </respStmt>
+ <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+</titleStmt>
+ 
+ <publicationStmt>
+  <publisher>Trustees of Tufts University</publisher>
+  <pubPlace>Medford, MA</pubPlace>
+  <authority>Perseus Project</authority>
+  <date type="release" when="2011-03-14">Perseus 4.0</date>
+  <idno type="filename">tlg0074.tlg002.perseus-grc2.xml</idno>
+  <availability>
+   <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+   <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p> 
+  </availability>
+ </publicationStmt>
+ 
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="lat">Arriani Nicomediensis Scripta Minora</title>
+<author>Arrian</author>
+<editor>Rudolf Hercher</editor>
+<editor>Alfred Eberhard</editor>
+<imprint>
+<publisher>Teubner</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date>1885</date>
+</imprint>
+</monogr>
+ <ref target="https://archive.org/details/bub_gb_mhctl-KXwr8C/page/n79/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+  
+<encodingDesc>
+<refsDecl n="TEI.2">
+<refState unit="chapter" n="chunk"/>
+<refState unit="section"/>
+</refsDecl>
+ 
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+)\.(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+ <p>This pointer pattern extracts section</p></cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+ <p>This pointer pattern extracts chapter</p></cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+  
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+ <revisionDesc>
+   <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+  <change when="2023-05-11" who="Lisa Cerrato" >EpiDoc and CTS conversion and other cleanup</change>
+  <change when="2015-08-07" who="Ariane Pinche, Aaron Plasek, Mark Moll, Ana Migowski">Corrected markup automatically and checked for TEI validation</change>
+ </revisionDesc>
+</teiHeader>
+ 
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt (eratosthenes-geographika): Arrian, Indica chapter 3 (the dimensions of India after Eratosthenes, 'ὅτι γῆς περιόδου πέρι ἔμελεν Ἐρατοσθένεϊ'), div copied verbatim from Perseus canonical-greekLit tlg0074.tlg002.perseus-grc2.xml; the rest of the work is omitted. -->
+<pb n="p.2"/>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2" n="3"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="1"> 
+<p> ἐμοὶ δὲ Ἐρατοσθένης ὁ Κυρηναῖος πιστότερος ἄλλου ἔστω, ὅτι γῆς περιόδου πέρι ἔμελεν Ἐρατοσθένεϊ. <pb n="p.3"/> </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="2"> 
+<p>οὗτος ἀπὸ τοῦ οὔρεος τοῦ Ταύρου, ἵνα τοῦ Ἰνδοῦ αἱ πηγαί, παρʼ αὐτὸν τὸν Ἰνδὸν ποταμὸν ἰόντι ἔστε ἐπὶ τὴν μεγάλην θάλασσαν καὶ τοῦ Ἰνδοῦ τὰς ἐκβολὰς μυρίους σταδίους καὶ τρισχιλίους τὴν πλευρὴν λέγει ἐπέχειν τῆς γῆς τῆς Ἰνδῶν. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="3"> 
+<p> ταυτησὶ δὲ ἀντίπορον πλευρὴν ποιέει τὴν ἀπὸ τωὐτοῦ οὔρεος παρὰ τὴν ἑῴην θάλασσαν, οὐκέτι ταύτῃ τῇ πλευρῇ ἴσην, ἀλλὰ ἄκρην γὰρ ἀνέχειν ἐπὶ μέγα ἐς τὸ πέλαγος, ἐς τρισχιλίους σταδίους μάλιστα ἀνατείνουσαν τὴν ἄκρην, εἴη ἂν ὦν αὐτῷ ἡ πλευρὴ τῆς Ἰνδῶν γῆς πρὸς ἕω μυρίους καὶ ἑξακισχιλίους σταδίους ἐπέχουσα. τοῦτο μὲν αὐτῷ πλάτος τῆς Ἰνδῶν γῆς συμβαίνει, </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="4"> 
+<p> μῆκος δὲ τὸ ἀπʼ ἑσπέρης ἐπὶ ἕω ἔστε μὲν ἐπὶ πόλιν Παλίμβοθρα μεμετρημένον σχοινίοισι λέγει ἀναγράφειν· καὶ εἶναι γὰρ ὁδὸν βασιληίην. τοῦτο ἐπέχειν ἐς μυρίους σταδίους. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="5"> 
+<p>τὰ δὲ ἐπέκεινα οὐκέτι ὡσαύτως ἀτρεκέα. φήμας δὲ ὅσοι ἀνέγραψαν, σὺν τῇ ἄκρῃ τῇ ἀνεχούσῃ ἐς τὸ πέλαγος ἐς μυρίους σταδίους μάλιστα ἐπέχειν λέγουσιν· εἶναι ἂν ὦν τὸ μῆκος τῆς Ἰνδῶν γῆς σταδίων μάλιστα δισμυρίων. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="6"> 
+<p> Κτησίης δὲ ὁ Κνίδιος τὴν Ἰνδῶν γῆν ἴσην τῇ ἄλλῃ Ἀσίῃ λέγει, οὐδὲν λέγων, οὐδὲ Ὀνησίκριτος, τρίτην μοῖραν τῆς πάσης γῆς. Νέαρχος δὲ μηνῶν τεσσάρων ὁδὸν τὴν διʼ αὐτοῦ τοῦ πεδίου τῆς Ἰνδῶν γῆς. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="7"> 
+<p> Μεγασθένεϊ δὲ τὸ ἀπὸ ἀνατολέων ἐς ἕσπέρην πλάτος ἐστὶ τῆς Ἰνδῶν γῆς ὅ τι περ οἱ ἄλλοι μῆκος ποιέουσι· καὶ λέγει Μεγασθένης μυρίων καὶ ἑξακισχιλίων σταδίων εἶναι ἵναπερ τὸ βραχύτατον αὐτοῦ. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="8"> 
+<p> τὸ δὲ ἀπὸ ἄρκτου πρὸς μεσαμβρίην, τοῦτο δὲ αὐτῷ μῆκος γίνεται, καὶ ἐπέχει τριηκοσίους καὶ δισχιλίους καὶ δισμυρίους ἵναπερ τὸ στεινότατον αὐτοῦ. </p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:3" n="9"> 
+<p> ποταμοὶ δὲ τοσοίδε εἰσὶν ἐν τῇ Ἰνδῶν γῇ, ὅσοι οὐδὲ ἐν τῇ πάσῃ Ἀσίῃ. μέγιστοι μὲν ὁ Γάγγης τε καὶ ὁ Ἰνδός, ὅτου καὶ ἡ γῆ ἐπώνυμος, ἄμφω τοῦ τε Νείλου τοῦ Αἰγυπτίου <pb n="p.4"/> καὶ τοῦ Ἴστρου τοῦ Σκυθικοῦ, καὶ εἰ ἐς τωὐτὸ συνέλθοι αὐτοῖσι τὸ ὕδωρ, μέζονες. δοκέειν δὲ ἔμοιγε, καὶ ὁ Ἀκεσίνης μέζων ἐστὶ τοῦ τε Ἴστρου καὶ τοῦ Νείλου, ἵναπερ παραλαβὼν ἅμα τόν τε Ὑδάσπεα καὶ τὸν Ὑδραώτεα καὶ τὸν Ὕφασιν ἐμβάλλει ἐς τὸν Ἰνδόν, ὡς καὶ τριήκοντα αὐτῷ σταδίους τὸ πλάτος ταύτῃ εἶναι· καὶ τυχὸν καὶ ἄλλοι πολλοὶ μέζονες ποταμοὶ ἐν τῇ Ἰνδῶν γῇ ῥέουσιν. </p> </div> </div>
+</div></body>
+</text>
+</TEI>

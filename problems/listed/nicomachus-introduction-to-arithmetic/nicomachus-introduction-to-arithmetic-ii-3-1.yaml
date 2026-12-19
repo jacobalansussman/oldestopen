@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-3-1
+title: How many superparticular ratios does each multiple lead?
+statement: "For n ≥ 2, k ≥ 1: from n^k there is a chain of k successive superparticular ratios (n+1)/n, the last term of any such chain is not divisible by n, and no chain of k+1 exists."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.3.1-2 (p.66)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.3.1-2 (p.66). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    γ. Ἅπας πολλαπλάσιος τοσούτων ἐπιμορίων
+    ἡγήσεται λόγων ἀντιπαρωνύμων αὐτῷ, ὁπόστος ἂν
+    αὐτὸς ὥν τυγχάνῃ ἀπὸ μονάδος, οὔτε δὲ πλειόνων
+
+     οὔτε ἐλαττόνων οὐδεμιᾷ μηχανῇ. διπλάσιοι μὲν οὖν
+    ἡμιολίους φύσουσιν, ὁ πρῶτος ἕνα, ὁ δεύτερος δύο,
+
+    ὁ τρίτος τρεῖς, ὁ τέταρτος τέσσαρας, ὁ πέμπτος
+    πέντε, ὁ ἕκτος ἕξ καὶ οὔτε πλείονας οὔτε ἐλάττονας,
+    ἀλλʼ ἐξ ἀνάγκης πάσης, ὅταν τὴν σύμμετρον
+    ποσότητα ἀπολάβωσιν οἱ γεννηθέντες ἐπιμόριοι ἰσάριθμοι
+    γενόμενοι τοῖς γεννήσασι πολλαπλασίοις, τότε
+
+    δὴ ἔκ τινος δαιμονίας μηχανῆς εὑρίσκεται ὁ πάντας
+    περαίνων ἀριθμὸς ἀνεπίδεκτος ὢν φύσει ἐκείνου.
+    τοῦ μορίου, καθʼ ὃ προέκοπτον οἱ ἐπιμόριοι· ἀπὸ
+    δὲ τῶν τριπλασίων οἱ ἐπίτριτοι πάντες προκόψουσι
+    καὶ αὐτοὶ ἰσάριθμοι τοῖς γενν …
+  translation: "Every multiple will lead as many superparticular ratios of the corresponding name as its place from unity, neither more nor fewer by any device: the doubles beget sesquialters, the first one, the second two, the third three, ...; and when the begotten superparticulars equal in number the multiples that beget them, the number ending them all is found not to admit the part by which they advanced; from the triples the sesquitertians likewise, ending in numbers without a third; the sesquiquartans from the quadruples, ending in a number without a fourth."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^k, n^(k-1)(n+1), ..., (n+1)^k; elementary Checked in Lean (OldestOpen.Listed.r3u40.c12_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c12
+  resolution: OldestOpen.Listed.r3u40.c12_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content as the blind divisibility form (n^j | n^k(n+1)^j iff j ≤ k); converting chains to divisibility is real number theory, left unproved. A fresh independent statement is still needed.'

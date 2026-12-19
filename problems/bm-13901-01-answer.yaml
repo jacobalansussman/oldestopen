@@ -1,0 +1,49 @@
+id: bm-13901-01-answer
+title: "Is the side 0;30 when area and side together make 0;45?"
+statement: |
+  The text's answer, side 0;30 (= 1/2), satisfies the problem: 0;30² + 0;30 = 0;45, that is, 1/4 + 1/2 = 3/4.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 1, obv. i 1 and 3-4"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 1 and 3-4 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 1. A.ŠA₃[{am}] u₃ mi-it-har-ti ak-⸢mur-ma⸣ 45-E …
+    o i 3. … 30 ša tu-uš-ta-ki-lu
+    o i 4. ŠA₃-BA 1 ta-na-sa₃-ah-ma 30 ⸢mi⸣-it-har-tum
+  translation: |
+    I summed the area and my square-side and it was 0;45. … You take away 0;30 which you combined from inside 1 so
+    that the square-side is 0;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The text gives 0;30 as the square-side of the problem's square; that it satisfies area + side = 0;45 is the
+    plain meaning of giving it as the answer. The check itself is not written out.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P01Answer_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    0;30² + 0;30 = 0;15 + 0;30 = 0;45. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P01Answer
+  resolution: OldestOpen.BM13901.P01Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. The answer 30 is preserved; ⸢mi⸣ of mitḫartum (obv. i 4) is half-damaged,
+  and the condition carries the editor's restorations of obv. i 1 (see bm-13901-01-problem).

@@ -1,0 +1,37 @@
+id: menelaus-sphaerica-i-1-cor
+title: Are two spherical angles equal exactly when equal arcs at the same distance subtend them?
+statement: "For spherical triangles PXY, P'X'Y' (non-degenerate) with arcs PX = PY = P'X' = P'Y' = rho in (0, pi): the angles at P and P' are equal iff chord XY = chord X'Y'."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.1 coroll., p.3
+  citation: "Menelaus of Alexandria, Sphaerica, I.1 coroll., p.3. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    Coro/l. Et hinc "manifeftum eft, fi conftituantur ad duo
+    puncta quivis duo anguli contenti (δ᾽ duobus circulis in fphera
+    magnis, & quolibet dato intervallo defcripti duo arcus «quales
+    iifdem fubtendantur, erunt anguli illi equales: ac & contra fi
+    angali fuerint equales, equales erunt quoque arcus. -
+  translation: "Corollary: hence it is manifest that if at two points any two angles are set, contained by two great circles on the sphere, and two equal arcs described at any given distance subtend them, those angles will be equal; and conversely, if the angles are equal, the arcs too will be equal."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (from I.1) Checked in Lean (OldestOpen.Listed.r4u06.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c37
+  resolution: OldestOpen.Listed.r4u06.c37_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The subtending small-circle arcs, on equal circles, are compared by their chords. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind drops non-degeneracy of the angles (zero or straight allowed); main keeps proper triangles (R1). A fresh independent statement is still needed.'

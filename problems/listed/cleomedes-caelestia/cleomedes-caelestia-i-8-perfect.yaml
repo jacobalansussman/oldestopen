@@ -1,0 +1,47 @@
+id: cleomedes-caelestia-i-8-perfect
+title: Can the sphere contain every figure of the same diameter?
+statement: "For every point c and every d > 0: (i) every nonempty compact set of diameter d in space can be moved by an isometry into the closed ball of centre c and diameter d; and (ii) any nonempty compact set of diameter d that (after an isometry) contains that ball is the ball itself. Refuted: (i) fails for the triangle on three mutually perpendicular unit vectors (diameter sqrt 2)."
+kind: yes-no
+date:
+  earliest: -50
+  latest: 400
+  note: Composition date of the text (catalog cleomedes-caelestia). Undated. Cleomedes cites no author later than Posidonius (d. c. 51 BCE) and seems not to know Ptolemy, so Hultsch and Heath put him in the mid-1st century BCE, and Heath held that he can hardly be later than the early 2nd century CE. Neugebauer argued from the astronomical data for 371 CE (+-50 …
+source:
+  text: cleomedes-caelestia
+  author: Cleomedes
+  work: Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia)
+  locus: I.8, p.86
+  citation: "Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia), I.8, p.86. Edition named in the catalog: Ziegler, H. (ed.) Cleomedis De motu circulari corporum caelestium libri duo. Leipzig: Teubner, 1891. Read in cleomedes-caelestia.ziegler-1891.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    κεχρῆσθαι. Καὶ ἔστι πάντων μὲν σωμάτων τελεώτατον
+    ὁ κόσμος, πάντων δὲ σχημάτων ἡ σφαῖρα.
+    Αὕτη μὲν γὰρ οἵα τέ ἐστι περιλαμβάνειν πάντα τὰ τῇ
+    αὐτῇ διαμέτρῳ κεχρημένα τῶν σχημάτων· τῶν δὲ ἄλλων
+
+    σχημάτων οὐδὲν οἷόν τε περιλαμβάνειν τὴν σφαῖραν
+    τῇ ἴσῃ διαμέτρῳ κεχρημένην αὐτῷ. Ἀναγκαιότατον
+    τοιγαροῦν σφαῖραν εἶναι τὸν κόσμον.
+  translation: And this too is most persuasive, that the most perfect of bodies has the most perfect of shapes; the cosmos is the most perfect of all bodies, the sphere of all shapes. For it can contain all the shapes having the same diameter, but none of the other shapes can contain the sphere having a diameter equal to its own. So the cosmos must be a sphere.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: Jung's theorem: an equilateral triangle of side d needs a circle of radius d/sqrt(3) > d/2 Checked in Lean (OldestOpen.Listed.r3u49.c19_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u49.c19
+  resolution: OldestOpen.Listed.r3u49.c19_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Clause (ii) is true; clause (i) is false (Jung's theorem: three points at mutual distance d need a ball of radius d/sqrt 3). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u49.c19_equiv)."

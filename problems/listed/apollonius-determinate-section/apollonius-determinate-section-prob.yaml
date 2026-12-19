@@ -1,0 +1,43 @@
+id: apollonius-determinate-section-prob
+title: To cut a given line at one point so that squares or rectangles on the cut-off segments have a given ratio?
+statement: "For a line with given points A, B, C, D on it, a given ratio R1R2:R3R4, an optional given outside line K1K2 and a sample point P0: if P0 on the line, with no given point between P0 and it, satisfies AP*BP = ratio*(CP*(K1K2 or DP)), then some point constructible from the data does so in the same stretch."
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-determinate-section). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-determinate-section
+  author: Apollonius of Perga
+  work: Apollonius of Perga, On Determinate Section (lost)
+  locus: Pappus VII.9 (Hultsch p. 642,19 sq.; Heiberg II p. 110,13-23)
+  citation: "Apollonius of Perga, On Determinate Section (lost), Pappus VII.9 (Hultsch p. 642,19 sq.; Heiberg II p. 110,13-23). Edition named in the catalog: Jones, A. (ed. and trans.) Pappus of Alexandria, Book 7 of the Collection. New York: Springer, 1986."
+  witness: Pappus, Collection VII (c. 320 CE), with an account of the contents and an extensive set of lemmas.
+  original: |-
+    13  Ἑξῆς τούτοις ἀναδέδονται τῆς διωρισμένης το-
+    14  μῆς βιβλία β̅, ὧν ὁμοίως τοῖς πρότερον μίαν πρότα-
+    15  σιν πάρεστιν λέγειν, διεζευγμένην δὲ ταύτην· τὴν
+    16  δοθεῖσαν ἄπειρον εὐθεῖαν ἑνὶ σημείῳ τεμεῖν, ὥστε τῶν
+    17  ἀπολαμβανομένων εὐθειῶν πρὸς τοῖς ἐπ’ αὐτῆς δοθεῖσι
+    18  σημείοις ἤτοι τὸ ἀπὸ μιᾶς τετράγωνον ἢ τὸ ὑπὸ δύο
+    19  ἀπολαμβανομένων περιεχόμενον ὀρθογώνιον δοθέντα
+    20  λόγον ἔχειν ἤτοι πρὸς τὸ ἀπὸ μιᾶς τετράγωνον ἢ πρὸς
+    21  τὸ ὑπὸ μιᾶς ἀπολαμβανομένης καὶ τῆς ἔξω δοθείσης
+    22  ἢ πρὸς τὸ ὑπὸ δύο ἀπολαμβανομένων περιεχόμενον
+    23  ὀρθογώνιον, ἐφ’ ὁπότερα χρὴ τῶν δοθέντων σημείων.
+  translation: To cut a given infinite straight line at one point so that, of the straight lines cut off towards the points given on it, either the square on one or the rectangle contained by two has a given ratio either to the square on one, or to the rectangle contained by one cut off and one given outside, or to the rectangle contained by two cut off, on whichever side of the given points it is required.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: solvable by application of areas (quadratic); Apollonius's proofs lost, Pappus's lemmas survive"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u22.c45
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". main called the disjunctive schema not statable; the disjunctions are parameters (A=B, C=D, outside line) and the side a stretch fixed by a sample, giving one meaning (R9 does not apply, R6); def added, equivalence by definition The statement as it now stands is proved equivalent to the independent one (null).'

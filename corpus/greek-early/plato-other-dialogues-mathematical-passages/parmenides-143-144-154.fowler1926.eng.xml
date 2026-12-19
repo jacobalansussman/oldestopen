@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Parmenides</title>
+<author>Plato</author>
+	<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Harold North Fowler</editor>
+			<editor>Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1926</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">4</biblScope>
+		</monogr>
+		<ref target="https://hdl.handle.net/2027/uva.x000303015?urlappend=%3Bseq=213%3Bownerid=27021597769027172-213">HathiTrust</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Cephalus</persName></person>
+		<person><persName>Adeimantus</persName></person>
+		<person><persName>Antiphon</persName></person>
+		<person><persName>Glaucon</persName></person>
+		<person><persName>Pythodorus</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Zeno</persName></person>
+		<person><persName>Parmenides</persName></person>
+		<person><persName>Aristoteles</persName></person>
+	</particDesc>
+</profileDesc>
+	
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-13" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>		
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+</revisionDesc>
+
+</teiHeader>
+	
+	<text xml:lang="eng">
+	<body xml:base="urn:cts:greekLit:tlg0059.tlg009.perseus-eng2">
+	
+		<div n="urn:cts:greekLit:tlg0059.tlg009.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Fowler's English translation of the same pages (Plato, Parmenides, Stephanus pages 143-144 (143a-144e: from one and two all numbers arise, even times even, odd times odd, even times odd and odd times even, 143c-144a) and 154 (154a-e: equal times added to unequal ages, the ratio of greater to less diminishing, 154b-d)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="143">
+				
+				<p><said who="#Cephalos" rend="merge"><label>Ceph.</label>
+					<said>And again each of the parts possesses unity and being, and the smallest of parts is composed of these two parts, and thus by the same argument any part whatsoever has always these two parts; for always unity has being and being has unity;
+
+<milestone unit="page" resp="Stephanus" n="143"/><milestone unit="section" resp="Stephanus" n="143a"/>
+and, therefore, since it is always becoming two, it can never be one.</said>  <said>Certainly.</said>  <said>Then it results that the existent one would be infinite in number?</said>  <said>Apparently.</said>
+<milestone ed="P" unit="para"/><said>Let us make another fresh start.</said>  <said>In what direction?</said>  <said>We say that the one partakes of being, because it is?</said>  <said>Yes.</said>  <said>And for that reason the one, because it is, was found to be many.</said>  <said>Yes.</said>  <said>Well then, will the one, which we say partakes of being, if we form a mental conception of it alone by itself, without that of which we say it partakes, be found to be only one, or many?</said>  <said>One, I should say.</said> <milestone unit="section" resp="Stephanus" n="143b"/> <said>Just let us see; must not the being of one be one thing and one itself another, if the one is not being, but, considered as one, partakes of being?</said>  <said>Yes, that must be so.</said>  <said>Then if being is one thing and one is another, one is not other than being because it is one, nor is being other than one because it is being, but they differ from each other by virtue of being other and different.</said>  <said>Certainly.</said>  <said>Therefore the other is neither the same as one nor as being.</said>  <said>Certainly not.</said>  <said>Well, then, if we make a selection among them, <milestone unit="section" resp="Stephanus" n="143c"/> whether we select being and the other, or being and one, or one and the other, in each instance we select two things which may properly be called both?</said>  <said>What do you mean?</said>  <said>I will explain. We can speak of being?</said>  <said>Yes.</said>  <said>And we can also speak of one?</said>  <said>Yes, that too.</said>  <said>Then have we not spoken of each of them?</said>  <said>Yes.</said>  <said>And when I speak of being and one, do I not speak of both?</said>  <said>Certainly.</said>  <said>And also when I speak of being and other, or other and one, in every case I speak of each pair as both?</said> <milestone unit="section" resp="Stephanus" n="143d"/> <said>Yes.</said>  <said>If things are correctly called both, can they be both without being two?</said>  <said>They cannot.</said>  <said>And if things are two, must not each of them be one?</said>  <said>Certainly.</said>  <said>Then since the units of these pairs are together two, each must be individually one.</said>  <said>That is clear.</said>  <said>But if each of them is one, by the addition of any sort of one to any pair whatsoever the total becomes three?</said>  <said>Yes.</said>  <said>And three is an odd number, and two is even?</said>  <said>Of course.</said> <milestone unit="section" resp="Stephanus" n="143e"/> <said>Well, when there are two units, must there not also be twice, and when there are three, thrice, that is, if two is twice one and three is thrice one?</said>  <said>There must.</said>  <said>But if there are two and twice, must there not also be twice two?  And again, if there are three and thrice, must there not be thrice three?</said>  <said>Of course.</said>  <said>Well then, if there are three and twice and two and thrice, must there not also be twice three and thrice two?</said>  <said>Inevitably.</said></said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="144">
+				
+				<p><said who="#Cephalos" rend="merge"><label>Ceph.</label>
+					<said>Then there would be even times even,
+
+<milestone unit="page" resp="Stephanus" n="144"/><milestone unit="section" resp="Stephanus" n="144a"/>
+odd times odd, odd times even, and even times odd.</said>  <said>Yes.</said>  <said>Then if that is true, do you believe any number is left out, which does not necessarily exist?</said>  <said>By no means.</said>  <said>Then if one exists, number must also exist.</said>  <said>It must.</said>  <said>But if number exists, there must be many, indeed an infinite multitude, of existences; or is not number infinite in multitude and participant of existence?</said>  <said>Certainly it is.</said>  <said>Then if all number partakes of existence, every part of number will partake of it?</said>  <said>Yes.</said> <milestone unit="section" resp="Stephanus" n="144b"/> <said>Existence, then, is distributed over all things, which are many, and is not wanting in any existing thing from the greatest to the smallest?  Indeed, is it not absurd even to ask that question?  For how can existence be wanting in any existing thing?</said>  <said>It cannot by any means.</said>  <said>Then it is split up into the smallest and greatest and all kinds of existences nothing else is so much divided, <milestone unit="section" resp="Stephanus" n="144c"/> and in short the parts of existence are infinite.</said>  <said>That is true.</said>  <said>Its parts are the most numerous of all.</said>  <said>Yes, they are the most numerous.</said>  <said>Well, is there any one of them which is a part of existence, but is no part?</said>  <said>How could that be?</said>  <said>But if there is, it must, I imagine, so long as it is, be some one thing; it cannot be nothing.</said>  <said>That is inevitable.</said>  <said>Then unity is an attribute of every part of existence and is not wanting to a smaller or larger or any other part.</said>  <said>True.</said> <milestone unit="section" resp="Stephanus" n="144d"/> <said>Can the one be in many places at once and still be a whole?  Consider that question.</said>  <said>I am considering and I see that it is impossible.</said>  <said>Then it is divided into parts, if it is not a whole; for it cannot be attached to all the parts of existence at once unless it is divided.</said>  <said>I agree.</said>  <said>And that which is divided into parts must certainly be as numerous as its parts.</said>  <said>It must.</said>  <said>Then what we said just now—that existence was divided into the greatest number of parts—was not true for it is not divided, you see, into any more parts than one, <milestone unit="section" resp="Stephanus" n="144e"/> but, as it seems, into the same number as one for existence is not wanting to the one, nor the one to existence, but being two they are equal throughout.</said>  <said>That is perfectly clear.</said>  <said>The one, then, split up by existence, is many and infinite in number.</said>  <said>Clearly.</said>  <said>Then not only the existent one is many, but the absolute one divided by existence, must be many.</said>  <said>Certainly.</said></said></p></div>
+<!-- Oldest Open excerpt: the sections between these are omitted -->
+<div type="textpart" subtype="section" resp="perseus" n="154">
+			<p><said who="#Cephalos" rend="merge"><label>Ceph.</label>
+			<said>Then one has the same age as all the others so that the absolute one, unless it is naturally contrary to nature, could not have come into being either before or after the others, but only simultaneously with them.
+			
+<milestone unit="page" resp="Stephanus" n="154"/><milestone unit="section" resp="Stephanus" n="154a"/>
+			And by this reasoning the one would be neither older nor younger than the others nor the others than the one, but of the same age;  but by the previous reasoning the one would be both older and younger than the others, and likewise the others than the one.</said>  <said>Certainly.</said>  <said>In this state, then, it is and in this way it has come into being.  But what about the one becoming older and younger than the others, and the others than the one, and becoming neither older nor younger?  Is it the same with becoming as with being, or otherwise?</said> <milestone unit="section" resp="Stephanus" n="154b"/> <said>I cannot say.</said>  <said>But I can say as much as this, that even if one thing be older than another, it cannot become older by any greater difference in age than that which existed at first, nor if younger can it become younger by any greater difference;  for the addition of equals to unequals, whether in time or anything else whatsoever, makes the difference always equal to that which existed at first.</said>  <said>Yes, of course.</said>  <said>Then that which exists <milestone unit="section" resp="Stephanus" n="154c"/> can never become older or younger than that which exists, if the difference in age is always the same;  but it is and has become older, and the other is and has become younger, but it does not become so.</said>  <said>True.</said>  <said>And the one, since it exists, never becomes either older or younger than the other things.</said>  <said>No, it does not.</said>  <said>But see whether they become older and younger in this way.</said>  <said>In what way?</said>  <said>Because the one was found to be older than the others, and the others than the one.</said>  <said>What then?</said>  <said>When the one is older than the others, <milestone unit="section" resp="Stephanus" n="154d"/> it has come into being a longer time than the others.</said>  <said>Yes.</said>  <said>Then consider again.  If we add an equal to a greater and to a less time, will the greater differ from the less by the same or by a smaller fraction?</said>  <said>By a smaller fraction.</said>  <said>Then the proportional difference in age which existed originally between the one and the others will not continue afterwards, but if an equal time be added to the one and the others, the difference in their ages will constantly diminish, will it not?</said> <milestone unit="section" resp="Stephanus" n="154e"/> <said>Yes.</said>  <said>And that which differs less in age from something than before becomes younger than before in relation to those things than which it formerly was older?</said>  <said>Yes, it becomes younger.</said>  <said>But if the one becomes younger, must not those other things in turn become older than formerly in relation to the one?</said>  <said>Certainly.</said></said></p></div>
+</div>
+	
+	</body></text>
+
+</TEI>

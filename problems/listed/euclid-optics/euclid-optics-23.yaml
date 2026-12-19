@@ -1,0 +1,36 @@
+id: euclid-optics-23
+title: Does one eye always see less than a hemisphere of a sphere, bounded by a circle?
+statement: For a sphere of radius r and an eye outside it, the part of the sphere seen has 2-dim Hausdorff measure less than half the sphere's, and the points touched by the rays form a circle in a plane perpendicular to the line from the eye to the centre.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 23
+  citation: "Euclid, Optics, Prop. 23. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Σφαίρας ὁπωσδηποτοῦν ὁρωμένης ὑπὸ ἑνὸς ὄμματος ἔλασσον ἀεὶ
+     ἡμισφαιρίου φαίνεται, αὐτὸ δὲ τὸ ὁρώμενον
+     τῆς σφαίρας
+     μέρος κύκλου περιφέρεια φαίνεται.
+  translation: When a sphere is seen in any way by one eye, less than a hemisphere always appears, and the part of the sphere seen appears [bounded by] a circumference of a circle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (tangents from the eye)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u04.c40
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Less than a hemisphere = contained in the open hemisphere facing the eye. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". 'Less than a hemisphere' compares surface magnitudes (R11); main used containment in an open half plus an extra exact-cap clause; restated by measure, not proved (needs surface measure of caps). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u04.Fid.c40_equiv)."

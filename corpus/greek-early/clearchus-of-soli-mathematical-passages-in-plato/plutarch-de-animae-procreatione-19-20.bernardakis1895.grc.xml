@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τῆς ἐν Τιμαίῳ ψυχογονίας</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name> 
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Sophia Elzie</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg134.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/154">The Internet Archive</ref></biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+    <normalization>
+        <p>Notes are not included.</p>
+    </normalization>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Sophia Elzie" when="2019-07-24">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (clearchus-of-soli-mathematical-passages-in-plato): Plutarch, De animae procreatione in Timaeo, sections 19-20 in the Perseus numbering (Stephanus 1022a-e, with the end of section 20 at 1027f-1028a, where the manuscripts' transposition puts it; G. N. Bernardakis, Plutarchi Chaeronensis Moralia vol. VI, Leipzig: Teubner 1895), copied verbatim from Perseus canonical-greekLit data/tlg0007/tlg134/tlg0007.tlg134.perseus-grc2.xml (each section is one line of the file). In section 20 Plutarch says the filling of the intervals with means had been worked out by many, 'μάλιστα δὲ Κράντορι καὶ Κλεάρχῳ καὶ Θεοδώρῳ τοῖς Σολεῦσι', and that Theodorus, unlike the other two, set the doubles and triples in one row. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 87, 88, 89 (line 89 also carries the page break pb v.6.p.154), and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2">
+<pb xml:id="v.6.p.154" /><div n="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 118-119 -->
+<div n="19" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">ἕτεροι δὲ τοῦ διὰ τεσσάρων ὅρους θέμενοι, τὸν μὲν ὀξὺν ἐν τοῖς σπηʼ τὸν δὲ βαρὺν ἐν τοῖς σισʼ, ἀναλόγως ἤδη τοῖς ἑξῆς περαίνουσιν· πλὴν ὅτι τὸ λεῖμμα τῶν δυεῖν τόνων μεταξὺ λαμβάνουσι <milestone n="5" unit="tlnum" /> τοῦ γὰρ βαρυτέρου τόνῳ ἐπιταθέντος, γίγνεται σμγʼ· τοῦ δʼ ὀξυτέρου τόνῳ ἀνεθέντος, γίγνεται σνσʼ· ἔστι γὰρ ἐπόγδοα τὰ μὲν σμγʼ τῶν σισʼ τὰ δὲ σπηʼ τῶν <milestone n="1022b" unit="stephpage" xml:id="stephpage-1022b" /> σνσʼ· ὥστε τονιαῖον εἶναι τῶν διαστημάτων ἑκάτερον, λείπεσθαι δὲ τὸ μεταξὺ τῶν σμγʼ καὶ τῶν σνσʼ, <milestone n="10" unit="tlnum" /> ὅπερ οὐκ ἔστιν ἡμιτόνιον ἀλλʼ ἔλαττον τὰ μὲν γὰρ σπηʼ τῶν σνσʼ ὑπερέχει τοῖς κζʼ καὶ δυσί, τὰ δὲ σμγʼ τῶν σισʼ ὑπερέχει τοῖς κζʼ, τὰ δὲ σνσʼ τῶν σμγʼ ὑπερέχει τοῖς ιγʼ· ταῦτα δὲ τῶν ὑπεροχῶν ἀμφοτέρων ἐλάττω ἢ ἡμίσεά ἐστι. διὸ δυεῖν τόνων <milestone n="15" unit="tlnum" /> καὶ λείμματος, οὐ δυεῖν καὶ ἡμίσεος, εὕρηται τὸ διὰ τεσσάρων. καὶ ταῦτα μὲν ἔχει τοιαύτην ἀπόδειξιν. ἐκεῖνο δʼ οὐ πάνυ χαλεπὸν ἐκ τῶν προειρημένων <milestone n="1022c" unit="stephpage" xml:id="stephpage-1022c" /> συνιδεῖν, τί δήποτε φήσας ὁ Πλάτων ἡμιολίους καὶ ἐπιτρίτους καὶ ἐπογδόοις γίγνεσθαι διαστάσεις <milestone n="20" unit="tlnum" /> ἐν τῷ συμπληροῦσθαι τὰς ἐπιτρίτους ταῖς ἐπογδόοις, οὐκ ἐμνήσθη τῶν ἡμιολίων ἀλλὰ παρέλιπε. τὸ γὰρ ἡμιόλιον, τοῦ ἐπιτρίτου τῷ ἐπογδόῳ τῷ ἐπιτρίτῳ προστιθεμένου, συμπληροῦσθαι καὶ τὸ ἡμιόλιον. <pb xml:id="v.6.p.199" /> </p> </div>
+<div n="20" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg134.perseus-grc2" type="textpart"><p rend="indent">Ὑποδεδειγμένων δὲ τούτων, τὸ μὲν συμπληροῦν τὰ διαστήματα καὶ παρεντάττειν τὰς μεσότητας, εἰ καὶ μηδεὶς ἐτύγχανε πὲποιηκὼς πρότερον, ὑμῖν ἂν αὐτοῖς ἕνεκα γυμνασίας παρῆκα νῦν δὲ πολλοῖς <milestone n="5" unit="tlnum" /> κἀγαθοῖς ἀνδράσιν ἐξειργασμένου τούτου, μάλιστα δὲ Κράντορι καὶ Κλεάρχῳ καὶ Θεοδώρῳ τοῖς Σολεῦσι, μικρὰ περὶ τῆς τούτων διαφορᾶς εἰπεῖν οὐκ ἄχρηστόν <milestone n="1022d" unit="stephpage" xml:id="stephpage-1022d" /> ἐστιν. ὁ γὰρ Θεόδωρος οὐχ ὡς ἐκεῖνοι δύο στίχους ποιῶν, ἀλλʼ ἐπὶ μιᾶς εὐθείας ἐφεξῆς τούς τε διπλασίους <milestone n="10" unit="tlnum" /> ἐκτάττων καὶ τοὺς τριπλασίους, πρῶτον μὲν ἰσχυρίζεται τῇ λεγομένῃ κατὰ μῆκος σχίσει τῆς οὐσίας, δύο ποιούσῃ μοίρας ὡς ἐκ μιᾶς οὐ τέσσαρας ἐκ δυεῖν ἔπειτά φησι τὰς τῶν μεσοτήτων παρεντάξεις οὕτω λαμβάνειν προσήκειν χώραν· <milestone n="15" unit="tlnum" /> εἰ δὲ μή, ταραχὴν καὶ σύγχυσιν ἔσεσθαι καὶ μεταστάσεις εἰς τὸ πρῶτον εὐθὺς τριπλάσιον ἐκ <milestone n="1022e" unit="stephpage" xml:id="stephpage-1022e" /> τοῦ πρώτου διπλασίου τῶν συμπληροῦν ἑκάτερον ὀφειλόντων. τοῖς δὲ περὶ τὸν Κράντορα βοηθοῦσιν αἵ τε θέσεις τῶν ἀριθμῶν, ἐπιπέδων ἐπιπέδοις <milestone n="20" unit="tlnum" /> καὶ τετραγώνων τετραγώνοις καὶ κύβων κύβοις ἀντιθέτως συζυγούντων, τῇ τε μὴ κατὰ τάξιν <milestone n="1027f2" unit="stephpage" xml:id="stephpage-1027f2" />αὐτῶν λήψει, ἀλλʼ ἐναλλὰξ ἀρτίων καὶ 30β περιττῶν. <pb xml:id="v.6.p.200" /> τὴν γὰρ μονάδα κοινὴν οὖσαν ἀμφοῖν προτάξας <milestone n="1028a" unit="stephpage" xml:id="stephpage-1028a" /> λαμβάνει τὰ ὀκτὼ καὶ ἐφεξῆς τὰ κζʼ μονονουχὶ δεικνύων ἡμῖν, ἣν ἑκατέρῳ γένει χώραν ἀποδίδωσι. ταῦτα μὲν οὖν ἑτέροις προσήκει μᾶλλον ἐξακριβοῦν, <milestone n="5" unit="tlnum" /> τὸ δʼ ἀπολειπόμενον οἰκεῖόν ἐστι τῆς ὑποκειμένης ἡμῖν πραγματείας. </p> </div>
+</div>
+</body>
+</text>
+</TEI>

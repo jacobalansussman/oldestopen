@@ -1,0 +1,32 @@
+id: archimedes-on-spirals-p10c
+title: Is n times the square on the greatest less than three times the sum of the squares, and greater than three times the sum without the greatest, and likewise for similar figures?
+statement: "For n >= 2 lines a, 2a, ..., na: n(na)^2 < 3 sum (ia)^2 and 3 sum_{i<n} (ia)^2 < n(na)^2; and the same strict inequalities for areas of figures similar to one figure G (0 < area < infinity) on those lines (images p -> b + x U p)."
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-on-spirals). The preface to Dositheus laments the death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-on-spirals
+  author: Archimedes of Syracuse
+  work: Archimedes, On Spirals
+  locus: Prop. 10, corollary, p. 26 Mugler
+  citation: "Archimedes, On Spirals, Prop. 10, corollary, p. 26 Mugler. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in de-lineis-spiralibus.mugler-ogl.grc.xml."
+  witness: The Archimedes Palimpsest (10th century) preserves parts of it; otherwise Codex A via Marc. gr. 305 (1449-1472) and Moerbeke's Latin translation (1269).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Archimedes, On Spirals, Prop. 10, corollary, p. 26 Mugler). Checked in Lean (OldestOpen.Listed.r3u14.c04_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u14.c04
+  resolution: OldestOpen.Listed.r3u14.c04_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Similar figures: images of one figure under a similarity whose ratio is the line. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main allowed n = 1; fixed to n >= 2 as for c03. Similar-figure encodings (isometry-scaling image vs any distance-scaling map) still differ in form; conversion needs the affineness of similarities, left. A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

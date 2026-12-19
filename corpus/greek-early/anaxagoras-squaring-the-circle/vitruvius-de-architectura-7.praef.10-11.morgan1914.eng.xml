@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>The Ten Books on Architecture</title>
+            <author>Vitruvius Pollio</author>
+            <editor role="translator">Morris Hicky Morgan</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>David Smith</name>
+            </respStmt>
+            <respStmt>
+               <persName>Zach Himes</persName>
+               <orgName>Tufts University</orgName>
+               <resp>CTS and EpiDoc conversion</resp>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts Universities</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">2000-08-01</date>
+            <idno type="filename">phi1056.phi001.perseus-eng2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike
+   4.0 International License</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <title>Vitruvius: The Ten Books on Architecture</title>
+                  <author>Vitruvius</author>
+                  <editor role="translator">Morris Hicky Morgan</editor>
+                  <imprint>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Humphrey Milford</publisher>
+                     <publisher>Oxford University Press</publisher>
+                     <date>1914</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://archive.org/details/vitruviusthetenbooksonarchitecture/Vitruvius-The-Ten-Books-On-Architecture">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl>
+            <refState unit="book" delim="."/>
+            <refState unit="chapter" delim="."/>
+            <refState unit="section"/>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language>
+            <language ident="lat">Latin</language>
+            <language ident="fre">French</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change who="Alison Babeu" when="2026-07-16">Updated header and other info. Bumped URN and added XML-base.</change>
+         <change who="Zach Himes" when="2015-11-11">Converted to TEI P5 and EpiDoc</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (anaxagoras-squaring-the-circle): English translation of Vitruvius, De architectura VII, preface 10-11, by M. H. Morgan (Vitruvius: The Ten Books on Architecture, Harvard University Press, 1914), copied verbatim from canonical-latinLit data/phi1056/phi001/phi1056.phi001.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div, div) are copied from source lines 93, 96, 97, 623, 625, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text>
+ <body>
+ <div type="translation" xml:lang="eng" n="urn:cts:latinLit:phi1056.phi001.perseus-eng2">
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2" n="7">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:7" n="pr">
+<!-- source lines 636-637 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:7.pr" n="10"><p>10. But for my part, Caesar, I am not bringing forward the present treatise after changing the titles of other men's books and inserting my own name, nor has it been my plan to win approbation by finding fault with the ideas of another. On the contrary, <pb n="198"/> I express unlimited thanks to all the authors that have in the past, by compiling from antiquity remarkable instances of the skill shown by genius, provided us with abundant materials of different kinds. Drawing from them as it were water from springs, and converting them to our own purposes, we find our powers of writing rendered more fluent and easy, and, relying upon such authorities, we venture to produce new systems of instruction.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-eng2:7.pr" n="11"><p>11. Hence, as I saw that such beginnings on their part formed an introduction suited to the nature of my own purpose, I set out to draw from them, and to go somewhat further. </p><p>In the first place Agatharcus, in <placeName key="perseus,Athens">Athens</placeName>, when Aeschylus was bringing out a tragedy, painted a scene, and left a commentary about it. This led Democritus and Anaxagoras to write on the same subject, showing how, given a centre in a definite place, the lines should naturally correspond with due regard to the point of sight and the divergence of the visual rays, so that by this deception a faithful representation of the appearance of buildings might be given in painted scenery, and so that, though all is drawn on a vertical flat facade, some parts may seem to be withdrawing into the background, and others to be standing out in front.</p></div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

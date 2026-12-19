@@ -1,0 +1,32 @@
+id: "han-sifen-li-rule-qi-steps"
+title: "Working: Rule: (years into bu - 1) times the month remainder over zhongfa gives the winter solstice day; for …"
+statement: "Each of these steps, as the text states it, holds: (1) 加大餘十五小餘七 [(365+1/4)/24 = 15+7/32] (l.158)."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 155-158"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 155-158. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "推二十四氣術曰置入蔀年減一以月餘乗之滿中法¶\n得一名曰大餘不滿為小餘大餘滿六十除去之其餘¶\n以蔀名命之算盡之外則前年冬至之日也¶\n求次氣加大餘十五小餘七除命之如前小寒日也¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r016_steps_true)."
+  year: null
+  note: "Problem: Rule: (years into bu - 1) times the month remainder over zhongfa gives the winter solstice day; for the next qi add 15 days and 7 parts."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r016_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r016_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "divisor 32 is zhongfa, which l.99 writes as 42 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,35 @@
+id: diophantus-arithmetica-vi-14c
+title: Is 15x^2 - 36 = square impossible because 15 is not divided into two squares?
+statement: 15 is not a sum of two rational squares, and there is no positive rational z with 15z^2 - 36 a rational square.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica VI.14 (Tannery I, Latin)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica VI.14 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    et denominator est O; ergo 152,?— 86 — DJ, quae
+    aequatio impossibilis est quia 15 haud partitur in duos
+    quadratos. Sed omnino primitivum problema haud
+  translation: and the denominator is a square; therefore 15x^2 - 36 = square, which equation is impossible because 15 is not divided into two squares.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 15 = 3*5 with 3 to an odd power is not a sum of two rational squares (Fermat-Euler two-squares theorem) Checked in Lean (OldestOpen.Listed.r4u09.c39_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c39
+  resolution: OldestOpen.Listed.r4u09.c39_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved by descent mod 3. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c39_equiv)."

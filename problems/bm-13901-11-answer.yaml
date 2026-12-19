@@ -1,0 +1,52 @@
+id: bm-13901-11-answer
+title: "Are 4 and 3;30 the sides of the two squares of problem 11?"
+statement: |
+  The text's answer, first side 4 and second side 3;30, satisfies the problem: 4² + 3;30² = 28;15 (16 + 49/4 =
+  113/4) and 4 = 3;30 + 3;30/7 (7/2 + 1/2 = 4).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 11, obv. ii 19-20 and 25-26"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 19-20 and 25-26 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 19. A.ŠA₃ ši-ta mi-it-ha-ra-ti-ia ak-mur-ma 28.15
+    o ii 20. mi-it-har-tum UGU mi-it-har-tim se-be₂-a-tim i-te-er
+    o ii 25. 30 a-na 8 ta-na-ši-ma 4 mi-it-har-tum iš-ti-a-at
+    o ii 26. 30 a-na 7 ta-na-ši-ma 3.30 mi-it-har-tum ša-ni-tum
+  translation: |
+    I summed the areas of my two square-sides and (it was) 28;15. A square-side exceeds the (other) square-side by a
+    seventh. … You multiply 0;30 by 8 and the first square-side is 4. You multiply 0;30 by 7 and the second
+    square-side is 3;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The text gives 4 and 3;30 as the first and second sides; that the pair satisfies the two conditions is what
+    giving the answer asserts. The check is not written out.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P11Answer_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    16 + 12;15 = 28;15 and 3;30 + 0;30 = 4. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P11Answer
+  resolution: OldestOpen.BM13901.P11Answer_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Undamaged. The seventh is read as a seventh of the smaller side, as in
+  bm-13901-11-problem.

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+
+    <fileDesc>
+<titleStmt><title xml:lang="lat">De vita Mosis (lib. i‑ii)</title>
+  <author xml:lang="lat">Philo Judaeus</author>
+<editor>Leopold Cohn</editor>
+ <funder>European Social Fund Saxony</funder>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <persName xml:id="DDD">Digital Divide Data</persName>
+  <resp>Corrected and encoded the text</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Gregory Crane</persName>
+  <resp>Editor-in-Chief, Perseus Digital Library</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Matt Munson</persName>
+  <resp>Project Manager (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Annette Geßner</persName>
+  <resp>Project Assistant (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Thibault Clérice</persName>
+  <resp>Lead Developer (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Bruce Robertson</persName>
+  <resp>Technical Advisor</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Greta Franzini</persName>
+  <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Frederik Baumgardt</persName>
+  <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Simona Stoyanova</persName>
+  <resp>Project Manager (University of Leipzig), 2015</resp>
+  <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+ </respStmt>
+      </titleStmt>
+      <publicationStmt>
+<authority>University of Leipzig</authority>
+<idno type="filename">tlg0018.tlg022.1st1K-grc1.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+License</licence>
+</availability>
+<date>2014</date>
+<publisher>University of Leipzig</publisher>
+<pubPlace>Germany</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+ <title xml:lang="lat">Philonis Alexandrini Opera Quae Supersunt</title>
+<editor>
+<persName>
+ <name>Leopold Cohn</name>
+</persName>
+</editor>
+ <author xml:lang="lat">Philo Judaeus</author>
+<imprint>
+<publisher>Reimer</publisher>
+<pubPlace>Berlin</pubPlace>
+<date>1902</date>
+</imprint>
+<biblScope unit="volume">4</biblScope>
+</monogr>
+ <ref target="https://babel.hathitrust.org/cgi/pt?id=hvd.32044052757820;view=2up;seq=164">Hathi Trust</ref>
+</biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<p>Text encoded in accordance with the latest EpiDoc standards (January 2014) </p>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+        <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+<profileDesc>
+ <abstract>
+  <p>
+   There are few complex symbols which do not have a Unicode equivalent. We used <foreign xml:lang="abbr">ABBREV</foreign>
+  </p>
+ </abstract>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Gregory Crane" when="2023-08-01">Original text was generated with OCR in 2013 and many errors had crept in. GRC, through manual and automated methods, made more than 152 corrections. Markup was also refined and changed throughout.</change>
+<change who="Lia H" when="2018-01-16">updated teiHeader</change>
+</revisionDesc>
+</teiHeader>
+  <!-- Oldest Open excerpt: Philo, De vita Mosis II sections 114-116 (Cohn), copied verbatim from First1KGreek data/tlg0018/tlg022/tlg0018.tlg022.1st1K-grc1.xml with its teiHeader; the book 2 div start tag is repeated and closed, and all other divs were omitted. -->
+<text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg0018.tlg022.1st1K-grc1" xml:lang="grc">
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg022.1st1K-grc1" subtype="book" n="2">
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg022.1st1K-grc1:2" subtype="section" n="114">
+<p>χρυσοῦν δὲ πέταλον ὡσανεὶ στέφανος ἐδημιουργεῖτο τέτταρας ἔχον γλυφὰς ὀνόματος, ὃ μόνοις τοῖς ὦτα καὶ
+γλῶτταν σοφίᾳ κεκαθαρμένοις θέμις ἀκούειν καὶ λέγειν ἐν ἁγίοις, ἄλλῳ
+δ’ οὐδενὶ τὸ παράπαν οὐδαμοῦ.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg022.1st1K-grc1:2" subtype="section" n="115">
+<p>τετραγράμματον δὲ τοὔνομά φησιν ὁ <lb n="5"/> θεολόγος εἶναι, τάχα που σύμβολα τιθεὶς αὐτὰ τῶν πρώτων ἀριθμῶν,
+μονάδος καὶ δυάδος καὶ τριάδος καὶ τετράδος, ἐπειδὴ πάντα ἐν τετράδι,
+σημεῖον καὶ γραμμὴ καὶ ἐπιφάνεια καὶ στερεόν, τὰ μέτρα τῶν συμπάντων,
+καὶ αἱ κατὰ μουσικὴν ἄρισται συμφωνίαι, ἥ τε διὰ τεσσάρων
+ἐν ἐπιτρίτῳ λόγῳ καὶ ἡ διὰ πέντε ἐν ἡμιολίῳ καὶ ἡ διὰ πασῶν ἐν
+<lb n="10"/> διπλασίῳ καὶ ἡ δὶς διὰ πασῶν ἐν τετραπλασίῳ· ἔχει δὲ καὶ τὰς ἄλλας
+ἀμυθήτους ἀρετὰς ἡ τετράς, ὧν τὰς πλείστας ἠκριβώσαμεν ἐν τῇ περὶ
+ἀριθμῶν πραγματείᾳ.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg022.1st1K-grc1:2" subtype="section" n="116">
+<p>μίτρα δ’ ἦν ὑπ’ αὐτῷ, τοῦ μὴ ψαύειν τῆς κεφαλῆς τὸ πέταλον. πρὸς δὲ καὶ κίδαρις κατεσκευάζετο· κιδάρει γὰρ
+οἱ τῶν ἑῴων βασιλεῖς ἀντὶ διαδήματος εἰώθασι χρῆσθαι.</p>
+<lb n="15"/> </div>
+</div>
+</div>  </body>   </text> </TEI>   

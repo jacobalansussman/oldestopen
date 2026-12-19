@@ -1,0 +1,32 @@
+id: san-tong-li-e-tong-years
+title: Do the remainders by 4617 and 1539 give the years since the jiazi, jiachen or jiashen tong head?
+statement: "For every year count Y, with k = (Y mod 4617) div 1539: k < 3, (Y mod 4617) - 1539k = Y mod 1539 (years into the tong), and the tong's first day, (Y div 1539)*562120 days from the epoch, is sexagenary day 0 (jiazi), 40 (jiachen) or 20 (jiashen) as k = 0, 1, 2."
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 統術推日月元統，置太極上元以來，外所求年，盈元法除之，餘不盈統者，則天統甲子以來年數也。盈統，除之，餘則地統甲辰以來年數也。又盈統，除之，餘則人統甲申以來年數也。各以其統首日為紀。
+  translation: Set the years since the Grand Epoch, remove the yuan (4617); a remainder not filling a tong (1539) is the years since the Heavenly tong jiazi. If it fills a tong, remove it; the remainder is the years since the Earthly tong jiachen. If it again fills, remove it; the remainder is the years since the Human tong jiashen. Each takes its tong's first day as era.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text: 1,539 years = 562,120 days, which is 40 mod 60 (jiazi -> jiachen -> jiashen) Checked in Lean (OldestOpen.Listed.r3u29.c45_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c45
+  resolution: OldestOpen.Listed.r3u29.c45_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. A tong is 1539 years = 562120 days. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u29.c45_equiv)."

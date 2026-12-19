@@ -1,0 +1,51 @@
+id: menelaus-sphaerica-i-6
+title: Are two arcs drawn to an inner point less than the other two sides?
+statement: "For a spherical triangle ABC and a point D strictly inside it (a unit vector that is a positive combination of A, B, C): arc AD + arc DC < arc AB + arc BC."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.6, p.7
+  citation: "Menelaus of Alexandria, Sphaerica, I.6, p.7. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    δὲ ab extremitatibus alicujus. lateris trianguli Spherici
+    ducantur duo arcus, concurrentes ad puntlum aliquo
+    intra triangulum ; arcus ills fmul fumpti minores erunt
+    duobus reliquis irianguli lateribus,
+
+    .Sit, ABr triangulum Sphericum , & ab extremitatibrs
+    "arcus AT predeant duos arcus AA, AT, concurrentes intr
+    ‘triangulam ad pundum A: dico duos.urcus AB, Bt {-
+    mul (üiptes, majores effe duobus arcubus. A ^, AT fimul
+
+    Producamr. arcus A ^ ufque
+    dum concurrat cum’ atcü BF in
+    puncto E; & erunt ( per 5*™ bujus)
+    "arcus A B, B E fimul fumpti majores
+    arcu AE, Eft autem arcus T E com-
+    munis: quare duo arcus AB, BT
+    fimul fumpti excedunt duos. arcus:
+    AE, ET funul fumptos. . (Sed per ^
+    eandem) arcus AB, …
+  translation: If from the ends of any side of a spherical triangle two arcs are drawn meeting at some point within the triangle, those arcs together will be less than the two remaining sides of the triangle. Let ABC be the triangle and from the ends of AC let AD, DC be drawn meeting within it at D; I say AB, BC together exceed AD, DC together.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, I.6, p.7).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u06.c43
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved: it needs arcs to add along a great circle (D between A and the point where AD produced meets BC), which is not set up here. Left unproved. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u06.c43_equiv)."

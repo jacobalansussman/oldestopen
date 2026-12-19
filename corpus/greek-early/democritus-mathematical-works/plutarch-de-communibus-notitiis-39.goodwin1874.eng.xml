@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Of common conceptions, against the Stoics</title>
+				<author>Plutarch</author>
+				<editor>William W. Goodwin</editor>
+				<editor role="translator">Samuel White</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>Rashmi Singhal</name>
+					<name>Bridget Almas</name>
+					<name>Angelia Hanhardt</name>
+				</respStmt>
+				<funder n="org:NEH">The National Endowment for the Humanities</funder>
+				<respStmt>
+					<persName>Lucy Parr</persName>
+					<orgName>Center for Hellenic Studies</orgName>
+					<resp>CTS conversion</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="2010-12-13">Perseus 4.0</date>
+				<idno type="filename">tlg0007.tlg138.perseus-eng2.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Plutarch</author>
+						<title>Plutarch's Morals.</title>
+						<respStmt>
+							<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+							<name>William W. Goodwin, PH. D.</name>
+						</respStmt>
+						<imprint>
+							<pubPlace>Boston</pubPlace>
+							<publisher>Little, Brown, and Company</publisher>
+							<pubPlace>Cambridge</pubPlace>
+							<publisher>Press of John Wilson and Son</publisher>
+							<date>1874</date>
+						</imprint>
+						<biblScope unit="volume">4</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/plutarchsmoralst04plutuoft/page/372">The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="high" method="silent">
+					<p>optical character recognition</p>
+				</correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+				CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts section.</p>
+				</cRefPattern>
+				<!-- <refsDecl doctype="TEI.2">
+				<state unit="section"/> -->
+			</refsDecl>
+			<!--<refsDecl doctype="TEI.2">
+				
+				</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+			<particDesc>
+				<person>
+					<persName>Lamprias</persName>
+				</person>
+				<person>
+					<persName>Diadumenus</persName>
+				</person>
+			</particDesc>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-25">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Of Common Conceptions, against the Stoics, section 39, in the translation of Samuel White revised by W. W. Goodwin (Plutarch s Morals, vol. IV, 1874). Source line 179 copied verbatim from canonical-greekLit tlg0007.tlg138.perseus-eng2.xml, inside the source teiHeader and wrapper tags. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 179-179 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg138.perseus-eng2" n="39"><p rend="indent"><said  rend="merge" who="#Diadumenus"><label resp="perseus">DIADUMENUS.</label> To this he with a certain youthful rashness adds, that in a pyramid consisting of triangles, the sides inclining to the juncture are unequal, and yet do not exceed one another in that they are greater. Thus does he keep the common notions. For if there is any thing greater and not exceeding, there will be also something less and not deficient, and so also something unequal which neither exceeds nor is deficient; that is, there will be an unequal thing equal, a greater not greater, and a less not less. See it yet farther, in what manner he answered Democritus, enquiring philosophically and properly, if a cone is divided by a plane parallel with its base, what is to be thought of the superficies of its segments, whether they are equal or unequal; for if they are unequal, they will render the cone uneven, receiving many step-like incisions and roughnesses; but if they are equal, the sections will be equal, and the cone will seem to have the same qualities as the cylinder, to wit, to be composed not of unequal but of equal circles; which is most absurd. Here, that he may convince Democritus of ignorance, he says, that the superficies are neither equal or unequal, but that the bodies are unequal, because the superficies are neither equal nor unequal. <pb xml:id="v.4.p.415"/> Indeed to assert this for a law, that bodies are unequal while the superficies are not unequal, is the part of a man who takes to himself a wonderful liberty of writing whatever comes into his head. For reason and manifest evidence, on the contrary, give us to understand, that the superficies of unequal bodies are unequal, and that the bigger the body is, the greater also is the superficies, unless the excess, by which it is the greater, is void of a superficies. For if the superficies of the greater bodies do not exceed those of the less, but sooner fail, a part of that body which has an end will be without an end and infinite. For if he says that he is compelled to this, <gap reason="lost" rend="..."/> For those rabbeted incisions, which he suspects in a cone, are made by the inequality of the body, and not of the superficies. It is ridiculous therefore to take the superficies out of the account, and after all to leave the inequality in the bodies themselves. But to persist still in this matter, what is more repugnant to sense than the imagining of such things? For if we admit that one superficies is neither equal nor unequal to another, we may say also of magnitude and of number, that one is neither equal nor unequal to another; and this, not having any thing that we can call or think to be a neuter or medium between equal and unequal. Besides, if there are superficies neither equal nor unequal, what hinders but there may be also circles neither equal nor unequal? For indeed these superficies of conic sections are circles. And if circles, why may not also their diameters be neither equal nor unequal? And if so, why not also angles, triangles, parallelograms, parallelepipeds, and bodies? For if the longitudes are neither equal nor unequal to one another, so will the weight, percussion, and bodies be neither equal nor unequal. How then dare these men inveigh against those who introduce vacuities, and suppose that there are some indivisible atoms, and who say that motion and rest <pb xml:id="v.4.p.416"/> are not inconsistent with each other, when themselves affirm such axioms as these to be false: If any things are not equal to one another, they are unequal to one another; and the same things are not equal and unequal to one another? But when he says that there is something greater and yet not exceeding, it were worth the while to ask, whether these things quadrate with one another. For if they quadrate, how is either the greater? And if they do not quadrate, how can it be but the one must exceed and the other fall short? For if neither of these be, the other both will and will not quadrate with the greater. For those who keep not the common conceptions must of necessity fall into such perplexities.</said></p> </div> 
+</div></body></text>
+</TEI>

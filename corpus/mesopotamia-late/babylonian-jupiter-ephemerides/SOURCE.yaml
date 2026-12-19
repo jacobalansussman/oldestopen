@@ -1,0 +1,46 @@
+id: babylonian-jupiter-ephemerides
+status: scan-only
+summary: "No Jupiter ephemeris has an open machine-readable text: CDLI's records (ACT 600-655) have no transliteration, the GKAB pages of the Uruk tables show no text, and the eBL editions of tablets that combine a Jupiter table with a procedure (BM 34570, 34571, 34574, 34621, 34789, 55620) give only the procedure or colophon part and are filed as BMAPT entries. Stored instead is the public-domain scan of Kugler's Sternkunde und Sterndienst in Babel I (1907), which transliterates nine Jupiter tables from Babylon. ACT (1955) and Ossendrijver's Planetary Tables (2026) are copyrighted and linked."
+files: []
+store:
+  - path: scans/mesopotamia-late/babylonian-jupiter-ephemerides/kugler-1907-sternkunde-und-sterndienst-i.ia-sternkundeundste01kugl.pdf
+    content: scan
+    language: German, with transliterations of the tablets (sexagesimal numbers, month and zodiac-sign logograms)
+    coverage: partial
+    coverage_note: "The whole of Book I (368 PDF pages). Part III, 'Systematische Vorausberechnungen der planetarischen Haupterscheinungen' (pp. 117-176), transliterates and explains Jupiter tables of three kinds: first kind Sp. II 101 (pp. 118-123), Sp. II 43 (pp. 123-125), Sp. II 263 (p. 125); second kind Sp. II 574+42+107+68+876 (pp. 126-132), Sp. II 889 and 81-7-6 no. 138 (pp. 133-136); third kind Sp. II 46 (pp. 150-169), Sp. II 67 and Sp. II 81+60 (pp. 169-171). It also edits the procedure texts Rm IV 431 and 81-7-6 no. 279 (pp. 136-150; catalogued separately) and, in Part II, planetary observations and almanacs (not ephemerides). The tablets' British Museum and ACT numbers are not given in the book and were not matched here."
+    edition: "Kugler, F. X. Sternkunde und Sterndienst in Babel: Assyriologische, astronomische und astralmythologische Untersuchungen. I. Buch: Babylonische Planetenkunde (Entwicklung der babylonischen Planetenkunde von ihren Anfängen bis auf Christus). Münster in Westfalen: Aschendorff, 1907"
+    edition_year: 1907
+    source_url: https://archive.org/details/sternkundeundste01kugl
+    license: public domain (published 1907; author died 1929); Internet Archive scan of the University of Toronto (Robarts) copy
+    license_class: pd
+    retrieved: 2026-12-13
+    note: Downloaded unchanged (https://archive.org/download/sternkundeundste01kugl/sternkundeundste01kugl.pdf; PDF with OCR text layer). The tablet list above was read from the table of contents (PDF p. 20). The OCR is not reliable for the numbers, so no text was extracted. Stored because no machine-readable text of any Jupiter ephemeris exists.
+    sha256: 1d8039e597d4c511ac4bba92812302bc99109c310799d7de162870661a17acf4
+    bytes: 19662335
+links:
+  - citation: "Neugebauer, O. Astronomical Cuneiform Texts: Babylonian Ephemerides of the Seleucid Period for the Motion of the Sun, the Moon, and the Planets. 3 vols. London: Lund Humphries for the Institute for Advanced Study, 1955, nos. 600-655."
+    url: https://doi.org/10.1007/978-1-4612-5507-9
+    content: edition+translation (transcription, commentary, copies)
+    license: copyright (1955; Springer reprint and e-book, paywalled)
+    reason: copyright
+  - citation: "Ossendrijver, M. Babylonian Mathematical Astronomy: Planetary Tables. Sources and Studies in the History of Mathematics and Physical Sciences. Cham: Springer Nature, 2026."
+    url: https://doi.org/10.1007/978-3-032-19188-5
+    content: edition+translation (new editions of the planetary tables)
+    license: copyright (2026); Springer e-book, paywalled (the Crossref licence link is Springer's text-and-data-mining page, not an open licence)
+    reason: copyright
+  - citation: Electronic Babylonian Library, records of the Jupiter tables cited from ACT or Ossendrijver 2026; editions exist only for the procedure or colophon parts of BM 34570 (ACT 611), BM 34571 (ACT 603), BM 34574 (ACT 622), BM 34621 (ACT 602), BM 34789 (ACT 620a) and BM 55620 (ACT 613aa) (checked 2026-12-13).
+    url: https://www.ebl.lmu.de/fragmentarium/BM.34571
+    content: metadata
+    license: eBL terms
+    reason: other
+    note: Those procedure parts are filed under bmapt-no-35-bm-34570, bmapt-no-28-bm-34571, bmapt-no-24-bm-34574, bmapt-no-17-bm-34621, bmapt-no-36-bm-34789 and bmapt-no-20-bm-55620.
+  - citation: CDLI catalogue records of the ACT Jupiter tables (42 records citing ACT 600-655), none with a transliteration (checked 2026-12-13); the GKAB catalogue lists 15 of them (Uruk) without text.
+    url: https://cdli.earth/P363224
+    content: metadata
+    license: CDLI terms of use
+    reason: other
+    note: One of the 42, P363699 (AO 6481), is a Mars table (ACT 501) that CDLI's publication field gives as ACT 620; it is filed with the Mars entry.
+notes: |
+  Epping's Astronomisches aus Babylon (1889, public domain; https://archive.org/details/astronomischesau44eppi) also
+  discusses Jupiter, but whether it transliterates any Jupiter ephemeris was not determined, so it is not stored.
+checked: false

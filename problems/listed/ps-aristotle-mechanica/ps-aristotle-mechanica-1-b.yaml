@@ -1,0 +1,37 @@
+id: ps-aristotle-mechanica-1-b
+title: Does the line farther from the centre move faster and describe a greater circle in equal time?
+statement: "For any centre O and radii 0<r1<r2: r1θ<r2θ for every θ>0, and the circle of radius r1 about O has smaller length (1-dimensional Hausdorff measure) than the circle of radius r2."
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: Ch.1, 848b3-12
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), Ch.1, 848b3-12. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: |-
+    [page 848b] Πρῶτον μὲν οὖν τὰ συμβαίνοντα περὶ τὸν ζυγὸν ἀπορεῖται, διὰ τίνα αἰτίαν ἀκριβέστερά ἐστι τὰ ζυγὰ τὰ μείζω τῶν ἐλαττόνων. Τούτου δὲ ἀρχή, διὰ τί ποτε ἐν τῷ κύκλῳ ἡ πλεῖον ἀφεστηκυῖα γραμμὴ τοῦ κέντρου τῆς ἐγγὺς τῇ αὐτῇ σχύϊ κινουμένης θᾶττον φέρεται τῆς ἐλάττονος; Τὸ γὰρ θᾶττον λέγεται διχῶς· ἄν τε γὰρ ἐν ἐλάττονι χρόνῳ ἴσὸν τόπον διεξέλθῃ, θᾶττον εἶναι λέγομεν, καὶ ἐὰν ἐν ἴσῳ πλείω.
+
+    [section 2]
+
+    Ἡδὲ μείζων ἐν ἲσῳ χρόνῳ γράφει μείζονα κύκλον· ὁ γὰρ ἐκτὸς μείζων τοῦ ἐντός. Αἴτιον δὲ τούτων ὅτι φέρεται δύο φορὰς ἡ γράφουσα τὸν κύκλον. Ὄταν μὲν οὖν ἐν λόγῳ τινὶ φέρηται, ἐπ’ εὐθείας ἀνάγκη φέρεσθαι τὸ φερόμενον, καὶ γίνεται διάμετρος αὐτὴ τοῦ σχήματος ὃ ποιοῦσιναἱ ἐν τούτῳ τῷ λόγῳ συ …
+  translation: Why in a circle is the line farther from the centre carried faster than the nearer, lesser one, moved by the same force? ... The greater in equal time describes a greater circle; for the outer is greater than the inner.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: circumference proportional to radius; v = omega r Checked in Lean (OldestOpen.Listed.r3u06.c23_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c23
+  resolution: OldestOpen.Listed.r3u06.c23_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Moved by the same force' is read as turning through the same angle in the same time. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main compared circles by the formula 2πr; lengths must be the measure of the actual curve (R11 extended to lengths); main now proves it from Hausdorff measure. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u06.c23_equiv)."

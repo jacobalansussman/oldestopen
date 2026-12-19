@@ -1,0 +1,40 @@
+id: euclid-porisms-hyptios
+title: Does Euclid's combined porism on the four-line figure hold?
+statement: If, of a hyptios or paryptios figure, the three points on one line (or the two on a parallel) are given and all the remaining points but one lie on lines given in position, this one also lies on a line given in position.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-porisms). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-porisms
+  author: Euclid
+  work: Euclid, Porisms (lost)
+  locus: Pappus VII.13 (Heiberg fr. 5, p. 240)
+  citation: "Euclid, Porisms (lost), Pappus VII.13 (Heiberg fr. 5, p. 240). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, 3 vols. Berlin, 1876-1878. Read in fragmenta-4-6-porismata.heiberg-1916.grc.xml."
+  witness: Pappus, Collection VII (c. 320 CE), in his account of the 'Treasury of Analysis', with a general description, the enunciation of porisms by type, and 38 lemmas; Proclus, In Euclidem (5th century CE), on the meaning of 'porism'.
+  original: |-
+    [pb 240] πολυπληθείας ἓν ἢ ὀλίγα. πρὸς ἀρχῇ δὲ ὅμως τοῦ πρώτου
+     βιβλίου τέθεικεν ὁμοειδῆ τινα ἐκείνου τοῦ δαψιλεστέρου εἴδους τῶν τόπων
+     ὡς ι τὸ πλῆθος. διὸ καὶ περιλαβεῖν ταύτας μιᾷ προτάσει ἐνδεχόμενον
+     εὑρόντες οὕτως
+     ἐγράψαμεν· ἐὰν ὑπτίου ἢ παρυπτίου τρία τὰ ἐπὶ
+     μιᾶς σημεῖα ἢ παραλλήλου τῆς ἑτέρας τὰ δύο δεδομένα ᾖ, τὰ δὲ λοιπὰ πλὴν
+     ἑνὸς ἅπτηται θέσει δεδομένης εὐθείας, καὶ τοῦθʼ ἅψεται θέσει δεδομένης
+     εὐθείας. τοῦτʼ ἐπὶ τεσσάρων μὲν εὐθειῶν εἴρηται μόνων, ὧν οὐ πλείονες ἢ
+  translation: If of a hyptios or paryptios, three points on one line, or two on a parallel, are given, and the rest except one touch a straight line given in position, this one too will touch a straight line given in position. This is said of four lines only, of which not more than two pass through the same point; it is not known to hold for any proposed number, though it is true when so stated.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: four-line case is a standard projective result (Simson, Chasles); Pappus says the general n-line form is also true"
+  year: null
+  note: "Not put into Lean: Hyptios/paryptios are not defined in the text and the sentence is corrupt; which configurations of lines are meant (and so which degenerate cases are excluded) has no single reading; blind's literal reading is even false in degenerate cases such as the two given lines coinciding through a given point (R9)."
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "enunciation in Pappus's own combined wording, not Euclid's Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"not statable\". Hyptios/paryptios are not defined in the text and the sentence is corrupt; which configurations of lines are meant (and so which degenerate cases are excluded) has no single reading; blind's literal reading is even false in degenerate cases such as the two given lines coinciding through a given point (R9)."

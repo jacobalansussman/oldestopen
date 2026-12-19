@@ -1,0 +1,50 @@
+id: bm-13901-07-problem
+title: "Seven times the side and eleven times the area make 6;15: what is the side?"
+statement: |
+  A square's side taken seven times and its area taken eleven times, added together, make 6;15 (= 25/4). The side is
+  0;30 (= 1/2): the only positive rational number s with 7s + 11s² = 25/4 is 1/2.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 7, obv. i 35"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 35 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 35. [...] x iš-te-en-še₂₀-re-et
+  translation: |
+    [I summed my square-side seven times and the area] eleven times [and it was 6;15].
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Only 'eleven times' survives of the statement, but the preserved procedure (11 a-na 6.15, 3.30 u₃ 3.30, 9) fixes
+    which number goes with the area and which with the side. The question is implicit.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P07Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    4(7s + 11s² − 25/4) = (2s − 1)(22s + 25), so 1/2 is the only positive solution; the other root, −25/22, is not a
+    length. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P07Problem
+  resolution: OldestOpen.BM13901.P07Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Only 'eleven times' (iš-te-en-še₂₀-re-et) and one unread sign survive of
+  the statement; the rest is Robson's restoration. The procedure preserves the data: 11 and 6.15 (obv. i 36) and
+  3.30, half of 7 (obv. i 37); the coefficient 7 itself is restored. With the coefficients the other way round, the
+  procedure's numbers do not fit together.

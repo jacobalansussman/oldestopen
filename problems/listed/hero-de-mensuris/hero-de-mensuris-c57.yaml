@@ -1,0 +1,35 @@
+id: hero-de-mensuris-c57
+title: Is a field made of a square and two triangles measured piecewise?
+statement: For a square ABCD and two triangles, no two overlapping (disjoint interiors), the area of their union is the square's area plus the two triangles' areas.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 850
+  note: Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript.
+source:
+  text: hero-de-mensuris
+  author: Attributed to Hero (Heron) of Alexandria
+  work: Hero of Alexandria (attributed), De mensuris (Metreseis)
+  locus: ch. 57, p. 208 Heiberg
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 57, p. 208 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here).
+  original: |-
+    Χώραν μετρήσωμεν, ἥτις ἔχει τετράγωνον καὶ ἀπὸ
+    αὐτῆς τρίγωνα δύο· τὸ τετράγωνον χωρὶς καὶ τὰ τρίγωνα
+    χωρὶς ἐν δυσὶν σχήμασιν.
+  translation: "Let us measure a field which has a square and from it two triangles: the square separately and the triangles separately, in two figures."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: additivity of area Checked in Lean (OldestOpen.Listed.r3u52.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c02
+  resolution: OldestOpen.Listed.r3u52.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". One side only: main had no def; the claim (measure the square and the triangles separately) is the additivity of area, statable (R9, R13); added with proof. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c02_equiv).'

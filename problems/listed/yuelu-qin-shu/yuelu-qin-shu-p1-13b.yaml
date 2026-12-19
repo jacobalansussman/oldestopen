@@ -1,0 +1,34 @@
+id: yuelu-qin-shu-p1-13b
+title: Are half circumference x half diameter, diameter x circumference / 4, and half diameter x circumference / 2 the circle's area?
+statement: "For a disc of radius r (circumference 2 pi r, diameter 2r): area = (C/2)(d/2) = dC/4 = (d/2)C/2."
+kind: yes-no
+date:
+  earliest: -250
+  latest: -206
+  note: Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …
+source:
+  text: yuelu-qin-shu
+  author: null
+  work: Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers)
+  locus: Zhou-Dauben 2025 Problem 1.13b, slip 65(J07)
+  citation: 'Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers), Zhou-Dauben 2025 Problem 1.13b, slip 65(J07). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011.'
+  witness: The bamboo slips themselves.
+  original: |-
+    周田述(術)曰：周乘周，十二成一。其一述(術)曰：半周【乘】半徑，田即定；俓(徑)乘周，
+      四成一；半徑乘周，二成一。65(J07)
+  translation: "Another rule: half the circumference [times] half the diameter, the field is fixed; diameter times circumference, divide by four; half the diameter times circumference, divide by two."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: area = C*d/4 exactly (Archimedes, Measurement of a Circle 1; Jiuzhang 1.31) Checked in Lean (OldestOpen.Listed.r3u15.c45_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u15.c45
+  resolution: OldestOpen.Listed.r3u15.c45_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: "Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'times' in the first rule is supplied by the editors; the juxtaposition already names the product. Archimedes, Measurement of a Circle 1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u15.c45_equiv)."

@@ -1,0 +1,37 @@
+id: menelaus-sphaerica-i-29
+title: If two sides together are less than a semicircle, is the arc from their vertex bisecting the angle (or the third side) less than a quadrant?
+statement: In a spherical triangle ABΓ with AB + BΓ less than a semicircle, the arc BΔ to a point Δ inside AΓ that bisects the angle B is less than a quadrant.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.29 (end only), p.36
+  citation: "Menelaus of Alexandria, Sphaerica, I.29 (end only), p.36. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    & eidem oppofito. Sed & angulus ABA zqualis eft angulo
+    ^ BT, qui equalis eft angulo ZEK: quare T 14"! bujus) ar-
+    cus BK zqualis eft arcui ΚΕ. Eft aurem arcus BK quadrans
+    circuli, quo minor eft arcus B^; quare arcus BA minor eft
+    quadrante circuli. Q. E. D.
+  translation: "But the angle ABΔ is equal to the angle ΔBΓ, which is equal to the angle ZEK: therefore (by 14 of this) the arc BK is equal to the arc KE. But the arc BK is a quadrant of a circle, than which the arc BΔ is less; therefore the arc BΔ is less than a quadrant."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (end of proof survives) Checked in Lean (OldestOpen.Listed.r4u07.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u07.c18
+  resolution: OldestOpen.Listed.r4u07.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "enunciation on printed pp. 34-35, missing from scan; read from the end of the proof, the corollary and citations in I.31 and I.33 Listed by one reader in December 2026; the attribution and the status have not been checked independently. Enunciation on lost pages; the angle-bisector case is from the surviving end of the proof, the side-bisector case from I.30's citation of 29. Proved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main added a clause for the arc bisecting the third side taken from I.30's citation; the cited words treat only the angle bisector (R3). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r4u07.Fid.c18_equiv)."

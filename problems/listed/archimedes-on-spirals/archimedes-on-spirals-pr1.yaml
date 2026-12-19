@@ -1,0 +1,32 @@
+id: archimedes-on-spirals-pr1
+title: Given a sphere, can a plane area equal to its surface be found, the surface being four times the greatest circle?
+statement: The surface of a sphere of radius r equals four times the area of a circle of radius r, and from any two points at distance r one can construct two points whose circle has area equal to the sphere's surface.
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-on-spirals). The preface to Dositheus laments the death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-on-spirals
+  author: Archimedes of Syracuse
+  work: Archimedes, On Spirals
+  locus: Preface, p. 9 Mugler
+  citation: "Archimedes, On Spirals, Preface, p. 9 Mugler. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in de-lineis-spiralibus.mugler-ogl.grc.xml."
+  witness: The Archimedes Palimpsest (10th century) preserves parts of it; otherwise Codex A via Marc. gr. 305 (1449-1472) and Moerbeke's Latin translation (1269).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Sphere and Cylinder I.33"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u13.c30
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Surface = (π/4)·μH[2]. Plane region asserted to exist only (no plane data to construct from). Left unproved: Mathlib has no sphere-area computation. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". A problem ('to find a plane area'); main only asserted some set of that area exists, blind gives the constructible circle on radius 2r (R6). Main rewritten; unproved (needs sphere area via Hausdorff measure). Now same content as blind; equivalence needs the area of a flat disk in space via Hausdorff measure, not proved. A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

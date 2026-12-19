@@ -1,0 +1,36 @@
+id: euclid-elements-ii-5
+title: If a straight line is cut into equal and unequal segments, does the rectangle by the unequal segments plus the square on the line between the cuts equal the square on the half?
+statement: If C is strictly between A and B with AC = CB, and D ≠ C is strictly between A and B, then AD·DB + CD² = CB².
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg II.5
+  citation: "Euclid, Elements (Books I-XIII), Heiberg II.5. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐὰν εὐθεῖα γραμμὴ τμηθῇ εἰς ἴσα καὶ ἄνισα, τὸ ὑπὸ
+    τῶν ἀνίσων τῆς ὅλης τμημάτων περιεχόμενον ὀρθογώνιον
+    μετὰ τοῦ ἀπὸ τῆς μεταξὺ τῶν τομῶν τετραγώνου
+    ἴσον ἐστὶ τῷ ἀπὸ τῆς ἡμισείας τετραγώνῳ.
+  translation: If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg II.5). Checked in Lean (OldestOpen.Euclid.BookII.Prop05_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookII.Prop05
+  resolution: OldestOpen.Euclid.BookII.Prop05_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Euclid.BookII.Prop05_equiv)."

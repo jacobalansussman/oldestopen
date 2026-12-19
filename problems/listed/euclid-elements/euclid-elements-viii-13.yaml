@@ -1,0 +1,39 @@
+id: euclid-elements-viii-13
+title: Are the squares and cubes of numbers in continued proportion also proportional?
+statement: For any n >= 2 and positive whole numbers a0,...,an in continued proportion, their squares are in continued proportion, their cubes are in continued proportion, and for every k >= 1 their k-th powers are in continued proportion.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg VIII.13
+  citation: "Euclid, Elements (Books I-XIII), Heiberg VIII.13. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐὰν ὦσιν ὁσοιδηποτοῦν ἀριθμοὶ ἑξῆς ἀνάλογον, καὶ
+    πολλαπλασιάσας ἕκαστος ἑαυτὸν ποιῇ τινα, οἱ γενόμενοι
+    ἐξ αὐτῶν ἀνάλογον ἔσονται· καὶ ἐὰν οἱ ἐξ ἀρχῆς τοὺς
+    γενομένους πολλαπλασιάσαντες ποιῶσί τινας, καὶ αὐτοὶ
+
+    ἀνάλογον ἔσονται καὶ ἀεὶ περὶ τοὺς ἄκρους τοῦτο
+    συμβαίνει.
+  translation: If there be as many numbers as we please in continued proportion, and each by multiplying itself make some number, the products will be proportional; and, if the original numbers by multiplying the products make certain numbers, the latter will also be proportional [and this always happens with the extremes].
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg VIII.13). Checked in Lean (OldestOpen.Listed.r2u07.c44_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u07.c44
+  resolution: OldestOpen.Listed.r2u07.c44_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The closing clause 'and this always happens with the extremes' is too unclear to state and is left out. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main omitted the clause 'and this always happens with the extremes' (kai aei peri tous akrous touto symbainei); added it, read as Heath does, as every further power (R10). Equivalence proved: blind's one/two-term cases are vacuous. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r2u07.c44_equiv)."

@@ -1,0 +1,43 @@
+id: euclid-i-prop-16
+title: "If one side of a triangle is produced, is the exterior angle greater than each of the interior and opposite angles?"
+statement: |
+  In any triangle ABC, if the side BC is produced beyond C to a point D, the exterior angle ACD is greater than each
+  of the interior and opposite angles CBA and BAC. Every side, produced beyond either end, is covered by
+  relabelling.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.16"
+  citation: "Euclid, Elements I.16, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 16, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    παντὸς τριγώνου μιᾶς τῶν πλευρῶν προσεκβληθείσης ἡ ἐκτὸς γωνία ἑκατέρας τῶν ἐντὸς καὶ ἀπεναντίον γωνιῶν μείζων ἐστίν.
+  translation: |
+    In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The Greek translates directly; 'one of the sides' (μιᾶς τῶν πλευρῶν) with παντὸς τριγώνου means any side, and
+    ἑκατέρας ('each of the two') is a conjunction.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.16 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by I.10, I.3, I.15 and I.4; its betweenness step is closed in the direct proof in ℝ² checked in Lean."
+  year: null
+  note: |
+    Euclid takes from the figure that F lies inside the angle ACD; that step does not follow from his postulates,
+    and on the sphere the theorem fails for large triangles. The Lean proof uses that the exterior angle equals the
+    sum of the two interior and opposite angles, each of which is positive.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop16
+  resolution: OldestOpen.Euclid.BookI.Prop16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The triangle must be non-degenerate; without that hypothesis the formal claim fails.

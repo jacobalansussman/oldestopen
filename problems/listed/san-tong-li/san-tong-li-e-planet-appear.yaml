@@ -1,0 +1,32 @@
+id: san-tong-li-e-planet-appear
+title: When does the planet's last appearance fall?
+statement: "For each of the five planets' (appearance number k, year number y) pairs and every year count Y: the number of appearances completed by Y is floor(Yk/y); if the remainder Yk mod y is below k the last appearance falls in year Y (in (Y-1, Y]); if it is at least k but below 2k, in the year before (Y-2, Y-1]; if at least 2k, in the year before that (Y-3, Y-2]."
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 紀術推五星見復，置太極上元以來，盡所求年，乘大統見復數，盈歲數得一，則定見復數也。不盈者名曰見復餘。見復餘盈其見復數，一以上見在往年，倍一以上，又在前往年，不盈者在今年也。
+  translation: "Set the years from the Great Pole Upper Origin through the year sought, multiply by the appearance number; each full year number gives one: the fixed appearance count. What does not fill is the appearance remainder. If it fills the appearance number once or more, the appearance was in the past year; twice or more, in the year before; if not, in this year."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: proportional reckoning from the era mothers Checked in Lean (OldestOpen.Listed.r3u30.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u30.c01
+  resolution: OldestOpen.Listed.r3u30.c01_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Model: appearances recur uniformly, the i-th at iy/k years after epoch; the sought year is (N-1, N]. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main stated the rule for arbitrary k, y and for 'twice or more' only 'at or before year Y-2'; the text names the planets' own numbers and places it in the year before last, true for them since y < 3k (R10, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u30.c01_equiv)."

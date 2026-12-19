@@ -1,0 +1,45 @@
+id: hero-mechanica-i-9
+title: Do similar figures on a line and on its mean proportional with a second line stand as the first line to the second?
+statement: "If a,b,x>0 with a:x = x:b, then for every bounded measurable plane figure F of positive area and every map f multiplying all distances by x/a, area F : area f(F) = a : b."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: I.9, ed. p. 22
+  citation: "Hero of Alexandria, Mechanics, I.9, ed. p. 22. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    Wie man nun ebene oder körperliche Figuren nach
+    einem bestimmten Verhältnis vergröfsert oder verkleinert,
+    das wollen wir jetzt darlegen, um z. B. eine Elle an
+    körperlichen oder ebenen Figuren nach demselben Ver-
+    hältnis vergröfsern zu können. Handeln wir zunächst
+    von den ebenen Figuren. Nehmen wir also irgend eine
+    der Art nach bestimmte Linie an. Nun wollen wir eine
+    solche Linie finden, dafs die über den beiden Linien be-
+    schriebenen ähnlichen Figuren in einem Verhältnis zu
+    einander stehen, welches dem bekannten Verhältnis gleich
+    ist. Die bekannte Linie stehe zu einer anderen in einem
+    bekannten Verhältnis, und nehmen wir zwischen den beiden
+    bekannten Linien die mittlere Proportionale an*), s …
+  translation: "Let a line be given, and let it stand to another in a known ratio; take the mean proportional between the two known lines: this is the line sought, for when lines are proportional, the first is to the third as the similar figures described similarly on the first and second."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid, Elements VI.19-20 Checked in Lean (OldestOpen.Listed.r3u34.c26_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c26
+  resolution: OldestOpen.Listed.r3u34.c26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Figure on the mean proportional = image under a similarity with ratio x/a; area is Lebesgue measure. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main ranged over every set of positive outer measure (non-measurable sets too) and bijections only; a 'figure' is a bounded measurable region (R3, R15); rewritten to the blind form. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u34.c26_equiv)."

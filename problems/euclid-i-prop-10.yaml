@@ -1,0 +1,41 @@
+id: euclid-i-prop-10
+title: "Can a given finite straight line be bisected?"
+statement: |
+  A given finite straight line AB (A ≠ B) can be bisected: there is a point D on the segment AB, constructible with
+  straightedge and compass from A and B, with AD = DB.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.10"
+  citation: "Euclid, Elements I.10, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 10, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    τὴν δοθεῖσαν εὐθεῖαν πεπερασμένην δίχα τεμεῖν.
+  translation: |
+    To bisect a given finite straight line.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    τὴν δοθεῖσαν εὐθεῖαν πεπερασμένην δίχα τεμεῖν translates directly as 'to bisect the given finite straight line'.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.10 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid uses I.1, I.9 and I.4, inheriting their gaps, and assumes without proof that the bisector CD meets AB.
+    The Lean proof meets AB with the line through the apexes of the two equilateral triangles on AB, which is
+    Euclid's bisector CD.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop10
+  resolution: OldestOpen.Euclid.BookI.Prop10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  D on the segment with AD = DB says exactly that D is the midpoint.

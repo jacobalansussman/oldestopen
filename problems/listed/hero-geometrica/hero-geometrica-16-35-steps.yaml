@@ -1,0 +1,32 @@
+id: "hero-geometrica-16-35-steps"
+title: "Working: Irregular quadrilateral with sides 5, 6, 8, 9 and diagonal 7: triangles 5, 6, 7 (half sum 9; 9 x 4 x …"
+statement: "Each of these steps, as the text states it, holds: (1) 5 + 6 + 7 = 18, 1/2 = 9 [(5 + 6 + 7)/2 = 9] (16.35); (2) 9 - 5 = 4, 9 - 6 = 3, 9 - 7 = 2 [(9 - 5) + (9 - 6) + (9 - 7) = 9] (16.35); (3) 216 [9*4*3*2 = 216] (16.35); (5) 7 + 8 + 9 = 24, 1/2 = 12 [(7 + 8 + 9)/2 = 12] (16.36); (6) 3 x 4 = 12, 12 x 5 = 60, 60 x 12 = 720 [3*4*5*12 = 720] (16.36)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "16.35-37 (p. 322-326)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 16.35-37 (p. 322-326). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein ungleiches Trapez, worin eine Seite — 5 Schoinien,\neine — 6, eine — 8, eine — 9 ünd ein Durchmesser — 7;\nzu finden den Flächeninhalt des Trapezes. Dies ist aber klar;\ndenn es sind zwei willkürliche Dreiecke entstanden, die von\ndem Durchmesser und den Seiten umschlossenen, deren Ver-\nmessung sich so verhält: die Scheitellinie des kleineren Drei-\necks = 5 Schoinien, die kleinere Seite = 6 Schoinien, die\ngrößere oder der Durchmesser des Trapezes = 7 Schoinien;\nzu finden seinen Flücheninhalt. Addiere die drei Seiten, 5 + 6\n +7=18;  $2«18 — 9; subtrahiere die Zahl jeder Seite\nfür sich und eine nach der anderen folgendermaßen: 9 — 5\n— 4, ebenfalls 9 — 6 — 3, ebenfalls 9 —- 7 — 2. Darauf\n2 »« 9 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r106_steps_true)."
+  year: null
+  note: "Problem: Irregular quadrilateral with sides 5, 6, 8, 9 and diagonal 7: triangles 5, 6, 7 (half sum 9; 9 x 4 x 3 x 2 = 216, root about 14 7/10) and 7, 8, 9 (12 x 5 x 4 x 3 = 720, root about 26 5/6); total about 41 1/2."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r106_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r106_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "square-root fractions garbled in OCR Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

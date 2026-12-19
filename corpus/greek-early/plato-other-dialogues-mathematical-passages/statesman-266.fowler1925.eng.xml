@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Statesman</title>
+<author>Plato</author>
+    <editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+<biblStruct>
+    <monogr>
+        <author>Plato</author>
+        <title>Plato in Twelve Volumes</title>
+        <editor role="translator">Harold North Fowler</editor>
+        <imprint>
+            <pubPlace>Cambridge, MA</pubPlace>
+            <publisher>Harvard University Press</publisher>
+            <pubPlace>London</pubPlace>
+            <publisher>William Heinemann Ltd.</publisher>
+            <date type="printing">1925</date>
+            <note>volumes renumbered in various printings</note>
+        </imprint>
+        <biblScope unit="volume">8</biblScope>
+    </monogr>
+    <ref target="https://archive.org/details/b2900049x_0008/page/n25/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+            <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/> 
+<state unit="section"/> 
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/> 
+<state unit="page"/> 
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+    <language ident="lat">Latin</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Socrates</persName></person>
+        <person><persName>Thedorus</persName></person>
+        <person><persName>The Stranger</persName></person>
+        <person><persName>The Younger Socrates</persName></person>
+    </particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-11" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>   
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>   
+
+</teiHeader>
+    <text xml:lang="eng">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg008.perseus-eng2">
+            <div n="urn:cts:greekLit:tlg0059.tlg008.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Fowler's English translation of the same pages (Plato, Statesman, Stephanus page 266 (266a-e: the diagonal 'in power two feet' and the diagonal of the square on it, 266a-b)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg008/tlg0059.tlg008.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="266">                
+<milestone unit="page" resp="Stephanus" n="266"/><milestone unit="section" resp="Stephanus" n="266a"/> 
+
+<p><said who="#Stranger"><label>Str.</label> And yet tame gregarious animals have all, with the exception of about two species, been already divided;  for dogs are not properly to be counted among gregarious creatures.</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> No, they are not.  But how shall we divide the two species?</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> As you and Theaetetus ought by rights to divide them, since you are interested in geometry.</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> How do you mean?</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> By the diameter, of course, and again by the diameter of the square of the diameter. <note anchored="true" resp="Loeb">The word <q type="mentioned">diameter</q> here denotes the diagonal of a square.  The early Greek mathematicians worked out their arithmetical problems largely by geometrical methods (cf. <bibl n="Plat. Theaet. 147 d">Plat. Theaet. 147 D ff</bibl>).  The diagonal of the unit square (√2) was naturally of especial interest.  It was called sometimes, as here simply <foreign xml:lang="grc">ἡ διάμετρος</foreign>, sometimes, as just below,<foreign xml:lang="grc">ἡ διάμετρος ἡ δυνάμει δίπους</foreign>, or, more briefly,<foreign xml:lang="grc">ἡ διάμετρος δίπους</foreign>.  Given a square the side of which is the unit (i.e. one square foot), the length of the diagonal will be √2 and the square constructed with that diagonal as its side will contain two square feet.  The length of the diagonal of this square will be √4=2 feet, and its area will be four square feet.</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> What do you mean by that?</said></p> <milestone unit="section" resp="Stephanus" n="266b"/> 
+
+<p><said who="#Stranger"><label>Str.</label> Is the nature which our human race possesses related to walking in any other way than as the diameter which is the square root of two feet? <note anchored="true" resp="Loeb">There is here a play upon words.  Man, being a two-footed (<foreign xml:lang="grc">δίπους</foreign>) animal, is compared to the diagonal of the unit square (√2,<foreign xml:lang="grc">διάμετρος δίπους</foreign>).</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> No.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> And the nature of the remaining species, again, considered from the point of view of the square root, is the diameter of the square of our root, if it is the nature of twice two feet. <note anchored="true" resp="Loeb">i.e. the remaining species is four-footed.  Our diameter is √2, and four is the area of the square constructed on the diagonal of the square which has √2 as its side.  All this satirizes the tendency of contemporary thinkers to play with numbers.</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> Of course;  and now I think I almost understand what you wish to make plain.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> Socrates, do we see that besides this something else has turned up
+<milestone unit="section" resp="Stephanus" n="266c"/> in these divisions of ours which would be a famous joke?</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> No. What is it?</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> Our human race shares the same lot and runs in the same heat as the most excellent and at the same time most easy-going race of creatures. <note anchored="true" resp="Loeb">The animal referred to is the pig.  See P. Shorey, <title>Classical Philology,</title>1917, July, p. 308.</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> Yes, I see that;  it is a very queer result.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> Indeed?  But is it not reasonable that they arrive last, who are the slowest?</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> Yes, that is true.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> And do we fail to notice this further point, that the king appears in a still more ridiculous light, running along with the herd and paired in the race with the man of all others
+<milestone unit="section" resp="Stephanus" n="266d"/> who is most in training for a life of careless ease? <note anchored="true" resp="Loeb">i.e. the swineherd, the pig belonging to <foreign xml:lang="grc">γένει εὐχερεστάτῳ</foreign>.</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> Certainly he does.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> For now, Socrates, we have shown more clearly the truth of that which we said yesterday in our search for the sophist. <note anchored="true" resp="Loeb">See <bibl n="Plat. Soph. 227B">Plat. Soph. 227B</bibl>.</note></said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> What was it?</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> That this method of argument pays no more heed to the noble than to the ignoble, and no less honor to the small than to the great, but always goes on its own way to the most perfect truth.</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> So it seems.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> Then shall I now, without waiting for you to ask me, guide you of my own accord along that shorter way referred to a moment ago that leads
+<milestone unit="section" resp="Stephanus" n="266e"/> to the definition of the king?</said></p>
+
+<p><said who="#Younger Socrates"><label>Y. Soc.</label> By all means.</said></p>
+
+<p><said who="#Stranger"><label>Str.</label> I say, then, that we ought at that time to have divided walking animals immediately into biped and quadruped, then seeing that the human race falls into the same division with the feathered creatures and no others, we must again divide the biped class into featherless and feathered, and when that division is made and the art of herding human beings is made plain, we ought to take the statesmanlike and kingly man and place him as a sort of charioteer therein, handing over to him the reins of the state, because that is his own proper science.</said></p></div>
+</div>
+        </body>
+    </text>
+</TEI>

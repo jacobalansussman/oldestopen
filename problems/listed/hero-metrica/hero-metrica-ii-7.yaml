@@ -1,0 +1,51 @@
+id: hero-metrica-ii-7
+title: For a solid between parallel triangles, do the lateral edges meet at an apex, so that the solid is the whole pyramid less the one cut off?
+statement: "For a solid between parallel triangles ABC, DEZ with planar faces, face ABED a trapezium and EZ<BC: lines BE, CZ, AD meet at H with BC:EZ = CH:HZ = height ratio, and the solid is pyramid HABC minus pyramid HDEZ; and every frustum of a pyramid on any rectilineal base is the whole pyramid minus the one cut off."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: II.7
+  citation: "Hero of Alexandria, Metrica, II.7. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ζ. Στερεὸν μετρῆσαι περιεχόμενον ὑπὸ ἐπιπέδων
+    τριγώνους ἔχον βάσεις. ἔστω τὸ εἰρημένον στερεὸν,
+    οὗ βάσις μὲν τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ ∠ΕΖ,
+
+    παράλληλον δὲ τῷ ΑΒΓ τὸυ ∠ΕΖ. ἐπίπεδα δὲ ἔστω
+    τὰ ΑΒ∠Ε ΒΓΕΖ ΑΓ∠Ζ. καὶ δοθεῖσα ἑκάστη
+    fol. 91v τῶν Α Α ∠Ε ΕΖ Ζ∠ καὶ ἔτι ἡ ἀ|πὸ τοῦ ∠ΕΖ
+    1 tres litterae foramine evanidae; supplevi 19 αεδ΄:
+    correxi 24 τρίγωνων correxi 26 〈δὲ〉 add. et τοῦ in τὸ
+
+     [pb 110]
+    ἐπιπέδου κάθετος ἀγομένη ἐπὶ τὸ τοῦ ΑΒΓ τριγώνου
+    ἐπίπεδον. ἐπεὶ γὰρ παράλληλός ἐστιν ἡ ΑΓ τῇ ΕΖ
+    καὶ μείζων ἡ ΒΓ. αἱ ἄρα ΒΕ ΓΖ ἐκβαλλόμεναι συμπεσοῦνται.
+    συμπιπτέτωσαν κατὰ τὸ Η. λέγω δὴ ὅτι
+    καὶ ἡ Α∠ ἐκβαλλομένη συμπεσεῖται κατὰ τὸ Η.
+
+    ὅτι μὲν οὖν ἑκατέρα τῶν ΒΕ ΓΖ συμπίπτει τῇ Α∠,
+    φανερόν διὰ τὸ εἶναι τ …
+  translation: To measure a solid bounded by planes having triangular bases. Let the solid have base the triangle ABC and top DEZ parallel to ABC, and planes ABDE, BCEZ, ACDZ ... Since BC is greater, BE, CZ produced will meet; let them meet at H. I say that AD produced will also meet at H ... as BC is to EZ, so CH to HZ, that is ΘH to HK ... so measuring the whole pyramid we subtract the one cut off and declare the rest the solid of the frustum.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Metrica, II.7).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u35.c43
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main lacked the asserted closing clause on every frustum of any base (R10), added; blind lacks the CH:HZ clause and the non-crossing hypothesis, so its first clause covers crossed solids where it fails. Unproved. A fresh independent statement is still needed.'

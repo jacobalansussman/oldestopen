@@ -1,0 +1,41 @@
+id: hero-commentary-on-euclid-n-vii-3
+title: Can the greatest common measure be found for any number of numbers?
+statement: For n >= 2 positive whole numbers that are not prime to one another (a common measure > 1), there is a positive greatest common measure, which every common measure divides and does not exceed.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 191.10-18
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 191.10-18. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    In figura tercia!) dixit Yrmus: Non oportet existi-
+    mari, ut possibile, tribus tantum numeris (non) primis
+    datis numerum communem invenire, sed quotcumque nu-
+    meris propositis. Quod ideo est, quoniam iam probatum
+    est, quod omnis numerus numerans alios numeros numerat
+    maiorem communem numerantem eos. Cum ergo egeri-
+    mus, quomodo egerit EucLrpES, inveniemus numeris datis,
+    quotcumque fuerint numeri, maiorem communem nume-
+    rantem eos. :
+  translation: "On VII.3 Hero says: one must not think it possible to find the common measure only for three numbers that are not prime, but for however many are proposed. For it has been proved that every number measuring other numbers measures their greatest common measure. Doing as Euclid did, we shall find the greatest common measure of the given numbers, however many they are."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; Elements VII.3 Checked in Lean (OldestOpen.Listed.r4u06.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c32
+  resolution: OldestOpen.Listed.r4u06.c32_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The 'since' premise (every common measure measures the greatest) is stated as part of the claim. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main keeps Euclid's hypothesis that the numbers are not prime to one another (R17); blind drops it, allows a single number and fixes the method as iterated gcd. A fresh independent statement is still needed."

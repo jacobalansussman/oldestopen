@@ -1,0 +1,32 @@
+id: "apollonius-arithmetical-work-on-large-numbers-v2-total-steps"
+title: "Working: The 22 tens-equivalents divided by 4 give 5, remainder 2: raise by 5 myriad orders (9-fold 2, 8-fold …"
+statement: "Each of these steps, as the text states it, holds: (1) ἀναλόγων κβ΄ ... δυάδος ὑπολειπομένης ... ε΄ [22 = 4*5+2] (ch.25); (2) ἐνναπλῶν β΄, ὀκταπλῶν αωμθ΄, ἑπταπλῶν δυβ΄, ἑξαπλῶν εχ΄ [(2*10^16+1849*10^12+4402*10^8+5600*10^4)*10^20 = 2*10^36+1849*10^32+4402*10^28+5600*10^24] (ch.25); (3) ἐνναπλῶν σιη΄, ὀκταπλῶν δϠμδ΄, ἑπταπλῶν σνϚ΄ [(2*10^36+1849*10^32+4402*10^28+5600*10^24)*100 = 218*10^36+4944*10^32+256*10^28] (ch.26)."
+kind: "yes-no"
+date:
+  earliest: -230
+  latest: -180
+  note: "Composition date of the text (catalog apollonius-arithmetical-work-on-large-numbers). Dated with Apollonius (c. 240-190 BCE). Heiberg suggested the system belonged to the Okytokion; Heath thought this unproven."
+source:
+  text: "apollonius-arithmetical-work-on-large-numbers"
+  author: "Apollonius of Perga"
+  work: "Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II)"
+  locus: "Pappus II ch.25-27"
+  citation: "Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II), Pappus II ch.25-27. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. I. Berlin, 1876."
+  witness: "Pappus, Collection II (c. 320 CE; the surviving end of the book), Hultsch vol. I, which expounds Apollonius's method in a series of propositions and applies it to a hexameter line."
+  original: "25 Τῶν δὴ ἀναλόγων κβ΄ καὶ μετρουμένων ὑπὸ τετράδος καὶ δυάδος\n ὑπολειπομένης ὅσαι μονάδες γεγόνασιν μέτρῳ εἰς ε΄,\n τοσαυτάκις αὐξήσομεν τὸν ἐκβάντα διά τε τῶν μονάδων\n καὶ\n διὰ τῶν πεπολλαπλασιασμένων πυθμένων ἀριθμόν (λέγω δὲ\n τοσαυτάκις κατὰ μυριάδων αὔξησιν), ὥστε γίνεσθαι τὸν πρότερον ὑπάρχοντα\n μυριάδων τετραπλῶν δύο, τριπλῶν αωμθ΄, διπλῶν δυβ΄ καὶ ἁπλῶν εχ΄, νῦν\n ἐνναπλῶν β΄, ὀκταπλῶν, αωμθ΄, ἑπταπλῶν δυβ΄, ἑξαπλῶν εχ΄.\n\n[chapter 26]\n\n26 Ὅτι δὲ περιλέλειπται τῶν ἀναλόγων δύο, ἅπερ ἐστὶ τῆς ἑκατοντάδος,\n τοσαυτάκις αὐξήσομεν τὸν εἰρημένον ἀριθμόν, ὥστε εἶναι μυριάδων ἐνναπλῶν\n σιη΄, ὀκταπλῶν δϠμδ΄, ἑπταπλῶν σνϚ΄.\n\n[chapter 27]\n\n27 Ῥητέον οὖν τὸν ἐξ ἀρχῆς στίχον\n\nΜῆνιν ἄειδε θεὰ Δημήτερ …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ApolloniusArithmeticalWorkOnLargeNumbers.r023_steps_true)."
+  year: null
+  note: "Problem: The 22 tens-equivalents divided by 4 give 5, remainder 2: raise by 5 myriad orders (9-fold 2, 8-fold 1849, 7-fold 4402, 6-fold 5600), then by 100: the verse multiplied is 218 nine-fold, 4944 eight-fold, 256 seven-fold myriads."
+lean:
+  statement: "OldestOpen.Calc.ApolloniusArithmeticalWorkOnLargeNumbers.r023_steps"
+  resolution: "OldestOpen.Calc.ApolloniusArithmeticalWorkOnLargeNumbers.r023_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "later addition per Hultsch Listed by one reader in December 2026; the attribution and the status have not been checked independently."

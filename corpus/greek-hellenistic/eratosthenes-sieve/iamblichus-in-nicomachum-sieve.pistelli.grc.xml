@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+     <teiHeader xml:lang="eng">
+          <fileDesc>
+               <titleStmt>
+                    <title xml:lang="grc">Περὶ τῆς Νικομάχου ἀριθμητικῆς εἰσαγωγῆς</title>
+                    <author>Iamblichus</author>
+                    <editor>Ermenegildo Pistelli</editor>
+                    <funder>Center for Hellenic Studies</funder>
+                    <respStmt>
+                         <resp>Published original versions of the electronic texts</resp>
+                         <orgName ref="https://www.opengreekandlatin.org">Open Greek and Latin</orgName>
+                         <persName role="principal">Gregory Crane</persName>
+                         <persName role="principal">Leonard Muellner</persName>
+                         <persName role="principal">Bruce Robertson</persName>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Athanasia Astathonikou</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Dominique Couvet</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Eleni Mosiou</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Dora Profyri</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Erin Wentzell</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital conversion and editing</resp>
+                    </respStmt>
+                    <respStmt>
+                         <persName>Charlotte Houghton</persName>
+                         <orgName>Center for Hellenic Studies</orgName>
+                         <resp>Digital editor</resp>
+                    </respStmt>
+               </titleStmt>
+               <publicationStmt>
+                    <publisher>Open Greek and Latin</publisher>
+                    <idno type="filename">tlg2023.tlg004.1st1K-grc1.xml</idno>
+                    <pubPlace/>
+                    <availability>
+                         <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+                    </availability>
+                    <date when="2022-04-18"/>
+               </publicationStmt>
+               <sourceDesc>
+                    <biblStruct>
+                              <monogr>
+                                   <author>Iamblichus</author>
+                                   <title xml:lang="lat">In Nicomachi Arithmeticam Introductionem Liber</title>
+                                   <editor>Hermenegildus Pistelli</editor>
+                                   <imprint>
+                                        <pubPlace>Leipzig</pubPlace>
+                                        <publisher>Teubner</publisher>
+                                        <date>1894</date>
+                                   </imprint>
+                              </monogr>
+                         <ref target="https://hdl.handle.net/2027/coo.31924009211180?urlappend=%3Bseq=17%3Bownerid=13510798902194334-23">HathiTrust</ref>
+                    </biblStruct>
+               </sourceDesc>
+          </fileDesc>
+          <encodingDesc>
+               <editorialDecl>
+                    <correction><p>Lace v. 0.6.22 copyright 2013-2021, Bruce Robertson, Dept. of Classics, Mount Allison University.</p></correction>
+                     <p>Note that section breaks are based on Tennulius page and re irregular and can fall within sentences or words.</p>
+               </editorialDecl>
+               <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+               
+               <refsDecl n="CTS">
+                    <cRefPattern matchPattern="(\w+)" n="page" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts page.</p></cRefPattern>
+               </refsDecl>
+          </encodingDesc>
+          <profileDesc>
+               <langUsage>
+                    <language ident="grc">Greek</language>
+               </langUsage>
+          </profileDesc>
+          <revisionDesc>
+               <change when="2022-12-19" who="Lisa Cerrato">Markup review</change>
+               <change when="2022-09-02" who="Charlotte Houghton">initial markup of new file.</change>
+          </revisionDesc>
+     </teiHeader>
+     <text>
+          <body>
+              
+<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1">
+<!-- Oldest Open excerpt (eratosthenes-sieve): Iamblichus, In Nicomachi arithmeticam introductionem, the paraphrase of Nicomachus I.13 with the sieve (OGL page divs 39-42), divs copied verbatim from OGL First1KGreek tlg2023.tlg004.1st1K-grc1.xml; the rest of the work is omitted. -->
+<pb facs="coo-31924009211180-1639748287_0043"/>
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="39"> 
+<p>ἀπὸ τοῦ μείζονος ὁσάκις δυνατὸν καὶ τὸ λεῖπον ἀπὸ τοῦ ἐξ ἀρχῆς ἐλάσσονος καὶ ὁμοίως ἀεί, μέχρις ἂν ἤτοι εἰς μονάδα ἡ κατάληξις γένηται ἢ <pb facs="coo-31924009211180-1639748287_0044"/>  εἴς τινα ἄλλον ἀριθμόν, ἀφ’ οὗ οὐκέτ’ ἀφαιρεῖν οἷόν τε, καὶ οὗτος κοινὸν ἂν εἴη μέτρον τῶν ἐξ ἀρχῆς, οἵπερ δεύτεροι πρὸς ἀλλήλους λεχθήσονται, ὡς ιεʹ καὶ λεʹ· κοινὸν γὰρ αὐτῶν μέτρον ἡ πεντάς. ἡ δὲ μονὰς πρώτους αὐτοὺς πρὸς ἀλλήλους καὶ ἀσυνθέτους ἀποφαίνει, ὅταν εἰς αὐτὴν ἡ κατάληξις γίνηται· τοιούτων γὰρ κοινὸν μέτρον αὕτη μόνη.</p> 
+<p rend="indent">Ἵνα δὲ τάξει πάντας ἡμεῖς τοὺς δευτέρους καὶ συνθέτους καθ’ ἑαυτούς τε καὶ πρὸς ἀλλήλους εἰδῶμεν γεννᾶν, καὶ μέτρα αὐτῶν καὶ τὰ ἀντιπαρονομαζόμενα μέρη ὅσα ἂν ᾖ, ἔφοδον τοιαύτην τιν’ ἰστέον, ἥτις ὡσανεὶ κόσκινον τοὺς μὲν τοιούτους ἐντὸς τοῦ λόγου καθέξει, τοὺς δὲ λοιποὺς, δηλονότι πρώτους καὶ ἀσυνθέτους, ὥσπερ ἐκβόλους ἀποχωρίσει. στοιχηδὸν εὐτάκτους τοὺς ἀπὸ τριάδος περισσοὺς ἐφεξῆς ὡς ὅτι μάλιστα ἐπὶ μήκιστον ἐκθοῦ, καὶ τῷ πρώτῳ πειρώμενος μετρεῖν πληρούντως τῶν ἐφεξῆς δυνήσῃ τοὺς δύο μέσους παραλιπόντας ἐπ’ ἄπειρον,</p> </div>
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="40"> 
+<p>τῷ δὲ δευτέρῳ τοὺς τέσσαρας μέσους διαλείποντας, τῷ δὲ τρίτῳ τοὺς ἕξ καὶ τετάρτῳ τοὺς ὀκτὼ καὶ ἁπλῶς ἑκάστῳ τοὺς δι- πλασίους τῆς ἑαυτοῦ τάξεως διαλείποντας. ἐκ δὴ τούτου φανερὸν ὅτι ἕκαστος κατὰ τὸ ἑαυτοῦ ὄνομα τοὺς παρωνύμως ἀφεστῶτας μετρήσει, ὡς ὁ γʹ δύο ὑπερβὰς τρίτους ἀεί, καὶ τοῦτο ἀκολούθως. ἀλλ’ ὁ μὲν πρῶτος κατά τὸ ἑαυτοῦ μέγεθος τρὶς τὸν μετ’ αὐτὸν πρώτως μετρούμενον μετρήσει, τὸν δὲ μετ’ ἐκεῖνον πεντάκις κατὰ τὸ τοῦ ἑξῆς μέγεθος, τὸν δὲ ἐκείνῳ ἐφεξῆς κατὰ τὸ τοῦ τρίτου, καὶ τοῦτο δι’ ὅλου παραπλησίως· <pb facs="coo-31924009211180-1639748287_0045"/>  ὁ δὲ δεύτερος μεταλαβὼν τὸ τοιοῦτον τὸν μὲν ἀπ’ αὐτοῦ πέμπτον τῷ τοῦ ἔμπροσθεν μέγεθει, τὸν δὲ ἀπ’ αὐτοῦ ἐκείνου πάλιν πέμπτον τῷ ἑαυτοῦ, τὸν δὲ ἐφεξῆς πάλιν πέμπτον τῷ τοῦ μετ’ αὐτὸν καὶ τοῦτο μέχρι παντός, τὸ δ’ ὅμοιον καὶ ἐπὶ τῶν λοιπῶν. καὶ ἡ τοῦ δυνάμει δὲ περισσοῦ ἔννοια, τουτέστι μονάδος, κἀνταῦθα παραφανήσεται, ὁπόταν ἕκαστος τῶν ἐκκειμένων παραλαβὼν τὸ μετρεῖν καὶ ἑαυτὸν πολυπλασιάζων τετράγωνον ποιῇ, ὡς ἀπὸ τοῦ τρὶς τρία ὁ θʹ. ἐν δὲ τοῖς τοιούτοις ἡ ταυτότης, ἥπερ ἐστὶ παρὰ τὴν μονάδα </p> </div>
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="41"> 
+<p>ὡς ἅπαξ θʹ, ἡ δ’ ἑτερότης ἐπεὶ παρὰ τὴν δυάδα ἐστὶν εὐλόγως καὶ οἱ ἀπὸ διαφόρων ἀριθμῶν ἀλλήλους πολυπλασιασάντων γενόμενοι διαφόρους καὶ τὰς πλευρὰς ἕξουσιν ἀντιφωνούσας κατὰ τὰ τῶν γνωμόνων μεγέθη, καὶ ὁ τοιοῦτος προμήκης κεκλήσεται. τοῦ σαφοῦς δὲ ἕνεκα τὸ μὲν ποσάκις μετρεῖν αὐτοῖς κατὰ τὴν τῶν ἀπὸ τριάδος ἐπ’ ἄπειρον περισσῶν ἔκθεσιν φανήσεται, τὸ δὲ πόσους διαλείποντας κατὰ τὴν τῶν ἀπὸ δυάδος ἀρτίων (σύμβολον καὶ τοῦτο τῆς τῶν δύο εἰδῶν τοῦ ἀριθμοῦ ἀιδιότητός τε καὶ φιλαλληλίας, εἰ καὶ ἐναντία δοκεῖ καθάπερ δεξιὰ ἀριστερῷ καὶ ὁμοίως συλληπτικὰ ἀλλήλοις) ἢ νὴ Δία κατὰ τὴν 〈τῆς〉 χώρας ἑκάστου διπλασίασιν, καθ’ ἣν ὁ μετρῶν τέτακται. οἱ μὲν οὖν. ὑπὸ τῶν μετρήσεων τούτων σημανθέντες δεύτεροι δηλονότι καὶ σύνθετοι, κοινὸν δ’ αὐτῶν </p> </div>
+<div type="textpart" subtype="page" xml:base="urn:cts:greekLit:tlg2023.tlg004.1st1K-grc1" n="42"> 
+<p>μέτρον τὸ ἐπελθὸν αὐτοῖς· οἱ δὲ παραλειπόμενοι ὥσπερ τὰ διὰ κοσκίνου ἔκβολα πρῶτοι καὶ ἀσύνθετοι. κἀνταῦθα δὲ ὁ Εὐκλείδης προδηλότατον ἀμάρτημα πάσχει τὴν δυάδα <pb facs="coo-31924009211180-1639748287_0046"/>  τῶν πρώτων καὶ ἀσυνθέτων οἰόμενος εἶναι, ἐπεὶ μονάδι μόνῃ μέτρῳ χρῆται, ἐκλελησμένος ὅτι ἡ μὲν τοῦ ἀρτίου εἴδους ἐστίν, ὅτι μέντοι περισσοειδὴς ἵνα δυνάμει τοὺς λόγους τῶν ὁμογενῶν ἀρτιάκις ἀρτίων καὶ ἀρτιοπερίσσων τρόπῳ σπερματικῷ, καθάπερ ἡ μονάς ἁπάντων ἁπλῶς· οἱ δὲ πρῶτοι καὶ ἀσύνθετοι καθ’ ὑποδιαίρεσιν τοῦ περισσοῦ εἴδους μόνου ὤφθησαν, ἀλλ’ οὐ καὶ τοῦ ἀρτίου. ἕτερον γοῦν ἄρτιον οὐκ ἂν δύναιτο προχειρίσαι οὐδὲ ἐπιταθείς, οὕτω φύσει τοῦ τοιούτου ἀπηλλάχθαι θάτερον τοῦ ἀριθμοῦ εἶδος, ὥσπερ καὶ τὸ λοιπὸν τῶν αὐτοῦ ὑποδιαιρέσεων ἀρτιάκις ἀρτίου τε καὶ ἀρτιοπερίσσου καὶ περισσαρτίου. ἀλλὰ καὶ αὐτὴ ἡ δυὰς ὡς ἂν στοιχειώδης οὖσα καὶ σπερματικὴ οὐ μετέχει τρανῶς τῶν ὑποδιαιρέσεων τούτων καίτοι τούτου τοῦ γένους ἄρχουσα αὐτοῖς, καθάπερ ἀμέλει </p> </div>
+</div>
+          </body>
+     </text>
+</TEI>

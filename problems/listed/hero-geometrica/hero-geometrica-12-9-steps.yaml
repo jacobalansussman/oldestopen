@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-9-steps"
+title: "Working: Same triangle on base 15 (sides 13, 14): segment 99/15 = 6 3/5, height 11 1/5; area 7 1/2 x 11 1/5 = …"
+statement: "Each of these steps, as the text states it, holds: (1) 225 + 169 = 394 [225 + 169 = 394] (12.9); (2) 394 - 196 = 198 [394 - 196 = 198] (12.9); (3) 1/2 x 198 = 99 [198/2 = 99] (12.9); (4) 99 : 15 = 6 3/5 [99/15 = 6 + 3/5] (12.9); (5) 169 - 43 14/25 = 125 11/25 [169 - (6 + 3/5)^2 = 125 + 11/25] (12.10); (6) V125 11/25 = 11 1/5 [sqrt(125 + 11/25) = 11 + 1/5] (12.11); (7) 7 1/2 x 11 1/5 = 84 [(7 + 1/2)*(11 + 1/5) = 84] (12.13); (8) 1/2 x 84 = 42 [84/2 = 42] (12.13)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.9-13 (p. 238-240)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.9-13 (p. 238-240). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei in einem ungleichseitigen Dreieck die Grundlinie e\n  = 15 Schoinien, die eine der Seiten = 13 Schoinien und die\nec andere  = 14 Schoinien; zu finden die Kathete. Mache so:\n  addiere das Produkt der Grundlinie und das der einen Seite,\n  d.h. 225 + 169 = 394; hiervon subtrahierte ich das Pro-\n  dukt der anderen Seite, 394 -\n  2-196 — 198; 12«198 — 99;\n| 99:15 der Grundlinie = 67; — 62; so eut Schoinien sts\nT Abschnitt. 62 2« 62 — at E. Die vyding aa ge-\n  schieht so: 6 - 6 — 36, 62«2—15, und wiederum $ »«6\n  =-B und!x?!- 41 —- 7; zusammen 368. 1.— 36\n  +7 i x = = 435. E 3i Subtrahiere dies vom Produkt der\n  beiliegenden Seite, d.h.  169 — (432— 1) — 12523:=\n\n  4 &ufierààv] C, £ußadöv «i …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r059_steps_true)."
+  year: null
+  note: "Problem: Same triangle on base 15 (sides 13, 14): segment 99/15 = 6 3/5, height 11 1/5; area 7 1/2 x 11 1/5 = 84 = 42 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r059_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r059_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,54 @@
+id: jiuzhang-suanshu-rule-kailifang
+title: Does the counting-board procedure extract cube roots?
+statement: Digit-by-digit cube-root extraction gives root x and remainder r with x³+r = N < (x+1)³; r≠0 implies N is not a cube; and the fraction rules hold.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IV, after 22
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IV, after 22. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰置積爲實借一算步之超二等〈言千之面〉
+    　　〈十言百萬之面百〉議所得以再乘所借一算爲法
+    [Page 0390/141]
+    　　而除之〈再乘者亦求爲方羃以上議命而除之則立方等也〉除已三
+    　　之爲定法〈爲當復除故豫張三面以定方羃爲定法也〉復除折
+    　　而下〈復除者三面方羃以皆自乘之數須得折議定其厚薄爾開平羃者方百〉
+    　　〈之面十開立羃者方千之面十據定法已有成方之羃故復除當以千爲百折下一〉
+    　　〈等也〉以三乘所得數置中行〈設三亷之定長〉復借一
+    　　算置下行〈欲以爲隅方立方等未有定數且置一算定其位〉步之
+    　　中超一下超二位〈上方法長自乘而一折中亷法但有長故降一〉
+    　　〈等下隅法無面長故又降一等也〉復置議以一乘中〈爲三亷備〉
+    　　〈羃也〉再乘下〈令隅自乘爲方羃也〉皆副以加定法以定
+    [Page 0390/142]
+    　　法除〈三面三亷一隅皆已有羃以上議命之而除去三袤之厚也〉除已
+    　　倍下并中從定法〈凡再以中三以下加定法者三亷各當以兩面〉
+    　　〈之羃連於兩方之面一隅連於三亷之端以待復除也言不盡意解此要當以棊乃〉
+    　　〈得明耳〉復除折下如前開之不盡者亦爲不
+    　　可開〈術亦有以定法命分者不如故羃開方以微數爲分也〉若積有
+    　　分者通分內子爲定實定實乃開之訖開
+    　　其母以報除〈臣淳風等按分母可開者竝通之積先合三母旣開之後〉
+    　　〈一母尙存故開分母求一母爲法以報除也〉若母不可開者又
+    　　以母再乘定實乃開之訖令如母而一〈臣淳〉
+  translation: "Extracting the cube root: set the volume as dividend; borrow a rod, move it skipping two places; divide; triple for the fixed divisor; multiply the root by 3 for the middle row; borrow a rod for the lower row; multiply the middle once and the lower twice by the estimate, add to the fixed divisor, divide ...; if it does not come out it likewise cannot be extracted. With a fraction: extract numerator and denominator; if the denominator cannot be extracted, multiply twice by the denominator, extract, divide by the denominator."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: digit-by-digit cube root, (a+b)^3 expansion (Liu Hui's commentary) Checked in Lean (OldestOpen.Listed.r3u44.c20_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c20
+  resolution: OldestOpen.Listed.r3u44.c20_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". As c18: one direction only (R4); fraction clauses agree in a different form. A fresh independent statement is still needed.'

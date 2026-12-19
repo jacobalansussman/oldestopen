@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τῶν ἀρεσκόντων τοῖς φιλοσόφοις φυσικῶν δογμάτων</title>
+<title>Placita Philosophorum</title>
+<author>Pseudo-Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+    <sponsor>Perseus Project, Tufts University</sponsor>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+        <resp>Prepared under the supervision of</resp>
+        <name>Lisa Cerrato</name>
+        <name>Rashmi Singhal</name>
+        <name>Bridget Almas</name>
+    </respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+<extent/>
+    
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+    <date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0094.tlg003.perseus-grc2.xml</idno>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt>
+    
+    <sourceDesc>
+        <biblStruct>
+            <monogr>
+                <author>Plutarch</author>
+                <title xml:lang="lat">Moralia</title>
+                <editor>Grēgorios N. Vernardakēs</editor>
+                <imprint>
+                    <pubPlace>Leipzig</pubPlace>
+                    <publisher>Teubner</publisher>
+                    <date>1888</date>
+                </imprint>
+                <biblScope unit="volume">5</biblScope>
+            </monogr>
+            <ref target="https://archive.org/details/moralia05plut/page/264/mode/2up">The Internet Archive</ref>
+        </biblStruct>
+    </sourceDesc>
+</fileDesc>
+    
+<encodingDesc>
+<editorialDecl>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+    
+<!-- <refsDecl doctype="TEI.2">
+<state unit="book" delim="."/>
+<state unit="chapter"/>
+</refsDecl>
+    
+<refsDecl doctype="TEI.2">
+<state unit="stephpage" n="chunk"/>
+</refsDecl>-->
+    
+    <refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" n="chapter">
+            <p>This pointer pattern extracts book and chapter.</p>
+        </cRefPattern>
+        <cRefPattern matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" n="book">
+            <p>This pointer pattern extracts book.</p>
+        </cRefPattern>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+    
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change who="Lisa Cerrato" when="2023-05-23">EpiDoc and CTS Conversion</change>
+        <change who="RS" when="2010-05">tagged and parsed</change>
+   </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (aristarchus-heliocentric-hypotheses): [Plutarch], Placita philosophorum II.24 (890f-891b; Aetius II.24.8 in Diels's numbering), the whole chapter on eclipses of the Sun, copied verbatim from PerseusDL canonical-greekLit data/tlg0094/tlg003/tlg0094.tlg003.perseus-grc2.xml lines 489-498. Wrapper tags: text and body from source lines 101-102, the edition div from line 105 without its page break (v.5.p.264), and the book 2 div from line 315; closing tags added. The teiHeader above is the source's, unchanged. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2" n="2"> 
+<!-- source lines 489-498 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2:2" n="24"> 
+<head rend="align(center)">Περὶ ἐκλείψεως ἡλίου.</head> <milestone unit="stephpage" n="890f"/> 
+<p rend="align(indent)">Θαλῆς πρῶτος ἔφη ἐκλείπειν τὸν ἥλιον, τῆς σελήνης αὐτὸν ὑποτρεχούσης κατὰ κάθετον, οὔσης φύσει γεώδους· βλέπεσθαι δὲ τοῦτο κατοπτρικῶς <milestone unit="tlnum" n="5"/> ὑποτιθεμένῳ τῷ δίσκῳ. </p> 
+<p rend="align(indent)">Ἀναξίμανδρος τοῦ στομίου τῆς τοῦ πυρὸς διεκπνοῆς ἀποκλειομένου. </p> 
+<p rend="align(indent)">Ἡράκλειτος κατὰ τὴν τοῦ σκαφοειδοῦς στροφήν, ὥστε τὸ μὲν κοῖλον ἄνω γίνεσθαι τὸ δὲ κυρτὸν <milestone unit="tlnum" n="10"/> κάτω πρὸς τὴν ἡμετέραν ὄψιν. </p> 
+<p rend="align(indent)">Ξενοφάνης κατὰ σβέσιν· ἕτερον δὲ πάλιν πρὸς <milestone unit="stephpage" n="891a"/> ταῖς ἀνατολαῖς γίνεσθαι παριστόρηκε δὲ καὶ ἔκλειψιν ἡλίου ἐφʼ ὅλον μῆνα καὶ πάλιν ἔκλειψιν ἐντελῆ, ὥστε τὴν ἡμέραν νύκτα φανῆναι. <milestone unit="tlnum" n="15"/> </p> 
+<p rend="align(indent)">ἔνιοι πύκνωμα τῶν ἀοράτως ἐπερχομένων τῷ δίσκῳ νεφῶν. </p> 
+<p rend="align(indent)">Ἀρίσταρχος τὸν ἥλιον ἵστησι μετὰ τῶν ἀπλανῶν, τὴν δὲ γῆν κινεῖ περὶ τὸν ἡλιακὸν κύκλον καὶ κατὰ τὰς ταύτης ἐγκλίσεις σκιάζεσθαι τὸν δίσκον. </p> 
+<p rend="align(indent)"> <milestone unit="tlnum" n="20"/>Ξενοφάνης πολλοὺς εἶναι ἡλίους καὶ σελήνας κατὰ τὰ κλίματα τῆς γῆς καὶ ἀποτομὰς καὶ ζώνας· κατά τινα δὲ καιρὸν ἐμπίπτειν τὸν δίσκον εἴς τινα ἀποτομὴν τῆς γῆς οὐκ οἰκουμένην ὑφʼ ἡμῶν, καὶ οὕτως <milestone unit="stephpage" n="891b"/> ὥσπερ κενεμβατοῦντα ἔκλειψιν ὑπομένειν. ὁ δʼ  <pb xml:id="v.5.p.312"/> αὐτὸς τὸν ἥλιον εἰς ἄπειρον μὲν προϊέναι, δοκεῖν δὲ κυκλεῖσθαι διὰ τὴν ἀπόστασιν.</p> </div> 
+
+</div>
+</div>
+</body>
+</text>
+</TEI>

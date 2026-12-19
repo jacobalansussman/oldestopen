@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Πλατωνικὰ ζητήματα</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name>
+    
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Lucy Parr</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg133.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1895</date>
+</imprint>
+<biblScope unit="volume">6</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia06plut/page/119">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section"
+matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter"
+matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts chapter.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Lucy Parr" when="2019-07-24">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (aristarchus-heliocentric-hypotheses): Plutarch, Platonicae quaestiones VIII.1 (1006c), copied verbatim from PerseusDL canonical-greekLit data/tlg0007/tlg133/tlg0007.tlg133.perseus-grc2.xml lines 150-153 (the heading of question VIII and its first section), inside the source's own text, body and edition-div opening tags (source lines 97-99); the closing tags of the chapter, edition div, body and text are added. The teiHeader above is the source's, unchanged. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2">
+    <div n="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 150-153 -->
+<div n="8" subtype="chapter" type="textpart" xml:lang="grc">
+    <head>ΖΗΤΗΜΑ Η′.</head>
+    <div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-grc2" type="textpart"><p rend="indent"><milestone n="1006c" unit="stephpage" xml:id="stephpage-1006c"/> <q>Πῶς λέγει τὰς ψυχὰς ὁ Τίμαιος εἴς τε γῆν καὶ σελήνην καὶ τἄλλα ὅσα ὄργανα χρόνου σπαρῆναι;</q> <milestone n="25" unit="tlnum"/></p> 
+<p rend="indent">πότερον οὕτως ἐκίνει τὴν γῆν, ὥσπερ ἣλιον καὶ σελήνην καὶ τοὺς πέντε πλάνητας, οὓς ὄργανα <pb xml:id="v.6.p.138"/> χρόνου διὰ τὰς τροπὰς προσηγόρευε, καὶ ἔδει τὴν γῆν <q>ἰλλομένην περὶ τὸν διὰ πάντων πόλον τεταμένον</q> μὴ μεμηχανῆσθαι συνεχομένην καὶ μένουσαν, ἀλλὰ στρεφομένην καὶ ἀνειλουμένην νοεῖν, ὡς <milestone n="5" unit="tlnum"/> ὕστερον Ἀρίσταρχος καὶ Σέλευκος ἀπεδείκνυσαν, ὁ μὲν ὑποτιθέμενος μόνον ὁ δὲ Σέλευκος καὶ ἀποφαινόμενος; Θεόφραστος δὲ καὶ προσιστορεῖ τῷ Πλάτωνι πρεσβυτέρῳ γενομένῳ μεταμέλειν, ὡς οὐ προσήκουσαν ἀποδόντι τῇ γῇ τὴν μέσην χώραν τοῦ <milestone n="10" unit="tlnum"/> παντός.  </p> </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

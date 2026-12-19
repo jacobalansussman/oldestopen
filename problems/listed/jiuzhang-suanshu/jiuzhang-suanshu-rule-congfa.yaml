@@ -1,0 +1,37 @@
+id: jiuzhang-suanshu-rule-congfa
+title: Does the side of the town satisfy the quadratic with the stated dividend and following divisor?
+statement: "For positive k (north of the north gate), l (south of the south gate), m (west walk) and town side x with the sight condition (x/2)/k = m/(k + x + l): x² + (k + l)·x = 2·k·m."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IX, after 20
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IX, after 20. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰以出北門步數乘西行步數倍之爲
+    　實〈此以折而西行爲股自木至邑南十四步爲句以出北門二十步爲句率北門〉
+    　　〈至西隅爲股率卽半廣數故以出北門句率乘西行股得半廣股率乘句之幂然此〉
+    　　〈幂居半以西故又倍之合半以東也〉并出南門步數爲從法
+    　　開方除之卽邑方〈此術之幂東西廣如邑方南北自木盡邑南十〉
+  translation: "The rule: multiply the paces out of the north gate by the paces walked west, double as the dividend; add the paces out of the south gate as the following divisor; extract the root: the side of the town."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: similar triangles and quadratic root extraction (Liu Hui's commentary) Checked in Lean (OldestOpen.Listed.r3u45.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c10
+  resolution: OldestOpen.Listed.r3u45.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The sight line through the north-west corner is stated by its similar-triangle ratio. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u45.Fidelity.c10_equiv)."

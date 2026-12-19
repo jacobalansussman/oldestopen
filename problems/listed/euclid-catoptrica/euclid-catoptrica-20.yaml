@@ -1,0 +1,36 @@
+id: euclid-catoptrica-20
+title: In convex mirrors, does left appear right, and is the image nearer the mirror?
+statement: "For a convex circular mirror (centre O, radius r) with eye and object outside, the image (reflected visual ray meets the line from the centre through the object) is nearer the mirror than the object: |IO - r| < XO - r."
+kind: yes-no
+date:
+  earliest: -320
+  latest: 400
+  note: Composition date of the text (catalog euclid-catoptrica). Transmitted under Euclid's name and printed by Heiberg in the Euclid edition, but generally judged not to be Euclid's; Heath suggests a late compilation, possibly by Theon of Alexandria (4th century CE), from earlier works including Archimedes and Heron. Euclid's Optics refers to a theory of …
+source:
+  text: euclid-catoptrica
+  author: Attributed to Euclid; possibly compiled by Theon of Alexandria
+  work: Pseudo-Euclid, Catoptrica
+  locus: Prop. 20, p. 316
+  citation: "Pseudo-Euclid, Catoptrica, Prop. 20, p. 316. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895."
+  witness: Byzantine manuscripts; Proclus (5th century CE) attributes a Catoptrica to Euclid.
+  original: |-
+    Ἐν τοῖς κυρτοῖς ἐνόπτροις τὰ ἀριστερὰ δεξιὰ φαίνεται
+     καὶ
+     τὰ δεξιὰ ἀριστερά, καὶ τὸ ἀπόστημα ἀπὸ τοῦ ἐνόπτρου τὸ εἴδωλον
+     ἔλασσον ἔχει.
+  translation: In convex mirrors the left appears right and the right left, and the image has a smaller distance from the mirror.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Pseudo-Euclid, Catoptrica, Prop. 20, p. 316).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u48.c02
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Only the independent side had a statement; distance clause statable, left/right clause has no fixed content for a curved mirror (R9); copied as main def; not proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u48.c02_equiv).'

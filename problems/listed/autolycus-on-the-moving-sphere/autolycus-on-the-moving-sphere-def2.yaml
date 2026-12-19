@@ -1,0 +1,37 @@
+id: autolycus-on-the-moving-sphere-def2
+title: Are the times of uniform motion along a line as the lines traversed?
+statement: If a point's position along a line, s(t), is strictly increasing and covers equal lengths in equal times, then for any two time intervals the ratio of the times equals the ratio of the lengths traversed.
+kind: yes-no
+date:
+  earliest: -335
+  latest: -295
+  note: Composition date of the text (catalog autolycus-on-the-moving-sphere). Autolycus taught Arcesilaus (c. 315-241/40 BCE) and flourished c. 310 BCE or a little earlier (Heath), c. 300 BCE (DSB); the work is almost certainly earlier than Euclid's Phaenomena, which uses it.
+source:
+  text: autolycus-on-the-moving-sphere
+  author: Autolycus of Pitane
+  work: Autolycus of Pitane, On the Moving Sphere
+  locus: Definitions 2
+  citation: "Autolycus of Pitane, On the Moving Sphere, Definitions 2. Edition named in the catalog: Hultsch, F. (ed.) Autolyci De sphaera quae movetur liber; De ortibus et occasibus libri duo. Leipzig: Teubner, 1885."
+  witness: Vatican, Vat. gr. 204 (9th-10th century CE), the oldest manuscript of the 'Little Astronomy' collection. The work was also translated into Arabic in the 9th century and into Latin by Gerard of Cremona (12th century).
+  original: |-
+    βʹ. Ἐὰν δὲ ἐπί τινος γραμμῆς φερόμενόν τι σημεῖον
+    ὁμαλῶς δύο γραμμὰς διεξέλθῃ, τὸν αὐτὸν ἕξει
+    λόγον ὅ τε χρόνος πρὸς τὸν χρόνον, ἐν τὸ σημεῖον
+    ἑκατέραν τῶν γραμμῶν διεξῆλθεν, καὶ ἡ γραμμὴ πρὸς
+    τὴν γραμμήν.
+  translation: "Def. 2: If a point carried uniformly along some line traverses two lines, the time in which it traverses the one will have the same ratio to the time in which it traverses the other as the line has to the line."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: follows from the definition of uniform motion (def. 1) Checked in Lean (OldestOpen.Listed.r2u01.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u01.c01
+  resolution: OldestOpen.Listed.r2u01.c01_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Uniform is read by Def. 1 (equal lengths in equal times). Moving forward along the line is taken as strictly increasing position; without that the claim fails for pathological additive functions. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u01.Fidelity.c01_equiv)."

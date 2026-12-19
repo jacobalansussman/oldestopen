@@ -1,0 +1,53 @@
+id: diophantus-on-polygonal-numbers-hyps
+title: Are sums from unity triangular for difference 1, square for 2, pentagonal for 3, with angles = difference + 2 and side = count?
+statement: For N >= 2, the sum of N numbers from unity with difference 1, 2, 3 is the triangular, square, pentagonal number of side N; in general with difference d >= 1 it is the (d+2)-gonal number of side N.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-on-polygonal-numbers). Dated with the Arithmetica (see diophantus-arithmetica); it quotes Hypsicles's definition of a polygonal number.
+source:
+  text: diophantus-on-polygonal-numbers
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, On Polygonal Numbers (fragment)
+  locus: On Polygonal Numbers, after prop. 5 (Tannery I pp. 470-472)
+  citation: "Diophantus of Alexandria, On Polygonal Numbers (fragment), On Polygonal Numbers, after prop. 5 (Tannery I pp. 470-472). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia, vol. I. Leipzig: Teubner, 1893. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Byzantine Greek manuscripts transmitted with the Arithmetica (not individually verified for this entry).
+  original: |-
+    Demonstratum quoque est quod ab Hypsicle in
+    definitione dictum fuit, nempe: ‘Si sint numeri ab
+    unitate in aequali differentia quotlibet, et unitas re-
+
+    1) Lemma I.
+
+    12 ic.) ἴσός ἐστι Ba. 12/13 συναμφοτέρῳ A. 18 ἡ] Ba add.
+    τούτου. 14 τοὺς om. Ba. 15 εἰσι Ba. 16 Ante μονάδα,
+    Ba add. τὴν. 19 ἐστι Ba (item p. 472, 1). 23 yovíag|
+    πλευρὰν AB,. μείξων τῇ OK] uiv τῆς ow AB, τῇ OK μεί-
+    o» Ba. 24 τοῦ] τὸ AB, τῷ Ba. 25 τῶν ἐκτεϑέντων Ba,
+    τῆς ἐκτεϑείσης AB.
+    === page 490 ===
+    412 ΠΕΡῚ IIOATT'ONSN APIOMQN.
+
+    ἐστὶν (ζτρίγωνος, δυάδος δέν, τετράγωνος, τριάδος δέ,
+    πεντάγωνος" λέγεται δὲ τὸ πλῆϑος τῶν γωνιῶν κατὰ
+    τὸν δυάδι μείξονα τῆς ὑπεροχῆς, πλευραὶ δὲ αὐτῶν τὸ
+    πλῆϑος τῶν ἐχτεϑέντων σὺν τῇ μονάδι.᾽
+
+    5 — "O8c …
+  translation: "It is also proved what Hypsicles said in his definition: 'If there are numbers from unity in equal difference, any number of them, and the difference is unity, the sum of all is a triangle; if the difference is two, a square; if three, a pentagon; the number of angles is named after the number two greater than the difference, and the side is the count of the numbers set out with the unity.'"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text, as a consequence of prop. 5 Checked in Lean (OldestOpen.Listed.r4u09.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c49
+  resolution: OldestOpen.Listed.r4u09.c49_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c49_equiv)."

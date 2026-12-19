@@ -1,0 +1,32 @@
+id: "haddad-104-p05-steps"
+title: "Working: A ban vessel with dividing line 0;02 holds 1 ban 2/3 sila. How much must be trimmed so it holds …"
+statement: "Each of these steps, as the text states it, holds: (1) 10 a-na 1(BAN₂) 2/3 SILA₃ ... 1.46.40 [10/216000*(10+2/3) = 1/3600+46/216000+40/12960000] (rev. i 13); (2) 2 ta-al-lam šu-ul-li-iš-ma 6 [3*2/60 = 6/60] (rev. i 14); (3) 6 šu-ta-ki-il-ma 36 [(6/60)^2 = 36/3600] (rev. i 15); (4) pa-ni 36 pu-ṭur-ma 1.40 [1/(36/3600) = 100] (rev. i 15); (5) 1.40 a-na 1.46.40 ... 2.57.46.40 [100*(1/3600+46/216000+40/12960000) = 2/60+57/3600+46/216000+40/12960000] (rev. i 16); (6) 10 a-na 40 ŠE i-ši-ma 6.40 [10/216000*40/60 = 6/216000+40/12960000] (rev. i 19); (7) 1.40 a-na 6.40 ... 11.06.40 [100*(6/216000+40/12960000) = 11/3600+6/216000+40/12960000] (rev. i 21-22); (8) 11.06.40 i-na ŠA₃ 2.57.46.40 ... 2.46.40 [2/60+57/3600+46/216000+40/12960000-(11/3600+6/216000+40/12960000) = 2/60+46/3600+40/216000] (rev. i 23-25); (10) 36 [a-na] 5 ... 3 A.ŠA₃ [36/3600*5/60 = 3/3600] (rev. i 27-28); (11) 3 a-na 33.20 ... 1.40 SAHAR [3/3600*(33/60+20/3600) = 1/3600+40/216000] (rev. i 28-29); (12) 1.40 a-na 6 ... 10 [(1/3600+40/216000)*21600 = 10] (rev. i 29)."
+kind: "yes-no"
+date:
+  earliest: -1785
+  latest: -1765
+  note: "Composition date of the text (catalog haddad-104). Høyrup: 'most likely from c. 1775' BCE, from its archaeological context."
+source:
+  text: "haddad-104"
+  author: null
+  work: "Tell Haddad 104: ten problems on practical computations"
+  locus: "rev. i 10-30"
+  citation: "Tell Haddad 104: ten problems on practical computations, rev. i 10-30. Edition named in the catalog: al-Rawi, F. N. H. and Roaf, M. Ten Old Babylonian mathematical problems from Tell Haddad, Himrin. Sumer 43 (1984, published 1987) 175-218 (pages as in the Keilschriftbibliographie, Melville's bibliography and the CDLI wiki; CDLI's artifact record and Høyrup give 195-218)."
+  witness: "The tablet itself."
+  original: "r i 10. šum-ma 2 ta-al-li su-tim su-ti 2/3 SILA₃ ŠE ši-bi-a-at\nr i 11. mi-nam lu-uš-ru-um-ma 1(BAN₂) li-im-ṣi₂ i-na e-pe₂-ši-ka <<A>>\nr i 12. šu-up-lam šu-li pa-ni 6 na-aš-pa-ki-im pu-ṭur-ma 10 i-li₂\nr i 13. 10 a-na 1(BAN₂) 2/3 SILA₃ ŠE i-ši-ma 1.46.40 i-li₂ tu-ur₂-ma\nr i 14. 2 ta-al-lam šu-ul-li-iš-ma 6 ki-pa-at su-tim i-li₂\nr i 15. 6 šu-ta-ki-il-ma 36 i-li₂ pa-ni 36 pu-ṭur-ma 1.40 i-li₂\nr i 16. 1.40 a-na 1.46.40 i-ši-ma 2.57.46.40 šu-up-lam i-li₂\nr i 17. tu-ur₂ 2 ta-al-li 2/3 SILA₃ ŠE mi-nam lu-ša-pi₂-il-ma\nr i 18. 2/3 SILA₃ li-im-ṣi₂ pa-ni 6 na-aš-pa-ki-im pu-ṭur-ma 10 i-li₂\nr i 19. 10 a-na 40 ŠE i-ši-ma 6.40 i-li₂ tu-ur₂ 2 ta-al-lam\nr i 20. šu-ul-li-iš-ma 6 ki-pa-tum i-li₂ 6 šu-ta-ki-il- …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Haddad104.r009_steps_true)."
+  year: null
+  note: "Problem: A ban vessel with dividing line 0;02 holds 1 ban 2/3 sila. How much must be trimmed so it holds exactly 1 ban? Depths 0;02 57 46 40 and 0;00 11 06 40; remaining depth 0;02 46 40; check gives 10 sila."
+lean:
+  statement: "OldestOpen.Calc.Haddad104.r009_steps"
+  resolution: "OldestOpen.Calc.Haddad104.r009_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Units rod, cubit, sila. The DCCMT translation renders 1.46.40 as 0;00 01 06 40. 0;02 46 40 times 12 is 0;33 20; the tablet first writes 30.20, then uses 33.20. Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

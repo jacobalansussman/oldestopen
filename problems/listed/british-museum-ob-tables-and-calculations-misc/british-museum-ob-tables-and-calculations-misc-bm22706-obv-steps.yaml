@@ -1,0 +1,32 @@
+id: "british-museum-ob-tables-and-calculations-misc-bm22706-obv-steps"
+title: "Working: Successive powers of 1;40 (= 5/3): 1;40 times 1;40 is 2;46,40, and each result again times 1;40, up …"
+statement: "Each of these steps, as the text states it, holds: (1) (1.40) a]-⸢ra₂⸣ (1.40) ; (2.46.40) [5/3 * 5/3 = 25/9] (obv. 1); (2) ⸢a⸣-ra₂ (1.40) ; (4.37.46.40) [25/9 * 5/3 = 125/27] (obv. 2); (3) a-ra₂ (1.40) ; (7.42.57.46.40) [125/27 * 5/3 = 625/81] (obv. 3); (4) a-ra₂ (1.40) ; (12.51.36.17.46.40) [625/81 * 5/3 = 3125/243] (obv. 4); (6) a-ra₂ (1.40) ; (35.44.09.22.57.46.40) [52103/2430 * 5/3 = 52103/1458] (obv. 6); (7) a-ra₂ (1.40) ; (59.33.35.38.16.17.46.40) [52103/1458 * 5/3 = 260515/4374] (obv. 7)."
+kind: "yes-no"
+date:
+  earliest: -2100
+  latest: -1600
+  note: "Composition date of the text (catalog british-museum-ob-tables-and-calculations-misc). Old Babylonian (CDLI) for all five. The earliest bound allows for BM 24972, which the electronic Babylonian Library gives as Ur III script (c. 2100-2000 BCE); the British Museum catalogue entry quoted there calls it 'not dated', while CDLI gives Old Babylonian and a year date of Sumu-El of Larsa …"
+source:
+  text: "british-museum-ob-tables-and-calculations-misc"
+  author: null
+  work: "British Museum, Old Babylonian tables and calculation tablets outside the Sippar, Ur and Larsa groups"
+  locus: "BM 22706 (P235773) obv. 1-9"
+  citation: "British Museum, Old Babylonian tables and calculation tablets outside the Sippar, Ur and Larsa groups, BM 22706 (P235773) obv. 1-9. Edition named in the catalog: Nissen, H. J., Damerow, P. and Englund, R. K. Frühe Schrift und Techniken der Wirtschaftsverwaltung im alten Vorderen Orient. Bad Salzdetfurth, 1990 (2nd ed. 1991), no. 18.19 (BM 22706)."
+  witness: "The tablets themselves."
+  original: "o 1. ; (1.40) a]-⸢ra₂⸣ (1.40) ; (2.46.40)\no 2. ; ⸢a⸣-ra₂ (1.40) ; (4.37.46.40)\no 3. ; a-ra₂ (1.40) ; (7.42.57.46.40)\no 4. ; a-ra₂ (1.40) ; (12.51.36.17.46.40)\no 5. ; a-ra₂ (1.40) ; (21.26.29.37.46.40)\no 6. ; a-ra₂ (1.40) ; (35.44.09.22.57.46.40)\no 7. ; a-ra₂ (1.40) ; (59.33.35.38.16.17.46.40)\no 8. ; a-ra₂ (1.40) ; (1.39.15.59.40.27.08.37.46.40)\no 9. ; a-ra₂ (1.40) ; (2.48.26.39.28.25.14.22.57.46.40)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BritishMuseumObTablesAndCalculationsMisc.r001_steps_true)."
+  year: null
+  note: "Problem: Successive powers of 1;40 (= 5/3): 1;40 times 1;40 is 2;46,40, and each result again times 1;40, up to the tenth power 2,48;26,39,28,25,14,22,57,46,40."
+lean:
+  statement: "OldestOpen.Calc.BritishMuseumObTablesAndCalculationsMisc.r001_steps"
+  resolution: "OldestOpen.Calc.BritishMuseumObTablesAndCalculationsMisc.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "floating; 1;40 = 5/3, row n = (5/3)^(n+1); each eq uses the source's previous row. Row 5 omits the zero place (true 21;26,0,29,...); rows 6-7 follow correctly from that wrong value; rows 8 and 9 do not hold. 9 rows. Flags on this record: damaged, wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

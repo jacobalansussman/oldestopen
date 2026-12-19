@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-49-steps"
+title: "Working: Circle of diameter 25 with a line of 16 cut off: the chord is 24, found as root of 2 x (625 - 256 - …"
+statement: "Each of these steps, as the text states it, holds: (1) 16 x 16 = 256 [16*16 = 256] (24.49); (2) 9 x 9 = 81, 256 + 81 = 337 [256 + 9*9 = 337] (24.49); (3) 625 - 337 = 288 [625 - 337 = 288] (24.49); (4) 2 x 288 = 576 [2*288 = 576] (24.49); (5) V576 = 24 [sqrt(576) = 24] (24.49); (6) 16 x 25 = 400 [16*25 = 400] (24.50); (7) 400 - 256 = 144 [400 - 256 = 144] (24.50); (8) 4 x 144 = 576 [4*144 = 576] (24.50)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.49-50 (p. 446-448)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.49-50 (p. 446-448). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Der Durchmesser eines Kreises = 25 Fuß.  Ich schneide 49\n  eine Gerade ab — 16 Fuß; ich suche die Grundlinie. Mache\n  so: die Gerade mit sich selbst multipliziert = 256 Fuß;\n\n  7\n  +  z—  22.\n\n\n  **) D. h. dieselbe Aufgabe als in 46 so einrichten,  daß\n  der Durchmesser — 7 wird.\n  *\" Ungenau für: die drei Zahlen. Vgl. S. 444, 19.\n\n  et 59 in fine cap. 47).  9 an uibov?  9 arge] ‚wrge S.\n  13 £—14 zoóóv] addidi, om.S. &£] -£ corr. ex L in scrib. 8.\n  21 ouó] scripsi, ovs ó'* óuoíog xal tijg fifdosog ouó S. Fig. 60\n  in cap. 49 repetit S.\n\f=== page 480 ===\n  448  HERONIS\n\n S  zmópeve vij Ovuévgov iy! Eavra' ylvovraı na\" GUv9Osg\n  óuoU: ylvovraı vÀE. xol và xe vijo ÓOL&uévoov Ep’ éxvrd-\n  yivo …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r176_steps_true)."
+  year: null
+  note: "Problem: Circle of diameter 25 with a line of 16 cut off: the chord is 24, found as root of 2 x (625 - 256 - 81) = 576, or as root of 4 x (16 x 25 - 256) = 576."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r176_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r176_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

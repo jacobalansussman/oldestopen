@@ -1,0 +1,46 @@
+id: euclid-phaenomena-9
+title: Do the semicircles of the zodiac rise in unequal times, longest the one after Cancer?
+statement: "Semicircles of the zodiac rise in unequal times by their beginnings' parallels, longest after Cancer, least after Capricorn, equal on the same parallel. (main's time model: relations between instants when the arc's end points rise or set)"
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-phaenomena). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-phaenomena
+  author: Euclid
+  work: Euclid, Phaenomena
+  locus: "9"
+  citation: "Euclid, Phaenomena, 9. Edition named in the catalog: Menge, H. (ed.) Phaenomena et scripta musica. Euclidis opera omnia vol. VIII. Leipzig: Teubner, 1916. Read in phaenomena.menge-1916.grc.xml."
+  witness: Two recensions. The best manuscript of the later recension (b) is Vatican, Vat. gr. 204 (10th century); the best of the older recension (a) is Vienna, Vind. gr. XXXI.13 (12th century).
+  original: |-
+    Τοῦ τῶν ζῳδίων κύκλου τὰ ἡμικύκλια, ὅσα τὰς ἀρχὰς
+     μὴ ἔχει ἐπὶ
+     τοῦ αὐτοῦ τῶν παραλλήλων, ἐν ἀνίσοις χρόνοις ἀνατέλλει, καὶ ἐν πλείστῳ μὲν
+     τὸ μετὰ τὸν Καρκίνον, ἐν ἐλάσσονι δὲ τὰ μετὰ αὐτὸν ἑξῆς, ἐν ἐλαχίστῳ δὲ τὸ
+     μετὰ τὸν Αἰγόκερων, ὅταν ὁ βόρειος πόλος ὑπὲρ τὸν ὁρίζοντα ᾖ καὶ ἔτι ὁ
+     μέγιστος τῶν ἀεὶ φανερῶν ἐλάττων
+     ᾖ τοῦ θερινοῦ τροπικοῦ· ὅσα δὲ
+     τὰς ἀρχὰς ἔχει ἐπὶ τοῦ αὐτοῦ τῶν παραλλήλων, ἐν ἴσῳ χρόνῳ ἀνατέλλει.
+
+     Recensio b. θ΄. Τοῦ τῶν ζῳδίων κύκλου τὰ ἡμικύκλια, ὅσα μὴ
+     τὰς ἀρχὰς ἔχει ἐπὶ τοῦ αὐτοῦ τῶν παραλλήλων, ἐν ἀνίσοις χρόνοις ἀνατέλλει
+     ὅλα, καὶ ἐν πλείστῳ μὲν τὸ μετὰ τὸν Καρκίνον, ἐν ἐλάσσονι δὲ τὰ ἑξῆς τούτου,
+     ἐν ἐλαχίστοις δὲ τὸ μετὰ τὸν
+     Αἰγόκερω· ὅσα δὲ τὰς ἀρχὰς ἔχει …
+  translation: "Of the circle of the signs, the semicircles which do not have their beginnings on the same one of the parallels rise in unequal times: in the greatest the one after Cancer, in less those next after it, in the least the one after Capricorn, when the north pole is above the horizon and further the greatest of the always-visible circles is less than the summer tropic; but those which have their beginnings on the same parallel rise in equal time."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Phaenomena, 9). Checked in Lean (OldestOpen.Listed.r3u06.c01_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c01
+  resolution: OldestOpen.Listed.r3u06.c01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved: the semicircle from a rises in time 2·arccos(-tan φ · tan δ), δ the declination of a, strictly increasing in δ. The clause on the poles and the always-visible circle, marked as possibly interpolated by the editor, is kept as the standing hypothesis. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Both sides state the proposition faithfully; different time models (main: instants of rising/setting of the arc's end points; blind: infimum of turns / measure of visible instants); identifying them needs the order-of-rising analysis, not attempted (a pair in two encodings, left not proved). A fresh independent statement is still needed."

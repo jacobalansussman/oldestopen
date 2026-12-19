@@ -1,0 +1,42 @@
+id: euclid-data-prop58
+title: If a given area is applied to a given line falling short by a figure given in form, are the sides of the deficiency given?
+statement: "With B strictly between A and E and AE = A'E', if parallelograms on AB and A'B' (non-degenerate) have equal areas and their deficiencies on BE, B'E' have equal angle and equal ratio BE:BC, then BE = B'E' and BC = B'C' (refuted: two applications exist)."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 58 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 58 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δοθὲν παρὰ δοθεῖσαν παραβληθῇ ἐλλεῖπον
+    εἴδει δεδομένῳ τῷ εἴδει, δέδοται τὰ πλάτη τοῦ ἐλλεί-
+    ματος.
+  translation: If a given [area] be applied to a given [straight line] falling short by a figure given in form, the breadths of the deficiency are given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 58 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c27_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c27
+  resolution: OldestOpen.Listed.r2u03.c27_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted under the determination reading of 'given': on AE = 3 the area 2 with a square deficiency can be applied on AB = 1 (deficiency side 2) or on AB = 2 (deficiency side 1). The quadratic has two roots; Euclid gives no diorismos and his construction picks one. Under a constructibility reading of 'given' (each solution constructible) the proposition would hold. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same content; blind states the deficiency's form by four angles and a scale, main by one angle and one ratio; conversion needs parallelogram angle bookkeeping, left (R14 'constructible' reading would rescue it). A fresh independent statement is still needed."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

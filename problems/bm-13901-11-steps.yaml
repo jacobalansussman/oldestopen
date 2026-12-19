@@ -1,0 +1,70 @@
+id: bm-13901-11-steps
+title: "Are the computations in the procedure of problem 11 right?"
+statement: |
+  Each value stated in the procedure of problem 11 is right: (1) 8 × 8 = 1,04 (= 64); (2) 7 × 7 = 49; (3) 49 + 1,04
+  = 1,53 (49 + 64 = 113); (4) 1,53 has no reciprocal that is a finite sexagesimal fraction: there are no natural
+  numbers k, m with 113 × k/60^m = 1; (5) 1,53 × 0;15 = 28;15 (113 × 1/4 = 113/4); (6) 0;30 is the square-side of
+  0;15 ((1/2)² = 1/4 and 1/2 ≥ 0); (7) 0;30 × 8 = 4; (8) 0;30 × 7 = 3;30 (7/2). Step 3 is the sum as the tablet has
+  it; the ORACC transliteration misprints it as 49 + 1,06 (see the notes).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 11, obv. ii 21-26"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 21-26 (transliteration and translation by Robson), except the transliteration of obv. ii 22, quoted from H. Brunke, 'On Systems of the Second Degree - Some Thoughts (and a Lot of Pictures)', Cuneiform Digital Library Preprints 21.0 (2021), p. 9, who transliterates problem 11 after Neugebauer, MKT III (1937), p. 3."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 21. 8 u₃ 7 ta-la-pa-at 8 u₃ 8 tu-uš-ta-kal 1.04
+    o ii 22 (Brunke). 07 u3 07 tu-uš-ta-kal 49 u3 01 04 ta-ka-mar 01 53
+    o ii 23. IGI 1.53 u₂-la ip-pa-ṭa₂-⸢ar⸣ mi-nam a-na 1.53
+    o ii 24. lu-uš-ku-un ša 28.15 [i-na]-⸢di⸣-nam 15-E 30 IB₂.SI₈
+    o ii 25. 30 a-na 8 ta-na-ši-ma 4 mi-it-har-tum iš-ti-a-at
+    o ii 26. 30 a-na 7 ta-na-ši-ma 3.30 mi-it-har-tum ša-ni-tum
+  translation: |
+    You write down 8 and 7. You combine 8 and 8: 1 04. You combine 7 and 7. You sum 49 and 1 04: 1 53. The
+    reciprocal of 1 53 cannot be solved. What should I put down by 1 53 that will give me 28;15? 0;15 squares 0;30.
+    You multiply 0;30 by 8 and the first square-side is 4. You multiply 0;30 by 7 and the second square-side is
+    3;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Each relation is stated in the text's own idiom. 'The reciprocal of 1,53 cannot be solved' is read in its
+    standard sense (113 has no finite sexagesimal reciprocal), and 0;15 as the answer to 'what should I put down by
+    1,53 that gives 28;15?' is implicit in '15-E'.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P11Steps_true). 113 is prime and does not divide 60, so
+    it has no finite sexagesimal reciprocal; the other relations are arithmetic. The values are taken from E.
+    Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    All the relations are exact rational identities, and 113 × k = 60^m is impossible. No print edition was
+    consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P11Steps
+  resolution: OldestOpen.BM13901.P11Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value.
+
+  Reading of obv. ii 22. The ORACC transliteration prints '7 u₃ 7 tu-uš-ta-kal ⸢49 u₃⸣ 1.06 ta-ka-mar 1.53' ('you
+  sum 49 and 1,06: 1,53'), with no error mark. But Robson's own translation of the line reads 'You sum 49 and 1 04:
+  1 53', without the «» <> marks she uses for the tablet's errors; Brunke's transliteration after Neugebauer (1937)
+  reads 01 04; and 1,53 is the right sum of 49 and the 1,04 of obv. ii 21. So 1.06 is a typing slip of the digital
+  transliteration: the tablet's correct sum is formalized as step 3, no false entry is made, and emendation is empty
+  because no editor corrected the tablet. MKT III itself and the tablet were not consulted.
+
+  Damage: the ORACC edition half-brackets the 49 of obv. ii 22 and restores parts of the verbs in obv. ii 23-24; all
+  other numbers are preserved.

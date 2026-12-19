@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+
+    <title xml:lang="grc">Μάρκελλος</title>
+<author>Plutarch</author>
+<editor>Bernadotte Perrin</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+    <name>Bridget Almas</name>
+    <name>Lisa Cerrato</name>
+    <name>Rashmi Singhal</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+    <date type="release" when="2010-10-22">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg022.perseus-grc2.xml</idno>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+
+<monogr>
+<author>Plutarch</author>
+<title>Plutarch's Lives</title>
+    <editor>Bernadotte Perrin</editor>
+<imprint>
+<pubPlace>Cambridge, MA</pubPlace>
+<publisher>Harvard University Press</publisher>
+<pubPlace>London</pubPlace>
+<publisher>William Heinemann Ltd.</publisher>
+<date>1917</date>
+</imprint>
+<biblScope unit="volume">5</biblScope>
+</monogr>
+    <series>
+        <title>Loeb Classical Library</title>
+    </series>
+    <ref target="https://archive.org/details/plutarchslives05plut/page/436/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+    <refsDecl n="CTS">
+        <cRefPattern n="section"
+            matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p>
+        </cRefPattern>
+        <cRefPattern n="chapter"
+            matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts chapter.</p>
+        </cRefPattern>
+    </refsDecl>
+    <refsDecl>
+        <refState unit="chapter" delim="."/>
+        <refState unit="section"/>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2018-02-20" who="Lisa Cerrato">EpiDoc and CTS file conversion work</change>
+    <change when="2010-03-01" who="RS">tagged and parsed</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg022/tlg0007.tlg022.perseus-grc2.xml with its teiHeader: Marcellus chapters 14-19 complete. Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2">
+    <div n="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="14">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="1"><p>τότε δʼ ἐν Σικελίᾳ πρῶτον μὲν ἀδικηθεὶς ὑπὸ Ἱπποκράτους στρατηγοῦ στρατηγοῦ, ὃς Καρχηδονίοις χαριζόμενος καὶ τυραννίδα κτώμενος αὑτῷ πολλοὺς διέφθειρε Ῥωμαίων πρὸς Λεοντίνοις, εἷλε<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">εἷλε</foreign> with Reiske and Coraës: <gap reason="lost"/> <foreign xml:lang="grc">καὶ εἷλε</foreign>, the lacuna to be filled from Livy xxiv. 30, 1.</note> τὴν τῶν Λεοντίνων πόλιν κατὰ κράτος, καὶ Λεοντίνους μὲν οὐκ ἠδίκησε, τῶν δὲ αὐτομόλων ὅσους ἔλαβε μαστιγώσας ἀπέκτεινε.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="2"><p>τοῦ δʼ Ἱπποκράτους πρῶτον μὲν λόγον εἰς τὰς Συρακούσας προπέμψαντος ὡς Λεοντίνους ἡβηδὸν ἀποσφάττει Μάρκελλος, ἔπειτα δὲ τεταραγμένοις ἐπιπεσόντος καὶ τὴν πόλιν καταλαβόντος, ἄρας Μάρκελλος τῷ στρατῷ παντὶ πρὸς τὰς Συρακούσας ἐχώρει. καὶ καταστρατοπεδεύσας πλησίον εἰσέπεμψε μὲν πρέσβεις περὶ τῶν ἐν Λεοντίνοις διδάξοντας, ὡς δὲ οὐδὲν ἦν ὄφελος μὴ πειθομένων Συρακουσίων (ἐκράτουν γὰρ οἱ περὶ τὸν Ἱπποκράτην), </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="3"><p>προσβολὰς ἐποιεῖτο κατὰ γῆν ἅμα <pb n="p.470"/> καὶ κατὰ θάλατταν, Ἀππίου μὲν τὸν πεζὸν ἐπάγοντος στρατόν, αὐτὸς δὲ πεντήρεις ἔχων ἑξήκοντα παντοδαπῶν ὅπλων καὶ βελῶν πλήρεις, ὑπὲρ δὲ μεγάλου ζεύγματος νεῶν ὀκτὼ πρὸς ἀλλήλας συνδεδεμένων μηχανὴν ἄρας ἐπέπλει πρὸς τὸ τεῖχος, τῷ πλήθει καὶ τῇ λαμπρότητι τῆς παρασκευῆς καὶ τῇ δόξῃ τῇ περὶ αὑτὸν πεποιθώς· ἧς ἄρα λόγος οὐδεὶς ἦν Ἀρχιμήδει καὶ τοῖς Ἀρχιμήδους μηχανήμασιν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="4"><p>ὧν ὡς μὲν ἔργον ἄξιον σπουδῆς οὐδὲν ὁ ἀνὴρ προὔθετο, γεωμετρίας δὲ παιζούσης ἐγεγόνει πάρεργα τὰ πλεῖστα, πρότερον φιλοτιμηθέντος Ἱέρωνος τοῦ βασιλέως καὶ πείσαντος Ἀρχιμήδη τρέψαι τι τῆς τέχνης ἀπὸ τῶν νοητῶν ἐπὶ τὰ σωματικά καὶ τὸν λόγον ἁμῶς γέ πως διʼ αἰσθήσεως μίξαντα ταῖς χρείαις ἐμφανέστερον καταστῆσαι τοῖς πολλοῖς.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="5"><p>τὴν γὰρ ἀγαπωμένην ταύτην καὶ περιβόητον ὀργανικὴν ἤρξαντο μὲν κινεῖν οἱ περὶ Εὔδοξον καὶ Ἀρχύταν, ποικίλλοντες τῷ γλαφυρῷ γεωμετρίαν, καὶ λογικῆς καὶ γραμμικῆς ἀποδείξεως οὐκ εὐποροῦντα προβλήματα διʼ αἰσθητῶν καὶ ὀργανικῶν παραδειγμάτων ὑπερείδοντες, ὡς τὸ περὶ δύο μέσας ἀνὰ λόγον πρόβλημα καὶ στοιχεῖον ἐπὶ πολ λὰ τῶν γραφομένων ἀναγκαῖον εἰς ὀργανικὰς ἐξῆγον ἀμφότεροι κατασκευάς, μεσογράφους τινὰς ἀπὸ καμπύλων γραμμῶν καὶ τμημάτων μεθαρμόζοντες· </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="6"><p>ἐπεὶ δὲ Πλάτων ἠγανάκτησε καὶ διετείνατο πρὸς αὐτούς ὡς ἀπολλύντας καὶ διαφθείροντας τὸ γεωμετρίας ἀγαθόν, ἀπὸ τῶν ἀσωμάτων <pb n="p.472"/> καὶ νοητῶν ἀποδιδρασκούσης ἐπὶ τὰ αἰσθητά, καὶ προσχρωμένης αὖθις αὖ σώμασι πολλῆς καὶ φορτικῆς βαναυσουργίας δεομένοις, οὕτω διεκρίθη γεωμετρίας ἐκπεσοῦσα μηχανική, καὶ περιορωμένη πολὺν χρόνον ὑπὸ φιλοσοφίας μία τῶν στρατιωτίδων τεχνῶν ἐγεγόνει.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="7"><p>καὶ μέντοι καὶ Ἀρχιμήδης, Ἱέρωνι τῷ βασιλεῖ συγγενὴς ὢν καὶ φίλος, ἔγραψεν ὡς τῇ δοθείσῃ δυνάμει τὸ δοθὲν βάρος κινῆσαι δυνατόν ἐστι· <pb n="paris.1624.306"/> καὶ νεανιευσάμενος, ὥς φασι, ῥώμῃ τῆς ἀποδείξεως εἶπεν ὡς, εἰ γῆν εἶχεν ἑτέραν, ἐκίνησεν ἂν ταύτην μεταβὰς εἰς ἐκείνην.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="8"><p>θαυμάσαντος δὲ τοῦ Ἱέρωνος, καὶ δεηθέντος εἰς ἔργον ἐξαγαγεῖν τὸ πρόβλημα καὶ δεῖξαί τι τῶν μεγάλων κινούμενον ὑπὸ σμικρᾶς δυνάμεως, ὁλκάδα τριάρμενον τῶν βασιλικῶν πόνῳ μεγάλῳ καὶ χειρὶ πολλῇ νεωλκηθεῖσαν, ἐμβαλὼν ἀνθρώπους τε πολλοὺς καὶ τὸν συνήθη φόρτον, αὐτὸς ἄπωθεν καθήμενος, οὐ μετὰ σπουδῆς, ἀλλὰ ἠρέμα τῇ χειρὶ σείων ἀρχήν τινα πολυσπάστου προσηγάγετο λείως καὶ ἀπταίστως καὶ ὥσπερ διὰ θαλάττης ἐπιθέουσαν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="9"><p>ἐκπλαγεὶς οὖν ὁ βασιλεὺς καὶ συννοήσας τῆς τέχνης τὴν δύναμιν, ἔπεισε τὸν Ἀρχιμήδην ὅπως αὐτῷ τὰ μὲν ἀμυνομένῳ, τὰ δʼ ἐπιχειροῦντι μηχανήματα κατασκευάσῃ πρὸς πᾶσαν ἰδέαν πολιορκίας, οἷς αὐτὸς μὲν οὐκ ἐχρήσατο, τοῦ βίου τὸ πλεῖστον ἀπόλεμον καὶ πανηγυρικὸν βιώσας, τότε δʼ ὑπῆρχε τοῖς Συρακουσίοις εἰς δέον ἡ παρασκευή καὶ μετὰ τῆς παρασκευῆς ὁ δημιουργός.<pb n="p.474"/></p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="15">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:15" n="1"><p>ὡς οὖν προσέβαλον οἱ Ῥωμαῖοι διχόθεν, ἔκπληξις ἦν τῶν Συρακουσίων καὶ σιγὴ διὰ δέος, μηδὲν ἂν ἀνθέξειν πρὸς βίαν καὶ δύναμιν οἰομένων τοσαύτην. σχάσαντος δὲ τὰς μηχανὰς τοῦ Ἀρχιμήδους ἅμα τοῖς μὲν πεζοῖς ἀπήντα τοξεύματά τε παντοδαπὰ καὶ λίθων ὑπέρογκα μεγέθη, ῥοίζῳ καὶ τάχει καταφερομένων ἀπίστῳ, καὶ μηδενὸς ὅλως τὸ βρῖθος στέγοντος ἀθρόους ἀνατρεπόντων τοὺς ὑποπίπτοντας καὶ τὰς τάξεις συγχεόντων, </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:15" n="2"><p>ταῖς δὲ ναυσὶν ἀπὸ τῶν τειχῶν ἄφνω ὑπεραιωρούμεναι κεραῖαι τὰς μὲν ὑπὸ βρίθους στηρίζοντος ἄνωθεν ὠθοῦσαι κατέδυον εἰς βυθόν, τὰς δὲ χερσὶ σιδηραῖς ἢ στόμασιν εἰκασμένοις γεράνων ἀνασπῶσαι πρῴραθεν ὀρθὰς ἐπὶ πρύμναν ἐβάπτιζον, ἢ διʼ ἀντιτόνων ἔνδον ἐπιστρεφόμεναι καὶ περιαγόμεναι τοῖς ὑπὸ τὸ τεῖχος πεφυκόσι κρημνοῖς καὶ σκοπέλοις προσήρασσον, ἅμα φθόρῳ πολλῷ τῶν ἐπιβατῶν συντριβομένων.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:15" n="3"><p>πολλάκις δὲ μετέωρος ἐξαρθεῖσα ναῦς ἀπὸ τῆς θαλάσσης δεῦρο κἀκεῖσε περιδινουμένη καὶ κρεμαμένη θέαμα φρικῶδες ἦν, μέχρι οὗ τῶν ἀνδρῶν ἀπορριφέντων καὶ διασφενδονηθέντων κενὴ προσπέσοι τοῖς τείχεσιν ἢ περι· ολίσθοι τῆς λαβῆς ἀνείσης. ἣν δὲ ὁ Μάρκελλος ἀπὸ τοῦ ζεύγματος ἐπῆγε μηχανήν, σαμβύκη μὲν ἐκαλεῖτο διʼ ὁμοιότητά τινα σχήματος πρὸς τὸ μουσικὸν ὄργανον, </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:15" n="4"><p>ἔτι δὲ ἄπωθεν αὐτῆς προσφερομένης πρὸς τὸ τεῖχος ἐξήλατο λίθος <pb n="p.476"/> δεκατάλαντος ὁλκήν, εἶτα ἕτερος ἐπὶ τούτῳ καὶ τρίτος, ὧν οἱ μὲν αὐτῇ<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">αὐτῇ</foreign> Bekker, after Coraës: <foreign xml:lang="grc">αὐτῆς</foreign> (<gloss>of the engine itself</gloss>).</note> ἐμπεσόντες μεγάλῳ κτύπῳ καὶ κλύδωνι τῆς μηχανῆς τήν τε βάσιν συνηλόησαν καὶ τὸ γόμφωμα διέσεισαν καὶ διέσπασαν τοῦ ζεύγματος, ὥστε<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">ὥστε</foreign> before this word Sintenis<hi rend="superscript">2</hi> and Bekker assume a lacuna in the text, comparing Polybius, viii. 7, fin.</note> τὸν Μάρκελλον ἀπορούμενον αὐτόν τε ταῖς ναυσὶν ἀποπλεῖν κατὰ τάχος καὶ τοῖς πεζοῖς ἀναχώρησιν παρεγγυῆσαι.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:15" n="5"><p>βουλευομένοις δὲ ἔδοξεν αὐτοῖς ἔτι νυκτὸς, ἂν δύνωνται, προσμῖξαι τοῖς τείχεσι· τοὺς γὰρ τόνους, οἷς χρῆσθαι τὸν Ἀρχιμήδην, ῥύμην ἔχοντας ὑπερπετεῖς ποιήσεσθαι τὰς τῶν βελῶν ἀφέσεις, ἐγγύθεν δὲ καὶ τελέως ἀπράκτους εἶναι διάστημα τῆς πληγῆς οὐκ ἐχούσης. ὁ δʼ ἦν, ὡς ἔοικεν, ἐπὶ ταῦτα πάλαι παρεσκευασμένος ὀργάνων τε συμμέτρους πρὸς πᾶν διάστημα κινήσεις καὶ βέλη βραχέα, καὶ διὰ τὸ τεῖχος<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">τὸ τεῖχος, ὄντων</foreign> added to the text by Sintenis, who compares Polybius viii. 7, 6.</note> οὐ μεγάλων, πολλῶν δὲ καὶ συνεχῶν τρημάτων ὄντων,<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">τὸ τεῖχος, ὄντων</foreign> added to the text by Sintenis, who compares Polybius viii. 7, 6.</note> οἱ σκορπίοι βραχύτονοι μέν, ἐγγύθεν δὲ πλῆξαι παρεστήκεσαν ἀόρατοι τοῖς πολεμίοις.</p></div> </div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="16">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:16" n="1"><p>ὡς οὖν προσέμιξαν οἰόμενοι λανθάνειν, αὖθις αὖ βέλεσι πολλοῖς ἐντυγχάνοντες καὶ πληγαῖς, πετρῶν μὲν ἐκ κεφαλῆς ἐπʼ αὐτοὺς φερομένων ὥσπερ πρὸς κάθετον, τοῦ δὲ τείχους τοξεύματα <pb n="paris.1624.307"/> πανταχόθεν ἀναπέμποντος, ἀνεχώρουν ὀπίσω.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:16" n="2"><p>κἀνταῦθα πάλιν αὐτῶν εἰς μῆκος ἐκτεταγμένων, βελῶν ἐκθεόντων καὶ καταλαμβανόντων ἀπιόντας ἐγίνετο πολὺς μὲν αὐτῶν φθόρος, πολὺς δὲ τῶν νεῶν συγκρουσμός, οὐδὲν ἀντιδρᾶσαι τοὺς πολεμίους δυναμένων, τὰ γὰρ πλεῖστα τῶν <pb n="p.478"/> ὀργάνων ὑπὸ τὸ τεῖχος ἐσκευοποίητο τῷ Ἀρχιμήδει, καὶ θεομαχοῦσιν ἐῴκεσαν οἱ Ῥωμαῖοι, μυρίων αὐτοῖς κακῶν ἐξ ἀφανοῦς ἐπιχεομένων.</p></div> </div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="17">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="1"><p>οὐ μὴν ἀλλʼ ὁ Μάρκελλος ἀπέφυγέ τε καὶ τοὺς σὺν ἑαυτῷ σκώπτων τεχνίτας καὶ μηχανοποιοὺς ἔλεγεν <q>οὐ παυσόμεθα πρὸς τὸν γεωμετρικὸν τοῦτον Βριάρεων πολεμοῦντες, ὃς ταῖς μὲν ναυσὶν<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">ταῖς μὲν ναυσὶν <gap reason="lost"/> ῥαπίζων</foreign> an early anonymous correction of the MSS. <foreign xml:lang="grc">τὰς μὲν ναῦς ἡμῶν καθίζων πρὸς τὴν θάλασσαν παίζων</foreign>, adopted by Bekker. Cf. Polybius, viii. 8, 6.</note> ἡμῶν κυαθίζει ἐκ τῆς θαλάσσης, τὴν δὲ σαμβύκην ῥαπίζων<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">ταῖς μὲν ναυσὶν <gap reason="lost"/> ῥαπίζων</foreign> an early anonymous correction of the MSS. <foreign xml:lang="grc">τὰς μὲν ναῦς ἡμῶν καθίζων πρὸς τὴν θάλασσαν παίζων</foreign>, adopted by Bekker. Cf. Polybius, viii. 8, 6.</note> μετʼ αἰσχύνης ἐκβέβληκε, τοὺς δὲ μυθικοὺς ἑκατόγχειρας ὑπεραίρει τοσαῦτα βάλλων ἅμα βέλη καθʼ ἡμῶν;</q></p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="2"><p>τῷ γὰρ ὄντι πάντες οἱ λοιποὶ Συρακούσιοι σῶμα τῆς Ἀρχιμήδους παρασκευῆς ἦσαν, ἡ δὲ κινοῦσα πάντα καὶ στρέφουσα ψυχὴ μία, τῶν μὲν ἄλλων ὅπλων ἀτρέμα κειμένων, μόνοις δὲ τοῖς ἐκείνου τότε τῆς πόλεως χρωμένης καὶ πρὸς ἄμυναν καὶ πρὸς ἀσφάλειαν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="3"><p>τέλος δὲ τοὺς Ῥωμαίους οὕτω περιφόβους γεγονότας ὁρῶν ὁ Μάρκελλος ὥστʼ, εἰ καλῴδιον ἢ ξύλον ὑπὲρ τοῦ τείχους μικρὸν ὀφθείη προτεινόμενον, τοῦτο ἐκεῖνο, μηχανήν τινα κινεῖν ἐπʼ αὐτοὺς Ἀρχιμήδη βοῶντας ἀποτρέπεσθαι καὶ φεύγειν, ἀπέσχετο μάχης ἁπάσης καὶ προσβολῆς, τὸ λοιπὸν ἐπὶ τῷ χρόνῳ τὴν πολιορκίαν θέμενος. <milestone unit="para" resp="editor"/>τηλικοῦτον μέντοι φρόνημα καὶ βάθος ψυχῆς καὶ τοσοῦτον ἐκέκτητο θεωρημάτων πλοῦτον Ἀρχιμήδης ὥστε, ἐφʼ οἷς ὄνομα καὶ δόξαν οὐκ ἀνθρωπίνης, ἀλλὰ δαιμονίου τινὸς ἔσχε συνέσεως, </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="4"><p>μηθὲν ἐθελῆσαι σύγγραμμα περὶ τούτων ἀπολιπεῖν, ἀλλὰ τὴν περὶ τὰ μηχανικὰ πραγματείαν καὶ πᾶσαν ὅλως τέχνην χρείας ἐφαπτομένην <pb n="p.480"/> ἀγεννῆ καὶ βάναυσον ἡγησάμενος, εἰς ἐκεῖνα καταθέσθαι μόνα τὴν αὐτοῦ φιλοτιμίαν οἷς τὸ καλὸν καὶ περιττὸν ἀμιγὲς τοῦ ἀναγκαίου πρόσεστιν, ἀσύγκριτα μὲν ὄντα τοῖς ἄλλοις, ἔριν δὲ παρέχοντα πρὸς τὴν ὕλην τῇ ἀποδείξει, τῆς μὲν τὸ μέγεθος καὶ τὸ κάλλος, τῆς δὲ τὴν ἀκρίβειαν καὶ τὴν δύναμιν ὑπερφυῆ παρεχομένης· </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="5"><p>οὐ γὰρ ἔστιν ἐν γεωμετρίᾳ χαλεπωτέρας καὶ βαρυτέρας ὑποθέσεις ἐν ἁπλουστέροις λαβεῖν καὶ καθαρωτέροις στοιχείοις γραφομένας, καὶ τοῦθʼ οἱ μὲν εὐφυΐᾳ τοῦ ἀνδρὸς προσάπτουσιν, οἱ δὲ ὑπερβολῇ τινι πόνου νομίζουσιν ἀπόνως πεποιημένῳ καὶ ῥᾳδίως ἕκαστον ἐοικὸς γεγονέναι· ζητῶν μὲν γὰρ οὐκ ἄν τις εὕροι διʼ αὐτοῦ τὴν ἀπόδειξιν, ἅμα δὲ τῇ μαθήσει παρίσταται δόξα τοῦ κἂν αὐτὸν εὑρεῖν οὕτω λείαν ὁδὸν ἄγει<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">ἄγει</foreign> Bekker, after Bryan: <foreign xml:lang="grc">ἄγειν</foreign>.</note> καὶ ταχεῖαν ἐπὶ τὸ δεικνύμενον.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="6"><p>οὔκουν οὐδὲ ἀπιστῆσαι τοῖς περὶ αὐτοῦ λεγομένοις ἐστίν, ὡς ὑπʼ οἰκείας δή τινος καὶ συνοίκου θελγόμενος ἀεὶ σειρῆνος ἐλέληστο καὶ σίτου<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">καὶ σίτου</foreign> Bekker has <foreign xml:lang="grc">πότου καὶ σίτου</foreign> (<gloss>food and drink</gloss>), a suggestion of Coraës.</note> καὶ θεραπείας σώματος ἐξέλειπε, βίᾳ δὲ πολλάκις ἑλκόμενος ἐπʼ ἄλειμμα καὶ λουτρόν, ἐν ταῖς ἐσχάραις ἔγραφε σχήματα τῶν γεωμετρικῶν, καὶ τοῦ σώματος ἀληλιμμένου διῆγε τῷ δακτύλῳ γραμμάς, ὑπὸ ἡδονῆς μεγάλης κάτοχος ὢν καὶ μουσόληπτος ἀληθῶς.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:17" n="7"><p>πολλῶν δὲ καὶ καλῶν εὑρετὴς γεγονώς λέγεται τῶν φίλων δεηθῆναι καὶ τῶν συγγενῶν ὅπως αὐτοῦ μετὰ τὴν τελευτὴν ἐπιστήσωσι τῷ τάφῳ τὸν περιλαμβάνοντα τὴν σφαῖραν ἐντὸς κύλινδρον, ἐπιγράψαντες τὸν λόγον τῆς ὑπεροχῆς τοῦ περιέχοντος στερεοῦ πρὸς τὸ περιεχόμενον. <pb n="p.482"/></p></div></div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="18">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:18" n="1"><p>Ἀρχιμήδης μὲν οὖν τοιοῦτος γενόμενος ἀήττητον ἑαυτόν τε καὶ τὴν πόλιν, ὅσον ἐφʼ ἑαυτῷ, διεφύλαξε. τῆς δὲ πολιορκίας διὰ μέσου Μάρκελλος εἷλε μὲν Μεγαρέας, πόλιν ἐν ταῖς παλαιοτάταις τῶν Σικελιωτίδων, εἷλε δὲ τὸ Ἱπποκράτους <pb n="paris.1624.308"/> πρὸς Ἀκρίλλαις στρατόπεδον, καὶ κατέκτεινεν ὑπὲρ ὀκτακισχιλίους ἐπιπεσὼν χάρακα βαλλομένοις, ἐπέδραμε δὲ πολλὴν Τῆς Σικελίας καὶ πόλεις ἀπέστησε Καρχηδονίων καὶ μάχας ἐνίκησε πάσας τοὺς ἀντιταχθῆναι τολμήσαντας.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:18" n="2"><p>χρόνῳ δὲ προϊόντι Δάμιππόν τινα Σπαρτιάτην ἐκ Συρακουσῶν λαβὼν ἐκπλέοντα αἰχμάλωτον, ἀξιούντων ἐπὶ λύτροις τῶν Συρακοσίων κομίσασθαι τὸν ἄνδρα, πολλάκις ὑπὲρ τούτου διαλεγόμενος καὶ συντιθέμενος πύργον τινὰ κατεσκέψατο φυλαττόμενον μὲν ἀμελῶς, ἄνδρας δὲ δυνάμενον δέξασθαι κρύφα, τοῦ τείχους ἐπιβατοῦ παρʼ αὐτὸν ὄντος.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:18" n="3"><p>ὡς οὖν τό τε ὕψος ἐκ τοῦ πολλάκις προσιέναι καὶ διαλέγεσθαι πρὸς τὸν πύργον εἰκάσθη καλῶς καὶ κλίμακες παρεσκευάσθησαν, ἑορτὴν Ἀρτέμιδι τοὺς Συρακουσίους ἄγοντας καὶ πρὸς οἶνον ὡρμημένους καὶ παιδιὰν παραφυλάξας, ἔλαθεν οὐ μόνον τὸν πύργον κατασχών, ἀλλὰ καὶ κύκλῳ τὸ τεῖχος παρεμπλήσας ὅπλων πρὶν ἡμέραν γενέσθαι, καὶ τὰ Ἑξάπυλα διακόψας.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:18" n="4"><p>ἀρχομένων δὲ κινεῖσθαι καὶ ταράττεσθαι τῶν Συρακουσίων πρὸς τὴν αἴσθησιν, ἅμα πανταχόθεν ταῖς σάλπιγξι χρῆσθαι κελεύσας φυγὴν ἐποίησε πολλὴν καὶ φόβον, ὡς οὐδενὸς μέρους ἀναλώτου μένοντος, ἔμενε δὲ <pb n="p.484"/> τὸ καρτερώτατον καὶ κάλλιστον καὶ μέγιστον Ἀχραδινὴ καλεῖται διὰ τὸ τετειχίσθαι πρὸς τὴν ἔξω πόλιν, ἧς τὸ μὲν Νέαν, τὸ δὲ Τύχην ὀνομάζουσι.</p></div> </div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="19">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="1"><p>καὶ τούτων ἐχομένων ἅμα φάει διὰ τῶν Ἑξαπύλων ὁ Μάρκελλος κατῄει, μακαριζόμενος ὑπὸ τῶν ὑφʼ ἑαυτὸν ἡγεμόνων. αὐτός μέντοι λέγεται κατιδὼν ἄνωθεν καὶ περισκεψάμενος τῆς πόλεως τὸ μέγεθος καὶ τὸ κάλλος ἐπὶ πολὺ δακρῦσαι τῷ μέλλοντι γίνεσθαι συμπαθήσας, ἐννοήσας οἷον ἐξ οἵου σχῆμα καὶ μορφὴν ἀμείψει μετὰ μικρόν ὑπὸ τοῦ στρατοπέδου διαφορηθεῖσα.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="2"><p>τῶν γὰρ ἡγεμόνων οὐδεὶς μὲν ἦν ὁ τολμῶν ἐναντιοῦσθαι τοῖς στρατιώταις αἰτουμένοις διʼ ἁρπαγῆς ὠφεληθῆναι, πολλοὶ δὲ καὶ πυρπολεῖν καὶ κατασκάπτειν ἐκέλευον. ἀλλὰ τοῦτον μὲν οὐδὲ ὅλως προσήκατο τὸν λόγον ὁ Μάρκελλος, μάλα δὲ ἄκων βιασθεὶς ἔδωκεν ἀπὸ χρημάτων καὶ ἀνδραπόδων ὠφελεῖσθαι, τῶν δὲ ἐλευθέρων σωμάτων ἀπεῖπεν ἅψασθαι, καὶ διεκελεύσατο μήτε ἀποκτεῖναί τινα μήτε αἰσχῦναι μήτε ἀνδραποδίσασθαι Συρακουσίων.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="3"><p>οὐ μὴν ἀλλὰ καίπερ οὕτω μετριάσαι δόξας οἰκτρὰ πάσχειν ἡγεῖτο τήν πόλιν, καὶ τὸ συμπαθοῦν καὶ τὸ συναλγοῦν ὅμως ἐν τοσούτῳ μεγέθει χαρᾶς ἡ ψυχὴ διέφαινεν ὁρῶντος ἐν βραχεῖ χρόνῳ πολλῆς καὶ λαμπρᾶς ἀφανισμὸν εὐδαιμονίας, λέγεται γὰρ οὐκ ἐλάττονα τοῦτον ἢ τὸν ὕστερον ἀπὸ Καρχηδόνος διαφορηθέντα πλοῦτον γενέσθαι· καὶ γὰρ τήν ἄλλην πόλιν οὐ μετὰ <pb n="p.486"/> πολὺν χρόνον ἁλοῦσαν ἐκ προδοσίας ἐβιάσαντο διαρπάσαι, πλὴν τῶν βασιλικῶν χρημάτων· ταῦτα δὲ εἰς τὸ δημόσιον ἐξῃρέθη.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="4"><p>μάλιστα δὲ τὸ Ἀρχιμήδους πάθος ἠνίασε Μάρκελλον. ἔτυχε μὲν γὰρ αὐτός τι καθʼ ἑαυτὸν ἀνασκοπῶν ἐπὶ διαγράμματος· καὶ τῇ θεωρίᾳ δεδωκὼς ἅμα τήν τε διάνοιαν καὶ τήν πρόσοψιν οὐ προῄσθετο τήν καταδρομὴν τῶν Ῥωμαίων οὐδὲ τήν ἅλωσιν τῆς πόλεως, ἄφνω δὲ ἐπιστάντος αὐτῷ στρατιώτου καὶ κελεύοντος ἀκολουθεῖν πρὸς Μάρκελλον οὐκ ἐβούλετο πρὶν ἢ τελέσαι τὸ πρόβλημα καὶ καταστῆσαι πρὸς τήν ἀπόδειξιν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="5"><p>ὁ δὲ ὀργισθεὶς καὶ σπασάμενος τὸ ξίφος ἀνεῖλεν αὐτόν. ἕτεροι μὲν οὖν λέγουσιν ἐπιστῆναι μὲν εὐθὺς ὡς ἀποκτενοῦντα ξιφήρη τὸν Ῥωμαῖον, ἐκεῖνον δʼ ἰδόντα δεῖσθαι καὶ ἀντιβολεῖν <pb n="paris.1624.309"/> ἀναμεῖναι βραχὺν χρόνον, ὡς μὴ καταλίπῃ τὸ ζητούμενον ἀτελὲς καὶ ἀθεώρητον, τὸν δὲ οὐ φροντίσαντα διαχρήσασθαι.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:19" n="6"><p>καὶ τρίτος ἐστὶ λόγος, ὡς κομίζοντι πρὸς Μάρκελλον αὐτῷ τῶν μαθηματικῶν ὀργάνων σκιόθηρα καὶ σφαίρας καὶ γωνίας, αἷς ἐναρμόττει τὸ τοῦ ἡλίου μέγεθος πρὸς τήν ὄψιν, στρατιῶται περιτυχόντες καὶ χρυσίον ἐν τῷ τεύχει δόξαντες φέρειν ἀπέκτειναν. ὅτι μέντοι Μάρκελλος ἤλγησε καὶ τὸν αὐτόχειρα τοῦ ἀνδρὸς ἀπεστράφη καθάπερ ἐναγῆ, τοὺς δὲ οἰκείους ἀνευρὼν ἐτίμησεν, ὁμολογεῖται.</p></div> </div>
+    </div>
+</body>
+</text>
+</TEI>

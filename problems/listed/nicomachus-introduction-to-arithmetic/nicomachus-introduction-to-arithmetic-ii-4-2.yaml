@@ -1,0 +1,48 @@
+id: nicomachus-introduction-to-arithmetic-ii-4-2
+title: In the diagrams of multiples, what are the diagonals?
+statement: In the II.3 diagram with entries n^(j-i)(n+1)^i (n ≥ 2), each row step multiplies by n and each diagonal step by n+1.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.4 (p.68)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.4 (p.68). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    τρόπος παρατηροῦντι, ὅτι καὶ ἐνταῦθα ἡ φύσις,
+    ὥςπερ καὶ ἐν τοῖς προτεχνολογηθεῖσιν εὕρομεν,
+    προγενεστέρους ἡμῖν παρεμφαίνει διπλασίους μὲν
+    τριπλασίων, τριπλασίους δὲ τετραπλασίων, τούτους
+    δὲ πενταπλασίων, καὶ ἀεὶ οὕτως μέχρι παντός· οἱ
+
+     μὲν γὰρ ἐπὶ πλάτος στίχοι οἱ ἀνωτάτω, ἐὰν ὦσι διπλάσιοι,
+    ὁμοίως ἕξουσι τοὺς ὑπ᾿ αὐτοὺς παραλλήλους
+    κειμένους, τοὺς δὲ ὑποτείνοντας διαγωνίους τοῦ
+    αὐτοῦ γένους τὸ συνεχὲς καὶ μονάδι μεῖζον εἶδος,
+    ὅ ἐστι τριπλασίους, ἐν παραλλήλῳ ἐξετάσει θεωρουμένους·
+
+     εἰ δʼ οἱ ἐπὶ πλάτος εἶεν τριπλάσιοι,
+    πάντως οἱ διαγώνιοι ἔσονται τετραπλάσιοι, εἰ δὲ
+    ἐκεῖνοι τετραπλάσιοι, εὐθὺς οὗτοι πενταπλάσιοι,
+    καὶ τοῦτο μέχρις ἀεί.
+  translation: The rows across at the top, if double, will have the parallel rows beneath them likewise, and the diagonals subtending them of the next kind, one greater, the triples; if the rows are triple, the diagonals will be quadruple; if quadruple, quintuple; and so forever.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: diagonal step multiplies by n and (n+1)/n, giving n+1 Checked in Lean (OldestOpen.Listed.r3u40.c13_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c13
+  resolution: OldestOpen.Listed.r3u40.c13_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The columns (superparticular by construction of the diagram, II.3) are not asserted in these lines and are not stated. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind adds that the columns are superparticular, which the cited II.4 lines do not say (R3). A fresh independent statement is still needed.'

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Symposiacs</title>
+<author>Plutarch</author>
+       <editor>William W. Goodwin</editor>
+       <editor role="translator">Thomas Creech</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+       	<resp>Prepared under the supervision of</resp>
+       	<name>Lisa Cerrato</name>
+       	<name>Rashmi Singhal</name>
+       	<name>Bridget Almas</name>
+       	<name>Angelia Hanhardt</name>
+       	<name>Michael Konieczny</name>
+       </respStmt>
+       <funder n="org:NEH">The National Endowment for the Humanities</funder>
+ <respStmt>
+  <persName>Lucy Parr</persName>
+  <orgName>Center for Hellenic Studies</orgName>
+  <resp>CTS conversion</resp>
+ </respStmt>
+			</titleStmt>
+			<publicationStmt>
+       <publisher>Trustees of Tufts University</publisher>
+       <pubPlace>Medford, MA</pubPlace>
+       <authority>Perseus Project</authority>
+       <date type="release" when="2010-12-13">Perseus 4.0</date>
+			 <idno type="filename">tlg0007.tlg112.perseus-eng2.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+       <biblStruct>
+       	<monogr>
+       		<author>Plutarch</author>
+       		<title>Plutarch's Morals.</title>
+       		<respStmt>
+       			<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+       			<name>William W. Goodwin, PH. D.</name>
+       		</respStmt>
+       		<imprint>
+       			<pubPlace>Boston</pubPlace>
+       			<publisher>Little, Brown, and Company</publisher>
+       			<pubPlace>Cambridge</pubPlace>
+       			<publisher>Press of John Wilson and Son</publisher>
+       			<date>1874</date>
+       		</imprint>
+       		<biblScope unit="volume">3</biblScope>
+       	</monogr>
+       	<ref target="https://archive.org/details/plutarchsmoralst03plutuoft/page/196">The Internet Archive</ref>
+       </biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+       <quotation marks="none"/>
+       <correction status="high" method="silent">
+       	<p>optical character recognition</p>
+       </correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+       CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+       <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+       	<p>This pointer pattern extracts book, chapter and section.</p>
+       </cRefPattern>
+       <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+       	<p>This pointer pattern extracts book and chapter.</p>
+       </cRefPattern>
+       <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+       	<p>This pointer pattern extracts book.</p>
+       </cRefPattern>
+			</refsDecl>
+			<!-- <refsDecl doctype="TEI.2">
+       <state unit="section"/> -->
+			<!--<refsDecl doctype="TEI.2">
+       
+       </refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+		        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		      </citeStructure>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+       <language ident="eng">English</language>
+       <language ident="grc">Greek</language>
+       <language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg112/tlg0007.tlg112.perseus-eng2.xml with its teiHeader: Quaestiones convivales 8.2 complete and 8.9.3 (Goodwin 1874 English). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2" type="translation" xml:lang="eng">
+       <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2" n="8">
+      <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8" n="2">
+     <head>Question II. <lb/> WHAT IS PLATO’S MEANING, WHEN HE SAYS THAT GOD ALWAYS PLAYS THE GEOMETER? <lb/> DIOGENIANUS, TYNDARES, FLORUS, AUTOBULUS.</head>
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.2" n="1"><p rend="indent">SILENCE following this discourse, Diogenianus began and said: Since our discourse is about the Gods, shall we, especially on his own birthday, admit Plato to the conference, and enquire upon what account he says (supposing it to be his sentence) that God always plays the geometer? I said that this sentence was not plainly set down in any of his books; yet there are good arguments that it is his, and it is very much like his expression. Tyndares presently subjoining said: Perhaps, Diogenianus, you imagine that this sentence intimates some curious and difficult speculation, and not that which he hath so often mentioned, when he praiseth geometry as a science that takes off men from sensible objects, and makes them apply themselves to the intelligible and eternal Nature, the contemplation of which is the end of philosophy, as a view of the mysteries of initiation into holy rites. For the nail of pain and pleasure, that fastens the soul to the body, seems to do us the greatest mischief, by making sensible things more powerful over us than intelligible, and by forcing the understanding <pb xml:id="v.3.p.403"/> to determine rather according to passion than reason. For the understanding, being accustomed by the vehemency of pain or pleasure to be intent on the mutable and uncertain body, as if it really and truly were, grows blind as to that which really is, and loses that instrument and light of the soul, which is worth a thousand bodies, and by which alone the Deity can be discovered. Now in all sciences, as in plain and smooth mirrors, some marks and images of the truth of intelligible objects appear, but in geometry chiefly; which, according to Philo, is the chief and principal of all, and doth bring back and turn the understanding, as it were, purged and gently loosened from sense. And therefore Plato himself dislikes Eudoxus, Archytas, and Menaechmus for endeavoring to bring down the doubling the cube to mechanical operations; for by this means all that was good in geometry would be lost and corrupted, it falling back again to sensible things, and not rising upward and considering immaterial and immortal images, in which God being versed is always God.</p></div>
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.2" n="2"><p rend="indent">After Tyndares, Florus, a companion of his, who always jocosely pretended to be his admirer, said thus: Sir, we are obliged to you for making your discourse not proper to yourself, but common to us all; for you have made it possible to refute it by demonstrating that geometry is not necessary to the Gods, but to us. Now the Deity doth not stand in need of science, as an instrument to withdraw his intellect from things engendered and to turn it to the real things; for these are all in him, with him, and about him. But pray consider whether Plato, though you do not apprehend it, doth not intimate something that is proper and peculiar to you, mixing Lycurgus with Socrates, as much as Dicaearchus thought he did Pythagoras. For Lycurgus, I suppose you know, banished out of Sparta all arithmetical proportion, as being democratical and favoring the crowd; -but introduced the geometrical, as <pb xml:id="v.3.p.404"/> agreeable to an oligarchy and kingly government that rules by law; for the former gives an equal share to every one according to number, but the other gives according to the proportion of the deserts. It doth not huddle all things together, but in it there is a fair discretion of good and bad, every one having what is fit for him, not by lot or weight, but according as he is virtuous or vicious. The same proportion, my dear Tyndares, God introduceth, which is called <foreign xml:lang="grc">δίκη</foreign> and <foreign xml:lang="grc">νέμεσις</foreign>, and which teacheth us to account that which is just equal, and not that which is equal just. For that equality which many affect, being often the greatest injustice, God, as much as possible, takes away; and useth that proportion which respects every man’s deserts, geometrically defining it according to law and reason.</p></div>
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.2" n="3"><p rend="indent">This exposition we applauded; and Tyndares, saying he envied him, desired Autobulus to engage Florus and confute his discourse. That he refused to do, but produced another opinion of his own. Geometry, said he, considers nothing else but the accidents and properties of the extremities or limits of bodies; neither did God make the world any other way than by terminating matter, which was infinite before. Not that matter was really infinite as to either magnitude or multitude; but the ancients used to call that infinite which by reason of its confusion and disorder is undetermined and unconfined. Now the terms of every thing that is formed or figured are the form and figure of that thing, without which the thing would be formless and unfigured. Now numbers and proportions being applied to matter, it is circumscribed and as it were bound up by lines, and through lines by surfaces and profundities; and so were settled the first species and differences of bodies, as foundations from which to raise the four elements, fire, air, water, and earth. For it was impossible that, out of an unsteady and confused matter, the <pb xml:id="v.3.p.405"/> equality of the sides, the likeness of the angles, and the exact proportion of octahedrons, icosahedrons, pyramids, and cubes should be deduced, unless by some power that terminated and shaped every particle of matter. Therefore, terms being fixed to that which was undetermined or infinite before, the whole became and still continues agreeable in all parts, and excellently terminated and mixed; the matter indeed always affecting an indeterminate state, and flying all geometrical confinement, but proportion terminating and circumscribing it, and dividing it into several differences and forms, out of which all things that arise are generated and subsist.</p></div>
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.2" n="4"><p rend="indent">When he had said this, he desired me to contribute something to the discourse; and I applauded their conceits as their own devices, and very probable. But lest you despise yourselves (I continued) and altogether look for some external explication, attend to an exposition upon this sentence, which your masters very much approve. Amongst the most geometrical theorems, or rather problems, this is one: Two figures being given, to construct a third, which shall be equal to one and similar to the other. And it is reported that Pythagoras, upon the discovery of this problem, offered a sacrifice to the Gods; for this is a much more exquisite theorem than that which lays down, that the square of the hypothenuse in a right-angled triangle is equal to the squares of the two sides. Right, said Diogenianus, but what is this to the present question? You will easily understand, I replied, if you call to mind how Timaeus divides that which gave the world its beginning into three parts. One of which is justly called God, the other matter, and the third form. That which is called matter is the most confused subject, the form the most beautiful pattern, and God the best of causes. Now this cause, as far as possible, would leave nothing infinite and indeterminate, but adorn Nature with number, measure, <pb xml:id="v.3.p.406"/> and proportion, making one thing of all the subjects together, equal to the matter, and similar to the form. Therefore proposing to himself this problem, he made and still makes a third, and always preserves it equal to the matter, and like the form; and that is the world. And this world, being in continual changes and alterations because of the natural necessity of body, is helped and preserved by the father and maker of all things, who by proportion terminates the substance according to the pattern. Wherefore in its measure and circuit this universal world is more beautiful than that which is merely similar to it.... </p></div></div>
+      <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8" n="9">
+     <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-eng2:8.9" n="3"><p rend="indent">Against this discourse of Diogenianus Philo himself made some objections, and desired me to be the old physicians’ patron; who must be branded with inadvertency and ignorance, unless it appears that those diseases began since their time. First then Diogenianus, methinks, very precariously desires us to think that the intenseness or remissness of degrees is not a real difference, and does not alter the kind. For, were this true, then we should hold that downright vinegar is not different from pricked wine, <pb xml:id="v.3.p.429"/> nor a bitter from a rough taste, darnel from wheat, nor garden-mint from wild mint. For it is evident that these differences are only the degrees of the same qualities, in some being more intense, in some more remiss. So we should not venture to affirm that flame is different from a white spirit, daylight from flame, hoar-frost from dew, or hail from rain; but that the former have only more intense qualities than the latter. Besides, we should say that blindness is of the same kind with short-sightedness, violent vomiting (or cholera) with weakness of the stomach, and that they differ only in degree. Though what they say is nothing to the purpose; for if they admit the increase in intensity and vehemency, but declare that this came but now of late,—the novelty appearing in the quantity rather than the quality,—the same difficulties which they urged against the other opinion oppress them. Sophocles says very well concerning those things which are not believed to be now, because they were not heretofore,— <quote rend="blockquote">Once at the first all things their being had.</quote> And it is probable that not all diseases, as in a race, the barrier being let down, started together; but that one rising after another, at some certain time, had its beginning and showed itself. It is rational to conclude (continued I) that all diseases that rise from want, heat, or cold bear the same date with our bodies; but afterwards over-eating, luxury, and surfeiting, encouraged by ease and plenty, raised bad and superfluous juices, and those brought various new diseases, and their perpetual complications and mixtures still create more new. Whatever is natural is determined and in order; for Nature is order, or the work of order. Disorder, like Pindar’s sand, cannot be comprised by number, and that which is beside Nature is straight called indeterminate and infinite. Thus truth is simple, and but one; but falsities innumerable. The exactness <pb xml:id="v.3.p.430"/> of motions and harmony are definite, but the errors either in playing upon the harp, singing, or dancing, who can comprehend? Indeed Phrynichus the tragedian says of himself, <quote rend="blockquote"> <lg> <l>As many figures dancing doth propose </l> <l>As waves roll on the sea when tempests toss.</l> </lg> </quote> And Chrysippus says that the various complications of ten single axioms amount to 1,000,000. But Hipparchus hath confuted that account, showing that the affirmative contains 101,049 complicated propositions, and the negative 310.952. And Xenocrates says, the number of syllables which the letters will make is 100,200,000. How then is it strange that the body, having so many different powers in itself, and getting new qualities every day from its meat and drink, and using those motions and alterations which are not always in the same time nor in the same order, should upon the various complications of all these be affected with new diseases? Such was the plague at Athens described by Thucydides, who conjectures that it was new because that birds and beasts of prey would not touch the dead carcasses. Those that fell sick about the Red Sea, if we believe Agatharcides, besides other strange and unheard diseases, had little serpents in their legs and arms, which did eat their way out, but when touched shrunk in again, and raised intolerable inflammations in the muscles; and yet this kind of plague, as likewise many others, never afflicted any beside, either before or since. One, after a long stoppage of urine, voided a knotty barley straw. And we know that Ephebus, with whom we lodged at Athens, threw out, together with a great deal of seed, a little hairy, many-footed, nimble animal. And Aristotle tells us, that Timon’s nurse in Cilicia every year for two months lay in a cave, without any vital operation besides breathing. And in the Menonian books it is delivered as a symptom of a diseased liver carefully to <pb xml:id="v.3.p.431"/> observe and hunt after mice and rats, which we see now nowhere practised.</p> 
+<p rend="indent">Therefore let us not wonder if something happens which never was before, or if something doth not appear among us with which the ancients were acquainted; for the cause of those accidents is the nature of our body, whose temperature is subject to be changed. Therefore, if Diogenianus will not introduce a new kind of water or air, we, having no need of it, are very well content. Yet we know some of Democritus’s scholars affirm that, other worlds being dissolved, some strange effluvia fall into ours, and are the principle of new plagues and uncommon diseases. But let us not now take notice of the corruption of some parts of this world by earthquake, droughts, and floods, by which both the vapors and fountains rising out of the earth must be necessarily corrupted. Yet we must not pass by that change which must be wrought in the body by our meat, drink, and other exercises in our course of life. For many things which the ancients did not feed on are now accounted dainties; for instance mead and swine’s paunch. Heretofore too, as I have heard, they hated the brain of animals so much, that they abominated the very name of it; as when Homer says, <q>I value him at a brain’s<note resp="editor" place="inline" anchored="true">Plutarch seems to give this meaning to the Homeric phrase <foreign xml:lang="grc">ἐν καρὸς αἴσῃ</foreign> (II. IX. 378) usually interpreted <emph>at a hair’s worth,</emph> or <emph>like unto death</emph> (as Aristarchus understood it, taking <foreign xml:lang="grc">καρός</foreign> for <foreign xml:lang="grc">κηρός</foreign>). See the Scholia on the passage of the Iliad. (G.)</note> worth.</q> And even now we know some old men, that will not taste cucumber, melon, orange, or pepper. Now by these meats and drinks it is probable that the juices of our bodies are much altered, and their temperature changed, new qualities arising from this new sort of diet. And the change of order in our feeding having a great influence on the alteration of our bodies, the cold courses, as they were called formerly, consisting of oysters, sea-urchins, salads, and the like, being (in Plato’s phrase) transferred <q>from tail to mouth,</q> now make the first course, whereas they were <pb xml:id="v.3.p.432"/> formerly the last. Besides, the glass which we usually take before supper is very considerable in this case; for the ancients never drank so much as water before they ate, but now we drink freely before we sit down, and fall to our meat with a full and heated body, using sharp sauces and pickles to provoke appetite, and then we fall greedily on the other meat. But nothing conduceth more to alterations and new diseases in the body than our various baths; for here the flesh, like iron in the fire, grows soft and loose, and is presently constipated and hardened by the cold. For, in my opinion, if any of the last age had looked into our baths, he might have justly said, <quote rend="blockquote">There burning Phlegethon meets Acheron.</quote> For they used such mild gentle baths, that Alexander the Great being feverish slept in one. And the Gauls’ wives carry their pots of pulse to eat with their children whilst they are in the bath. But our baths now inflame, vellicate, and distress; and the air which we draw is a mixture of air and water, disturbs the whole body, tosses and displaces every atom, till we quench the fiery particles and allay their heat. Therefore, Diogenianus, you see that this account requires no new strange causes, no intermundane spaces; but the single alteration of our diet is enough to raise new diseases and abolish old. </p></div>
+      </div>
+       </div>
+			</div>
+		</body>
+	</text>
+</TEI>

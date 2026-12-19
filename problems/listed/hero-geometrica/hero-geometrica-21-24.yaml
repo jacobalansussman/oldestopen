@@ -1,0 +1,37 @@
+id: hero-geometrica-21-24
+title: Are non-regular polygons measured by dividing them into triangles?
+statement: The area of a union of finitely many triangles with pairwise disjoint interiors is the sum of the triangles' areas.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 21.24 (p. 386)
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.24 (p. 386). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    10  Die Vielecke aber, die nicht gleichseitig und gleich-
+      winklig sind, werden gemessen, indem sie in Dreiecke auf-
+      geteilt werden. Die krummlinigen aber der ebenen Figuren,
+      so weit sie gemessen werden können, haben wir im vorher-
+      gehenden der Reihe nach erklärt.***)
+  translation: But polygons that are not equilateral and equiangular are measured by dividing them into triangles. The curvilinear plane figures, so far as they can be measured, we have explained in order above.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: triangulation; additivity of area Checked in Lean (OldestOpen.Listed.r3u52.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c27
+  resolution: OldestOpen.Listed.r3u52.c27_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". One side only: main had no def; measuring a polygon by dividing it into triangles is the additivity of area, statable (R9, R13); added with proof. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c27_equiv).'

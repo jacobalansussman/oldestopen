@@ -1,0 +1,50 @@
+id: euclid-i-prop-28
+title: Does an exterior angle equal to the interior opposite angle, or interior angles equal to two right angles, make lines parallel?
+statement: |
+  Let a straight line EF meet the straight line AB at G and the straight line CD at H, with G strictly between E and
+  H, and B and D on the same side of EF. If either the exterior angle EGB equals the interior and opposite angle
+  GHD, or the interior angles BGH and GHD on the same side are together equal to two right angles, then AB and CD
+  are parallel: produced indefinitely in both directions, they never meet.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.28"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 28, enunciation, ll. 1-4 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.28); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.28."
+  witness: null
+  original: |
+    ἐὰν εἰς δύο εὐθείας εὐθεῖα ἐμπίπτουσα τὴν ἐκτὸς γωνίαν τῇ ἐντὸς καὶ ἀπεναντίον καὶ ἐπὶ τὰ αὐτὰ μέρη ἴσην ποιῇ
+    ἢ τὰς ἐντὸς καὶ ἐπὶ τὰ αὐτὰ μέρη δυσὶν ὀρθαῖς ἴσας, παράλληλοι ἔσονται ἀλλήλαις αἱ εὐθεῖαι.
+  translation: |
+    If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite
+    angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines
+    will be parallel to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Both alternative conditions and the conclusion translate directly. The letters EGB, GHD and BGH are Euclid's
+    setting-out; the other pairs of exterior and interior angles are the same statement with the letters
+    exchanged. "Equal to two right angles" means the two angles together.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.28, by I.15, I.13 and I.27 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid reduces
+    both cases to I.27 (by I.15 for the exterior angle, by I.13 for the interior angles), so the proof inherits
+    the gap in I.16 noted under I.27. In the Lean proof the first case gives the second, which is the lemma used
+    for I.27.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop28
+  resolution: OldestOpen.Euclid.BookI.Prop28_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  One enunciation with an "or": either condition gives the conclusion, and Euclid proves the two in turn. "Parallel"
+  is Def. 23 (the lines never meet), as in I.27.

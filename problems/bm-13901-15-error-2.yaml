@@ -1,0 +1,81 @@
+id: bm-13901-15-error-2
+title: Does 1;48 20 times 0;15 make 0;28 05?
+statement: |
+  As the edition's transliteration reads (rev. i 14'-16'): the number to put down by 1;48 20 to give 0;28 05 is 0;15,
+  that is, 1;48 20 × 0;15 = 0;28 05 (65/36 × 1/4 = 337/720).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 15, rev. i 14'-16'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 14'-16' (transliteration by Robson; line numbers hers, problem numbers as conventionally counted). The translation given here renders her transliteration; her own translation is quoted with it."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 14'. [ta-ka-mar-ma IGI 1.48].20-E u₂-la ip-pa-ṭa₂-ar
+    r i 15'. [mi-nam a-na 1.48.20] lu-uš-⸢ku⸣-un ša 28.05 i-⸢na-di⸣-nam
+    r i 16'. [15-E 30 IB₂.SI₈] 30 a-na 1 ta-na-ši-ma 30 mi-it-har-⸢tum⸣ iš-ti-a-at
+  translation: |
+    [You sum. The reciprocal of 1;48] 20 cannot be solved.
+    [What should I put down by 1;48 20] that will give me 0;28 05?
+    [0;15 squares 0;30.] You multiply 0;30 by 1 and the first square-side is 0;30.
+    (Rendering of Robson's transliteration made for this entry. Robson's own translation of these lines reads: "[The
+    reciprocal of 1;48] 20 cannot be solved. [What] should I put down [by 1;48 20] that will give me 0;27 05? [0;15
+    squares 0;30.] You multiply [0;30 by 1] and the first square-side is 0;30.")
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The one edition gives rev. i 15' two ways, and neither is marked as a correction. Reading A (the transliteration,
+    formalized here): the tablet asks for 0;28 05, as in its statement (rev. i 9'), and answers 0;15, so it claims
+    1;48 20 × 0;15 = 0;28 05, which is false. Reading B (Robson's translation of the same line, "that will give me
+    0;27 05"): the tablet has 27.05 here and the 28.05 is a typing slip of the digital transliteration, carried over
+    from rev. i 9'; then the tablet's claim is 1;48 20 × 0;15 = 0;27 05, which is true, and only the statement's total
+    is wrong (bm-13901-15-answer). The edition marks the tablet's real slips explicitly on this tablet (17!(16),
+    «46» <21>), and its transliteration has other number slips that its translation does not share. Against B, the
+    statement has 28.05 in both renderings, so a scribe repeating it is also plausible. No print edition of the line
+    was consulted.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P15Error2_false): 1;48 20 × 0;15 = 0;27 05 (65/144), not
+    0;28 05 (337/720). The claim is read from the transliteration of E. Robson's ORACC DCCMT edition of BM 13901
+    (P254406), the edition consulted.
+  year: null
+  note: |
+    65/36 × 1/4 = 65/144 = 325/720, not 337/720, at every placement of the floating numbers. No print edition was
+    consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P15Error2
+  resolution: OldestOpen.BM13901.P15Error2_false
+  fidelity: passed
+  reading: restored
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: false
+  expected: "1;48 20 × 0;15 = 0;27 05 (65/36 × 1/4 = 65/144); the total should be 0;27 05"
+  note: |
+    Two readings, neither preferred. (a) The tablet has 28.05 in rev. i 15', as the transliteration reads: the scribe
+    or the composer carried the wrong total of the statement into the procedure, either by copying (28 for 27, one
+    wedge) or through a slip in adding the four areas; then this is the same slip as bm-13901-15-answer and should be
+    counted once. (b) The tablet has 27.05 here, as Robson's translation reads, and the 28.05 is a typing slip of the
+    digital transliteration; then the tablet makes no false claim in this line. Not checked against the tablet or a
+    print edition, hence kind and origin unknown. Not propagated: the procedure continues with 0;15 and 0;30, which
+    fit 0;27 05, so the answer was evidently known in advance.
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 1;48 20 = 65/36, 0;28 05 = 337/720, 0;27 05 = 65/144.
+
+  The multiplicand 1.48.20 of rev. i 15' and the quotient "[15-E 30 IB₂.SI₈]" of rev. i 16' are restored by the
+  editor; the preserved .20 of the sum in rev. i 14' and the preserved side 30 that follows force them. The answer
+  0;15 is written once, at the start of rev. i 16', as the answer to the question and as the number whose square root
+  is taken next. The 28.05 of rev. i 15' is unbracketed and unmarked in the transliteration.

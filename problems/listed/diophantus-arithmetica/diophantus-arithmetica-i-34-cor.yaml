@@ -1,0 +1,58 @@
+id: diophantus-arithmetica-i-34-cor
+title: Can two numbers in a given ratio be found whose product has a given ratio to their sum, or to their difference?
+statement: For every ratio r > 1 and every positive k there are positive rationals x = r*y with xy = k(x+y), and positive rationals x = r*y with xy = k(x-y).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I.34 corollary
+  citation: "Diophantus of Alexandria, Arithmetica, I.34 corollary. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    [Corollarium.] Similiter invenientur eadem
+    ratione: .
+    et duo numeri inter se rationem habentes datum,
+    === page 90 ===
+    12 APIOMHTIKQN A.
+
+    δομένον, ὥστε τὸν ὑπ’ αὐτῶν πρὸς συναμφότερον.
+    λόγον ἔχειν δεδομένον,
+    καὶ πάλιν δύο ἀριϑμοὶ πρὸς ἀλλήλους λόγον ἔχοντες
+    δεδομένον, ὥστε τὸν tx’ αὐτῶν πρὸς τὴν ὑπεροχὴν
+    5 αὐτῶν λόγον ἔχειν δεδομένον.
+
+    : As.
+
+    Εὑρεῖν δύο ἀριϑμοὺς ἐν λόγῳ τῷ δοϑέντι ὅπως ὁ
+    ἀπὸ τοῦ ἐλάσσονος πρὸς τὸν μείξονα λόγον ἔχῃ δεδὸ-
+    μένον.
+
+    10 — Ἐπιτετάχϑω δὴ τὸν μὲν μείξονα τοῦ ἐλάσσονος
+    εἶναι y™, τὸν δὲ ἀπὸ τοῦ ἐλάσσονος τοῦ μείξονος
+    εἶναι s™,
+
+    Τετάχϑω πάλιν 6 nn» SG, 6 ἄρα μείξων
+    ἔσται S y. λοιπόν ἔστι καὶ τὸν ἀπὸ τοῦ ἐλάσσονος τοῦ
+
+    15 μείξονος εἶναι s"^* ἀλλ᾽ ὁ ἀπὸ τοῦ ἐλάσσονός ἐστι …
+  translation: Similarly by the same method will be found two numbers having a given ratio to one another such that their product has a given ratio to their sum; and again two numbers having a given ratio such that their product has a given ratio to their difference.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: same method as I.31-34: one linear equation in x Checked in Lean (OldestOpen.Listed.r4u08.c47_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c47
+  resolution: OldestOpen.Listed.r4u08.c47_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The ratio is taken as greater to less, r > 1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c47_equiv)."

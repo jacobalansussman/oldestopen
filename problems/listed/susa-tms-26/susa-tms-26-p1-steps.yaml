@@ -1,0 +1,32 @@
+id: "susa-tms-26-p1-steps"
+title: "Working: Bisection of a trapezoid between two brothers: upper width 2,10, lower width 30; from the length …"
+statement: "Each of these steps, as the text states it, holds: (1) 2,10 ... ugu 30 ... [1,40 dirig] [130 - 30 = 100] (obv. 2); (2) igi-3,45 uš du8-ma 16 [1/225 = 16/3600] (obv. 3); (3) 16 [a-na 1,40 íl] 26,40 [16/3600 * 100 = 26/60 + 40/3600] (obv. 3-4); (4) 26,40 a-rá 2 53,20 [(26/60 + 40/3600) * 2 = 53/60 + 20/3600] (obv. 4); (5) 53,20 a-n[a 4,30 íl 4] [(53/60 + 20/3600) * 16200 = 14400] (obv. 4); (6) 2,10 ... kú-kú-ma 4,41,40 [130^2 = 16900] (obv. 5); (7) 4 i-na 4,41,40 kud-ma [41,40] [16900 - 14400 = 2500] (obv. 6)."
+kind: "yes-no"
+date:
+  earliest: -1894
+  latest: -1595
+  note: "Composition date of the text (catalog susa-tms-26). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian."
+source:
+  text: "susa-tms-26"
+  author: null
+  work: "Susa mathematical text 26 (TMS XXVI): dividing fields between two brothers"
+  locus: "obv. 1-6"
+  citation: "Susa mathematical text 26 (TMS XXVI): dividing fields between two brothers, obv. 1-6. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 26, pp. 124-129, pl. XXXIX."
+  witness: "The tablet itself, Louvre Sb 13936 (69 x 52 mm)."
+  original: "(L1) *šà* ⋯[⋯ ⋯] ⋯ [⋯]\n(L2) 2,10 sag a[n-na] ugu 30 s[ag ki-ta 1,40 dirig]\n(L3) igi-3,45 uš du₈-*ma* 16 [*a-na* 1,40 íl]\n(L4) 26,40 a-rá 2 53,20 *a-n*[*a* 4,30 íl 4]\n(L5) *ta-ta-a-ar* 2,10 sag an-n[a kú-kú-*ma* 4,41,40]\n(L6) 4 *i-na* 4,41,40 kud-*ma* [41,40]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SusaTms26.r001_steps_true)."
+  year: null
+  note: "Problem: Bisection of a trapezoid between two brothers: upper width 2,10, lower width 30; from the length 3,45 and area 4,30,0 the dividing line is found (41,40, whose square root is 50)."
+lean:
+  statement: "OldestOpen.Calc.SusaTms26.r001_steps"
+  resolution: "OldestOpen.Calc.SusaTms26.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "absolute values as the translation gives; units nindan / sar; the beginning is lost and the problem's data are partly inferred; the root 50 is not written Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

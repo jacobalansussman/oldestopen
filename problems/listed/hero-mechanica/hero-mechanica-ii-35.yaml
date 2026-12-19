@@ -1,0 +1,65 @@
+id: hero-mechanica-ii-35
+title: Is the centre of gravity of a triangle where two medians meet, cutting each in ratio 2:1?
+statement: For every triangle ABC, the median from A halves its area, and its barycentre G lies on the medians AD and BE (D, E midpoints of BC, CA) with AG = 2GD and BG = 2GE.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.35, ed. p. 188-190
+  citation: "Hero of Alexandria, Mechanics, II.35, ed. p. 188-190. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    Zuerst nun wollen wir zeigen, wie man den Schwer-
+    punkt eines gleichmäfsig dieken und schweren Dreiecks
+    findet. Sei das bekannte Dreieck das Dreieck «y, und
+
+    0
+
+    -
+
+    5
+
+    οὐ
+
+    IN
+
+    δ Y
+    Fig. 41.
+
+    E
+
+    teilen wir die Linie By im Punkte δ in zwei Hälften 20
+    und verbinden die beiden Punkte c, ὃ. Wenn wir nun das
+    Dreieck auf die Linie wd legen, so neigt es sich nach
+    keiner Seite, weil die beiden Dreiecke «ßd und ady
+    gleich sind. Wenn wir ferner die Linie «y im Punkte
+    & teilen, und die beiden Punkte β, ε verbinden, dann das 25
+    Dreieck auf die Linie Be legen, so neigt es sich nach
+    === page 237 ===
+    qual PES qus ΘΔ JULI 189
+
+    Mas lb 3 σον elubl erbe ILI 2
+    ΡΟ ΒΕ Leap diss
+    deme UN GY tet, d gd cle qu des Call
+    e …
+  translation: "First we will show how to find the centre of gravity of a triangle of uniform thickness and weight. Let the triangle be αβγ; bisect βγ at δ and join αδ: laid on αδ the triangle inclines to neither side, since the triangles αβδ, αδγ are equal. Bisect αγ at ε and join βε: laid on βε it inclines to neither side. So the common point of intersection, ξ, is the centre of this weight. Dividing αδ at ξ so that αξ is double ξδ, ξ is the centre of gravity, since δε is parallel to αβ ... so αξ is double ξδ, and βξ is double ξε."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; Archimedes, Plane Equilibria I.14 Checked in Lean (OldestOpen.Listed.r3u35.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c16
+  resolution: OldestOpen.Listed.r3u35.c16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Greek fragment (Pappus VIII) in gr02.txt lines 700-740 Listed by one reader in December 2026; the attribution and the status have not been checked independently. Centre of gravity of a uniform plate = barycentre of the region (area measure). The medians meet in exactly one point, so G is their intersection. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main omitted the premise asserted with "because the triangles αβδ, αδγ are equal" (median halves the triangle); added (R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u35.c16_equiv).'

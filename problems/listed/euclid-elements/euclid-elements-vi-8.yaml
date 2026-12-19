@@ -1,0 +1,35 @@
+id: euclid-elements-vi-8
+title: Does the perpendicular from the right angle divide a right triangle into triangles similar to the whole and to each other?
+statement: For a triangle ABC right-angled at A and D on line BC with AD perpendicular to BC, triangles DBA and ABC are similar, DAC and ABC are similar, and DBA and DAC are similar (all corresponding distances in one ratio, vertices in the order written).
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg VI.8
+  citation: "Euclid, Elements (Books I-XIII), Heiberg VI.8. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐὰν ἐν ὀρθογωνίῳ τριγώνῳ ἀπὸ τῆς ὀρθῆς γωνίας ἐπὶ
+    τὴν βάσιν κάθετος ἀχθῇ, τὰ πρὸς τῇ καθέτῳ τρίγωνα
+    ὅμοιά ἐστι τῷ τε ὅλῳ καὶ ἀλλήλοις.
+  translation: If in a right-angled triangle a perpendicular be drawn from the right angle to the base, the triangles adjoining the perpendicular are similar both to the whole and to one another.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg VI.8). Checked in Lean (OldestOpen.Listed.r2u06.c10_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u06.c10
+  resolution: OldestOpen.Listed.r2u06.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Similar is Mathlib's Similar (all corresponding distances proportional), which for triangles is Euclid's Def. VI.1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u06.c10_equiv)."

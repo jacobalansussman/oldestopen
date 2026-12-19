@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">    
+<fileDesc>
+<titleStmt>
+ <title xml:lang="grc">Ἀριθμητικὴ εἰσαγωγή</title>
+	<author>Nicomachus of Gerasa</author>
+<editor>Richard Hoche</editor>
+ <funder>Harvard Library Arcadia Fund</funder>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <persName xml:id="DDD">Digital Divide Data</persName>
+  <resp>Corrected and encoded the text</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Gregory Crane</persName>
+  <resp>Editor-in-Chief, Perseus Digital Library</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Matt Munson</persName>
+  <resp>Project Manager (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Annette Gessner</persName>
+  <resp>Project Assistant (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Thibault Clérice</persName>
+  <resp>Lead Developer (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Bruce Robertson</persName>
+  <resp>Technical Advisor</resp>
+ </respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>Harvard College Library</authority>
+<idno type="filename">tlg0358.tlg001.1st1K-grc1.xml</idno>
+<availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+</availability>
+<date>2016</date>
+<publisher>Harvard College Library</publisher>
+<pubPlace>United States</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Introductio arithmetica</title>
+  <editor>
+	<persName>
+	 <name>Richard Hoche</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0358">Nicomachus of Gerasa</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1866</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/details/autolycidesphaer00autouoft">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+ <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+   <refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+  <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+ </refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+	<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (archytas-harmonics-and-means-fragments): Nicomachus of Gerasa, Introductio arithmetica I.3 complete (R. Hoche, Teubner 1866, pp. 5-9), copied verbatim from OGL First1KGreek data/tlg0358/tlg001/tlg0358.tlg001.1st1K-grc1.xml (book div n='1', chapter div n='3'). At I.3.4 (p. 6.16 ff. Hoche) Nicomachus quotes the opening of Archytas's Harmonikos: 'ἀλλὰ καὶ Ἀρχύτας ὁ Ταραντῖνος ἀρχόμενος τοῦ ἁρμονικοῦ τὸ αὐτὸ οὕτω πως λέγει· καλῶς μοι δοκοῦντι περὶ τὰ μαθήματα διαγνώμεναι ...' (Archytas fragment B 1). Hoche's apparatus is kept in the footnotes. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 86, 87, 88, 89, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+<text>
+<body>
+ <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0358.tlg001.1st1K-grc1">
+<div type="textpart" subtype="chapter" n="1">
+<!-- source lines 238-376 -->
+<div type="textpart" subtype="section" n="3"><p>γ. Πάλιν δὲ ἐξ ἀρχῆς, ἐπεὶ τοῦ ποσοῦ τὸ 
+μὲν ὁρᾶται καθʼ ἑαυτό, μηδεμίαν πρὸς ἄλλο σχέσιν
+<lb n="15"/> ἔχον, οἷον ἄρτιον, περιττόν, τέλειον, τὰ ἐοικότα, τὸ
+δὲ πρὸς ἄλλο πως ἤδη ἔχον καὶ σὺν τῇ πρὸς ἕτερον
+σχέσει ἐπινοούμενον, οἷον διπλάσιον, μεῖζον, ἔλαττον,
+ἥμισυ, ἡμιόλιον, ἐπίτριτον, τὰ ἐοικότα, δῆλον ὅτι
+ἄρα δύο μέθοδοι ἐπιλήψονται ἐπιστημονικαὶ καὶ
+<note type="footnote">III. Io. Phil. κα— λβ. — Iambl. p. 6—10. — Boëth. I. 1. —
+Theonis Smyrnaei Arithm. cap. l. — Schol. ΝΓ in Nobb. spec.
+p. 16—22.</note>
+<note type="footnote">1. εἰσι C — γὰρ om. C — 4. διὰ ταύτης CμS διʼ αὐ-
+τῆς ΝΓ — 5. αἱ δὲ αἱ ἐπιστ. G, αἱ δὲ ἐπιστήμοι ἀπείρων
+δὲ οὐδέποτε φαίνεται, ἀλλὰ πάντως τῶν πεπερασμένων εἰσιν·
+δῆλον δὲ ὅτι μ — εἰσὶν] ἐστιν Ρ — 8. ποτε om. PSN —
+ἐπιστ. ποτε Cμ — ἑκάτερον] καὶ add. mPCμS, erasum in G
+— 9. καθʼ ἑαυτὸ ἑκ. — πλέον ΗΝΓ — 10. ἐπʼ μ —
+11. μὲν] γὰρ add. S — πόσον G2</note>
+<note type="footnote">III, 14. αὑτὸ P — 15. οἷον] τετράγωνον add. SΗΝΓ, Boëth.
+περισσόν ΝΓ — καὶ τὰ G2 — ἐοικώτως m — 16. ἔχον
+ἤδη C — 17. ἥμ. μεῖζ. ἔλ. CΝΓ. — ἔλασσον H — 18. καὶ
+τὰ G2 — δηλονότι codd. — 19. ἄρα om. CμSΗΝΓ — διαὶ
+λήψονται CμG2SΗΝΓ — ἐπιστ. post μεθ. CΝΓ</note>
+
+<pb n="6"/>
+διευκρινήσουσι πᾶν τὸ περὶ τοῦ ποσοῦ σκέμμα, ἀριθμητικὴμὲν
+τὸ περὶ τοῦ καθʼ ἑαυτό, μουσικὴ δὲ τὸ
+<lb n="2"/> περὶ τοῦ πρὸς ἄλλο. πάλιν δὲ ἐπεὶ τοῦ πηλίκου τὸ
+μέν ἐστιν ἐν μονῇ καὶ στάσει, τὸ δὲ ἐν κινήσει καὶ
+περιφορᾷ, δύο ἕτεραι κατὰ τὰ αὐτὰ ἐπιστῆμαι ἀκρι <lb n="5"/>
+τὸ πηλίκον, τὸ μὲν μένον καὶ ἠρεμοῦν γεωμετρία,
+τὸ δὲ φερόμενον καὶ περιπολοῦν σφαιρική.
+<lb n="3"/> οὐκ ἄρα τούτων ἄνευ δυνατὸν τὰ τοῦ ὄντος εἴδη
+ἀκριβῶσαι οὐδʼ ἄρα τὴν ἐν τοῖς οὖσιν ἀλήθειαν
+εὑρεῖν, ἧς ἐπιστήμη σοφία, φαίνεται δέ, ὅτι οὐδʼ <lb n="10"/>
+ὀρθῶς φιλοσοφεῖν· ὅπερ γὰρ ζωγραφίη συμβάλλεται
+τέχναις βαναύσοις πρὸς θεωρίης ὀρθότητα, τοῦτό τοι
+γραμμαὶ καὶ ἀριθμοὶ καὶ ἁρμονικὰ διαστήματα καὶ
+κύκλων περιπολήσιες πρὸς λόγων σοφῶν μαθήσιας
+συνεργίην ἔχουσιν, Ἀνδροκύδης φησὶν ὁ Πυθαγορικός. <lb n="15"/>
+<lb n="4"/> ἀλλὰ καὶ Ἀρχύτας ὁ Ταραντῖνος ἀρχόμενος
+τοῦ ἁρμονικοῦ τὸ αὐτὸ οὕτω πως λέγει· καλῶς μοι
+δοκοῦντι περὶ τὰ μαθήματα διαγνώμεναι καὶ οὐδὲν
+ἄτοπον αὐτοὺς ὀρθῶς, οἷα ἐντί, περὶ ἑκάστου φρο
+νέειν. περὶ γὰρ τᾶς τῶν ὅλων φύσιος καλῶς διαγνόντες <lb n="20"/>
+ἔμελλον καὶ περὶ τῶν κατὰ μέρος, οἷα ἐντι,
+καλῶς ὀψεῖσθαι· περί τε δὴ τᾶς γεωμετρικᾶς καὶ
+ἀριθμητικᾶς καὶ σφαιρικᾶς παρέδωκαν ἄμμιν σαφῆ
+<note type="footnote">1. αἳ διευκρ. Ast. — πόσου G2 — 2. αὑτὸ CΝΓ —
+τὸ post δὲ om. Γ — 3. ἐπεὶ] ἐπὶ PS — 5. τὰ om. P ταυτὰ S
+διακριβιὰσουσι H — 6. ἡρεμ. PH ὁρεμ. G1 — 9. ἀκρι-
+βῶσαι post δυνατὸν PCμ ἀκριβώσασθαι — 10. ἡ σοφ.
+— 11—15. ζωγραφία — θεωρίας — συνεργίαν — 12. τοι
+om. m καὶ add. H — 14. λόγον P — 17. τὸ αὐτὸ om.
+— 18. δοκοῦντι] τὸ add. PS τοὶ mCμNΓ cf. lo. Phil. κα
+— μαθηματικὰ P — 19. ὀρθῶς om. Cμ — ἑκάστω H —
+20. τᾶς Gm τὰς P τῆς cet. — ὅλων] ἄλλων m ///λλων G
+— 22. τε] τι G1P — γεωμετρίας G2Cμ ΗΝΓ — τὰς γεω-
+μετρίας καὶ μουσικᾶς καὶ ἀριθμητικᾶς S — 23. καὶ σφαιρ.
+om. G1P — ἄμμι H</note>
+
+<pb n="7"/>
+<note type="marginal">P</note> <lb n="6"/> διάγνωσιν, οὐχ ἥκιστα δὲ καὶ περὶ μουσικᾶς. ταῦτα
+γὰρ τὰ μαθήματα δοκοῦντι ἔμμεναι ἀδελφεά· περὶ
+γὰρ ἀδελφεὰ τὰ τοῦ ὄντος πρώτιστα δύο εἴδεα τὰν
+ἀναστροφὰν ἔχει. καὶ Πλάτων δὲ ἐπὶ τέλει τοῦ τριςκαιδεκάτου <lb n="5"/>
+<lb n="5"/> τῶν νόμων, ὅπερ τινὲς φιλόσοφον ἐπιγράφουσιν,
+ὅτι ἐν αὐτῷ περισκοπεῖ καὶ διορίζεται,
+ποταπὸν χρὴ τὸν ὄντως φιλόσοφον εἶναι, ἀνακεφαλαιούμενος
+τὰ διὰ πλειόνων προδιαλεχθέντα καὶ
+προδιαβεβαιωθέντα ἐπιφέρει· ἅπαν διάγραμμα ἀριθμοῦ
+<lb n="10"/> τε σύστημα καὶ ἁρμονίας σύστασιν ἅπασαν τῆς
+τε τῶν ἄστρων φορᾶς τὴν ἀναλογίαν μίαν ἀναφανῆναι
+δεῖ τῷ κατὰ τρόπον μανθάνοντι, φανήσεται
+δʼ ἂν ὃ λέγομεν ὀρθῶς, εἴ τις εἰς ἓν βλέπων πάντα
+μανθάνει· δεσμὸς γὰρ ἁπάντων τούτων εἷς ἀναφανήσεται·
+<lb n="15"/> εἰ δέ τις ἄλλως μεταχειριεῖται φιλοσοφίαν,
+τύχην δεῖ καλεῖν συνεργόν· οὐ γὰρ ἄνευ
+τούτων ἡ ὁδός ποτε, ἀλλʼ οὗτος ὁ τρόπος, ταῦτα τὰ
+μαθήματα εἴτε χαλεπὰ εἴτε ῥᾴδια, ταύτῃ ἰτέον,
+ἀμελεῖν δὲ οὐ δεῖ. τὸν δὲ ταῦτα πάντα οὕτω λαβόντα,
+<lb n="20"/> ὡς ἐγὼ λέγω, τοῦτον ἐγὼ καλω σοφώτατον
+καὶ διισχυρίζομαι παίζων τε καὶ σπουδάζων. δῆλον <lb n="6"/>
+γάρ, ὅτι κλίμαξί τισι καὶ γεφύραις ἔοικε ταῦτα τὰ
+<note type="footnote">1. μουσικῶν P μωσικᾶς CμNΓ — ταῦτα δὲ P — 2. 3.
+περὶ γ. ἀδ. G1 om. — 4. Πλ.] epin. 13 — τριςκαιδ.] βιβλίου
+add. Γ τρεῖς καὶ δ. H — 5. ὅνπερ CΝΓ — 6. περισκοπεῖ
+om. σκοπεῖ SΝΓ — καὶ διορίζεται om. PCμ — 7. χρὴ]
+δεῖ PCμH — ὄντως om. PC — 8. τὰ G2 ex το//// [τοὺς?] —
+προλεχθέντα καὶ διαβεβαιωθέντα SΗΝΓ. διαλεχθ. μ. προβ.
+C, πρὸς διαλ. καὶ διαβ. P — 11. ὁμολογίαν CμSΗΝΓ Io.
+Phil. κε — μίαν om. H, εἶναι μίαν καὶ ἀναφ. μ — 13.
+ὁ λεγόμενας μ — τὰ πάντα SH ἅπαντα ΝΓ — 14. μαν-
+θάνῃ ΝΓ — τούτ. ἁπ. SHN τὸ τούτ. ἁπ. Γ —- 15. ἄλλος
+mC — τὴν φιλ. ΝΓ — 17. ταῦτα τὰ G, ταῦτα γὰρ
+τὰ m — 20. τούτ. δὴ S — τὸν σοφ. H — 21. τε] ἄμα S
+— 22. ὅτι] ὡς — τισιν ἢ SΝ ἢ καὶ Γ — ἐοίκασι ΝΓ</note>
+
+<pb n="8"/>
+μαθήματα διαβιβάζοντα τὴν διάνοιαν ἡμῶν ἀπὸ τῶν
+αἰσθητῶν καὶ δοξαστῶν ἐπὶ τὰ νοητὰ καὶ ἐπιστημονικὰ
+καὶ ἀπὸ τῶν συντρόφων ἡμῖν καὶ ἐκ βρεφῶν
+ὄντων συνήθων ὑλικῶν καὶ σωματικῶν ἐπὶ τὰ ἀσυνήθη
+τε καὶ ἑτερόφυλα πρὸς τὰς αἰσθήσεις, τῇ δὲ <lb n="5"/>
+ἀυλίᾳ καὶ ἀιδιότητι συγγενέστερα ταῖς ἡμετέραις
+ψυχαῖς καὶ πολὺ πρότερον τῷ ἐν αὐταῖς νοητικῷ.
+<lb n="7"/> καθὰ καὶ ὁ παρὰ Πλάτωνι ἐν τ πολιτείᾳ Σωκράτης
+τοῦ προςδιαλεγομένου αἰτίας τινὰς εὐλόγους ἐπιφέρειν
+δοκοῦντος τοῖς μαθήμασιν, ὡς εὔχρηστά εἰσι <lb n="10"/>
+πρὸς τὸν ἀνθρώπινον βίον, ἡ μὲν ἀριθμητικὴ πρός
+λογισμοὺς καὶ διανομὰς καὶ συνειςφορὰς καὶ ἀμείψεις
+καὶ κοινωνίας, ἡ δὲ γεωμετρία πρὸς στρατοπεδεύσεις
+πόλεών τε καὶ ἱερῶν συγκτίσεις καὶ γεωμορίας,
+ἡ δὲ μουσικὴ πρὸς ἑορτὰς καὶ θυμηδίας καὶ <lb n="15"/>
+θεῶν θρησκείας, σφαιρικὴ δὲ καὶ ἀστρονομία πρὸς
+γεωργίας τε καὶ ναυτιλίαν καὶ τὰς ἄλλας καταρχὰς
+τῶν πράξεων εὐχερείας καὶ ἐπιτηδειότητας προδηλοῦσα, <note type="marginal">P</note>
+ἐπιπλήττων φησίν· ὡς ἡδὺς εἶ, ὅτι ἔοικας <lb n="7"/>
+δεδιέναι, μὴ ἄρα ἄχρηστα ταῦτα τὰ μαθήματα προςτάττοιμι· <lb n="20"/>
+τὸ δέ ἐστι παγχάλεπον, μᾶλλον δὲ ἀδύνατον·
+ὄμμα γὰρ τῆς ψυχῆς ὑπὸ τῶν ἄλλων ἐπιτηἡμῶν
+<note type="footnote">1. τὴν δ. S — 4. ὄντων] ἔτι SΝΓ, ὄντ. ἔτι H —
+5. τε] om. ΝΓ, μὲν CμS — 7. πρῶτον P — τῶν . . . νοη-
+τικῶν P, τῷ . . . νοητῷ ΝΓ — 8. Πλᾴτ. cf. polit. VII, 9,
+10. — 10. τοῖς μαθ. δοκ. ΝΓ — εἰσι] ἐστι Γ — 12. διαν.
+καὶ λογ. ΝΓ — 13. στρατοπ ///δεύσ G καὶ add. CμS — 14.
+συγκήσεις P συγκίσεις S — 16. καὶ ἀστρ. om. S — 17. γε-
+ωρ///γίας G -αν SΝΓ — ναυτιλίας C — 18. εὐχερείας Gm
+εὐχρείας P, in mg.: γρ. εὐκαιρίας, quod schol. in ceteros
+inrepsit. — ἐπιτηδειότητος P — προδηλοῦσαι G2 -ούσας S
+— 19. εἶ] ὦ λῷστε add. C λῶστε μ — 19. 20. ἔοικε δεδιέ-
+ται P — 20. ἄχρηστον P — ταῦτα om. μ τὰ μαθ. ταῦτα
+ΝΓ — 22. τῆς om. C</note>
+
+<pb n="9"/>
+δευμάτων ἀποτυφλούμενον καὶ κατορυττόμενον διὰ
+τούτων μόνων ἀναζωπυρεῖται καὶ ἀνεγείρεται κρεῖττον
+ὂν σωθῆναι μυρίων σωματικῶν ὀμμάτων· μόνῳ
+γὰρ αὐτῷ ἡ περὶ τοῦ παντὸς ἀλήθεια ὁρᾶται.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

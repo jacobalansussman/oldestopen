@@ -1,0 +1,37 @@
+id: euclid-data-prop80
+title: If a triangle has a given angle and the rectangle of the sides about it has a given ratio to the square on the remaining side, is the triangle given in form?
+statement: For non-degenerate triangles ABC, A'B'C' with ∠BAC=∠B'A'C' and AB·AC:BC² equal, they have the same form with A↔A' and B,C matched in one of two ways.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 80 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 80 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν τρίγωνον μίαν ἔχῃ γωνίαν δεδομένην, καὶ τὸ
+    ὑπὸ τῶν τὴν δεδομένην γωνίαν περιεχουσῶν εὐθειῶν
+
+     πρὸς τὸ ἀπὸ τῆς λοιπῆς πλευρᾶς τετράγωνον λόγον
+    ἔχῃ δεδομένον, δέδοται τὸ τρίγωνον τῷ εἴδει.
+  translation: If a triangle have one given angle, and the rectangle contained by the straight lines containing the given angle have to the square on the remaining side a given ratio, the triangle is given in form.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 80 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c49_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c49
+  resolution: OldestOpen.Listed.r2u03.c49_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. Same form up to exchanging the two vertices on the base. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main fixes A↔A' and lets B,C match either way (data symmetric in B,C); blind any correspondence, which says less than the data determine (R12). A fresh independent statement is still needed."

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">τὰ Μετὰ τὰ Φυσικά</title>
+				<author>Aristotle</author>
+				<editor>William David Ross</editor>
+				
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>William Merrill</name>
+					<name>Elli Mylonas</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+			</titleStmt>
+			
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date type="release" when="1996" cert="high">Perseus 2.0</date>
+				<idno type="filename">tlg0086.tlg025.perseus-grc2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title>Aristotle's Metaphysics</title>
+						<author>Aristotle</author>
+						<editor>William David Ross</editor>
+						<imprint>
+							<publisher>Clarendon Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<date type="printing">1924</date>
+						</imprint>
+						<biblScope unit="volume">1-2</biblScope>
+					</monogr>
+					<series>
+						<title>Oxford Classical Texts</title>
+					</series>
+					<ref target="https://archive.org/details/aristotlesmetaph0001aris/page/n171/mode/2up">Internet Archive</ref>
+					<ref target="https://archive.org/details/aristotlesmetaph0002aris/page/n13/mode/2up">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<!--<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book and chapter and section.</p>
+</cRefPattern>-->
+				<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and section.</p>
+				</cRefPattern>
+				<cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p>
+				</cRefPattern>
+			</refsDecl>
+			
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek </language>
+				<language ident="eng">English </language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2024-03-20" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+			<change when="2011-01-01" who="gcrane">QUOTE tags added; DEL tags added; ADD tags added; GAP entities added</change>
+			<change when="2010-06-16" who="rsingh04">cleaned up bad place tags in a few texts and cleaned up the document format</change>
+			<change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+			<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+			<change when="2009-05-27" who="rsingh04">added cvs log keyword</change>
+			<change when="1993" who="wpm">Tagged in conformance with Prose.g dtd.</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for early-pythagorean-mathematics-testimonia: Metaphysics A.5 (Perseus book 1, section 5), 985b23-987a28, the whole chapter, copied verbatim from the source lines 114-115; the teiHeader is unchanged. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" n="1" >
+<!-- source lines 114-115 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2:1" n="5">
+<p rend="align(indent)">ἐν δὲ τούτοις καὶ πρὸ τούτων οἱ καλούμενοι Πυθαγόρειοι τῶν μαθημάτων ἁψάμενοι πρῶτοι ταῦτά τε προήγαγον, καὶ <milestone resp="Bekker" unit="line" n="25"/>ἐντραφέντες ἐν αὐτοῖς τὰς τούτων ἀρχὰς τῶν ὄντων ἀρχὰς ᾠήθησαν εἶναι πάντων. ἐπεὶ δὲ τούτων οἱ ἀριθμοὶ φύσει πρῶτοι, ἐν δὲ τούτοις ἐδόκουν θεωρεῖν ὁμοιώματα πολλὰ τοῖς οὖσι καὶ γιγνομένοις, μᾶλλον ἢ ἐν πυρὶ καὶ γῇ καὶ ὕδατι, ὅτι τὸ μὲν τοιονδὶ τῶν ἀριθμῶν πάθος δικαιοσύνη <milestone resp="Bekker" unit="line" n="30"/>τὸ δὲ τοιονδὶ ψυχή τε καὶ νοῦς ἕτερον δὲ καιρὸς καὶ τῶν ἄλλων ὡς εἰπεῖν ἕκαστον ὁμοίως, ἔτι δὲ τῶν ἁρμονιῶν ἐν ἀριθμοῖς ὁρῶντες τὰ πάθη καὶ τοὺς λόγους,—ἐπεὶ δὴ τὰ μὲν ἄλλα τοῖς ἀριθμοῖς ἐφαίνοντο τὴν φύσιν ἀφωμοιῶσθαι πᾶσαν, οἱ δʼ ἀριθμοὶ πάσης τῆς φύσεως πρῶτοι, <milestone unit="page" resp="Bekker" n="986a"/> <milestone resp="Bekker" unit="line" n="1"/>τὰ τῶν ἀριθμῶν στοιχεῖα τῶν ὄντων στοιχεῖα πάντων ὑπέλαβον εἶναι, καὶ τὸν ὅλον οὐρανὸν ἁρμονίαν εἶναι καὶ ἀριθμόν· καὶ ὅσα εἶχον ὁμολογούμενα ἔν τε τοῖς ἀριθμοῖς καὶ ταῖς ἁρμονίαις πρὸς <milestone resp="Bekker" unit="line" n="5"/>τὰ τοῦ οὐρανοῦ πάθη καὶ μέρη καὶ πρὸς τὴν ὅλην διακόσμησιν, ταῦτα συνάγοντες ἐφήρμοττον. κἂν εἴ τί που διέλειπε, προσεγλίχοντο τοῦ συνειρομένην πᾶσαν αὐτοῖς εἶναι τὴν πραγματείαν· λέγω δʼ οἷον, ἐπειδὴ τέλειον ἡ δεκὰς εἶναι δοκεῖ καὶ πᾶσαν περιειληφέναι τὴν τῶν ἀριθμῶν φύσιν, <milestone resp="Bekker" unit="line" n="10"/>καὶ τὰ φερόμενα κατὰ τὸν οὐρανὸν δέκα μὲν εἶναί φασιν, ὄντων δὲ ἐννέα μόνον τῶν φανερῶν διὰ τοῦτο δεκάτην τὴν ἀντίχθονα ποιοῦσιν. διώρισται δὲ περὶ τούτων ἐν ἑτέροις ἡμῖν ἀκριβέστερον. ἀλλʼ οὗ δὴ χάριν ἐπερχόμεθα, τοῦτό ἐστιν ὅπως λάβωμεν καὶ παρὰ τούτων τίνας εἶναι τιθέασι τὰς <milestone resp="Bekker" unit="line" n="15"/>ἀρχὰς καὶ πῶς εἰς τὰς εἰρημένας ἐμπίπτουσιν αἰτίας. φαίνονται δὴ καὶ οὗτοι τὸν ἀριθμὸν νομίζοντες ἀρχὴν εἶναι καὶ ὡς ὕλην τοῖς οὖσι καὶ ὡς πάθη τε καὶ ἕξεις, τοῦ δὲ ἀριθμοῦ στοιχεῖα τό τε ἄρτιον καὶ τὸ περιττόν, τούτων δὲ τὸ μὲν πεπερασμένον τὸ δὲ ἄπειρον, τὸ δʼ ἓν ἐξ ἀμφοτέρων εἶναι τούτων <milestone resp="Bekker" unit="line" n="20"/>(καὶ γὰρ ἄρτιον εἶναι καὶ περιττόν), τὸν δʼ ἀριθμὸν ἐκ τοῦ ἑνός, ἀριθμοὺς δέ, καθάπερ εἴρηται, τὸν ὅλον οὐρανόν.—ἕτεροι δὲ τῶν αὐτῶν τούτων τὰς ἀρχὰς δέκα λέγουσιν εἶναι τὰς κατὰ συστοιχίαν λεγομένας, πέρας <del>καὶ</del> ἄπειρον, περιττὸν <del>καὶ</del> ἄρτιον, ἓν <del>καὶ</del> πλῆθος, δεξιὸν <del>καὶ</del> ἀριστερόν, ἄρρεν <milestone resp="Bekker" unit="line" n="25"/> <del>καὶ</del> θῆλυ, ἠρεμοῦν <del>καὶ</del> κινούμενον, εὐθὺ <del>καὶ</del> καμπύλον, φῶς <del>καὶ</del> σκότος, ἀγαθὸν <del>καὶ</del> κακόν, τετράγωνον <del>καὶ</del> ἑτερόμηκες· ὅνπερ τρόπον ἔοικε καὶ Ἀλκμαίων ὁ Κροτωνιάτης ὑπολαβεῖν, καὶ ἤτοι οὗτος παρʼ ἐκείνων ἢ ἐκεῖνοι παρὰ τούτου παρέλαβον τὸν λόγον τοῦτον· καὶ γὰρ <del>ἐγένετο τὴν ἡλικίαν</del> Ἀλκμαίων <milestone resp="Bekker" unit="line" n="30"/> <del>ἐπὶ γέροντι Πυθαγόρᾳ,</del> ἀπεφήνατο <del>δὲ</del> παραπλησίως τούτοις· φησὶ γὰρ εἶναι δύο τὰ πολλὰ τῶν ἀνθρωπίνων, λέγων τὰς ἐναντιότητας οὐχ ὥσπερ οὗτοι διωρισμένας ἀλλὰ τὰς τυχούσας, οἷον λευκὸν μέλαν, γλυκὺ πικρόν, ἀγαθὸν κακόν, μέγα μικρόν. οὗτος μὲν οὖν ἀδιορίστως ἀπέρριψε περὶ τῶν λοιπῶν, <milestone unit="page" resp="Bekker" n="986b"/> <milestone resp="Bekker" unit="line" n="1"/>οἱ δὲ Πυθαγόρειοι καὶ πόσαι καὶ τίνες αἱ ἐναντιώσεις <milestone resp="Bekker" unit="line" n="2"/>ἀπεφήναντο. παρὰ μὲν οὖν τούτων ἀμφοῖν τοσοῦτον ἔστι λαβεῖν, ὅτι τἀναντία ἀρχαὶ τῶν ὄντων· τὸ δʼ ὅσαι παρὰ τῶν ἑτέρων, καὶ τίνες αὗταί εἰσιν. πῶς μέντοι πρὸς <milestone resp="Bekker" unit="line" n="5"/>τὰς εἰρημένας αἰτίας ἐνδέχεται συνάγειν, σαφῶς μὲν οὐ διήρθρωται παρʼ ἐκείνων, ἐοίκασι δʼ ὡς ἐν ὕλης εἴδει τὰ στοιχεῖα τάττειν· ἐκ τούτων γὰρ ὡς ἐνυπαρχόντων συνεστάναι καὶ πεπλάσθαι φασὶ τὴν οὐσίαν.—τῶν μὲν οὖν παλαιῶν καὶ πλείω λεγόντων τὰ στοιχεῖα τῆς φύσεως ἐκ τούτων ἱκανόν <milestone resp="Bekker" unit="line" n="10"/>ἐστι θεωρῆσαι τὴν διάνοιαν· εἰσὶ δέ τινες οἳ περὶ τοῦ παντὸς ὡς μιᾶς οὔσης φύσεως ἀπεφήναντο, τρόπον δὲ οὐ τὸν αὐτὸν πάντες οὔτε τοῦ καλῶς οὔτε τοῦ κατὰ τὴν φύσιν. εἰς μὲν οὖν τὴν νῦν σκέψιν τῶν αἰτίων οὐδαμῶς συναρμόττει περὶ αὐτῶν ὁ λόγος (οὐ γὰρ ὥσπερ ἔνιοι τῶν φυσιολόγων ἓν ὑποθέμενοι <milestone resp="Bekker" unit="line" n="15"/>τὸ ὂν ὅμως γεννῶσιν ὡς ἐξ ὕλης τοῦ ἑνός, ἀλλʼ ἕτερον τρόπον οὗτοι λέγουσιν· ἐκεῖνοι μὲν γὰρ προστιθέασι κίνησιν, γεννῶντές γε τὸ πᾶν, οὗτοι δὲ ἀκίνητον εἶναί φασιν)· οὐ μὴν ἀλλὰ τοσοῦτόν γε οἰκεῖόν ἐστι τῇ νῦν σκέψει. Παρμενίδης μὲν γὰρ ἔοικε τοῦ κατὰ τὸν λόγον ἑνὸς ἅπτεσθαι, Μέλισσος <milestone resp="Bekker" unit="line" n="20"/>δὲ τοῦ κατὰ τὴν ὕλην (διὸ καὶ ὁ μὲν πεπερασμένον ὁ δʼ ἄπειρόν φησιν εἶναι αὐτό)· Ξενοφάνης δὲ πρῶτος τούτων ἑνίσας (ὁ γὰρ Παρμενίδης τούτου λέγεται γενέσθαι μαθητής) οὐθὲν διεσαφήνισεν, οὐδὲ τῆς φύσεως τούτων οὐδετέρας ἔοικε θιγεῖν, ἀλλʼ εἰς τὸν ὅλον οὐρανὸν ἀποβλέψας τὸ ἓν εἶναί φησι τὸν <milestone resp="Bekker" unit="line" n="25"/>θεόν. οὗτοι μὲν οὖν, καθάπερ εἴπομεν, ἀφετέοι πρὸς τὴν νῦν ζήτησιν, οἱ μὲν δύο καὶ πάμπαν ὡς ὄντες μικρὸν ἀγροικότεροι, Ξενοφάνης καὶ Μέλισσος· Παρμενίδης δὲ μᾶλλον βλέπων ἔοικέ που λέγειν· παρὰ γὰρ τὸ ὂν τὸ μὴ ὂν οὐθὲν ἀξιῶν εἶναι, ἐξ ἀνάγκης ἓν οἴεται εἶναι, τὸ ὄν, καὶ <milestone resp="Bekker" unit="line" n="30"/>ἄλλο οὐθέν (περὶ οὗ σαφέστερον ἐν τοῖς περὶ φύσεως εἰρήκαμεν), ἀναγκαζόμενος δʼ ἀκολουθεῖν τοῖς φαινομένοις, καὶ τὸ ἓν μὲν κατὰ τὸν λόγον πλείω δὲ κατὰ τὴν αἴσθησιν ὑπολαμβάνων εἶναι, δύο τὰς αἰτίας καὶ δύο τὰς ἀρχὰς πάλιν τίθησι, θερμὸν καὶ ψυχρόν, οἷον πῦρ καὶ γῆν λέγων· <milestone unit="page" resp="Bekker" n="987a"/> <milestone resp="Bekker" unit="line" n="1"/>τούτων δὲ κατὰ μὲν τὸ ὂν τὸ θερμὸν τάττει θάτερον δὲ κατὰ τὸ μὴ ὄν.—ἐκ μὲν οὖν τῶν εἰρημένων καὶ παρὰ τῶν συνηδρευκότων ἤδη τῷ λόγῳ σοφῶν ταῦτα παρειλήφαμεν, παρὰ μὲν τῶν πρώτων σωματικήν τε τὴν ἀρχήν (ὕδωρ γὰρ καὶ <milestone resp="Bekker" unit="line" n="5"/>πῦρ καὶ τὰ τοιαῦτα σώματά ἐστιν), καὶ τῶν μὲν μίαν τῶν δὲ πλείους τὰς ἀρχὰς τὰς σωματικάς, ἀμφοτέρων μέντοι ταύτας ὡς ἐν ὕλης εἴδει τιθέντων, παρὰ δέ τινων ταύτην τε τὴν αἰτίαν τιθέντων καὶ πρὸς ταύτῃ τὴν ὅθεν ἡ κίνησις, καὶ ταύτην παρὰ τῶν μὲν μίαν παρὰ τῶν δὲ δύο. μέχρι μὲν <milestone resp="Bekker" unit="line" n="10"/>οὖν τῶν Ἰταλικῶν καὶ χωρὶς ἐκείνων μορυχώτερον εἰρήκασιν οἱ ἄλλοι περὶ αὐτῶν, πλὴν ὥσπερ εἴπομεν δυοῖν τε αἰτίαιν τυγχάνουσι κεχρημένοι, καὶ τούτων τὴν ἑτέραν οἱ μὲν μίαν οἱ δὲ δύο ποιοῦσι, τὴν ὅθεν ἡ κίνησις· οἱ δὲ Πυθαγόρειοι δύο μὲν τὰς ἀρχὰς κατὰ τὸν αὐτὸν εἰρήκασι τρόπον, τοσοῦτον <milestone resp="Bekker" unit="line" n="15"/>δὲ προσεπέθεσαν ὃ καὶ ἴδιόν ἐστιν αὐτῶν, ὅτι τὸ πεπερασμένον καὶ τὸ ἄπειρον <del>καὶ τὸ ἓν</del> οὐχ ἑτέρας τινὰς ᾠήθησαν εἶναι φύσεις, οἷον πῦρ ἢ γῆν ἤ τι τοιοῦτον ἕτερον, ἀλλʼ αὐτὸ τὸ ἄπειρον καὶ αὐτὸ τὸ ἓν οὐσίαν εἶναι τούτων ὧν κατηγοροῦνται, διὸ καὶ ἀριθμὸν εἶναι τὴν οὐσίαν πάντων. περί τε <milestone resp="Bekker" unit="line" n="20"/>τούτων οὖν τοῦτον ἀπεφήναντο τὸν τρόπον, καὶ περὶ τοῦ τί ἐστιν ἤρξαντο μὲν λέγειν καὶ ὁρίζεσθαι, λίαν δʼ ἁπλῶς ἐπραγματεύθησαν. ὡρίζοντό τε γὰρ ἐπιπολαίως, καὶ ᾧ πρώτῳ ὑπάρξειεν ὁ λεχθεὶς ὅρος, τοῦτʼ εἶναι τὴν οὐσίαν τοῦ πράγματος ἐνόμιζον, ὥσπερ εἴ τις οἴοιτο ταὐτὸν εἶναι διπλάσιον καὶ τὴν <milestone resp="Bekker" unit="line" n="25"/>δυάδα διότι πρῶτον ὑπάρχει τοῖς δυσὶ τὸ διπλάσιον. ἀλλʼ οὐ ταὐτὸν ἴσως ἐστὶ τὸ εἶναι διπλασίῳ καὶ δυάδι· εἰ δὲ μή, πολλὰ τὸ ἓν ἔσται, ὃ κἀκείνοις συνέβαινεν. παρὰ μὲν οὖν τῶν πρότερον καὶ τῶν ἄλλων τοσαῦτα ἔστι λαβεῖν.</p> </div>
+</div></div></body></text>
+</TEI>

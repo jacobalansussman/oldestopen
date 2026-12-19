@@ -1,0 +1,41 @@
+id: ps-aristotle-mechanica-1-c
+title: Does a body moved by two motions in a constant ratio move along the diagonal of the parallelogram?
+statement: "For A, B, Γ not collinear and distances d1(t), d2(t) carried along AB and AΓ: if d1(t)·AΓ = d2(t)·AB at all times then the moving point is always on the diagonal of the parallelogram on AB, AΓ; and conversely, if it is always on the diagonal then d1(t)·AΓ = d2(t)·AB at all times."
+kind: yes-no
+date:
+  earliest: -330
+  latest: -250
+  note: "Composition date of the text (catalog ps-aristotle-mechanica). Not by Aristotle but close to him in date: its terminology is closer to Euclid's than Aristotle's is, yet shares pre-Euclidean usages, so Heath placed it either just before Euclid or soon after by writers still influenced by Aristotle. Strato of Lampsacus has been suggested as author."
+source:
+  text: ps-aristotle-mechanica
+  author: Anonymous Peripatetic (transmitted under Aristotle's name)
+  work: Pseudo-Aristotle, Mechanica (Mechanical Problems)
+  locus: Ch.1, 848b10-26
+  citation: "Pseudo-Aristotle, Mechanica (Mechanical Problems), Ch.1, 848b10-26. Edition named in the catalog: Apelt, O. (ed.) Aristotelis quae feruntur De plantis, De mirabilibus auscultationibus, Mechanica, De lineis insecabilibus, Ventorum situs et appellationes, De Melisso Xenophane Gorgia. Leipzig: Teubner, 1888. Read in mechanica.bekker1837.grc.xml."
+  witness: Byzantine manuscripts of the Aristotelian corpus.
+  original: |-
+    Ἡδὲ μείζων ἐν ἲσῳ χρόνῳ γράφει μείζονα κύκλον· ὁ γὰρ ἐκτὸς μείζων τοῦ ἐντός. Αἴτιον δὲ τούτων ὅτι φέρεται δύο φορὰς ἡ γράφουσα τὸν κύκλον. Ὄταν μὲν οὖν ἐν λόγῳ τινὶ φέρηται, ἐπ’ εὐθείας ἀνάγκη φέρεσθαι τὸ φερόμενον, καὶ γίνεται διάμετρος αὐτὴ τοῦ σχήματος ὃ ποιοῦσιναἱ ἐν τούτῳ τῷ λόγῳ συντεθεῖσαι γραμμαί.
+
+    [section 3]
+
+    Ἔστω γὰρ ὁ λόγος ὃν φέρεται τὸ φερόμενον, ὃν ἔχει ἡ Α Β πρὸς τὴν ΑΓ· καὶ τὸ μὲν ΑΓ φερέσθω πρὸς τὸ Β, ἡ δὲ Α Β ὑποφερέσθω πρὸς τὴν Η Γ· ἐνηνέχθω δὲ τὸ μὲν Α πρὸς τὸ Δ, ἡ δὲ ἐφ’ ᾗ Α Β πρὸς τὸ Ε.Εἰ οὖν ἐπὶ τῆς φορᾶς ὁ λόγος ἦν ὅν ἡ Α Β ἔχει πρὸς τὴν Α Γ, ἀνάγκη καὶ τὴν Α Δ πρὸςτὴν Α Ε τοῦτον ἔχειν τὸ λόγον.
+
+    [section 4]
+
+    Ὄμοιον ἄρα ἐστὶ τῷ λόγῳ τὸ μικρὸν τετράπλευρον τῷ μείζονι, …
+  translation: "When it is carried in some ratio, what is carried must be carried in a straight line, and this becomes the diagonal of the figure which the lines put together in this ratio make. Let the ratio be that of AB to AΓ ... A carried toward Δ and AB toward E. If the ratio of the motion was that of AB to AΓ, AΔ must have this ratio to AE. The small quadrilateral is then similar to the greater, so they have the same diagonal, and A will be at Z. In the same way it will be shown wherever the motion is stopped: it will always be on the diagonal."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (similar parallelograms share the diagonal); parallelogram of velocities Checked in Lean (OldestOpen.Listed.r3u06.c24_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c24
+  resolution: OldestOpen.Listed.r3u06.c24_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". The cited passage ends 'what is carried along the diagonal by two motions must be carried in the ratio of the sides'; main omitted this converse (R10, R4 satisfied since both directions are asserted). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u06.c24_equiv)."

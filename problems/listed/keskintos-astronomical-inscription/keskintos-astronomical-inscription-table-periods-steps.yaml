@@ -1,0 +1,32 @@
+id: keskintos-astronomical-inscription-table-periods-steps
+title: "Working: For each planet, the number of periods in longitude, latitude, depth and relative position (synodic) …"
+statement: "Each of these steps, as the text states it, holds: (1) 15492 | 154920 [154920 = 10*15492] (line 2 Mars longitude); (2) 15436 | 154360 [154360 = 10*15436] (line 3 Mars latitude); (3) 13648 | 136480 [136480 = 10*13648] (line 5 Mars relative position); (4) 2450 | 24500 [24500 = 10*2450] (line 6 Jupiter longitude); (5) 2456 | 24560 [24560 = 10*2456] (line 7 Jupiter latitude); (6) 24260 | 242600 [242600 = 10*24260] (line 8 Jupiter depth); (7) 26690 | 266900 [266900 = 10*26690] (line 9 Jupiter relative position); (8) 992 | 9920 [9920 = 10*992] (line 10 Saturn longitude); (9) 989 216 | 9896 [9896 = 10*(989+216/360)] (line 11 Saturn latitude (216 read as degrees of one period)); (10) 27176 | 271760 [271760 = 10*27176] (line 12 Saturn depth); (11) 28148 | 281480 [281480 = 10*28148] (line 13 Saturn relative position)."
+kind: yes-no
+date:
+  earliest: -150
+  latest: -50
+  note: Composition date of the text (catalog keskintos-astronomical-inscription). Hiller von Gaertringen dated the lettering to about 100 BCE, ruling out both the early 2nd century and the second half of the 1st century BCE (Jones 2006).
+source:
+  text: keskintos-astronomical-inscription
+  author: null
+  work: Keskintos astronomical inscription (Rhodes)
+  locus: IG XII.1 913 lines 1-13, cols. iv and viii
+  citation: "Keskintos astronomical inscription (Rhodes), IG XII.1 913 lines 1-13, cols. iv and viii. Edition named in the catalog: Hiller von Gaertringen, F. (ed.) Inscriptiones Graecae XII.1: Inscriptiones Rhodi, Chalces, Carpathi cum Saro, Casi. Berlin, 1895, no. 913. Read in jones-2006-sciamvs-7-keskintos.pdf."
+  witness: The stone stele itself (the lower part, perhaps less than half, survives).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.KeskintosAstronomicalInscription.r001_steps_true).
+  year: null
+  note: "Problem: For each planet, the number of periods in longitude, latitude, depth and relative position (synodic) contained in 29140 years (col. iv) and in 291400 years (col. viii, ten times col. iv)."
+lean:
+  statement: OldestOpen.Calc.KeskintosAstronomicalInscription.r001_steps
+  resolution: OldestOpen.Calc.KeskintosAstronomicalInscription.r001_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Line 1 (Mercury) is too damaged to list. Line 4 (Mars depth) reads 4096x in col. iv and 401650 in col. viii as printed; the digits are doubtful and no step is listed. Source text of the table is given in English translation only. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

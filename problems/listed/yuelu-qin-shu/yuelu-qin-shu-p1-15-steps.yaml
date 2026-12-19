@@ -1,0 +1,32 @@
+id: "yuelu-qin-shu-p1-15-steps"
+title: "Working: A house plot 100 bu square is shared by three people with a lane 5 bu wide; how long is each plot? …"
+statement: "Each of these steps, as the text states it, holds: (1) 除巷五步餘九十五步 [100-5 = 95]; (2) 以三人乘之以爲法 [95*3 = 285]; (3) 以百乘九十五步 [100*95 = 9500]."
+kind: "yes-no"
+date:
+  earliest: -250
+  latest: -206
+  note: "Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …"
+source:
+  text: "yuelu-qin-shu"
+  author: null
+  work: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers)"
+  locus: "Zhou-Dauben 2025 Problem 1.15, slip 67(0884)+68(0825)"
+  citation: "Yuelu Academy Qin bamboo-slip mathematical text \"Shu\" (Numbers), Zhou-Dauben 2025 Problem 1.15, slip 67(0884)+68(0825). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011."
+  witness: "The bamboo slips themselves."
+  original: "宇方百步，三人居之，巷廣五步。問：宇幾可(何)？其述(術)曰：除巷五步餘九十五步，以三\n  人乘之以爲法；以百乘九十 67(0884)五步者，令如法一步，即陲宇之從也。68(0825)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YueluQinShu.r017_steps_true)."
+  year: null
+  note: "Problem: A house plot 100 bu square is shared by three people with a lane 5 bu wide; how long is each plot? Subtract the lane, 95; times 3 is the divisor; 100 times 95 divided by it gives the length."
+lean:
+  statement: "OldestOpen.Calc.YueluQinShu.r017_steps"
+  resolution: "OldestOpen.Calc.YueluQinShu.r017_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "unit bu; the text states no numerical answer (would be 33 1/3 bu) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

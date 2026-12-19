@@ -1,0 +1,44 @@
+id: euclid-optics-28a
+title: From a point outside a circle, is the arc seen between the tangents less than a semicircle?
+statement: "From a point Z outside a circle: the lines from Z to the points where the radius is perpendicular meet the circle only there (tangents), the part seen is the cap {X on circle : r² ≤ ⟨X−A, Z−A⟩}, and its 1-dim Hausdorff measure is less than πr."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 28, alt.
+  citation: "Euclid, Optics, Prop. 28, alt.. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Ἔστω κύκλος, οὗ ἔστω κέντρον τὸ Α, σημεῖον δὲ ἐκτὸς ἔστω τὸ Ζ, καὶ
+     ἐπεζεύχθω ἀπὸ τοῦ Α ἐπὶ τὸ Ζ ἡ ΑΖ, καὶ ἀνήχθω ἀπὸ τοῦ Α σημείου τῇ
+     ΑΖ πρὸς ὀρθὰς ἐφʼ ἑκάτερα τὰ μέρη ἡ Γ∠· ἡ Γ∠ ἄρα
+     διάμετρός ἐστι τοῦ κύκλου. καὶ περιγεγράφθω περὶ τὴν
+     ΑΖ
+     κύκλος ὁ ΑΒΖΕ, καὶ ἐπεζεύχθωσαν αἱ ΑΒ, ΒΖ, ΖΕ, ΕΑ. αἱ ΖΒ, ΖΕ ἄρα
+     ἐφάπτονται, ἐπειδήπερ αἱ πρὸς τοῖς Β, Ε σημείοις εἰσὶν ὀρθαί. ἐπεὶ
+     οὖν ἀπό τινος σημείου τοῦ πρὸς τὴν τοῦ κύκλου περιφέρειαν
+     προσπεπτώκασιν ἀκτῖνες αἱ ΒΖ, ΖΕ, τὸ ΒΕ ἄρα μέρος
+
+     ὁραθήσεται τοῦ κύκλου. ἔστι δὲ τὸ ΓΒΕ∠ ἡμικύκλιον. τὸ ΒΕ ἄρα
+     ἔλαττόν ἐστιν ἡμικυκλίου.
+  translation: Let there be a circle with centre A, and a point Z outside; join AZ and draw through A at right angles to AZ the diameter Gamma Delta; describe a circle about AZ and join AB, BZ, ZE, EA. ZB, ZE touch, since the angles at B, E are right. Since from a point rays have fallen on the circumference, the part BE of the circle will be seen. And Gamma B E Delta is a semicircle; BE is therefore less than a semicircle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (angle in semicircle)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u04.c46
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main read 'less than a semicircle' as containment (R11); blind omitted the tangent and seen-arc clauses (R10); restated with all clauses and arc length, not proved. A fresh independent statement is still needed."

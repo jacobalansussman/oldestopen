@@ -1,0 +1,49 @@
+id: hero-mechanica-i-8
+title: Does a point moving uniformly on a line carried uniformly parallel to itself run along the diagonal, covering unequal lines in the same time?
+statement: For every rectangle with vertices A, B, C at a right angle A (fourth vertex D = B + (C − A)), the point A + t(B − A) + t(C − A) lies on the diagonal AD for every t in [0,1], reaches D at t = 1, and AD is not equal to AB.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: I.8, ed. p. 18-22
+  citation: "Hero of Alexandria, Mechanics, I.8, ed. p. 18-22. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    Was nun den Fall betrifft, dafs ein Punkt, der sich
+    in zwei Bewegungen von je konstanter Geschwindigkeit
+    bewegt, ungleiche Linien zurücklegen kann, so werden
+    wir das jetzt beweisen. Man nehme ein Rechteck an,
+    nämlich «870, und es sei die Linie wd eine Diagonale;
+    es laufe ferner der Punkt α in gleichfórmiger Bewegung
+    auf der Linie αβ und die Linie αβ bewege sich in
+    gleichförmiger Bewegung auf den beiden Linien ay, 0,
+    so dafs sie stets der Linie yd parallel ist; es sei auch
+    die Zeit, in welcher der Punkt a nach 6 läuft, gleich
+    === page 67 ===
+    cual elf ge EUER) 19
+
+    et oes VG οἱ Ghad SI Slew ail y
+    BIAS guess ΟἱἨ Syd γέλα! BALI Gopi Rar aa
+    stead! BONS op daz ες BS Jo Prd MJ 6 tall
+    BIAS dimus οἱ W …
+  translation: "Take a rectangle αβδγ with diagonal αδ; let the point α run uniformly on αβ and let αβ move uniformly along αγ, βδ, always parallel to γδ, the time for the point to reach β being equal to the time for the line to reach γδ. I say the point covers two unequal lines in the same time: the moved point always lies on the diagonal αδ, and the lines αδ and αβ are different."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (parallelogram of velocities) Checked in Lean (OldestOpen.Listed.r3u34.c25_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u34.c25
+  resolution: OldestOpen.Listed.r3u34.c25_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The uniform motions are modelled as the position at the fraction t of the common time. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u34.c25_equiv)."

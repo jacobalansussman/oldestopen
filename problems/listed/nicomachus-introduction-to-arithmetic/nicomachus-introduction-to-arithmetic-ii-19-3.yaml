@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-19-3
+title: How do heteromecic numbers compare with the squares of the same place, and how do squares and heteromecics differ among themselves?
+statement: "For every n >= 1: n(n+1) : n^2 = (n+1) : n with difference n; (n+1)^2 : n(n+1) = (n+1) : n with difference n+1; consecutive squares differ by the odd number 2n+1 and consecutive heteromecics by the even number 2(n+1)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.19.3-5 (p.96)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.19.3-5 (p.96). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    πρῶτον μὲν οὖν πρῶτος πρώτου πυθμὴν πολλαπλάσιος,
+
+    δεύτερος δὲ δευτέρου ἡμιόλιος, τρίτος δὲ
+
+     τρίτου ἐπίτριτος, τέταρτος δὲ τετάρτου ἐπιτέταρτος,
+    4. σύμφρασις GP συμρόνασιςς CΓ συμφρόνησις S
+    (Theo smyrn. l.p. 15) dissentientium consensio Boëth. II, 22 (cf.
+    Boeckh, Philol p. 61.) — 4. 5. ἐπὶ μῆκος] ἐπιμήκης S -εις
+    H — 6. πρὸ μικροῦ] πρὶν S — 7. τούτων] τοιούτων P τουτέ-
+    στι S — αὐτοῖς] -ῶν S — 10. θαυμάζομεν P — φιλα-
+    δελφίαν C amicitiam Boëth lI, 23 — 12. καὶ ἐν] καὶ om. G
+    — 13 ποθεν om. H — 14. συντελεῖται H — 19. 20 ἀρ-
+    χόμ. . . . οὕτως om. C — 23. πρῶτος om. S — 25. τρίτου]
+    -ον G — τετάρτου -ον G
+
+     [pb 116]
+    εἶτα ἐπίπεμπτος καὶ ἔφεκτος καὶ τοῦτο ἐπ᾿ ἄπειρον
+    ἀναλόγως· διαφοραὶ δὲ αὐτῶν προκ …
+  translation: First to first is in the base multiple (double) ratio, second to second sesquialter, third to third sesquitertian, fourth to fourth sesquiquartan, and so on; their differences advance by the series from unity, 1, 2, 3 ... If the second square is compared with the first heteromecic, the third with the second, and so on, they keep the same ratios, but the differences begin from the dyad ... Further the squares have only odd differences among themselves, the heteromecics only even.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n(n+1)/n^2 = (n+1)/n; (n+1)^2/(n(n+1)) = (n+1)/n Checked in Lean (OldestOpen.Listed.r3u40.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c30
+  resolution: OldestOpen.Listed.r3u40.c30_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c30_equiv)."

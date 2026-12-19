@@ -1,0 +1,34 @@
+id: jiuzhang-suanshu-rule-xietian
+title: Is a slanted field half the sum of its widths times its straight length?
+statement: For a right trapezoid ABCD (AB ∥ DC same sense, right angles at A and D), its area is (AB+DC)/2·AD and AD/2·(AB+DC).
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: I, after 28
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), I, after 28. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰并兩邪而半之以乘正從若廣又可
+    　　半正從若廣以乘并畝法而一〈并而半之者以盈補〉
+  translation: "Rule: add the two widths and halve, multiply by the straight length; or halve the straight length and multiply by the sum; divide by the mu-measure."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (the procedure is correct) Checked in Lean (OldestOpen.Listed.r3u43.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c49
+  resolution: OldestOpen.Listed.r3u43.c49_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 邪田 read as a right trapezoid (its straight length is a side perpendicular to both widths, as in the problems); the division by 240 is a unit conversion. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". The xietian is a right trapezoid (its 'straight length' is a side, cf. the second problem's zheng guang); blind states it for every trapezoid (R3). A fresh independent statement is still needed."

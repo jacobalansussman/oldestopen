@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="grc">Περὶ ἀντιδόσεως</title>        
+        <author>Isocrates</author>
+        <editor>George Norlin</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>Elli Mylonas</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="1996">Perseus 2.0</date>
+        <idno type="filename">tlg0010.tlg019.perseus-grc2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Isocrates</author>
+            <title>Isocrates</title>
+            <editor>George Norlin</editor>
+            <imprint>             
+              <pubPlace>Cambridge, MA</pubPlace>
+              <pubPlace>London, UK</pubPlace>
+              <publisher>Harvard University Press</publisher>
+              <publisher>William Heinemann Ltd.</publisher>
+              <biblScope unit="volume">2</biblScope>
+              <date type="printing">1928</date>
+            </imprint>
+          </monogr><series><title>Loeb Classical Library</title></series>  
+          <ref target="https://archive.org/details/in.ernet.dli.2015.185377/page/184/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+      </refsDecl>
+      <refsDecl>
+        <refState n="chunk context" unit="section"/>
+      </refsDecl>
+        <refsDecl xml:id="CTS">
+      <citeStructure match="/TEI/text/body" use="@xml:base">
+        <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </refsDecl>
+</encodingDesc>
+    
+    <profileDesc>
+      <langUsage>
+        <language ident="eng">English </language>
+        <language ident="grc">Greek </language>
+      </langUsage>
+
+      <textClass xml:id="gen.epideictic">
+        <keywords>
+          <term>Epideictic</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.prosecution">
+        <keywords>
+          <term>Forensic Prosecution</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.defense">
+        <keywords>
+          <term>Forensic Defense</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.estate.claim">
+        <keywords>
+          <term>Claim against an Estate</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2025-10-14" who="Lisa Cerrato">fixes to header such as titles, pub statement, refs decl and change log; fixes to lang attributes and notes</change>
+        <change when="2014-10-01" who="Stella Dee">edited markup</change>
+      <change when="2014-07" who="Stella Dee">split speeches and converted to unicode</change>  
+      <change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+      <change when="2009-06-24" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-11" who="student">fixed bibl errors - zr</change>
+      <change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+      <change when="2005-08-01" who="packel">split up letters and speeches</change>
+      <change when="2005-07-25" who="packel">Converted to XML</change> 
+      <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.) </change>
+      <change when="2000-10-24" who="lcerrato">repetition of end of word in 7.38 eliminated </change>
+      <change when="2000-03-22" who="dasmith">Corrected title of fifth letter.</change> 
+      <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change> 
+      <change when="2000-03-01" who="dasmith">Only look up speeches in the orat. subdoc.</change> 
+      <change when="2000-03-01" who="dasmith">Can't have tags in change log.</change>
+      <change when="2000-03-01" who="dasmith">Erroneously copied "text xml:lang=eng" from English file.</change> 
+      <change when="2000-03-01" who="dasmith">Converted to TEI P3. Wrap letters in DIV1 so we can cite them as "L. 4.3" within doc.</change>
+      <change when="2000-03" who="David Smith"/>
+      <change when="1995-06" who="Lisa Cerrato">made section after 11.21 11.22. It was 11.37.</change>
+      <change when="1992-06" who="W. Merrill">put speeches in numerical order. Consolidated files.</change>
+      <change when="1992-04" who="W. Merrill">Threw out isoc.gk.sgml because first letter of each line was missing. Started from scratch again from isoc.gk.raw. Change markup in accordance with orator dtd</change>
+      </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (isocrates-on-mathematical-education): Isocrates, Antidosis (Or. 15) 258-269, containing 261-268 on eristic, astronomy and geometry as 'a gymnastic of the mind and a preparation for philosophy' (266), with a few sections of context. Greek text of G. Norlin's Loeb edition, Isocrates vol. II (Cambridge, Mass. and London, 1929; the Perseus header gives the printing date 1928), as encoded by the Perseus Digital Library (canonical-greekLit tlg0010.tlg019.perseus-grc2). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition or translation div are copied from source lines 124-126, and the matching closing tags were added, so the excerpt is well-formed; the section divs are copied verbatim from the source lines marked below. -->
+  <text xml:lang="grc">
+    <body xml:base="urn:cts:greekLit:tlg0010.tlg019.perseus-grc2">
+      <div n="urn:cts:greekLit:tlg0010.tlg019.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 1848-1922 -->
+      <div subtype="section" type="textpart" n="258">
+        <p>καὶ τί δεῖ τούτου θαυμάζειν, ὅπου καὶ τῶν περὶ τὰς ἔριδας σπουδαζόντων ἔνιοί τινες ὁμοίως
+          βλασφημοῦσι περὶ τῶν λόγων τῶν κοινῶν καὶ τῶν χρησίμων ὥσπερ οἱ φαυλότατοι τῶν ἀνθρώπων,
+          οὐκ ἀγνοοῦντες τὴν δύναμιν αὐτῶν, οὐδʼ ὅτι τάχιστʼ ἂν οὗτοι τοὺς χρωμένους ὠφελήσαιεν,
+          ἀλλʼ ἐλπίζοντες, ἢν τούτους διαβάλλωσι, τοὺς αὑτῶν ἐντιμοτέρους ποιήσειν. </p>
+      </div>
+      <div subtype="section" type="textpart" n="259">
+        <p>περὶ ὧν δυνηθείην μὲν ἂν ἴσως διαλεχθῆναι πολὺ πικρότερον ἢ ʼκεῖνοι περὶ ἡμῶν, οὐδέτερον
+          δʼ οἶμαι δεῖν, οὔθʼ ὅμοιος γίγνεσθαι τοῖς ὑπὸ τοῦ φθόνου διεφθαρμένοις, οὔτε ψέγειν τοὺς
+          μηδὲν μὲν κακὸν τοὺς συνόντας ἐργαζομένους, ἧττον δʼ ἑτέρων εὐεργετεῖν δυναμένους. οὐ μὴν
+          ἀλλὰ μικρά γε μνησθήσομαι περὶ αὐτῶν, μάλιστα μὲν ὅτι κἀκεῖνοι περὶ ἡμῶν, ἔπειθʼ ὅπως ἂν
+          ὑμεῖς σαφέστερον εἰδότες τὴν δύναμιν αὐτῶν οὕτω διακέησθε πρὸς ἑκάστους ἡμῶν ὥσπερ δίκαιόν
+          ἐστι, </p>
+      </div>
+      <div subtype="section" type="textpart" n="260">
+        <p>πρὸς δὲ τούτοις ἵνα καὶ τοῦτο ποιήσω φανερόν, ὅτι περὶ τοὺς πολιτικοὺς λόγους ἡμεῖς
+          ὄντες, οὓς ἐκεῖνοί φασιν εἶναι φιλαπεχθήμονας, πολὺ πραότεροι τυγχάνομεν αὐτῶν ὄντες· οἱ
+          μὲν γὰρ ἀεί τι περὶ ἡμῶν φλαῦρον λέγουσιν, ἐγὼ δʼ οὐδὲν ἂν εἴποιμι τοιοῦτον, ἀλλὰ ταῖς
+          ἀληθείαις χρήσομαι περὶ αὐτῶν. </p>
+      </div>
+      <div subtype="section" type="textpart" n="261">
+        <p>ἡγοῦμαι γὰρ καὶ τοὺς ἐν τοῖς ἐριστικοῖς λόγοις δυναστεύοντας καὶ τοὺς περὶ τὴν
+          ἀστρολογίαν καὶ τὴν γεωμετρίαν καὶ τὰ τοιαῦτα τῶν μαθημάτων διατρίβοντας οὐ βλάπτειν ἀλλʼ
+          ὠφελεῖν τοὺς συνόντας, ἐλάττω μὲν ὧν ὑπισχνοῦνται, πλείω δʼ ὧν τοῖς ἄλλοις δοκοῦσιν. </p>
+      </div>
+      <div subtype="section" type="textpart" n="262">
+        <p>οἱ μὲν γὰρ πλεῖστοι τῶν ἀνθρώπων ὑπειλήφασιν ἀδολεσχίαν καὶ μικρολογίαν εἶναι τὰ τοιαῦτα
+          τῶν μαθημάτων· οὐδὲν γὰρ αὐτῶν οὔτʼ ἐπὶ τῶν ἰδίων οὔτʼ ἐπὶ τῶν κοινῶν εἶναι χρήσιμον, ἀλλʼ
+          οὐδʼ ἐν ταῖς μνείαις οὐδὲνα χρόνον ἐμμένειν ταῖς τῶν μαθόντων διὰ τὸ μήτε τῷ βίω
+          παρακολουθεῖν μήτε ταῖς πράξεσιν ἐπαμύνειν, ἀλλʼ ἔξω παντάπασιν εἶναι τῶν ἀναγκαίων. </p>
+      </div>
+      <div subtype="section" type="textpart" n="263">
+        <p>ἐγὼ δʼ οὔθʼ οὕτως οὔτε πόρρω τούτων ἔγνωκα περὶ αὐτῶν, ἀλλʼ οἵ τε νομίζοντες μηδὲν
+          χρησίμην εἶναι τὴν παιδείαν ταύτην πρὸς τὰς πράξεις ὀρθῶς μοι δοκοῦσι γιγνώσκειν, οἵ τʼ
+          ἐπαινοῦντες αὐτὴν ἀληθῆ λέγειν. διὰ τοῦτο δʼ οὐχ ὁμολογούμενον αὐτὸν αὑτῷ τὸν λόγον
+          εἴρηκα, διότι καὶ ταῦτα τὰ μαθήματα τὴν φύσιν οὐδὲν ὁμοίαν ἔχει τοῖς ἄλλοις οἷς
+          διδασκόμεθα. </p>
+      </div>
+      <div subtype="section" type="textpart" n="264">
+        <p>τὰ μὲν γὰρ ἄλλα τότʼ ὠφελεῖν ἡμᾶς πέφυκεν, ὅταν λάβωμεν αὐτῶν τὴν ἐπιστήμην, ταῦτα δὲ
+          τοὺς μὲν ἀπηκριβωμένους οὐδὲν ἂν εὐεργετήσειε, πλὴν τοὺς ἐντεῦθεν ζῆν προῃρημένους, τοὺς
+          δὲ μανθάνοντας ὀνίνησι· περὶ γὰρ τὴν περιττολογίαν καὶ τὴν ἀκρίβειαν τῆς ἀστρολογίας καὶ
+          γεωμετρίας διατρίβοντες, </p>
+      </div>
+      <div subtype="section" type="textpart" n="265">
+        <p>καὶ δυσκαταμαθήτοις πράγμασιν ἀναγκαζόμενοι προσέχειν τὸν νοῦν, ἔτι δὲ συνεθιζόμενοι
+          λέγειν καὶ πονεῖν ἐπὶ τοῖς λεγομένοις καὶ δεικνυμένοις καὶ μὴ πεπλανημένην ἔχειν τὴν
+          διάνοιαν, ἐν τούτοις γυμνασθέντες καὶ παροξυνθέντες ῥᾷον καὶ θᾶττον τὰ σπουδαιότερα καὶ
+          πλέονος ἄξια τῶν πραγμάτων ἀποδέχεσθαι καὶ μανθάνειν δύνανται. </p>
+      </div>
+      <div subtype="section" type="textpart" n="266">
+        <p>φιλοσοφίαν μὲν οὖν οὐκ οἶμαι δεῖν προσαγορεύειν τὴν μηδὲν ἐν τῷ παρόντι μήτε πρὸς τὸ
+          λέγειν μήτε πρὸς τὸ πράττειν ὠφελοῦσαν, γυμνασίαν μέντοι τῆς ψυχῆς καὶ παρασκευὴν
+          φιλοσοφίας καλῶ τὴν διατριβὴν τὴν τοιαύτην, ἀνδρικωτέραν μὲν ἧς οἱ παῖδες ἐν τοῖς
+          διδασκαλείοις ποιοῦνται, τὰ δὲ πλεῖστα παραπλησίαν· </p>
+      </div>
+      <div subtype="section" type="textpart" n="267">
+        <p>καὶ γὰρ ἐκείνων οἱ περὶ τὴν γραμματικὴν καὶ τὴν μουσικὴν καὶ τὴν ἄλλην παιδείαν
+          διαπονηθέντες πρὸς μὲν τὸ βέλτιον εἰπεῖν ἢ βουλεύσασθαι περὶ τῶν πραγμάτων οὐδεμίαν πω
+          λαμβάνουσιν ἐπίδοσιν, αὐτοὶ δʼ αὑτῶν εὐμαθέστεροι γίγνονται πρὸς τὰ μείζω καὶ σπουδαιότερα
+          τῶν μαθημάτων. </p>
+      </div>
+      <div subtype="section" type="textpart" n="268">
+        <p>διατρῖψαι μὲν οὖν περὶ τὰς παιδείας ταύτας χρόνον τινὰ συμβουλεύσαιμʼ ἂν τοῖς νεωτέροις,
+          μὴ μέντοι περιιδεῖν τὴν αὑτῶν κατασκελετευθεῖσαν ἐπὶ τούτοις, μηδʼ ἐξοκείλασαν εἰς τοὺς
+          λόγους τοὺς τῶν παλαιῶν σοφιστῶν, ὧν ὁ μὲν ἄπειρον τὸ πλῆθος ἔφησεν εἶναι τῶν ὄντων,
+          Ἐμπεδοκλῆς δὲ τέτταρα, καὶ νεῖκος καὶ φιλίαν ἐν αὐτοῖς, Ἴων δʼ οὐ πλείω τριῶν, Ἀλκμαίων δὲ
+          δύο μόνα, Παρμενίδης δὲ καὶ Μέλισσος ἕν, Γοργίας δὲ παντελῶς οὐδέν. </p>
+      </div>
+      <div subtype="section" type="textpart" n="269">
+        <p>ἡγοῦμαι γὰρ τὰς μὲν τοιαύτας περιττολογίας ὁμοίας εἶναι ταῖς θαυματοποιίαις, ταῖς οὐδὲν
+          μὲν ὠφελούσαις ὑπὸ δὲ τῶν ἀνοήτων περιστάτοις γιγνομέναις, δεῖν δὲ τοὺς προὔργου τι ποιεῖν
+          βουλομένους καὶ τῶν λόγων τοὺς ματαίους καὶ τῶν πράξεων τὰς μηδὲν πρὸς τὸν βίον φερούσας
+          ἀναιρεῖν ἐξ ἁπασῶν τῶν διατριβῶν. </p>
+      </div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,89 @@
+id: daniel-seventy-weeks-and-numbered-days
+status: collected
+summary: Masoretic text (Leningrad Codex, from tanach.us via the Sefaria API; public domain) of Daniel 7:23-28 (Aramaic), 8:9-17, 9:1-3, 9:20-27 and 12:4-13 (Hebrew), which hold all the catalogued figures (7:25, 8:14, 9:2, 9:24-27, 12:7, 12:11-12) with a few verses of context, and the JPS 1917 English translation of the same verses from the same source. The Greek versions and the Qumran fragments are not stored.
+files:
+  - path: daniel-7.23-28-8.9-17-9.1-3-9.20-27-12.4-13.wlc.hbo-arc.txt
+    content: text
+    language: Biblical Aramaic (7:23-28) and Biblical Hebrew (8-12)
+    script: Hebrew square script, with vowel points and accents (Tiberian)
+    coverage: complete
+    coverage_note: "Complete for the catalogued passages: 7:25 (a time, times and half a time), 8:13-14 (2,300 evenings and mornings), 9:2 (Jeremiah's seventy years), 9:24-27 (seventy weeks = 7 + 62 + 1, the half-week), 12:7 (a time, times and a half) and 12:11-12 (1,290 and 1,335 days), with context verses 7:23-24, 7:26-28, 8:9-12, 8:15-17, 9:1, 9:3, 9:20-23, 12:4-6 and 12:8-10. Ketiv and qere are both given (ketiv unvocalised, qere in square brackets), for example at 7:25 and 9:24."
+    edition: Leningrad Codex (Firkovich B 19 A, 1008-1009 CE), digital transcription distributed by tanach.us (Unicode/XML Leningrad Codex, derived from the Westminster Leningrad Codex), as published by Sefaria under the title 'Tanach with Ta'amei Hamikra' (release not stated)
+    edition_year: null
+    source_url: https://www.sefaria.org/api/v3/texts/Daniel.9.20-27?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain'. The upstream host tanach.us states: 'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (https://tanach.us/License.html)."
+    license_class: pd
+    license_url: https://tanach.us/License.html
+    retrieved: 2026-12-13
+    derived_from: raw/other/daniel-seventy-weeks-and-numbered-days/
+    note: Converted from five Sefaria API v3 responses (refs Daniel.7.23-28, Daniel.8.9-17, Daniel.9.1-3, Daniel.9.20-27, Daniel.12.4-13; the source_url shows one of them, the others differ only in the ref). Each verse string is copied verbatim; only a '#' header, a heading line per passage and the chapter:verse numbers were added.
+    sha256: 08522fb308cacab65fb87759a9976ab6e2fe41b0f8bdf0f86aaf1c7d097daf73
+    bytes: 11725
+  - path: daniel-7.23-28-8.9-17-9.1-3-9.20-27-12.4-13.jps1917.eng.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same verses as the Hebrew-Aramaic file.
+    edition: "The Holy Scriptures According to the Masoretic Text: A New Translation. Philadelphia: Jewish Publication Society of America, 1917, as published by Sefaria ('The Holy Scriptures: A New Translation (JPS 1917)', via Open Siddur)"
+    edition_year: 1917
+    source_url: https://www.sefaria.org/api/v3/texts/Daniel.9.20-27?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain' (published 1917)"
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: raw/other/daniel-seventy-weeks-and-numbered-days/
+    sha256: 7b4296cb3dcbba5b78269d838cdca8ddd898376d167a62331106bb6692353629
+    bytes: 7721
+store:
+  - path: raw/other/daniel-seventy-weeks-and-numbered-days/
+    content: raw
+    language: Biblical Hebrew, Biblical Aramaic and English
+    coverage: complete
+    coverage_note: The five Sefaria API v3 JSON responses as downloaded (sefaria-v3-Daniel.7.23-28.json, sefaria-v3-Daniel.8.9-17.json, sefaria-v3-Daniel.9.1-3.json, sefaria-v3-Daniel.9.20-27.json, sefaria-v3-Daniel.12.4-13.json), each with the Hebrew-Aramaic and the JPS 1917 versions.
+    edition: "Sefaria API v3, versions 'Tanach with Ta'amei Hamikra' and 'The Holy Scriptures: A New Translation (JPS 1917)'"
+    source_url: https://www.sefaria.org/api/v3/texts/
+    license: Public Domain (both versions, per Sefaria)
+    license_class: pd
+    retrieved: 2026-12-13
+links:
+  - citation: "Kittel, R. (ed.) Biblia Hebraica, vol. 2. Leipzig: Hinrichs, 1906."
+    url: https://archive.org/details/torahneviimukhet02kitt
+    content: edition
+    license: public domain (1906)
+    reason: other
+    note: The edition named in the catalog (its text follows the Second Rabbinic Bible of Jacob ben Hayyim, 1524-1525, not the Leningrad Codex). Not stored because a machine-readable Masoretic text is stored; the scan was not opened to find the pages.
+  - citation: "Unicode/XML Leningrad Codex (UXLC 2.6), Tanach.us Inc., 2026: Daniel.xml."
+    url: https://tanach.us/Books/Daniel.xml
+    content: edition
+    license: "'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (tanach.us)"
+    reason: duplicate
+    note: The current release of the upstream text of the stored Hebrew-Aramaic file; Sefaria's import may be an older release.
+  - citation: Mechon Mamre, Daniel 8, 9 and 12 (Hebrew and JPS 1917).
+    url: https://www.mechon-mamre.org/p/pt/pt3409.htm
+    content: edition+translation
+    license: copyright notice 'Copyright 2002 Mechon Mamre' in the page source; no open licence
+    reason: terms
+    note: The digital text named in the catalog. Daniel 8 and 12 are pt3408.htm and pt3412.htm.
+  - citation: "Montgomery, J. A. A Critical and Exegetical Commentary on the Book of Daniel. International Critical Commentary. Edinburgh: T. & T. Clark, 1927."
+    url: null
+    content: commentary
+    license: public domain (1927)
+    reason: other
+    note: A commentary, not an edition of the text; not looked for.
+  - citation: "Ulrich, E. et al. Qumran Cave 4.XI: Psalms to Chronicles. Discoveries in the Judaean Desert XVI. Oxford: Clarendon Press, 2000 (the Daniel manuscripts 4Q112-4Q116, including 4Q114 = 4QDan-c)."
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+    note: The edition of the oldest witnesses. Photographs of the fragments are in the Leon Levy Dead Sea Scrolls Digital Library (https://www.deadseascrolls.org.il/), which was not searched for this entry.
+  - citation: "Collins, J. J. Daniel. Hermeneia. Minneapolis: Fortress, 1993."
+    url: null
+    content: commentary
+    license: copyright
+    reason: copyright
+notes: |
+  The Old Greek and Theodotion versions of Daniel are in the store's First1KGreek mirror (Swete's edition,
+  tlg0527.tlg056 and tlg0527.tlg057, CC BY-SA); they are ancient translations and are not stored for this entry.
+  Daniel 2:4b-7:28 is in Aramaic, so 7:25 ('iddan we-'iddanin u-felag 'iddan) is Aramaic, while 12:7 (mo'ed
+  mo'adim wa-hetsi) is the Hebrew equivalent.
+checked: false

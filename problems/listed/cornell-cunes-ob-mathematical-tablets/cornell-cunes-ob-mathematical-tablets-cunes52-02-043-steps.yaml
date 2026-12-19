@@ -1,0 +1,32 @@
+id: "cornell-cunes-ob-mathematical-tablets-cunes52-02-043-steps"
+title: "Working: Eight concentric circles: the inner circle has area 8;20 (circumference 10); the bands widen by 1 …"
+statement: "Each of these steps, as the text states it, holds: (1) 08 20 / 10 [10^2 / 12 = 25/3] (Fig. 2 inner circle); (2) c1 = 16 [10 + 6 * 1 = 16] (Fig. 2 band 1); (3) c2 = 28 [16 + 6 * 2 = 28] (Fig. 2 band 2); (4) c3 = 46 [28 + 6 * 3 = 46] (Fig. 2 band 3); (5) c4 = 70 [46 + 6 * 4 = 70] (Fig. 2 band 4); (6) c5 = 100 [70 + 6 * 5 = 100] (Fig. 2 band 5); (7) c6 = 136 [100 + 6 * 6 = 136] (Fig. 2 band 6); (8) c7 = 178 [136 + 6 * 7 = 178] (Fig. 2 band 7); (9) A1 = 13 [(10 + 16) / 2 * 1 = 13] (Fig. 2 band 1); (10) A2 = 44 [(16 + 28) / 2 * 2 = 44] (Fig. 2 band 2); (11) A3 = 111 [(28 + 46) / 2 * 3 = 111] (Fig. 2 band 3); (12) A4 = 232 [(46 + 70) / 2 * 4 = 232] (Fig. 2 band 4); (13) A5 = 425 [(70 + 100) / 2 * 5 = 425] (Fig. 2 band 5); (14) A6 = 708 [(100 + 136) / 2 * 6 = 708] (Fig. 2 band 6); (15) A7 = 1099 [(136 + 178) / 2 * 7 = 1099] (Fig. 2 band 7)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog cornell-cunes-ob-mathematical-tablets). Old Babylonian (CDLI)."
+source:
+  text: "cornell-cunes-ob-mathematical-tablets"
+  author: null
+  work: "Cornell University (CUNES) Old Babylonian mathematical tablets (mostly unpublished)"
+  locus: "CUNES 52-02-043 obv. (drawing)"
+  citation: "Cornell University (CUNES) Old Babylonian mathematical tablets (mostly unpublished), CUNES 52-02-043 obv. (drawing). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. AOS 29, 1945 (Cornell 31 and 58)."
+  witness: "The tablets themselves."
+  original: "inner circle\t10 / 10 (left, one above the other)\t08 20 (centre)\n\tband 1\t[1]⌈6⌉\t1\t13\n\tband 2\t[2]⌈8⌉\t2\t44\n\tband 3\t⌈4⌉6\t3\t01 51\n\tband 4\t01 10\t4\t03 52\n\tband 5\t01 40\t⌈5⌉\t⌈07 05⌉\n\tband 6\t⌈02⌉ 1⌈6⌉\t⌈6⌉\t11 4[8]\n\tband 7\t< 02 58 >\t⌈7⌉\t[18 19]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.CornellCunesObMathematicalTablets.r003_steps_true)."
+  year: null
+  note: "Problem: Eight concentric circles: the inner circle has area 8;20 (circumference 10); the bands widen by 1, 2, ..., 7; the drawing gives the circumferences 16, 28, 46, 1,10, 1,40, 2,16, (2,58) and band areas 13, 44, 1,51, 3,52, 7,05, 11,48, 18,19."
+lean:
+  statement: "OldestOpen.Calc.CornellCunesObMathematicalTablets.r003_steps"
+  resolution: "OldestOpen.Calc.CornellCunesObMathematicalTablets.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "floating; values as in Brunke's interpretation (inner circle area 8;20, circumference 10); circumference c7 2,58 omitted by the scribe; 41 20 below the drawing unexplained; the circumference increments 6n follow from width n with pi = 3 Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

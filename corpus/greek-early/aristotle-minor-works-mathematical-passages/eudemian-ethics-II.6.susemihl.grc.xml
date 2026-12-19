@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Ἠθικὰ Εὐδήμεια</title>
+<author>Aristotle</author>
+<editor>Franz Susemihl</editor>
+
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Digital Library Project</authority>
+<date type="release" when="1996" cert="high">Perseus 2.0</date>
+<idno type="filename">tlg0086.tlg009.perseus-grc2.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+</availability>
+</publicationStmt>
+
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="lat">Aristotelis Ethica Eudemia. Eudemi Rhodii Ethica.</title>
+<author>Aristotle</author>
+<editor>Franz Susemihl</editor>
+<imprint>
+<publisher>Teubner</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date>1884</date>
+</imprint>
+</monogr>
+
+<ref target="https://archive.org/details/aristotelisethic00aris_1/page/n43/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+
+<encodingDesc>
+<refsDecl n="CTS">
+
+<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and section.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+<language ident="eng">English</language>
+
+</langUsage>
+</profileDesc>
+
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2024-03-06" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change when="2011-01-13" who="gcrane">more refinements making these files SDL compatible</change>
+<change when="2011-01-01" who="gcrane">QUOTE tags added; DEL tags added; ADD tags added; GAP entities added</change>
+<change when="2010-06-16" who="rsingh04">cleaned up bad place tags in a few texts and cleaned up the document format</change>
+<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+<change when="2009-05-27" who="rsingh04">added cvs log keyword</change>
+<change when="1993-04" who="WPM">Tagged in conformance with Prose.g dtd.</change>
+<change when="1992">Text was scanned at St. Olaf Spring, 1992.</change>
+</revisionDesc>
+</teiHeader>
+    <!-- Oldest Open excerpt: Aristotle, Eudemian Ethics II.6 only (Perseus book 2, section 6; the catalogued passage is 1222b29-37), the whole chapter copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml; the rest of the work is omitted. -->
+
+
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0086.tlg009.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0086.tlg009.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0086.tlg009.perseus-grc2" n="2">
+<!-- Oldest Open excerpt: book=2/section=6; last Bekker page milestone before this point: 1222b, line 10 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0086.tlg009.perseus-grc2:2" n="6">
+<p rend="align(indent)"><milestone resp="Bekker" unit="line" n="15"/> λάβωμεν οὖν ἄλλην ἀρχὴν τῆς ἐπιούσης σκέψεως. εἰσὶ δὴ πᾶσαι μὲν αἱ οὐσίαι κατὰ φύσιν τινὲς ἀρχαί, διὸ καὶ ἑκάστη πολλὰ δύναται τοιαῦτα γεννᾶν, οἷον ἄνθρωπος ἀνθρώπους καὶ ζῷον ὂν ὅλως ζῷα καὶ φυτὸν φυτά. πρὸς δὲ τούτοις ὅ γʼ ἄνθρωπος καὶ πράξεών τινών ἐστιν ἀρχὴ μόνον <milestone resp="Bekker" unit="line" n="20"/> τῶν ζῴων· τῶν γὰρ ἄλλων οὐθὲν εἴποιμεν ἂν πράττειν. τῶν δʼ ἀρχῶν ὅσαι τοιαῦται, ὅθεν πρῶτον αἱ κινήσεις, κύριαι λέγονται, μάλιστα δὲ δικαίως ἀφʼ ὧν μὴ ἐνδέχεται ἄλλως, ἣν ἴσως ὁ θεὸς ἄρχει. ἐν δὲ ταῖς ἀκινήτοις ἀρχαῖς, οἷον ἐν ταῖς μαθηματικαῖς, οὐκ ἔστι τὸ κύριον, καίτοι λέγεταί γε <milestone resp="Bekker" unit="line" n="25"/> καθʼ ὁμοιότητα· καὶ γὰρ ἐνταῦθα κινουμένης τῆς ἀρχῆς πάντα μάλιστʼ ἂν τὰ δεικνύμενα μεταβάλλοι, αὐτὰ δʼ αὑτὰ οὐ μεταβάλλει ἀναιρουμένου θατέρου ὑπὸ θατέρου, ἂν μὴ τῷ τὴν ὑπόθεσιν ἀνελεῖν καὶ διʼ ἐκείνης δεῖξαι. ὁ δʼ ἄνθρωπος ἀρχὴ κινήσεως τινός· ἡ γὰρ πρᾶξις κίνησις. ἐπεὶ δʼ <milestone resp="Bekker" unit="line" n="30"/> ὥσπερ ἐν τοῖς ἄλλοις ἡ ἀρχὴ αἰτία ἐστὶ τῶν διʼ αὐτὴν ὄντων ἢ γινομένων, δεῖ νοῆσαι καθάπερ ἐπὶ τῶν ἀποδείξεων. εἰ γὰρ ἔχοντος τοῦ τριγώνου δύο ὀρθὰς ἀνάγκη τὸ τετράγωνον ἔχειν τέτταρας ὀρθάς, φανερὸν ὡς αἴτιον τούτου τὸ δύο ὀρθὰς ἔχειν τὸ τρίγωνον. εἰ δέ γε μεταβάλλει τὸ τρίγωνον, ἀνάγκη <milestone resp="Bekker" unit="line" n="35"/> καὶ τὸ τετράγωνον μεταβάλλειν, οἷον εἰ τρεῖς, ἕξ, εἰ δὲ τέτταρες, ὀκτώ. κἂν εἰ μὴ μεταβάλλοι, τοιοῦτον δʼ ἐστί, κακεῖνο τοιοῦτον ἀναγκαῖον εἶναι. δῆλον δʼ ὃ ἐπιχειροῦμεν ὅτι ἀναγκαῖον, ἐκ τῶν ἀναλυτικῶν· νῦν δʼ οὔτε μὴ λέγειν οὔτε λέγειν ἀκριβῶς οἷόν τε, πλὴν τοσοῦτον. εἰ γὰρ μηθὲν ἄλλο αἴτιον <milestone resp="Bekker" unit="line" n="40"/> τοῦ τὸ τρίγωνον οὕτως ἔχειν, ἀρχή τις ἂν εἴη τοῦτο καὶ αἴτιον τῶν ὕστερον. ὥστʼ εἴπερ ἐστὶν ἔνια τῶν ὄντων ἐνδεχόμενα ἐναντίως ἔχειν, ἀνάγκη καὶ τὰς ἀρχὰς αὐτῶν εἶναι τοιαύτας. <milestone unit="page" resp="Bekker" n="1223a"/> <milestone resp="Bekker" unit="line" n="1"/> ἐκ γὰρ τῶν ἐξ ἀνάγκης ἀναγκαῖον τὸ συμβαῖνον ἐστί, τὰ δέ γε ἐντεῦθεν ἐνδέχεται γενέσθαι τἀναντία, καὶ ὃ ἐφʼ αὑτοῖς ἐστι τοῖς ἀνθρώποις, πολλὰ τῶν τοιούτων, καὶ ἀρχαὶ τῶν τοιούτων εἰσὶν αὐτοί. ὥστε ὅσων πράξεων ὁ ἄνθρωπός ἐστιν <milestone resp="Bekker" unit="line" n="5"/> ἀρχὴ καὶ κύριος, φανερὸν ὅτι ἐνδέχεται καὶ γίνεσθαι καὶ μή, καὶ ὅτι ἐφʼ αὑτῷ ταῦτʼ ἐστι γίνεσθαι καὶ μή, ὧν γε κύριός ἐστι τοῦ εἶναι καὶ τοῦ μὴ εἶναι. ὅσα δʼ ἐφʼ αὑτῷ ἐστι ποιεῖν ἢ μὴ ποιεῖν, αἴτιος τούτων αὐτὸς ἐστίν· καὶ ὅσων αἴτιος, ἐφʼ αὑτῷ. ἐπεὶ δʼ ἥ τε ἀρετὴ καὶ ἡ κακία καὶ τὰ ἀπʼ <milestone resp="Bekker" unit="line" n="10"/> αὐτῶν ἔργα τὰ μὲν ἐπαινετὰ τὰ δὲ ψεκτά (ψέγεται γὰρ καὶ ἐπαινεῖται οὐ διὰ τὰ ἐξ ἀνάγκης ἢ τύχης ἢ φύσεως ὑπάρχοντα, ἀλλʼ ὅσων αὐτοὶ αἴτιοι ἐσμέν· ὅσων γὰρ ἄλλος αἴτιος, ἐκεῖνος καὶ τὸν ψόγον καὶ τὸν ἔπαινον ἔχει), δῆλον ὅτι καὶ ἡ ἀρετὴ καὶ ἡ κακία περὶ ταῦτʼ ἐστιν ὧν αὐτὸς <milestone resp="Bekker" unit="line" n="15"/> αἴτιος καὶ ἀρχὴ πράξεων. ληπτέον ἄρα ποίων αὐτὸς αἴτιος καὶ ἀρχὴ πράξεων. πάντες μὲν δὴ ὁμολογοῦμεν, ὅσα μὲν ἑκούσια καὶ κατὰ προαίρεσιν τὴν ἑκάστου, ἐκεῖνον αἴτιον εἶναι, ὅσα δʼ ἀκούσια, οὐκ αὐτὸν αἴτιον. πάντα δʼ ὅσα προελόμενος, καὶ ἑκὼν δῆλον ὅτι. δῆλον τοίνυν ὅτι καὶ ἡ ἀρετὴ καὶ ἡ <milestone resp="Bekker" unit="line" n="20"/> κακία τῶν ἑκουσίων ἂν εἴησαν. </p></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

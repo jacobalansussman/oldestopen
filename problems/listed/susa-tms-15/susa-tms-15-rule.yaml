@@ -1,0 +1,42 @@
+id: susa-tms-15-rule
+title: Is the square of the diagonal less the square of one side the square of the other side?
+statement: For any right angle ABC in the plane, AC^2 - AB^2 = BC^2, and BC is the square root of AC^2 - AB^2.
+kind: yes-no
+date:
+  earliest: -1894
+  latest: -1595
+  note: Composition date of the text (catalog susa-tms-15). No dated context is reported. The Louvre dates the tablets to the period of the First Dynasty of Babylon (1894-1595 BCE); Høyrup considers the Susa problem texts probably late Old Babylonian.
+source:
+  text: susa-tms-15
+  author: null
+  work: "Susa mathematical text 15 (TMS XV): diagonal of a gate"
+  locus: obv. 7-10, 12-15
+  citation: "Susa mathematical text 15 (TMS XV): diagonal of a gate, obv. 7-10, 12-15. Edition named in the catalog: Bruins, E. M. and Rutten, M. Textes mathématiques de Suse. Mémoires de la Mission archéologique en Iran 34. Paris: Paul Geuthner, 1961, no. 15, pp. 88-91, pl. XXIV."
+  witness: The tablet itself, Louvre Sb 13925 (97 x 61 mm).
+  original: |-
+    (L7) 2,30 [i-na 12,30] zi-ma 10 ta-mar 12,30 nigin 2,36,15 ta-mar
+    (L8) 10 nigin 1,40 ta-mar 1,40 i-na 2,36,15 zi-ma
+    (L9) 56,15 ta-mar mi-na [í]b-si 7,30 íb-si
+    (L10) 15 ta-mar 15 dal-1-kam dal-2-kam ki-i ta-mar
+    Second Problem: Lines 11-16
+    (L11) za-e 2,30 pa-na-am šà tu-tu-da ù 2,30 2-kam ul-gar
+    (L12) 5 i-na 12,30 zi-ma 7,30 ta-mar 12,30 nigin
+    (L13) 2,36,15 ta-mar 7,30 nigin 56,15 ta-mar
+    (L14) 56,15 i-na 2,36,15 zi-ma 1,40 ta-mar
+    (L15) 1,40 mi-na íb-si 10 íb-si 10 a-na 2 tab-ba 20 ta-mar
+  translation: "Square 12;30: 2,36,15. Square 10: 1,40. Take 1,40 from 2,36,15: 56,15. What is the square root? 7;30."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements I.47 (Pythagorean theorem) Checked in Lean (OldestOpen.Listed.r1u02.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u02.c29
+  resolution: OldestOpen.Listed.r1u02.c29_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pythagorean rule (Euclid I.47) as used in the computation. Fidelity: the independent statement differs. main: geometric rule for right angle at B (AC^2-AB^2=BC^2, BC=sqrt). blind: real rule a^2+b^2=d^2, b>=0 -> sqrt(d^2-a^2)=b, plus worked numbers 12;30^2-10^2=56;15, sqrt=7;30. Blind contains the worked example the source states; main omits it. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r1u02.c29_equiv)."

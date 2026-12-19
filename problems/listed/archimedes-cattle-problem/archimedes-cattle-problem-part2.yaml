@@ -1,0 +1,42 @@
+id: archimedes-cattle-problem-part2
+title: Can the cattle be numbered when white + black bulls make a square and yellow + dappled bulls a triangle?
+statement: There are positive whole numbers W, B, D, Y (bulls) and w, b, d, y (cows) satisfying the seven conditions of the first part (W = (1/2+1/3)B + Y, B = (1/4+1/5)D + Y, D = (1/6+1/7)W + Y, w = (1/3+1/4)(B+b), b = (1/4+1/5)(D+d), d = (1/5+1/6)(Y+y), y = (1/6+1/7)(W+w)) and also W + B a square number and Y + D a triangular number m(m+1)/2.
+kind: find
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-cattle-problem). The heading says Archimedes sent the problem in an epigram, in a letter to Eratosthenes, to the mathematicians of Alexandria. Whether the verse form is Archimedes's own is disputed; Heath saw no sufficient reason to doubt that he set the problem.
+source:
+  text: archimedes-cattle-problem
+  author: Archimedes of Syracuse (attributed)
+  work: Archimedes (attributed), Cattle Problem (epigram to Eratosthenes)
+  locus: Epigram vv. 33-40 (Heiberg II p. 452)
+  citation: "Archimedes (attributed), Cattle Problem (epigram to Eratosthenes), Epigram vv. 33-40 (Heiberg II p. 452). Edition named in the catalog: Lessing, G. E. Zur Geschichte und Litteratur. Aus den Schatzen der Herzoglichen Bibliothek zu Wolfenbuttel, Zweyter Beytrag. Braunschweig, 1773. Read in heiberg-1881-archimedis-opera-vol2.pdf.txt."
+  witness: A Greek manuscript in the Herzog August Bibliothek, Wolfenbuttel, published by G. E. Lessing in 1773; a scholium gives an incorrect 'solution'.
+  original: |-
+    ἀργότριχες ταῦροι μὲν ἐπεὶ μιξαίατο πληϑύν
+    κυανέοις, ἵσταντ᾽ ἔμπεδον ἰσόμετροι
+
+    3 3 -
+    εἰς βάϑος εἰς εὑρός ve, τὰ δ᾽ αὖ περιίμήκεα πάντῃ
+    πίμπλαντο πλίνϑου Θρινακέης πεδία.
+    ξανϑοὶ δ᾽ abr’ εἰς ὃν καὶ ποικίλοι ἀϑροισϑέντες
+    ἵσταντ᾽ ἀμβολάδην ἐξ ἕνος ἀρχόμενοι
+    σχῆμα τελειοῦντες τὸ τρικράσπεδον οὔτε προσόντων
+    ἀλλοχρόων ταύρων οὔτ᾽ ἐπιλειπομένων.
+  translation: "But come, understand also all these conditions of the cattle of the Sun: when the white bulls joined in number with the black, they stood firm, with depth and breadth equal, and the plains of Thrinakia were filled; and again, when the yellow and the dappled bulls were gathered into one, they stood so that their number, beginning from one, grew to complete a triangular figure, with no bulls of other colours among them and none missing. If you find all these things, gather them in your mind and give all the measures of the multitudes, go forth glorying as victor."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Amthor 1880 reduction to Pell equation x^2 - 410286423278424 y^2 = 1; least solution computed by Williams, German and Zarnke 1965 (206545-digit total) Checked in Lean (OldestOpen.Listed.r3u11.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u11.c32
+  resolution: OldestOpen.Listed.r3u11.c32_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the scholium (lines 18972-18978) asserts that its numbers make W+B a square and Y+D triangular; its numbers (W+B = 1426159680) do not. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The problem has infinitely many solutions; it is stated as solvable, and the least solution (total herd of 206545 digits, Amthor/Williams-German-Zarnke) is given as the witness: herd = constants x 4456749 s^2, with s and m (about 103,000 digits each) as literals in the file and checked by kernel arithmetic (decide +kernel). Pell equation x^2 - 410286423278424 y^2 = 1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u11.Fid.c32_equiv)."

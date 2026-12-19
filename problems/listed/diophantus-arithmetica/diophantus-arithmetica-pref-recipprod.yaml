@@ -1,0 +1,47 @@
+id: diophantus-arithmetica-pref-recipprod
+title: What do reciprocal parts make when multiplied together?
+statement: For every positive rational x and m, n >= 1 with m + n <= 6, (1/x^m)(1/x^n) = 1/x^(m+n).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I praef. p.9
+  citation: "Diophantus of Alexandria, Arithmetica, I praef. p.9. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Fractiones aliquotae inter se multiplicatae facient?s-
+    fractiones aliquotas producto denominatorum cogno-
+    mines:
+
+    . 1 1 1
+    1 1 1
+    r7 nm
+    1 1 1
+    [5-2
+    1 1 ı
+    z^ χα x
+    1 1 1
+    i*»—u]
+
+    secundum id quod in numeris cognominibus evenit.
+  translation: "Reciprocal parts multiplied together make reciprocal parts named after the product of the denominators: 1/x by 1/x makes 1/x^2, and so on, as happens with the corresponding numbers."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: law of exponents for reciprocals Checked in Lean (OldestOpen.Listed.r4u08.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c32
+  resolution: OldestOpen.Listed.r4u08.c32_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c32_equiv)."

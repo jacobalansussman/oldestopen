@@ -1,0 +1,32 @@
+id: lb-many-place-reciprocal-tables-babylon-text-d-steps
+title: "Working: BM 37095 (Text D): standard reciprocal table, Nrs 4-8 (1;1,30,33,45 to 1;3,12,35,33,20) with …"
+statement: "Each of these steps, as the text states it, holds: (1) IGI 1.1.30.33.45 58.31.39.35.18.31.6.40 [1 / (6561/6400) = 6400/6561] (D 1'); (3) IGI 1.2.12.28.48 57.52.13.20 [1 / (648/625) = 625/648] (D 3'); (4) IGI 1.2.30 57.36 [1 / (25/24) = 24/25] (D 4'); (5) IGI 1.3.12.35.33.20 56.57.11.15 [1 / (256/243) = 243/256] (D 5')."
+kind: yes-no
+date:
+  earliest: -450
+  latest: -100
+  note: Composition date of the text (catalog lb-many-place-reciprocal-tables-babylon). Undated. The mathematical fragments of the British Museum "Babylon collection" belong to lots of astronomical tablets dated from the Neo-Babylonian to the Parthian era (c. 550 BCE - 50 CE), mostly late Achaemenid or Seleucid (350-150 BCE); Ossendrijver dates Late Babylonian mathematics to c. …
+source:
+  text: lb-many-place-reciprocal-tables-babylon
+  author: null
+  work: Late Babylonian standard tables of many-place reciprocals, n from 1 to 2 (Babylon)
+  locus: Ossendrijver 2014 Text D obv 1'-5' (BM 37095)
+  citation: "Late Babylonian standard tables of many-place reciprocals, n from 1 to 2 (Babylon), Ossendrijver 2014 Text D obv 1'-5' (BM 37095). Edition named in the catalog: Pinches, T. G., Strassmaier, J. N. and Sachs, A. J. Late Babylonian Astronomical and Related Texts. Providence: Brown University Press, 1955, no. 1631-1635 (copy)."
+  witness: About fifteen fragmentary tablets.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.LbManyPlaceReciprocalTablesBabylon.r002_steps_true).
+  year: null
+  note: "Problem: BM 37095 (Text D): standard reciprocal table, Nrs 4-8 (1;1,30,33,45 to 1;3,12,35,33,20) with reciprocals."
+lean:
+  statement: OldestOpen.Calc.LbManyPlaceReciprocalTablesBabylon.r002_steps
+  resolution: OldestOpen.Calc.LbManyPlaceReciprocalTablesBabylon.r002_steps_true
+  fidelity: unchecked
+  reading: restored
+other_formalizations: []
+notes: "floating values, taken as s = 1;..., 1/s = 0;...; each row checked as 1/s; most digits restored by the editor; row 2' 58.29.12 is an error for 58.19.12 (editor) Flags on this record: restored by the editor, wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

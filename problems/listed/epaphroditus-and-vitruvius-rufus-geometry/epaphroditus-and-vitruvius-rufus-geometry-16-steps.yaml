@@ -1,0 +1,32 @@
+id: "epaphroditus-and-vitruvius-rufus-geometry-16-steps"
+title: "Working: Acute triangle with sides 13, base 14, 15: 169 + 196 = 365, less 225 is 140, half 70, divided by 14 …"
+statement: "Each of these steps, as the text states it, holds: (1) latus minorem in se, fit CLXGIII [13^2 = 169] (§16); (2) vasis in se, fit CXCG [14^2 = 196] (§16); (3) utramque summas in unum, fit CCCLXV [169 + 196 = 365] (§16); (4) XV, fit COXXV [15^2 = 225] (§16); (5) deduco de CCCLXV, fit reliquum CXL [365 - 225 = 140] (§16); (6) partem dimidiam, fit LXX [140/2 = 70] (§16); (7) partior XIIII, fit V [70/14 = 5] (§16); (8) ipsum V in se, fit XXV [5^2 = 25] (§16); (9) deduco de CLXVIIII, fit reliquum CXLIIII [169 - 25 = 144] (§16); (10) quero latus, fit XII [sqrt(144) = 12] (§16); (11) vasis ... dimidia, fit VII [14/2 = 7] (§16); (12) XII per chatetum, fit LXXXIIII [7*12 = 84] (§16)."
+kind: "yes-no"
+date:
+  earliest: 101
+  latest: 350
+  note: "Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. \"Vitruvius Rufus\" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …"
+source:
+  text: "epaphroditus-and-vitruvius-rufus-geometry"
+  author: "\"Epaphroditus\" and \"Vitruvius Rufus, architect\" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)"
+  work: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum"
+  locus: "§16"
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §16. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: "Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit \"incipit Aprofiditi feliciter et Betrubi Rufi architectonis\"; excerpts also survive in later geometrical manuscripts described by Bubnov."
+  original: "$ 16. Si fuerit trigonus oxygonius, cuius sit latus minor ped XIII,\nvasis autem ped XIIII, quadrati huius trigoni cathetum et arae ped\nquero. $, Q. multiplico latus minorem in se, fit CLXGIII, et vasis in\nse, fit CXCG. utramque summas in unum, fit CCCLXV. et facio ypote-\nnusa in se fit, id est XV, fit COXXV. hoc deduco de CCCLXV, fit reli-\nquum CXL. huius sumo partem dimidiam, fit LXX, hine partior XIIII,\nfit V. tot ped erunt trigoni minus precisura, in qua chatetum cadet.\nsed multiplico ipsum V in se, fit XXV. hoc deduco de CLXVIIII, fit\nreliquum CXLIIII. huius quero latus, fit XII, tot ped chatetus, Areae\nvero ped sic inveniaemus, vasis semper partior dimidia, fit VIL hoc\nduco XII per chat …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r027_steps_true)."
+  year: null
+  note: "Problem: Acute triangle with sides 13, base 14, 15: 169 + 196 = 365, less 225 is 140, half 70, divided by 14 gives the segment 5; 169 - 25 = 144, cathetus 12; 7 times 12 gives area 84."
+lean:
+  statement: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r027_steps"
+  resolution: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r027_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "feet Listed by one reader in December 2026; the attribution and the status have not been checked independently."

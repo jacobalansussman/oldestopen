@@ -1,0 +1,32 @@
+id: vedanga-jyotisa-yajus-recension-y16
+title: Does dividing the parvas by nine (one part per quotient, seven per remainder, with the halves added) give the hour-angle sum at a parva?
+statement: For every parva n, n div 9 + 7*(n mod 9) + 62 if the quotient is odd + 62 if n is odd (full moon) is congruent mod 124 to the Sun's hour angle (1830n, time of day in 124ths) plus Sravistha's hour angle (the Sun's hour angle plus its zodiacal position 5n).
+kind: find
+date:
+  earliest: -1400
+  latest: -1
+  note: "Composition date of the text (catalog vedanga-jyotisa-yajus-recension). As for the Rk recension: astronomical arguments point to the configuration of c. 1400-1200 BCE, Pingree (1963) proposed the 5th century BCE, and Witzel the last centuries BCE. Contested."
+source:
+  text: vedanga-jyotisa-yajus-recension
+  author: Lagadha (named in the text as the source of the teaching)
+  work: Vedanga Jyotisa of Lagadha, Yajus recension (Yajusa Jyotisa)
+  locus: Y-VJ 16
+  citation: "Vedanga Jyotisa of Lagadha, Yajus recension (Yajusa Jyotisa), Y-VJ 16. Edition named in the catalog: Weber, A. Über den Vedakalender, Namens Jyotisham. Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin, 1862. Read in kuppanna-sastry-sarma-1984-vedanga-jyotisa.ijhs19-suppl.insa.pdf.txt."
+  witness: Oral tradition; manuscripts of the second millennium CE, with the commentary of Somakara.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: editor's derivation: 7n = 63q + 7r = q + 7r + 62q (mod 124) Checked in Lean (OldestOpen.Listed.r3u29.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c27
+  resolution: OldestOpen.Listed.r3u29.c27_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "meaning reconstructed and partly emended by editor Flags on this record: corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently. Meaning as reconstructed by the editor (sum of the hour angles of the Sun and of Sravistha, Note 4), in the yuga model. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u29.c27_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

@@ -1,0 +1,35 @@
+id: apollonius-plane-loci-i-3
+title: Where is the vertex of a triangle of given area on a given base?
+statement: For a constructible base B1B2, a constructible C0 off it and a given area K > 0, one given line contains every vertex V on C0's side for which triangle B1B2V has area K.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 664.16-18 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 664.16-18 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    16 ἐὰν τριγώνου χωρίου μεγέθει δεδομένου ἡ βάσις θέσει
+    17 καὶ μεγέθει δεδομένη ᾖ, ἡ κορυφὴ αὐτοῦ ἅψεται θέσει
+    18 δεδομένης εὐθείας·
+  translation: If of a triangular area given in magnitude the base is given in position and magnitude, its vertex will touch a straight line given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements I.37-39 (vertex on a parallel to the base, one on each side)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c20
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pointwise: the parallel on X's side of AB. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c20_equiv)."

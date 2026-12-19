@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">    
+    <fileDesc>
+            <titleStmt><title xml:lang="lat">In Aristotelis Analyticorum Priorum Librum I Commentarium</title>
+                       <author xml:lang="lat">Ammonius</author>
+                       <editor>Maximilian Wallies</editor>
+                <sponsor>University of Leipzig</sponsor>
+                <funder>European Social Fund Saxony</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+          <persName>Gregory R. Crane</persName>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+        </respStmt>
+        <respStmt>
+          <persName xml:id="DDD">Digital Divide Data</persName>
+          <resp>Corrected and encoded the text</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Matt Munson</persName>
+          <resp>Project Manager (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Annette Geßner</persName>
+          <resp>Project Assistant (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Thibault Clérice</persName>
+          <resp>Lead Developer (University of Leipzig)</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Bruce Robertson</persName>
+          <resp>Technical Advisor</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Greta Franzini</persName>
+          <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Frederik Baumgardt</persName>
+          <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+        </respStmt>
+        <respStmt>
+          <persName>Simona Stoyanova</persName>
+          <resp>Project Manager (University of Leipzig), 2015</resp>
+          <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+                <authority>University of Leipzig</authority>
+                <idno type="filename">tlg4016.tlg004.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+                </availability>
+                <date>2016</date>
+                <publisher>University of Leipzig</publisher>
+                <pubPlace>Germany</pubPlace>
+            </publicationStmt>
+            
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <editor>
+                                <persName>
+                                    <name>Maximillian Wallies</name>
+                                </persName>
+                            </editor> 
+                            <author ref="urn:cts:greekLit:tlg4016">Ammonius</author>  
+                            <title xml:lang="lat">Ammonii in Aristotelis analyticorum priorum librum i commentarium</title>
+                            <imprint>
+                                <publisher>Reimer</publisher>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1899</date>
+                            </imprint>
+                        </monogr>
+                      <series>
+          <title level="s">Commentaria in Aristotelem Graeca</title>
+        <biblScope unit="volume">4.6</biblScope>
+        </series>
+                        <ref target="https://archive.org/stream/commentariainari04akaduoft#page/n865/mode/2up">Internet Archive</ref>                
+                        </biblStruct>
+                </listBibl>
+            </sourceDesc>
+            
+        </fileDesc>
+        <encodingDesc>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the
+                CTS/CITE Architecture.</p>
+            <refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        
+</teiHeader>
+
+  <text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg4016.tlg004.1st1K-grc1" xml:lang="grc">
+                <!-- Oldest Open excerpt (geminus-theory-of-mathematics): Ammonius, In Analytica priora I, ed. Wallies (CAG IV.6, 1899), page 5 complete (Geminus's definition of analysis at p. 5,25-31 Wallies); lines copied verbatim from OGL First1KGreek tlg4016.tlg004.1st1K-grc1.xml; everything else omitted. -->
+<div type="textpart" subtype="chapter" n="1">
+<pb n="5"/>
+ὅτι συντελεῖ ἡμῖν εἰς γνῶσιν παντὸς συλλογισμοῦ δι’ ὧν τὰ πράγματα <lb n="15"/>
+γνῶναι δυνησόμεθα, ὅτι γνήσια τὰ βιβλία, εἴ γε αὐτὸς αὐτῶν πολλαχοῦ
+μέμνηται καὶ ἀτελὴς ἦν ἡ λογικὴ τούτων ἐστερημένη, καὶ τὰ ἑξῆς, ὑπὸ ποῖον
+μέρος ἢ ὄργανον ἀνάγεται, ὅτι ὑπὸ τὴν λογικήν, ἥτις ἐστὶν ὄργανον τῆς φιλοσοφίας.
+<lb n="5"/> ὑπόλοιπον περὶ τῆς ἐπιγραφῆς εἰπεῖν, διὰ τί Ἀναλυτικὰ ἐπιγέγραπται <lb n="20"/>
+ἀλλ’ οὐχὶ Περὶ συλλογισμοῦ, περὶ οὗ καὶ πρόκειται αὐτῷ λέγειν, ὡς
+εἴρηται, καὶ διὰ τί ταῦτα μὲν τὰ δύο βιβλία, περὶ ὧν νῦν πρόκειται αὐτῷ
+λέγειν, Πρότερα ἀναλυτικὰ ἐπιγέγραπται, τὰ δὲ μετὰ ταῦτα, ἐν οἷς περὶ
+ἀποδεικτικοῦ συλλογισμοῦ διαλαμβάνει, “Υστερα ἀναλυτικὰ ἀπιγέγραπται.
+<lb n="10"/> καὶ λέγομεν ὅτι ἔστιν ἐν τοῖς συλλογισμοῖς σύνθεσις, ἔστιν δὲ καὶ ἀνάλυσις, <lb n="25"/>
+ὥσπερ καὶ παρὰ τοῖς γραμματικοῖς ἔστιν σύνθεσις καὶ ἀνάλυσις,
+σύνθεσις μὲν καθ’ ἣν ἀπὸ τῶν στοιχείων ἢ τῶν συλλαβῶν συντιθέασιν
+ὀνόματα ἢ ῥήματα, ἀνάλυσις δὲ καθ’ ἣν τὰ συντεθέντα | ἀναλύουσιν <note type="marginal">f. 91r</note>
+ἐπὶ τὰ ἁπλᾶ ἐξ ὧν συνετέθη, εἰς τὰς συλλαβὰς καὶ τὰ στοιχεῖα. ἔστιν δὲ
+<lb n="15"/> καὶ παρὰ τοῖς φυσιολόγοις σύνθεσις καὶ ἀνάλυσις, σύνθεσις μὲν ἡ γένεσις
+καθ’ ἣν ἀπὸ τῶν ἁπλῶν ἐπὶ τὰ σύνθετα ἔρχονται, δεικνύντες ὅτι ἀπὸ
+τῶν δ στοιχείων οἱ δ χυμιὶ ἀφ’ ὧν ἄνθρωποι, ἀνάλυσις δὲ καθ’ ἣν
+ἀπὸ τῶν συνθέτων ἐπὶ τὰ ἁπλᾶ ἔρχονιαι, οἷον ὁ ἄνθρωπος ἐκ τῶν δ <lb n="5"/>
+χυμῶν, οἱ δ χυμοὶ ἐκ τῶν δ στοιχείων. καὶ παρὰ τοῖς φιλοσόφοις δὲ
+<lb n="20"/> ἔστιν σύνθεσις καὶ ἀνάλυσις, σύνθεσις μέν, ὅταν ἀπὸ τῶν ἁπλῶν εἰδῶν
+ἔλθωσιν ἐπὶ τὰ σύνθετα, οἷον ἀπὸ τοῦ καθ’ αὑτὸ καλοῦ ἐπὶ τὸ ἐν τῶ
+νῷ καλόν, ἐπὶ τὸ ἐν τῇ ψυχῇ, ἐπὶ τὸ ἐν τοῖς σώμασιν· ἀνάλυσις δέ
+ἐστιν, ὅταν ἀπὸ τῶν ἐν τοῖς αἰσθητοῖς εἰδῶν ἀναδράμωσιν ἐπὶ τὰ ἐν ἰοῖς <lb n="10"/>
+νοητοῖς. ἔστιν δὲ καὶ ἐρωτικὴ ἀνάλυσις, ᾗ κέχρηται ἐν τῷ Συμποσίῳ
+<lb n="25"/> ἀπὸ· ἰοῦ ἐν τοῖς αἰσθητοῖς κάλλους ἀνατρέχων ἐπὶ τὸ νοητὸν νοητὸν
+ἔστιν δὲ καὶ γεωμετρικὴ ἀνάλυσις † ἡ πῶς τὸ δεύτερον τῶν Εὐκλείδου
+ἀναλύεται ὅλον. καὶ τήν τοιαύτην ἀνάλυσιν ὁ Γεμῖνος ὁριζόμενός φησιν <lb n="15"/>
+“ἀνάλυσίς ἐστιν ἀποδείξεως εὕρεσις”· ἀπὸ γὰρ τοῦ συμπεράσματος ἔρχονται
+οἱ ἀναλύοντες· καὶ ἐὰν εὕρωσιν ἀναλῦσαι, εὐχερῶς ἃ ἀναλύοντες
+<lb n="30"/> εὑρήκασιν συνθέντες ποιοῦνται τὴν ἀπόδειξιν· ὥστε καλῶς ὡρίσατο τὴν
+ἀνάλυσιν ἀποδείξεως εὕρεσιν εἶναι. ἔστιν δὲ καὶ παρὰ τοῖς ἀστρονόμοις
+σύνθεσις καὶ ἀνάλυσις. ἔστιν οὖν καὶ ἐν τοῖς συλλογισμοῖς. καὶ σύνθεσις <lb n="20"/>
+μέν ἐστιν ἡ συναγωγὴ τῶν λημμάτων καὶ ἡ γένεσις αὐτοῦ τοῦ συλλογισμοῦ·
+οἷον θέλω ἀποδεῖξαι ὅτι ἡ ψυχὴ ἀθάνατός ἐστιν, καὶ συνάγω
+<lb n="35"/> λήμματά τινα, ἐξ ὧν πλέκω συλλογισμὸν οὕτω· ἡ ψυχὴ αὐτοκίνητον·
+<note type="footnote">ad 1—3 in sinistro margine ascripsit ἐν μὲν τοῖς πρακτικοῖς τὴν τοῦ ἀγαθοῦ καὶ κακοῦ
+διάκρισιν· ἐν δὲ τοῖς θεωρητικοῖς τὴν τοῦ ἀληθοῦς καὶ ψευδοῦς ἐπιδρομήν P 2 εἴ
+γε scripsi: εἰ δὲ (sic) P ad 3—7 in dextro margine ascripsit διαρεῖται (sic)
+τὸ ἁ βιβλίον εἰς 7. καὶ ἐν μὲν τῶ πρώτω τμήματι περὶ συνθέσεως συλλογισμῶν, ἐν δὲ τῶ β
+περὶ εὑρέσεως λημμάτων, ἐν δὲ τῶ γ(??) περὶ ἀναλύσεως P 6 περὶ prius superscr. P
+14 immo εἰς τὰ ἁ. 24 ἐρωτηματικὴ prave Waitz Org. I 44 ἐν τῷ Συμποσίῳ]
+c. 24 p. 204 D sqq. 25 κάλους—κάλος P 26 ἦ που Waitz Ι. c. ἠπῶ in P scriptum
+esse arbitratus: ᾖπερ Diels 30 ὁρίσατο P</note>
+</div>
+</div>
+</body>
+  </text>
+</TEI>

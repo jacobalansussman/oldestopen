@@ -1,0 +1,32 @@
+id: "han-sifen-li-rule-yueshi-steps"
+title: "Working: Rule for lunar eclipses: (years into eclipse-bu - 1) times 1081 over 513, times 135 over 23 gives …"
+statement: "Each of these steps, as the text states it, holds: (1) 求後食加五百二十分 [135/23 = 5+20/23] (l.232)."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 224-233"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 224-233. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "推月食術曰置入蔀㑹年數減一以食數乗之滿嵗數¶\n得一名曰積食不滿為食餘以月數乗積滿食法得一¶\n<pb:KR2a0009_WYG_013-13a>¶\n名為積月不滿為月餘分積月以章月除去之其餘為¶\n入章月數當先除入章閏乃以十二除去之不滿者命¶\n以十一月算盡之外則前十一月前食月也¶\n求入章閏者置入章月以章閏乗之滿章月得一則入¶\n章閏數也餘分滿二百二十四以上至二百三十一為¶\n食在閏月閏或進退以朔日定之求後食加五百二十¶\n分滿法得一月數命之如法其分盡食算上¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r027_steps_true)."
+  year: null
+  note: "Problem: Rule for lunar eclipses: (years into eclipse-bu - 1) times 1081 over 513, times 135 over 23 gives months; remainder 224 to 231 puts the eclipse in an intercalary month; next eclipse add 5 months 20 parts."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r027_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r027_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "五百二十分 read as 5 months 20 parts; constants 1081, 513, 135, 23 named via 食數 etc. Flags on this record: corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently."

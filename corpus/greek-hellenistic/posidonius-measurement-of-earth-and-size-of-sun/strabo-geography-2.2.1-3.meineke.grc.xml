@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Γεωγραφικά</title>
+                <author>Strabo</author>
+                <editor>August Meinecke</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+                </titleStmt>
+            <extent>About 100Kb</extent> 
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Strabo</author>
+                        <title xml:lang="lat">Strabonis Geographica</title>
+                        <editor>August Meinecke</editor>
+                        <imprint>
+                            <pubPlace>Leipzig</pubPlace>
+                            <publisher>Teubner</publisher>
+                            <date>1877</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/bub_gb_MvoHAAAAQAAJ/page/n5/mode/2up">Internet Archive</ref><!-- Volume 1 -->
+                    <ref target="https://archive.org/details/strabonisgeogra01meingoog/page/n5/mode/2up">Internet Archive</ref><!-- Volume 2 -->
+                    <ref target="https://archive.org/details/strabonisgeogra06stragoog/page/n6/mode/2up">Internet Archive</ref><!-- Volume 3 -->
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section"
+                    matchPattern="(\w+).(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book and chapter and section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter"
+                    matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book"
+                    matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book</p>
+                </cRefPattern>
+            </refsDecl>
+
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2018-04-25" who="Lisa Cerrato">EpiDoc and CTS conversion; cleanup markup</change>
+            <change when="2016-10-03" who="Lisa Cerrato">converted beta code to Unicode; clean up Latin; removed some entities</change>
+            <change when="1993-07-01" who="various">GRC Books 1-5, WPM Books 6-9, JN Books 10-14, GRC Books 16-17. Tagged in conformance with Prose.g dtd.</change>
+          </revisionDesc>
+
+    </teiHeader>
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0099.tlg001.perseus-grc2"> 
+<div n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<!-- EXCERPT. Strabo, Geography 2.2.1-3 (Meineke 1877, vol. I; the pb elements give the page numbers of the source): Strabo turns to Posidonius's work On the Ocean; at 2.2.2 he cites, among the more recent measurements of the Earth, the one that makes it smallest, which Posidonius accepts, about 180,000 stades (περὶ ὀκτωκαίδεκα μυριάδας). The whole of chapter 2.2 is included. Source lines copied verbatim; the enclosing book div (source line 202) and its closing tag were added. -->
+<div type="textpart" subtype="book" n="2"> 
+<!-- source lines 245-248 -->
+<div type="textpart" subtype="chapter" n="2"> 
+    <div type="textpart" subtype="section" n="1"><p rend="align(indent)">ἴδωμεν δὲ καὶ Ποσειδώνιον ἅ φησιν ἐν τοῖς περὶ ὠκεανοῦ· δοκεῖ γὰρ ἐν αὐτοῖς τὰ πολλὰ γεωγραφεῖν, τὰ μὲν οἰκείως τὰ δὲ μαθηματικώτερον. οὐκ ἄτοπον οὖν ἔνια καὶ τῶν ὑπὸ τούτου λεγομένων διαιτῆσαι, τὰ μὲν νῦν τὰ δʼ ἐν τοῖς καθʼ ἕκαστα ὡς ἂν ὑποπίπτῃ, μέτρου τινὸς ἐχομένους. ἔστιν οὖν τι τῶν πρὸς γεωγραφίαν οἰκείων τὸ τὴν γῆν ὅλην ὑποθέσθαι σφαιροειδῆ καθάπερ καὶ τὸν κόσμον, καὶ τὰ ἄλλα παραδέξασθαι τὰ ἀκόλουθα τῇ ὑποθέσει ταύτῃ· τούτων δʼ ἐστὶ καὶ τὸ πεντάζωνον αὐτὴν εἶναι.</p></div> 
+<div type="textpart" subtype="section" n="2"><p rend="align(indent)">φησὶ δὴ ὁ Ποσειδώνιος τῆς εἰς πέντε ζώνας διαιρέσεως ἀρχηγὸν γενέσθαι Παρμενίδην· ἀλλʼ ἐκεῖνον μὲν σχεδόν τι διπλασίαν ἀποφαίνειν τὸ πλάτος τὴν διακεκαυμένην<note resp="Teubner" anchored="true"><foreign xml:lang="lat">post</foreign> διακεκαυμένην· τῆς μεταξὺ τῶν τροπικῶν</note> ὑπερπίπτουσαν ἑκατέρων τῶν τροπικῶν εἰς τὸ ἐκτὸς καὶ πρὸς ταῖς εὐκράτοις· Ἀριστοτέλη δὲ αὐτὴν καλεῖν τὴν μεταξὺ τῶν τροπικῶν, τὰς δὲ μεταξὺ τῶν τροπικῶν καὶ τῶν ἀρκτικῶν εὐκράτους. ἀμφοτέροις δʼ ἐπιτιμᾷ δικαίως· διακεκαυμένην γὰρ λέγεσθαι τὸ ἀοίκητον διὰ καῦμα· τῆς δὲ μεταξὺ τῶν τροπικῶν πλέον ἢ τὸ ἥμισυ τοῦ πλάτους οὐκ οἰκήσιμόν ἐστιν ἐκ τῶν ὑπὲρ Αἰγύπτου στοχαζομένοις Αἰθιόπων, εἴπερ τὸ μὲν ἥμισυ τοῦ παντὸς πλάτους ἐστὶν ὃ διαιρεῖ ἐφʼ ἑκάτερα ὁ ἰσημερινός, τούτου δὲ τὸ μὲν ἀπὸ τῆς Συήνης, ἥπερ ἐστὶν ὅριον τοῦ θερινοῦ τροπικοῦ, εἰς Μερόην εἰσὶ πεντακισχίλιοι, τὸ δʼ ἐνθένδε ἕως <del>τοῦ</del> τῆς Κινναμωμοφόρου παραλλήλου, ὅσπερ ἐστὶν ἀρχὴ τῆς διακεκαυμένης, τρισχίλιοι. τοῦτο μὲν οὖν τὸ <pb n="p.126"/> διάστημα πᾶν ἐστι μετρητόν, πλεῖταί τε γὰρ καὶ ὁδεύεται· τὸ δʼ ἑξῆς μέχρι τοῦ ἰσημερινοῦ λόγῳ δείκνυται κατὰ τὴν ὑπʼ Ἐρατοσθένους γενομένην ἀναμέτρησιν τῆς γῆς ὅτι ἐστὶ σταδίων ὀκτακισχιλίων ὀκτακοσίων· ὃν δὴ λόγον ἔχει τὰ μύρια ἑξακισχίλια ὀκτακόσια πρὸς τὰ ὀκτακισχίλια <del>ὀκτακόσια</del>, τοῦτον ἂν ἔχοι τὸ μεταξὺ τῶν τροπικῶν διάστημα πρὸς τὸ τῆς διακεκαυμένης πλάτος. κἂν τῶν νεωτέρων δὲ ἀναμετρήσεων εἰσάγηται ἡ ἐλαχίστην ποιοῦσα τὴν γῆν, οἵαν ὁ Ποσειδώνιος ἐγκρίνει περὶ ὀκτωκαίδεκα μυριάδας οὖσαν, περὶ ἥμισύ που ἀποφαίνει τὴν διακεκαυμένην τῆς μεταξὺ τῶν τροπικῶν ἢ μικρῷ τοῦ ἡμίσους μείζονα, ἴσην δὲ καὶ τὴν αὐτὴν οὐδαμῶς. τοῖς τε ἀρκτικοῖς οὔτε παρὰ πᾶσιν οὖσιν οὔτε τοῖς αὐτοῖς πανταχοῦ τίς ἂν διορίζοι τὰς εὐκράτους, αἵπερ εἰσὶν ἀμετάπτωτοι; τὸ μὲν οὖν μὴ παρὰ πᾶσιν εἶναι τοὺς ἀρκτικούς, οὐδὲν ἂν εἴη πρὸς τὸν ἔλεγχον· δεῖ γὰρ παρὰ τοῖς τὴν εὔκρατον οἰκοῦσιν εἶναι πᾶσι, πρὸς οὕσπερ καὶ λέγεται μόνους εὔκρατος. τὸ δὲ μὴ πανταχοῦ τὸν αὐτὸν τρόπον, ἀλλὰ μεταπίπτειν, καλῶς εἴληπται.</p></div> 
+<div type="textpart" subtype="section" n="3"><p rend="align(indent)">αὐτὸς δὲ διαιρῶν εἰς τὰς ζώνας πέντε μέν φησιν εἶναι χρησίμους πρὸς τὰ οὐράνια, τούτων δὲ περισκίους δύο τὰς ὑπὸ τοῖς πόλοις μέχρι τῶν ἐχόντων τοὺς τροπικοὺς ἀρκτικούς, ἑτεροσκίους δὲ τὰς ἐφεξῆς ταύταις δύο μέχρι τῶν ὑπὸ τοῖς τροπικοῖς οἰκούντων, ἀμφίσκιον δὲ τὴν μεταξὺ τῶν τροπικῶν· πρὸς δὲ τὰ ἀνθρώπεια ταύτας τε καὶ δύο ἄλλας στενὰς τὰς ὑπὸ τοῖς τροπικοῖς, καθʼ ἃς ἥμισύ πως μηνὸς κατὰ κορυφήν ἐστιν ὁ ἥλιος, δίχα διαιρουμένας ὑπὸ τῶν τροπικῶν. ἔχειν γάρ τι ἴδιον τὰς ζώνας ταύτας, αὐχμηράς τε ἰδίως καὶ ἀμμώδεις ὑπαρχούσας καὶ ἀφόρους πλὴν σιλφίου καὶ πυρωδῶν τινων καρπῶν συγκεκαυμένων· ὄρη γὰρ <pb n="p.127"/> μὴ εἶναι πλησίον ὥστε τὰ νέφη προσπίπτοντα ὄμβρους ποιεῖν, μηδὲ δὴ ποταμοῖς διαρρεῖσθαι· διόπερ οὐλότριχας καὶ οὐλόκερως καὶ προχείλους καὶ πλατύρρινας γεννᾶσθαι· τὰ γὰρ ἄκρα αὐτῶν συστρέφεσθαι· καὶ τοὺς ἰχθυοφάγους δὲ κατὰ ταύτας τὰς ζώνας οἰκεῖν. ὅτι δὲ ταῦτʼ ἴδια τῶν ζωνῶν τούτων, δηλοῦν φησὶ τὸ τοὺς νοτιωτέρους αὐτῶν ἔχειν τὸ περιέχον εὐκρατότερον καὶ τὴν γῆν καρπιμωτέραν καὶ εὐυδροτέραν. </p> </div></div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

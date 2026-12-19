@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+
+<titleStmt>
+<title>Letters</title>
+<author>Plato</author>
+	<editor role="translator">R. G. Bury</editor>
+	<respStmt>
+		<resp>Prepared under the supervision of</resp>
+		<name>Lisa Cerrato</name>
+		<name>William Merrill</name>
+		<name>Elli Mylonas</name>
+		<name>David Smith</name>
+	</respStmt>
+	<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release">1996</date>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+					<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt> 
+			<notesStmt>
+				<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+				<note>Perseus 2.0</note>
+			</notesStmt>
+
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Robert Gregg Bury</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1929</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">9</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/b2900049x_0009/page/394/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section"
+			matchPattern="(\w+).(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+			<p>This pointer pattern extracts letter and section</p>
+		</cRefPattern>
+		<cRefPattern n="letter"
+			matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+			<p>This pointer pattern extracts letter</p>
+		</cRefPattern>
+	</refsDecl>
+	<refsDecl>
+		<refState unit="letter"/>
+		<refState unit="section"/>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="letter"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="letter"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure match="div/div[@subtype='letter']" use="@n" unit="letter" delim=":">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-10-16" who="Lisa Cerrato">EpiDoc and CTS conversion</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+
+</revisionDesc>
+
+</teiHeader>
+	
+<text xml:lang="eng">
+	<body xml:base="urn:cts:greekLit:tlg0059.tlg036.perseus-eng2">
+		<div n="urn:cts:greekLit:tlg0059.tlg036.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Bury's English translation of Plato (attributed), Letter VII, Stephanus pages 342-343, copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg036/tlg0059.tlg036.perseus-eng2.xml; the rest of the Letters is omitted. -->
+<div type="textpart" subtype="letter" n="7">
+<div type="textpart" subtype="section" resp="perseus" n="342">
+		<p>But were I to undertake this task it would not, as I think, prove a good thing for men, save for some few who are able to discover the truth themselves with but little instruction;  for as to the rest, some it would most unseasonably fill with a mistaken contempt, and others with an overweening and empty aspiration, as though they had learnt some sublime mysteries.
+<milestone unit="page" n="342"/><milestone n="342a" unit="section"/>
+<milestone ed="P" unit="para"/>But concerning these studies I am minded to speak still more at length;  since the subject with which I am dealing <note anchored="true" resp="Loeb">Cf. <bibl n="Plat. L. 7.341c">Plat. L. 7.341c</bibl>.</note> will perhaps be clearer when I have thus spoken.  For there is a certain true argument which confronts the man who ventures to write anything at all of these matters, an argument which, although I have frequently stated it in the past, seems to require statement also at the present time.
+<milestone ed="P" unit="para"/>Every existing object has three things <note anchored="true" resp="Loeb">cf. <bibl n="Plat. Laws 895d">Plat. Laws 895d</bibl>, where Essence, Definition, and Name are enumerated;  also <bibl n="Plat. Parm. 142a">Plat. Parm. 142a</bibl>.</note> which are the necessary means by which knowledge of that object is acquired;  and the knowledge itself is a fourth thing;  and as a fifth one must postulate the object itself which is cognizable
+<milestone n="342b" unit="section"/> and true.  First of these comes the name;  secondly the definition;  thirdly the image;  fourthly the knowledge.  If you wish, then, to understand what I am now saying, take a single example and learn from it what applies to all.  There is an object called a circle, which has for its name the word we have just mentioned and, secondly, it has a definition, composed of names and verbs;  for <q type="emph">that which is everywhere equidistant from the extremities to the center</q> will be the definition of that object which has for its name <q type="emph">round</q> and <q type="emph">spherical</q> and <q type="emph">circle.</q> <note anchored="true" resp="Loeb">For the definition of <q type="emph">circle</q> cf. <bibl n="Plat. Tim. 33b">Plat. Tim. 33b</bibl>, <bibl n="Plat. Parm. 137e">Plat. Parm. 137e</bibl>.</note>
+<milestone n="342c" unit="section"/> And in the third place there is that object which is in course of being portrayed and obliterated, or of being shaped with a lathe, and falling into decay;  but none of these affections is suffered by the circle itself, whereto all these others are related inasmuch as it is distinct therefrom.  Fourth comes knowledge and intelligence and true opinion regarding these objects;  and these we must assume to form a single whole, which does not exist in vocal utterance or in bodily forms but in souls;  whereby it is plain that it differs both from the nature of the circle itself and from the three previously mentioned.  And of those four
+<milestone n="342d" unit="section"/> intelligence approaches most nearly in kinship and similarity to the fifth, <note anchored="true" resp="Loeb">This echoes the language of <bibl n="Plat. Rep. 490b">Plat. Rep. 490b</bibl>.</note> and the rest are further removed.
+<milestone ed="P" unit="para"/>The same is true alike of the straight and of the spherical form, and of color, and of the good and the fair and the just, and of all bodies whether manufactured or naturally produced (such as fire and water and all such substances), and of all living creatures, and of all moral actions or passions in souls.  For unless <milestone n="342e" unit="section"/> a man somehow or other grasps the four of these, he will never perfectly acquire knowledge of the fifth.</p></div>
+<div type="textpart" subtype="section" resp="perseus" n="343">
+		<p>Moreover, these four attempt to express the quality of each object no less than its real essence, owing to the weakness inherent in language <note anchored="true" resp="Loeb">cf. <bibl n="Plat. Crat. 438d">Plat. Crat. 438d</bibl>, <bibl n="Plat. Crat. 438e">Plat. Crat. 438e</bibl>.</note>;
+<milestone unit="page" n="343"/><milestone n="343a" unit="section"/> and for this reason, no man of intelligence will ever venture to commit to it the concepts of his reason, especially when it is unalterable—as is the case with what is formulated in writing.
+<milestone ed="P" unit="para"/>But here again you must learn further the meaning of this last statement.  Every one of the circles which are drawn in geometric exercises or are turned by the lathe is full of what is opposite to the fifth, since it is in contact with the straight everywhere <note anchored="true" resp="Loeb">i.e. any number of straight tangents to a circle may be drawn;  or, a circle, like a straight line, is composed of points, therefore the circular is full of the elements of the straight.</note>;  whereas the circle itself, as we affirm, contains within itself no share greater or less of the opposite nature.  And none of the objects, we affirm, has any fixed name,
+<milestone n="343b" unit="section"/> nor is there anything to prevent forms which are now called <q type="emph">round</q> from being called <q type="emph">straight,</q> and the <q type="emph">straight</q> <q type="emph">round</q> <note anchored="true" resp="Loeb">f. <bibl n="Plat. Crat. 384d">Plat. Crat. 384d</bibl>, <bibl n="Plat. Crat. 384e">Plat. Crat. 384e</bibl> for the view that names are not natural but conventional fixities.</note>;  and men will find the names no less firmly fixed when they have shifted them and apply them in an opposite sense.  Moreover, the same account holds good of the Definition also, that, inasmuch as it is compounded of names and verbs, it is in no case fixed with sufficient firmness. <note anchored="true" resp="Loeb">cf. <bibl n="Plat. Theaet. 208b">Plat. Theaet. 208b ff</bibl>. for the instability of Definitions.</note> And so with each of the Four, their inaccuracy is an endless topic;  but, as we mentioned a moment ago, the main point is this, that while there are two separate things, the real essence and the quality,
+<milestone n="343c" unit="section"/> and the soul seeks to know not the quality but the essence, each of the Four proffers to the soul either in word or in concrete form that which is not sought;  and by thus causing each object which is described or exhibited to be always easy of refutation by the senses, it fills practically all men with all manner of perplexity and uncertainty.  In respect, however, of those other objects the truth of which, owing to our bad training, we usually do not so much as seek—being content with such of the images as are proffered,—those of us who answer are not made to look ridiculous by those who question,
+<milestone n="343d" unit="section"/> we being capable of analysing and convicting the Four.  But in all cases where we compel a man to give the Fifth as his answer and to explain it, anyone who is able and willing to upset the argument gains the day, and makes the person who is expounding his view by speech or writing or answers appear to most of his hearers to be wholly ignorant of the subjects about which he is attempting to write or speak;  for they are ignorant sometimes of the fact that it is not the soul of the writer or speaker that is being convicted but the nature of each of the Four, which is essentially defective.  But it is the methodical study
+			<milestone n="343e" unit="section"/> of all these stages, passing in turn from one to another, up and down, which with difficulty implants knowledge, when the man himself, like his object, is of a fine nature;  </p></div>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div></body></text></TEI>

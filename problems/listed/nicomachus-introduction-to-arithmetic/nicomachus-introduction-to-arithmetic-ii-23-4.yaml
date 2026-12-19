@@ -1,0 +1,40 @@
+id: nicomachus-introduction-to-arithmetic-ii-23-4
+title: Is the arithmetic mean characterised by the mean taken twice, or the two means, equalling the sum of the extremes?
+statement: "For positive numbers: b − a = c − b iff a + c = 2b; for four terms, b − a = d − c iff a + d = b + c, and c − a = d − b iff a + d = b + c (conjoined, disjunct, alternate)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.23.4 (p.104)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.23.4 (p.104). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἂν γεωμετρικὴ ἀντὶ ἀριθμητικῆς. ἴδιον δὲ ὑπάρχει
+
+    τῆςδε τῆς μεσότητος, ὃ μηδεμιᾷ ἄλλῃ συμβέβηκε, τὸ
+    κατὰ σύνθεσιν τῶν ἄκρων ὑποδιπλάσιον ἢ ἶσον τὸ
+    μέσον εἶναι, ἄν τε συνημμένως ἄν τε διεζευγμένως
+    σκοπῆται ἄν τε ἐναλλάξ· ἢ γὰρ τὸ μέσον σύν ἑαυτῷ
+
+     ἢ τὰ μέσα σύν ἀλλήλοις ἶσα τῇ τῶν ἄκρων συνθέσει.
+  translation: "Peculiar to this mean, belonging to no other, is that the mean is half the sum of the extremes, or equal [taken twice], whether considered conjoined, disjunct or alternately: the mean with itself, or the means with one another, equal the sum of the extremes."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: b-a = c-b gives 2b = a+c Checked in Lean (OldestOpen.Listed.r3u40.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c37
+  resolution: OldestOpen.Listed.r3u40.c37_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Belonging to no other' is stated as the converse direction. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind lacks the alternate case; main's iff gives 'peculiar' (R10). A fresh independent statement is still needed."

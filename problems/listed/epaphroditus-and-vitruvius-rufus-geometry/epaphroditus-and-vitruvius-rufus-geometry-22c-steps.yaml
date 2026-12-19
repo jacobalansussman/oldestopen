@@ -1,0 +1,32 @@
+id: "epaphroditus-and-vitruvius-rufus-geometry-22c-steps"
+title: "Working: Sum of the decagon numbers from one up to 10: double the tenth, add 10, multiply by 11 and take a …"
+statement: "Each of these steps, as the text states it, holds: (1) numerum datum in decagonum fit CCCLXX. hoc duco per unum plus, hoc est XI, fit … [(2*370 + 10)*11 = 8250] (§22); (2) partior G, fit oo CCCLXXV [8250/6 = 1375] (§22)."
+kind: "yes-no"
+date:
+  earliest: 101
+  latest: 350
+  note: "Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. \"Vitruvius Rufus\" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …"
+source:
+  text: "epaphroditus-and-vitruvius-rufus-geometry"
+  author: "\"Epaphroditus\" and \"Vitruvius Rufus, architect\" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)"
+  work: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum"
+  locus: "§22"
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §22. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: "Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit \"incipit Aprofiditi feliciter et Betrubi Rufi architectonis\"; excerpts also survive in later geometrical manuscripts described by Bubnov."
+  original: "parte XG, fit X, erit huius decagoni latus, Ab asse usque X in deca-\ngonum. S. Q. numerum datum in decagonum fit CCCLXX. hoc duco\nper unum plus, hoc est XI, fit GI CCL. partior G, fit oo CCCLXXV.\nSi cum lateribus dixerit. numerum datum in trigonum fit LV. hoc adicio.\nSi sine lateribus hoc deduco et renuntio."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r051_steps_true)."
+  year: null
+  note: "Problem: Sum of the decagon numbers from one up to 10: double the tenth, add 10, multiply by 11 and take a sixth, 1375; 'with sides' add the triangular 55, 'without sides' take it away."
+lean:
+  statement: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r051_steps"
+  resolution: "OldestOpen.Calc.EpaphroditusAndVitruviusRufusGeometry.r051_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the rule statement omits 'eight times'; the sum skips the doubling and adding of 10 in words, and the OCR reads the thousands of 8250 as 'GI' Listed by one reader in December 2026; the attribution and the status have not been checked independently."

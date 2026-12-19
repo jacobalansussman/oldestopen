@@ -1,0 +1,40 @@
+id: cleomedes-caelestia-ii-2-shadows
+title: Is the shadow of a sphere lit by a sphere a cylinder, basket or cone as the lit sphere is equal, greater, or less?
+statement: Balls B1 (light) = closedBall(O1, r1), B2 (lit) = closedBall(O2, r2), disjoint. The shadow is the set of points outside B2 every segment from which to a point of B1 meets B2. If r1 = r2, the shadow is unbounded and lies within distance r2 of the line O1O2; if r1 < r2, it lies in no cylinder about that line (widening without bound); if r1 > r2, it is bounded (conical).
+kind: yes-no
+date:
+  earliest: -50
+  latest: 400
+  note: Composition date of the text (catalog cleomedes-caelestia). Undated. Cleomedes cites no author later than Posidonius (d. c. 51 BCE) and seems not to know Ptolemy, so Hultsch and Heath put him in the mid-1st century BCE, and Heath held that he can hardly be later than the early 2nd century CE. Neugebauer argued from the astronomical data for 371 CE (+-50 …
+source:
+  text: cleomedes-caelestia
+  author: Cleomedes
+  work: Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia)
+  locus: II.2, p.170
+  citation: "Cleomedes, On the Circular Motions of the Celestial Bodies (Caelestia), II.2, p.170. Edition named in the catalog: Ziegler, H. (ed.) Cleomedis De motu circulari corporum caelestium libri duo. Leipzig: Teubner, 1891. Read in cleomedes-caelestia.ziegler-1891.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    Καὶ μὴν ὅταν σῶμα ὑπὸ σώματος φωτίζηται σφαιροειδοῦς
+    σφαιροειδές, ἐὰν μὲν ἴσα ἀλλήλοις, κυλινδροειδὴς
+     ἀποπέμπεται ἡ τοῦ φωτιζομένου σκιά, ὁπόταν
+    δὲ μεῖζον τὸ φωτιζόμενον, καλαθοειδής, ἀεὶ κατὰ
+    τὰ σκέλη μᾶλλον πλατυνομένη καὶ εἰς ἄπειρον προῖοῦσα.
+
+    Ἐὰν δὲ μεῖζον ᾖ τὸ φωτίζον, ἀναγκαῖον τὴν
+    σκιὰν τοῦ φωτιζομένου κωνοειδῶς σχηματίζεσθαι. Ἐπεὶ
+  translation: When a spherical body is lit by a spherical body, if they are equal the shadow of the lit body is sent out cylinder-shaped; when the lit body is greater, basket-shaped, ever widening and going to infinity; if the lighting body is greater, the shadow must be cone-shaped.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: tangent cones to two spheres (Aristarchus, On Sizes)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u49.c36
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated, not proved: the three-case umbra geometry in space was not attempted beyond the statement. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u49.c36_equiv)."

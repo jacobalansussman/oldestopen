@@ -1,0 +1,43 @@
+id: euclid-optics-25
+title: With two eyes as far apart as the diameter, is a whole hemisphere seen?
+statement: For two eyes outside a sphere of radius r at distance 2r apart, some closed hemisphere is contained in what they see together. (Refuted.)
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-optics). Dated with Euclid. The earlier of the two recensions (Heiberg's A) is accepted as Euclid's.
+source:
+  text: euclid-optics
+  author: Euclid
+  work: Euclid, Optics
+  locus: Prop. 25
+  citation: "Euclid, Optics, Prop. 25. Edition named in the catalog: Heiberg, J. L. (ed.) Optica, Opticorum recensio Theonis, Catoptrica, cum scholiis antiquis. Euclidis opera omnia vol. VII. Leipzig: Teubner, 1895. Read in optica.heiberg-1895.grc.xml."
+  witness: The oldest Greek manuscript dates from the 10th century. The earlier recension survives in Vienna, Vind. gr. XXXI.13 and Florence, Laur. XXVIII.3; a later recension with a preface is attributed to Theon of Alexandria (4th century CE) and was quoted by Nemesius c. 400 CE.
+  original: |-
+    Σφαίρας διὰ δύο ὀμμάτων ὁρωμένης ἐὰν ἡ διάμετρος τῆς σφαίρας ἴση ᾖ τῇ
+     εὐθείᾳ, ἐφʼ ἣν διεστήκασι τὰ ὄμματα ἀπʼ ἀλλήλων, τὸ ἡμισφαίριον
+     αὐτῆς
+     ὀφθήσεται ὅλον.
+  translation: When a sphere is seen through two eyes, if the diameter of the sphere is equal to the straight line by which the eyes stand apart from one another, the whole hemisphere will be seen.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Proved in the text itself (Euclid, Optics, Prop. 25). Checked in Lean (OldestOpen.Listed.r3u04.c42_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u04.c42
+  resolution: OldestOpen.Listed.r3u04.c42_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted in space: unit sphere, eyes (1,1,0), (-1,1,0) (Euclid's own configuration); the points (0,0,+-1), one of which lies in any given hemisphere, are seen by neither eye. Euclid argues in a plane section and rotates the figure. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". 'The whole hemisphere will be seen' is containment of a hemisphere (R12), not equal measure; Euclid's claim is a real error (eyes at (±1,1,0), unit sphere: even the union's measure is below half), refutation kept (R8). A fresh independent statement is still needed."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

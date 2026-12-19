@@ -1,0 +1,86 @@
+id: bm-13901-19-problem
+title: Which two squares, their sides summing to 0;50, make 0;23 30 when the square of the excess is added to the areas?
+statement: |
+  Two squares with sides c1 > c2: the areas, with the square of the amount by which one side exceeds the other added
+  to them, make 0;23 30 (= 47/120), as the edition's transliteration reads, and the sides together make 0;50 (= 5/6):
+  c1² + c2² + (c1 − c2)² = 0;23 30 and c1 + c2 = 0;50. Find the sides. As formalized: no pair of positive rational
+  numbers with c2 < c1 satisfies these conditions (the solution set is empty). The second condition, "the sides
+  together make 0;50", is wholly restored by the editor.
+caveat: |
+  The total 0;23 30 is the transliteration's reading of the statement; the procedure's next line, and Robson's
+  translation of both lines, have 0;23 20. With 0;23 20 the problem has the rational answer 0;30 and 0;20; with
+  0;23 30 it forces (c1 − c2)² = 4/135, which is not a rational square, so its only real answer (c1, c2 = 5/12 ±
+  √(1/135)) is irrational. The restored 0;50 is the editor's, made for the reading 0;23 20. The first clause is read
+  in two ways (see source.attribution_note); on both readings 0;23 30 gives no rational answer.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 19, rev. i 47'-50'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 47'-50' (transliteration by Robson; line numbers hers, problem numbers as conventionally counted). The translation given here renders her transliteration; her own translation is quoted in the notes."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 47'. mi-it-ha-ra-ti-ia uš-ta-ki-il₅-ma A.ŠA₃{lam} ⸢ak-mur⸣-[ma]
+    r i 48'. ma-la mi-it-har-tum UGU mi-it-har-tim ⸢i-te⸣-[ru]
+    r i 49'. it-ti ra-ma-ni-ša-a-ma uš-ta-ki-il₅ a-⸢na⸣ [...]
+    r i 50'. u₂-ṣi-ib-ma 23.30 mi-it-ha-ra-ti-ia [ak-mur-ma 50]
+  translation: |
+    My square-sides I made hold, and the area I [heaped].
+    As much as a square-side exceeds the (other) square-side,
+    with itself I made hold; to [...]
+    I added, and (it was) 0;23 30. My square-sides [I heaped, and (it was) 0;50].
+    (Literal rendering of Robson's transliteration made for this entry. Her translation, which reads 0;23 20, is
+    quoted in the notes.)
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    Two readings of the first clause, "mi-it-ha-ra-ti-ia uš-ta-ki-il₅-ma A.ŠA₃{lam} ak-mur". Reading A (formalized):
+    "my square-sides I made hold (each with itself) and heaped the area", that is the two areas c1² + c2², so the
+    condition is c1² + c2² + (c1 − c2)² = 0;23 30. This is the standard reconstruction, and it fits the surviving
+    doubling of the total (rev. i 51'), since 2T − (c1 + c2)² = 3(c1 − c2)²; but that subtraction is in Robson's
+    reconstruction of lost lines. Reading B: in this tablet's own idiom "mi-it-ha-ra-ti-ia uš-ta-ki-il₅" without
+    "it-ti ra-ma-ni-ša" ("with itself") is the product c1 × c2: the identical phrase means that in problem 12 (obv. ii
+    28, "I combined my two square-sides and (it was) 0;10"), the scribe writes "with itself" for squaring in the very
+    next clause, and Robson translates this clause "I combined the square-sides then I summed (it and) the area". On
+    reading B the condition is c1 × c2 + (c1 − c2)² = 0;23 30. Either reading, with c1 + c2 = 0;50, leaves no rational
+    solution: reading A forces (c1 − c2)² = 4/135 and reading B (c1 − c2)² = 157/540, neither a rational square.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P19Problem_true): c1 + c2 = 5/6 and the first condition
+    force (c1 − c2)² = 4/135, and 4/135 is not the square of a rational number. The text and its numbers are taken
+    from E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    No consulted publication treats the problem with the total 0;23 30, so no year is given. Lean also proves that
+    the real solution is c1, c2 = 5/12 ± √(1/135) (P19_real_solution) and that with 0;23 20 the answer is 0;30, 0;20
+    (P19_with_23_20). For reading B, a project scratch proof (not part of this entry's Lean) shows that
+    c1 × c2 + (c1 − c2)² = 47/120 with c1 + c2 = 5/6 has no rational solution either.
+lean:
+  statement: OldestOpen.BM13901.P19Problem
+  resolution: OldestOpen.BM13901.P19Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;23 30 = 47/120, 0;23 20 = 7/18, 0;50 = 5/6.
+
+  Robson's translation: "I combined the square-sides then I summed (it and) the area. I combined as much as a
+  square-side exceeds the (other) square-side with itself. I took it away from [the middle of the area] and (it was)
+  0;23 20. I [summed] my square-sides [and (it was) 0;50]." Her "took it away" is a slip for u₂-ṣi-ib-ma, "I added".
+  Her 0;23 20 differs from the 23.30 of her transliteration (and of the edition's web page), unmarked; the
+  procedure's next line (rev. i 51') starts from 23.20. If the tablet has 23.20, the problem has the rational answer
+  0;30 and 0;20; if it has 23.30, statement and procedure disagree on the tablet, and no entry records that.
+
+  Restored by the editor: the whole second condition "[ak-mur-ma 50]", the ends of the verbs ⸢ak-mur⸣-[ma] and
+  ⸢i-te⸣-[ru], and the object of "to [...] I added" (Robson: "[the middle of the area]"). "Exceeds" fixes the order
+  c2 < c1. The rest of the problem is lost in the gap of about 25 lines at the top of rev. ii.

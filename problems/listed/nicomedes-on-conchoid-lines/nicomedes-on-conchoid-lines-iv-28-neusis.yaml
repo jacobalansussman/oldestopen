@@ -1,0 +1,44 @@
+id: nicomedes-on-conchoid-lines-iv-28-neusis
+title: Given an angle and a point outside it, can a line be drawn through the point so that the part between the sides equals a given line?
+statement: For a proper angle HAB, a point C not on AB and not inside the angle, and d > 0, there are H' on the line AH and K on AB with K strictly between C and H' and KH' = d.
+kind: construction
+date:
+  earliest: -250
+  latest: -180
+  note: Composition date of the text (catalog nicomedes-on-conchoid-lines). Nicomedes criticised Eratosthenes's mesolabe (set up after c. 245 BCE); Heath adds that Apollonius called a curve the 'sister of the cochloid', evidently in compliment to Nicomedes, so Nicomedes lived between Eratosthenes and Apollonius. MacTutor gives c. 280-210 BCE for his life.
+source:
+  text: nicomedes-on-conchoid-lines
+  author: Nicomedes
+  work: Nicomedes, On Conchoid Lines (fragments)
+  locus: Pappus, Coll. IV.28 (Hultsch p. 246); Eutocius (Heiberg III p. 102-105)
+  citation: "Nicomedes, On Conchoid Lines (fragments), Pappus, Coll. IV.28 (Hultsch p. 246); Eutocius (Heiberg III p. 102-105). Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. III. Leipzig: Teubner, 1915."
+  witness: Eutocius, commentary on Archimedes's On the Sphere and Cylinder II.1 (6th century CE; Heiberg, Archimedes vol. III, pp. 98 ff.), and Pappus, Collection IV (c. 320 CE; pp. 242-252 Hultsch, the conchoid with Nicomedes's name beginning at IV §39, p. 242) and III (pp. 56-62 Hultsch, Nicomedes's construction of two means); Proclus on Euclid I.
+  original: |-
+    41 Διὰ δὴ τῶν εἰρημένων φανερὸν ὡς δυνατόν ἐστιν γωνίας δοθείσης ὡς τῆς
+     ὑπὸ ΗΑΒ καὶ σημείου ἐκτὸς αὐτῆς
+     τοῦ Γ διάγειν τὴν ΓΗ καὶ
+     ποιεῖν τὴν ΚΗ μεταξὺ τῆς γραμμῆς καὶ τῆς ΑΒ ἴσην τῇ δοθείσῃ.
+
+    Ἤχθω κάθετος ἀπὸ τοῦ Γ σημείου ἐπὶ τὴν ΑΒ ἡ ΓΘ καὶ ἐκβεβλήσθω, καὶ τῇ
+     δοθείσῃ ἴση ἔστω ἡ ∠Θ, καὶ πόλῳ μὲν τῷ Γ, διαστήματι δέ τῷ
+     δοθέντι, τουτέστιν τῇ ∠Θ,
+     κανόνι δὲ τῷ ΑΒ γεγράφθω
+     κοχλοειδὴς γραμμὴ πρώτη ἡ Ε∠Η συμβάλλει ἄρα τῇ ΑΗ διὰ τὸ
+     προλεχθέν. συμβαλλέτω κατὰ τὸ Η, καὶ ἐπεζεύχθω ἡ ΓΗ· ἴση ἄρα καὶ ἡ ΚΗ τῇ
+     δοθείσῃ.
+  translation: Through what has been said it is clear that it is possible, given an angle such as ΗΑΒ and a point Γ outside it, to draw ΓΗ and make ΚΗ, between the line and ΑΒ, equal to the given. Let the perpendicular ΓΘ be drawn from Γ to ΑΒ and produced, let ΔΘ equal the given, and with pole Γ, distance the given ΔΘ, ruler ΑΒ, let the first conchoid ΕΔΗ be drawn; it meets ΑΗ by what was said before. Let it meet at Η and join ΓΗ; then ΚΗ equals the given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text: the conchoid meets AH by IV.27"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u17.c31
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Mechanical construction: only existence is asserted. Holds for every C off AB (conchoid with pole C meets line AH); not proved here (needs the intermediate value theorem). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind puts C on the far side of AB from H and H' on the open ray; the enunciation says only a point outside the angle (R17: keep the source hypothesis). Main remains without proof (pre-existing; true by a continuity argument). A fresh independent statement is still needed."

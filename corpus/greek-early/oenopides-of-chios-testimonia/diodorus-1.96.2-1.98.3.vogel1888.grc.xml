@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="mul">Βιβλιοθήκη Ἱστορική (Books 1-5)</title>
+<author>Diodorus Siculus</author>
+<editor>Immanuel Bekker</editor>
+<editor>Ludwig Dindorf</editor>
+<editor>Friedrich Vogel</editor>
+<funder n="org:Google">Google Digital Humanities Awards Program</funder>
+</titleStmt>
+ 
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+ <date type="release" when="2011-04-14">Perseus 4.0</date>
+ <idno type="filename">tlg0060.tlg001.perseus-grc5.xml</idno>
+ <availability>
+  <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+  <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+ </availability>
+</publicationStmt>
+ 
+ <sourceDesc>
+  <biblStruct>
+   <monogr>
+    <author>Diodorus Siculus</author>
+    <title xml:lang="lat">Diodori Bibliotheca Historica</title>
+    <editor>Immanuel Bekker</editor>
+    <editor>Ludwig Dindorf</editor>
+    <editor>Friedrich Vogel</editor>
+    
+    <imprint>
+     <pubPlace>Leipzig</pubPlace>
+     <publisher>Teubner</publisher>
+     <date>1888-1890</date>
+    </imprint>
+    <biblScope unit="volume">1-2</biblScope>
+   </monogr>
+   <ref target="https://hdl.handle.net/2027/mdp.39015042024086" n="v1_I_IV" >HathiTrust</ref>
+   <ref target="https://hdl.handle.net/2027/mdp.39015066985527" n="v2_V_XII" >HathiTrust</ref>
+  </biblStruct>
+ </sourceDesc>
+</fileDesc>
+
+  <encodingDesc>
+   <editorialDecl><p>Keyboarding</p></editorialDecl>
+   <refsDecl n="CTS">
+    <cRefPattern matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+     <p>This pointer pattern extracts book and chapter and section</p>
+    </cRefPattern>
+    <cRefPattern matchPattern="(\w+).(\w+)"
+     replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+     <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern matchPattern="(\w+)"
+     replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+     <p>This pointer pattern extracts book</p>
+    </cRefPattern>
+   </refsDecl>
+    <refsDecl xml:id="CTS">
+    <citeStructure match="/TEI/text/body" use="@xml:base">
+      <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+        <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+          <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+        </citeStructure>
+      </citeStructure>
+    </citeStructure>
+  </refsDecl>
+</encodingDesc>
+  
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (oenopides-of-chios-testimonia): Diodorus Siculus, Bibliotheca historica I 96.2 and I 98.3 (I. Bekker, L. Dindorf, F. Vogel, Diodori Bibliotheca historica vol. I, Leipzig: Teubner, 1888), copied verbatim from canonical-greekLit data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml. I 96.2: the Egyptian priests list among the Greeks who visited Egypt 'Oenopides of Chios'; I 98.3: Oenopides, having spent time with the priests and astronomers, learnt above all that the sun's circle has an oblique course and moves in the direction opposite to the other stars. The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div and the book 1 div are copied from source lines 85, 86, 87 and 90; each chapter div opening tag (source lines 1590 and 1628) is copied verbatim and closed after the selected section; the closing tags were added so that the excerpt is well-formed; the sections are copied verbatim from the source lines marked below. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5">
+<div n="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5" n="1"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1" n="96"> 
+<!-- source lines 1593-1594 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.96" n="2"> 
+<p>οἱ γὰρ ἱερεῖς τῶν Αἰγυπτίων ἱστοροῦσιν ἐκ τῶν ἀναγραφῶν τῶν ἐν ταῖς ἱεραῖς βίβλοις παραβαλεῖν πρὸς ἑαυτοὺς τὸ παλαιὸν Ὀρφέα τε καὶ Μουσαῖον καὶ Μελάμποδα καὶ Δαίδαλον, πρὸς δὲ τούτοις Ὅμηρόν τε τὸν ποιητὴν καὶ Λυκοῦργον τὸν Σπαρτιάτην, ἔτι δὲ Σόλωνα τὸν Ἀθηναῖον καὶ Πλάτωνα τὸν φιλόσοφον, ἐλθεῖν δὲ καὶ Πυθαγόραν τὸν Σάμιον καὶ τὸν μαθηματικὸν Εὔδοξον, ἔτι δὲ Δημόκριτον τὸν Ἀβδηρίτην καὶ Οἰνοπίδην τὸν Χῖον. </p> </div> 
+</div>
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1" n="98"> 
+<!-- source lines 1633-1634 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0060.tlg001.perseus-grc5:1.98" n="3"> 
+<p> ὑπολαμβάνουσι δὲ καὶ Δημόκριτον παρʼ αὐτοῖς ἔτη διατρῖψαι πέντε καὶ πολλὰ διδαχθῆναι τῶν κατὰ τὴν ἀστρολογίαν. τόν τε Οἰνοπίδην ὁμοίως συνδιατρίψαντα τοῖς ἱερεῦσι καὶ ἀστρολόγοις μαθεῖν ἄλλα τε καὶ μάλιστα τὸν ἡλιακὸν κύκλον ὡς λοξὴν μὲν ἔχει τὴν πορείαν, ἐναντίαν δὲ τοῖς ἄλλοις ἄστροις τὴν φορὰν ποιεῖται. </p> </div> 
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

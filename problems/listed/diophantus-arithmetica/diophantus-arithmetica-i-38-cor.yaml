@@ -1,0 +1,45 @@
+id: diophantus-arithmetica-i-38-cor
+title: Can two numbers in a given ratio be found whose greater's square has a given ratio to the less, the greater, the sum, or the difference?
+statement: For every ratio r > 1 and positive k there are positive rationals x = r*y with x^2 = k*y; with x^2 = k*x; with x^2 = k(x+y); and with x^2 = k(x-y).
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I.38 corollary
+  citation: "Diophantus of Alexandria, Arithmetica, I.38 corollary. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    [Corollarium.] Similiter invenientur eadem
+    ralione: ,
+    duo numeri in ratione data, quorum maioris qua-
+    dratus ad minorem rationem habeat datam;
+    “duo rursus numeri in ratione data, quorum maioris
+    quadratus ad maiorem ipsum rationem habeat datam;
+    et similiter duo numeri in ratione data, quorum
+    maioris quadratus ad summam amborum rationem
+    habeat datam; _
+    et adhuc duo numeri in ratione data quorum
+
+    maioris quadratus ad differentiam amborum rationem -
+    habeat datam.
+  translation: Similarly will be found two numbers in a given ratio such that the square of the greater has a given ratio to the less; such that it has a given ratio to the greater itself; to the sum of both; and to their difference.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: same method as I.35-38 Checked in Lean (OldestOpen.Listed.r4u08.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c48
+  resolution: OldestOpen.Listed.r4u08.c48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The ratio is taken as greater to less, r > 1. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c48_equiv)."

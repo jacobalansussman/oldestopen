@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-43-steps"
+title: "Working: Square inscribed in an isosceles triangle with base 12 and height 8: side 96/20 = 4 4/5, area 23 …"
+statement: "Each of these steps, as the text states it, holds: (1) 12 + 8 = 20 [12 + 8 = 20] (12.43); (2) 12 x 8 = 96 [12*8 = 96] (12.43); (3) 96 : 20 = 4 4/5 [96/20 = 4 + 4/5] (12.43); (4) 4 4/5 x 4 4/5 = 23 1/25 [(4 + 4/5)^2 = 23 + 1/25] (12.44); (5) 1/2 x 48 = 24 [48/2 = 24] (12.49)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.43-49 (p. 254-258)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.43-49 (p. 254-258). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn ein gleichschenkliges Dreieck gegeben ist, dessen  [o  8\n  Grundlinie = 12 Klafter, die Kathete = 8 Klafter und der\n35 Rauminhalt — 48 Klafter, und innerhalb eines solchen Drei-\n  ecks ein Quadrat eingeschrieben wird, den Rauminhalt des\n  Quadrats  zu  finden.  Mache  so:  addiere  Grundlinie  und\n\n  *) Der Schluß von $. 252, 29 an ist sehr id  aus»\n  gedrückt.\n  **) Vgl. 4, 11, woraus es sich ergibt, daß 28 ungenau ist;\n  s. Hultsch, Scriptt. metrol. I S. 46.\n\n  2 voLyovov öe®oy@avıov Hultsch.  3 ’Ev—20  dixaworarnv]\n  C,om. A.  3 'Ev] Schmidt, '4» C. is $z0] Schmidt, om. C.\n  4 Tergdiyavon] Schmidt, rero@yavov C.  5 dà vàv] &zxó C.\n  9 ES E dm C. efr. Eucl. II 12.  15 óoyvic mg. C*. …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r073_steps_true)."
+  year: null
+  note: "Problem: Square inscribed in an isosceles triangle with base 12 and height 8: side 96/20 = 4 4/5, area 23 1/25; the side triangles and the top triangle together with it make 48 = 24 modii."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r073_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r073_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "square side = base x height / (base + height); intermediate fractions garbled in OCR Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

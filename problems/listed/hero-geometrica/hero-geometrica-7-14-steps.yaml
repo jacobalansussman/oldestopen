@@ -1,0 +1,32 @@
+id: "hero-geometrica-7-14-steps"
+title: "Working: Given the hypotenuse 20 schoinia (of a 3-4-5 triangle), the base is 4/5 of it, 16, and the height …"
+statement: "Each of these steps, as the text states it, holds: (1) 4/5 x 20 = 16 [4/5*20 = 16] (7.14)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "7.14-15 (p. 218)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 7.14-15 (p. 218). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Wenn aber die Hypotenuse — 20 Schoinien, und du daraus 14\n  die Grundlinie und die Senkrechte finden willst, mache so:\n  4 >< 20 der Hypotenuse = 80, 12« 80 = 16; so viel\n  Schoinien wird die Grundlinie sein. Ebenso auch die Senk- 15\n  a rechte  zu finden. 3 »« 20 — 60, 1 2« 60 — 12; so viel\n  Schoinien wird die Senkrechte sein.*)"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r034_steps_true)."
+  year: null
+  note: "Problem: Given the hypotenuse 20 schoinia (of a 3-4-5 triangle), the base is 4/5 of it, 16, and the height 3/5, 12."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r034_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r034_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "only valid for triangles similar to 3-4-5 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+    <title xml:lang="grc">Ἱππίας ἐλάττων</title>
+<author>Plato</author>
+    <editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+    <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">1996</date>
+        <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+    </publicationStmt> 
+    <notesStmt>
+        <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+        <note>Perseus 2.0</note>
+    </notesStmt>
+<sourceDesc>
+    <biblStruct>
+        <monogr>
+            <author>Plato</author>
+            <title xml:lang="lat">Platonis Opera</title>
+            <editor>John Burnet</editor>                       
+            <imprint>
+                <pubPlace>Oxford</pubPlace>
+                <publisher>Clarendon Press</publisher>
+                <date>1903</date>
+            </imprint>
+            <biblScope unit="volume">3</biblScope>
+        </monogr> 
+        <ref target="https://archive.org/details/operarecognovitb03platuoft/page/565/mode/1up">Internet Archive</ref>
+    </biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+            <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+    </refsDecl>
+    
+    <!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+    <particDesc>
+        <person><persName>Εὔδικος</persName></person>
+        <person><persName>Σωκράτης</persName></person>
+        <person><persName>Ἱππίας</persName></person>
+    </particDesc>
+</profileDesc>
+        
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2017-07-14" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+    <change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+    <change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+    
+    <text xml:lang="grc">
+            <body xml:base="urn:cts:greekLit:tlg0059.tlg026.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg026.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Hippias Minor, Stephanus pages 366-367 (366a-367e: Hippias's skill in calculation, three times seven hundred, 366c-367a), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg026/tlg0059.tlg026.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="366">
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> σοφοὶ μὲν οὖν αὐτά γε ταῦτα, <milestone n="366" unit="page"/><milestone unit="section" resp="Stephanus" n="366a"/> ἐξαπατᾶν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἔχε δή· ἀναμνησθῶμεν τί ἐστιν ὃ λέγεις. τοὺς ψευδεῖς φῂς εἶναι δυνατοὺς καὶ φρονίμους καὶ ἐπιστήμονας καὶ σοφοὺς εἰς ἅπερ ψευδεῖς;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> φημὶ γὰρ οὖν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἄλλους δὲ τοὺς ἀληθεῖς τε καὶ ψευδεῖς, καὶ ἐναντιωτάτους ἀλλήλοις;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> λέγω ταῦτα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> φέρε δή· τῶν μὲν δυνατῶν τινες καὶ σοφῶν, ὡς ἔοικεν, εἰσὶν οἱ ψευδεῖς κατὰ τὸν σὸν λόγον.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> μάλιστά γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὅταν δὲ <milestone unit="section" resp="Stephanus" n="366b"/> λέγῃς δυνατοὺς καὶ σοφοὺς εἶναι τοὺς ψευδεῖς εἰς αὐτὰ ταῦτα, πότερον λέγεις δυνατοὺς εἶναι ψεύδεσθαι ἐὰν βούλωνται, ἢ ἀδυνάτους εἰς ταῦτα ἅπερ ψεύδονται;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> δυνατοὺς ἔγωγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὡς ἐν κεφαλαίῳ ἄρα εἰρῆσθαι, οἱ ψευδεῖς εἰσιν οἱ σοφοί τε καὶ δυνατοὶ ψεύδεσθαι.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀδύνατος ἄρα ψεύδεσθαι ἀνὴρ καὶ ἀμαθὴς οὐκ ἂν εἴη ψευδής.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἔχει οὕτως.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> δυνατὸς δέ γʼ ἐστὶν ἕκαστος ἄρα, ὃς ἂν ποιῇ τότε ὃ ἂν βούληται, ὅταν βούληται· <milestone unit="section" resp="Stephanus" n="366c"/> οὐχ ὑπὸ νόσου λέγω ἐξειργόμενον οὐδὲ τῶν τοιούτων, ἀλλὰ ὥσπερ σὺ δυνατὸς εἶ γράψαι τοὐμὸν ὄνομα ὅταν βούλῃ, οὕτω λέγω. ἢ οὐχ, ὃς ἂν οὕτως ἔχῃ, καλεῖς σὺ δυνατόν;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> λέγε δή μοι, ὦ Ἱππία, οὐ σὺ μέντοι ἔμπειρος εἶ λογισμῶν καὶ λογιστικῆς;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> πάντων μάλιστα, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν εἰ καί τίς σε ἔροιτο τὰ τρὶς ἑπτακόσια ὁπόσος ἐστὶν ἀριθμός, εἰ βούλοιο, πάντων τάχιστα καὶ <milestone unit="section" resp="Stephanus" n="366d"/> μάλιστʼ ἂν εἴποις τἀληθῆ περὶ τούτου;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἆρα ὅτι δυνατώτατός τε εἶ καὶ σοφώτατος κατὰ ταῦτα;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πότερον οὖν σοφώτατός τε εἶ καὶ δυνατώτατος μόνον, ἢ καὶ ἄριστος ταῦτα ἅπερ δυνατώτατός τε καὶ σοφώτατος, τὰ λογιστικά;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> καὶ ἄριστος δήπου, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τὰ μὲν δὴ ἀληθῆ σὺ ἂν δυνατώτατα εἴποις <milestone unit="section" resp="Stephanus" n="366e"/> περὶ τούτων· ἦ γάρ;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> οἶμαι ἔγωγε.</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="367">
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί δὲ τὰ ψευδῆ περὶ τῶν αὐτῶν τούτων; καί μοι, ὥσπερ τὰ πρότερα, γενναίως καὶ μεγαλοπρεπῶς ἀπόκριναι, ὦ Ἱππία· εἴ τίς σε ἔροιτο τὰ τρὶς ἑπτακόσια πόσα ἐστί, πότερον σὺ ἂν μάλιστα ψεύδοιο καὶ ἀεὶ κατὰ ταὐτὰ ψευδῆ λέγοις περὶ τούτων, βουλόμενος ψεύδεσθαι καὶ μηδέποτε ἀληθῆ ἀποκρίνεσθαι, ἢ ὁ <milestone n="367" unit="page"/><milestone unit="section" resp="Stephanus" n="367a"/> ἀμαθὴς εἰς λογισμοὺς δύναιτʼ ἂν σοῦ μᾶλλον ψεύδεσθαι βουλομένου; ἢ ὁ μὲν ἀμαθὴς πολλάκις ἂν βουλόμενος ψευδῆ λέγειν τἀληθῆ ἂν εἴποι ἄκων, εἰ τύχοι, διὰ τὸ μὴ εἰδέναι, σὺ δὲ ὁ σοφός, εἴπερ βούλοιο ψεύδεσθαι, ἀεὶ ἂν κατὰ τὰ αὐτὰ ψεύδοιο;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί, οὕτως ἔχει ὡς σὺ λέγεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὁ ψευδὴς οὖν πότερον περὶ μὲν τἆλλα ψευδής ἐστιν, οὐ μέντοι περὶ ἀριθμόν, οὐδὲ ἀριθμῶν ἂν ψεύσαιτο;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> καὶ ναὶ μὰ Δία περὶ ἀριθμόν.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> θῶμεν ἄρα καὶ τοῦτο, ὦ Ἱππία, περὶ λογισμόν τε καὶ ἀριθμὸν εἶναί τινα <milestone unit="section" resp="Stephanus" n="367b"/> ἄνθρωπον ψευδῆ;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τίς οὖν ἂν εἴη οὗτος; οὐχὶ δεῖ ὑπάρχειν αὐτῷ, εἴπερ μέλλει ψευδὴς ἔσεσθαι, ὡς σὺ ἄρτι ὡμολόγεις, δυνατὸν εἶναι ψεύδεσθαι; ὁ γὰρ ἀδύνατος ψεύδεσθαι, εἰ μέμνησαι, ὑπὸ σοῦ ἐλέγετο ὅτι οὐκ ἄν ποτε ψευδὴς γένοιτο.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἀλλὰ μέμνημαι καὶ ἐλέχθη οὕτως.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ἄρτι ἐφάνης σὺ δυνατώτατος ὢν ψεύδεσθαι περὶ λογισμῶν;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί, ἐλέχθη γέ τοι καὶ τοῦτο.</said></p> 
+
+ <p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="367c"/><label>ΣΩ.</label> ἆρʼ οὖν καὶ δυνατώτατος εἶ ἀληθῆ λέγειν περὶ λογισμῶν;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ὁ αὐτὸς ψευδῆ καὶ ἀληθῆ λέγειν περὶ λογισμῶν δυνατώτατος· οὗτος δʼ ἐστὶν ὁ ἀγαθὸς περὶ τούτων, ὁ λογιστικός.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τίς οὖν ψευδὴς περὶ λογισμὸν γίγνεται, ὦ Ἱππία, ἄλλος ἢ ὁ ἀγαθός; ὁ αὐτὸς γὰρ καὶ δυνατός· οὗτος δὲ καὶ ἀληθής.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ὁρᾷς οὖν ὅτι ὁ αὐτὸς ψευδής τε καὶ ἀληθὴς περὶ τούτων, καὶ οὐδὲν ἀμείνων ὁ ἀληθὴς τοῦ ψευδοῦς; <milestone unit="section" resp="Stephanus" n="367d"/> ὁ αὐτὸς γὰρ δήπου ἐστὶ καὶ οὐκ ἐναντιώτατα ἔχει, ὥσπερ σὺ ᾤου ἄρτι.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> οὐ φαίνεται ἐνταῦθά γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> βούλει οὖν σκεψώμεθα καὶ ἄλλοθι;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> εἰ <del>ἄλλως</del> γε σὺ βούλει.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν καὶ γεωμετρίας ἔμπειρος εἶ;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἔγωγε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί οὖν; οὐ καὶ ἐν γεωμετρίᾳ οὕτως ἔχει· ὁ αὐτὸς δυνατώτατος ψεύδεσθαι καὶ ἀληθῆ λέγειν περὶ τῶν διαγραμμάτων, ὁ γεωμετρικός;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> περὶ ταῦτα οὖν <milestone unit="section" resp="Stephanus" n="367e"/> ἀγαθὸς ἄλλος τις ἢ οὗτος;</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> οὐκ ἄλλος.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν ὁ ἀγαθὸς καὶ σοφὸς γεωμέτρης δυνατώτατός γε ἀμφότερα; καὶ εἴπερ τις ἄλλος ψευδὴς περὶ διαγράμματα, οὗτος ἂν εἴη, ὁ ἀγαθός; οὗτος γὰρ δυνατός, ὁ δὲ κακὸς ἀδύνατος ἦν ψεύδεσθαι· ὥστε οὐκ ἂν γένοιτο ψευδὴς ὁ μὴ δυνάμενος ψεύδεσθαι, ὡς ὡμολόγηται.</said></p>
+
+<p><said who="#Ἱππίας"><label>ΙΠ.</label> ἔστι ταῦτα.</said></p></div>
+</div></body></text>
+
+</TEI>

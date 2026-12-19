@@ -1,0 +1,35 @@
+id: apollonius-plane-loci-ii-1
+title: Where is a point whose squared distances from two given points differ by a given area?
+statement: For constructible A ≠ B and a given area K > 0, one given line contains every X with XA² − XB² = K.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 666.15-17 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 666.15-17 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    15 ἐὰν ἀπὸ δύο δεδομένων σημείων εὐθεῖαι κλασθῶσιν,
+    16 καὶ ᾖ τὰ ἀπ’ αὐτῶν δοθέντι χωρίῳ διαφέροντα, τὸ ση-
+    17 μεῖον ἅψεται θέσει δεδομένης εὐθείας·
+  translation: If from two given points straight lines are inflected, and the squares on them differ by a given area, the point will touch a straight line given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: difference of squared distances linear in the point; standard"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c24
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pointwise (two perpendiculars to AB, one for each sign). Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c24_equiv).'

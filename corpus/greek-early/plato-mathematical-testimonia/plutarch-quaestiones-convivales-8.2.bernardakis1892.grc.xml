@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+<title xml:lang="grc">Συμποσιακῶν προβλημάτων βιβλία</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+<name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+<respStmt>
+<persName>Lucy Parr</persName>
+<orgName>Center for Hellenic Studies</orgName>
+<resp>CTS conversion</resp>
+</respStmt>
+         </titleStmt>
+         <publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg112.perseus-grc2.xml</idno>
+           <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+         </publicationStmt>
+         <sourceDesc>
+<biblStruct>
+<monogr>
+   <author>Plutarch</author>
+   <title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+   <imprint>
+      <pubPlace>Leipzig</pubPlace>
+      <publisher>Teubner</publisher>
+      <date>1892</date>
+   </imprint>
+   <biblScope unit="volume">4</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia04plut/page/n61">The Internet Archive</ref>
+</biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+<quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+         </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+         <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book, chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="RS" when="2010-05">tagged and parsed</change>
+         <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (plato-mathematical-testimonia): Plutarch, Quaestiones convivales (Table Talk) VIII 2, 'How Plato meant that god always geometrizes' (Stephanus 718b-720c) (G. N. Bernardakis, Plutarchi Chaeronensis Moralia vol. IV, Leipzig: Teubner, 1892), copied verbatim from canonical-greekLit data/tlg0007/tlg112/tlg0007.tlg112.perseus-grc2.xml, with the editorial notes as encoded there. At VIII 2.1 (718e-f) Plato is said to have blamed Eudoxus, Archytas and Menaechmus for trying to reduce the doubling of the cube to instrumental and mechanical constructions, which destroys the good of geometry. The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div and the book 8 div are copied from source lines 101, 102, 103 and 674, and their closing tags were added; the whole chapter VIII 2 (source lines 685-691, which open and close its div) is copied verbatim. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" n="8">
+<!-- source lines 685-691 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8" n="2">
+   <head>Πῶς Πλάτων ἔλεγε τὸν θεὸν ἀεὶ γεωμετρεῖν.</head>
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="1"><p rend="indent"><milestone unit="tlnum" n="15"/><milestone unit="stephpage" xml:id="stephpage-718c" n="718c"/> ἐκ δὲ τούτου γενομένης σιωπῆς, πάλιν ὁ Διογενιανὸς ἀρξάμενος <q>βούλεσθʼ</q> εἶπεν, <q>ἐπεὶ λόγοι περὶ θεῶν γεγόνασιν, ἐν τοῖς Πλάτωνος γενεθλίοις αὐτὸν Πλάτωνα κοινωνὸν παραλάβωμεν, ἐπισκεψάμενοι τίνα λαβὼν γνώμην ἀπεφήνατʼ ἀεὶ γεωμετρεῖν <milestone unit="tlnum" n="20"/> τὸν θεόν; εἴ γε δὴ θετέον εἶναι τὴν ἀπόφανσιν<note xml:lang="lat" resp="editor" place="inline" anchored="true">Leonicus: <foreign xml:lang="grc">ἀπόφασιν</foreign></note> ταύτην Πλάτωνος.</q> ἐμοῦ δὲ ταῦτʼ εἰπόντος ὡς γέγραπται μὲν ἐν οὐδενὶ σαφῶς τῶν ἐκείνου βιβλίων<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">βυβλίων</foreign> mei</note>, <pb xml:id="v.4.p.308"/> ἔχει δὲ πίστιν ἱκανὴν καὶ τοῦ Πλατωνικοῦ χαρακτῆρὸς <milestone unit="stephpage" xml:id="stephpage-718d" n="718d"/> ἐστιν· εὐθὺς ὑπολαβὼν ὁ Τυνδάρης <q>οἴει γάρ</q> εἶπεν, <q>ὦ Διογενιανέ, τῶν περιττῶν τι καὶ δυσθεωρήτων αἰνίττεσθαι τὸν λόγον, οὐχ ὅπερ αὐτὸς εἴρηκε <milestone unit="tlnum" n="5"/> καὶ γέγραφε πολλάκις, ὑμνῶν γεωμετρίαν, ὡς ἀποσπῶσαν ἡμᾶς προσισχομένους<note xml:lang="lat" resp="editor" place="inline" anchored="true">Anonymus: <foreign xml:lang="grc">προισχομένους</foreign></note> τῇ αἰσθήσει καὶ ἀποστρέφουσαν ἐπὶ τὴν νοητὴν καὶ ἀίδιον φύσιν, ἧς θέα τέλος ἐστὶ φιλοσοφίας οἷον ἐποπτεία τελετῆς; ὁ γὰρ ἡδονῆς καὶ ἀλγηδόνος ἧλος, ὃς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὃς</foreign>] <foreign xml:lang="grc">ὦ</foreign> mei</note> πρὸς <milestone unit="tlnum" n="10"/> τὸ σῶμα τὴν ψυχὴν προσηλοῖ, μέγιστον κακὸν ἔχειν ἔοικε, τὸ τὰ αἰσθητὰ ποιεῖν ἐναργέστερα τῶν νοητῶν, καὶ καταβιάζεσθαι πάθει<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">πάθει</foreign> X: <foreign xml:lang="grc">καὶ πάθει</foreign></note> μᾶλλον ἢ λόγῳ κρίνειν <milestone unit="stephpage" xml:id="stephpage-718e" n="718e"/> τὴν διάνοιαν· ἐθιζομένη γὰρ ὑπὸ τοῦ σφόδρα πονεῖν καὶ ἥδεσθαι τῷ περὶ τὰ σώματα πλανητῷ <milestone unit="tlnum" n="15"/> καὶ μεταβλητῷ προσέχειν ὡς ὄντι τοῦ ἀληθῶς ὄντος τυφλοῦται, καὶ τὸ <q>μυρίων</q> ἀντάξιον <q>ὀμμάτων<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. Vulcobius: <foreign xml:lang="grc">ὀνομάτων</foreign> vid. Plat. Rep. p. 527e</note></q> ὄργανον ψυχῆς καὶ φέγγος ἀπόλλυσιν, ᾧ μόνῳ θεατὸν ἐστι τὸ θεῖον. πᾶσι μὲν οὖν τοῖς καλουμένοις μαθήμασιν, ὥσπερ ἀστραβέσι καὶ λείοις κατόπτροις, <milestone unit="tlnum" n="20"/> ἐμφαίνεται τῆς τῶν νοητῶν ἀληθείας ἴχνη καὶ εἴδωλα· μάλιστα δὲ γεωμετρία κατὰ τὸν Φίλωνα ἀρχὴ καὶ μητρόπολις οὖσα τῶν ἄλλων ἐπανάγει καὶ στρέφει τὴν διάνοιαν, οἷον ἐκκαθαιρομένην καὶ ἀπολυομένην ἀτρέμα τῆς,· αἰσθήσεως. διὸ καὶ Πλάτων αὐτὸς <milestone unit="tlnum" n="25"/><milestone unit="stephpage" xml:id="stephpage-718f" n="718f"/> ἐμέμψατο τοὺς περὶ Εὔδοξον καὶ Ἀρχύταν καὶ Μέναιχμον εἰς ὀργανικὰς καὶ μηχανικὰς κατασκευὰς τὸν τοῦ στερεοῦ διπλασιασμὸν ἀπάγειν <pb xml:id="v.4.p.309"/> ἐπιχειροῦντας, ὥσπερ πειρωμένους διʼ ἀλόγου<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δι’ ἀλογου</foreign> Holwerda: <foreign xml:lang="grc">διαλόγου</foreign> aut <foreign xml:lang="grc">διὰ λόγου</foreign></note> δύο μέσας ἀνάλογον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἀνὰ λόγον</foreign> Madvigius</note>, ᾗ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ᾗ</foreign> Herwerdenus: <foreign xml:lang="grc">μὴ</foreign></note> παρείκοι, λαβεῖν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὥσπερ πειρωμένους - λαβεῖν</foreign>] del. W, sed Holwerda contulit Vit. Marc. c. 14</note>· ἀπόλλυσθαι γὰρ οὕτω καὶ διαφθείρεσθαι τὸ γεωμετρίας ἀγαθὸν αὖθις ἐπὶ τὰ αἰσθητὰ παλινδρομούσης καὶ μὴ φερομένης ἄνω <milestone unit="tlnum" n="5"/> μηδʼ ἀντιλαμβανομένης τῶν ἀιδίων καὶ ἀσωμάτων εἰκόνων, πρὸς αἷσπερ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αἷσπερ</foreign> *: <foreign xml:lang="grc">οἷσπερ</foreign></note> ὢν ὁ θεὸς ἀεὶ θεός ἐστι.</q></p></div>
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="2"><p rend="indent">μετὰ δὲ τὸν Τυνδάρην ὁ Φλῶρος, ἑταῖρος <milestone unit="stephpage" xml:id="stephpage-719a" n="719a"/> ὢν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὢν</foreign>] <foreign xml:lang="grc">ἢν</foreign> mei</note> αὐτοῦ καὶ προσποιούμενος ἀεὶ μετὰ παιδιᾶς ἐραστὴς εἶναι καὶ φάσκων, <q>ὤνησας</q> ἔφη <q>τὸν λόγον <milestone unit="tlnum" n="10"/> οὐ σεαυτοῦ ποιησάμενος ἀλλὰ κοινόν ἐλέγξαι γὰρ ἔδωκας αὐτὸν ἀποδεικνύοντι<note xml:lang="lat" resp="editor" place="inline" anchored="true">W: <foreign xml:lang="grc">ἀποδεικνύοντα</foreign></note> μὴ θεοῖς οὖσαν ἀλλʼ ἡμῖν ἀναγκαίαν τὴν γεωμετρίαν οὐ γάρ τί που καὶ θεὸς δεῖται μαθήματος οἷον ὀργάνου στρέφοντος ἀπὸ τῶν γενητῶν καὶ περιάγοντος ἐπὶ τὰ ὄντα τὴν <milestone unit="tlnum" n="15"/> διάνοιαν ἐν αὐτῷ γὰρ ἔστιν ἐκεῖνα<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐκεῖνα</foreign> Vulcobius: <foreign xml:lang="grc">ἐκείνῳ</foreign></note> καὶ σὺν αὐτῷ καὶ περὶ αὐτόν. ἀλλʼ ὅρα μή τι σοι προσῆκον ὁ Πλάτων καὶ οἰκεῖον αἰνιττόμενος λέληθεν, ἅτε δὴ <milestone unit="stephpage" xml:id="stephpage-719b" n="719b"/> τῷ Σωκράτει τὸν Λυκοῦργον ἀναμιγνὺς οὐχ ἧττον ἢ τὸν Πυθαγόραν, ὡς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὡς</foreign> Osannus</note> ᾤετο Δικαίαρχος<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Δικαίαρχος</foreign>] Mueller. 2 p. 243</note>. ὁ γὰρ Λυκοῦργος <milestone unit="tlnum" n="20"/> οἶσθα δήπουθεν ὅτι τὴν ἀριθμητικὴν ἀναλογίαν, ὡς δημοκρατικὴν καὶ ὀχλικὴν οὖσαν, ἐξέβαλεν ἐκ τῆς Λακεδαίμονος· ἐπεισήγαγε δὲ τὴν γεωμετρικήν, ὀλιγαρχίᾳ σώφρονι καὶ βασιλείᾳ νομίμῃ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">νομίμῳ</foreign>?</note> πρέπουσαν· ἡ μὲν γὰρ ἀριθμῷ τὸ ἴσον ἡ δὲ λόγῳ <pb xml:id="v.4.p.310"/> τὸ κατʼ. ἀξίαν ἀπονέμει· καὶ οὐ πάνθʼ ὁμοῦ μίγνυσιν, ἀλλʼ ἔστι χρηστῶν καὶ πονηρῶν εὔσημος ἐν αὐτῇ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὐτῇ</foreign> M: <foreign xml:lang="grc">αὐτῷ</foreign></note> διάκρισις, οὐ ζυγοῖς οὐδὲ κλήροις ἀρετῆς; δὲ καὶ κακίας διαφορᾷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">διαφοραὶ</foreign> mei</note> τὸ οἰκεῖον ἀεὶ διαλαγχανόντων. <milestone unit="tlnum" n="5"/> ταύτην ὁ θεὸς ἐπάγει τὴν ἀναλογίαν τοῖς πράγμασι, <milestone unit="stephpage" xml:id="stephpage-719c" n="719c"/> δίκην καὶ νέμεσιν, ὦ φίλε Τυνδάρη, προσαγορευομένην καὶ διδάσκουσαν ἡμᾶς τὸ δίκαιον ἴσον, ἀλλὰ μὴ τὸ ἴσον δεῖν ποιεῖσθαι δίκαιον ἣν γὰρ οἱ πολλοὶ διώκουσιν ἰσότητα, πασῶν ἀδικιῶν οὖσαν μεγίστην, <milestone unit="tlnum" n="10"/> ὁ θεὸς ἐξαιρῶν<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. Duebnerus: <foreign xml:lang="grc">ἐξαίρων</foreign> (<foreign xml:lang="grc">ἐξαιρων</foreign> Vd)</note>, ὡς ἀνυστόν ἐστι, τὸ κατʼ ἀξίαν διαφυλάττει, γεωμετρικῶς τῷ κατὰ λόγον καὶ κατὰ νόμον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">καὶ τὸ κατὰ νόμον</foreign> W</note> ὁριζόμενος.</q></p></div>
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="3"><p rend="indent">ταῦθʼ ἡμεῖς ἐπῃνοῦμεν. ὁ δὲ Τυνδάρης φθονεῖν ἔφασκε καὶ παρεκάλει τὸν Αὐτόβουλον <milestone unit="tlnum" n="15"/> ἅψασθαι Φλώρου καὶ κολάσαι τὸν λόγον. ὁ δὲ τοῦτο μὲν ἀπεῖπεν, ἰδίαν δέ τινα δόξαν ἀντιπαρήγαγεν. ἔφη γὰρ οὔτε τὴν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">οὔτε τὴν</foreign> X: <foreign xml:lang="grc">οὐ τόπον</foreign></note>, γεωμετρίαν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">γεωμετρεῖν</foreign> mei</note> ἄλλου τινὸς ἢ τῶν περὶ τὰ πέρατα συμπτωμάτων καὶ παθῶν <milestone unit="stephpage" xml:id="stephpage-719d" n="719d"/> εἶναι θεωρητικήν, οὔτε τὸν θεὸν ἑτέρῳ τινὶ τρόπῳ <milestone unit="tlnum" n="20"/> κοσμοποιεῖν ἢ περατοῦντα τὴν ὕλην ἄπειρον οὖσαν, οὐ μεγέθει καὶ πλήθει, διὰ δʼ ἀταξίαν καὶ πλημμέλειαν αὐτῆς τὸ ἀόριστον καὶ ἀπεράτωτον<note xml:lang="lat" resp="editor" place="inline" anchored="true">Emperius: <foreign xml:lang="grc">ἀπερατώτατον</foreign></note> ἄπειρον εἰωθότων καλεῖν τῶν παλαιῶν. καὶ γὰρ ἡ μορφὴ καὶ τὸ σχῆμα πέρας ἐστὶ τοῦ μεμορφωμένου<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">μορφουμένου</foreign> aut <foreign xml:lang="grc">μορφωμένου</foreign> mei</note> καὶ <milestone unit="tlnum" n="25"/> ἐσχηματισμένου παντός, ὧν στερήσει καθʼ αὑτὴν <pb xml:id="v.4.p.311"/> ἄμορφος ἦν καὶ ἀσχημάτιστος· ἀριθμῶν δὲ καὶ λόγων ἐγγενομένων, οἷον δεθεῖσα καὶ περιληφθεῖσα <milestone unit="stephpage" xml:id="stephpage-719e" n="719e"/> γραμμαῖς, ἐκ δὲ τῶν γραμμῶν ἐπιπέδοις καὶ βάθεσιν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">βάθεσιν</foreign> *: <foreign xml:lang="grc">βαθέσιν</foreign></note>, εἴδη τὰ πρῶτα καὶ διαφορὰς σωμάτων ὥσπερ <milestone unit="tlnum" n="5"/> θεμελίων παρέσχε πρὸς γένεσιν ἀέρος καὶ γῆς ὕδατὸς τε καὶ πυρός. ὀκταέδρων γὰρ καὶ εἰκοσαέδρων, ἔτι δὲ πυραμίδων καὶ κύβων ἰσότητας ἐν πλευραῖς καὶ ὁμοιότητας ἐν γωνίαις καὶ ἁρμονίας ἀνασχεῖν ἐξ ὕλης ἀτάκτου καὶ πλανητῆς ἄνευ τοῦ περιορίζοντος <milestone unit="tlnum" n="10"/> καὶ διαρθροῦντος ἕκαστα γεωμετρικῶς ἄπορον ἦν καὶ ἀδύνατον. ὅθεν, ἀπείρῳ πέρατος ἐγγενομένου<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἐνγενομένου</foreign> mei</note>, τὸ πᾶν ἡρμοσμένον καὶ κεκραμένον ἄριστα καὶ πεπερασμένον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">πεπρασμένον</foreign> vel <foreign xml:lang="grc">πεπεπρασμένον</foreign> iidem</note> γέγονέ τε καὶ γίγνεται, τῆς μὲν ὕλης ἀεὶ βιαζομένης εἰς τὸ ἀόριστον ἀναδῦναι καὶ <milestone unit="tlnum" n="15"/> φευγούσης τὸ γεωμετρεῖσθαι, τοῦ δὲ λόγου καταλαμβάνοντος <milestone unit="stephpage" xml:id="stephpage-719f" n="719f"/> αὐτὴν καὶ περιγράφοντος καὶ διανέμοντος εἰς ἰδέας καὶ διαφοράς, ἐξ ὧν τὰ φυόμενα πάντα τὴν γένεσιν ἔσχε καὶ σύστασιν. </p></div>
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="4"><p rend="indent">ἐπὶ τούτοις ῥηθεῖσιν ἠξίουν<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. M: <foreign xml:lang="grc">ἠξίου</foreign></note> κἀμὲ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">κἀμὲ</foreign> *: <foreign xml:lang="grc">καὶ ἐμὲ</foreign></note> συμβαλέσθαι <milestone unit="tlnum" n="20"/> τι πρὸς τὸν λόγον αὐτοῖς. ἐγὼ δὲ τὰς μὲν εἰρημένας δόξας ὡς ἰθαγενεῖς καὶ ἰδίας αὐτῶν ἐκείνων ἐπῄνεσα καὶ τὸ εἰκὸς ἔφην ἔχειν ἱκανῶς· <q>ὅπως δʼ</q> εἶπον <q>ἑαυτῶν μὴ καταφρονῆτε μηδʼ ἔξω βλέπητε παντάπασιν, ἀκούσατε τὸν μάλιστα παρὰ <milestone unit="tlnum" n="25"/> τοῖς καθηγηταῖς ἡμῶν εὐδοκιμοῦντα περὶ τούτου <milestone unit="stephpage" xml:id="stephpage-720a" n="720a"/> λόγον. ἔστι γὰρ ἐν τοῖς γεωμετρικωτάτοις <pb xml:id="v.4.p.312"/> θεωρήμασι, μᾶλλον δὲ προβλήμασι, τὸ δυεῖν εἰδῶν δοθέντων ἄλλο τοίἰον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἄλλο τρίτον</foreign>] <foreign xml:lang="grc">ἀλλότριον</foreign> mei</note> τρίτον παραβάλλειν τῷ μὲν ἴσον τῷ δʼ ὅμοιον· ἐφʼ ᾧ καί φασιν ἐξευρεθέντι θῦσαι τὸν Πυθαγόραν. πολὺ γὰρ ἀμέλει γλαφυρώτερον τοῦτο <milestone unit="tlnum" n="5"/> καὶ μουσικώτερον ἐκείνου τοῦ θεωρήματος, ὃ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὃ</foreign>] <foreign xml:lang="grc">ᾧ</foreign> W</note> τὴν ὑποτείνουσαν ἀπέδειξε ταῖς περὶ τὴν ὀρθὴν ἴσον δυναμένην.</q><q>εὖ λέγεις</q> εἶπεν ὁ Διογενιανὸς <q>ἀλλὰ τί τοῦτο πρὸς τὸν λόγον;</q><q>εἴσεσθε<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">εἴσεσθαι</foreign> mei</note> ῥᾳδίως</q> εἶπον <q>ἀναμνήσαντες αὑτοὺς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὐτοὺς</foreign> iidem</note> τῆς ἐν Τιμαίῳ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Τιμαίῳ</foreign>] p. 48e sqq.</note> διαιρέσεως, <milestone unit="tlnum" n="10"/> διεῖλε τριχῇ τὰ πρῶτα, ὑφʼ ὧν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὦν</foreign> M: <foreign xml:lang="grc">οὖ</foreign></note> τὴν γένεσιν ὁ κόσμος <milestone unit="stephpage" xml:id="stephpage-720b" n="720b"/> ἔσχεν, ὧν τὸ μὲν θεὸν τῷ δικαιοτάτῳ τῶν ὀνομάτων τὸ δʼ ὕλην τὸ δʼ ἰδέαν καλοῦμεν. ἡ μὲν οὖν ὕλη τῶν ὑποκειμένων ἀτακτότατόν ἐστιν, ἡ δʼ ἰδέα τῶν παραδειγμάτων κάλλιστον, ὁ δὲ θεὸς τῶν <milestone unit="tlnum" n="15"/> αἰτίων ἄριστον. ἐβούλετʼ οὖν μηθέν, ὡς ἀνυστὸν ἦν, ὑπολιπεῖν ὁριστὸν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὁριστὸν</foreign> W: <foreign xml:lang="grc">ὁριστὸν καὶ</foreign></note> ἀόριστον, ἀλλὰ κοσμῆσαι λόγῳ καὶ ἀριθμῷ τὴν φύσιν· ἕν τι ποιῶν ἐκ πάντων ὁμοῦ τῶν ὑποκειμένων, οἷον ἡ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἡ</foreign> Duebnerus</note> ἰδέα καὶ ὅσον ἡ ὕλη γενόμενον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">γενομένη</foreign> mei</note>. διὸ τοῦτο πρόβλημα δοὺς <milestone unit="tlnum" n="20"/> αὑτῷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δοὺς αὑτῷ</foreign> Madvigius: <foreign xml:lang="grc">δοῦσα αὐτῷ</foreign></note>, δυεῖν ὄντων, τρίτον ἐποίησε καὶ ποιεῖ καὶ φυλάττει διὰ παντὸς τὸ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τὸ</foreign>] del. M</note> ἴσον τῇ ὕλῃ καὶ ὅμοιον τῇ ἰδέᾳ τὸν κόσμον· ἀεὶ γὰρ ὢν διὰ τὴν σύμφυτον ἀνάγκην τοῦ σώματος ἐν γενέσει καὶ μετατροπῇ καὶ <milestone unit="stephpage" xml:id="stephpage-720c" n="720c"/> πάθεσι παντοδαποῖς ὑπὸ τοῦ πατρὸς καὶ δημιουργοῦ <milestone unit="tlnum" n="25"/> βοηθεῖται τῷ λόγῳ πρὸς τὸ παράδειγμα τὴν <pb xml:id="v.4.p.313"/> οὐσίαν ὁρίζοντος· καὶ κάλλιον τοῦ συμμέτρου τὸ περίμετρον τῶν ὄντων.</q></p></div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

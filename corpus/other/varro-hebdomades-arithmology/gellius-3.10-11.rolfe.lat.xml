@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Noctes Atticae</title>				
+				<author>Aulus Gellius</author>
+				<editor>John C. Rolfe</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Bridget Almas</name>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+</respStmt>
+<respStmt>
+	<persName>Zach Himes</persName>
+	<orgName>Tufts University</orgName>
+	<resp>CTS and EpiDoc conversion</resp>
+</respStmt>
+	<respStmt>
+		<persName>Aurélien Berra</persName>
+		<orgName/>
+		<resp>Digital editing</resp>
+	</respStmt>
+<funder n="org:Tufts">Tufts University</funder>
+			</titleStmt>
+			<publicationStmt>
+<publisher>Trustees of Tufts Universities</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+				<date type="release">2009-10-07</date>
+</publicationStmt>
+
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title>The Attic Nights of Aulus Gellius</title>					
+						<editor role="translator">John C. Rolfe</editor>
+						<imprint>
+							<pubPlace>Cambridge, Mass.</pubPlace>
+							<pubPlace>London</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<publisher>William Heinemann</publisher>
+							<date type="printing">1927</date>
+						</imprint>
+					</monogr>
+					<series>Loeb Classical Library</series>
+					<ref target="https://archive.org/details/atticnightsofaul0000gell">Internet Archive</ref><!-- Volume 1 -->
+					<ref target="https://archive.org/details/in.ernet.dli.2015.184632">Internet Archive</ref><!-- Volume 2 -->
+					<ref target="https://archive.org/details/in.ernet.dli.2015.188910">Internet Archive</ref><!-- Volume 3 -->
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts Book and Chapter and Section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts Book and Chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts Book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+                  <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                      </citeStructure>
+                    </citeStructure>
+                  </citeStructure>
+                </refsDecl>
+</encodingDesc>
+	<profileDesc>
+		<langUsage>
+			<language ident="lat">Latin</language>
+			<language ident="grc">Greek</language>
+		</langUsage>
+	</profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        	<change when="2024-07-01" who="Lisa Cerrato">Commented out TOC. Chapter headings were captured in place and this seems superfluous.</change>
+        	<change when="2022-03-29" who="Alison Babeu">Updated header and bibliographic description</change>
+        	<change when="2019-09-13" who="Aurélien Berra">Corrected errors</change>
+        	<change when="2018-06-04" who="Lisa Cerrato">updates to header and encoding</change>
+        	<change when="2015-11-10" who="Zach Himes">Converted to TEI P5/EpiDoc</change>
+			<change when="2009" who="GRC">tagging</change>
+	</revisionDesc>
+	</teiHeader>
+	
+	<text xml:lang="lat">
+		<body xml:base="urn:cts:latinLit:phi1254.phi001.perseus-lat2"> 
+<div type="edition" xml:lang="lat"> 
+<!-- Excerpt for Oldest Open (varro-hebdomades-arithmology): Aulus Gellius, Noctes Atticae III.10-11: III.10, Gellius's summary of the first book of Varro's Hebdomades vel De imaginibus on the powers of the number seven (III.10.6: the moon's course of 4 x 7 = 28 days, and 1 + 2 + ... + 7 = 28; III.10.7-8: the stages of the embryo and birth after 273 days; III.10.17: Varro in his twelfth hebdomad of years with seventy hebdomads of books written); III.11, Varro 'in primo De Imaginibus' on the dates of Homer and Hesiod and his epigram for Homer's portrait. Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" n="3" subtype="book"><head>Liber Tertius</head> 
+<div type="textpart" n="10" subtype="chapter"><head>X</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p>Quod est quaedam septenarii numeri vis et facultas in multis naturae rebus <choice><corr>animaduersa</corr><sic>aninadversa</sic></choice>, de qua M. Varro in <hi rend="italic">Hebdomadibus</hi> disserit copiose.</p></div> 
+<div type="textpart" n="1" subtype="section"><p>M. VARRO in primo librorum qui inscribuntur <hi rend="italic">Hebdomades</hi> vel <hi rend="italic">De Imaginibus,</hi> septenarii numeri, quem Graece <foreign xml:lang="grc">ἑβδομάδα</foreign> <note>(h)ebdoma, <foreign xml:lang="grc">ω</foreign>.</note> appellant, virtutes potestatesque multas variasque dicit. </p></div> 
+<div type="textpart" n="2" subtype="section"><p> <q>Is namque numerus,</q> inquit, <q>septentriones maiores <pb xml:id="v1.p.268"/> minoresque in caelo facit, item vergilias, quas <foreign xml:lang="grc">πλειάδας</foreign> Graeci vocant, facit etiam stellas quas alii <q>erraticas,</q> P. Nigidius <q>errones</q> appellat.</q> </p></div> 
+<div type="textpart" n="3" subtype="section"><p> Circulos quoque ait in caelo circum longitudinem axis septem esse; ex quis duos minimos, qui axem extimum tangunt, <foreign xml:lang="grc">πόλους</foreign> appellari dicit; sed eos in sphaera, quae <foreign xml:lang="grc">κρικωτὴ</foreign> vocatur, propter brevitatem non inesse. Ac neque ipse zodiacus septenario numero caret; </p></div> 
+<div type="textpart" n="4" subtype="section"><p> nam in septimo signo fit solstitium a bruma, in septimo bruma a solstitio, in septimo aequinoctium ab aequinoctio. </p></div> 
+<div type="textpart" n="5" subtype="section"><p> Dies deinde illos quibus alcyones hieme anni in aqua nidulantur, eos quoque septem esse dicit. </p></div> 
+<div type="textpart" n="6" subtype="section"><p> Praeterea scribit lunae curriculum confici integris quater septenis diebus: <q>nam die duo- <note>duo, <foreign xml:lang="grc">ς</foreign> <hi rend="italic">Hertz</hi>;<hi rend="italic">omitted by</hi> <foreign xml:lang="grc">ω</foreign>..</note> detricesimo luna,</q> inquit, <q>ex quo vestigio profecta est, eodem redit,</q> auctoremque opinionis huius Aristidem esse Samium; in qua re non id solum animadverti debere dicit quod quater septenis, id est octo et viginti, diebus conficeret luna iter suum, sed quod is numerus septenarius, si ab uno profectus, dum ad semetipsum progreditur, omnes per quos progressus est numeros comprehendat ipsumque se addat, facit numerum octo et viginti, quot <note>quod, <foreign xml:lang="grc">ω</foreign>..</note> dies sunt curriculi lunaris. </p></div> 
+<div type="textpart" n="7" subtype="section"><p> Ad homines quoque <pb xml:id="v1.p.270"/> nascendos vim numeri istius porrigi pertinereque ait: <q>Nam cum in uterum,</q> inquit, <q>mulieris genitale semen datum est, primis septem diebus conglobatur, coagulaturque fitque ad capiendam figuram idoneum. Post deinde quarta hebdomade, quod eius virile secus futurum est, caput et spina, quae est in dorso, informatur. Septima autem fere hebdomade, id est nono et quadragesimo die, totus,</q> inquit, <q>homo in utero absolvitur.</q> </p></div> 
+<div type="textpart" n="8" subtype="section"><p> Illam quoque vim numeri huius observatam refert, quod ante mensem septimum neque mas neque femina salubriter ac secundum naturam nasci potest, et quod hi qui iustissime in utero sunt, post ducentos septuaginta tres dies postquam sunt concepti, quadragesima denique hebdomade inita <note>inita, <hi rend="italic">Skutsch;</hi> ita, <foreign xml:lang="grc">ω</foreign>.</note> nascuntur. </p></div> 
+<div type="textpart" n="9" subtype="section"><p> Pericula quoque vitae fortunarumque omnium, quae <q>climacteras</q> Chaldaei appellant, gravissimos quosque fieri septenarios. </p></div> 
+<div type="textpart" n="10" subtype="section"><p> Praeter hoc, modum esse dicit summum adolescendi humani corporis septem pedes. </p></div> 
+<div type="textpart" n="11" subtype="section"><p> Quod esse magis verum arbitramur quam quod Herodotus, homo fabulator, in primo <hi rend="italic">Historiarum</hi> inventum esse sub terra scripsit Oresti corpus cubita longitudinis habens septem, quae faciunt pedes duodecim et quadrantem, nisi si, ut Homerus opinatus est, vastiora prolixioraque fuerunt corpora hominum antiquiorum et nunc, quasi iam mundo senescente, rerum atque hominum decrementa sunt. </p></div> 
+<div type="textpart" n="12" subtype="section"><p> Dentes <pb xml:id="v1.p.272"/> quoque et in septem mensibus primis et septenos ex utraque parte gigni ait et cadere annis septimis et genuinos adnasci annis fere bis septenis. </p></div> 
+<div type="textpart" n="13" subtype="section"><p> Venas etiam in hominibus, vel potius arterias, medicos musicos dicere ait numero moveri septenario, quod ipsi appellant <foreign xml:lang="grc">τὴν διὰ τεσσάρων συμφωνίαν,</foreign> quae fit in collatione quaternarii numeri. </p></div> 
+<div type="textpart" n="14" subtype="section"><p> Discrimina etiam periculorum in morbis maiore vi fieri putat in diebus qui conficiuntur ex numero septenario, eosque dies omnium maxime, ita ut medici appellant, <foreign xml:lang="grc">κρισίμους</foreign> videri <note>videri, <foreign xml:lang="grc">ς</foreign>; cui videri, <foreign xml:lang="grc">ω</foreign>.</note> primam hebdomadam et secundam et tertiam. </p></div> 
+<div type="textpart" n="15" subtype="section"><p> Neque non id etiam sumit ad vim facultatesque eius numeri augendas, quod, quibus inedia mori consilium est, septimo <choice><corr>demum</corr><sic>dernum</sic></choice> die mortem oppetunt.</p> </div> 
+<div type="textpart" n="16" subtype="section"><p>Haec Varro de numero septenario scripsit admodum conquisite. Sed alia quoque ibidem congerit frigidiuscula: veluti septem opera esse in orbe terrae miranda et sapientes item veteres septem fuisse et curricula ludorum circensium sollemnia septem esse et ad oppugnandas Thebas duces septem delectos. </p></div> 
+<div type="textpart" n="17" subtype="section"><p>Tum ibi addit, se quoque iam duodecimam annorum hebdomadam ingressum esse et ad eum diem septuaginta hebdomadas librorum conscripsisse, ex quibus aliquammultos, cum proscriptus esset, direptis bibliothecis suis non comparuisse. </p> </div></div> <pb xml:id="v1.p.274"/> 
+<div type="textpart" n="11" subtype="chapter"><head>XI</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p>Quibus et quam frivolis argumentis Accius in <hi rend="italic">Didascalicis</hi> utatur, quibus docere nititur Hesiodum esse quam Homerum natu antiquiorem.</p></div> 
+<div type="textpart" n="1" subtype="section"><p>SUPER aetate Homeri atque Hesiodi non consentitur. </p></div> 
+<div type="textpart" n="2" subtype="section"><p> Alii Homerum quam Hesiodum maiorem natu fuisse scripserunt, in quis Philochorus et Xenophanes, alii minorem, in quis L. Accius poeta et Ephorus historiae scriptor. </p></div> 
+<div type="textpart" n="3" subtype="section"><p> M. autem Varro in primo <hi rend="italic">De Imaginibus,</hi> uter prior sit natus parum constare dicit, sed non esse dubium quin aliquo tempore eodem vixerint, idque ex epigrammate ostendi quod in tripode scriptum est, qui in monte Helicone ab Hesiodo positus traditur. </p></div> 
+<div type="textpart" n="4" subtype="section"><p> Accius autem in primo <hi rend="italic">Didascalico</hi> levibus admodum argumentis utitur, per quae ostendi putat, Hesiodum natu priorem: </p></div> 
+<div type="textpart" n="5" subtype="section"><p> <q>Quod Homerus,</q> inquit, <q>cum in principio carminis Achillem esse filium Pelei diceret, quis esset Peleus non addidit; quam rem procul,</q> inquit, <q>dubio dixisset, nisi ab Hesiodo iam dictum videret. De Cyclope itidem,</q> inquit, <q>vel maxime quod unoculus fuit, rem tam insignem non praeterisset, nisi aeque prioris Hesiodi carminibus invulgatum esset.</q></p> </div> 
+<div type="textpart" n="6" subtype="section"><p>De patria quoque Homeri multo maxime dissensum est. Alii Colophonium, alii Smyrnaeum, sunt <pb xml:id="v1.p.276"/> qui Atheniensem, sunt etiam qui Aegyptium fuisse dicant, Aristoteles tradidit ex insula Io. </p></div> 
+<div type="textpart" n="7" subtype="section"><p> M. Varro in libro <hi rend="italic">De Imaginibus</hi> primo Homeri imagini epigramma hoc apposuit.</p> <quote rend="blockquote"> <l>Capélla Homeri candida haec tumulum índicat,</l> <l>Quod hac <choice><corr>Ietae</corr><sic>letae</sic></choice> mórtuo faciúnt sacra.</l></quote> </div></div> </div>
+</div></body></text></TEI>

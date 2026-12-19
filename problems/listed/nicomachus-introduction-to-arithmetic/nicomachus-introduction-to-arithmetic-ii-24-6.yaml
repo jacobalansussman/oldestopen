@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-24-6
+title: Is there one and only one geometric mean between successive squares, and two and never more between successive cubes?
+statement: Between n² and (n+1)² there is exactly one geometric mean, n(n+1), and no chain of three or more; between n³ and (n+1)³ there are exactly two, n²(n+1) and n(n+1)², and no chain of one or of three or more.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.24.6-7 (p.107-108)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.24.6-7 (p.107-108). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    δ᾿ ἂν εἴη ἐνταῦθα γενομένους ἐπιμνησθῆναι παρακολουθήματος
+    χρησιμεύοντος ἡμῖν εἰς Πλατωνικόν
+    P
+     τι θεώρημα· οἱ μὲν γὰρ ἐπίπεδοι μιᾷ μεσότητι συνέχονται
+    πάντως, οἱ δὲ στερεοὶ δυσὶν ἀνάλογον κειμέναις·
+    δύο γὰρ τετραγώνων συνεχῶν εἶς μόνος εὑρίσκεται
+
+     μέσος ἀναλογίαν σώζων γεωμετρικήν,
+    πρόλογος μὲν πρὸς τὸν ἐλάττονα, ὑπόλογος δὲ πρὸς
+    τὸν μείζονα, οὐδέποτε δὲ πλείονες· δύο ἄρα διαστήματα
+    θεωροῦμεν πρὸς ἑκάτερον τῶν ἄκρων
+    αὐτοῦ τοῦ μέσου ἐν σχέσει λόγων ὁμοίων. πάλιν
+
+     δὲ δύο κύβων συνεχῶν δύο μόνοι εὑρίσκονται ἀνάλογον
+    μέσοι ὅροι κατὰ τὴν γεωμετρικὴν ἀναλογίαν,
+    2. ἀντιστρεφομένων S — 4 μετρικὴ P — περι-
+    έχουσαι G — 5. 6 ἔν τε ἐλ.] καὶ ἐλάσσοσι — 8. 9.
+    ἔχοντα ἀμφοτέρους αὐτούς C — 11. πολυπλ. H …
+  translation: "Planes are bound together by one mean, solids by two proportional means: between two successive squares only one mean is found keeping the geometric proportion, ... never more; again between two successive cubes only two proportional means are found according to the geometric proportion, never more ... so that solids are called three-dimensional, planes two-dimensional ... in cubes such as 8 and 27, no longer one but two means are found, 12 and 18."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Euclid VIII.11-12 Checked in Lean (OldestOpen.Listed.r3u40.c44_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c44
+  resolution: OldestOpen.Listed.r3u40.c44_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Never more' read as: no continued proportion with more means between the two numbers. The dimensional conclusion is not stated. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind omits 'in cubes no longer one mean' (R10). A fresh independent statement is still needed."

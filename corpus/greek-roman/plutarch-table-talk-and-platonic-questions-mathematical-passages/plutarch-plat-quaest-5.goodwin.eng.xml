@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Plutarch's Platonic questions</title>
+				<author>Plutarch</author>
+				<editor>William W. Goodwin</editor>
+				<editor role="translator">R. Brown</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>Rashmi Singhal</name>
+					<name>Bridget Almas</name>
+					<name>Angelia Hanhardt</name>
+					<name>Michael Konieczny</name>
+				</respStmt>
+				<funder n="org:NEH">The National Endowment for the Humanities</funder>
+				<respStmt>
+					<persName>Lucy Parr</persName>
+					<orgName>Center for Hellenic Studies</orgName>
+					<resp>CTS conversion</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="2010-12-13">Perseus 4.0</date>
+				<idno type="filename">tlg0007.tlg133.perseus-eng2.xml</idno>
+			  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Plutarch</author>
+						<title>Plutarch's Morals.</title>
+						<respStmt>
+							<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+							<name>William W. Goodwin, PH. D.</name>
+						</respStmt>
+						<imprint>
+							<pubPlace>Boston</pubPlace>
+							<publisher>Little, Brown, and Company</publisher>
+							<pubPlace>Cambridge</pubPlace>
+							<publisher>Press of John Wilson and Son</publisher>
+							<date>1874</date>
+						</imprint>
+						<biblScope unit="volume">5</biblScope>
+					</monogr>
+					<ref target="https://archive.org/details/plutarchsmoralst05plutuoft/page/425">The Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="high" method="silent">
+					<p>optical character recognition</p>
+				</correction>
+			</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+				CTS/CITE Architecture</p>
+				<refsDecl n="CTS">
+					<cRefPattern n="section"
+						matchPattern="(\w+).(\w+)"
+						replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+						<p>This pointer pattern extracts chapter and section.</p>
+					</cRefPattern>
+					<cRefPattern n="chapter"
+						matchPattern="(\w+)"
+						replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+						<p>This pointer pattern extracts chapter.</p>
+					</cRefPattern>
+				</refsDecl>
+				
+				<!-- <refsDecl doctype="TEI.2">
+				<state unit="section"/> 
+			</refsDecl>
+			<refsDecl doctype="TEI.2">
+				
+				</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change who="GRC" when="2006">tagging</change>
+			<change who="Lucy Parr" when="2019-07-24">EpiDoc and CTS Conversion</change>
+			<change who="Michael Konieczny" when="2019-12-20">Edits</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt, copied verbatim from canonical-greekLit data/tlg0007/tlg133/tlg0007.tlg133.perseus-eng2.xml with its teiHeader: Platonicae quaestiones 5 complete (Goodwin 1874 English). Only the ancestor open tags were repeated and closing tags supplied for well-formedness. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="5"> <head rend="center">Question V.</head> <pb xml:id="v.5.p.433"/> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2" n="1"><p rend="center">WHY, SINCE BODIES AND FIGURES ARE CONTAINED PARTLY BY RECTTLINEARS AND PARTLY BY CIRCLES, DOES HE MAKE ISOSCELES TRIANGLES AND TRIANGLES OF UNEQUAL SIDES THE PRINCIPLES OF RECTILINEARS; OF WHICH THE ISOSCELES TRIANGLE FORMS THE CUBE, THE ELEMENT OF THE EARTH; AND A SCALENE TRIANGLE FORMS THE PYRAMID WHICH IS THE SEED OF FIRE, THE OCTAHEDRON WHICH IS THE SEED OF AIR, AND THE ICOSAHEDRON WHICH IS THE SEED OF WATER;—WHILE HE DOES NOT MEDDLE WITH CIRCULARS, THOUGH HE DOES MENTION THE GLOBE, WHERE HE SAYS THAT EACH OF THE AFORE-RECKONED FIGURES DIVIDES A ROUND BODY THAT ENCLOSES IT INTO EQUAL PARTS.<note resp="editor" place="inline" anchored="true">See <title>Timaeus</title>, pp. 53-56.</note> </p> 
+<p rend="indent">Is their opinion true who think that he ascribed a dodecahedron to the globe, when he says that God made use of it in delineating the universe? For upon account of the multitude of its bases and the obtuseness of its angles, avoiding all rectitude, it is flexible, and by circumtension, like globes made of twelve skins, it becomes circular and comprehensive. For it has twenty solid angles, each of which is contained by three obtuse planes, and each of these contains one and the fifth part of a right angle. Now it is made up of twelve equilateral and equangular quinquangles (or pentagons), each of which consists of thirty of the first scalene triangles. Therefore it seems to resemble both the Zodiac and the year, it being divided into the same number of parts as these.</p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2" n="2"><p rend="indent">Or is a right line in Nature prior to circumference; or is circumference but an accident of rectilinear? For a right line is said to bend; and a circle is described by a centre and distance, which is the place of a right line by which a circumference is measured, this being everywhere equally distant from the middle. And a cone and a cylinder are made by rectilinears; a cone by keeping one side of a triangle fixed and carrying another round with the <pb xml:id="v.5.p.434"/> base,—a cylinder, by doing the like with a parallelogram. Further, that is nearest to principle which is less; but a right is the least of all lines, as it is simple; whereas in a circumference one part is convex without, another concave within. Besides, numbers are before figures, as unity is before a point, which is unity in position. But indeed unity is triangular; for every triangular number<note resp="editor" place="inline" anchored="true">Triangular numbers are those of which equilateral triangles can be formed in this way:— <!--<figure><head>[see figure on page]</head></figure>--> Such are 3, 6, 10, 15, 21, 28, 36, 45, etc.; that is, numbers formed by adding the digits in regular order. (G.)</note> taken eight times, by adding unity, becomes quadrate; and this happens to unity. Therefore a triangle is before a circle, whence a right line is before a circumference. Besides, no element is divided into things compounded of itself; indeed there is a dissolution of all other things into the elements. Now a triangle is divided into no circumference, but two diameters cut a circle into four triangles; therefore a rectilinear figure is before a circular, and has more of the nature of an element. And Plato himself shows that a rectilinear is in the first place, and a circular is only consequential and accidental. For when he says the earth consists of cubes, each of which is contained with rectilinear superficies, he says the earth is spherical and round. Therefore there was no need of making a peculiar element for round things, since rectilinears, fitted after a certain manner among themselves, do make up this figure.</p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2" n="3"><p rend="indent">Besides, a right line, whether great or little, preserves the same rectitude; but as to the circumference of a circle, the less it is, the crookeder it is; the larger, the straighter. Therefore if a convex superficies stands on a plane, it sometimes touches the subject plane in a point, sometimes in a line. So that a man may imagine that a circumference is made up of little right lines.</p> </div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg133.perseus-eng2" n="4"><p rend="indent">But observe whether this be not true, that no circle <pb xml:id="v.5.p.435"/> or sphere in this world is exact; but since by the tension and circumtension of the right lines, or by the minuteness of the parts, the difference disappears, the figure seems circular and round. Therefore no corruptible body moves circularly, but altogether in a right line. To be truly spherical is not in a sensible body, but is the element of the soul and mind, to which he has given circular motion, as being agreeable to their nature. </p> </div> </div>
+			</div>
+		</body>
+	</text>
+</TEI>

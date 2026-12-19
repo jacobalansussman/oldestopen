@@ -1,0 +1,32 @@
+id: jiuzhang-suanshu-rule-bienao
+title: Is a bienao's volume width times length times height, over 6?
+statement: For any frame and offsets, the tetrahedron spanned by a lower edge of width w along the width at height 0 and an upper edge of length l along the length at height h has volume w·l·h/6.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: V, after 16
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), V, after 16. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: 術曰廣袤相乘以高乘之六而一〈按此術臑者臂〉
+  translation: "The rule: multiply the width and length together, multiply by the height, divide by 6."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Liu Hui's commentary Checked in Lean (OldestOpen.Listed.r3u44.c33_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c33
+  resolution: OldestOpen.Listed.r3u44.c33_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main imposed Liu Hui's perpendicular-chain placement; the problem's words fix only the two edges and the height (R3). Equivalence needs convex-hull volume against the blind coordinates, not attempted. A fresh independent statement is still needed."

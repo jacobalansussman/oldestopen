@@ -1,0 +1,38 @@
+id: apollonius-plane-loci-i-5
+title: Where is a point whose lines drawn at given angles to two given lines are in given ratio, or have a given sum?
+statement: "For two distinct given lines, given angles and signed drawn lines (positive towards given points): the points where the drawn lines are in a given ratio, or where one plus the other divided by a given ratio equals a given length, lie on one given line unless every point satisfies the condition."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 664.24-29 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 664.24-29 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    24 ἐὰν ἀπό τινος σημείου ἐπὶ θέσει δεδομένας δύο εὐ-
+    25 θείας παραλλήλους ἢ συμπιπτούσας καταχθῶσιν ἐν δεδο-
+    26 μέναις γωνίαις ἤτοι λόγον ἔχουσαι πρὸς ἀλλήλας δεδομέ-
+    27 νον ἢ ὧν ἡ μία μεθ’ ἧς πρὸς ἣν ἡ ἑτέρα λόγον ἔχει δο-
+    28 θέντα δεδομένη ἐστίν, ἅψεται τὸ σημεῖον θέσει δεδομένης
+    29 εὐθείας·
+  translation: If from some point straight lines are drawn at given angles to two straight lines given in position, parallel or meeting, either having a given ratio to one another, or such that one of them together with the line to which the other has a given ratio is given, the point will touch a straight line given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: linear condition in the oblique distances gives a straight line"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c22
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. The neighbourhood condition excludes the case of parallel lines where the sum holds on a whole strip (R8). Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c22_equiv).'

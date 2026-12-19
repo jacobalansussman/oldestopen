@@ -1,0 +1,57 @@
+id: jiuzhang-suanshu-rule-fangcheng
+title: Does the fangcheng elimination give the yields of the three grains?
+statement: For any three columns of a 3x3 linear system over Q with nonzero pivots a1, a1*b2-a2*b1 and the final divisor, any solution (x,y,z) equals the values produced by the fangcheng elimination and back-substitution procedure.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: VIII, after 1
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VIII, after 1. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰置上禾三秉中禾二秉下禾一秉實
+    　　三十九斗於右方中左禾列如右方以右
+    　　行上禾徧乘中行而以直除〈爲術之意令少行減多行〉
+    [Page 0392/4]
+    　　〈反覆相減則頭位必先盡上無一位則此行亦闕一物矣然而舉率以相減不害餘〉
+    　　〈數之課也若消去頭位則下去一物之實如是叠令左右行相減審其正負則可得〉
+    　　〈而知先令右行上禾乘中行爲齊同之意爲齊同者謂中行上禾亦乘右行也從簡〉
+    　　〈易雖不言齊同以齊同之意觀之其義然矣〉又乘其次亦以直
+    　　除〈復去左行首〉然以中行中禾不盡者〈徧乘左行〉而
+    　　以直除〈亦令兩行相乘去行之中禾也〉左方下禾不盡者
+    　　上爲法下爲實實卽下禾之實〈上中禾皆去故餘數〉
+    　　〈是下禾實非但一秉欲約衆秉之實當以禾秉數爲法列此下禾之秉實乘兩行以〉
+    　　〈直除則下禾之位自決矣各以其餘一位之秉除其下實卽斗數矣用算繁而不省〉
+    [Page 0392/5]
+    　　〈所以别爲法約也然猶不如自用其舊廣異法也〉求中禾以法乘
+    　　中行下實而除下禾之實〈此謂中下兩禾實下禾一秉實〉
+    　　〈數先見將中秉求中禾其列實以減下實而左方下禾不唯一秉下禾實旣以法爲〉
+    　　〈母則中行下實不以法爲母於率不通故先以法乘其實而同之俱令法爲母而除〉
+    　　〈下禾實以下禾先見之實令乘下禾秉數卽得下禾一位之列實減於下實則其數〉
+    　　〈是中禾之實也〉餘如中禾秉數而一卽中禾之實
+    　　〈餘中禾一位之實也故以一位秉數約之乃得一秉之實也〉求上禾亦
+    　　以法乘右行下實而除下禾中禾之實〈此右〉
+    　　〈行三禾共實合三位之實故以二位秉數約之乃得上禾一秉之實此右行三禾共〉
+    [Page 0392/6]
+    　　〈實合中下禾之實其數並見以中下禾先見 …
+  translation: "Set 3 bundles top grain, 2 middle, 1 low, yield 39 dou on the right; middle and left columns likewise. Multiply the whole middle column by the right column's top grain and subtract directly; again the next; multiply the whole left column by the remaining middle grain of the middle column and subtract directly. The remaining low grain of the left: upper is divisor, lower is dividend. For the middle grain multiply the middle column's yield by the divisor, remove the low grain's yield, divide by the middle bundles; for the top grain likewise; divide each by the divisor to get dou."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Gaussian elimination (Liu Hui's commentary) Checked in Lean (OldestOpen.Listed.r3u45.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c02
+  resolution: OldestOpen.Listed.r3u45.c02_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated for any 3x3 system (Liu Hui calls it the general rule); 直除 read as subtracting the right column times the head. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". blind adds the converse (the procedure's values satisfy the equations); the text asserts only that the procedure yields the solution's values (R4) A fresh independent statement is still needed."

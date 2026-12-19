@@ -1,0 +1,38 @@
+id: yang-xiong-taixuan-jing-head-number
+title: Does the rule of adding 0, 3, 6 for bu, 0, 9, 18 for zhou and 0, 27, 54 for fang to the jia give a head's number?
+statement: The head number j+3(b-1)+9(z-1)+27(f-1) lies in 1..81, is strictly increasing in the order of heads (fang slowest, jia fastest) and takes every value 1..81.
+kind: yes-no
+date:
+  earliest: -7
+  latest: 1
+  note: Composition date of the text (catalog yang-xiong-taixuan-jing). Li Xian's commentary to the Hou Hanshu says Yang Xiong wrote the Taixuan under Emperor Ai (r. 7-1 BCE).
+source:
+  text: yang-xiong-taixuan-jing
+  author: Yang Xiong (53 BCE - 18 CE)
+  work: Yang Xiong, Taixuan jing (Canon of Supreme Mystery), numerical structure
+  locus: juan 8, 玄數, leaf 18a-b
+  citation: "Yang Xiong, Taixuan jing (Canon of Supreme Mystery), numerical structure, juan 8, 玄數, leaf 18a-b. Edition named in the catalog: Nylan, M. The Canon of Supreme Mystery by Yang Hsiung. Albany: SUNY Press, 1993."
+  witness: The received text with the commentary of Fan Wang (Jin dynasty) and later commentators, in later manuscripts and prints.
+  original: |-
+    推玄筭(筭謂筮所得首不知次/第竒偶以筭推求者也)家一置一(謂/置)¶
+    (一筭/也)二置二三置三(隨家所得之/位而置筭也)部一勿増¶
+    (部位得一不/應下筭也)二増三(部二則/下三筭)三増六(部三則/下六筭)¶
+    州一勿増二増九三増十八方一勿増二増¶
+    <pb:KR3g0001_SBCK_008-18b>¶
+    二十七三増五十四(下筭轉/相放也)求表之賛(求玄/表賛)¶
+  translation: "To reckon the head number: jia 1 put 1, 2 put 2, 3 put 3; bu 1 add nothing, 2 add 3, 3 add 6; zhou 1 add nothing, 2 add 9, 3 add 18; fang 1 add nothing, 2 add 27, 3 add 54."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: base-3 place value: number = jia + 3(bu-1) + 9(zhou-1) + 27(fang-1) Checked in Lean (OldestOpen.Listed.r3u29.c36_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c36
+  resolution: OldestOpen.Listed.r3u29.c36_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Order of the 81 heads taken as in the Taixuan (Zhong = 1,1,1,1 first, jia changing fastest). Fidelity: the two independent statements first differed; a review against the source ruled "main was right". The rule numbers a head by its place in the order; the blind states only a bijection onto 1..81, losing which head gets which number. A fresh independent statement is still needed.'

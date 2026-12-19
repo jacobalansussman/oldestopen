@@ -1,0 +1,32 @@
+id: san-tong-li-e-new-moon
+title: Is a month with small remainder of 38 or more long, and are 29 d 43, 7 d 31 and twice that the steps to the next new moon, quarter and full moon?
+statement: 2392 = 29*81 + 43, 4*(7*81 + 31) = 2392, 2*(7*81 + 31) = 2392/2, and for every M, if 2392M mod 81 >= 38 then floor(2392(M+1)/81) = floor(2392M/81) + 30.
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 推正月朔，以月法乘積月，盈日法得一，名曰積日，不盈者名曰小餘。小餘三十八以上，其月大。積日盈六十，除之，不盈者名曰大餘。數從統首日起，算外，則朔日也。求其次月，加大餘二十九，小餘四十三。小餘盈日法得一，從大餘，數除如法。求弦，加大餘七，小餘三十一。求望，倍弦。
+  translation: Multiply the accumulated months by the month divisor (2392); each full day divisor (81) gives one, called the accumulated days; the rest is the small remainder. If the small remainder is 38 or more, the month is long. For the next month add great remainder 29, small remainder 43. For the quarter add 7 and 31. For the full moon double the quarter.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: month = 29 43/81 days; 38+43 = 81 Checked in Lean (OldestOpen.Listed.r3u29.c47_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u29.c47
+  resolution: OldestOpen.Listed.r3u29.c47_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u29.c47_equiv)."

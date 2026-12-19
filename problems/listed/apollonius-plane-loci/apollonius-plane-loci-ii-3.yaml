@@ -1,0 +1,39 @@
+id: apollonius-plane-loci-ii-3
+title: Does the end of a line from a given point on a given line, whose square equals a given line times the cut-off, lie on a circle?
+statement: "For a given line AD with given point A and a cut-off BF measured from a given point B on it in the sense of a given point E, and a given length g > 0: one given circle contains every X whose foot F on AD lies on that ray and AX² = g·BF."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 666.20-26 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 666.20-26 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    20 ἐὰν ᾖ θέσει δεδομένη εὐθεῖα καὶ ἐπ’ αὐτῆς δοθὲν ση-
+    21 μεῖον καὶ ἀπὸ τούτου διαχθεῖσά τις πεπερασμένη, ἀπὸ δὲ
+    22 τοῦ πέρατος ἀχθῇ πρὸς ὀρθὰς ἐπὶ τὴν θέσει ⟨δεδομένην⟩,
+    23 καὶ ᾖ τὸ ἀπὸ τῆς διαχθείσης ἴσον τῷ ὑπὸ δοθείσης καὶ
+    24 ἧς ἀπολαμβάνει ἤτοι πρὸς τῷ δοθέντι σημείῳ ἢ πρὸς
+    25 ἑτέρῳ δοθέντι σημείῳ ἐπὶ τῆς θέσει δεδομένης, τὸ πέρας
+    26 τῆσδε ἅψεται θέσει δεδομένης περιφερείας·
+  translation: If there is a straight line given in position and a given point on it, and from this some finite straight line is drawn, and from its end a perpendicular is drawn to the line given in position, and the square on the drawn line equals the rectangle contained by a given line and the line it cuts off, either towards the given point or towards another given point on the line, the end of this line will touch a circumference given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: squared distance equal to a linear function gives a circle; standard"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c26
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Cut-off taken as a signed length (R8); with unsigned length the locus would be two circles. 'Touch a circle given in position' read as: all such points lie on one circle. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main only said some circle (no data set) contains the locus; 'touch a circumference given in position' needs a constructible centre and given radius (R14). Main's signed cut-off replaced by a cut-off in a given sense (R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c26_equiv)."

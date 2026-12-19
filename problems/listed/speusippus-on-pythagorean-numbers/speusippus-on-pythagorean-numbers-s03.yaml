@@ -1,0 +1,36 @@
+id: speusippus-on-pythagorean-numbers-s03
+title: Must the perfect number be even so that the odd and even in it are equal?
+statement: 1 is odd; and for every positive n, among 1..n the odd and even numbers are equal in count exactly when n is even, and when n is odd the odd numbers are more.
+kind: yes-no
+date:
+  earliest: -370
+  latest: -339
+  note: Composition date of the text (catalog speusippus-on-pythagorean-numbers). Speusippus (born c. 410 BCE), Plato's nephew, headed the Academy from 348/7 BCE until his death about eight years later. He is said to have drawn on the works of Philolaus.
+source:
+  text: speusippus-on-pythagorean-numbers
+  author: Speusippus
+  work: Speusippus, On Pythagorean Numbers (fragment in the Theologumena arithmeticae)
+  locus: 83.11-14
+  citation: "Speusippus, On Pythagorean Numbers (fragment in the Theologumena arithmeticae), 83.11-14. Edition named in the catalog: De Falco, V. (ed.) [Iamblichi] Theologoumena arithmeticae. Leipzig: Teubner, 1922."
+  witness: The anonymous Theologumena arithmeticae (late antique, often ascribed to Iamblichus), pp. 82.10-85.23 de Falco, which quotes the fragment; it survives in medieval manuscripts of the Theologumena.
+  original: |-
+    11	τοῦ, δεῖ δὲ ἔχειν αὐτὰ τέλειον. πρῶτον μὲν οὖν ἄρτιον δεῖ
+    12	εἶναι, ὅπως ἴσοι ἐνῶσιν οἱ περισσοὶ καὶ ἄρτιοι καὶ μὴ ἑτερο-
+    13	μερῶς· ἐπεὶ | γὰρ πρότερος ἀεί ἐστιν ὁ περισσὸς τοῦ ἀρτίου, [62]
+    14	εἰ μὴ ἄρτιος εἴη ὁ συμπεραίνων, πλεονεκτήσει ὁ ἕτερος· εἶτα
+  translation: First, it must be even, so that the odd and even numbers in it are equal and not unbalanced; for since the odd always comes before the even, if the closing number were not even, the other would exceed.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct count: 1..2k has k odd and k even; 1..2k+1 has one more odd Checked in Lean (OldestOpen.Listed.r1u05.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c50
+  resolution: OldestOpen.Listed.r1u05.c50_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main omitted the premise "the odd always comes first" (Odd 1); blind allows n = 0 though numbers are positive (R2). Main now has both; the equivalence handles n = 0 directly. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c50_equiv).'

@@ -1,0 +1,36 @@
+id: diophantus-arithmetica-v-16p
+title: Is the difference of any two cubes a sum of two cubes?
+statement: For positive rationals b < a there are positive rationals x, y with a^3 - b^3 = x^3 + y^3.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica V.16 (Tannery I, Latin)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica V.16 (Tannery I, Latin). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    At 162 est summa cubi 125 et differentiae duorüm
+    cuborum 64 et 27, et habemus in Porismatis*): ‘Om-
+    nium duorum ren differentia est summa duorum»
+    cuborum.’
+  translation: "But 162 is the sum of the cube 125 and the difference of the two cubes 64 and 27, and we have in the Porisms: 'The difference of any two cubes is a sum of two cubes.'"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Vieta's construction; also listed under diophantus-porisms (por3)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u09.c35
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. True (Vieta's formula when a^3 > 2b^3; in general Fermat's iteration, or density of rational points on x^3 + y^3 = n), but no short Lean proof. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c35_equiv)."

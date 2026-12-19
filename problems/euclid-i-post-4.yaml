@@ -1,0 +1,44 @@
+id: euclid-i-post-4
+title: "Are all right angles equal to one another?"
+statement: |
+  All right angles are equal to one another, with right angle as Def. 10 defines it: if a straight line BA stands on
+  a straight line XY at a point B strictly between X and Y, with A not on XY, and the adjacent angles XBA and ABY
+  are equal, then XBA is a right angle. Any two angles that are right in this sense are equal.
+caveat: |
+  Right angle is formalized by Def. 10, not as an angle of measure π/2, which would make the postulate true by
+  definition.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Postulate 4"
+  citation: "Euclid, Elements I, Postulate 4. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Postulate 4, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 154."
+  witness: null
+  original: |
+    καὶ πάσας τὰς ὀρθὰς γωνίας ἴσας ἀλλήλαις εἶναι.
+  translation: |
+    That all right angles are equal to one another.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Translating καὶ πάσας τὰς ὀρθὰς γωνίας ἴσας ἀλλήλαις εἶναι gives the statement. 'Right angle' is the text's own
+    term, defined in Def. 10, and πάσας ('all') is kept.
+status: "true"
+proof:
+  citation: "Euclid gives no proof (a postulate). Settled by direct proof in the Euclidean plane ℝ², checked in Lean: the two adjacent angles together make two right angles (π), so each right angle in the sense of Def. 10 measures π/2."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.Post4
+  resolution: OldestOpen.Euclid.BookI.Post4_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The other right angle of each figure, ABY, is covered by swapping X and Y. The hypotheses keep every arm
+  non-degenerate, so Mathlib's convention that an angle with a zero arm is π/2 cannot meet them vacuously.

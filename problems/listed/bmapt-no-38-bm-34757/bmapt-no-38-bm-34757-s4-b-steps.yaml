@@ -1,0 +1,32 @@
+id: "bmapt-no-38-bm-34757-s4-b-steps"
+title: "Working: Find the time of the 'crossing' in the middle of the path (half of 10;45): 12 times 12 is 2,24; 9;30 …"
+statement: "Each of these steps, as the text states it, holds: (1) 12 SAG# [GAL-tu₂ A.RA₂ 12 DU-ma] 2.24 [12*12 = 2*60+24] (y 9'-10'); (2) 9.30 SAG ṭe-ri-tu₂ A.RA₂ 9.3[0 DU-ma 1.30.15] [(9+30/60)*(9+30/60) = 60+30+15/60] (y 10'); (3) TA 2.24 ZI-ma ša₂ re-hi ... DU-ma 26.52.30 [(2*60+24-(60+30+15/60))/2 = 26+52/60+30/3600] (y 11'-12')."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-38-bm-34757). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-38-bm-34757"
+  author: null
+  work: "BM 34757, Babylonian procedure text for Jupiter (unknown system) (BMAPT No. 38)"
+  locus: "face y 7'-12'"
+  citation: "BM 34757, Babylonian procedure text for Jupiter (unknown system) (BMAPT No. 38), face y 7'-12'. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 38."
+  witness: "The tablet itself."
+  original: "7'. ṣal-pi ina KASKAL-šu₂ ina ŠA₃-šu₂ °\\° SE₃.AM₃ x# [ME ša₂]\n#note: Probably to be read @akk{qaq*-qar*} [EJ].\n#tr.en: You place? the ‘crossing’ in its path, in its middle, […]\n8'. ana ṣal-pi DIB-iq tam-mar ki-ma-a mu#-[šam-ša₂ x?]\n#tr.en: It passes to the ‘crossing’, you see it, as …\n9'. 10.45 šu-u₂ tam-mar ki BAR šu-u₂ 12 SAG# [GAL-tu₂ A.RA₂ 12 DU-ma]\n#tr.en: 10;45, this you see. The position of setting?, this is 12 …[…]\n10'. 2.24 9.30 SAG ṭe-ri-tu₂ A.RA₂ 9.3[0 DU-ma]\n#tr.en: 2,24. 9;30, the pinched face, [you multiply] by 9;30, [and]\n11'. TA 2.24 ZI-ma ša₂ re-hi A.RA₂ KI [x x]\n#tr.en: you ‘tear it out’ from 2,24, and what remains you multiply by the ‘position of [appearance?’]\n12'. ša₂?# …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo38Bm34757.r008_steps_true)."
+  year: null
+  note: "Problem: Find the time of the 'crossing' in the middle of the path (half of 10;45): 12 times 12 is 2,24; 9;30 times 9;30 [1,30;15], torn out from 2,24, what remains multiplied ... it is 26;52,30."
+lean:
+  statement: "OldestOpen.Calc.BmaptNo38Bm34757.r008_steps"
+  resolution: "OldestOpen.Calc.BmaptNo38Bm34757.r008_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "1,30;15 is the CDLI restoration (fb6fafd86e line 10'). The factor 1/2 is inferred; the multiplier is lost. Equivalent to halving a trapezoid (crossing velocity squared = mean of squares). Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

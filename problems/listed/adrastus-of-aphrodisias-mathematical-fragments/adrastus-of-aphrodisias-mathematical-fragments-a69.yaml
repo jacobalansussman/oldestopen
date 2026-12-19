@@ -1,0 +1,50 @@
+id: adrastus-of-aphrodisias-mathematical-fragments-a69
+title: Do the epicycle and eccentric hypotheses give the same greatest, least and mean distances?
+statement: "Epicycle of radius r about a point at distance d>r, and eccentric of radius d about a point at distance r: greatest distance d+r, least d-r in both; every meeting point with the concentric of radius d is at the mean distance; and each circle does meet the concentric."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 160
+  note: Composition date of the text (catalog adrastus-of-aphrodisias-mathematical-fragments). Adrastus is placed in the first half of the 2nd century CE (Wikipedia) or its middle (Heath). Since Theon of Smyrna, who wrote probably c. 115-140, quotes him at length, the earlier part of the range is more likely.
+source:
+  text: adrastus-of-aphrodisias-mathematical-fragments
+  author: Adrastus of Aphrodisias
+  work: Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments)
+  locus: Theon, Expositio p. 191-192 Hiller
+  citation: "Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments), Theon, Expositio p. 191-192 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (source text). Read in theon-smyrnaeus-expositio-119-198-adrastus-astronomy.hiller.grc.xml."
+  witness: Long quotations in Theon of Smyrna's Expositio (especially the astronomy section, pp. 120 ff. Hiller); further quotations in Porphyry's commentary on Ptolemy's Harmonics (3rd century).
+  original: |-
+    χρήσιμον δὲ ἕνεκα τῶν προκειμένων καὶ τὴν μέσην
+    ἀπόστασιν πλάνητος, ὁποία ποτέ ἐστιν, ἰδεῖν. κατὰ μὲν
+    οὖν τὴν τῶν ἐπικύκλων πραγματείαν, ἐὰν λάβωμεν τὸ
+
+    μέγιστον ἀφʼ ἡμῶν ἀπόστημα τοῦ ἀστέρος, οἷον τὸ
+    θε, καὶ πάλιν τὸ ἐλάχιστον, οἷον τὸ θν, καὶ τὴν ὑπερ-
+    οχὴν τοῦ μεγίστου παρὰ τὸ ἐλάχιστον, οἷον τὸ ἐν, καὶ
+    δίχα διέλωμεν κατὰ τὸ μ, δῆλον ὡς γενήσεται μέση
+    αὐτοῦ ἀπόστασις ἡ θμ. ἐὰν οὖν κέντρῳ μὲν τῷ θ, δια-
+
+    στήματι δὲ τῷ θμ γράψωμεν τὸν μλνξ κύκλον ἔγκεν-
+    1 πάλιν] καὶ B 2 ν] ῆ B, ν ἢ Mart, cf. p, 190, 14
+    4 ὑπολήψεις B* 6 διὰ τὸ] διʼ ἃ B* 7 ἢ μεταβ.] καὶ
+    μεταβ. ὑπολειπόμενα B* 9 κατὰ] καὶ τὸ B* 13 τὸ
+    εν] τὸν εν B* 15 κέντρον μὲν τὸ θ B* 16 τὸ θμ B*
+
+     [pb 192]
+    τρον, κέντρῳ δὲ τῷ μ καὶ διαστήματ …
+  translation: "It is useful also to see what the mean distance of a planet is. On the epicycle hypothesis, if we take the greatest distance of the star from us, θε, the least, θν, and the excess εν, and bisect it at μ, θμ will be its mean distance. Drawing with centre θ and radius θμ the concentric μλνξ, and with centre μ and radius με the epicycle εζνη, the star at ε will be farthest, at ν nearest, and at ζ, η, where the epicycle is cut by the concentric, wherever the epicycle has moved, at the mean. On the eccentric hypothesis, the eccentric ελυξ about κ, θκ produced both ways, and about θ the circle μλνξ equal to the eccentric, which will be the concentric on which the epicycle of the other hypothesis is carried: the planet at ε will be farthest, at υ nearest, at the intersections λ, ξ with the concentric the mean. And on each hypothesis the same greatest, least and mean distances will result."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (equality of the two models, a56) Checked in Lean (OldestOpen.Listed.r3u43.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u43.c10
+  resolution: OldestOpen.Listed.r3u43.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main omitted that the epicycle and eccentric are actually cut by the concentric ('where the epicycle is cut by the concentric'), an asserted clause (R10); added and proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u43.c10_equiv)."

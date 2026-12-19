@@ -1,0 +1,52 @@
+id: hero-commentary-on-euclid-n-iii-16
+title: Can a tangent be drawn from a point inside a circle, and are the two tangents from a point outside equal?
+statement: "For a circle (o,r): no line through an inside point touches it; the perpendicular to the radius at a point of the circle touches it; from an outside point p there are two distinct touching points t1, t2, constructible from o, a point c of the circle and p; and any two tangent lengths from an outside point are equal."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 130.3-25
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 130.3-25. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    In 16° figura!) dixit Yrmus: Si punetum datum
+    fuerit intra circulum, non est possibile, ut ab eo protra-
+    5 hatur linea contingens circulum, quoniam ipsa secabit cir-
+    culum; quod si supra cir-
+    conferentiam fuerit, possibile
+    erit, αὖ ab eo protrahatur
+    diameter circuli, et ut supra
+    10illud punctum ducatur per-
+    pendicularis, que contingat
+    circulum. Et si voluerimus
+    a puncto a ad circonferen-
+    tiam circuli gz duas lineas
+    15ipsum contingentes ducere,
+    protrahamus lineam hz se-
+    cundum rectitudinem usque
+    2d k, et coniungemus puncta
+    d, k protrahendo lineam dk,
+    20 que secabit circulum supra punctum /, et producam lineam
+    al. Manifestum est igitur, seeundum quod ostendit EucLipEs,
+    quod linea al contingit …
+  translation: "Hero: if the given point is inside the circle, a line touching the circle cannot be drawn from it, since it will cut the circle; if it is on the circumference, the diameter may be drawn from it and a perpendicular at that point, which touches the circle. And if we want to draw from the point a two lines touching circle gz ... al touches the circle and is equal to at. So it is manifest that the two lines drawn from any given point touching a given circle are equal."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 130.3-25). Checked in Lean (OldestOpen.Listed.r4u06.c22_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c22
+  resolution: OldestOpen.Listed.r4u06.c22_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Touching per III Def. 2 (meets the circle, no point inside). The construction of the two tangents is not stated, only their equality. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main lacked the construction of the two tangents from an outside point ('if we wish to draw two lines touching ...'), which R6 states as constructible existence; added and proved (contact points = meets with the circle on op as diameter). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r4u06.c22_equiv)."

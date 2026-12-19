@@ -1,0 +1,39 @@
+id: euclid-elements-iii-36
+title: Is the rectangle on the whole secant and its outside part equal to the square on the tangent?
+statement: "For a circle with centre O and radius ρ > 0 and a point D outside it: if the line from D meets the circle at C (nearer) and A (farther), with C strictly between D and A, and B is a point of the circle such that no point of the line DB lies inside the circle, then DA·DC = DB²."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg III.36
+  citation: "Euclid, Elements (Books I-XIII), Heiberg III.36. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐὰν κύκλου ληφθῇ τι σημεῖον ἐκτός, καὶ ἀπʼ αὐτοῦ
+    πρὸς τὸν κύκλον προσπίπτωσι δύο εὐθεῖαι, καὶ ἡ μὲν
+    αὐτῶν τέμνῃ τὸν κύκλον, ἡ δὲ ἐφάπτηται, ἔσται τὸ ὑπὸ
+    ὅλης τῆς τεμνούσης καὶ τῆς ἐκτὸς ἀπολαμβανομένης
+
+    μεταξὺ τοῦ τε σημείου καὶ τῆς κυρτῆς περιφερείας ἴσον
+    τῷ ἀπὸ τῆς ἐφαπτομένης τετραγώνῳ.
+  translation: If a point be taken outside a circle and from it there fall on the circle two straight lines, and if one of them cut the circle and the other touch it, the rectangle contained by the whole of the line which cuts the circle and the part intercepted outside between the point and the convex circumference will be equal to the square on the tangent.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg III.36). Checked in Lean (OldestOpen.Listed.r2u05.c04_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u05.c04
+  resolution: OldestOpen.Listed.r2u05.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Touching read by III Def. 2: the line meets the circle and, produced, does not cut it. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u05.c04_equiv)."

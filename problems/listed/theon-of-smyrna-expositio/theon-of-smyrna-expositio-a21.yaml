@@ -1,0 +1,44 @@
+id: theon-of-smyrna-expositio-a21
+title: Do gnomons exceeding one another by two less than the number of angles make the polygonal numbers?
+statement: The sum of 1 + 2i for i < n is n^2; and for every k >= 3 and n, the sum of 1 + (k-2)i for i < n equals the k-gonal number of side n, n + (k-2)n(n-1)/2.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.34 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.34 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    μθ΄ ξδ΄ πα΄ ρ΄. τῇ δὲ ἀπὸ μονάδος κατὰ τὸ ἐξῆς ἐκθέσει
+    τῶν ἀρτίων τε καὶ περιττῶν ἀριθμῶν συμβέβηκε, τοὺς
+    γνώμονας τοὺς δυάδι ἀλλήλων ὑπερέχοντας ἐν τῇ συν-
+    θέσει τετραγώνους ἀποτελεῖν, ὡς ἐπάνω ἀποδέδεικται·
+
+     ὑπερέχουσι γὰρ δυάδι ἀλλήλων ἀπὸ μονάδος ἀρχόμενοι
+    〈οἱ〉 περιττοί. ὁμοίως δὲ οἱ τριάδι ἀλλήλων ὑπερέχον-
+    τες ἐν τῇ συνθέσει ἀπὸ μονάδος πενταγώνους ἀποτε-
+    λοῦσιν, ἑξαγώνους δὲ οἱ τετράδι, αἰεί τε ἡ ὑπεροχὴ
+    τῶν γνωμόνων ἐξ ὧν ἀποτελοῦνται οἱ πολύγωνοι δυάδι
+
+     λείπεται τοῦ πλήθους τῶν ἀποτελουμένων γωνιῶν.
+  translation: It happens that the gnomons exceeding one another by two, added together, make squares, since the odd numbers from the monad exceed one another by two. Likewise those exceeding one another by three, added from the monad, make pentagons, those by four hexagons; and always the excess of the gnomons from which the polygons are made is two less than the number of their angles.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard formula for polygonal numbers Checked in Lean (OldestOpen.Listed.r3u41.c36_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c36
+  resolution: OldestOpen.Listed.r3u41.c36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The k-gonal number of side n is taken as n + (k-2)(n(n-1)/2), the polygon cut into k-2 triangles of side n-1; for squares the claim is checked against n^2 directly. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c36_equiv)."

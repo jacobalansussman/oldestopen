@@ -1,0 +1,32 @@
+id: "san-tong-li-d-jupiter-steps"
+title: "Working: Jupiter's cycle: direct 2/11 du a day 121 days, station 25, retrograde 1/7 for 84, station 24 d 3 …"
+statement: "Each of these steps, as the text states it, holds: (1) 凡見三百六十五日有百八十二萬八千三百六十五分 [121+25+84+24+111 = 365] (2680); (2) 二十四日三分 ... 百八十二萬八千三百六十二分 [3+1828362 = 1828365] (2680); (3) 定行星三十度百六十六萬一千二百八十六分 [121*2/11-84/7+(111+1828362/7308711)*2/11 = 30+1661286/7308711] (2680); (4) 一見三百九十八日五百一十六萬三千一百二分 [365+33 = 398] (2680); (5)  [1828365+3334737 = 5163102] (2680); (6) 行星三十三度三百三十三萬四千七百三十七分 [1661286+1673451 = 3334737] (2680); (7) 日行千七百二十八分度之百四十五 [(398+5163102/7308711)*145/1728 = 33+3334737/7308711] (2680); (8) 一見 [1728*(365+385/1539)/1583 = 398+5163102/7308711] (2680)."
+kind: "yes-no"
+date:
+  earliest: -32
+  latest: 23
+  note: "Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin \"made the San tong li and Pu to explain the Chunqiu\". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE."
+source:
+  text: "san-tong-li"
+  author: "Liu Xin"
+  work: "San tong li (Triple Concordance astronomical system) of Liu Xin"
+  locus: "Hanshu 21 下, 五步 木"
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 五步 木. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: "Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints."
+  original: "五步木，晨始見，去日半次。順，日行十一分度二，百二十一日。始留，二十五日而旋。逆，日行七分度一，八十四日。復留，二十四日三分而旋。復順，日行十一分度二，百一十一日有百八十二萬八千三百六十二分而伏。凡見三百六十五日有百八十二萬八千三百六十五分，除逆，定行星三十度百六十六萬一千二百八十六分。凡見一歲，行一次而後伏。日行不盈十一分度一。伏三十三日三百三十三萬四千七百三十七分，行星三度百六十七萬三千四百五十一一作「三」分。一見，三百九十八日五百一十六萬三千一百二分，行星三十三度三百三十三萬四千七百三十七分。通其率，故曰日行千七百二十八分度之百四十五。"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SanTongLi.r028_steps_true)."
+  year: null
+  note: "Problem: Jupiter's cycle: direct 2/11 du a day 121 days, station 25, retrograde 1/7 for 84, station 24 d 3 parts, direct 111 d+; visible 365 d 1,828,365, net 30 du 1,661,286; hidden 33 d 3,334,737 moving 3 du 1,673,451; one appearance 398 d 5,163,102, 33 du 3,334,737; mean 145/1728 du a day."
+lean:
+  statement: "OldestOpen.Calc.SanTongLi.r028_steps"
+  resolution: "OldestOpen.Calc.SanTongLi.r028_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "分 = 1/7,308,711 of a day or du; last step uses year = 562120/1539 days (not stated here) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,41 @@
+id: euclid-i-prop-25
+title: "If two triangles have two sides equal but one base greater, is the angle contained by its equal sides greater?"
+statement: |
+  If two triangles ABC and DEF have AB = DE and AC = DF, but the base BC greater than the base EF, then the angle
+  BAC contained by the equal sides is greater than the angle EDF.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.25"
+  citation: "Euclid, Elements I.25, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 25, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν δύο τρίγωνα τὰς δύο πλευρὰς δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ, τὴν δὲ βάσιν τῆς βάσεως μείζονα ἔχῃ, καὶ τὴν γωνίαν τῆς γωνίας μείζονα ἕξει τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην.
+  translation: |
+    If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The enunciation translates directly: two sides equal to two sides, base greater than base, therefore the angle
+    contained by the equal sides greater.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.25 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by trichotomy from I.4 and I.24."
+  year: null
+  note: |
+    The argument itself is sound but inherits the gaps of I.4 and I.24. The Lean proof follows the trichotomy: the
+    equal case by side-angle-side, the smaller case by I.24 with the triangles exchanged.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop25
+  resolution: OldestOpen.Euclid.BookI.Prop25_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The converse of I.24, with the same correspondence of sides.

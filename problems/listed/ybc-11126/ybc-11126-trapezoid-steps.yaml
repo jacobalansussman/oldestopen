@@ -1,0 +1,32 @@
+id: "ybc-11126-trapezoid-steps"
+title: "Working: Trapezoid with parallel sides 45 and 22;30, area 1,41,15 = (45+22;30)/2 times 3,0; the numbers also …"
+statement: "Each of these steps, as the text states it, holds: (1) (45+22;30)/2 [(45+45/2)/2=135/4] (fig 5); (2) x 3,0 = 1,41,15 [135/4*180=1*3600+41*60+15] (fig 5); (3) 45 = 3 x 15 [45=3*15] (fig 5); (4) 22;30 = 3 x 7;30 [45/2=3*15/2] (fig 5); (5) 3,0 = 3 x 1,0 [180=3*60] (fig 5)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog ybc-11126). Old Babylonian by script, language and tablet format (CDLI period: ca. 1900-1600 BCE, middle chronology). The tablet has no date formula, so the range is the whole period."
+source:
+  text: "ybc-11126"
+  author: null
+  work: "YBC 11126 (trapezoid with inscribed numbers)"
+  locus: "obv figure"
+  citation: "YBC 11126 (trapezoid with inscribed numbers), obv figure. Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, p. 44."
+  witness: "The tablet itself (an original Old Babylonian clay tablet, not a later copy)."
+  original: "YBC 11126 is uninscribed on the reverse. The\nobverse gives the figure of a trapezoid with numbers.\n\n5;3,20 = 2;20 -\n\n1 3\n7,30\n5\n22,30\n45\n440,30 20)...30@\nFic, 5.\n\nOne set of these numbers satisfies the following relation\n45 + 22;30\n2\n\nas expected for the area and sides. As for the remain-\ning numbers, it is obvious that\n\n45 = 3-15 22:30 = 3 - 7:30 3,0 = 3 - 1,0\n\nbut the meaning of the coefficient 3 as well as the\nnumber 44(?),30 is not clear.\n\n1,41,15 = 3,0 -\n\nc. Circle ."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ybc11126.r001_steps_true)."
+  year: null
+  note: "Problem: Trapezoid with parallel sides 45 and 22;30, area 1,41,15 = (45+22;30)/2 times 3,0; the numbers also satisfy 45 = 3 x 15, 22;30 = 3 x 7;30, 3,0 = 3 x 1,0, with the factor 3 unexplained."
+lean:
+  statement: "OldestOpen.Calc.Ybc11126.r001_steps"
+  resolution: "OldestOpen.Calc.Ybc11126.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Only MCT's description (OCR of page 44): the figure has numbers 1, 3, 7;30, 5, 22;30, 45, 44(?);30, 3,0, 1,41,15. Floating place values: areas as whole numbers (1,41,15 = 6075). The editors say the meaning of the factor 3 and of 44(?);30 is not clear. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">    
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">In Aristotelis metaphysica commentaria</title>
+                <author>Alexander of Aphrodisias</author>
+                <editor>Michael Hayduck</editor>
+                <sponsor>University of Leipzig</sponsor>
+                <funder>European Social Fund Saxony</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName>Gregory R. Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Geßner</persName>
+                    <resp>Project Assistant (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Greta Franzini</persName>
+                    <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Frederik Baumgardt</persName>
+                    <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Simona Stoyanova</persName>
+                    <resp>Project Manager (University of Leipzig), 2015</resp>
+                    <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>University of Leipzig</authority>
+                <idno type="filename">tlg0732.tlg004.1st1K-grc1.xml</idno>
+                <availability>
+                        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+                </availability>
+                <date>2014</date>
+                <publisher>University of Leipzig</publisher>
+                <pubPlace>Germany</pubPlace>
+            </publicationStmt>
+
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">In Aristotelis Metaphysica Commentaria</title>
+                            <author ref="http://data.perseus.org/catalog/urn:cts:greekLit:tlg0732">Alexander Aphrodisiensis</author>
+                            <editor>
+                                <persName>
+                                    <name>Michael Hayduck</name>
+                                </persName>
+                            </editor>
+                            <imprint>
+                                <publisher>Reimer</publisher>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1891</date>
+                            </imprint>
+                        </monogr>
+                        <series>
+                            <title xml:lang="lat">Commentaria in Aristotelem Graeca</title>
+                            <biblScope unit="volume">1.1</biblScope>
+                        </series>                        
+                        <ref target="https://archive.org/details/p1commentariainari01bero">Internet
+                            Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+
+        </fileDesc>
+        <encodingDesc>
+            <p>The following text is encoded in accordance with EpiDoc standards and with the
+                CTS/CITE Architecture.</p>
+              <refsDecl n="CTS">
+                <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+            </refsDecl>
+        </encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+
+  </teiHeader>
+<!-- Excerpt for Oldest Open (eurytus-pebble-numbers): the commentary on Metaphysics N transmitted under the name of Alexander of Aphrodisias (usually ascribed to Michael of Ephesus), on N.5 1092b8-25, from the marginal lemma 'p. 1092b8' on p. 826 to the end of the comment on p. 828 of Hayduck's edition (CAG I, Berlin: Reimer, 1891): Eurytus's practice, the number of man and of horse, the outline filled with a counted number of pebbles (827). Copied verbatim from OGL First1KGreek data/tlg0732/tlg004/tlg0732.tlg004.1st1K-grc1.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, edition div, chapter div 14) are copied from source lines 106, 107, 108 and 33243, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. The page break for p. 826 falls before the excerpt. Hayduck's apparatus is kept as the OGL footnotes, which the OGL file places inside the text at the page ends of pp. 826 and 827 and after the paragraph for p. 828; the footnote for p. 826 includes notes on lines before the excerpt. -->
+    <text>
+        <body>
+            <div type="edition" n="urn:cts:greekLit:tlg0732.tlg004.1st1K-grc1" xml:lang="grc">
+                <div type="textpart" subtype="chapter" n="14">
+<!-- source lines 34593-34688 -->
+                    <note type="marginal">p. 1092b8</note>
+                    <p>οὐδὲν δὲ διώρισται οὐδὲ ὁποτέρως οἱ ἀριθμοὶ αἴτιοι <lb n="30"/> τῶν
+                        οὐσίων.</p>
+                    <p>Τὸ λεγόμενον τοιοῦτον. πῶς οἱ εἰδητικοὶ ἀριθμοὶ αἴτιοί εἰσι τῶν τῇδε οὐσιῶν
+                        οὐδὲν λέγουσι. μήποτε οὖν, ὥσπερ αἱ στιγμαὶ ὅροι οὖσαι τῶν γραμμῶν ὁρίζουσιν
+                        αὐτάς, οὕτω δυνατὸν λέγειν ὅτι καὶ τὰ εἴδη ὡς πέρατα τῶν τῇδε οὐσιῶν
+                        ὁρίζουσιν αὐτάς, καὶ οὕτως αἴτια τούτων εἰσί, <lb n="20"/>
+                        <lb n="35"/> καθάπερ καὶ ὁ Πυθαγόρειος Εὔρυτος ἔλεγε τοῦδε μὲν τοῦ φυτοῦ
+                        τόνδε τὸν ἀριθμὸν ὅρον εἶναι, καὶ ἄλλον μὲν ἵππου καὶ ἄλλον ἀνθρώπου, καὶ
+                        ἐπὶ τῶν ἄλλων ὁμοίως. καὶ οὐ μόνον ἁπλῶς οὕτως ὁ Εὔρυτος ἔλεγεν ὅτι οἱ
+                        ἀριθμοὶ ὅροι εἰσὶ τῶν φυτῶν καὶ ἀνθρώπων καὶ βοῶν, ἀλλὰ καὶ ὥσπερ <note type="footnote">1. 2 ἐν τῷ Α τῆς Φυσικῆς ἀκροάσεως] c. 7 22 “post ἰδέαις
+                            fort, addendum ὑποκείμενα ὄντα” Bonitz</note>
+                        <pb n="827"/> ὁ ἀριθμητικός, ὅταν τὸν ἐννέα ἀριθμὸν τετράγωνον ὄντα
+                        καταγράφῃ, πρῶτον μὲν τρεῖς μονάδας κατ’ εὐθεῖαν γράφει γραμμήν, εἶτα ἄλλας
+                        τρεῖς <lb n="25"/> κατὰ παράλληλον καὶ αὐτὰς τῇ προτέρᾳ γραμμῇ, εἶτ’ ἄν
+                        ἄλλας πάλιν τρεῖς κατὰ παράλληλον γραμμὴν τῇ δευτέρᾳ γραμμῇ, καὶ οὕτως
+                        ἀποτελεῖ <lb n="5"/> παράλληλον σχῆμα, ὥσπερ ὑπόκειται, καὶ ἐπὶ τοῦ τρία
+                        τριγώνου ὄντος ὁμοίως πρῶτον μὲν γράφει μίαν μονάδα, εἶτα ὑπὸ ταύτην ἑτέρας
+                        δύο, καὶ οὕτως ἐξομοιοῖ τὸν τρία τῷ τριγώνῳ σχήματι, καὶ ἐπὶ τῶν ἄλλων
+                        ὁμοίως· <lb n="30"/> ὥσπερ οὖν ὁ ἀριθμητικός, οὕτως καὶ ὁ Εὔρυτος, ἐπειδὴ
+                        ἔφασκε τοὺς ἀριθμοὺς ὅρους εἶναι τῶν πραγμάτων. κείσθω λόγου χάριν ὅρος τοῦ
+                        ἀνθρώπου <lb n="10"/> ὁ διακοσιαπεντήκοντα ἀριθμός, ὁ δὲ τξ΄ τοῦ φυτοῦ·
+                        τοῦτο θεὶς ἐλάμβανε ψηφῖδας διακοσίας πεντήκοντα, τὰς μὲν πρασίνας τὰς δὲ
+                        μελαίνας, ἄλλας δὲ ἐρυθρὰς καὶ ὅλως παντοδαποῖς χρώμασι κεχρωσμένας· εἶτα
+                            <lb n="35"/> περιχρίων τὸν τοῖχον ἀσβέστῳ καὶ σκιαγραφῶν ἄνθρωπον | καὶ
+                        φυτὸν <note type="marginal">806</note> οὕτως ἐπήγνυ τάσδε μὲν τὰς ψηφῖδας ἐν
+                        τῇ τοῦ προσώπου σκιαγραφίᾳ, <lb n="15"/> τὰς δὲ ἐν τῇ τῶν χειρῶν, ἄλλας δὲ
+                        ἐν ἄλλοις, καὶ ἀπετέλει τὴν τοῦ μιμουμένου ἀνθρώπου διὰ ψηφίδων ἰσαρίθμων
+                        ταῖς μονάσιν, ἃς ὁρίζειν ἔφασκε τὸν ἄνθρωπον. τοῦτο ποιῶν ἔλεγεν ὅτι ὥσπερ
+                        ὅδε ὁ γεγραμμένος ἄνθρωπος ἐκ τῶν διακοσίων πεντήκοντα φέρε εἴπ’ εἰν ἐστι
+                        ψηφίδων, οὕτως <lb n="5"/> καὶ ὁ ἀληθὴς ἄνθρωπος ἐκ τοσούτων ὁρίζεται
+                        μονάδων. παραπλήσιον <lb n="20"/> τούτῳ καὶ ἐπὶ τῶν τξ΄ ἐποίει, καὶ τὰς μὲν
+                        ἀνήλισκεν εἰς φύλλων τὰς δὲ εἰς κλάδων ἄλλας εἰς ῥιζῶν ἐκπλήρωσιν, καὶ ταῦτα
+                        ἅπερ ἐπὶ τοῦ ἀνθρώπου ἔλεγε, ταῦτα καὶ περὶ φυτοῦ καὶ τῶν ἄλλων, καὶ ὅλως
+                        ὅπερ νῦν οἱ γραφεῖς ποιοῦσι καὶ διὰ χρωμάτων ποικίλα καὶ παντοδαπὰ γράφουσι
+                        ζῷα, <lb n="10"/> τοῦτο ἐκεῖνος διὰ τῶν κεχρωσμένων ψηφίδων ἐποίει, ἀφωμοίου
+                        τε καὶ εἰς <lb n="25"/> σχῆμα συνετίθει τόνδε μὲν τὸν τῶν ψηφίδων ἀριθμὸν
+                        ἀνθρώπου, ἄλλον δὲ ἵππου, καὶ τοὺς ἄλλους εἰς ἄλλα εἴδη ζῴων καὶ φυτῶν
+                        πότερον οὖν, φησίν, οὕτως εἰσὶν οἱ ἀριθμοὶ αἴτιοι τῶν τῇδε οὐσιῶν, ὥσπερ
+                        Εὔρυτος ἔλεγεν, ἢ ὅτι ὁ λόγος ἡ συμφωνία τῶν ἀριθμῶν, τουτέστιν ἢ ὅτι εἰ ὁ
+                        λόγος, καθ’ ὃν γίνεται τὰ φυτὰ καὶ τὰ ζῷα, συμφωνία ἐστίν, ἡ δὲ <lb n="15"/>
+                        <lb n="30"/> συμφωνία κατ’ ἀριθμοῦ σχέσιν, οἱ δὲ ἀριθμοὶ εἴδη, διὰ τοῦτο
+                        ἀνάγκη λέγειν ὅτι τὰ εἴδη αἴτιά εἰσι τῶν φυτῶν καὶ τῶν ἄλλων οὐσιῶν; ἀλλὰ
+                        κἂν τῶν οὐσιῶν αἰτίους τοὺς εἰδητικοὺς ἀριθμοὺς συγχωρήσωμεν, καίτοι μὴ ὂν
+                        ἀληθές, ἀλλὰ τά γε πάθη καὶ τὰ συμβεβηκότα πῶς φήσουσι γενέσθαι ἐκ τῶν
+                        ἀριθμῶν; οὕτως οὖν ἐρωτήσας τε περὶ τοῦ ἀριθμοῦ, ἐπειδὴ <lb n="20"/>
+                        <lb n="35"/> ἕκαστον τῶν ὄντων κατὰ τὸ οἰκεῖον εἶδος τοῦθ’ ὅπερ ἐστὶ λέγεταί
+                        τε καὶ ἔστιν ἀλλ’ οὐχὶ κατὰ τὴν ὕλην, δείκνυσιν ὅτι ἡ ἑκάστου οὐσία καὶ τὸ
+                        ἑκάστου εἶδος οὐκ ἔστιν ἀριθμός, τοῦτο δὲ ταὐτόν ἐστι τῷ μὴ εἶναι τοὺς
+                        ἀριθμοὺς ὅρους τῶν οὐσιῶν. λέγει δὴ ὅτι δὲ οὐχ οἱ ἀριθμοὶ οὐσίαι οὐδὲ αἴτιοι
+                        τῆς ἑκάστου μορφῆς καὶ φύσεως δῆλον. εἰ γὰρ ἡ ἑκάστου οὐσία <lb n="40"/> καὶ
+                        τὸ εἶναι ὁ λόγος καὶ τὸ εἶδος αὐτοῦ ἐστιν, ὁ δὲ ἀριθμός, ἂν ὅλως <lb n="25"/> συμβάληταί τι τοῖς πράγμασι, τὸ ποσόν ἐστι τῆς ἑκάστου ὕλης ὁ γὰρ <note type="footnote">5 παράλληλον] immo τετράγωνον 12 δὲ add. Brandis
+                            κεχρωμένας Α</note>
+                        <pb n="828"/> τέσσαρα ἀριθμὸς τὸ ποσὸν αὐτὸ καὶ τὸ μέτρον ἐστὶ πυρὸς γῆς
+                        ὕδατος ἀέρος, τῶν στοιχείων τῶν σωματικῶν), εἰ δὴ ἕκαστον κατὰ τὸ οἰκεῖον
+                        εἶδος λέγεταί τε καὶ ἔστιν, ὁ δ’ ἀριθμὸς εἶδος μὲν τῶν πραγμάτων οὐκ ἔστιν,
+                        οὔτε μὴν ὕλη, ἀλλὰ τὸ ποσὸν καὶ τὸ μέτρον τῆς ὕλης, ψεῦδος ὅτι <lb n="5"/>
+                        οἱ ἀριθμοὶ αἴτιοί εἰσι τῆς ἑκάστου μορφῆς ἢ μορφαὶ αὐτῶν. ὅτι δὲ οἱ <lb n="30"/> ἀριθμοὶ τὸ ποσὸν καὶ μέτρον εἰσὶ τῆς ὕλης τῶν πραγμάτων, ἀλλ’
+                        οὐχὶ μορφαὶ αὐτῶν, ἀποχρῆται τοῖς Ἐμπεδοκλεῖ περὶ συστάσεως ὀστῶν ῥηθεῖσι·
+                        “τὰς δύο τῶν ὀκτὼ μοιρέων λάχε Νήστιδος αἴγλης, τέσσαρα δ’ Ἡφαίστοιο, τὰ δ’
+                        ὀστέα λεύκ’ ἐγένοντο.” τοῦτο γὰρ παραξέει διὰ τοῦ ὁ δ’ ἀριθμὸς <lb n="10"/>
+                        ὕλη, οἷον σαρκὸς &lt;ἢ&gt; &lt;ὴ&gt; ὀστοῦ ἀριθμὸς οὐσία οὕτως· τρία πυρός,
+                            <lb n="35"/> γῆς δύο. καὶ χρὴ στίζειν τελείαν εἰς | τὸ οὕτως, εἶτα
+                        ἐπάγειν τρία <note type="marginal">807</note> πυρ’ ὅς, γῆς δύο. ὃ δὲ λέγει,
+                        τοιοῦτόν ἐστιν. ὁ δὲ ἀριθμὸς καὶ τὸ ποσὸν τῆς ὑλικῆς οὐσίας τοῦ ὀστοῦ τῷ
+                        Ἐμπεδοκλεῖ οὕτως ἐλαμβάνετο, τρία μὲν τοῦ πυρός, δύο δὲ τῆς γῆς· εἴρηται δὲ
+                        ἐν τοῖς Περὶ ψυχῆς ὅπως ταῦτα <lb n="15"/> Ἐμπεδοκλῆς ἐλάμβανεν. ἐπεὶ δὲ
+                        τρία μὲν πυρός, δύο δὲ γῆς, ἐπάγει καὶ <lb n="5"/> ἀεὶ πᾶς ἀριθμὸς ἢ πύρινός
+                        ἐστι ἢ γήινος, τουτέστιν ἢ πυρῶν ἐστιν ἡ γαιῶν, ἢ μοναδικὸς καὶ ἀσώματος.
+                        οὔτε δὲ ὁ μοναδικός ἐστιν ἤτοι ὁ μαθηματικὸς οὐσία τῶν πραγμάτων, οὔτε ὁ τῶν
+                        πυρῶν καὶ γαιῶν, ἀλλὰ τὸ πῦρ καὶ ἡ γῆ ὕλη μὲν καὶ οὐκ εἶδος τῶν πραγμάτων, ὁ
+                        δ’ ἀριθμὸς αὐτῶν <lb n="20"/> καὶ τὸ μέτρον οὐδέτερον τούτων ἐστίν, ἀλλὰ
+                        γίνεται ἡ ἑκάστου οὐσία κατὰ τὴν τοσοῦδε πρὸς τοσόνδε μῖξιν. ἄλλο γάρ τι
+                        γίνεται ὅταν ἐστὶν ἓξ <lb n="10"/> μὲν πυρός, πέντε ἀέρος, τέτταρα ὕδατος,
+                        δύο δὲ γῆς, καὶ ἄλλο ὅταν ἓξ γῆς, τρία πυρὸς, δύο ἀέρος, πέντε ὕδατος, καὶ
+                        ὅλως ἄλλα κατ’ ἄλλων μῖξιν. τοῦτο δὲ οὐκ ἔστιν ἀριθμὸς ἤτοι αὗται αἱ μονάδες
+                        αἱ ἀσώματοι καὶ <lb n="25"/> μαθηματικαί, ἀλλὰ λόγος τις σωματικῶν ἀριθμῶν
+                        ἤτοι ἀναλογία τις ἀριθμοῦ σωμάτων. καὶ ἐπίστησον ὡς εἰ τὰ ἁπλᾶ σώματα μὴ
+                        ἔστι τὰ τῶν <lb n="15"/> πραγμάτων εἴδη, ἀλλὰ τὸ ἐκ τοῦ λόγου τῆς τοιᾶσδε
+                        κράσεως ἀποτελούμενον, σχολῇ ἄν εἴη τὸν ἀριθμὸν καὶ τὸ μέτρον τῶν ἁπλῶν
+                        σωμάτων εἶναι τὰ τῶν πραγμάτων εἴδη.</p>
+                    <lb n="30"/>
+                    <p>ταῦτα εἰπὼν συμπεραίνεται λέγων οὔτε οὖν τοῦ ποιῆσαι αἴτιος ὁ ἀριθμός,
+                        τουτέστιν οὔθ’ ὡς τὸ σπέρμα ποιητικὴν ἔχει δύναμιν, κἄν τε ὁ μοναδικὸς καὶ
+                        μαθηματικὸς εἴη κἄν τε ὁ σωματικός, οὔθ’ ὡς ὕλη <lb n="20"/> (ὕλη γὰρ τὰ
+                        σώματα, ὧν ὁ ἀριθμὸς ποσόν ἐστι καὶ μέτρον, οὐ τὸ ἀλλὰ τὸ μετρούμενον), οὕτε
+                        μὴν ὡς εἶδός ἐστιν ἐν τοῖς αἰσθητοῖς, οὔτε <lb n="35"/> ὡς τὸ οὗ ἕνεκα ἤτοι
+                        ὡς τὸ τελικόν.</p>
+                    <note type="footnote">3 μὲν Brandis Bonitz: μὴ τὸ Α 4 μὴν Brandis Bonitz: μὲν Α
+                        8 τὰς δύο κτλ.] Empedocl. fragm. ed. Mullach v. 212 sq. μοιρέων] μοιράων Α 9
+                        παραξέει Braudis: παραξέει Α: παραξύει Horkel: ᾐνίξατο coni. Bonitz τοῦ ὁ δ’
+                        Brandis Bonitz: τοῦ δ’ ὁ Α 10 ἢ addidi 14 ἐν τοῖς Περὶ ψυχῆς] Α 5 18 post
+                        οὐσία add. τὴν Α γαιῶν Brandis: γεῶν Α 19 ὁ δ’ ἀριθμὸς scripsi: οὐδ’ ἀριθμὸς
+                        Α 21 τοσοῦδε Brandis Bonitz: τοσόνδε Α τοσόνδε coni. Bonitz: τόδε Α 23
+                        ἄλλων] ἄλλην coni. Bonitz 24 οὐκ ἔστιν] sic etiam Metaph. codd. EG b: οὐκέτι
+                        Metaph. vulg. 32 ὡς ὕλη Syr. coni. Bonitz: ὡς ὕλης Α</note>
+</div>
+</div>
+</body>
+</text>
+</TEI>

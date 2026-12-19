@@ -1,0 +1,32 @@
+id: archimedes-measurement-of-a-circle-p3a-steps
+title: "Working: Circumscribed 96-gon: starting from tangent at 1/3 right angle with EZ:ZΓ = 306:153 and EΓ:ΓZ > …"
+statement: "Each of these steps, as the text states it, holds: (1) ΕΓ : ΓΖ = σξε : ρνγ (ΕΖ:ΖΓ = τς:ρνγ) [306^2 - 153^2 > 265^2] (p.140); (2) ΖΕ+ΕΓ : ΖΓ, ΓΕ : ΓΗ > φοα : ρνγ [306 + 265 = 571] (p.141); (3) ΕΗ : ΗΓ δυνάμει = Μ θυν : Μ γυθ [571^2 + 153^2 = 349450] (p.141); (4) μήκει φϙα η΄ : ρνγ [(591 + 1/8)^2 < 349450] (p.141); (5) ΕΓ : ΓΘ > αρξβ η΄ : ρνγ [571 + 591 + 1/8 = 1162 + 1/8] (p.141); (6) ΘΕ : ΘΓ > αροβ η΄ : ρνγ [(1172 + 1/8)^2 < (1162 + 1/8)^2 + 153^2] (p.141); (7) ΕΓ : ΓΚ > βτλδ δ΄ : ρνγ [1162 + 1/8 + 1172 + 1/8 = 2334 + 1/4] (p.141); (8) ΕΚ : ΓΚ > βτλθ δ΄ : ρνγ [(2339 + 1/4)^2 < (2334 + 1/4)^2 + 153^2] (p.141); (9) ΕΓ : ΛΓ > δχογ ∠΄ : ρνγ [2334 + 1/4 + 2339 + 1/4 = 4673 + 1/2] (p.141); (10) ΛΕΓ ὀρθῆς μη΄ [(1/3)/2^4 = 1/48] (p.141); (11) ΛΕΜ ὀρθῆς κδ΄, 96 sides [4/(2/48) = 96] (p.141); (12) ΑΓ : perimeter > δχογ ∠΄ : Μ δχπη [153 * 96 = 14688] (p.142); (13) τριπλασία καὶ ὑπερέχουσιν χξζ ∠΄ [14688 - 3 * (4673 + 1/2) = 667 + 1/2] (p.142); (14) ἐλάττονά ἐστιν ἢ τὸ ἕβδομον [667 + 1/2 < (4673 + 1/2)/7] (p.142)."
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-measurement-of-a-circle). Dated within Archimedes's working life (he died in 212 BCE); Heath places it late in his output. The surviving text is probably a fragment or reworking of a longer treatise.
+source:
+  text: archimedes-measurement-of-a-circle
+  author: Archimedes of Syracuse
+  work: Archimedes, Measurement of a Circle
+  locus: Prop. 3, first part (Mugler p.140-142)
+  citation: "Archimedes, Measurement of a Circle, Prop. 3, first part (Mugler p.140-142). Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. I. Leipzig: Teubner, 1910."
+  witness: The Archimedes Palimpsest (10th century) preserves part of it; Codex A (lost) through Marc. gr. 305 (1449-1472) and Moerbeke's 1269 Latin version; Eutocius's 6th-century commentary; medieval Arabic and Latin versions (Gerard of Cremona's Latin from the Arabic).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.ArchimedesMeasurementOfACircle.r004_steps_true).
+  year: null
+  note: "Problem: Circumscribed 96-gon: starting from tangent at 1/3 right angle with EZ:ZΓ = 306:153 and EΓ:ΓZ > 265:153, bisect four times to get diameter : perimeter > 4673 1/2 : 14688, so perimeter < 3 1/7 diameters."
+lean:
+  statement: OldestOpen.Calc.ArchimedesMeasurementOfACircle.r004_steps
+  resolution: OldestOpen.Calc.ArchimedesMeasurementOfACircle.r004_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: the U+A7FC in the edition's 591 is a koppa (90); ratio steps checked as the squares and sums they rest on Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

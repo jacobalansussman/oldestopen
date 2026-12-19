@@ -1,0 +1,38 @@
+id: euclid-data-prop61
+title: If a parallelogram is applied in a given angle to a side of a figure given in form, and the figure has a given ratio to it, is the parallelogram given in form?
+statement: For a rectilinear figure F with corners V (F is the convex hull of a strictly convex polygon V (its corners)), two similar copies of F, and parallelograms on the copies' side V k V(k+1) in equal angles, if figure:parallelogram ratios are equal then the parallelograms' side ratios are equal.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 61 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 61 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δεδομένου τῷ εἴδει εἴδους παρὰ μίαν τῶν
+    πλευρῶν παραλληλόγραμμον χωρίον παραβληθῇ ἐν δεδο-
+
+     μένῃ γωνίᾳ, ἔχῃ δὲ τὸ εἶδος πρὸς τὸ παραλληλόγραμ-
+    μον λόγον δεδομένον, δέδοται τὸ παραλληλόγραμμον
+    τῷ εἴδει.
+  translation: If to one of the sides of a figure given in form a parallelogrammic area be applied in a given angle, and the figure have to the parallelogram a given ratio, the parallelogram is given in form.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 61 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c30_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c30
+  resolution: OldestOpen.Listed.r2u03.c30_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main's 'side' was the image of an arbitrary segment V not tied to F (R3); now V must be F's corners. Equivalence needs that same-form convex polygons are similar copies. A fresh independent statement is still needed."

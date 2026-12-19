@@ -1,0 +1,34 @@
+id: euclid-elements-x-111-por
+title: Are the apotome and the irrationals after it the same as the medial or as one another?
+statement: "For every rational line ρ, no line belongs to two of the seven classes: medial, apotome, first apotome of a medial, second apotome of a medial, minor, side producing with a rational area a medial whole, side producing with a medial area a medial whole (each as Euclid defines it in X.21, X.73-X.78)."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg X.111-por
+  citation: "Euclid, Elements (Books I-XIII), Heiberg X.111-por. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἡ ἀποτομὴ καὶ αἱ μετʼ αὐτὴν ἄλογοι οὔτε τῇ μέσῃ
+    οὔτε ἀλλήλαις εἰσὶν αἱ αὐταί.
+  translation: The apotome and the irrational straight lines after it are neither the same as the medial nor as one another.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg X.111-por). Checked in Lean (OldestOpen.Listed.r3u01.c26_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u01.c26
+  resolution: OldestOpen.Listed.r3u01.c26_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved algebraically: (x/ρ)² = u − v with u, v unique (as in X.79); whether u, v and √(u²−v²)/u are rational separates the six, and a medial square is never of that form. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u01.c26_equiv)."

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+<title xml:lang="grc">Συμποσιακῶν προβλημάτων βιβλία</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+<name>Angelia Hanhardt</name>
+<name>Michael Konieczny</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+<respStmt>
+<persName>Lucy Parr</persName>
+<orgName>Center for Hellenic Studies</orgName>
+<resp>CTS conversion</resp>
+</respStmt>
+         </titleStmt>
+         <publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg112.perseus-grc2.xml</idno>
+           <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+         </publicationStmt>
+         <sourceDesc>
+<biblStruct>
+<monogr>
+   <author>Plutarch</author>
+   <title xml:lang="lat">Moralia</title>
+   <editor>Grēgorios N. Vernardakēs</editor>
+   <imprint>
+      <pubPlace>Leipzig</pubPlace>
+      <publisher>Teubner</publisher>
+      <date>1892</date>
+   </imprint>
+   <biblScope unit="volume">4</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia04plut/page/n61">The Internet Archive</ref>
+</biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+<quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+         </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+         <refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book, chapter and section.</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts book and chapter.</p>
+</cRefPattern>
+<cRefPattern n="book" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts book.</p>
+</cRefPattern>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+<language ident="lat">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change who="RS" when="2010-05">tagged and parsed</change>
+         <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Quaestiones convivales VIII.2.4 only (Perseus book 8, chapter 2, section 4; Stephanus 719f-720c), from the question how Plato said that god always geometrizes; Pythagoras's sacrifice for the application of areas is at 720a. Copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0007/tlg112/tlg0007.tlg112.perseus-grc2.xml; the rest of the work is omitted; the closing tags at the end were added. -->
+   <text xml:lang="grc">
+      <body xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2">
+         <div n="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: opening tag of book 8; source lines 674-674; last page break before this point: <pb xml:id="v.4.p.301"/>; last page/section milestone before this point: <milestone unit="stephpage" xml:id="stephpage-716c" n="716c"/> -->
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2" n="8">
+<!-- Oldest Open excerpt: opening tag and heading of chapter 2; source lines 685-686; last page break before this point: <pb xml:id="v.4.p.307"/>; last page/section milestone before this point: <milestone unit="stephpage" xml:id="stephpage-718b" n="718b"/>; last milestone before this point: <milestone unit="tlnum" n="10"/> -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8" n="2">
+   <head>Πῶς Πλάτων ἔλεγε τὸν θεὸν ἀεὶ γεωμετρεῖν.</head>
+<!-- Oldest Open excerpt: book=8/chapter=2/section=4; source lines 690-690; last page break before this point: <pb xml:id="v.4.p.311"/>; last page/section milestone before this point: <milestone unit="stephpage" xml:id="stephpage-719f" n="719f"/> -->
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg112.perseus-grc2:8.2" n="4"><p rend="indent">ἐπὶ τούτοις ῥηθεῖσιν ἠξίουν<note xml:lang="lat" resp="editor" place="inline" anchored="true">em. M: <foreign xml:lang="grc">ἠξίου</foreign></note> κἀμὲ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">κἀμὲ</foreign> *: <foreign xml:lang="grc">καὶ ἐμὲ</foreign></note> συμβαλέσθαι <milestone unit="tlnum" n="20"/> τι πρὸς τὸν λόγον αὐτοῖς. ἐγὼ δὲ τὰς μὲν εἰρημένας δόξας ὡς ἰθαγενεῖς καὶ ἰδίας αὐτῶν ἐκείνων ἐπῄνεσα καὶ τὸ εἰκὸς ἔφην ἔχειν ἱκανῶς· <q>ὅπως δʼ</q> εἶπον <q>ἑαυτῶν μὴ καταφρονῆτε μηδʼ ἔξω βλέπητε παντάπασιν, ἀκούσατε τὸν μάλιστα παρὰ <milestone unit="tlnum" n="25"/> τοῖς καθηγηταῖς ἡμῶν εὐδοκιμοῦντα περὶ τούτου <milestone unit="stephpage" xml:id="stephpage-720a" n="720a"/> λόγον. ἔστι γὰρ ἐν τοῖς γεωμετρικωτάτοις <pb xml:id="v.4.p.312"/> θεωρήμασι, μᾶλλον δὲ προβλήμασι, τὸ δυεῖν εἰδῶν δοθέντων ἄλλο τοίἰον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἄλλο τρίτον</foreign>] <foreign xml:lang="grc">ἀλλότριον</foreign> mei</note> τρίτον παραβάλλειν τῷ μὲν ἴσον τῷ δʼ ὅμοιον· ἐφʼ ᾧ καί φασιν ἐξευρεθέντι θῦσαι τὸν Πυθαγόραν. πολὺ γὰρ ἀμέλει γλαφυρώτερον τοῦτο <milestone unit="tlnum" n="5"/> καὶ μουσικώτερον ἐκείνου τοῦ θεωρήματος, ὃ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὃ</foreign>] <foreign xml:lang="grc">ᾧ</foreign> W</note> τὴν ὑποτείνουσαν ἀπέδειξε ταῖς περὶ τὴν ὀρθὴν ἴσον δυναμένην.</q><q>εὖ λέγεις</q> εἶπεν ὁ Διογενιανὸς <q>ἀλλὰ τί τοῦτο πρὸς τὸν λόγον;</q><q>εἴσεσθε<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">εἴσεσθαι</foreign> mei</note> ῥᾳδίως</q> εἶπον <q>ἀναμνήσαντες αὑτοὺς<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">αὐτοὺς</foreign> iidem</note> τῆς ἐν Τιμαίῳ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">Τιμαίῳ</foreign>] p. 48e sqq.</note> διαιρέσεως, <milestone unit="tlnum" n="10"/> διεῖλε τριχῇ τὰ πρῶτα, ὑφʼ ὧν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὦν</foreign> M: <foreign xml:lang="grc">οὖ</foreign></note> τὴν γένεσιν ὁ κόσμος <milestone unit="stephpage" xml:id="stephpage-720b" n="720b"/> ἔσχεν, ὧν τὸ μὲν θεὸν τῷ δικαιοτάτῳ τῶν ὀνομάτων τὸ δʼ ὕλην τὸ δʼ ἰδέαν καλοῦμεν. ἡ μὲν οὖν ὕλη τῶν ὑποκειμένων ἀτακτότατόν ἐστιν, ἡ δʼ ἰδέα τῶν παραδειγμάτων κάλλιστον, ὁ δὲ θεὸς τῶν <milestone unit="tlnum" n="15"/> αἰτίων ἄριστον. ἐβούλετʼ οὖν μηθέν, ὡς ἀνυστὸν ἦν, ὑπολιπεῖν ὁριστὸν<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ὁριστὸν</foreign> W: <foreign xml:lang="grc">ὁριστὸν καὶ</foreign></note> ἀόριστον, ἀλλὰ κοσμῆσαι λόγῳ καὶ ἀριθμῷ τὴν φύσιν· ἕν τι ποιῶν ἐκ πάντων ὁμοῦ τῶν ὑποκειμένων, οἷον ἡ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">ἡ</foreign> Duebnerus</note> ἰδέα καὶ ὅσον ἡ ὕλη γενόμενον<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">γενομένη</foreign> mei</note>. διὸ τοῦτο πρόβλημα δοὺς <milestone unit="tlnum" n="20"/> αὑτῷ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">δοὺς αὑτῷ</foreign> Madvigius: <foreign xml:lang="grc">δοῦσα αὐτῷ</foreign></note>, δυεῖν ὄντων, τρίτον ἐποίησε καὶ ποιεῖ καὶ φυλάττει διὰ παντὸς τὸ<note xml:lang="lat" resp="editor" place="inline" anchored="true"><foreign xml:lang="grc">τὸ</foreign>] del. M</note> ἴσον τῇ ὕλῃ καὶ ὅμοιον τῇ ἰδέᾳ τὸν κόσμον· ἀεὶ γὰρ ὢν διὰ τὴν σύμφυτον ἀνάγκην τοῦ σώματος ἐν γενέσει καὶ μετατροπῇ καὶ <milestone unit="stephpage" xml:id="stephpage-720c" n="720c"/> πάθεσι παντοδαποῖς ὑπὸ τοῦ πατρὸς καὶ δημιουργοῦ <milestone unit="tlnum" n="25"/> βοηθεῖται τῷ λόγῳ πρὸς τὸ παράδειγμα τὴν <pb xml:id="v.4.p.313"/> οὐσίαν ὁρίζοντος· καὶ κάλλιον τοῦ συμμέτρου τὸ περίμετρον τῶν ὄντων.</q></p></div>
+</div></div></div></body></text></TEI>

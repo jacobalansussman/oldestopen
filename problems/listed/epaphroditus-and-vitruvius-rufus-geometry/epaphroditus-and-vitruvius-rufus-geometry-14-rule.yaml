@@ -1,0 +1,37 @@
+id: epaphroditus-and-vitruvius-rufus-geometry-14-rule
+title: For an even cathetus, is the base the square of its half less one and the hypotenuse the base plus two?
+statement: For every even whole number n >= 4 and every triangle ABC right-angled at B with AB = n and BC = (n/2)^2 - 1, AC = (n/2)^2 - 1 + 2.
+kind: yes-no
+date:
+  earliest: 101
+  latest: 350
+  note: Composition date of the text (catalog epaphroditus-and-vitruvius-rufus-geometry). Undated. Folkerts (2014) and the literature summarised by German Wikipedia place it between the 2nd century CE and the middle of the 4th century; nothing is known about either author. "Vitruvius Rufus" is very probably not the Augustan architect Vitruvius. The earliest plausible date is inside this …
+source:
+  text: epaphroditus-and-vitruvius-rufus-geometry
+  author: '"Epaphroditus" and "Vitruvius Rufus, architect" (names as corrupted in the manuscripts: Aprofiditus or Aprofoditus, and Betrubus or Bertrubus Rufus)'
+  work: Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum
+  locus: §14
+  citation: "Epaphroditus and Vitruvius Rufus, geometrical treatise in the Corpus Agrimensorum, §14. Edition named in the catalog: Cantor, M. Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Leipzig: Teubner, 1875 (text in note 230, pp. 207-215). Read in cantor-1875-die-roemischen-agrimensoren.pdf.txt."
+  witness: Codex Arcerianus (Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23 Aug. 2°, 6th-7th century), where the text stands between Nipsus and Frontinus with the incipit "incipit Aprofiditi feliciter et Betrubi Rufi architectonis"; excerpts also survive in later geometrical manuscripts described by Bubnov.
+  original: |-
+    § 14, Si fuerit trigonus hortogonius, cuius sit chatetus numero pari, id
+    est ped GII, huius latera quero. S. Q. sumemus semper partem dimidiam,
+    fit IÎII, hoc multiplico, fit XG, hinc deduco semper I, fit reliqui XV.
+    tot pedum trigoni vasis. cuins semper adicio II, fit XVII. erunt ped
+    ypotenusae, Embadum autem ipsius sic inveniaemus, quemadmodum
+  translation: "If there is a right-angled triangle whose cathetus is an even number, that is 8 feet, I seek its sides. We shall always take half, it makes 4; this I multiply [by itself], it makes 16; from this I always take away 1, there remain 15: so many feet the base of the triangle. To it I always add 2, it makes 17: they will be the feet of the hypotenuse."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^2 + ((n/2)^2 - 1)^2 = ((n/2)^2 + 1)^2 (Platonic rule) Checked in Lean (OldestOpen.Listed.r4u10.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u10.c10
+  resolution: OldestOpen.Listed.r4u10.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "stated through the example 8, 15, 17 Listed by one reader in December 2026; the attribution and the status have not been checked independently. The area clause that follows (by the rule of section 6) is left to c09. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r4u10.Fidelity.c10_equiv)."

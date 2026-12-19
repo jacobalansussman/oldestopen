@@ -1,0 +1,32 @@
+id: "eratosthenes-canonic-divisions-exc19-steps"
+title: "Working: Eratosthenes's way of finding tones, semitones and dieses: double the tone 8:9 to 16:18 and the …"
+statement: "Each of these steps, as the text states it, holds: (1) η θ ... δὶς ιϚ ιη [8 * 2 = 16] (19); (2) θ ... δὶς ιη [9 * 2 = 18] (19); (3) ιϚ ιζ ιη [(16 + 18)/2 = 17] (19); (4) δὶς λβ [16 * 2 = 32] (19); (5) δὶς λϚ [18 * 2 = 36] (19); (6) λβ λγ λδ λε λϚ [32 + 1 = 33] (19); (7) ξδ οβ πα [8 * 8 = 64] (19); (8) ξδ οβ πα [8 * 9 = 72] (19); (9) ξδ οβ πα [9 * 9 = 81] (19); (10) ὁ γὰρ οβ εὑρίσκεται ἀνάλογον μεταξὺ [64/72 = 72/81] (19)."
+kind: "yes-no"
+date:
+  earliest: -265
+  latest: -194
+  note: "Composition date of the text (catalog eratosthenes-canonic-divisions). Within Eratosthenes's adult life (born c. 284, died c. 194 BCE). The work in which the divisions appeared is not named in the sources consulted; Theon of Smyrna says his Platonicus treated music, but no link to these numbers is attested."
+source:
+  text: "eratosthenes-canonic-divisions"
+  author: "Eratosthenes of Cyrene"
+  work: "Eratosthenes, divisions of the tetrachord (canonic divisions reported by Ptolemy)"
+  locus: "Excerpta Neapolitana 19 (Jan p. 416-417)"
+  citation: "Eratosthenes, divisions of the tetrachord (canonic divisions reported by Ptolemy), Excerpta Neapolitana 19 (Jan p. 416-417). Edition named in the catalog: Düring, I. (ed.) Die Harmonielehre des Klaudios Ptolemaios (Göteborgs Högskolas Årsskrift 36). Göteborg, 1930, pp. 70-80 (Harmonics II.14-15, the source of the divisions)."
+  witness: "Nicomachus of Gerasa, Manual of Harmonics (c. 100 CE), a passing remark (p. 260.12-17 Jan); Ptolemy, Harmonics II.14 (mid-2nd century CE), which tabulates the divisions (pp. 70-80 Düring)."
+  original: "Ἔστι δὲ ἡ εὕρεσις τῶν τόνων καὶ τῶν ἡμιτονίων καὶ τῶν διέσεων κατὰ τὸν Ἐρατοσθένην\n\n η τόνος θ καὶ ταῦτα δὶς\n\n ιϚ ἡμιτ. ιζ ἡμιτ. ιη τόνος καὶ μεταξὺ εὑρίσκεται ἀριθμὸς ὁ ιζ.\n\n 2 Exstentne haec in P nescio. 7 δωδεκαμόρια N. 6 — 9\n haec repetuntur in mg.: ὁ τόνος εἰς ιβ διαιρεῖται μόρια, τὸ δὲ ἡμιτόνιον\n κτλ. (— τριάκοντα). p. 192, 19 μελωθήσεται N. 22 τέσσαρα ἥμισυ κ. τέσσ.\n ἡμ. 23 τονιαῖον] τέλειον N. καὶ ἕξ, N aberrat ad κατὰ ἕξ p. 193, 1.\n 12—13 haec non habet Vincent, incipit a l. 14 Par. fol. 33 (Vinc. 236).\n 14—417, 12 omnia in mg. N. 14 τόνος] ο⁄τ NP. haec figura in N post 192,\n 19. 15 ita P, om. N. 16 ἡμιτ.]ο⁄τς N, sim. P. ιη] ξη N. 17 τόνος ut\n supra.\n § 17. Sumpta haec sunt ex (Cleo …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EratosthenesCanonicDivisions.r004_steps_true)."
+  year: null
+  note: "Problem: Eratosthenes's way of finding tones, semitones and dieses: double the tone 8:9 to 16:18 and the number 17 falls between (two semitones); double again to 32:36 and 33, 35 fall between; multiplying 8 and 9 gives 64, 72, 81, a ditone with 72 the mean."
+lean:
+  statement: "OldestOpen.Calc.EratosthenesCanonicDivisions.r004_steps"
+  resolution: "OldestOpen.Calc.EratosthenesCanonicDivisions.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "dimensionless string numbers Listed by one reader in December 2026; the attribution and the status have not been checked independently."

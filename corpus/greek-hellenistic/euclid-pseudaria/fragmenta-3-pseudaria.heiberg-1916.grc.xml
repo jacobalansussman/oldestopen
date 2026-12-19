@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Fragmenta</title>
+                <author>Euclid</author>
+                <editor>Heinrich Menge</editor>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg1799.tlg016.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2017</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref
+                            target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/n3/mode/2up"
+                            >Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1">
+                <!-- Oldest Open excerpt (euclid-pseudaria): fragment 3 (Ψευδάρια: Proclus, In Euclidem p. 70,1-18 Friedlein; Pseudo-Alexander (Michael of Ephesus) in Soph. El. p. 76,20 Wallies; scholium on Plato, Theaetetus 191b), Heiberg p. 236; lines copied verbatim from OGL First1KGreek tlg1799.tlg016.1st1K-grc1.xml (Euclid, Fragmenta, ed. Heiberg in Euclidis opera omnia VIII, 1916); all other chapters omitted. -->
+                <pb n="236"/>
+                <div type="textpart" subtype="chapter" n="3">
+                    <head>Ψευδάρια.</head>
+                    <div type="textpart" subtype="section" n="1">
+                        <p>3. Proclus Comm. in Eucl. p. 70,1 sqq. (ed. Friedlein): Ἐπειδὴ δὲ πολλὰ
+                            φαντάζεται μὲν ὡς τῆς ἀληθείας ἀντεχόμενα καὶ ταῖς ἐπιστημονικαῖς ἀρχαῖς
+                            ἀκολουθοῦντα, <lb n="5"/> φέρεται δὲ εἰς τὴν ἀπὸ τῶν ἀρχῶν πλάνην καὶ
+                            τοὺς ἐπιπολαιοτέρους ἐξαπατᾷ, μεθόδους παραδέδωκεν <del>sc.
+                                Euclides</del> καὶ τῆς τούτων διορατικῆς φρονήσεως, ἃς ἔχοντες
+                            γυμνάζειν μὲν δυνησόμεθα τοὺς ἀρχομένους τῆς θεωρίας ταύτης πρὸς τὴν
+                            εὕρεσιν τῶν παραλογισμῶν, <lb n="10"/> ἀνεξαπάτητοι δὲ διαμένειν. καὶ
+                            τοῦτο δὴ τὸ σύγγραμμα, διʼ οὗ τὴν παρασκευὴν ἡμῖν ταύτην ἐντίθησι,
+                            Ψευδαρίων ἐπέγραψεν τρόπους τε αὐτῶν ποικίλους ἐν τάξει διαριθμησάμενος
+                            καὶ καθʼ ἕκαστον γυμνάσας ἡμῶν τὴν διάνοιαν παντοίοις θεωρήμασι καὶ τῷ
+                            ψεύδει τὸ <lb n="15"/> ἀληθὲς παραθεὶς καὶ τῇ πείρᾳ τὸν ἔλεγχον τῆς
+                            ἀπάτης συναρμόσας. τοῦτο μὲν οὖν τὸ βιβλίον καθαρτικόν ἐστι καὶ
+                            γυμναστικόν.</p>
+                        <p>Cfr. Paeudo - Alexander siue Michael Ephesius in Aristot. Soph. Elenchos
+                            p. 76, 20 (ed. Wellies): Οὐ <lb n="20"/> μόνον δὲ τοὺς μὴ ἀπὸ τῶν ἀρχῶν
+                            ὡρμημένους τῆς ἐπιστήμης, ὑφʼ ἥν ἐστι τὸ πρόβλημα, δοκοῦντας δὲ εἶναι,
+                            ψευδεῖς ἐλέγχους φησίν, ἀλλὰ καὶ τοὺς ἐκ τῶν οἰκείων μὲν τῆς ἐπιστήμης
+                            ἀρχῶν, κατά τι δὲ παραλογιζομένους, οἷά εἰσι τὰ τοῦ Εὐκλείδου
+                            ψευδογραφήματα. Scholia <lb n="25"/> in Platonis Theaet. 191 b (p. 248
+                            ed. Hermann): ἐπειδὰν ἡμᾶς ἐρωτᾷ περὶ τῶν ἔξω τῆς αἰσθήσεως, εἰ δυνατὸν
+                            συστῆναι ψευδοδοξίαν, οἷον ἐπὶ τῶν παρὰ τοῖς γεωμέτραις καλουμένων
+                            ψευδαρίων.1) οὐ γὰρ διὰ μῖξιν αἰσθήσεως ψευδογραφοῦσιν.2)</p>
+                        <note type="footnote">1) ψευδαριθμῶν codd., corr. Ruhnken.</note>
+                        <note type="footnote">2) Quae de excerptis Alexandri apud Simplicium in
+                            Phys. Arist. I p. 54 sp. ed Diels (cfr. I p. 54, 11 ἐπί τινων ἐν
+                            γεωμετρίᾳ ψευδογραφημάτων) suspicatur Paulus Tannery Bull. d.</note>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

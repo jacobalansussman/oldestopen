@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="lat">Carmina</title>
+<author xml:lang="lat">C. Valerius Catullus</author>
+<editor>Elmer Truesdell Merrill</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Bridget Almas</name>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="1997-10-28">Perseus 2.5</date>
+<idno type="filename">phi0448.phi001.perseus-lat2.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt> 
+
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Catullus</author>
+<title>Catullus</title>
+<editor>Elmer Truesdell Merrill</editor>
+<imprint>
+<pubPlace>Boston</pubPlace>
+<publisher>Ginn and Company</publisher>
+<date>1893</date>
+</imprint>
+</monogr>
+<ref target="https://archive.org/details/catulluseditedby00catuuoft/page/l/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+
+<encodingDesc>
+<!--<refsDecl n="TEI.2">
+<refState unit="poem"/>
+<refState unit="line"/>
+</refsDecl>-->
+<refsDecl n="CTS">
+<cRefPattern n="line" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div/tei:div[@n='$1']//tei:l[@n='$2'])">
+<p>This pointer pattern extracts poem and line.</p>
+</cRefPattern>
+<cRefPattern n="poem" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts poem.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="poem" delim="." match="div[@subtype='poem']" use="@n">
+        <citeStructure unit="line" delim="." match="l" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="lat">Latin </language>
+<language ident="eng">English </language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2026-02-10" who="Lisa Cerrato">Updates to header and encoding standards. Fixes to oddities in gap tags and some incorrect line numbering.</change>
+<change when="2018-04-04" who="Thibault Clerice">Removing duplicates</change>
+<change when="2014-11-06" who="Thibault Clerice">Moving to Epidoc with new URN</change>
+<change when="2013-09-13" who="balmas01">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory</change>
+<change when="2013-06-08" who="gcrane">TEI XML converted to facilitate CTS compatibility</change>
+<change when="2011-01-15" who="gcrane">base SDL file</change>
+<change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+<change when="2005-10-18" who="lcerrato">changed two words in poem 68b: incundum to iucundum and quendam to quondam checked with another source (not same)</change>
+<change when="2005-07-25" who="packel">Converted to XML</change>
+<change when="2004-04-21" who="amahoney">mark headers in 62 as English</change>
+<change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+<change when="2000-10-24" who="lcerrato">changed lustrault to lustravit 63, 40</change>
+<change when="2000-06-08" who="amahoney">found a typo</change>
+<change when="2000-05-04" who="amahoney">fix language</change>
+<change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+<change when="2000-01-28" who="dasmith">Removed bad idno.</change>
+<change when="1999-08-03" who="textgod">Fixed bad poem number. Fixed refsDecl</change>
+<change when="1999-08-03" who="dasmith">Removed N</change>
+<change when="1999-07-08" who="textgod">Rethought lookup scheme.</change>
+<change when="1999-07-08" who="textgod">Changed stuff relating to refsDecl.</change>
+<change when="1997-10-24" who="textgod">Typo</change>
+<change when="1997-10-07" who="textgod">Put MET attribute into DIV2s.</change>
+<change when="1997-09-24" who="textgod">Added header info.</change>
+<change when="1997-08-20" who="textgod">Author abb.</change>
+<change when="1997-02-18" who="textgod">Fixed line-group and paragraph tagging.</change>
+<change when="1997-02-18" who="textgod">Tweaked tagging to be TEI-conformant.</change>
+<change when="1997-01-24" who="wmerrill">needs line nos</change>
+<change when="1997-01-01" who="wmerrill">scan, proofread, mark up text</change>
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+<div type="edition" xml:lang="lat">
+<!-- EXCERPT. Catullus 66 (Coma Berenices, after Callimachus), lines 1-14 (Merrill 1893): Conon saw the lock of Berenice among the stars. Text copied verbatim; only enclosing tags were added where a range starts or ends inside an element. -->
+<!-- source lines 2030-2045 -->
+<div type="textpart" subtype="poem" xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2" n="66">
+<milestone unit="meter" n="Elegiac"/>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="1">Omnia qui magni dispexit lumina mundi,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="2">qui stellarum ortus comperit atque obitus,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="3">flammeus ut rapidi solis nitor obscuretur,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="4">ut cedant certis sidera temporibus,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="5">ut Triviam furtim sub Latmia saxa relegans</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="6">dulcis amor gyro devocet aerio,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="7">idem me ille Conon caelesti in lumine vidit</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="8">e Bereniceo vertice caesariem</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="9">fulgentem clare, quam cunctis illa deorum</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="10">levia protendens bracchia pollicita est,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="11">qua rex tempestate novo auctus hymenaeo</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="12">vastatum finis iuerat Assyrios,</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="13">dulcia nocturnae portans vestigia rixae</l>
+<l xml:base="urn:cts:latinLit:phi0472.phi001.perseus-lat2:66" n="14">quam de virgineis gesserat exuviis.</l></div>
+</div>
+</body>
+</text>
+</TEI>

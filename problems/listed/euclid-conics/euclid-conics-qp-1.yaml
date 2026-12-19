@@ -1,0 +1,38 @@
+id: euclid-conics-qp-1
+title: In a parabola, is the chord parallel to the tangent at B bisected by the diameter through B, and conversely?
+statement: "For a parabola {O+tu+t^2v}, a chord AC meeting the diameter through B (direction v) at D: AC parallel to the tangent at B implies AD=DC, and AD=DC implies AC parallel to that tangent."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-conics). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-conics
+  author: Euclid
+  work: Euclid, Conics (lost)
+  locus: Archimedes, Quadr. parab. 1 (fr. 11)
+  citation: "Euclid, Conics (lost), Archimedes, Quadr. parab. 1 (fr. 11). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: "Pappus, Collection VII (c. 320 CE): 'The four books of Euclid's Conics were completed by Apollonius, who added four more'; also Apollonius, Conics I preface (c. 200 BCE), on Euclid's incomplete synthesis of the three- and four-line locus."
+  original: |-
+    Εἴ κα ᾖ ὀρθογωνίου κώνου τομά, ἐφ᾿ ἇς ἁ ΑΒΓ ἁ δὲ Β∠ παρὰ τὰν
+     διάμετρον ἢ αὐτὰ διάμετρος, ἁ δὲ ΑΓ παρὰ τὰν κατὰ τὸ
+     Β
+     ἐπιψαύουσαν τᾶς τοῦ κώνου τομᾶς, ἴσα ἐσσεῖται ἁ Α∠ τᾷ ∠Γ.
+     κἂν ἴσα ᾖ ἁ Α∠ τᾷ ∠Γ, παραλλήλοι ἐσσοῦνται ἅ τε ΑΓ καὶ ἁ
+     κατὰ τὸ Β ἐπιψαύουσα τᾶς τοῦ κώνου τομᾶς.
+  translation: '"If there is a section of a right-angled cone ABΓ, and BΔ is parallel to the diameter or is itself the diameter, and AΓ is parallel to the line touching the section of the cone at B, AΔ will be equal to ΔΓ. And if AΔ is equal to ΔΓ, AΓ and the line touching the section of the cone at B will be parallel. ... These are proved in the elements of conics."'
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius, Conics I.46 Checked in Lean (OldestOpen.Listed.r2u02.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u02.c15
+  resolution: OldestOpen.Listed.r2u02.c15_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Touching per Apollonius: meets the section and does not fall within it. Both directions are in the source. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content in two parabola models (parametric with touching by the inner region vs focus-directrix with local one-sided touching); identifying them is heavy machinery, left. A fresh independent statement is still needed.'

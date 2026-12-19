@@ -1,0 +1,46 @@
+id: euclid-phaenomena-10
+title: If two zodiac semicircles with a common arc rise in unequal times, do the remaining opposite arcs rise in unequal times with the same difference?
+statement: "In Euclid's cosmos, for semicircles of the zodiac from a and from b (a<b<a+π) with rising times s1, s2 and remaining arcs [a,b], [a+π,b+π] with rising times r1, r2: if s1≠s2 then r1≠r2 and s1−s2 = r1−r2; if s1=s2 then r1=r2."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-phaenomena). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-phaenomena
+  author: Euclid
+  work: Euclid, Phaenomena
+  locus: "10"
+  citation: "Euclid, Phaenomena, 10. Edition named in the catalog: Menge, H. (ed.) Phaenomena et scripta musica. Euclidis opera omnia vol. VIII. Leipzig: Teubner, 1916. Read in phaenomena.menge-1916.grc.xml."
+  witness: Two recensions. The best manuscript of the later recension (b) is Vatican, Vat. gr. 204 (10th century); the best of the older recension (a) is Vienna, Vind. gr. XXXI.13 (12th century).
+  original: |-
+    Ἐὰν τοῦ τῶν ζῳδίων κύκλου δύο ἡμικύκλια ἐν ἀνίσοις χρόνοις ἀνατέλλῃ κοινήν
+     τινα ἔχοντα περιφέρειαν, καὶ αἱ ἀπεναντίον περιφέρειαι ἐν ἀνίσοις χρόνοις
+     ἀνατέλλουσιν, καὶ ἡ αὐτὴ διαφορὰ ἔσται τῶν χρόνων, ἐν οἷς τά τε ἡμικύκλια
+     ἀνατέλλει καὶ αἱ ἀπεναντίον περιφέρειαι
+     ἀνατέλλουσιν· καὶ ἐὰν
+     τοῦ τῶν ζῳδίων κύκλου δύο ἡμικύκλια ἐν ἴσῳ χρόνῳ ἀνατέλλῃ κοινήν τινα ἔχοντα
+     περιφέρειαν, καὶ αἱ ἀπεναντίον περιφέρειαι ἐν ἴσῳ χρόνῳ ἀνατέλλουσιν.
+
+    ἔστω ἐν κόσμῳ ὁρίζων ὁ ΑΒΓ, ὁ δὲ τῶν ζῳδίων
+     κύκλος θέσιν ἐχέτω
+     τὴν ΑΕΓ∠, καὶ ἀπειλήφθωσαν ἴσαι περιφέρειαι αἱ Α∠, ΓΕ κατὰ
+     διάμιετρον ἄρα ἐστὶ τὸ ∠ τῷ Ε. τὰ δὲ Α∠ ∠ΓΕ ἡμικύκλια ἐν
+     ἀνίσοις χρόνοις ἀνατελλέτω· λέγω, ὅτι καὶ αἱ ἀπεναντίον πεμιφέρειαι αἱ
+     Α∠, ΓΕ …
+  translation: If two semicircles of the circle of the signs having some arc in common rise in unequal times, the opposite arcs also rise in unequal times, and the difference of the times in which the semicircles rise and the opposite arcs rise will be the same; and if two semicircles having some arc in common rise in equal time, the opposite arcs also rise in equal time.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Phaenomena, 10).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u06.c02
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved: it needs the additivity of rising times along the zodiac (the arcs rise in the order of the signs). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main states the signed difference s1−s2 = r1−r2, which is what the proof gives (the common arc's time is subtracted); blind's |s1−s2|=|r1−r2| is weaker (R17, R10); different time models (main: instants of rising/setting of the arc's end points; blind: infimum of turns / measure of visible instants); identifying them needs the order-of-rising analysis, not attempted. A fresh independent statement is still needed."

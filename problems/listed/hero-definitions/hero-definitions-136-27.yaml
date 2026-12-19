@@ -1,0 +1,36 @@
+id: hero-definitions-136-27
+title: Is there a square number double a square number, or an isosceles right triangle with hypotenuse in numbers?
+statement: No positive whole m,n with m^2=2n^2, and no whole a>0,h with h^2=a^2+a^2.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: 136, 27 (p. 132)
+  citation: "Hero of Alexandria, Definitions (Definitiones), 136, 27 (p. 132). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: |-
+    Es ist unmóglich eine Quadratzahl zu finden, die doppelt 27
+    ' so groß wäre als eine Quadratzahl, oder ein gleichseitiges
+     | rechtwinkliges Dreieck, dessen Hypotenuse gleich würe den
+      zwei den rechten Winkel umschlieDenden Seiten.
+  translation: It is impossible to find a square number that would be double a square number, or an isosceles right-angled triangle whose hypotenuse would be equal to the two sides enclosing the right angle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: irrationality of the square root of 2 (Aristotle, Pr. An. 41a; Euclid X app.) Checked in Lean (OldestOpen.Listed.r3u47.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u47.c01
+  resolution: OldestOpen.Listed.r3u47.c01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "translation says 'gleichseitiges' for isosceles (Greek isopleuron, Hultsch) Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Equal' read as commensurable in numbers, i.e. all sides whole numbers. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same content in two encodings (checker); arithmetic vs geometric isosceles right triangle; conversion needs Pythagoras and a witness triangle, not done. A fresh independent statement is still needed."

@@ -1,0 +1,51 @@
+id: demetrius-laco-on-geometry-c8
+title: Does cutting a line in half, and the half in half, go on forever?
+statement: For every length L > 0 and every n, the piece L/2^(n+1) after n+1 halvings is positive and smaller than the piece L/2^n before it.
+kind: yes-no
+date:
+  earliest: -150
+  latest: -75
+  note: Composition date of the text (catalog demetrius-laco-on-geometry). Demetrius Laco, an Epicurean and older contemporary of Zeno of Sidon, flourished in the late 2nd century BCE; the surviving copy is itself of the 2nd or 1st century BCE.
+source:
+  text: demetrius-laco-on-geometry
+  author: Demetrius Laco
+  work: Demetrius Laco, On Geometry (PHerc. 1061)
+  locus: col. 8
+  citation: "Demetrius Laco, On Geometry (PHerc. 1061), col. 8. Edition named in the catalog: Heiberg, J. L. 'Quelques papyrus traitant de mathématiques.' Oversigt over det Kgl. Danske Videnskabernes Selskabs Forhandlinger 1900, no. 2, pp. 147-171 (first publication; DCLP biblio 83608)."
+  witness: The carbonized papyrus roll PHerc. 1061 from the Villa of the Papyri at Herculaneum, with the end-title 'Demetrius, On Geometry'; DCLP dates the copy to the second half of the 2nd century to the first half of the 1st century BCE.
+  original: |-
+    σ τὴν δοθεῖσαν
+
+    εὐθήαν καὶ τὸ ἥμισυ
+
+    ταύτης τεμοῦμεν καὶ
+
+    πάλιν τὸ τῆς ἡμισή
+
+    ας ἥμισυ καὶ τοῦτο μέ
+
+    χρι τοῦ ἀπείρου, λύσιν
+
+    ἂν ἔσχε· τῆς γὰρ ἐλα
+
+    ττώσεως ἐπ' ἄπειρον
+
+    γινομένης, ἐπ' ἄπει
+
+    ρον ἡ τομὴ ἔσται. τα
+  translation: If we cut the given straight line in half, and again the half of the half, and so on to infinity, ... for since the diminution proceeds to infinity, the cutting will be to infinity.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: repeated halving never ends: direct computation (first reader: fragmentary; Epicurean argument about infinite divisibility, context lost) Checked in Lean (OldestOpen.Listed.r3u26.c06_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u26.c06
+  resolution: OldestOpen.Listed.r3u26.c06_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: "Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fragmentary Epicurean context; stated as the mathematics of repeated halving. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u26.c06_equiv)."

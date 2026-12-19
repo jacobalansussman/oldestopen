@@ -1,0 +1,32 @@
+id: "san-tong-li-e-zhang-rule-steps"
+title: "Working: To find each zhang head: start from great remainder 39, small 61 and keep adding; for each pian (4 …"
+statement: "Each of these steps, as the text states it, holds: (1) 大餘三十九小餘六十一 [562120/81 = 115*60+39+61/81] (2836); (2) 推篇大餘亦如之小餘加一 [4*562120/81 = 462*60+39+1/81] (2838); (3) 求周至加大餘五十九小餘二十一 [3*562120/81 = 346*60+59+21/81] (2838)."
+kind: "yes-no"
+date:
+  earliest: -32
+  latest: 23
+  note: "Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin \"made the San tong li and Pu to explain the Chunqiu\". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE."
+source:
+  text: "san-tong-li"
+  author: "Liu Xin"
+  work: "San tong li (Triple Concordance astronomical system) of Liu Xin"
+  locus: "Hanshu 21 下, 章首"
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 章首. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: "Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints."
+  original: "推章首朔旦冬至日，置大餘三十九，小餘六十一，數除如法，各從其統首起。求其後章，當加大餘三十九，小餘六十一，各盡其八十一章。\n\n推篇，大餘亦如之，小餘加一。求周至，加大餘五十九，小餘二十一。"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SanTongLi.r053_steps_true)."
+  year: null
+  note: "Problem: To find each zhang head: start from great remainder 39, small 61 and keep adding; for each pian (4 zhang) the great remainder is the same and small remainder adds 1; for a zhou zhi add 59 d 21."
+lean:
+  statement: "OldestOpen.Calc.SanTongLi.r053_steps"
+  resolution: "OldestOpen.Calc.SanTongLi.r053_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

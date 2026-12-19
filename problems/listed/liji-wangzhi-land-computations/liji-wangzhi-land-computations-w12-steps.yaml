@@ -1,0 +1,32 @@
+id: "liji-wangzhi-land-computations-w12-steps"
+title: "Working: A province of 1,000 li is 100 squares of 100 li; 30 states of 100 li leave 70; 60 states of 70 li …"
+statement: "Each of these steps, as the text states it, holds: (1) 封方百里者三十國其餘方百里者七十 [100 - 30 = 70]; (2) 又封方七十里者六十爲方百里者二十九方十里者四十 [60*7*7 = 29*100 + 40]; (3) 其餘方百里者四十方十里者六十 [70*100 - (29*100 + 40) = 40*100 + 60]; (4) 又封方五十里者百二十爲方百里者三十 [120*5*5 = 30*100]; (5) 其餘方百里者十方十里者六十 [40*100 + 60 - 30*100 = 10*100 + 60]."
+kind: "yes-no"
+date:
+  earliest: -300
+  latest: 50
+  note: "Composition date of the text (catalog liji-wangzhi-land-computations). The Shiji (ch. 28) says that Emperor Wen (r. 180-157 BCE) had the erudites \"compose the Wang zhi from the Six Classics\"; whether that is this chapter is debated, and some scholars place the chapter in the late Warring States. The Liji was compiled in the Western Han (traditionally by Dai Sheng, 1st …"
+source:
+  text: "liji-wangzhi-land-computations"
+  author: null
+  work: "Liji \"Wang zhi\" (Royal Regulations), computations of land areas, fiefs and salaries"
+  locus: "Liji 5 (Wang zhi), p. 21/32"
+  citation: "Liji \"Wang zhi\" (Royal Regulations), computations of land areas, fiefs and salaries, Liji 5 (Wang zhi), p. 21/32. Edition named in the catalog: Ruan Yuan 阮元 (ed.), Shisan jing zhushu 十三經注疏 (Liji zhushu). Nanchang, 1815-1816."
+  witness: "The received Liji with Zheng Xuan's commentary (late 2nd century CE) and Kong Yingda's subcommentary (7th century), in later manuscripts and prints."
+  original: "〈寸則歩更爲八八六十四寸以此計之古者百畒當今百五十六畒二十五歩古者百里當今百二十五里〉○方千\n里者爲方百里者百封方百里者三十國其餘方百里\n者七十又封方七十里者六十爲方百里者二十九方\n十里者四十其餘方百里者四十方十里者六十又封\n方五十里者百二十爲方百里者三十其餘方百里者\n十方十里者六十名山大澤不以封其餘以爲附庸間"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.LijiWangzhiLandComputations.r012_steps_true)."
+  year: null
+  note: "Problem: A province of 1,000 li is 100 squares of 100 li; 30 states of 100 li leave 70; 60 states of 70 li make 29 squares of 100 li and 40 of 10 li, leaving 40 and 60; 120 of 50 li make 30, leaving 10 squares of 100 li and 60 of 10 li."
+lean:
+  statement: "OldestOpen.Calc.LijiWangzhiLandComputations.r012_steps"
+  resolution: "OldestOpen.Calc.LijiWangzhiLandComputations.r012_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: squares of 10 li (a square of 100 li = 100 of them) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

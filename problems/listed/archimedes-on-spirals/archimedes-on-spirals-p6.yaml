@@ -1,0 +1,32 @@
+id: archimedes-on-spirals-p6
+title: Given a circle and a chord less than the diameter, can a line from the centre cut the chord so that the intercept to the line joining its end to the chord's end has a given ratio?
+statement: For a circle with centre O, chord AB (A ≠ B, AB < diameter) and any k with 0 < k < (AB/2)/OM (M the midpoint of AB), there are X on the circle and F strictly between A and B, with F strictly between O and X, such that FX / XB = k.
+kind: construction
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-on-spirals). The preface to Dositheus laments the death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-on-spirals
+  author: Archimedes of Syracuse
+  work: Archimedes, On Spirals
+  locus: Prop. 6, p. 18 Mugler
+  citation: "Archimedes, On Spirals, Prop. 6, p. 18 Mugler. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in de-lineis-spiralibus.mugler-ogl.grc.xml."
+  witness: The Archimedes Palimpsest (10th century) preserves parts of it; otherwise Codex A via Marc. gr. 305 (1449-1472) and Moerbeke's Latin translation (1269).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (assumes a verging construction, neusis) Checked in Lean (OldestOpen.Listed.r3u13.c49_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u13.c49
+  resolution: OldestOpen.Listed.r3u13.c49_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Verging construction: existence only. Proved by the intermediate value theorem. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u13.c49_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

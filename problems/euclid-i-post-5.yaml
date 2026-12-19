@@ -1,0 +1,45 @@
+id: euclid-i-post-5
+title: "Do two straight lines meet on the side where the interior angles are less than two right angles?"
+statement: |
+  If a straight line PQ falls on two straight lines PA and QB, with A and B on the same side of PQ, and the interior
+  angles APQ and PQB on that side are together less than two right angles, then the two straight lines, produced
+  indefinitely, meet at a point on that side of PQ.
+caveat: |
+  This entry is Euclid's postulate as a claim about the plane. Whether it follows from the other postulates is a
+  later question, not asked by Euclid, and not this entry.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Postulate 5"
+  citation: "Euclid, Elements I, Postulate 5. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Postulate 5, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155."
+  witness: null
+  original: |
+    καὶ ἐὰν εἰς δύο εὐθείας εὐθεῖα ἐμπίπτουσα τὰς ἐντὸς καὶ ἐπὶ τὰ αὐτὰ μέρη γωνίας δύο ὀρθῶν ἐλάσσονας ποιῇ, ἐκβαλλομένας τὰς δύο εὐθείας ἐπʼ ἄπειρον συμπίπτειν, ἐφʼ ἃ μέρη εἰσὶν αἱ τῶν δύο ὀρθῶν ἐλάσσονες.
+  translation: |
+    That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is the translation sentence for sentence. 'Together' only spells out the sum that 'angles less
+    than two right angles' means, as in I.17; 'produced indefinitely' renders ἐκβαλλομένας ... ἐπʼ ἄπειρον, and the
+    side is fixed by ἐφʼ ἃ μέρη.
+status: "true"
+proof:
+  citation: "Euclid gives no proof (a postulate). Settled by direct proof in the Euclidean plane ℝ², checked in Lean: in coordinates, the lines P + s(A - P) and Q + t(B - Q) meet at a positive s, on A's side of PQ."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.Post5
+  resolution: OldestOpen.Euclid.BookI.Post5_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  'Produced indefinitely' is modelled by taking the whole lines. 'On the same side' keeps A and B off PQ, so neither
+  angle is degenerate, and the meeting point is required to lie strictly on that side.

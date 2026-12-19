@@ -1,0 +1,32 @@
+id: "hero-geometrica-17-18-steps"
+title: "Working: Diameter 14, circumference 44: since diameter times circumference is four times the area, 14 x 44 / …"
+statement: "Each of these steps, as the text states it, holds: (1) 14 x 44 = 616 [14*44 = 616] (17.18); (2) 1/4 x 616 = 154 [616/4 = 154] (17.18); (3) 7 x 22 = 154 [7*22 = 154] (17.19); (4) 11 x 14 = 154 [11*14 = 154] (17.20); (5) 58 x 7 = 406, 1/29 = 14 [58*7/29 = 14] (17.21); (6) 58 - 14 = 44 [58 - 14 = 44] (17.21); (7) 58 x 22 = 1276, 1/29 = 44 [58*22/29 = 44] (17.21)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "17.18-22 (p. 342-344)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 17.18-22 (p. 342-344). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "inhalt des Kreises zu finden. Mache so: da Durchmesser\n  > Umkreis = 4 x< Flächeninhalt des Kreises, nimm Durch-\n  messer\n  > Umkreis, oder 14 x 44 — 616; x  616 = 154;\n  so viel Schoinien ist der Flücheninhalt des Kreises.\ne  Auf andere Weise aus dem Durchmesser und dem Um- 19\n  kreis den Flücheninhalt zu finden. $ Durchmesser — 7; 1 Um-\n  kreis — 22; 1 »« 22 = 154; so viel Schoinien wird der\n  Flächeninhalt des Kreises sein.\n  Wieder auch auf andere Weise aus dem Durchmesser  20\n  und dem Umkreis den Flücheninhalt  des Kreises zu finden.\n  4 Umkreis  > Durchmesser oder 11 >< 14 = 154, wie vor-\n  hin; so viel Schoinien der Flächeninhalt des Kreises.\n  Gegeben der Durchmesser des Kreises + U …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r114_steps_true)."
+  year: null
+  note: "Problem: Diameter 14, circumference 44: since diameter times circumference is four times the area, 14 x 44 / 4 = 154; 7 x 22 = 154; 11 x 14 = 154; diameter + circumference = 58 divides as 58 x 7 / 29 = 14 and 58 x 22 / 29 = 44."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r114_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r114_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

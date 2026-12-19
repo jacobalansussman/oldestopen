@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-7-4
+title: Into how many triangles is a rectilinear figure resolved by lines to the middle?
+statement: "For a convex polygon V0..V(n-1) (n >= 3, counterclockwise) and a point O strictly inside: the n triangles O, Vi, Vi+1 are genuine, their union is the polygon, and distinct ones have disjoint interiors."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.7.4 (p.75)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.7.4 (p.75). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἄρα σχῆμα ἐπιπέδων καὶ στοιχειωδέστατον τὸ
+    τρίγωνον εὑρίσκεται· καὶ γὰρ ἐν τοῖς γραμμικοῖς
+
+     ἐπιπέδοις ἐὰν ἀπὸ τῶν γωνιῶν ἐπὶ τὰ μέσα εὐθεῖαι
+    ἀχθῶσι, λυθήσεται ἕκαστον εὐθύγραμμον σχῆμα
+    πάντως εἰς τρίγωνα τοσαῦτα, ὅσαιπερ ἂν αὐτοῦ
+    τυγχάνωσιν αἱ πλευραί, αὐτὸ δὲ τὸ τρίγωνον τὸ
+    αὐτὸ τοῖς ἄλλοις παθὸν εἰς ἕτερόν τι οὐ μεταπεσεῖται,
+
+     ἀλλʼ εἰς ἑαυτό· στοιχεῖον ἄρα καὶ ἐν ἐκείνοις τὸ
+    P ρίγωνον· εἰς αὐτὸ γὰρ τὰ ἄλλα πάντα ἀναλύεται
+
+     ἀναγκαίως, αὐτὸ δὲ οὐκ εἰς ἕτερον· ἐκ τούτου ἂν
+    καὶ συσταίη τὰ λοιπά, αὐτὸ δὲ ἐξ οὐδενός· στοιχεῖον
+    ἄρα τοῦτο τῶν ἄλλων, αὐτοῦ δὲ οὐδέν. κἀν
+
+     τοῖς ἀριθμητικοῖς δὲ ἐπιπέδοις προιὼν ὁ λόγος βεβαιώσει
+    τὸ λεγόμενον.
+  translation: In plane figures, if straight lines are drawn from the angles to the middle, every rectilinear figure will be resolved into as many triangles as it has sides, while the triangle treated the same way changes into nothing else but itself; so the triangle is the element.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: holds for convex polygons (lines to an interior point)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u40.c16
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Convex reading (R8): for a non-convex figure no point sees all angles. Stated, not proved. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c16_equiv)."

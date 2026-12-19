@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">De Medicina</title>
+				<title>Machine readable text</title>
+				<author>Celsus</author>
+				<editor>Friedrich Marx</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+		<principal>Gregory Crane</principal>
+		<respStmt>
+		<resp>Prepared under the supervision of</resp>
+		<name>Bridget Almas</name>
+		<name>Lisa Cerrato</name>
+		<name>Rashmi Singhal</name>
+		</respStmt>
+				<funder n="org:Tufts">Tufts University</funder>
+			</titleStmt>
+			<extent/>
+			<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+				<date type="release">2009-10-07</date>
+		</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">A. Cornelii Celsi quae supersunt</title>
+						<author>Celsus</author>
+						<editor >Friedrich Marx</editor>
+						<imprint>
+							<pubPlace>Lipsiae</pubPlace>
+							<publisher>Teubner</publisher>
+							<date>1915</date>
+						</imprint>
+					</monogr>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		
+		<encodingDesc>
+			<refsDecl> 
+				<refState unit="book"/>
+				<refState unit="chapter" n="chunk"/>
+				<refState unit="section"/>
+			</refsDecl> 
+			<!--<refsDecl> 
+				<state unit="page"/> 
+				</refsDecl>--> 
+	         <refsDecl n="CTS">
+	            <cRefPattern n="chapter"
+	                         matchPattern="(\w+).(\w+)"
+	                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+	                <p>This pointer pattern extracts book and chapter</p>
+	            </cRefPattern>
+	            <cRefPattern n="book"
+	                         matchPattern="(\w+)"
+	                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+	                <p>This pointer pattern extracts book</p>
+	            </cRefPattern>
+	        </refsDecl>
+				<refsDecl xml:id="CTS">
+				  <citeStructure match="/TEI/text/body" use="@xml:base">
+				    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+				      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+				    </citeStructure>
+				  </citeStructure>
+				</refsDecl>
+</encodingDesc>
+		
+		<profileDesc>
+			<langUsage>
+				<language ident="lat">Latin</language>
+				<language ident="greek">Greek</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2009-01-01" who="GRC">Tagging</change>
+			<change when="2016-11-16" who="Thibault Clerice">CapiTainS, Epidoc, Bump</change>
+		</revisionDesc>
+	</teiHeader>
+	
+	<text xml:lang="lat">
+		<body xml:base="urn:cts:latinLit:phi0836.phi002.perseus-lat6">
+			<div type="edition" xml:lang="lat">
+			<div type="textpart" subtype="book" n="5">
+				<!-- Excerpt for Oldest Open: De medicina V.16 (context), V.17 complete (the weights: uncia = 7 denarii, denarius divided into sextantes, sextans = Greek obol = a little more than half a scripulum), V.18.1-2 (context: first recipes in denarii, encoded P. #1108). Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+				<div type="textpart" subtype="chapter" n="16">
+					<p>
+						<milestone unit="section" n="1"/>Cutem purgat mel, sed magis si est cum galla uel eruo uel lenticula uel marrubio uel iride uel ruta uel nitro uel aerugine.
+					</p>
+				</div>
+				<div type="textpart" subtype="chapter" n="17">
+					<p>
+						<milestone unit="section" n="1a"/>Expositis simplicibus facultatibus dicendum est, quemadmodum misceantur, quaeque ex his fiant. Miscentur autem uarie, neque huius ullus modus est, cum ex simplicibus alia demantur, alia adiciantur, isdemque servatis ponderum ratio mutetur. Itaque cum facultatium materia non ita multiplex sit, innumerabilia mixturarum genera sunt: quae conprehendi si possent, tamen esset superuacuum.
+						<milestone unit="section" n="1b"/> Nam et idem effectus intra paucas compositiones sunt, et mutare eas <pb/> 
+						cuilibet cognitis facultatibus facile est. Itaque contentus is ero, quas accepi uelut nobilissimas. In hoc autem uolumine eas explicabo, quae uel desiderari in prioribus potuerunt, uel ad eas curationes pertinent, quas protinus hic comprehendam, sic ut tamen quae magis communia sunt, simul iungam:
+						<milestone unit="section" n="1c"/> si qua singulis uel etiam paruis adcommodata sunt, in ipsorum locum differam. Sed et ante sciri uolo, in uncia pondus denarium septem esse, unius deinde denarii pondus diuidi a me in sex partes, id est sex<add>tantes</add>, ut idem in <add>sextante</add> denarii habeam, quod Graeci habent in eo, quem obolon appellant. Id ad nostra pondera relatum paulo plus dimidio scripulo facit.
+					</p>
+					<p>
+						<milestone unit="section" n="2a"/>Malagmata uero atque emplastra pastil<add>l</add>ique, quos trochiscos Graeci uocant, cum plurima eadem habeant, differunt eo, quod malagmata maxime ex odoribus eorumque etiam surculis, emplastra pastillique magis ex quibusdam metallicis fiunt; deinde malagmata contusa abunde mollescunt: nam super integram cutem iniciuntur: laboriose uero conteruntur ea, ex quibus emplastra pastillique fiunt, ne laedant uulnera, cum inposita sunt.
+						<milestone unit="section" n="2b"/> Inter emplastrum autem et pastillum hoc interest, quod emplastrum utique liquati aliquid accipit, in pastillo tantum arida medicamenta aliquo umore iunguntur. Tum emplastrum hoc modo fit: arida medicamenta per se teruntur, deinde mixtis <add>i</add>is instillatur aut acetum aut si quis alius <add>non</add> pinguis umor accessurus est, et ea rursus ex eo teruntur. Ea uero, quae liquari possunt, ad ignem simul liquantur, et si quid olei misceri debet, tum infunditur.
+						<milestone unit="section" n="2c"/> Interdum etiam aridum aliquod ex oleo prius coquitur: ubi facta sunt, quae separatim fieri debuerunt, in unum omnia miscentur. At pastilli haec ratio est: arida medicamenta contrita umore non pingui, ut uino uel aceto, co<add>g</add>untur, et rursus coacta inarescunt, atque ubi utendum est, eiusdem generis umore diluuntur. Tum emplastrum imponitur, pastillus inlinitur, aut alicui molliori, ut cerato, miscetur.
+					</p>
+				</div>
+				<div type="textpart" subtype="chapter" n="18">
+					<p>
+						<milestone unit="section" n="1"/>His cognitis, primum MALAGMATA subiciam, quae fere non sunt refrigerandi sed calfaciendi causa reperta. Est tamen, quod refrigerare possit, ad calidas podagras aptum. Habet gallae et immaturae et alterius, coriandri seminis, cicutae, lacrimae aridae, cummis, <pb/> 
+						singulorum plenum acetabulum; cerati eloti, quod <foreign xml:lang="grc">ΠΕΠΛΥΜΕΝΟΝ</foreign> 
+						Graeci uocant, selibram.
+					</p>
+					<p>Reliqua fere calefaciunt. Sed quaedam digerunt materiam, quaedam extrahunt, quae <foreign xml:lang="grc">ΕΠΙΣΠΑΣΤΙΚΑ</foreign> uocantur; pleraque certis magis partibus membrorum adcommodata sunt.
+					</p>
+					<p>
+						<milestone unit="section" n="2"/>Si materia extrahenda est, ut in hydropico, in lateris dolore, in incipiente abscessu, in suppuratione quoque mediocri, aptum est id, quod habet resinae aridae, nitri, Hammoniaci, galbani, singulorum pondo; cerae pondo. Aut in quo haec sunt: aeruginis rasae, turis, singulorum P. #1108 II; Hammoniaci salis P. #1108 VI; squamae aeris, cerae, singulorum P. #1108 VIII; resinae aridae P. #1108 XII; aceti cyathus. Idem praestat cumini farina cum struthio et melle.
+					</p>
+				</div>
+			</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,45 @@
+id: bryson-quadrature-of-the-circle-b4
+title: Is the polygon drawn between the inscribed and circumscribed polygons equal to the circle?
+statement: "For every circle and polygons P inscribed, R containing the disk, and Q with area(P) < area(Q) < area(R): area(Q) equals the area of the disk (false: unit circle, inscribed square, square of area 3, tangent square)."
+kind: yes-no
+date:
+  earliest: -400
+  latest: -350
+  note: Composition date of the text (catalog bryson-quadrature-of-the-circle). Bryson was a generation younger than Antiphon, a pupil of Socrates or of Euclid of Megara.
+source:
+  text: bryson-quadrature-of-the-circle
+  author: Bryson of Heraclea
+  work: Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia)
+  locus: Themistius in APo 20
+  citation: "Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia), Themistius in APo 20. Edition named in the catalog: Wallies, M. (ed.) Ioannis Philoponi in Aristotelis Analytica posteriora commentaria (Commentaria in Aristotelem Graeca XIII.3). Berlin, 1909."
+  witness: "Aristotle, Posterior Analytics I.9, 75b37-76a3 and Sophistical Refutations 11, 171b16-172a4 (c. 350-322 BCE); the method is described by Themistius (on An. Post. 19.11-20 Wallies), Philoponus (on An. Post. 111.20-114.17 Wallies) and the commentary on Soph. El. ascribed to Alexander (90.10-21 Wallies). That commentary is spurious: Wallies prints it as 'Alexandri quod fertur', OGL marks it '[Sp.]', and it is usually ascribed to Michael of Ephesus, so it is a 12th-century witness."
+  original: |-
+    ἐστί, τῶν περιγραφομένων δ’ ἐλάττων· ὁμοίως καὶ τὸ πολύγωνον τὸ μεταξὺ
+
+     γραφόμενον τῶν τε ἐγγραφομένων καὶ τῶν περιγραφομένων τῷ κύκλῳ· τῶν
+
+    αὐτῶν ἄρα μείζων τε καὶ ἐλάττων ἐστὶν ὅ τε κύκλος καὶ τουτὶ τὸ πολύγωνον,
+    ὥστε καὶ ἀλλήλοις ἴσα διὰ τὸ ἀξίωμα τὸ εἰρημένον. ἀλλὰ τὸ
+  translation: Likewise the polygon drawn between the inscribed and the circumscribed; so the circle and this polygon are greater and less than the same, and therefore equal to one another by the axiom stated.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: an intermediate polygon is not determined and generally not equal to the circle Checked in Lean (OldestOpen.Listed.r1u05.c19_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c19
+  resolution: OldestOpen.Listed.r1u05.c19_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: the midpoint between the inscribed triangle and the circle lies between the two triangles but differs from the circle. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main used regular n-gons and a number between them; the source speaks of polygons generally (R3). The counterexample uses genuine inscribed and tangent squares, so it holds under the strict reading too. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c19_equiv).'

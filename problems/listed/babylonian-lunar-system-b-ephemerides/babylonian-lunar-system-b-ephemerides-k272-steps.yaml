@@ -1,0 +1,32 @@
+id: "babylonian-lunar-system-b-ephemerides-k272-steps"
+title: "Working: Kidinnu tersitu: new-moon table for SE 207-210, columns A-L: monthly longitude advance A, longitude …"
+statement: "Each of these steps, as the text states it, holds: (1) B 22 43 24 24 Scorpii + A 29 54 40 2 -> 22 38 4 26 Arcit. [22+43/60+24/3600+24/216000 + 29+54/60+40/3600+2/216000 - 30 = 22+38/60+4/3600+26/216000] (rows 9-10); (2) B 21 17 58 20 Piscium + A 28 57 17 58 -> 20 15 16 18 Arietis [21+17/60+58/3600+20/216000 + 28+57/60+17/3600+58/216000 - 30 = 20+15/60+16/3600+18/216000] (rows 13-14)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog babylonian-lunar-system-b-ephemerides). Corpus range: Babylonian mathematical astronomy is attested on tablets from Babylon and Uruk dating c. 400-50 BCE (Ossendrijver 2016); most individual tablets are not dated more precisely."
+source:
+  text: "babylonian-lunar-system-b-ephemerides"
+  author: null
+  work: "Babylonian lunar ephemerides, System B (ACT 100-199 and later additions)"
+  locus: "Kugler 1900 pp. 12-13, Nr. 272 (81-7-6) (ACT 122)"
+  citation: "Babylonian lunar ephemerides, System B (ACT 100-199 and later additions), Kugler 1900 pp. 12-13, Nr. 272 (81-7-6) (ACT 122). Edition named in the catalog: Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries, 1955, nos. 100-199. Read in kugler-1900-babylonische-mondrechnung.ia-diebabylonischem00kugluoft.pdf.txt."
+  witness: "About 78 tablets linked to ACT nos. 100-199 in CDLI, plus later publications."
+  original: "7. |Ulülu I) 29 0 40 2/28 48 4 20 Virginis|3 9/1 25/6 36 mum\n8. |Ulilu II | 29 18 40 2/28 6 44 22 Librae |2 51/1 34) 9 16 mum\n9. |Tisrita | 29 36 40 2/22 43 24 24 Scorpii |2 36/1 42) 5 33 30 num\n10. |Arab-s. | 29 54 40 2/22 38 4 26 Arcit. |2 27/1 46/1 31 num\n11. |Kislimu | 29 51 17 58 | 22 29 2 24 Capri |2 27 1 46| 2 21 30 bor\n12. |Tebitu | 29 33 17 58] 22 2 40 2 Amph. [2 36/1 42|3 = ox\n13. |Sabata | 29 15 17 58/21 17 58 20 Piscium|2 sojı 35|7 6 30 sk\n14, | Adara | 28 57 17 58/20 15 16 18 Arietis |s 7/2 27/8 45 80 sik"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BabylonianLunarSystemBEphemerides.r014_steps_true)."
+  year: null
+  note: "Problem: Kidinnu tersitu: new-moon table for SE 207-210, columns A-L: monthly longitude advance A, longitude B, daylight C, half night D, latitude E, lunar velocity F, G, H, J, K, dates L."
+lean:
+  statement: "OldestOpen.Calc.BabylonianLunarSystemBEphemerides.r014_steps"
+  resolution: "OldestOpen.Calc.BabylonianLunarSystemBEphemerides.r014_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "OCR of Kugler table, his restorations not distinguishable; 39 rows, 11 of 18 columns; rule B(n)=B(n-1)+A(n) mod 30 within signs; colophon line 1209 names Kidinnu Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

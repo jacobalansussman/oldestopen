@@ -1,0 +1,32 @@
+id: "hero-de-mensuris-p42-steps"
+title: "Working: A truncated square pyramid, top 4, edges 15, base 28: from (28-4)/2 squared, 144, and edge squared …"
+statement: "Each of these steps, as the text states it, holds: (1) ἄφελε κορυφὴν ἀπὸ βάσεως κδ [28 - 4 = 24] (ch. 42); (2) ὧν τὸ ∠΄ ἐφʼ ἑαυτά [(24/2)^2 = 144] (ch. 42); (3) τὸ κλίμα ὕφελε τὰ ρμδ πα [15^2 - 144 = 81] (ch. 42); (4) ἐξ ὧν πα λοιπὸν ξγ [144 - 81 = 63] (ch. 42); (5) ὧν τὸ ∠΄ ιϛ [(4 + 28)/2 = 16] (ch. 42); (6) σνϛ [16^2 = 256] (ch. 42); (7) τούτων τὸ γ΄ μη [144/3 = 48] (ch. 42); (8) πρόσθες τοῖς σνϛ τδ [256 + 48 = 304] (ch. 42); (9) ἐπὶ τὴν κάθετον ,βρκη [2128/304 = 7] (ch. 42)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 850
+  note: "Composition date of the text (catalog hero-de-mensuris). Attributed to Hero in a 9th-century Archimedes manuscript but, in Heath's judgment, not Hero's in its present form, though parts are close to the genuine works. The range runs from Hero to that manuscript."
+source:
+  text: "hero-de-mensuris"
+  author: "Attributed to Hero (Heron) of Alexandria"
+  work: "Hero of Alexandria (attributed), De mensuris (Metreseis)"
+  locus: "ch. 42, p. 196 Heiberg"
+  citation: "Hero of Alexandria (attributed), De mensuris (Metreseis), ch. 42, p. 196 Heiberg. Edition named in the catalog: Heiberg, J. L. (ed.) Heronis quae feruntur Stereometrica et De mensuris (Heronis opera V). Leipzig: Teubner, 1914."
+  witness: "A 9th-century manuscript of Archimedes in which the work is attributed to Hero (Heath; not further identified here)."
+  original: "Αἱ πλευραὶ τῆς κορυφῆς ἀνὰ ποδῶν δ, τὰ δὲ κλίματα\n\nἀνὰ ποδῶν ῑε, αἱ δὲ τῆς βάσεως πλευραὶ ἀνὰ\nποδῶν κη· εὑρεῖν τὸ στερεόν. ἄφελε κορυφὴν ἀπὸ\n2 τεθηκυῖα] scrib. aut βεβηκυῖα (Schmidt) aut ἑστηκυῖα.\nμετρήσομεν Q. 4 Ϡ] Hultsch, λ PQ. 5 τ] τ P. 6 λοι-\nπῶν P. τοσούτου] Hultsch, τοσούτους PQ. 10 μέτρησον Q.\n12 αὐτῆς] scripsi, αὐτοῦ PQ. 13 ὧν] Hultsch, ον PQ. τὸ]\nom. P. 14 ἓν ἐφʼ ἑαυτό] scripsi, ἐφʼ ἑαυτῶν PQ. 16 τού-\nτων τὸ τρίτον] addidi, om. PQ. 17 τὸ στερεόν] Hultsch, ἐπὶ\nτὴν κάθετον PQ. 18 τεθραυσμένου Q, comp. P.\n\n [pb 198]\nβάσεως· λοιπὸν κδ· ὧν τὸ U+2220΄· ἐφʼ ἑαυτά· καὶ τὸ κλίμα·\nὕφελε τὰ ρμδ· λοιπὸν πᾱ· τοσούτου ἡ κάθετος τοῦ\nτετραπεδικοῦ. καὶ πάλιν ἄφελε κορυφήν· ὧν τὸ U+2220΄·\nἐφʼ ἑαυτά· …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroDeMensuris.r045_steps_true)."
+  year: null
+  note: "Problem: A truncated square pyramid, top 4, edges 15, base 28: from (28-4)/2 squared, 144, and edge squared, 81 is the face height; 144 - 81 = 63, its root the height; volume ((4+28)/2)^2 + ((28-4)/2)^2/3 = 304 times height: 2128 ft."
+lean:
+  statement: "OldestOpen.Calc.HeroDeMensuris.r045_steps"
+  resolution: "OldestOpen.Calc.HeroDeMensuris.r045_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "unit: foot; the height is taken as 7 (sqrt 63 ~ 7.9); with edge 15 the solid is impossible (true h^2 = 225 - 2*144 < 0), and 144 - 81 reverses the subtraction Listed by one reader in December 2026; the attribution and the status have not been checked independently."

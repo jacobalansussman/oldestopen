@@ -1,0 +1,78 @@
+id: bm-13901-17-steps
+title: Are the values in problem 17's procedure correct?
+statement: |
+  The procedure of problem 17 states these values, and each stated relation holds: (1) 49 × 49 = 40 01; (2) 7 × 7 =
+  49; (3) 1 × 1 = 1; (4) 40 01 + 49 + 1 = 40 51; (5) 40 51 has no reciprocal that is a finite sexagesimal fraction
+  ("the reciprocal of 40 51 cannot be solved"); (6) 40 51 × 0;15 = 10 12;45 (the number to put down by 40 51 to give
+  10 12;45 is 0;15); (7) 0;30 is the square root of 0;15 (0;30² = 0;15 and 0;30 ≥ 0); (8) 0;30 × 49 = 24;30;
+  (9) 0;30 × 7 = 3;30; (10) 0;30 × 1 = 0;30. As exact rational numbers: (1) 49 × 49 = 2401; (2) 7 × 7 = 49;
+  (3) 1 × 1 = 1; (4) 2401 + 49 + 1 = 2451; (5) there are no natural numbers k, m with 2451 × k/60^m = 1;
+  (6) 2451 × 1/4 = 2451/4; (7) (1/2)² = 1/4 and 1/2 ≥ 0; (8) 1/2 × 49 = 49/2; (9) 1/2 × 7 = 7/2; (10) 1/2 × 1 = 1/2.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 17, rev. i 28'-35'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 28'-35' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 28'. ⸢49⸣ u₃ 7 ⸢u₃⸣ 1 ta-la-pa-at 49 u₃ ⸢49⸣ [tu-uš]-ta-kal 40.01
+    r i 29'. 7 u₃ 7 tu-uš-ta-kal 49-E 1 u₃ 1 ⸢tu-uš⸣-ta-kal 1
+    r i 30'. 40.01 u₃ 49 u₃ 1 ta-ka-mar-ma 40.⸢51⸣ IGI 40.51
+    r i 31'. u₂-la ip-pa-ṭa₂-ar mi-nam a-⸢na⸣ 40.[51] lu-uš-ku-un
+    r i 32'. ša 10.12.45 i-na-di-nam ba-an-da-šu 15-E 30 IB₂.SI₈
+    r i 33'. 30 a-na 49 ta-na-ši-ma 24.30 mi-it-har-tum iš-ti-a-at
+    r i 34'. 30 a-na 7 ta-na-ši-ma 3.30 mi-it-har-tum ša-ni-tum
+    r i 35'. 30 a-na 1 ta-na-ši-ma 30 mi-it-har-tum ša-lu-uš-tum
+  translation: |
+    You write down 49 and 7 and 1. [You] combine 49 and 49: <it is> 40 01.
+    You combine 7 and 7: it is 49. You combine 1 and 1: <it is> 1.
+    You sum 10 01 and 49 and 1 and (it is) 40 51. The reciprocal of 40 51
+    cannot be solved. What should I put down by 40 51
+    that will give me 10 12;45? Its half is 0;15. 0;15 squares 0;30.
+    You multiply 0;30 by 49 and the first square-side is 24;30.
+    You multiply 0;30 by 7 and the second square-side is 3;30.
+    You multiply 0;30 by 1 and the third square-side is 0;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Each value is stated in the procedure's idiom: "combine" as multiply, "sum", "the reciprocal of 40 51 cannot be
+    solved" as 40 51 having no finite sexagesimal reciprocal, the question "what should I put down by 40 51 that will
+    give me 10 12;45?" with its answer 0;15, "0;15 squares 0;30" as a square root, and place values for the floating
+    numbers.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P17Steps_true): 2451 = 3 × 19 × 43, and the primes 19 and
+    43 do not divide 60, so 2451 has no finite sexagesimal reciprocal; the other relations are arithmetic. The values
+    are taken from E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    All ten relations check: 2401, 49, 1, 2451, the irregularity of 2451, 2451/4, √(1/4) = 1/2, 49/2, 7/2, 1/2. No
+    print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P17Steps
+  resolution: OldestOpen.BM13901.P17Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 40 01 = 2401, 40 51 = 2451, 10 12;45 = 2451/4.
+
+  Robson's translation of rev. i 30' has "You sum 10 01 and 49 and 1"; the transliteration reads 40.01, so "10 01" is
+  a slip of the translation only. She renders ba-an-da-šu in rev. i 32' as "Its half" (in problem 14, rev. i 5', as
+  "Its quotient (?)"); either way the 0;15 that follows is the answer to the question, so the stated relation is
+  40 51 × 0;15 = 10 12;45. "You write down 49 and 7 and 1" states no relation and is left out.
+
+  Restored or damaged: the start of the verb in rev. i 28' ([tu-uš]), the 51 of 40.[51] in rev. i 31' (preserved in
+  rev. i 30'); half-bracketed: the first 49 and the second ⸢49⸣ (rev. i 28'), the 51 of 40.⸢51⸣ (rev. i 30'). The
+  numbers of steps 6-10 are fully preserved.

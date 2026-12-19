@@ -1,0 +1,49 @@
+id: hippocrates-of-chios-quadrature-of-lunes-a1
+title: Is the lune on the side of the inscribed square equal to triangle ACD?
+statement: With D the midpoint of AB, C on the circle of centre D through A with angle ADC right, the lune (points of the closed disk on diameter AC lying strictly outside the circle on AB) has the same area as triangle ACD.
+kind: construction
+date:
+  earliest: -450
+  latest: -410
+  note: Composition date of the text (catalog hippocrates-of-chios-quadrature-of-lunes). Hippocrates was apparently in Athens during much of the second half of the 5th century BCE (Heath suggests c. 450-430). The intermediate source, Eudemus's History of Geometry, was written c. 330-300 BCE.
+source:
+  text: hippocrates-of-chios-quadrature-of-lunes
+  author: Hippocrates of Chios
+  work: Hippocrates of Chios, quadrature of lunes (Eudemus's account in Simplicius)
+  locus: Simplicius in Phys. 55.27-56.21 (Alexander's report)
+  citation: "Hippocrates of Chios, quadrature of lunes (Eudemus's account in Simplicius), Simplicius in Phys. 55.27-56.21 (Alexander's report). Edition named in the catalog: Diels, H. (ed.) Simplicii in Aristotelis Physicorum libros quattuor priores commentaria (Commentaria in Aristotelem Graeca IX). Berlin, 1882, pp. 60.22-68.32."
+  witness: Simplicius, Commentary on Aristotle's Physics I.2, pp. 60.22-68.32 Diels (written after 529 CE), quoting Eudemus 'word for word' with his own additions; Simplicius also gives (pp. 56-57) a shorter, different account from Alexander of Aphrodisias. Aristotle alludes to the quadrature 'by means of segments' (Sophistical Refutations 11, 171b15; Physics I.2, 185a16).
+  original: |-
+    Ἔστω, φησί, περὶ τὴν ΑΒ εὐθεῖαν 12v
+    ἡμικύκλιον περιγεγραμμένον τὸ ΑΓΒ. καὶ Γ 21
+    τετμήσθω ἡ ΑΒ δίχα κατὰ τὸ Δ. καὶ ἀπὸ
+    τοῦ Δ τῇ AB πρὸς ὀρθὰς ἤχθω ἡ ΔΓ, καὶ
+
+     ἀπὸ τοῦ Γ ἐπεζεύχθω ἡ ΓΑ, ἥτις ἐστὶ τε-
+    τραγώνου πλευρὰ τοῦ εἰς τὸν κύκλον ἐγγρα-
+    φομένου, οὗ ἐστιν ἡμικύκλιον τὸ ΑΓΒ.
+    περὶ τὴν ΑΓ ἡμικύκλιον περιγεγράφθω τὸ
+    ΑΕΓ. καὶ ἐπεὶ ἔστι τὸ ἀπὸ τῆς ΑΒ ἴσον τῷ τε ἀπὸ τῆς ΑΓ καὶ τῷ ἀπὸ
+
+     τῇς ἑτέρας τοῦ τετραγώνου πλευρᾶς τοῦ εἰς τὸ ΑΓΒ ἡμικύκλιον ἐγγραφο-
+    μένου, τουτέστι τῆς ΓΒ ἔστι γὰρ ὀρθογωνίου τριγώνου ὑποτείνουσα ἡ ΑΒ·
+
+    ὡς δὲ ἔχει τὰ ἀπὸ τῶν διαμέτρων τετράγωνα πρὸς ἄλληλα, οὕτως καὶ οἱ
+    περὶ αὐτὰ κύκλοι πρὸς ἀλλήλους ἔχουσι καὶ τὰ ἡμικύκλια, ὡς δέδεικται
+    ἐν τῷ ιβ βιβλίῳ τῶν Στοιχείων), διπλά …
+  translation: "Let a semicircle ACB be described about AB; bisect AB at D; draw DC from D at right angles to AB and join CA, the side of the square inscribed in the circle; describe the semicircle AEC about AC. Since the square on AB equals the squares on AC and CB, and circles are as the squares on their diameters, semicircle ACB is double semicircle AEC; it is also double the quadrant ACD; so the quadrant equals the semicircle AEC. Remove the common segment cut off by AC: the remaining lune AEC equals the triangle ACD, and the triangle equals a square."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Elements XII.2, I.47)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r1u03.c49
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. True (lune area r^2/2); not proved here: needs areas of disks, half-disks and a circular segment. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r1u03.Fidelity.c49_equiv)."

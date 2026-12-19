@@ -1,0 +1,38 @@
+id: euclid-surface-loci-l2
+title: Is the locus of points whose distance from a given point has a given ratio to their distance from a given line a conic section?
+statement: "Given a line AB and a point Γ not on it, and a ratio e > 0: if e = 1 there is a parabola, if e < 1 an ellipse, if e > 1 a hyperbola, containing every point Δ with ΓΔ = e·ΔE, where E is the foot of the perpendicular from Δ to AB."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-surface-loci). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-surface-loci
+  author: Euclid
+  work: Euclid, Surface Loci (lost)
+  locus: Pappus VII 312-318, lemma 2 (Heiberg p.275, 280-281)
+  citation: "Euclid, Surface Loci (lost), Pappus VII 312-318, lemma 2 (Heiberg p.275, 280-281). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), which lists the work (two books) in the 'Treasury of Analysis' and gives two lemmas to it (pp. 1004-1014 Hultsch); Proclus on loci on surfaces.
+  original: |-
+    ἔστω θέσει εὐθεῖα ἡ ΑΒ καὶ δοθὲν τὸ Γ ἐν τῷ αὐτῷ ἐπιπέδῳ, καὶ διήχθω ἡ
+     ∠Γ καὶ κάθετος ἡ ∠Ε, λόγος δὲ
+     ἔστω τῆς Γ∠
+     πρὸς ∠Ε. λέγω, ὅτι τὸ ∠ ἅπτεται κώνου τομῆς, καὶ ἐὰν μὲν ὁ
+     λόγος ᾖ ἴσος πρὸς ἴσον, παραβολῆς, ἐὰν δὲ ἐλάσσων πρὸς μείζονα,
+     ἐλλείψεως,\ ἐὰν δὲ μείζων πρὸς ἐλάσσονα, ὑπερβολῆς.
+  translation: "Let AB be a straight line given in position and Γ given in the same plane, and let ΔΓ be drawn and ΔE perpendicular, and let the ratio of ΓΔ to ΔE be given. I say that Δ lies on a section of a cone: if the ratio is equal to equal, a parabola; if less to greater, an ellipse; if greater to less, a hyperbola."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: focus-directrix property of conics; in the text the parabola case is proved from L2a, the remaining lemmas are lost Checked in Lean (OldestOpen.Listed.r3u06.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c18
+  resolution: OldestOpen.Listed.r3u06.c18_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved for the focus-directrix property; the hyperbola is taken with both branches (R8). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u06.c18_equiv)."

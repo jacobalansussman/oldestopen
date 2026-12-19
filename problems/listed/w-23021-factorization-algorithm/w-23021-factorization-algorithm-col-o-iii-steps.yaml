@@ -1,0 +1,32 @@
+id: "w-23021-factorization-algorithm-col-o-iii-steps"
+title: "Working: Column o iii: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by …"
+statement: "Each of these steps, as the text states it, holds: (1) igi 50.34.04.26.40 : 1.11.11.29.03.45 [655360000*922640625=60^10] (o iii 1); (2) igi 2.31.42.13.20 : 23.43.49.41.15 [32768000*307546875=60^9] (o iii 2); (3) x 3 = 2.31.42.13.20 [655360000*3=32768000*60^1] (o iii 2); (4) igi 7.35.06.40 : 7.54.36.33.45 [1638400*102515625=60^8] (o iii 3); (5) x 3 = 7.35.06.40 [32768000*3=1638400*60^1] (o iii 3); (6) igi 22.45.20 : 2.38.12.11.15 [81920*34171875=60^7] (o iii 4); (7) x 3 = 22.45.20 [1638400*3=81920*60^1] (o iii 4); (8) igi 1.08.16 : 52.44.03.45 [4096*11390625=60^6] (o iii 5); (9) x 3 = 1.08.16 [81920*3=4096*60^1] (o iii 5); (10) igi 34.08 : 1.45.28.07.30 [2048*22781250=60^6] (o iii 6); (11) / 2 = 34.08 [4096/2=2048*60^0] (o iii 6); (12) igi 17.04 : 3.30.56.15 [1024*759375=60^5] (o iii 7); (13) / 2 = 17.04 [2048/2=1024*60^0] (o iii 7)."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23021-factorization-algorithm). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both."
+source:
+  text: "w-23021-factorization-algorithm"
+  author: null
+  work: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk"
+  locus: "o iii"
+  citation: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk, o iii. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 176."
+  witness: "The tablet itself."
+  original: "o iii 1. [50.34.04.26.40 & 1.11.11.29.03.45]\no iii 2. [2.31.42.13.20 & 23.43.49.41.15]\no iii 3. 7.[35.06.40 & 7.54.36.33.45]\no iii 4. 22.[45.20 & 2.38.12.11.15]\no iii 5. 1.08.16 & [52.44.03.45]\no iii 6. 34.08 & [1.45.28.07.30]\no iii 7. 17.04 & [3.30.56.15]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23021FactorizationAlgorithm.r003_steps_true)."
+  year: null
+  note: "Problem: Column o iii: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by 2, 3 or 5 from a many-place regular number down to 1 (igi 1 is 1)."
+lean:
+  statement: "OldestOpen.Calc.W23021FactorizationAlgorithm.r003_steps"
+  resolution: "OldestOpen.Calc.W23021FactorizationAlgorithm.r003_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating place values: each pair multiplies to a power of 60; chain steps (x 3, / 2 ...) are the operations given in the ORACC translation, applied to the left-hand number. Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

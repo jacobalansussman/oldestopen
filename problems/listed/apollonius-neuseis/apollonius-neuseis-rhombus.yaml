@@ -1,0 +1,35 @@
+id: apollonius-neuseis-rhombus
+title: Can a line of given length be fitted in the exterior angle of a rhombus, verging to the opposite angle, with straightedge and compass?
+statement: For every rhombus ABCD and length UV there are constructible F strictly inside CD and E on BC produced beyond C with A on line FE and FE = UV.
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-neuseis). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-neuseis
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Neuseis (Vergings, lost)
+  locus: Pappus VII.27-28, p. 670.20-22, 27-28
+  citation: "Apollonius of Perga, Neuseis (Vergings, lost), Pappus VII.27-28, p. 670.20-22, 27-28. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with an account of the cases and lemmas.
+  original: |-
+    20 καὶ ῥόμβου δοθέντος καὶ ἐπεκβεβλημένης μιᾶς πλευ-
+    21 ρᾶς, ἁρμόσαι ὑπὸ τὴν ἐκτὸς γωνίαν δεδομένην τῷ μεγέθει
+    22 εὐθεῖαν νεύουσαν ἐπὶ τὴν ἀντικρὺς γωνίαν·
+  translation: And a rhombus being given and one side produced, to fit under the exterior angle a straight line given in magnitude verging to the opposite angle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius's proof lost; plane solution known (Heath, HGM II 190)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c04
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Always solvable (FE runs from 0 to infinity as F moves from C to D), so stated for all data. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". The rhombus neusis always has a solution (F runs over CD as E runs to infinity), so main's unconditional constructibility is the full claim; blind only states 'if solvable then constructible' (R6). A fresh independent statement is still needed."

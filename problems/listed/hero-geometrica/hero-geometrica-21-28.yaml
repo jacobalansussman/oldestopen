@@ -1,0 +1,52 @@
+id: hero-geometrica-21-28
+title: Is the square of an equilateral triangle's side thirty times its area divided by thirteen?
+statement: "For every equilateral triangle ABC: BC^2 = 30*area/13, and for the foot H of the height from A, BC = AH + 2*AH/13 (refuted by the first clause)."
+kind: find
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 21.28-29 (p. 388)
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.28-29 (p. 388). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    Zusatz eines Theorems  von dem hochedeln Makarios.
+    15  Wenn ich aus irgendeinem Raum ein gleichseitiges Drei- 28
+      eck machen will, mache ich so: 30 mal den gegebenen Raum,
+      i davon setze ich — dem Quadrat der Dreieckseite.*) Dann
+      ziehe ich daraus die Quadratwurzel und habe genau die
+      Zahl der Seite des gleichseitigen Dreiecks.
+    2»  Von demselben.  j  29
+      Ferner sei die Hóhe eines gleichseitigen Dreiecks uns
+      gegeben — 26. Wenn ich daraus die Grófe einer jeden
+      Seite finden will, mache ich so: immer 2 X die Höhe, dann
+      nehme ich vom Produkt 5 und addiere es zu den Einheiten
+    35 der Höhe und gebe so an, wie viel Einheiten die Dreieck-
+      seite hat.**)
+  translation: "If I want to make an equilateral triangle from any given area, I do thus: 30 times the given area, a thirteenth of it I set equal to the square of the side of the triangle. Then I take the square root and have exactly the number of the side. ... Further let the height of an equilateral triangle be given us as 26; if I want to find from it the size of each side, I do thus: always 2 × the height, then I take [a fraction] of the product and add it to the units of the height."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: approximation: 13/30 versus sqrt3/4 (first reader: later addition; rule depends on the approximation (1/3 + 1/10) s^2; OCR damaged fractions) Checked in Lean (OldestOpen.Listed.r3u52.c28_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c28
+  resolution: OldestOpen.Listed.r3u52.c28_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The second rule (side from the height 26) has its fraction illegible in the source text and is not stated; the first rule alone is false. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main omitted Makarios's second rule as illegible; the garbled fraction read as 1/13 fits the worked numbers (height 26, side 30) (R10, R5, R7). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u52.c28_equiv)."

@@ -1,0 +1,39 @@
+id: menelaus-sphaerica-iii-12
+title: "Menelaus, Sphaerica III.12: One base angle acute, the other right, side under a quadrant: equal arcs on it w"
+statement: "On the unit sphere, let ABΓ be a spherical triangle with an acute angle at B, a right angle at A, and BΓ at most a quadrant. Let Θ, Z, Δ lie strictly inside the arc BΓ in the order B, Θ, Z, Δ, Γ, and let E, H, K lie strictly inside the arc BA and be the feet of the perpendicular arcs from Δ, Z, Θ to the great circle AB. Then: if ΓΔ = ZΘ then AE > HK; if AE + ΓΔ = HK + ZΘ then ΓΔ < ZΘ; if |AE − ΓΔ| = |HK − ZΘ| then ΓΔ > ZΘ; and always ΓΔ/ZΘ < AE/HK."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica).
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: III.12, p.99-101
+  citation: "Menelaus of Alexandria, Sphaerica, III.12. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in Halley and Costard 1758."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: null
+  translation: "If in a spherical triangle one of the angles at the base is acute and the other right, and the side subtending the right angle is not greater than a quadrant, and on this side two arcs are taken from whose ends arcs are drawn perpendicular to the base: if the arcs taken on the side are equal, the arcs intercepted between those perpendiculars are unequal, and the greater of them is next to the right angle. In this case all the other things described in the preceding proposition also follow. (Exposition: if AE and ΓΔ together equal HK and ZΘ together, ΓΔ is less than ZΘ; if the difference of AE and ΓΔ equals the difference of ZΘ and KH, taking the smaller from the greater, ΓΔ is greater than ZΘ; and universally AE has a greater ratio to HK than ΓΔ to ZΘ.)"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Refuted here by an explicit counterexample, checked in Lean (OldestOpen.Listed.MenelausIII.prop12_false). The edition read (Halley 1758) gives no complete proof.
+  year: null
+  note: "In the right triangle ΔEB, tan BE = cos B · tan BΔ, so the foot lies at g(x) = arctan(m tan x) with m = cos B in (0,1). g is strictly convex on [0, 90°] (g'(x) = m/(1 − (1 − m^2) sin^2 x) increases), so the closing ratio claim AE/HK > ΓΔ/ZΘ holds, and the equal-arcs and equal-sums clauses follow from it. The equal-differences clause fails. g' runs from m < 1 up to 1/m > 1, and the graph of g is symmetric under (x, y) → (90° − y, 90° − x). That symmetry swaps an interval's run and rise, so taking ZΘ in the flat part near B and ΓΔ as its mirror image near Γ gives AE = ZΘ and ΓΔ = HK, hence |AE − ΓΔ| = |HK − ZΘ| with ΓΔ < ZΘ. Exact rational counterexample, verified in Lean: B = (0,0,1); A = (80/89, 0, 39/89); Γ = (1680/4181, 3740/4181, 819/4181); Δ, Z, Θ on BΓ at polar distances with sines 2337/2465, 140/221, 39/89; E, H, K their feet. The angle at B is about 65.8°, BΓ ≈ 78.7°, ΓΔ ≈ 7.25° and ZΘ ≈ 13.32°. The other clauses are true: 20,000 random cases gave no counterexample to the ratio claim."
+lean:
+  statement: OldestOpen.Listed.MenelausIII.Prop12
+  resolution: OldestOpen.Listed.MenelausIII.prop12_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: One clause of the proposition fails. Halley's Latin is an 18th-century version made from the Arabic and Hebrew; whether the clause is Menelaus's own is not established.
+other_formalizations: []
+notes: "The enunciation itself states only the equal-arcs clause and 'cetera omnia quae in praecedentibus descripsimus'. The Lean statement follows the exposition, which spells those out, including the clause that fails. The false clause looks like a mechanical copy of the matching clause of III.11. It holds when both intervals lie where g has slope below 1, i.e. sin^2 x < 1/(1 + cos B), but not in general. Halley's scholium already calls these arguments 'curta et imperfecta'. Garbled readings: 'HK' for the base arc in the first clause, and 'ΘZ, KH' in the difference clause. Listed by one reader in December 2026; the attribution has not been checked independently. The Latin was read from a machine-read scan."

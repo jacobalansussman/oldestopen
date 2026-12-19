@@ -1,0 +1,32 @@
+id: ms-3908-p01-steps
+title: "Working: Parallel trapezoid cut by two transversals into stripes of heights 10, 20, 30 rods, first and third …"
+statement: "Each of these steps, as the text states it, holds: (1) (p+q)/2 × 10 = 1 40 [(65/6+55/6)/2*10 = 100] (Fig. 9); (2) (r+s)/2 × 30 = 1 40 [(35/6+5/6)/2*30 = 100] (Fig. 9); (3) (p-q)/10 = (q-r)/20 [(65/6-55/6)/10 = (55/6-35/6)/20] (Fig. 9); (4) (q-r)/20 = (r-s)/30 [(55/6-35/6)/20 = (35/6-5/6)/30] (Fig. 9); (5) p = 10 50 [10+50/60 = 65/6] (Fig. 9); (6) q = 9 10 [9+10/60 = 55/6] (Fig. 9); (7) r = 5 50 [5+50/60 = 35/6] (Fig. 9); (8) s = 50 [50/60 = 5/6] (Fig. 9)."
+kind: yes-no
+date:
+  earliest: -1900
+  latest: -1600
+  note: Composition date of the text (catalog ms-3908). No findspot. CDLI dates the tablet to the Old Babylonian period (c. 1900-1600 BCE). No narrower date has been confirmed for this inventory.
+source:
+  text: ms-3908
+  author: null
+  work: MS 3908, Old Babylonian hand tablet with a trapezoid divided into three stripes
+  locus: MS 3908, trapezoid in three stripes (Friberg 2008, Fig. 9)
+  citation: "MS 3908, Old Babylonian hand tablet with a trapezoid divided into three stripes, MS 3908, trapezoid in three stripes (Friberg 2008, Fig. 9). Edition named in the catalog: Friberg, J. A Remarkable Collection of Babylonian Mathematical Texts. Manuscripts in the Schøyen Collection, Cuneiform Texts I. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2007, §8.1d 'MS 3908. A Trapezoid Divided into Three Stripes', pp. 195-197."
+  witness: The tablet itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Ms3908.r001_steps_true).
+  year: null
+  note: "Problem: Parallel trapezoid cut by two transversals into stripes of heights 10, 20, 30 rods, first and third stripes each 1 40 square rods; find the four parallel lines p,q,r,s."
+lean:
+  statement: OldestOpen.Calc.Ms3908.r001_steps
+  resolution: OldestOpen.Calc.Ms3908.r001_steps_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Unit: rods; values read as 10;50 = 65/6 etc. (stripe area 1 40 = 100 square rods). Equations are Friberg's reconstruction of the problem; the answer is on the tablet. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

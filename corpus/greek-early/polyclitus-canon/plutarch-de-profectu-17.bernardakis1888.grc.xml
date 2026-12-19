@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Πῶς ἄν τις αἴσθοιτο ἑαυτοῦ προκόπτοντος ἐπʼ ἀρετή</title>
+<author>Plutarch</author>
+   <editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+   <name>Angelia Hanhardt</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+   <respStmt>
+      <persName>Sophia Elzie</persName>
+      <orgName>Center for Hellenic Studies</orgName>
+      <resp>CTS conversion</resp>
+   </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg071.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title>Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1888</date>
+</imprint>
+<biblScope unit="volume">1</biblScope>
+</monogr>
+<ref target="https://archive.org/details/in.ernet.dli.2015.43837/page/n441">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+   <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p></cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Sophia Elzie" when="2019-06-20">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg071.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg071.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plutarch, Quomodo quis suos in virtute sentiat profectus (De profectu in virtute), section 17 (Moralia 85e-86a), ending with Polyclitus's saying that the work is hardest when the clay comes to the nail, copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0007/tlg071/tlg0007.tlg071.perseus-grc2.xml; the rest of the essay is omitted. -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg071.perseus-grc2" n="17"><p rend="indent">ἔτι τοίνυν πρόσλαβε τοῖς εἰρημένοις σημεῖον οὐ μικρόν, εἰ βούλει, τὸ μηδὲν ἔτι μικρὸν<note xml:lang="eng" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">μικρὸν</foreign>] Hesiod. OD 361</note> ἡγεῖσθαι τῶν ἐξαμαρτανομένων ἀλλʼ ἐξευλαβεῖσθαι καὶ προσέχειν ἅπασιν. ὥσπερ· γὰρ οἱ τὸ πλουτήσειν ἀπεγνωκότες ἐν οὐδενὶ τίθενται τὰ μικρὰ δαπανήματα, 
+<milestone unit="tlnum" n="25"/> μηδὲν οἰόμενοι ποιήσειν μέγα τὸ μικρῷ τινι προστιθέμενον, ἡ δʼ ἐλπὶς ἐγγυτέρω τοῦ τέλους βαδίζουσα τῷ πλούτῳ συναύξει τὴν φιλοπλουτίαν, οὕτως <pb xml:id="v.1.p.207"/> ἐν τοῖς πρὸς ἀρετὴν πράγμασιν ὁ μὴ πολλὰ συγχωρῶν τῷ <q>τί γὰρ τὸ παρὰ τοῦτο;</q> καὶ <q>νῦν μὲν οὕτως αὖθις δὲ βέλτιον,</q> ἀλλὰ προσέχων ἑκάστῳ κἂν εἰς τὸ σμικρότατον ἡ κακία ποτὲ τῶν ἁμαρτημάτων 
+<milestone unit="tlnum" n="5"/> 
+      <milestone unit="stephpage" xml:id="stephpage-85f" n="85f"/> ἐνδῦσα συγγνώμην πορίζηται δυσανασχετῶν καὶ δυσκολαίνων, δῆλός ἐστιν ἤδη τι καθαρὸν κτώμενος ἑαυτῷ καὶ οὐδʼ ὁπωσοῦν ἀξιῶν ῥυπαίνεσθαι, τὸ δὲ μηδὲν οἴεσθαι κατʼ αἰσχύνην μέγα μηδʼ ἔχειν<note xml:lang="eng" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">μηδ’ ἔχειν</foreign>] <foreign xml:lang="grc">μηδὲ δεινὸν</foreign> R</note> εὐχερεῖς ποιεῖ καὶ ὀλιγώρους πρὸς τὰ μικρά. 
+<milestone unit="tlnum" n="10"/> καὶ γὰρ αἱμασιάν τινα καὶ θριγκὸν οἰκοδομοῦσιν οὐ διαφέρει ξύλον τὸ τυχὸν ἢ λίθον ὑποβαλεῖν χυδαῖον ἢ στήλην ὑποθεῖναι παραπεσοῦσαν ἀπὸ μνήματος, οἷα, ποιοῦσιν οἱ φαῦλοι, πᾶσαν ἐργασίαν καὶ πρᾶξιν ὡς ἔτυχε συμφοροῦντες εἰς ταὐτὸ καὶ 
+<milestone unit="tlnum" n="15"/> 
+<milestone unit="stephpage" xml:id="stephpage-86a" n="86a"/> σωρεύοντες ἀλλʼ οἵ γε προκόπτοντες, οἷς ἤδη, καθάπερ ἱεροῦ τινος οἰκοδομήματος καὶ βασιλικοῦ τοῦ βίου <quote rend="blockquote"> <l> κεκρότηται<note xml:lang="eng" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">κεκρότηται</foreign> Bergk. 1 p. 446</note> χρυσέα κρηπίς,</l></quote> οὐδὲν εἰκῇ προσίενται τῶν γιγνομένων, ἀλλʼ οἷον ἀπὸ στάθμης τοῦ λόγου προσάγουσι καὶ προσαρμόττουσιν ἕκαστον. 
+<milestone unit="tlnum" n="20"/> ὑπὲρ οὗ τὸν Πολύκλειτον οἰόμεθα λέγειν ὡς ἔστι χαλεπώτατον τὸ ἔργον οἷς ἂν<note xml:lang="eng" resp="editor" place="inline" anchored="true"> <foreign xml:lang="grc">οἷς ἂν</foreign>] <foreign xml:lang="grc">ὅταν</foreign> W</note> εἰς ὄνυχα ὁ πηλὸς ἀφίκηται.</p> </div>
+</div>
+</body>
+</text>
+</TEI>

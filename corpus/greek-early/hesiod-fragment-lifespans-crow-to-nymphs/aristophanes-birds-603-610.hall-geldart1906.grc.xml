@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt >
+                <title xml:lang="grc">Ὄρνιθες</title>
+                <author >Aristophanes</author>
+                <editor>F. W. Hall</editor>
+                <editor>W. M. Geldart</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+                <respStmt>
+                    <persName>Aurélien Berra</persName>
+                    <orgName/>
+                    <resp>Digital editor</resp>
+                </respStmt>
+            </titleStmt>
+            <extent/>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" when="1996">Perseus 2.0</date>
+                <idno type="filename">tlg0019.tlg006.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Aristophanes</author>
+                        <title>Aristophanis Comoediae</title>
+                        <editor>F. W. Hall</editor>
+                        <editor>William M. Geldart</editor>
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1906</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/aristophaniscomo01arisuoft/page/n303/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:l[@n='$1'])">
+                <p>This pointer pattern extracts line</p>
+            </cRefPattern>
+             
+        </refsDecl>
+            <refsDecl>
+                <refState unit="line"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure use="@n" match=".//milestone[@unit='card']" delim=":" unit="card" n="chunk"/>
+            <citeStructure unit="line" delim=":" match=".//l" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+
+                <refsDecl xml:id="CTS-card">
+                    <citeStructure match="/TEI/text/body" use="@xml:base">
+                        <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                            use="@n" n="chunk" />
+                    </citeStructure>
+                </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+          <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+            <change when="2023-03-08" who="Lisa Cerrato">EpiDoc and CTS updates: header compliance and line numbering verification; header fixes; restore change log; deal with broken lines; said to speaker</change>
+            <change when="2014-06-09" who="Bridget Almas">Converted from TEI edition at https://github.com/PerseusDL/canonical/blob/master/CTS_XML_TEI/perseus/greekLit/tlg0019/tlg006/tlg0019.tlg006.perseus-grc1.xml Conversion involved: converting speaker tags to said tags, adding line numbers, converting div1 and div2 to divs. </change>
+            <change when="2013-09-13" who="balmas01">reverting texts back to pre_cts_reorg tagged version</change>
+            <change when="2011-09-07" who="rsingh04">adding rend=displayNum to lb tags</change>
+            <change when="2011-01-13" who="gcrane">more refinements making these files SDL compatible</change>
+            <change when="2010-12-25" who="gcrane">base file -- main difference is that this uses LB milestones rather than L tags</change>
+            <change when="2010-06-24" who="gcrane">edits to improve named entities</change>
+            <change when="2010-06-21" who="gcrane">small fixes to Greek errors -- mainly accent issues with the speaker names</change>
+            <change when="2009-10-30" who="lcerrato">fixed typo on 676 confirmed with source</change>
+            <change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection. created separate work directory in texts module to keep hopper files separate from in progress files</change>
+            <change when="2009-09-08" who="lcerrato">fixed typo</change>
+            <change when="2008-12-18" who="lcerrato">fixing typos</change>
+            <change when="2005-08-01" who="packel">removed stray item tags</change>
+            <change when="2005-07-25" who="packel">Converted to XML</change>
+            <change when="2004-09-29" who="amahoney">correct speaker tags, which have the main character's name mis-accented throughout </change>
+            <change when="2004-04-21" who="mimno">added card 1s</change>
+            <change when="2003-10-10" who="lcerrato">removed errant tros on line 837 confirmed by source</change>
+            <change when="2003-09-14" who="amahoney">fix typo in 657, nu for upsilon</change>
+            <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+            <change when="2000-03-06" who="amahoney">remove spurious headers, which mess up short toc</change>
+            <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+           <change when="2000-02-04" who="amahoney">fix author -- not Sophocles!</change>
+            <change when="2000-01-28" who="amahoney">convert to P3</change>
+            <change when="1992-10-01" who="Bill Merrill">Replaced LYRIC Meter= tag with SPEECH Meter=</change>
+            <change when="1992-08" who="Bill Merrill">Refined tagging</change>
+            <change when="1988" who="EM, Scott Ettinger and Roger Travis">Text scanned at U. Chicago in 1988. Basic SGML tagging by Lowell Bowditch</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (hesiod-fragment-lifespans-crow-to-nymphs): Aristophanes, Birds 603-610 (414 BCE), the end of the antepirrheme of the agon: the birds will give men health and three hundred more years of life, 'οὐκ οἶσθ᾽ ὅτι πέντ᾽ ἀνδρῶν γενεὰς ζώει λακέρυζα κορώνη;' (609), echoing the first Hesiodic line. Greek text of F. W. Hall and W. M. Geldart, Aristophanis Comoediae, vol. I (Oxford, 1906). Copied verbatim from PerseusDL canonical-greekLit data/tlg0019/tlg006/tlg0019.tlg006.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, edition div, Agon div, antepirrheme div) are copied from source lines 120, 121, 123, 1219 and 1412; the antepirrheme div is closed in the last line copied, and the closing tags of the Agon div, edition div, body, text and TEI were added, so the excerpt is well-formed. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" type="edition" xml:lang="grc"> 
+<div type="textpart" subtype="Agon"> 
+<div type="textpart" subtype="antepirrheme"> 
+<!-- source lines 1514-1537 -->
+<sp><speaker>Ἔποψ</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="603">πῶς δʼ ὑγιείαν δώσουσʼ αὐτοῖς, οὖσαν παρὰ τοῖσι θεοῖσιν;</l> </sp> 
+
+<sp><speaker>Πισθέταιρος</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="604">ἢν εὖ πράττωσʼ, οὐχ ὑγιεία μεγάλη τοῦτʼ ἐστί; σάφʼ ἴσθι,</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="605">ὡς ἄνθρωπός γε κακῶς πράττων ἀτεχνῶς οὐδεὶς ὑγιαίνει.</l> </sp> 
+
+<sp><speaker>Ἔποψ</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="606">πῶς δʼ ἐς γῆράς ποτʼ ἀφίξονται; καὶ γὰρ τοῦτʼ ἔστʼ ἐν Ὀλύμπῳ·</l> 
+    <l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="607" part="I">ἢ παιδάριʼ ὄντʼ ἀποθνῄσκειν δεῖ;</l> </sp> 
+
+<sp><speaker>Πισθέταιρος</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="607b" part="F">μὰ Δίʼ ἀλλὰ τριακόσιʼ αὐτοῖς</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="608" part="I">ἔτι προσθήσουσʼ ὄρνιθες ἔτη.</l> </sp> 
+
+<sp><speaker>Ἔποψ</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="608b" part="M">παρὰ τοῦ;</l> </sp> 
+
+<sp><speaker>Πισθέταιρος</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="608c" part="F">παρʼ ὅτου; παρʼ ἑαυτῶν.</l> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="609">οὐκ οἶσθʼ ὅτι πέντʼ ἀνδρῶν γενεὰς ζώει λακέρυζα κορώνη;</l> </sp> 
+
+<sp><speaker>Ἐυελπίδης</speaker>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg006.perseus-grc2" n="610">αἰβοῖ πολλῷ κρείττους οὗτοι τοῦ Διὸς ἡμῖν βασιλεύειν. </l> </sp> </div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,51 @@
+id: archimedes-lost-mechanical-works-supports-three
+title: With a third column, does each column bear half of each adjacent part, continuous or broken, the middle bearing half the whole?
+statement: "Beam [0,L] of weight W on columns at 0,e,L: broken, each part on its two columns puts half its weight on each; and continuous, any nonnegative equilibrium loads are We/(2L), W/2, W(L-e)/(2L). Refuted (the continuous beam is statically indeterminate)."
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-lost-mechanical-works). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-lost-mechanical-works
+  author: Archimedes of Syracuse
+  work: Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports)
+  locus: Heron Mech. I.26 (Nix-Schmidt p. 72)
+  citation: "Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports), Heron Mech. I.26 (Nix-Schmidt p. 72). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878. Read in nix-schmidt-1900-heron-opera-vol2-1.pdf.txt."
+  witness: "Archimedes's own citations (Method, Lemma 10; On Floating Bodies II.2: 'proved in the Equilibriums'); Heron, Mechanics I.24, I.25, I.32 (1st century CE, Arabic version; I.24 cites Archimedes on centres of gravity and his 'Schriften über das Gleichgewicht', Nix pp. 62-64); Pappus, Collection VIII (c. 320 CE, p. 1068 Hultsch); Simplicius on Aristotle's De caelo (6th century)."
+  original: |-
+    Teil we jede der beiden Säulen wy, εξ mit seinem halben
+
+    Fig. 18.
+
+    Gewichte und der Teil εβ jede der beiden Säulen eg, 6d
+    mit seinem halben Gewichte trifft, weil es keinen Unter-
+    schied für das, was die Säulen trifft, macht, ob der darauf-
+    gelegte Gegenstand zusammenhängend oder unterbrochen
+    ist; denn mag er zusammenhängend oder unterbrochen
+    sein, er ruht ganz auf der Säule Auf die Säule εξ
+    kommt also die Hälfte des Gewichtes von eß und die
+    Hälfte des Gewichtes von we, d. i. die Hälfte des ganzen
+  translation: Let there be a third column εζ dividing the distance arbitrarily; we want to know how much of the load comes on each. Dividing the load at ε, the part αε bears on each of αγ, εζ with half its weight and the part εβ on each of εζ, βδ with half its weight, because it makes no difference for what bears on the columns whether the object laid on them is continuous or broken. So on εζ comes half of εβ and half of αε, i.e. half the whole weight αβ.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: for a continuous rigid beam on three supports the reactions are not determined this way (statically indeterminate; continuity matters) Checked in Lean (OldestOpen.Listed.r3u08.c32_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c32
+  resolution: OldestOpen.Listed.r3u08.c32_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: for a continuous beam equilibrium does not fix the loads (L=2, e=1, W=4: loads 1/2, 3, 1/2 also balance, Heron's are 1, 2, 1); an elastic beam on three equal-spaced supports puts 5/8 on the middle. The broken case is true. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main also states the broken-beam clause that the source gives as its reason ('it makes no difference whether continuous or broken') (R10); blind states only the continuous conclusion. A fresh independent statement is still needed."

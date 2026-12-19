@@ -1,0 +1,50 @@
+id: hero-metrica-ii-6b
+title: Is the frustum of a triangular pyramid the triangle on the half-sums of the sides plus 1/12 of the triangle on their differences, times the height?
+statement: A frustum of a triangular pyramid cut parallel at ratio k has volume height × (Heron area of the triangle on half-sums of corresponding sides + 1/12 of that on the differences).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: II.6
+  citation: "Hero of Alexandria, Metrica, II.6. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ἐστιν ἡ ΛΓ. ἐπεὶ οὖν τὸ στερεὸν τῆς κολούρου πυραμίδος
+    σύγκειται ἔκ τε τοῦ πρίσματος τοῦ τὴν βάσιν
+    μὲν ἔχοντος τὸ ΑΗΝΞ παραλληλόγραμμον, κορυφὴν
+    δὲ τὴν ∠Ε εὐθεῖαν, καὶ τοῦ πρίσματος, οὗ βάσις μέν
+
+    ἐστι τὸ ΜΝΘΓ παραλληλόγραμμον, κορυφὴ δὲ ἡ ΕΖ
+    εὐθεῖα, καὶ ἑτέρου πρίσματος, οὗ βάσις μέν ἐστι τὸ
+    ΜΝΞ τρίγωνον, κορυφὴ δὲ τὸ ∠ΕΖ, καὶ ἔτι τῆς
+    πυραμίδος, ἧς βάσις τὸ ΒΗΘ τρίγωνον, κορυφὴ δὲ
+    τὸ Ε σημεῖον· ἀλλὰ τῶν μὲν πρισμάτων, ὧν βάσις
+
+    ἐστὶ τὰ ΑΗΝΞ ΝΘΓΜ παραλληλόγραμμα, ὕψος δὲ
+    τὸ αὐτὸ τῇ πυραμίδι τὸ στερεόν ἐστιν τὸ ἐμβαδὸν
+    τοῦ ΝΜΘΓ παραλληλογράμμου ἐπὶ τὴν κάθετον, τοῦ
+    δὲ πρίσματος, οὗ βάσις μέν ἐστι τὸ ΜΝΞ τρίγωνον,
+    κορυφὴ δὲ τὸ ∠ΕΖ, τὸ στερεόν ἐστι τὸ ΜΝΞ τρίγωνον
+
+    ἐπὶ τὴν κάθετον, τῆς δὲ πυραμ …
+  translation: Since the solid of the frustum of the pyramid is composed of the prisms on the parallelograms AHNΞ, NΘCM, the prism on the triangle MNΞ and the pyramid on the triangle BHΘ with apex E ... the solid of the frustum is the area of the triangle ΞΛC together with the twelfth part of the triangle BHΘ, multiplied by the perpendicular.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; equivalent to h/3 (A + sqrt(Aa) + a)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u35.c42
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Triangle areas are given by Heron's rule from their sides. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same content; main uses Heron's formula, blind triangles with those sides; conversion needs existence of such triangles plus Heron. A fresh independent statement is still needed."

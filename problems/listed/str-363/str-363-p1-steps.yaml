@@ -1,0 +1,32 @@
+id: "str-363-p1-steps"
+title: "Working: The areas of 2 squares sum to 16,40; one side is 2/3 of the other, and 10 is taken from the small …"
+statement: "Each of these steps, as the text states it, holds: (1) 10 DU7.DU7 1.40 [10^2 = 100] (obv. 3); (2) 1.40 i-na 16.40 ZI-ma 15 [1000 - 100 = 900] (obv. 3-4); (3) 1 DU7.DU7-ma 1 [1^2 = 1] (obv. 4); (4) 40 DU7.DU7-ma 26.40 [(40/60)^2 = 26/60 + 40/3600] (obv. 4); (5) 1 u3 26.40 GAR.GAR-ma 1.26.40 [1 + 26/60 + 40/3600 = (1 + 26/60 + 40/3600)] (obv. 5); (6) 1.26.40 a-na 15 NIM 21.40 [(1 + 26/60 + 40/3600) * 900 = 1300] (obv. 5-6); (7) 40 a-na 10 NIM-ma 6.40 [40/60 * 10 = 6 + 40/60] (obv. 6); (8) 6.40 DU7.DU7-ma 44.26.40 [(6 + 40/60)^2 = 44 + 26/60 + 40/3600] (obv. 7); (9) 44.26.40 a-na 21.40 DAH-ma 22.24.26.40 [44 + 26/60 + 40/3600 + 1300 = 1344 + 26/60 + 40/3600] (obv. 7-8); (10) 22.24.26.40-E 36.40 IB.SI8 [sqrt(1344 + 26/60 + 40/3600) = 36 + 40/60] (obv. 9); (11) 6.40 ... a-na 36.40 DAH-ma 43.20 [6 + 40/60 + 36 + 40/60 = 43 + 20/60] (obv. 9-10); (12) mi-nam a-na 1.26.40 ... 43.20 ... 30 [(1 + 26/60 + 40/3600) * 30 = 43 + 20/60] (obv. 10-11); (13) 30 a-na 1 NIM-ma 30 [30 * 1 = 30] (obv. 11); (14) 30 a-na 40 NIM-ma 20 [30 * 40/60 = 20] (obv. 12); (15) 10 i-na 20 ZI-ma 10 [20 - 10 = 10] (obv. 12)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog str-363). No findspot. CDLI dates the tablet to the Old Babylonian period and attributes it, marked uncertain, to Uruk. No narrower date has been confirmed for this inventory."
+source:
+  text: "str-363"
+  author: null
+  work: "Str 363, Old Babylonian problem text in Strasbourg"
+  locus: "obv. 1-12"
+  citation: "Str 363, Old Babylonian problem text in Strasbourg, obv. 1-12. Edition named in the catalog: Frank, C. Straßburger Keilschrifttexte in sumerischer und babylonischer Sprache. Schriften der Straßburger Wissenschaftlichen Gesellschaft in Heidelberg, Neue Folge 9. Berlin & Leipzig: de Gruyter, 1928. No. 7."
+  witness: "The tablet itself."
+  original: "o 1. A.ŠÀ 2 ÍB.SI₈ GAR.GAR-ma 16.40 ÍB.SI₈ 2/3 ÍB.SI₈\no 2. 10 i-na ÍB.SI₈ TUR BA.ZI ÍB.SI₈ EN.NAM ZA.E KÌ.DA.ZU.DÈ\no 3. 10 DU₇.DU₇ 1.40 IN.SUM 1.40 i-na 16.40 ZI-ma\no 4. 15 IN.SUM 1 DU₇.DU₇-ma 1 IN.SUM 40 DU₇.DU₇-ma 26.40\no 5. 1 ù 26.40 GAR.GAR-ma 1.26.40 IN.SUM 1.26.40 a-na 15 NIM\no 6. 21.40 IN.SUM 40 a-na 10 NIM-ma 6.40 IN.SUM\no 7. 6.40 DU₇.DU₇-ma 44.26.40 IN.SUM 44.26.40\no 8. a-na 21.40 DAḪ-ma 22.24.26.40 IN.SUM\no 9. 22.24.26.40-E 36.40 ÍB.SI₈ 6.40 ša tu-uš-ta-ki-lu\no 10. a-na 36.40 DAḪ-ma 43.20 IN.SUM mi-nam a-na 1.26.40 ḪÉ.GAR\no 11. ša 43.20 IN.SUM 30 šu-ku-un 30 a-na 1 NIM-ma 30 ÍB.SI₈ GU.LA\no 12. 30 a-na 40 NIM-ma 20 IN.SUM 10 i-na 20 ZI-ma 10 ÍB.SI₈ TUR.RA"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Str363.r001_steps_true)."
+  year: null
+  note: "Problem: The areas of 2 squares sum to 16,40; one side is 2/3 of the other, and 10 is taken from the small side. What are the sides? Answer: large 30, small 10."
+lean:
+  statement: "OldestOpen.Calc.Str363.r001_steps"
+  resolution: "OldestOpen.Calc.Str363.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "absolute values as the translation gives Listed by one reader in December 2026; the attribution and the status have not been checked independently."

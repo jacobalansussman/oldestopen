@@ -1,0 +1,65 @@
+id: bm-13901-24-problem
+title: Which three squares have areas summing to 0;29 10, the second side two-thirds of the first and 0;05 rods, the third half the second and 0;02 30 rods?
+statement: |
+  Three squares with sides c1, c2, c3: the areas added together make 0;29 10 (= 35/72); one side is two-thirds of the
+  other and 0;05 (= 1/12) rods, c2 = (2/3)c1 + 0;05; and half of that side and 0;02 30 (= 1/24) rods,
+  c3 = (1/2)c2 + 0;02 30. Find the sides. As formalized: exactly one triple of positive rational numbers
+  (c1, c2, c3) has c1² + c2² + c3² = 35/72, c2 = (2/3)c1 + 1/12 and c3 = (1/2)c2 + 1/24, namely c1 = 0;30 (= 1/2),
+  c2 = 0;25 (= 5/12), c3 = 0;15 (= 1/4).
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 24, rev. ii 12'-14'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. ii 12'-14' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r ii 12'. A.ŠA₃ ša-la-aš mi-it-⸢ha-ra⸣-ti-⸢ia⸣ ak-mur-ma 29.10
+    r ii 13'. ⸢mi-it⸣-har-tum ši-ni-pa-a-at [mi-it]-har-⸢tim⸣ u₃ 5 NINDA
+    r ii 14'. [mi]-⸢ši-il₅ mi⸣-it-har-tim u₃ 2.[30 NINDA 1] u₃ [40] u₃ 20
+  translation: |
+    I summed the areas of my three square-sides and (it was) 0;29 10.
+    A square-side is (equal to) two-thirds of the (other) square-side and 0;05 rods,
+    (which is equal to) half the (third) square-side and 0;02 [30] rods. You write down 1 and 0;40 and 0;20 <and>
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The scribe gives the total and the two relations in his own idiom: "a square-side is two-thirds of the
+    square-side and 0;05 rods, half of the square-side and 0;02 30 rods". The words leave unsaid which side each
+    relation links; the procedure fixes them as a chain (the second side is 0;40 times the first plus 0;05, l.e. 4;
+    the third is half the second plus 0;02 30, l.e. 5), with the coefficients 1, 0;40, 0;20 written in rev. ii 14'.
+    Robson's gloss "(which is equal to) half the (third) square-side" would make one side equal both expressions,
+    which needs the coefficient 1;20 where the text writes 20 and which the text's own answer does not satisfy; it is
+    a careless gloss, not a competing reading. "Find the sides" is implicit in the problem format.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P24Problem_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    Substituting the chain into the sum gives a quadratic in c1 with roots 1/2 and −17/28; only c1 = 1/2 gives
+    positive sides, c2 = 5/12, c3 = 1/4. The tablet's procedure reaches the same sides, though not by a valid method
+    (bm-13901-24-steps). No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P24Problem
+  resolution: OldestOpen.BM13901.P24Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;29 10 = 35/72, 0;05 = 1/12, 0;02 30 = 1/24.
+
+  Restored by the editor: [mi-it] of the second "square-side" (rev. ii 13'), [mi] of "half" and the 30 of 0;02 30
+  (2.[30], rev. ii 14'); several other signs are damaged but read. The 2.30 is preserved in the procedure (rev. ii
+  15', 16', 22'). Rev. ii 14' goes on into the procedure ("You write down 1 and 0;40 and 0;20"); its supplied <and> is
+  Robson's and is not relied on here. Positivity excludes the other root, c1 = −17/28.

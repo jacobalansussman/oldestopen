@@ -1,0 +1,48 @@
+id: euclid-i-prop-33
+title: Are the straight lines joining equal and parallel straight lines on the same sides themselves equal and parallel?
+statement: |
+  Let AB and CD be equal and parallel straight lines: AB equals CD, and the line AB is parallel to the line CD and
+  different from it. Join their ends on the same sides, A to C and B to D, so that B and D lie on the same side of
+  the line AC. Then AC and BD are equal, and the line AC is parallel to the line BD and different from it, so the
+  two never meet.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.33"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 33, enunciation, ll. 1-3 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.33); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.33."
+  witness: null
+  original: |
+    αἱ τὰς ἴσας τε καὶ παραλλήλους ἐπὶ τὰ αὐτὰ μέρη ἐπιζευγνύουσαι εὐθεῖαι καὶ αὐταὶ ἴσαι τε καὶ παράλληλοί εἰσιν.
+  translation: |
+    The straight lines joining equal and parallel straight lines (at the extremities which are) in the same
+    directions (respectively) are themselves also equal and parallel.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The Greek says only that the lines joining equal and parallel lines "on the same sides" (ἐπὶ τὰ αὐτὰ μέρη) are
+    themselves equal and parallel. Reading this as joining A to C and B to D, with B and D on the same side of AC
+    (so the joins do not cross), is the natural reading of Euclid's phrase; the words do not say which ends are
+    joined. Heath's words in parentheses in the translation are his own additions.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.33, by I.29, I.4 and I.27 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid joins BC
+    and uses I.29, I.4 and I.27; that A and D lie on opposite sides of BC, which I.29 needs, is taken from the
+    figure (it follows from the hypothesis). The Lean proof is vector algebra: the hypotheses force D − C = B − A.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop33
+  resolution: OldestOpen.Euclid.BookI.Prop33_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heath's "(at the extremities which are)" and "(respectively)" are not in the Greek. "Parallel" is Mathlib's ∥
+  together with "different lines", which for lines in the plane is Def. 23.

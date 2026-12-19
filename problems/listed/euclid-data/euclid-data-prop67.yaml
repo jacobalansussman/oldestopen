@@ -1,0 +1,36 @@
+id: euclid-data-prop67
+title: If a triangle has a given angle, does the excess of the square on the two sides about it taken together over the square on the third side have a given ratio to the triangle?
+statement: "For two triangles with the same angle at A, ((AB + AC)^2 - BC^2) : area is the same."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 67 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 67 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν τρίγωνον δεδομένην ἔχῃ γωνίαν, ᾧ μεῖζον
+    δύνανται αἱ τὴν δεδομένην γωνίαν περιέχουσαι πλευραὶ
+    ὡς μία τοῦ ἀπὸ τῆς λοιπῆς, ἐκεῖνο τὸ χωρίον πρὸς τὸ
+    τρίγωνον λόγον ἕξει δεδομένον.
+  translation: If a triangle have a given angle, the area by which the square on the sides containing the given angle, taken as one, is greater than the square on the remaining side will have to the triangle a given ratio.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 67 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c36_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c36
+  resolution: OldestOpen.Listed.r2u03.c36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r2u03.c36_equiv)."

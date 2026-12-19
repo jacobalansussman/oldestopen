@@ -1,0 +1,45 @@
+id: apollonius-on-unordered-irrationals-a06
+title: Is the remainder irrational when a rational line commensurable in square only is subtracted, and again from the annex?
+statement: If a > b > c are rational lines, a and b commensurable in square only, and b and c commensurable in square only, then a - b and b - c are both irrational.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-on-unordered-irrationals). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-on-unordered-irrationals
+  author: Apollonius of Perga
+  work: Apollonius of Perga, On Unordered Irrationals (lost)
+  locus: Pappus, Comm. X, book I (Woepcke p. 43, §11)
+  citation: "Apollonius of Perga, On Unordered Irrationals (lost), Pappus, Comm. X, book I (Woepcke p. 43, §11). Edition named in the catalog: Woepcke, F. Essai d'une restitution de travaux perdus d'Apollonius sur les quantités irrationnelles, d'après des indications tirées d'un manuscrit arabe. Paris, 1856 (the Arabic text was also printed anonymously by Woepcke, Paris, c. 1855)."
+  witness: Pappus's commentary on Euclid X (c. 320 CE), preserved in Arabic and translated by Woepcke (1856); a scholium to Euclid X.1 extracted from Pappus; Proclus, In Euclidem (5th century). The dates are Pappus's.
+  original: |-
+    * De méme, il n'est pas nécessaire que, dans les lignes irration-
+    nelles formées au moyen de la soustraction, nous nous bornions
+    à n'y faire qu'une seule soustraction, de maniére à obtenir l'apo-
+    tome, ou le premier apotome de la médiale, ou le second apo-
+    tome de la médiale, ou la mineure, ou la droite qui fait avec une
+    surface rationnelle un tout médial, ou celle qui fait avec une sur-
+    face mediale un tout medial; mais nous pourrons y effectuer deux -
+    ou trois ou quatre soustractions. 5
+
+    « Lorsque nous faisons cela, nous démontrons, d'une maniére
+    analogue ἃ ce qui précéde, que les lignes restantes sont irration-
+    nelles, et que chacune d'elles est une des lignes formées par sous-
+    traction. …
+  translation: "Likewise in the irrationals formed by subtraction we need not stop at one subtraction ... we can make two, three or four subtractions; when we do this we show as before that the remaining lines are irrational: if from a rational line we subtract another rational line commensurable with the whole in square, we obtain an apotome; and if from the subtracted rational line, the annex, we subtract another rational line commensurable with it in square, we obtain an apotome."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements X.73 applied repeatedly Checked in Lean (OldestOpen.Listed.r3u23.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u23.c14
+  resolution: OldestOpen.Listed.r3u23.c14_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Elements X.73 applied twice; 'commensurable in square' read as 'only' (as in the definition of the apotome). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u23.Fidelity.c14_equiv)."

@@ -1,0 +1,32 @@
+id: archimedes-sand-reckoner-s24
+title: Is the diameter of every circle less than a third of the perimeter of every inscribed equilateral polygon with more angles than the hexagon?
+statement: For every circle of centre c, radius r > 0, every starting angle theta_0 and every n > 6, the diameter 2r is less than one third of the perimeter of the regular n-gon inscribed with vertices at theta_0 + 2 pi i/n.
+kind: yes-no
+date:
+  earliest: -240
+  latest: -216
+  note: Composition date of the text (catalog archimedes-sand-reckoner). Addressed to Gelon, son and co-ruler of Hieron II of Syracuse, who died in 216 BCE; it refers to Aristarchus's heliocentric book. Heath counts it among Archimedes's later works.
+source:
+  text: archimedes-sand-reckoner
+  author: Archimedes of Syracuse
+  work: Archimedes, The Sand-Reckoner
+  locus: ch. 2, p. 144
+  citation: "Archimedes, The Sand-Reckoner, ch. 2, p. 144. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913."
+  witness: Copies of the lost 9th-century Codex A, the oldest being Venice, Marc. gr. 305 (1449-1472). It is not among the works in the Archimedes Palimpsest.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: hexagon perimeter = 3 diameters; more sides give larger perimeter Checked in Lean (OldestOpen.Listed.r3u08.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c15
+  resolution: OldestOpen.Listed.r3u08.c15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. An equilateral polygon inscribed in a circle is regular. Proof: n sin(pi/n) > 3 for n > 6 by concavity of sin. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u08.Fid.c15_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

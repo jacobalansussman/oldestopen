@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader> 
+		<fileDesc> 
+			<titleStmt> 
+				<title xml:lang="lat">De Medicina</title> 
+				<author>Celsus</author> 
+				<editor role="translator">Walter George Spencer</editor> 
+				<funder>National Library of Medicine History of Medicine Division</funder> 
+			</titleStmt> 
+			<publicationStmt> 
+				<publisher>Cultural Heritage Language Technologies</publisher> 
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date>June 1, 2005</date> 
+			</publicationStmt> 
+			<notesStmt>
+				<note type="release">Republished in Perseus Digital Library. <date>2009-10-07</date>
+				</note>
+			</notesStmt>
+			<sourceDesc> 
+				<biblStruct> 
+					<monogr>
+						<title xml:lang="lat">De Medicina</title>
+						<author>Celsus</author> 
+						<editor>Walter George Spencer</editor> 
+						<edition>Reprint</edition>
+						<imprint>
+							<pubPlace>Cambridge, Massachusetts</pubPlace> 
+							<publisher>Harvard University Press</publisher> 
+							<date>1935-1938</date>
+							<date type="reprint">1971</date> 
+						</imprint> 
+					</monogr> 
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc> 
+		<encodingDesc> 
+			<editorialDecl> 
+				<correction status="high">
+					<p>Data Entry</p> 
+				</correction> 
+			</editorialDecl>
+			
+			<refsDecl> 
+				<refState unit="book"/>
+				<refState unit="chapter" n="chunk"/>
+			</refsDecl> 
+			<refsDecl> 
+				<refState unit="page"/> 
+			</refsDecl> 
+	         <refsDecl n="CTS">
+	            <cRefPattern n="chapter"
+	                         matchPattern="(\w+).(\w+)"
+	                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+	                <p>This pointer pattern extracts book and chapter</p>
+	            </cRefPattern>
+	            <cRefPattern n="book"
+	                         matchPattern="(\w+)"
+	                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+	                <p>This pointer pattern extracts book</p>
+	            </cRefPattern>
+	        </refsDecl>
+				<refsDecl xml:id="CTS">
+				  <citeStructure match="/TEI/text/body" use="@xml:base">
+				    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+				      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+				    </citeStructure>
+				  </citeStructure>
+				</refsDecl>
+</encodingDesc>
+		
+		<profileDesc> 
+			<langUsage> 
+				<language ident="eng">English</language> 
+				<language ident="grc">Greek</language> 
+			</langUsage> 
+		</profileDesc> 
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2016-11-16" who="Thibault Clerice">CapiTainS, Epidoc, Bump</change>
+		</revisionDesc>
+	</teiHeader> 
+	
+	<text xml:lang="eng"> <body xml:base="urn:cts:latinLit:phi0836.phi002.perseus-eng2"> 
+		<div type="translation" xml:lang="eng">	
+		<div type="textpart" subtype="book" n="5"><head>Book V</head>
+			<!-- Excerpt for Oldest Open: Spencer translation of De medicina V.16, V.17 and the start of V.18 (= Latin V.18.1-2). Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+			<div type="textpart" subtype="chapter" n="16">
+				<p>16   The following cleanses the skin: honey, but better if mixed with galls or bitter vetch or lentil or horehound or iris or rue or soda or verdigris.
+				</p>
+			</div>
+			<div type="textpart" subtype="chapter" n="17">
+				<p>17   The powers of medicaments when unmixed having been set out, we have to say how how they may be mixed together, and what are the compositions so made. Now they are mixed in various ways and there is no limit to this, since some simples may be omitted, others added, and when the same ingredients are used the proportion of their weights may be changed. Hence though there are not so very many substances having medicinal powers, there are innumerable kinds of mixtures; and, even if all of them could be included, yet this would be needless. For the same effects are produced by but a few compositions, and to vary these is easy to anyone who knows their powers. Therefore I shall content myself with those I have heard of as the best known. Now in this book I will set forth those compositions which may have been required in the previous treatments or which pertain to those treatment with which I am going shortly to mention here, so that I may bring together at the same time compositions which are more generally used: those that are applicable to a particular disease, or even to a few, I shall mention in their appropriate places. But I wish to make clear in advance that our uncia has the weight<pb n="p.15"/>  of seven denarii, next that I divide one denarius by weight into six parts, namely, sextantes; so that I have in the sextans of a denarius the same weight as the Greeks have in what they call an obolus. That being reduced to our weight, takes the obolus a little more than half a scripulus. </p>
+				<p>Now emollients and plasters and pastils which the Greeks call trochiscoi, whilst they have much in common, differ in this, that emollients are made chiefly from essences of flowers and even from their shoots, plasters and pastils rather from certain metallic materials: again, the emollients if crushed become quite soft enough; for they are applied over intact skin; the materials out of which plasters and pastils are made are rubbed together laboriously in order that they may not irritate wounds when they are applied to them. But between a plaster and a pastil there is this difference: a plaster must contain some liquefied ingredient, in a pastil only dry materials are used, combined together by a little fluid. Then a plaster is made in this way: dry medicaments<pb n="p.17"/> are rubbed down separately, then when they have been mixed, either vinegar is dropped in or any other liquid free from fat that is at hand, and these ingredients are rubbed together again. The materials capable of being liquefied are melted all together over the fire, and if there is to be any admixing of oil, it is then poured in. A dry ingredient is even sometimes boiled in oil beforehand: when what should be done separately has been accomplished, all are mixed together. But the making of pastils, on the other hand, is this: dry medicaments  which have been rubbed together are mixed by the aid of a liquid free from fat, such as wine or vinegar and the mixture is dried again, and when required for use, dissolved in a liquid of the same kind. Further, a plaster is laid on, a pastil is smeared on, or is mixed with something softer such as a cerate.
+				</p>
+			</div>
+			<div type="textpart" subtype="chapter" n="18">
+				<p>18 Premising the above, I will speak first of emollients, almost all of which were invented, not for the purpose of cooling but for heating. There is, however, one kind which can cool, being suitable for hot podagras. It is a cupful of oak-galls, unripe or otherwise, coriander seed, hemlock, dried poppy-tears, and gum, of each 63 cc.; of washed cerate called by the Greeks <foreign xml:lang="grc">πεπλυμένον</foreign>, 168 grams.</p>
+				<p>Almost all the rest are heating. But some disperse the diseased matter, some extract it and are called epispastic; most are designed rather for particular parts of the body.</p>
+				<p> If diseased matter has to be extracted, as in the case of a dropsy, pleurisy, incipient abscession, also in cases of moderate suppuration, the following emollient is suitable which contains: dried resin, soda, ammoniacum, galbanum, 336 grams, each, wax 336 grams. Or that one which contains: scrapings of verdigris and frankincense, each 8 grams, ammoniac salt 24 grams, copper scales, wax, each 32 grams, dried resin 48 grams, 42 cc of vinegar. Cumin meal with soap-wort and honey serves the same purpose.</p>
+			</div>
+		</div>
+	</div>
+	</body>
+	</text>
+</TEI>

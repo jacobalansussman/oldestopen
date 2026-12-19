@@ -1,0 +1,37 @@
+id: diophantus-arithmetica-ii-10-rule
+title: In II.10, does any added number whose square is less than the difference solve the problem?
+statement: For positive rationals D, k with k^2 < D there is a positive rational x with (x+k)^2 - x^2 = D.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: II.10
+  citation: "Diophantus of Alexandria, Arithmetica, II.10. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Ponatur alterius radix esse x, alterius radix x
+    plus quotlibet unitatibus, dummodo harum quadratus
+    non superet datam differentiam [neque isti aequalis
+    sit]; ita enim, una specie uni speciei relicta aequali,
+    expedietur problema. Sit z + 3.
+  translation: Let the root of one be x, of the other x plus any number of units, provided their square does not exceed the given difference [nor equal it]; for thus, one species being left equal to one, the problem will be solved.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (x+k)^2 - x^2 = 2kx + k^2 = D gives positive x iff k^2 < D Checked in Lean (OldestOpen.Listed.r4u09.c03_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c03
+  resolution: OldestOpen.Listed.r4u09.c03_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The bracketed 'nor equal' (doubted by Tannery) is kept: strict inequality. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u09.c03_equiv)."

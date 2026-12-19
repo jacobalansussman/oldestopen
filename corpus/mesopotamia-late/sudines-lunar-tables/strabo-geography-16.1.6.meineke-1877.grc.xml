@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Γεωγραφικά</title>
+                <author>Strabo</author>
+                <editor>August Meinecke</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+                </titleStmt>
+            <extent>About 100Kb</extent> 
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Strabo</author>
+                        <title xml:lang="lat">Strabonis Geographica</title>
+                        <editor>August Meinecke</editor>
+                        <imprint>
+                            <pubPlace>Leipzig</pubPlace>
+                            <publisher>Teubner</publisher>
+                            <date>1877</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/bub_gb_MvoHAAAAQAAJ/page/n5/mode/2up">Internet Archive</ref><!-- Volume 1 -->
+                    <ref target="https://archive.org/details/strabonisgeogra01meingoog/page/n5/mode/2up">Internet Archive</ref><!-- Volume 2 -->
+                    <ref target="https://archive.org/details/strabonisgeogra06stragoog/page/n6/mode/2up">Internet Archive</ref><!-- Volume 3 -->
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section"
+                    matchPattern="(\w+).(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book and chapter and section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter"
+                    matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book"
+                    matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book</p>
+                </cRefPattern>
+            </refsDecl>
+
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2018-04-25" who="Lisa Cerrato">EpiDoc and CTS conversion; cleanup markup</change>
+            <change when="2016-10-03" who="Lisa Cerrato">converted beta code to Unicode; clean up Latin; removed some entities</change>
+            <change when="1993-07-01" who="various">GRC Books 1-5, WPM Books 6-9, JN Books 10-14, GRC Books 16-17. Tagged in conformance with Prose.g dtd.</change>
+          </revisionDesc>
+
+    </teiHeader>
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0099.tlg001.perseus-grc2"> 
+<!-- Oldest Open excerpt (sudines-lunar-tables): Strabo, Geography 16.1.6 (Kidenas, Naburianos and Sudines named among the Chaldean astronomers), copied verbatim from Perseus canonical-greekLit tlg0099.tlg001.perseus-grc2.xml (Meineke, Teubner 1877): lines 1-100 (teiHeader and wrapper), the edition div opening (line 101 without its page-break tag p.1), the book 16 and chapter 1 div openings (lines 1594-1595) and the section div (line 1601); the rest of the work is omitted. -->
+<div n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" n="16"> 
+<div type="textpart" subtype="chapter" n="1"> 
+<div type="textpart" subtype="section" n="6"><p rend="align(indent)">Ἀφώριστο δʼ ἐν τῇ Βαβυλῶνι κατοικία τοῖς ἐπιχωρίοις φιλοσόφοις τοῖς Χαλδαίοις προσαγορευομένοις, οἳ περὶ ἀστρονομίαν εἰσὶ τὸ πλέον· προσποιοῦνται δέ τινες καὶ γενεθλιαλογεῖν, οὓς οὐκ ἀποδέχονται οἱ ἕτεροι. ἔστι δὲ καὶ φῦλόν τι τὸ τῶν Χαλδαίων καὶ χώρα τῆς Βαβυλωνίας ὑπʼ ἐκείνων οἰκουμένη, πλησιάζουσα καὶ τοῖς Ἄραψι καὶ τῇ κατὰ Πέρσας λεγομένῃ θαλάττῃ. ἔστι δὲ καὶ τῶν Χαλδαίων τῶν ἀστρονομικῶν γένη πλείω· καὶ γὰρ Ὀρχηνοί τινες προσαγορεύονται καὶ Βορσιππηνοὶ καὶ ἄλλοι πλείους ὡς ἂν κατὰ αἱρέσεις ἄλλα καὶ ἄλλα νέμοντες περὶ τῶν αὐτῶν δόγματα. μέμνηνται δὲ καὶ τῶν ἀνδρῶν ἐνίων οἱ μαθηματικοί, καθάπερ Κιδηνᾶ τε καὶ Ναβουριανοῦ καὶ Σουδίνου· καὶ Σέλευκος δʼ ὁ ἀπὸ τῆς Σελευκείας Χαλδαῖός ἐστι καὶ ἄλλοι πλείους ἀξιόλογοι ἄνδρες.</p></div> 
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

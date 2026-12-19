@@ -1,0 +1,37 @@
+id: thales-geometrical-testimonia-semicircle
+title: Is a triangle inscribed in a semicircle right-angled?
+statement: In every circle (centre o, through p, o != p) one can construct with straightedge and compass from o and p three points on the circle, not on a line, forming a triangle right-angled at its first vertex.
+kind: construction
+date:
+  earliest: -600
+  latest: -546
+  note: Composition date of the text (catalog thales-geometrical-testimonia). Thales is dated by his prediction of the solar eclipse of 585 BCE (Herodotus I.74); Apollodorus put his life at c. 624-547 BCE. Whether he wrote anything is doubtful, so the range is that of his activity.
+source:
+  text: thales-geometrical-testimonia
+  author: Thales of Miletus
+  work: Thales of Miletus, geometrical theorems and measurements (testimonia)
+  locus: Diogenes Laertius I.24
+  citation: "Thales of Miletus, geometrical theorems and measurements (testimonia), Diogenes Laertius I.24. Edition named in the catalog: Diels, H. and Kranz, W. Die Fragmente der Vorsokratiker, 6th ed., vol. I, ch. 11 (Thales). Berlin: Weidmann, 1951."
+  witness: Later reports only. The geometrical theorems come from Proclus, Commentary on Euclid I (5th century CE), who cites Eudemus's History of Geometry (late 4th century BCE) for some of them; the pyramid measurement is first reported by Hieronymus (pupil of Aristotle) as quoted by Diogenes Laertius I.27, and by Pliny, Natural History XXXVI.82 (77 CE) and Plutarch, Banquet of the Seven Sages 147a.
+  original: |-
+    Ἀριστοτέλης δὲ καὶ Ἱππίας φασὶν αὐτὸν καὶ τοῖς ἀψύχοις μεταδιδόναι ψυχῆς, τεκμαιρόμενον ἐκ τῆς λίθου τῆς μαγνήτιδος καὶ τοῦ ἠλέκτρου. [pb V1_26] παρά τε Αἰγυπτίων γεωμετρεῖν μαθόντα φησὶ Παμφίλη πρῶτον καταγράψαι κύκλου τὸ τρίγωνον ὀρθογώνιον, καὶ θῦσαι βοῦν.
+
+    [section 25]
+
+     οἱ δὲ Πυθαγόραν φασίν, ὧν ἐστιν Ἀπολλόδωρος ὁ λογιστικός. οὗτος προήγαγεν ἐπὶ πλεῖστον, ἅ φησι Καλλίμαχος ἐν τοῖς Ἰάμβοις Εὔφορβον εὑρεῖν τὸν Φρύγα, οἷον σκαληνὰ καὶ τρίγωνα καὶ ὅσα γραμμικῆς ἔχεται θεωρίας.
+  translation: Pamphile says that, having learned geometry from the Egyptians, he was the first to inscribe a right-angled triangle in a circle, and sacrificed an ox; others say it was Pythagoras.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: angle in a semicircle is right: Elements III.31 Checked in Lean (OldestOpen.Listed.r1u03.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u03.c14
+  resolution: OldestOpen.Listed.r1u03.c14_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as the theorem behind the inscription (Elements III.31); attribution and sacrifice not formalized. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Source says 'first to inscribe in a circle a right-angled triangle', a construction (R6); main had substituted the angle-in-a-semicircle theorem behind it, which goes beyond the cited words (R3). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u03.Fidelity.c14_equiv)."

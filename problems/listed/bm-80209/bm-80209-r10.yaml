@@ -1,0 +1,32 @@
+id: bm-80209-r10
+title: What is the circle, if its area, its dividing line and its circumference sum to 8 32 20?
+statement: There is no positive rational c with c^2/12 + c/3 + c = 8*60 + 32 + 20/60; over the reals the only positive solution is c = -8 + 2 sqrt 1553.
+kind: find
+date:
+  earliest: -1700
+  latest: -1595
+  note: Composition date of the text (catalog bm-80209).
+source:
+  text: bm-80209
+  author: null
+  work: BM 80209, Old Babylonian catalogue text with problems on squares and circles
+  locus: rev. 10
+  citation: "BM 80209, Old Babylonian catalogue text with problems on squares and circles, rev. 10. Edition named in the catalog: Pinches, T. G. (copies). Cuneiform Texts from Babylonian Tablets in the British Museum 44. London: British Museum, 1963, no. 39."
+  witness: The tablet itself.
+  original: A.ŠA₃ GUR₂ DAL GUR₂ u₃ si₂-hi-ir-ti GUR₂ UL.GAR-ma; 8.32.20
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: The source gives no answer. Solved here by direct computation and checked in Lean (OldestOpen.Listed.Answerless1.bm_80209_r10_answer_true).
+  year: null
+  note: "No rational circumference. Reading 8.32.20 as 8,32;20 (as rev. 11-13 require: 1,0 gives 20, 1,55 gives 30, 3,6;40 gives 40), with area = c^2/12 and dividing line (diameter) = c/3, the real root is -8 + 2 sqrt 1553, about 70.82. The translation's 8 33 20 also gives no rational root."
+lean:
+  statement: OldestOpen.Listed.Answerless1.bm_80209_r10_answer
+  resolution: OldestOpen.Listed.Answerless1.bm_80209_r10_answer_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "As listed: Sum the area of the circle, its dividing line and its circumference: 8 32 20. Transliteration 8.32.20 used; translation has 8 33 20. Listed by one reader in December 2026; the attribution has not been checked independently."

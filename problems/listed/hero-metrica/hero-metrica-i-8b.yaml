@@ -1,0 +1,48 @@
+id: hero-metrica-i-8b
+title: Is 26 1/2 1/3 the side of 720 within 1/36, and does repeating the rule make the error smaller?
+statement: 720 is not the square of a rational; 729 = 27^2 is the square nearest 720; 720/27 = 26 2/3; adding 27 gives 53 2/3; half is 26 1/2 1/3; its square is 720 1/36, a difference of 1/36; and one more step (x + 720/x)/2 from x = 26 1/2 1/3 gives a square differing from 720 by less than 1/36.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.8
+  citation: "Hero of Alexandria, Metrica, I.8. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    ἐπεὶ οὖν αἱ ψκ ῥητὴν τὴν πλευρὰν οὐκ ἔχουσι,
+    ληψόμεθα μετὰ διαφόρου ἐλαχίστου τὴν πλευρὰν οὕτως·
+    ἐπεὶ ὁ συνεγγίζων τῷ ψκ τετράγωνός ἐστιν ὁ ψκθ
+    καὶ πλευρὰν ἔχει τὸν κζ, μέρισον τὰς ψκ εἰς τὸν κζ·
+
+    γίγνεται κϛ καὶ τρίτα δύο· πρόσθες τὰς κζ· γίγνεται
+    νγ τρίτα δύο. τούτων τὸ ἥμισυ· γίγνεται κϛU+2220γ΄. ἔσται
+    ἄρα τοῦ ψκ ἡ πλευρὰ ἔγγιστα τὰ κϛU+2220γ΄. τὰ γὰρ κϛU+2220γ΄
+    ἐφʼ ἑαυτὰ γίγνεται ψκ λϛ΄· ὥστε τὸ διάφορον μονάδος
+    5 τὸν ἀπὸ: correxit m. 2 7 ἴσος τὸ: corr. man. 2 9 τὸ
+    πὸ: corr. man. 2 11 ὑπὸ τὸν: correxi 20 τῶν δ: correxi τῶν γ:
+
+     [pb 20]
+    ἐστὶ μόριον λϛ΄. ἐὰν δὲ βουλώμεθα ἐν ἐλάσσονι μορίῳ
+    τοῦ λϛ΄ τὴν διαφορὰν γίγνεσθαι, ἀντὶ τοῦ ψκθ τάξομεν
+    τὰ νῦν εὑρεθέντα ψκ καὶ λϛ΄, καὶ ταὐτὰ ποιήσαντες …
+  translation: "Since 720 has no rational side, we take the side with a very small difference thus: the square nearest to 720 is 729, with side 27; divide 720 by 27: 26 2/3; add 27: 53 2/3; half of that: 26 1/2 1/3. So the side of 720 is very nearly 26 1/2 1/3, for 26 1/2 1/3 times itself is 720 1/36, so the difference is 1/36 of a unit. If we want the difference smaller than 1/36, we put 720 1/36 in place of 729 and, doing the same, we shall find the difference much smaller than 1/36."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Heron's (Babylonian) iteration converges; Newton's method Checked in Lean (OldestOpen.Listed.r3u35.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c27
+  resolution: OldestOpen.Listed.r3u35.c27_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The worked example only (no general rule added, R3). 'Much smaller' is stated as 'smaller than 1/36'. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c27_equiv)."

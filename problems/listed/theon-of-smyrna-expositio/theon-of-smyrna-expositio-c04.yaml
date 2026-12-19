@@ -1,0 +1,50 @@
+id: theon-of-smyrna-expositio-c04
+title: Is the double the least multiple ratio and the sesquialter the greatest superparticular?
+statement: Every multiple k (k >= 2) is at least 2 and multiples increase strictly with k; every superparticular (n+1)/n with n >= 2 is at most 3/2 and they decrease strictly as n grows; and 1/n <= 1/2 for n >= 2 (the half is the greatest part).
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.77-78 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.77-78 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    ἔστι δὲ τῶν πολλαπλασίων λόγων πρῶτος καὶ
+    ἐλάχιστος ὁ διπλάσιος, μετὰ δὲ τοῦτον ὁ τριπλάσιος,
+    εἶτα ὁ τετραπλάσιος, καὶ οὕτως οἱ ἑξῆς ἐπʼ ἄπειρον αἰεὶ
+
+    1 μείζων corr. ex μεῖζον A. 7 τῶ A2] τὸ A 8 ἐφʼ
+    ante ἡμιόλιος A1. cf. Votter additam. ad Steph. Thes. p, 13
+    13 οἱ A] ἡ A 16 δέκα corr. ex δεκὰς A. 19 ὑπεπι-
+    μόριοι corr. ex ὑποέπιμόριοι A. 20 τῆς add. in ed. Bull.
+    22 ὑποεπίτριτος A. 23 ἐν post τῶν, et πολλαπλασίων mut.
+    in πολλαπλασίονι A
+
+     [pb 78]
+    οἱ μείζονες. τῶν δʼ ἐπιμορίων λόγων πρῶτος καὶ μέ-
+    γιστος ὁ ἡμιόλιος, ὅτι δὴ καὶ τὸ ἥμισυ μέρος πρῶτον
+    καὶ μέγιστον καὶ ἐγγυτάτω τῷ ὅλῳ, μετὰ δὲ τοῦτον ὁ
+    ἐπίτριτος, καὶ ὁ ἐπιτέταρτος, καὶ οὕτω πάλιν ἐπʼ ἄπει-
+
+     ρον ἡ πρόοδος ἀεὶ ἐπʼ ἐλάττονος.
+  translation: Of the multiple ratios the first and least is the double, after it the triple, then the quadruple, and so on without end, always greater. Of the superparticulars the first and greatest is the sesquialter, since the half is the first and greatest part and nearest the whole, after it the sesquitertian and the sesquiquartan, and so on without end, always smaller.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n and (n+1)/n monotone Checked in Lean (OldestOpen.Listed.r3u42.c05_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c05
+  resolution: OldestOpen.Listed.r3u42.c05_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Multiple = k:1 with k >= 2 (Euclid V def. 2); superparticular = (n+1):n with n >= 2. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u42.Fidelity.c05_equiv)."

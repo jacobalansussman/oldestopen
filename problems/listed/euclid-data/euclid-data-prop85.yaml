@@ -1,0 +1,35 @@
+id: euclid-data-prop85
+title: If two lines contain a given area in a given angle and their sum is given, is each given?
+statement: Two figures whose two lines contain equal areas in equal (non-degenerate) angles and have equal sums have the same pair of lengths, up to which line is which.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 85 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 85 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δύο εὐθεῖαι δοθὲν χωρίον περιέχωσιν ἐν δεδο-
+    μένῃ γωνίᾳ, ῇ δὲ συναμφότερος δοθεῖσα, καὶ ἑκατέρα
+    αὐτῶν ἔσται δοθεῖσα.
+  translation: If two straight lines contain a given area in a given angle, and their sum is given, each of them will be given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 85 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u04.c04_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u04.c04
+  resolution: OldestOpen.Listed.r2u04.c04_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Nothing in the data tells the two lines apart, so 'each is given' is stated up to which is which (R8). Data 'given' is formalised as: any two figures agreeing in all the given data agree in the sought thing. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind makes the ordered pair (BA, BC) a function of area, angle and sum, which is false by swapping the lines; nothing in the data tells the lines apart, so main's unordered pair is the claim (R8). A fresh independent statement is still needed."

@@ -1,0 +1,35 @@
+id: jiuzhang-suanshu-rule-fanqilu
+title: Does the inverse rule split the money between two rates?
+statement: "For positive whole m, Q: the remainder r of Q by m is less than m, and r coins at ⌊Q/m⌋+1 things and m−r at ⌊Q/m⌋ buy exactly Q things."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: II, after 46
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), II, after 46. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰以錢數爲法所率爲實實如法而一
+    　　不滿法者反以實減法法少實多二物各
+    　　以所得多少之數乘法實卽物數〈按其率出錢六〉
+  translation: "Rule: the money is the divisor, the quantity the dividend; divide; what does not fill the divisor, subtract from the divisor: the divisor is the fewer, the dividend the more; multiply each by its number to get the things."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text; the two rates differ by one Checked in Lean (OldestOpen.Listed.r3u44.c14_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c14
+  resolution: OldestOpen.Listed.r3u44.c14_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main had remainder ≤ divisor; 'not filling the divisor' means < (R10); added 0<Q (R2). Blind's q·u is main's Q. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u44.c14_equiv)."

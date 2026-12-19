@@ -1,0 +1,32 @@
+id: "euclid-sectio-canonis-9-table-answer"
+title: "Answer: Seven numbers each 9/8 of the one before, from 262144 to 531441; the last is more than double the …"
+statement: "The text's answer (a = 262144; b = 294912; c = 331776; d = 373248; e = 419904; z = 472392; h = 531441) satisfies the stated conditions (b = 9/8*a; c = 9/8*b; d = 9/8*c; e = 9/8*d; z = 9/8*e; h = 9/8*z; h > 2*a). Problem: Seven numbers each 9/8 of the one before, from 262144 to 531441; the last is more than double the first."
+kind: "yes-no"
+date:
+  earliest: -320
+  latest: 300
+  note: "Composition date of the text (catalog euclid-sectio-canonis). Attributed to Euclid in the manuscripts and quoted under Euclid's name by Porphyry (3rd century CE) in his commentary on Ptolemy's Harmonics. Jan accepted it as Euclid's; Menge thought it an extract by a lesser author from Euclid's lost 'Elements of Music'. The latest bound is Porphyry's quotation …"
+source:
+  text: "euclid-sectio-canonis"
+  author: "Euclid (attribution disputed)"
+  work: "Euclid (attributed), Sectio Canonis (Division of the Canon)"
+  locus: "prop. 9 (p. 170 Menge)"
+  citation: "Euclid (attributed), Sectio Canonis (Division of the Canon), prop. 9 (p. 170 Menge). Edition named in the catalog: Jan, C. von (ed.) Musici scriptores graeci. Leipzig: Teubner, 1895."
+  witness: "Porphyry's commentary on Ptolemy's Harmonics (3rd century CE) quotes it; the text survives in Byzantine manuscripts of the Greek musical writers."
+  original: "ἐπεὶ ἐμάθομεν εὑρεῖν ἑπτὰ ἀριθμοὺς ἐπογδόους ἀλλήλων,\n\n εὑρήσθωσαν οἱ Α, Β, Γ, ∠, Ε, Ζ, Η, καὶ γίνεται ὁ μὲν Α κϚ μύρια\n ‚βρμδ,\n\nὁ δὲ Β κθ μύρια ‚δϠιβ,\n\nὁ δὲ Γ λγ μύρια ‚αψοϚ,\n\nὁ δὲ ∠ λζ μύρια ‚γσμη,\n\nὁ δὲ Ε μα μύρια ‚θϠδ,\n\nὁ δὲ Ζ μζ μύρια ‚βτϞβ,\n\nὁ δὲ Η νγ μύρια ‚αυμα, καί ἔστιν ὁ τοῦ Α μείζων ἢ διπλάσιος."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.EuclidSectioCanonis.r014_answer_true)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.EuclidSectioCanonis.r014_answer"
+  resolution: "OldestOpen.Calc.EuclidSectioCanonis.r014_answer_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "numbers in myriads + units; ratios implicit (each epogdoic of the previous) Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypencode="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+     <teiHeader>
+    <fileDesc>
+    <titleStmt>
+     <title xml:lang="lat">De Architectura</title>
+     <author>Vitruvius Pollio</author>
+     <editor>Fritz Krohn</editor>
+     <sponsor>Perseus Project, Tufts University</sponsor>
+     <principal>Gregory Crane</principal><respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Bridget Almas</name>
+          <name>Lisa Cerrato</name>
+          <name>David Smith</name>
+     </respStmt>
+     <respStmt>
+          <persName>Zach Himes</persName>
+          <orgName>Tufts University</orgName>
+          <resp>CTS and EpiDoc conversion</resp></respStmt>
+         <funder n="org:FIPSE">The Fund for the Improvement of Postsecondary Education (FIPSE)</funder>
+     </titleStmt>
+      <publicationStmt>
+           <publisher>Trustees of Tufts Universities</publisher>
+           <pubPlace>Medford, MA</pubPlace>
+           <authority>Perseus Project</authority>
+           <date type="release">2000-08-01</date>
+           <idno type="filename">phi1056.phi001.perseus-lat2.xml</idno>
+           <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike
+     4.0 International License</licence></availability>
+      </publicationStmt>
+         <sourceDesc>
+              <biblStruct>
+                   <monogr>
+                    <author>Vitruvius Pollio</author>
+                    <title xml:lang="lat">Vitruvii De Architectura</title>
+                    <editor>Fritz Krohn</editor>
+                        <imprint>
+                         <pubPlace>Leipzig</pubPlace>
+                         <publisher>B.G. Teubner</publisher>
+                         <date>1912</date>
+                        </imprint>
+                   </monogr>
+                   <ref target="https://archive.org/details/vitruviidearchit00vitr/page/n17/mode/2up">Intenet Archive</ref>
+              </biblStruct>
+         </sourceDesc>
+    </fileDesc>
+          <encodingDesc>
+     <refsDecl n="CTS">
+          <cRefPattern n="section"
+               matchPattern="(\w+).(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts book and chapter and section</p></cRefPattern>
+          <cRefPattern n="chapter" 
+               matchPattern="(\w+).(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">               
+               <p>This pointer pattern extracts book and chapter</p></cRefPattern>
+          <cRefPattern n="book" 
+               matchPattern="(\w+)" 
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p></cRefPattern></refsDecl>
+               <refsDecl>
+                    <refState unit="book" delim="."/>
+                    <refState unit="chapter" delim="."/>
+                    <refState unit="section"/>
+               </refsDecl>
+          </encodingDesc>
+          <profileDesc>
+               <langUsage><language ident="lat">Latin</language>
+               <language ident="eng">English</language>
+                    <language ident="grc">Greek</language>
+               </langUsage>
+          </profileDesc>
+          <revisionDesc>
+               <change who="Alison Babeu" when="2026-07-16">Updated header and other info. Bumped URN and added xml:base.</change>
+               <change who="Zach Himes" when="2015-11-13">Converted to TEI P5/EpiDoc</change>
+          </revisionDesc>
+     </teiHeader>
+     <text xml:lang="lat">
+          <body>
+<div type="edition" xml:lang="lat" n="urn:cts:latinLit:phi1056.phi001.perseus-lat2">
+<!-- Oldest Open excerpt (eratosthenes-measurement-of-the-earth): Vitruvius, De architectura 1.6.9-11 (Eratosthenes's circumference of 252,000 stades and doubts about it), divs copied verbatim from Perseus canonical-latinLit phi1056.phi001.perseus-lat2.xml; the rest of the work is omitted. -->
+<div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2" n="1">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:1" n="6">
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:1.6" n="9">
+<p>Fortasse mirabuntur î, qui multa ventorum nomina noverunt, quod a nobis expositi sunt tantum octo esse venti. si autem animadverterint orbis terrae circumitionem per solis cursum et umbras gnomonis aequinoctialis ex inclinatione caeli ab Eratosthene Cyrenaeo rationibus mathematicis et geometricis methodis esse inventam ducentorum quinquaginta duûm milium stadiûm, quae fiunt passus trecenties et decies quinquies centena milia, huius autem octava pars, quam ventus tenere videtur, est triciens nongenta triginta septem milia et passus quingenti, non debebunt mirari, si in tam magno spatio unus ventus vagando inclinationibus et recessionibus varietates mutatione flatus faciat.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:1.6" n="10">
+<p>Itaque dextra et sinistra austrum leuconotus et altanus flare solet, <add>circa</add> africum libonotus et subvesperus, circa favonium argestes et certis temporibus etesiae, ad latera cauri circius et corus, circa septentrionem thracias et gallicus, dextra ac sinistra aquilonem supernas et caecias, circa solanum carbas et certo tempore ornithiae, euri vero medias partes tenentis in extremis euricircias et volturnus. sunt autem et alia plura nomina flatusque ventorum e locis aut fluminibus aut montium procellis tracta.</p></div>
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1056.phi001.perseus-lat2:1.6" n="11">
+<p>Praeterea aurae matutinae, qua sol, cum emergit, de subterranea parte versando pulsat aeris umorem et <del>impetu</del> scandendo praeurens exprimit aurarum antelucano impetu flatus. qui cum exorto sole permanserunt, euri venti tenent partes, et ea re, quod ex auris procreatur, ab Graecis <foreign xml:lang="grc">εὖρος</foreign> videtur esse appellatus, crastinusque dies propter auras matutinas <foreign xml:lang="grc">αὔριον</foreign> fertur esse vocitatus. sunt autem nonnulli, qui negant Eratosthenem potuisse veram mensuram orbis terrae colligere. quae sive est certa sive non vera, non potest nostra scriptura non veras habere terminationes regionum, unde spiritus ventorum oriuntur.</p></div>
+</div>
+</div>
+</div>
+          </body>
+     </text>
+</TEI>

@@ -1,0 +1,62 @@
+id: bm-13901-13-error-1
+title: Do 1 and 16 summed make 16?
+statement: |
+  As the tablet reads (obv. ii 39): 1 and 16 summed make 16, that is, 1 + 16 = 16.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness, so
+    the slip is dated with it.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 13, obv. ii 39"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. ii 39 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o ii 39. 1 u₃ 1 tu-uš-ta-kal 1 u₃ 16 ta-ka-mar-ma 17!(16)
+  translation: |
+    You combine 1 and 1. You sum 1 and 16 and (it is) «16» <17>.
+  emendation: |
+    Robson transliterates 17!(16): the tablet has 16, which she corrects to 17 (translation «16» <17>). The tablet's
+    16 is formalized.
+  attribution: word-for-word
+  attribution_note: |
+    Translated as the tablet reads, "you sum 1 and 16 and (it is) 16" is the statement 1 + 16 = 16. The final 16 cannot
+    be the operand of a next step, because obv. ii 40 starts a new step ("IGI 17 ..."), and the sum is false at every
+    placement of the floating numbers.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P13Error1_false): 1 + 16 = 17, not 16. E. Robson's ORACC
+    DCCMT edition of BM 13901 (P254406), the edition consulted, marks the tablet's 16 as an error for 17 (17!(16);
+    translation «16» <17>).
+  year: null
+  note: |
+    No placement of the sexagesimal values makes the sum true: 60^a + 16 × 60^b = 16 × 60^c has no solution. No print
+    edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P13Error1
+  resolution: OldestOpen.BM13901.P13Error1_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: copying
+  origin: unknown
+  propagated: false
+  expected: "1 + 16 = 17"
+  note: |
+    The wrong sign is on the tablet itself, not in a restoration: Robson's 17!(16) records the tablet's 16 and her
+    correction to 17. Most likely the addend 16 just written was repeated in place of the result. BM 13901 is the only
+    witness, so the slip is that of the tablet's scribe; whether that scribe composed the text or copied an older one
+    is not known, hence origin unknown. Not propagated: the next line uses the correct 17 twice (IGI 17 u₂-la
+    ip-pa-ṭa₂-ar, mi-nam a-na 17), and 17 × 0;01 40 = 0;28 20 follows.
+other_formalizations: []
+notes: |
+  The correct values of problem 13's procedure are bm-13901-13-steps.

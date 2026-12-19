@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Gorgias</title>
+<author>Plato</author>
+	<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+	
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title>Plato in Twelve Volumes</title>
+			<editor role="translator">Walter Rangeley Maitland Lamb</editor>
+			<imprint>
+				<pubPlace>Cambridge, MA</pubPlace>
+				<publisher>Harvard University Press</publisher>
+				<pubPlace>London</pubPlace>
+				<publisher>William Heinemann Ltd.</publisher>
+				<date type="printing">1925</date>
+				<note>volumes renumbered in various printings</note>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr>
+		<ref target="https://archive.org/details/in.ernet.dli.2015.183496/page/258/mode/2up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Callicles</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Chaerephon</persName></person>
+		<person><persName>Gorgias</persName></person>
+		<person><persName>Polus</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-06-23" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+	<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg023.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg023.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Lamb's English translation of the same pages (Plato, Gorgias, Stephanus pages 450-451 (450a-451e: arithmetic, logistic and geometry among the arts that work through speech; arithmetic about the odd and even, logistic about their quantities relative to themselves and to each other, 450d-451c)), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg023/tlg0059.tlg023.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="450"> 
+					<milestone unit="page" resp="Stephanus" n="450"/><milestone unit="section" resp="Stephanus" n="450a"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now, does the medical art, which we mentioned just now, make men able to understand and speak about the sick?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>It must.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Hence the medical art also, it seems, is concerned with speech.</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>That is, speech about diseases?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Certainly.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now, is gymnastic also concerned with speech about the good and bad condition of our bodies?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Quite so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>And moreover it is the same, Gorgias, with all the other arts;  <milestone unit="section" resp="Stephanus" n="450b"/> each of them is concerned with that kind of speech which deals with the subject matter of that particular art.</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Apparently.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then why, pray, do you not give the name <q type="emph">rhetorical</q> to those other arts, when they are concerned with speech, if you call that <q type="emph">rhetoric</q> which has to do with speech?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Because, Socrates, the skill in those other arts is almost wholly concerned with manual work and similar activities, whereas in rhetoric there is no such manual working, but its whole activity <milestone unit="section" resp="Stephanus" n="450c"/> and efficacy is by means of speech.  For this reason I claim for the rhetorical art that it is concerned with speech, and it is a correct description, I maintain.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Now, do I understand what sort of art you choose to call it?  Perhaps, however, I shall get to know this more clearly.  But answer me this:  we have arts, have we not?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Yes.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then amongst the various arts some, I take it, consist mainly of work, and so require but brief speech;  while others require none, for the art’s object may be achieved actually in silence, <milestone unit="section" resp="Stephanus" n="450d"/> as with painting, sculpture, and many other arts.  It is to such as these that I understand you to refer when you say rhetoric has no concern with them;  is not that so?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Your supposition is quite correct, Socrates.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But there is another class of arts which achieve their whole purpose through speech and—to put it roughly—require either no action to aid them, or very little;  for example, numeration, calculation, geometry, draught-playing, and many other arts:  some of these have the speech in about equal proportion to the action, but most have it as the larger part, or absolutely the whole of their operation and effect is by means of speech.  It is one of this class of arts <milestone unit="section" resp="Stephanus" n="450e"/> that I think you refer to as rhetoric.</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>You are right.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But, mind you, I do not think it is any one of these that you mean to call rhetoric;  though, so far as your expression went, you did say that the art which has its effect through speech is rhetoric, and one might retort, if one cared to strain at mere words:  So, Gorgias, you call numeration rhetoric!  But I do not believe it is either numeration or geometry that you call rhetoric.</p></said></div>
+<div type="textpart" subtype="section" resp="perseus" n="451"> 
+					<milestone unit="page" resp="Stephanus" n="451"/><milestone unit="section" resp="Stephanus" n="451a"/>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Your belief is correct, Socrates, and your supposition just.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Come now, and do your part in finishing off the answer to my question.  Since rhetoric is in fact one of these arts which depend mainly on speech, and there are likewise other arts of the same nature, try if you can tell me with what this rhetoric, which has its effect in speech, is concerned.  For instance, suppose some one asked me about one or other of the arts which I was mentioning just now:  Socrates, what is the art of numeration?  I should tell him, <milestone unit="section" resp="Stephanus" n="451b"/> as you did me a moment ago, that it is one of those which have their effect through speech.  And suppose he went on to ask:  With what is its speech concerned?  I should say:  With the odd and even numbers, and the question of how many units there are in each.  And if he asked again:  What art is it that you call calculation?  I should say that this also is one of those which achieve their whole effect by speech.  And if he proceeded to ask:  With what is it concerned?  I should say— <milestone unit="section" resp="Stephanus" n="451c"/> in the manner of those who draft amendments in the Assembly—that in most respects calculation is in the same case as numeration, for both are concerned with the same thing, the odd and the even;  but that they differ to this extent, that calculation considers the numerical values of odd and even numbers not merely in themselves but in relation to each other.  And suppose, on my saying that astronomy also achieves its whole effect by speech, he were to ask me:  And the speech of astronomy, with what is it concerned?  I should say:  With the courses of the stars and sun and moon, and their relative speeds.</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>And you would be right, Socrates.</p></said> <milestone unit="section" resp="Stephanus" n="451d"/>
+
+<said who="#Socrates"><label>Soc.</label> <p>Come then and do your part, Gorgias:  rhetoric is one of those arts, is it not, which carry out their work and achieve their effect by speech.</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>That is so.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>Then tell me what they deal with:  what subject is it, of all in the world, that is dealt with by this speech employed by rhetoric?</p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>The greatest of human affairs, Socrates, and the best.</p></said>
+
+<said who="#Socrates"><label>Soc.</label> <p>But that also, Gorgias, is ambiguous,
+	<milestone unit="section" resp="Stephanus" n="451e"/>and still by no means clear.  I expect you have heard people singing over their cups the old catch, in which the singers enumerate the best things in life,—<quote type="paraphrase">first health, then beauty, and thirdly,</quote> as the maker of the catch puts it, <quote type="paraphrase">wealth got without guile.</quote><note resp="Loeb" anchored="true">Bergk, Poet.  Lyr.  Gr. viii., gives four lines of the (anonymous) song:  <foreign xml:lang="grc">ὑγιαίνειν μὲν ἄριστον ἀνδρὶ θνατῷ, δεύτερον δὲ φυὰν καλὸν γενέσθαι, τὸ τρίτον δὲ πλουτεῖν ἀδόλως, καὶ τὸ τέταρτον ἡβᾶν μετὰ τῶν φίλων</foreign>.</note></p></said>
+
+<said who="#Gorgias"><label>Gorg.</label> <p>Yes, I have heard it;  but what is the point of your quotation?</p></said></div>
+</div></body></text>
+
+</TEI>

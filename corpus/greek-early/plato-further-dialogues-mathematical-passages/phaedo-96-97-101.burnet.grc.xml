@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Φαίδων</title>
+                <author>Plato</author>
+                <editor>John Burnet</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc default="false">
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title xml:lang="lat">Platonis Opera</title>
+                        <editor>John Burnet</editor>                       
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1905</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr> 
+                    <ref target="https://archive.org/details/operarecognovitb01platuoft/page/79/mode/1up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+                    <p>This pointer pattern extracts section</p>
+                </cRefPattern>
+            </refsDecl>
+            
+            <!--<refsDecl>
+                <refState unit="text"/>
+                <refState unit="section"/>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="text"/>
+                <refState unit="page"/>
+            </refsDecl>-->
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <particDesc>
+                <person><persName>Ἐχεκράτης</persName></person>
+                <person><persName>Φαίδων</persName></person>
+            </particDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2017-03-28" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags</change>
+            <change when="2014-12-12" who="Stella Dee">Converted to Unicode, CTS EpiDoc</change>
+            <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (plato-further-dialogues-mathematical-passages): Plato, Phaedo 95e-98a and 100e-102a (J. Burnet, Platonis Opera vol. I, Oxford), the Perseus sections 96-97 and 101, copied verbatim from canonical-greekLit data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml. Catalogued passages: 96e-97b (ten exceeds eight by two, the two-cubit length exceeds the cubit by half; whether adding one to one, or dividing one, is the cause of two) and 101b-c (things become two by sharing in duality). The rest is context. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 93-95 and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg004.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg004.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 2907-3046 -->
+                <div type="textpart" subtype="section" resp="perseus" n="96">
+                  <p><said who="#Φαίδων" rend="merge"><label>ΦΑΙΔ.</label> 
+                 <milestone unit="page" resp="Stephanus" n="96"/>
+                      <milestone unit="section" resp="Stephanus" n="96a"/>
+                     ἐγὼ οὖν σοι δίειμι περὶ αὐτῶν, ἐὰν βούλῃ, τά γε ἐμὰ πάθη·  ἔπειτα ἄν τί
+                            σοι χρήσιμον φαίνηται ὧν ἂν λέγω, πρὸς τὴν πειθὼ περὶ ὧν δὴ λέγεις
+                            χρήσῃ. <milestone ed="P" unit="para"/>ἀλλὰ μήν, ἔφη ὁ <persName
+                                key="0006391:*ke/bhs:person:masc:nom">Κέβης</persName>, βούλομαί γε.
+                                <milestone ed="P" unit="para"/>ἄκουε τοίνυν ὡς ἐροῦντος. ἐγὼ γάρ,
+                            ἔφη, ὦ <persName key="0006391:*ke/bhs:person:masc:nom">Κέβης</persName>,
+                            νέος ὢν θαυμαστῶς ὡς ἐπεθύμησα ταύτης τῆς σοφίας ἣν δὴ καλοῦσι περὶ
+                            φύσεως ἱστορίαν·  ὑπερήφανος γάρ μοι ἐδόκει εἶναι, εἰδέναι τὰς αἰτίας
+                            ἑκάστου, διὰ τί γίγνεται ἕκαστον καὶ διὰ τί ἀπόλλυται καὶ διὰ τί ἔστι.
+                            καὶ πολλάκις
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="96b"/>
+                    
+                        
+                        ἐμαυτὸν ἄνω κάτω μετέβαλλον σκοπῶν πρῶτον τὰ τοιάδε·  ἆρ’ ἐπειδὰν τὸ
+                            θερμὸν καὶ τὸ ψυχρὸν σηπεδόνα τινὰ λάβῃ, ὥς τινες ἔλεγον, τότε δὴ τὰ ζῷα
+                            συντρέφεται; καὶ πότερον τὸ αἷμά ἐστιν ᾧ φρονοῦμεν, ἢ ὁ ἀὴρ ἢ τὸ πῦρ; ἢ
+                            τούτων μὲν οὐδέν, ὁ δ’ ἐγκέφαλός ἐστιν ὁ τὰς αἰσθήσεις παρέχων τοῦ
+                            ἀκούειν καὶ ὁρᾶν καὶ ὀσφραίνεσθαι, ἐκ τούτων δὲ γίγνοιτο μνήμη καὶ δόξα,
+                            ἐκ δὲ μνήμης καὶ δόξης λαβούσης τὸ ἠρεμεῖν, κατὰ ταῦτα γίγνεσθαι
+                            ἐπιστήμην; καὶ αὖ τούτων τὰς φθορὰς σκοπῶν, καὶ τὰ περὶ τὸν οὐρανόν 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="96c"/>
+                    
+                        
+                        τε καὶ τὴν γῆν πάθη, τελευτῶν οὕτως ἐμαυτῷ ἔδοξα πρὸς ταύτην τὴν σκέψιν
+                            ἀφυὴς εἶναι ὡς οὐδὲν χρῆμα. τεκμήριον δέ σοι ἐρῶ ἱκανόν·  ἐγὼ γὰρ ἃ καὶ
+                            πρότερον σαφῶς ἠπιστάμην, ὥς γε ἐμαυτῷ καὶ τοῖς ἄλλοις ἐδόκουν, τότε ὑπὸ
+                            ταύτης τῆς σκέψεως οὕτω σφόδρα ἐτυφλώθην, ὥστε ἀπέμαθον καὶ ταῦτα ἃ πρὸ
+                            τοῦ ᾤμην εἰδέναι, περὶ ἄλλων τε πολλῶν καὶ διὰ τί ἄνθρωπος αὐξάνεται.
+                            τοῦτο γὰρ ᾤμην πρὸ τοῦ παντὶ δῆλον εἶναι, ὅτι διὰ τὸ ἐσθίειν καὶ πίνειν· 
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="96d"/>
+                    
+                        
+                        ἐπειδὰν γὰρ ἐκ τῶν σιτίων ταῖς μὲν σαρξὶ σάρκες προσγένωνται, τοῖς δὲ
+                            ὀστοῖς ὀστᾶ, καὶ οὕτω κατὰ τὸν αὐτὸν λόγον καὶ τοῖς ἄλλοις τὰ αὐτῶν
+                            οἰκεῖα ἑκάστοις προσγένηται, τότε δὴ τὸν ὀλίγον ὄγκον ὄντα ὕστερον πολὺν
+                            γεγονέναι, καὶ οὕτω γίγνεσθαι τὸν σμικρὸν ἄνθρωπον μέγαν. οὕτως τότε
+                            ᾤμην·  οὐ δοκῶ σοι μετρίως; <milestone ed="P" unit="para"/>ἔμοιγε, ἔφη ὁ
+                                <persName key="0006391:*ke/bhs:person:masc:nom">Κέβης</persName>.
+                                <milestone ed="P" unit="para"/>σκέψαι δὴ καὶ τάδε ἔτι. ᾤμην γὰρ
+                            ἱκανῶς μοι δοκεῖν, ὁπότε τις φαίνοιτο ἄνθρωπος παραστὰς μέγας σμικρῷ
+                            μείζων 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="96e"/>
+                    
+                        
+                        εἶναι αὐτῇ τῇ κεφαλῇ, καὶ ἵππος ἵππου·  καὶ ἔτι γε τούτων ἐναργέστερα, τὰ
+                            δέκα μοι ἐδόκει τῶν ὀκτὼ πλέονα εἶναι διὰ τὸ δύο αὐτοῖς προσεῖναι, καὶ
+                            τὸ δίπηχυ τοῦ πηχυαίου μεῖζον εἶναι διὰ τὸ ἡμίσει αὐτοῦ ὑπερέχειν.
+                                <milestone ed="P" unit="para"/>νῦν δὲ δή, ἔφη ὁ <persName
+                                key="0006391:*ke/bhs:person:masc:nom">Κέβης</persName>, τί σοι δοκεῖ
+                            περὶ αὐτῶν;</said></p></div>
+                
+                <div type="textpart" subtype="section" resp="perseus" n="97">
+                 <p><said who="#Φαίδων" rend="merge"><label>ΦΑΙΔ.</label> 
+                     <milestone ed="P" unit="para"/>πόρρω που, ἔφη, νὴ <persName
+                                key="0009978:*zeu/s:person:masc:acc 0001000:*di/h:person:fem:nom/voc 0000001:*di/on:noclass:neut:nom/voc/acc"
+                                >Δία</persName> ἐμὲ εἶναι τοῦ οἴεσθαι περὶ τούτων του τὴν αἰτίαν
+                            εἰδέναι, ὅς γε οὐκ ἀποδέχομαι ἐμαυτοῦ οὐδὲ ὡς ἐπειδὰν ἑνί τις προσθῇ ἕν,
+                            ἢ τὸ ἓν ᾧ προσετέθη δύο γέγονεν, <add>ἢ τὸ προστεθέν</add>, ἢ τὸ
+                            προστεθὲν καὶ ᾧ προσετέθη <milestone unit="page" resp="Stephanus" n="97"/>
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="97a"/>
+                    
+                        
+                        διὰ τὴν πρόσθεσιν τοῦ ἑτέρου τῷ ἑτέρῳ δύο ἐγένετο·  θαυμάζω γὰρ εἰ ὅτε μὲν
+                            ἑκάτερον αὐτῶν χωρὶς ἀλλήλων ἦν, ἓν ἄρα ἑκάτερον ἦν καὶ οὐκ ἤστην τότε
+                            δύο, ἐπεὶ δ’ ἐπλησίασαν ἀλλήλοις, αὕτη ἄρα αἰτία αὐτοῖς ἐγένετο τοῦ δύο
+                            γενέσθαι, ἡ σύνοδος τοῦ πλησίον ἀλλήλων τεθῆναι. οὐδέ γε ὡς ἐάν τις ἓν
+                            διασχίσῃ, δύναμαι ἔτι πείθεσθαι ὡς αὕτη αὖ αἰτία γέγονεν, ἡ σχίσις, τοῦ
+                            δύο γεγονέναι·  ἐναντία γὰρ 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="97b"/>
+                    
+                        
+                        γίγνεται ἢ τότε αἰτία τοῦ δύο γίγνεσθαι. τότε μὲν γὰρ ὅτι συνήγετο
+                            πλησίον ἀλλήλων καὶ προσετίθετο ἕτερον ἑτέρῳ, νῦν δ’ ὅτι ἀπάγεται καὶ
+                            χωρίζεται ἕτερον ἀφ’ ἑτέρου. οὐδέ γε δι’  ὅτι ἓν γίγνεται ὡς ἐπίσταμαι,
+                            ἔτι πείθω ἐμαυτόν, οὐδ’ ἄλλο οὐδὲν ἑνὶ λόγῳ δι’  ὅτι γίγνεται ἢ ἀπόλλυται
+                            ἢ ἔστι, κατὰ τοῦτον τὸν τρόπον τῆς μεθόδου, ἀλλά τιν’ ἄλλον τρόπον αὐτὸς
+                            εἰκῇ φύρω, τοῦτον δὲ οὐδαμῇ προσίεμαι. <milestone ed="P" unit="para"
+                            />ἀλλ’ ἀκούσας μέν ποτε ἐκ βιβλίου τινός, ὡς ἔφη, <persName
+                                key="0006619:*)anacago/ras:person:masc:gen">Ἀναξαγόρου</persName>
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="97c"/>
+                    
+                        
+                        ἀναγιγνώσκοντος, καὶ λέγοντος ὡς ἄρα νοῦς ἐστιν ὁ διακοσμῶν τε καὶ πάντων
+                            αἴτιος, ταύτῃ δὴ τῇ αἰτίᾳ ἥσθην τε καὶ ἔδοξέ μοι τρόπον τινὰ εὖ ἔχειν τὸ
+                            τὸν νοῦν εἶναι πάντων αἴτιον, καὶ ἡγησάμην, εἰ τοῦθ’ οὕτως ἔχει, τόν γε
+                            νοῦν κοσμοῦντα πάντα κοσμεῖν καὶ ἕκαστον τιθέναι ταύτῃ ὅπῃ ἂν βέλτιστα
+                            ἔχῃ·  εἰ οὖν τις βούλοιτο τὴν αἰτίαν εὑρεῖν περὶ ἑκάστου ὅπῃ γίγνεται ἢ
+                            ἀπόλλυται ἢ ἔστι, τοῦτο δεῖν περὶ αὐτοῦ εὑρεῖν, ὅπῃ βέλτιστον αὐτῷ ἐστιν
+                            ἢ εἶναι ἢ 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="97d"/>
+                    
+                        
+                        ἄλλο ὁτιοῦν πάσχειν ἢ ποιεῖν·  ἐκ δὲ δὴ τοῦ λόγου τούτου οὐδὲν ἄλλο
+                            σκοπεῖν προσήκειν ἀνθρώπῳ καὶ περὶ αὐτοῦ ἐκείνου καὶ περὶ τῶν ἄλλων ἀλλ᾽
+                            ἢ τὸ ἄριστον καὶ τὸ βέλτιστον. ἀναγκαῖον δὲ εἶναι τὸν αὐτὸν τοῦτον καὶ
+                            τὸ χεῖρον εἰδέναι·  τὴν αὐτὴν γὰρ εἶναι ἐπιστήμην περὶ αὐτῶν. ταῦτα δὴ
+                            λογιζόμενος ἅσμενος ηὑρηκέναι ᾤμην διδάσκαλον τῆς αἰτίας περὶ τῶν ὄντων
+                            κατὰ νοῦν ἐμαυτῷ, τὸν <persName
+                                key="0006619:*)anacago/ras:person:masc:acc">Ἀναξαγόραν</persName>,
+                            καί μοι φράσειν πρῶτον μὲν πότερον ἡ γῆ πλατεῖά ἐστιν ἢ 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="97e"/>
+                    
+                        
+                        στρογγύλη, ἐπειδὴ δὲ φράσειεν, ἐπεκδιηγήσεσθαι τὴν αἰτίαν καὶ τὴν
+                            ἀνάγκην, λέγοντα τὸ ἄμεινον καὶ ὅτι αὐτὴν ἄμεινον ἦν τοιαύτην εἶναι·  καὶ
+                            εἰ ἐν μέσῳ φαίη εἶναι αὐτήν, ἐπεκδιηγήσεσθαι ὡς ἄμεινον ἦν αὐτὴν ἐν μέσῳ
+                            εἶναι·  καὶ εἴ μοι <milestone unit="page" resp="Stephanus" n="98"/>
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="98a"/>
+                    
+                        
+                        ταῦτα ἀποφαίνοι, παρεσκευάσμην ὡς οὐκέτι ποθεσόμενος αἰτίας ἄλλο εἶδος.</said></p></div>
+                
+<!-- source lines 3233-3304 -->
+                <div type="textpart" subtype="section" resp="perseus" n="101">
+                    
+                    <p><said who="#Φαίδων" rend="merge"><label>ΦΑΙΔ.</label> <milestone ed="P" unit="para"
+                            />οὐδὲ σὺ ἄρ’ ἂν ἀποδέχοιο εἴ τίς τινα φαίη ἕτερον ἑτέρου τῇ κεφαλῇ
+                            μείζω εἶναι, καὶ τὸν ἐλάττω τῷ αὐτῷ τούτῳ <milestone unit="page" resp="Stephanus" n="101"
+                            />
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="101a"/>
+                    
+                        
+                        ἐλάττω, ἀλλὰ διαμαρτύροιο ἂν ὅτι σὺ μὲν οὐδὲν ἄλλο λέγεις ἢ ὅτι τὸ μεῖζον
+                            πᾶν ἕτερον ἑτέρου οὐδενὶ ἄλλῳ μεῖζόν ἐστιν ἢ μεγέθει, καὶ διὰ τοῦτο
+                            μεῖζον, διὰ τὸ μέγεθος, τὸ δὲ ἔλαττον οὐδενὶ ἄλλῳ ἔλαττον ἢ σμικρότητι,
+                            καὶ διὰ τοῦτο ἔλαττον, διὰ τὴν σμικρότητα, φοβούμενος οἶμαι μή τίς σοι
+                            ἐναντίος λόγος ἀπαντήσῃ, ἐὰν τῇ κεφαλῇ μείζονά τινα φῇς εἶναι καὶ
+                            ἐλάττω, πρῶτον μὲν τῷ αὐτῷ τὸ μεῖζον μεῖζον εἶναι καὶ τὸ ἔλαττον
+                            ἔλαττον, ἔπειτα τῇ κεφαλῇ σμικρᾷ οὔσῃ τὸν 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="101b"/>
+                    
+                        
+                        μείζω μείζω εἶναι, καὶ τοῦτο δὴ τέρας εἶναι, τὸ σμικρῷ τινι μέγαν τινὰ
+                            εἶναι·  ἢ οὐκ ἂν φοβοῖο ταῦτα; <milestone ed="P" unit="para"/>καὶ ὁ
+                                <persName key="0006391:*ke/bhs:person:masc:nom">Κέβης</persName>
+                            γελάσας, ἔγωγε, ἔφη. <milestone ed="P" unit="para"/>οὐκοῦν, ἦ δ’ ὅς, τὰ
+                            δέκα τῶν ὀκτὼ δυοῖν πλείω εἶναι, καὶ διὰ ταύτην τὴν αἰτίαν ὑπερβάλλειν,
+                            φοβοῖο ἂν λέγειν, ἀλλὰ μὴ πλήθει καὶ διὰ τὸ πλῆθος; καὶ τὸ δίπηχυ τοῦ
+                            πηχυαίου ἡμίσει μεῖζον εἶναι ἀλλ’ οὐ μεγέθει; ὁ αὐτὸς γάρ που φόβος.
+                                <milestone ed="P" unit="para"/>πάνυ γ᾽, ἔφη. <milestone ed="P"
+                                unit="para"/>τί δέ; ἑνὶ ἑνὸς προστεθέντος τὴν πρόσθεσιν αἰτίαν εἶναι
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="101c"/>
+                    
+                        
+                        τοῦ δύο γενέσθαι ἢ διασχισθέντος τὴν σχίσιν οὐκ εὐλαβοῖο ἂν λέγειν; καὶ
+                            μέγα ἂν βοῴης ὅτι οὐκ οἶσθα ἄλλως πως ἕκαστον γιγνόμενον ἢ μετασχὸν τῆς
+                            ἰδίας οὐσίας ἑκάστου οὗ ἂν μετάσχῃ, καὶ ἐν τούτοις οὐκ ἔχεις ἄλλην τινὰ
+                            αἰτίαν τοῦ δύο γενέσθαι ἀλλ’ ἢ τὴν τῆς δυάδος μετάσχεσιν, καὶ δεῖν
+                            τούτου μετασχεῖν τὰ μέλλοντα δύο ἔσεσθαι, καὶ μονάδος ὃ ἂν μέλλῃ ἓν
+                            ἔσεσθαι, τὰς δὲ σχίσεις ταύτας καὶ προσθέσεις καὶ τὰς ἄλλας τὰς τοιαύτας
+                            κομψείας ἐῴης ἂν χαίρειν, παρεὶς ἀποκρίνασθαι τοῖς σεαυτοῦ σοφωτέροις· 
+                            σὺ δὲ δεδιὼς ἄν, τὸ <milestone unit="section" resp="Stephanus" n="101d"/>λεγόμενον, τὴν
+                            σαυτοῦ σκιὰν καὶ τὴν ἀπειρίαν, ἐχόμενος ἐκείνου τοῦ ἀσφαλοῦς τῆς
+                            ὑποθέσεως, οὕτως ἀποκρίναιο ἄν. εἰ δέ τις αὐτῆς τῆς ὑποθέσεως ἔχοιτο,
+                            χαίρειν ἐῴης ἂν καὶ οὐκ ἀποκρίναιο ἕως ἂν τὰ ἀπ’ ἐκείνης ὁρμηθέντα
+                            σκέψαιο εἴ σοι ἀλλήλοις συμφωνεῖ ἢ διαφωνεῖ·  ἐπειδὴ δὲ ἐκείνης αὐτῆς
+                            δέοι σε διδόναι λόγον, ὡσαύτως ἂν διδοίης, ἄλλην αὖ ὑπόθεσιν ὑποθέμενος
+                            ἥτις τῶν ἄνωθεν βελτίστη φαίνοιτο, 
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="101e"/>
+                    
+                        
+                        ἕως ἐπί τι ἱκανὸν ἔλθοις, ἅμα δὲ οὐκ ἂν φύροιο ὥσπερ οἱ ἀντιλογικοὶ περί
+                            τε τῆς ἀρχῆς διαλεγόμενος καὶ τῶν ἐξ ἐκείνης ὡρμημένων, εἴπερ βούλοιό τι
+                            τῶν ὄντων εὑρεῖν; ἐκείνοις μὲν γὰρ ἴσως οὐδὲ εἷς περὶ τούτου λόγος οὐδὲ
+                            φροντίς·  ἱκανοὶ γὰρ ὑπὸ σοφίας ὁμοῦ πάντα κυκῶντες ὅμως δύνασθαι αὐτοὶ
+                            αὑτοῖς ἀρέσκειν·  σὺ δ᾽, εἴπερ εἶ τῶν φιλοσόφων, <milestone unit="page" resp="Stephanus"
+                                n="102"/>
+                        
+                    
+                
+                <milestone unit="section" resp="Stephanus" n="102a"/>
+                    
+                        
+                        οἶμαι ἂν ὡς ἐγὼ λέγω ποιοῖς.</said></p></div>
+                
+</div>
+</body>
+</text>
+</TEI>

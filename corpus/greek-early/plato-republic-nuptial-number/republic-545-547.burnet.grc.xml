@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Πολιτεία</title>
+                <author>Plato</author>
+                <editor>John Burnet</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release">1996</date>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt> 
+            <notesStmt>
+                <note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+                <note>Perseus 2.0</note>
+            </notesStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Plato</author>
+                        <title xml:lang="lat">Platonis Opera</title>
+                        <editor>John Burnet</editor>                       
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1905</date>
+                        </imprint>
+                        <biblScope unit="volume">4</biblScope>
+                    </monogr> 
+                    <ref target="https://archive.org/details/operarecognovitb04platuoft/page/9/mode/1up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and section</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+            <refsDecl>
+                <refState unit="book"/>
+                <refState unit="section"/>
+            </refsDecl>
+
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="eng">English</language>
+            </langUsage>
+            <particDesc>
+                <person><persName>Σωκράτης</persName></person>
+            </particDesc>
+        </profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2017-09-26" who="Lisa Cerrato">improvements to CTS conversion work; various header updates</change>
+            <change when="2015-04-15" who="Stella Dee">converted to CTS EpiDoc</change>
+            <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd</change>
+        </revisionDesc>
+    </teiHeader>
+    
+    <text xml:lang="grc">
+       
+        <body xml:base="urn:cts:greekLit:tlg0059.tlg030.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0059.tlg030.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Republic, Book VIII, Perseus sections 545-547 (Stephanus 545a-548a: the decline of the ideal city and the speech of the Muses with the 'geometrical' or nuptial number, 546a-d), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml; the start tag of the book div is copied and its closing tag added; the rest of the Republic is omitted. -->
+<div type="textpart" subtype="book" n="8">
+<div type="textpart" subtype="section" resp="perseus" n="545">
+
+<p><said who="#Σωκράτης" rend="merge"><milestone unit="page" resp="Stephanus" n="545"/><milestone unit="section" resp="Stephanus" n="545a"/>  
+<milestone ed="P" unit="para"/>διεληλύθαμεν.
+<milestone ed="P" unit="para"/>ἆρʼ οὖν τὸ μετὰ τοῦτο διιτέον τοὺς χείρους, τὸν φιλόνικόν τε καὶ φιλότιμον, κατὰ τὴν Λακωνικὴν ἑστῶτα πολιτείαν, καὶ ὀλιγαρχικὸν αὖ καὶ δημοκρατικὸν καὶ τὸν τυραννικόν, ἵνα τὸν ἀδικώτατον ἰδόντες ἀντιθῶμεν τῷ δικαιοτάτῳ καὶ ἡμῖν τελέα ἡ σκέψις ᾖ, πῶς ποτε ἡ ἄκρατος δικαιοσύνη πρὸς ἀδικίαν τὴν ἄκρατον ἔχει εὐδαιμονίας τε πέρι τοῦ ἔχοντος καὶ ἀθλιότητος, ἵνα ἢ Θρασυμάχῳ πειθόμενοι  <milestone unit="section" resp="Stephanus" n="545b"/> διώκωμεν ἀδικίαν ἢ τῷ νῦν προφαινομένῳ λόγῳ δικαιοσύνην;
+<milestone ed="P" unit="para"/>παντάπασι μὲν οὖν, ἔφη, οὕτω ποιητέον.
+<milestone ed="P" unit="para"/>ἆρʼ οὖν, ὥσπερ ἠρξάμεθα ἐν ταῖς πολιτείαις πρότερον σκοπεῖν τὰ ἤθη ἢ ἐν τοῖς ἰδιώταις, ὡς ἐναργέστερον ὄν, καὶ νῦν οὕτω πρῶτον μὲν τὴν φιλότιμον σκεπτέον πολιτείαν —ὄνομα γὰρ οὐκ ἔχω λεγόμενον ἄλλο· ἢ τιμοκρατίαν ἢ τιμαρχίαν αὐτὴν κλητέον—πρὸς δὲ ταύτην τὸν τοιοῦτον  <milestone unit="section" resp="Stephanus" n="545c"/> ἄνδρα σκεψόμεθα, ἔπειτα ὀλιγαρχίαν καὶ ἄνδρα ὀλιγαρχικόν, αὖθις δὲ εἰς δημοκρατίαν ἀποβλέψαντες θεασόμεθα ἄνδρα δημοκρατικόν, τὸ δὲ τέταρτον εἰς τυραννουμένην πόλιν ἐλθόντες καὶ ἰδόντες, πάλιν εἰς τυραννικὴν ψυχὴν βλέποντες, πειρασόμεθα περὶ ὧν προυθέμεθα ἱκανοὶ κριταὶ γενέσθαι;
+<milestone ed="P" unit="para"/>κατὰ λόγον γέ τοι ἄν, ἔφη, οὕτω γίγνοιτο ἥ τε θέα καὶ ἡ κρίσις.
+<milestone ed="P" unit="para"/>φέρε τοίνυν, ἦν δʼ ἐγώ, πειρώμεθα λέγειν τίνα τρόπον τιμοκρατία γένοιτʼ ἂν ἐξ ἀριστοκρατίας. ἢ τόδε μὲν ἁπλοῦν,  <milestone unit="section" resp="Stephanus" n="545d"/> ὅτι πᾶσα πολιτεία μεταβάλλει ἐξ αὐτοῦ τοῦ ἔχοντος τὰς ἀρχάς, ὅταν ἐν αὐτῷ τούτῳ στάσις ἐγγένηται· ὁμονοοῦντος δέ, κἂν πάνυ ὀλίγον ᾖ, ἀδύνατον κινηθῆναι;
+<milestone ed="P" unit="para"/>ἔστι γὰρ οὕτω.
+<milestone ed="P" unit="para"/>πῶς οὖν δή, εἶπον, ὦ Γλαύκων, ἡ πόλις ἡμῖν κινηθήσεται, καὶ πῇ στασιάσουσιν οἱ ἐπίκουροι καὶ οἱ ἄρχοντες πρὸς ἀλλήλους τε καὶ πρὸς ἑαυτούς; ἢ βούλει, ὥσπερ Ὅμηρος, εὐχώμεθα ταῖς Μούσαις εἰπεῖν ἡμῖν <quote type="verse-paraphrase">ὅπως δὴ</quote>  <milestone unit="section" resp="Stephanus" n="545e"/>  <quote type="continued">πρῶτον</quote> στάσις <quote type="continued">ἔμπεσε</quote> <bibl n="Hom. Il. 1.6">Hom. Il. 1.6</bibl>, καὶ φῶμεν αὐτὰς τραγικῶς ὡς πρὸς παῖδας ἡμᾶς παιζούσας καὶ ἐρεσχηλούσας, ὡς δὴ σπουδῇ λεγούσας, ὑψηλολογουμένας λέγειν;
+<milestone ed="P" unit="para"/>πῶς; 
+
+</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="546">
+
+<p><said who="#Σωκράτης" rend="merge"><milestone unit="page" resp="Stephanus" n="546"/><milestone unit="section" resp="Stephanus" n="546a"/>  
+<milestone ed="P" unit="para"/>ὧδέ πως. χαλεπὸν μὲν κινηθῆναι πόλιν οὕτω συστᾶσαν· ἀλλʼ ἐπεὶ γενομένῳ παντὶ φθορά ἐστιν, οὐδʼ ἡ τοιαύτη σύστασις τὸν ἅπαντα μενεῖ χρόνον, ἀλλὰ λυθήσεται. λύσις δὲ ἥδε· οὐ μόνον φυτοῖς ἐγγείοις, ἀλλὰ καὶ ἐν ἐπιγείοις ζῴοις φορὰ καὶ ἀφορία ψυχῆς τε καὶ σωμάτων γίγνονται, ὅταν περιτροπαὶ ἑκάστοις κύκλων περιφορὰς συνάπτωσι, βραχυβίοις μὲν βραχυπόρους, ἐναντίοις δὲ ἐναντίας. γένους δὲ ὑμετέρου εὐγονίας τε καὶ ἀφορίας, καίπερ ὄντες σοφοί,  <milestone unit="section" resp="Stephanus" n="546b"/> οὓς ἡγεμόνας πόλεως ἐπαιδεύσασθε, οὐδὲν μᾶλλον λογισμῷ μετʼ αἰσθήσεως τεύξονται, ἀλλὰ πάρεισιν αὐτοὺς καὶ γεννήσουσι παῖδάς ποτε οὐ δέον. ἔστι δὲ θείῳ μὲν γεννητῷ περίοδος ἣν ἀριθμὸς περιλαμβάνει τέλειος, ἀνθρωπείῳ δὲ ἐν ᾧ πρώτῳ αὐξήσεις δυνάμεναί τε καὶ δυναστευόμεναι, τρεῖς ἀποστάσεις, τέτταρας δὲ ὅρους λαβοῦσαι ὁμοιούντων τε καὶ ἀνομοιούντων καὶ αὐξόντων καὶ φθινόντων, πάντα προσήγορα  <milestone unit="section" resp="Stephanus" n="546c"/> καὶ ῥητὰ πρὸς ἄλληλα ἀπέφηναν· ὧν ἐπίτριτος πυθμὴν πεμπάδι συζυγεὶς δύο ἁρμονίας παρέχεται τρὶς αὐξηθείς, τὴν μὲν ἴσην ἰσάκις, ἑκατὸν τοσαυτάκις, τὴν δὲ ἰσομήκη μὲν τῇ, προμήκη δέ, ἑκατὸν μὲν ἀριθμῶν ἀπὸ διαμέτρων ῥητῶν πεμπάδος, δεομένων ἑνὸς ἑκάστων, ἀρρήτων δὲ δυοῖν, ἑκατὸν δὲ κύβων τριάδος. σύμπας δὲ οὗτος ἀριθμὸς γεωμετρικός, τοιούτου κύριος, ἀμεινόνων τε καὶ χειρόνων γενέσεων,  <milestone unit="section" resp="Stephanus" n="546d"/> ἃς ὅταν ἀγνοήσαντες ὑμῖν οἱ φύλακες συνοικίζωσιν νύμφας νυμφίοις παρὰ καιρόν, οὐκ εὐφυεῖς οὐδʼ εὐτυχεῖς παῖδες ἔσονται· ὧν καταστήσουσι μὲν τοὺς ἀρίστους οἱ πρότεροι, ὅμως δὲ ὄντες ἀνάξιοι, εἰς τὰς τῶν πατέρων αὖ δυνάμεις ἐλθόντες, ἡμῶν πρῶτον ἄρξονται ἀμελεῖν φύλακες ὄντες, παρʼ ἔλαττον τοῦ δέοντος ἡγησάμενοι τὰ μουσικῆς, δεύτερον δὲ τὰ γυμναστικῆς, ὅθεν ἀμουσότεροι γενήσονται ὑμῖν οἱ νέοι. ἐκ δὲ τούτων ἄρχοντες οὐ πάνυ φυλακικοὶ  <milestone unit="section" resp="Stephanus" n="546e"/> καταστήσονται πρὸς τὸ δοκιμάζειν τὰ Ἡσιόδου τε καὶ τὰ παρʼ 
+<milestone unit="page" resp="Stephanus" n="547"/><milestone unit="section" resp="Stephanus" n="547a"/>
+ ὑμῖν γένη, χρυσοῦν τε καὶ ἀργυροῦν καὶ χαλκοῦν καὶ σιδηροῦν·</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="547">
+        <p><said who="#Σωκράτης" rend="merge"> ὁμοῦ δὲ μιγέντος σιδηροῦ ἀργυρῷ καὶ χαλκοῦ χρυσῷ ἀνομοιότης ἐγγενήσεται καὶ ἀνωμαλία ἀνάρμοστος, ἃ γενόμενα, οὗ ἂν ἐγγένηται, ἀεὶ τίκτει πόλεμον καὶ ἔχθραν. <quote type="verse-paraphrase">ταύτης τοι γενεῆς</quote> <bibl n="Hom. Il. 6.211">Hom. Il. 6.211</bibl> χρὴ φάναι εἶναι στάσιν, ὅπου ἂν γίγνηται ἀεί.
+<milestone ed="P" unit="para"/>καὶ ὀρθῶς γʼ, ἔφη, αὐτὰς ἀποκρίνεσθαι φήσομεν.
+<milestone ed="P" unit="para"/>καὶ γάρ, ἦν δʼ ἐγώ, ἀνάγκη μούσας γε οὔσας.  <milestone unit="section" resp="Stephanus" n="547b"/>  
+<milestone ed="P" unit="para"/>τί οὖν, ἦ δʼ ὅς, τὸ μετὰ τοῦτο λέγουσιν αἱ Μοῦσαι;
+<milestone ed="P" unit="para"/>στάσεως, ἦν δʼ ἐγώ, γενομένης εἱλκέτην ἄρα ἑκατέρω τὼ γένει, τὸ μὲν σιδηροῦν καὶ χαλκοῦν ἐπὶ χρηματισμὸν καὶ γῆς κτῆσιν καὶ οἰκίας χρυσίου τε καὶ ἀργύρου, τὼ δʼ αὖ, τὸ χρυσοῦν τε καὶ ἀργυροῦν, ἅτε οὐ πενομένω ἀλλὰ φύσει ὄντε πλουσίω, τὰς ψυχὰς ἐπὶ τὴν ἀρετὴν καὶ τὴν ἀρχαίαν κατάστασιν ἠγέτην· βιαζομένων δὲ καὶ ἀντιτεινόντων ἀλλήλοις, εἰς μέσον ὡμολόγησαν γῆν μὲν καὶ οἰκίας κατανειμαμένους  <milestone unit="section" resp="Stephanus" n="547c"/> ἰδιώσασθαι, τοὺς δὲ πρὶν φυλαττομένους ὑπʼ αὐτῶν ὡς ἐλευθέρους φίλους τε καὶ τροφέας, δουλωσάμενοι τότε περιοίκους τε καὶ οἰκέτας ἔχοντες, αὐτοὶ πολέμου τε καὶ φυλακῆς αὐτῶν ἐπιμελεῖσθαι.
+<milestone ed="P" unit="para"/>δοκεῖ μοι, ἔφη, αὕτη ἡ μετάβασις ἐντεῦθεν γίγνεσθαι.
+<milestone ed="P" unit="para"/>οὐκοῦν, ἦν δʼ ἐγώ, ἐν μέσῳ τις ἂν εἴη ἀριστοκρατίας τε καὶ ὀλιγαρχίας αὕτη ἡ πολιτεία;
+<milestone ed="P" unit="para"/>πάνυ μὲν οὖν.
+<milestone ed="P" unit="para"/>μεταβήσεται μὲν δὴ οὕτω· μεταβᾶσα δὲ πῶς οἰκήσει; ἢ  <milestone unit="section" resp="Stephanus" n="547d"/> φανερὸν ὅτι τὰ μὲν μιμήσεται τὴν προτέραν πολιτείαν, τὰ δὲ τὴν ὀλιγαρχίαν, ἅτʼ ἐν μέσῳ οὖσα, τὸ δέ τι καὶ αὑτῆς ἕξει ἴδιον;
+<milestone ed="P" unit="para"/>οὕτως, ἔφη.
+<milestone ed="P" unit="para"/>οὐκοῦν τῷ μὲν τιμᾶν τοὺς ἄρχοντας καὶ γεωργιῶν ἀπέχεσθαι τὸ προπολεμοῦν αὐτῆς καὶ χειροτεχνιῶν καὶ τοῦ ἄλλου χρηματισμοῦ, συσσίτια δὲ κατεσκευάσθαι καὶ γυμναστικῆς τε καὶ τῆς τοῦ πολέμου ἀγωνίας ἐπιμελεῖσθαι, πᾶσι τοῖς τοιούτοις τὴν προτέραν μιμήσεται;
+<milestone ed="P" unit="para"/>ναί.  <milestone unit="section" resp="Stephanus" n="547e"/>  
+<milestone ed="P" unit="para"/>τῷ δέ γε φοβεῖσθαι τοὺς σοφοὺς ἐπὶ τὰς ἀρχὰς ἄγειν, ἅτε οὐκέτι κεκτημένην ἁπλοῦς τε καὶ ἀτενεῖς τοὺς τοιούτους ἄνδρας ἀλλὰ μεικτούς, ἐπὶ δὲ θυμοειδεῖς τε καὶ ἁπλουστέρους ἀποκλίνειν, τοὺς πρὸς πόλεμον μᾶλλον πεφυκότας ἢ πρὸς 
+<milestone unit="page" resp="Stephanus" n="548"/><milestone unit="section" resp="Stephanus" n="548a"/>
+ εἰρήνην, καὶ τοὺς περὶ ταῦτα δόλους τε καὶ μηχανὰς ἐντίμως ἔχειν, καὶ πολεμοῦσα τὸν ἀεὶ χρόνον διάγειν, αὐτὴ ἑαυτῆς αὖ τὰ πολλὰ τῶν τοιούτων ἴδια ἕξει;</said></p></div>
+</div><!-- Oldest Open excerpt: closing tag added -->
+</div>
+        </body>
+    </text>
+</TEI>

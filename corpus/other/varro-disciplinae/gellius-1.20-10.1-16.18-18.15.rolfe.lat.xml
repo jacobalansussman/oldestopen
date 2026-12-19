@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Noctes Atticae</title>				
+				<author>Aulus Gellius</author>
+				<editor>John C. Rolfe</editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Bridget Almas</name>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+</respStmt>
+<respStmt>
+	<persName>Zach Himes</persName>
+	<orgName>Tufts University</orgName>
+	<resp>CTS and EpiDoc conversion</resp>
+</respStmt>
+	<respStmt>
+		<persName>Aurélien Berra</persName>
+		<orgName/>
+		<resp>Digital editing</resp>
+	</respStmt>
+<funder n="org:Tufts">Tufts University</funder>
+			</titleStmt>
+			<publicationStmt>
+<publisher>Trustees of Tufts Universities</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+				<date type="release">2009-10-07</date>
+</publicationStmt>
+
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title>The Attic Nights of Aulus Gellius</title>					
+						<editor role="translator">John C. Rolfe</editor>
+						<imprint>
+							<pubPlace>Cambridge, Mass.</pubPlace>
+							<pubPlace>London</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<publisher>William Heinemann</publisher>
+							<date type="printing">1927</date>
+						</imprint>
+					</monogr>
+					<series>Loeb Classical Library</series>
+					<ref target="https://archive.org/details/atticnightsofaul0000gell">Internet Archive</ref><!-- Volume 1 -->
+					<ref target="https://archive.org/details/in.ernet.dli.2015.184632">Internet Archive</ref><!-- Volume 2 -->
+					<ref target="https://archive.org/details/in.ernet.dli.2015.188910">Internet Archive</ref><!-- Volume 3 -->
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts Book and Chapter and Section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts Book and Chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts Book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+                  <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                      </citeStructure>
+                    </citeStructure>
+                  </citeStructure>
+                </refsDecl>
+</encodingDesc>
+	<profileDesc>
+		<langUsage>
+			<language ident="lat">Latin</language>
+			<language ident="grc">Greek</language>
+		</langUsage>
+	</profileDesc>
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        	<change when="2024-07-01" who="Lisa Cerrato">Commented out TOC. Chapter headings were captured in place and this seems superfluous.</change>
+        	<change when="2022-03-29" who="Alison Babeu">Updated header and bibliographic description</change>
+        	<change when="2019-09-13" who="Aurélien Berra">Corrected errors</change>
+        	<change when="2018-06-04" who="Lisa Cerrato">updates to header and encoding</change>
+        	<change when="2015-11-10" who="Zach Himes">Converted to TEI P5/EpiDoc</change>
+			<change when="2009" who="GRC">tagging</change>
+	</revisionDesc>
+	</teiHeader>
+	
+	<text xml:lang="lat">
+		<body xml:base="urn:cts:latinLit:phi1254.phi001.perseus-lat2"> 
+<div type="edition" xml:lang="lat"> 
+<!-- Excerpt for Oldest Open (varro-disciplinae): Aulus Gellius, Noctes Atticae, the chapters that quote or report Varro on the liberal disciplines: I.20 (geometrical figures; Varro on the cube, 'quales sunt tesserae', and his definition of the line, 'longitudo quaedam sine latitudine et altitudine'); X.1 (Varro 'ex libro Disciplinarum quinto' on quarto/quartum; quotation at X.1.6); XVI.18 (optics, canonics and metrics as parts of geometry, ending with Varro's remark on such studies; the attribution of the chapter to the Disciplinae is a modern inference); XVIII.15 ('M. etiam Varro in libris disciplinarum' on the caesura of the hexameter, 'ratione quadam geometrica'). Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div type="textpart" n="1" subtype="book"> <head>Liber Primus</head> 
+<div type="textpart" n="20" subtype="chapter"><head>XX</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p>Quid geometrae dicant <foreign xml:lang="grc">ἐπίπεδον,</foreign> quid <foreign xml:lang="grc">στερεόν,</foreign> quid <foreign xml:lang="grc">κύβον</foreign> quid <foreign xml:lang="grc">γραμμήν;</foreign> quibusque ista omnia Latinis vocabulis appellentur.</p></div> 
+<div type="textpart" n="1" subtype="section"><p>FIGURARUM quae <foreign xml:lang="grc">σχήματα</foreign> geometrae appellant, genera sunt duo, <q>planum</q> et <q>solidum.</q> </p></div> 
+<div type="textpart" n="2" subtype="section"><p> Haec ipsi vocant <foreign xml:lang="grc">ἐπίπεδον καὶ στερεόν.</foreign> <q>Planum</q> est quod in duas partis solum lineas habet, qua latum est et <pb xml:id="v1.p.92"/> qua longum; qualia sunt triquetra et quadrata, quae in area fiunt, sine altitudine. </p></div> 
+<div type="textpart" n="3" subtype="section"><p> <q>Solidum</q> est quando non longitudines modo et latitudines <choice><corr>planas</corr><sic>plans</sic></choice> numeri linearum efficiunt, sed etiam extollunt altitudines, quales sunt ferme metae triangulae quas <q>pyramidas</q> appellant, vel qualia sunt quadrata undique, quae, <foreign xml:lang="grc">κύβους</foreign> illi, nos <q>quadrantalia</q> dicimus. </p></div> 
+<div type="textpart" n="4" subtype="section"><p> <foreign xml:lang="grc">Κύβος</foreign> enim est figura ex omni latere quadrate, <q>quales sunt,</q> inquit M. Varro, <q>tesserae quibus in alveolo luditur,</q></p></div> 
+<div type="textpart" n="5" subtype="section"><p><q rend="merge">ex quo ipsae quoque appellatae <foreign xml:lang="grc">κύβοι</foreign></q> In numeris etiam similiter <foreign xml:lang="grc">κύβος</foreign> dicitur, cum omne latus eiusdem numeri aequabiliter in sese solvitur, sicuti fit cum ter terna ducuntur atque ipse numerus terplicatur.</p> </div> 
+<div type="textpart" n="6" subtype="section"><p>Huius numeri cubum Pythagoras vim habere lunaris circuli dixit, quod et luna orbem suum lustret septem et viginti diebus et numerus ternio, <note>ternio, <foreign xml:lang="grc">ς</foreign> triennio, <foreign xml:lang="grc">ω</foreign>. </note> qui <foreign xml:lang="grc">τριὰς</foreign> Graece dicitur, <choice><corr>tantundem</corr><sic>tatutndem</sic></choice> efficiat in cubo. </p></div> 
+<div type="textpart" n="7" subtype="section"><p><q>Linea</q> autem a nostris dicitur, quam <foreign xml:lang="grc">γραμμὴν</foreign> Graeci nominant. </p></div> 
+<div type="textpart" n="8" subtype="section"><p> Eam <note>ea M., <foreign xml:lang="grc">ω</foreign>. corr. in <foreign xml:lang="grc">ς</foreign></note> M. Varro ita definit: <q>Linea est,</q> inquit, <q>longitudo quaedam sine latitudine et altitudine.</q> </p></div> 
+<div type="textpart" n="9" subtype="section"><p> <foreign xml:lang="grc">Εὐκλείδης</foreign> autem brevius, praetermissa altitudine: <foreign xml:lang="grc">γραμμὴ,</foreign> inquit, est <foreign xml:lang="grc">μῆκος ἀπλατές,</foreign> quod exprimere uno Latino verbo non queas, nisi audeas dicere <q>inlatabile.</q></p> <pb xml:id="v1.p.94"/> </div></div> </div>
+<div type="textpart" n="10" subtype="book"><head>Liber Decimus</head> 
+<div type="textpart" n="1" subtype="chapter"><head>I</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p><q>Tertium</q>ne consul an <q>tertio</q> dici oporteat; et quonam modo Cn. Pompeius, cum in theatro, quod erat dedicaturus, honores suos scriberet, <note>inscriberet, NOII.</note> quaestionem ancipitem istius verbi de consilio Ciceronis vitaverit.</p></div> 
+<div type="textpart" n="1" subtype="section"><p>FAMILIARI meo cuipiam litteras Athenis Romam misi. </p></div> 
+<div type="textpart" n="2" subtype="section"><p> In his scriptum fuit me illi iam <q>tertium</q> scripsisse. </p></div> 
+<div type="textpart" n="3" subtype="section"><p> Is ad me rescripsit petivitque ut rationem dicerem cur <q>tertium</q> ac non <q>tertio</q> scripsissem. Id etiam adscripsit, ut eadem, quid super illo quoque mihi videretur, facerem se certiorem, <q>tertium</q> ne <q>consul</q> et <q>quartum</q> an <q>tertio</q> et <q>quarto</q> dicendum esset, quoniam Romae doctum virum dicere audisset <q>tertio</q> et <q>quarto consul,</q> non <q>tertium quartum</q> que; idque in principio libri III. <note>III. <hi rend="italic">added by Meltzer;</hi> libri, <foreign xml:lang="grc">ω</foreign>.</note> Coelium scripsisse et Quintum Claudium in libro undevicesimo C. Marium creatum <q>septimo</q> consulem dixisse.</p> </div> 
+<div type="textpart" n="4" subtype="section"><p>Ad haec ego rescripsi nihil amplius quam verba M. Varronis, hominis, opinor, quam fuit Claudius cum Coelio doctioris, quibus verbis utrumque de quo ad me scripserat decideretur; </p></div> 
+<div type="textpart" n="5" subtype="section"><p> nam et Varro satis aperte quid dici oporteret edocuit et ego adversus eum qui doctus esse dicebatur litem meam facere absens nolui.</p> <pb xml:id="v2.p.214"/> </div> 
+<div type="textpart" n="6" subtype="section"><p>Verba M. Varronis ex libro <hi rend="italic">Disciplinarum </hi>quinto <choice><corr>haec</corr><sic>hace</sic></choice> sunt: <q>Aliud est <q>quarto</q> praetorem fieri et <q>quartum</q>; quod <q>quarto</q> locum adsignificat ac tres ante factos, <q>quartum</q> tempus adsignificat et ter ante factum. Igitur Ennius recte, quod scripsit: <quote rend="blockquote"> <l>Quintus pater quartum fit consul,</l></quote> et Pompeius timide, quod in theatro, ne adscriberet <q>consul tertium</q> aut <q>tertio,</q> extremas litteras non scripsit.</q></p> </div> 
+<div type="textpart" n="7" subtype="section"><p>Quod de Pompeio Varro breviter et subobscure dixit, Tiro Tullius, Ciceronis libertus, in epistula quadam enarratius scripsit ad hunc ferme modum: <q>Cum Pompeius,</q> inquit, <q>aedem Victoriae dedicaturus foret, cuius gradus vicem theatri essent, nomenque eius et honores scriberentur, <note>inscriberentur, <foreign xml:lang="grc">ΝΟ</foreign><hi rend="sup">2</hi><foreign xml:lang="grc">ΠΧ.</foreign></note> quaeri coeptum est, utrum <q>consul tertio</q> inscribendum esset an <q>tertium.</q> Eam rem Pompeius exquisitissime rettulit ad doctissimos civitatis, cumque dissentiretur et pars <q>tertio,</q> alii <q>tertium</q> scribendum contenderent, rogavit,</q> inquit, <q>Ciceronem Pompeius, ut quod ei rectius videretur scribi iuberet.</q> Tum Ciceronem iudicare de viris doctis veritum esse, ne, quorum opinionem inprobasset, ipsos videretur inprobasse. <q>Persuasit igitur Pompeio, ut neque <q>tertium.</q> neque <q>tertio</q> scriberetur, sed ad secundum usque <hi rend="italic">t</hi> fierent <pb xml:id="v2.p.216"/> litterae, ut verbo non perscripto res quidem demonstraretur, sed dictio tamen ambigua verbi lateret.</q></p> </div> 
+<div type="textpart" n="8" subtype="section"><p>Id autem, quod et Varro et Tiro dixerunt, in eodem nunc theatro non est ita scriptum. </p></div> 
+<div type="textpart" n="9" subtype="section"><p> Nam cum multis annis postea scaena, quae prociderat, refecta esset, numerus tertii consulatus non uti initio primoribus litteris, sed tribus tantum <choice><corr>lineolis</corr><sic>liniolis</sic></choice> incisis significatus est.</p> </div> 
+<div type="textpart" n="10" subtype="section"><p>In M. autem Catonis quarta <hi rend="italic">Origine</hi> ita perscriptum est: <q>Carthaginienses sextum de foedere decessere.</q> Id verbum significat quinquiens ante eos fecisse contra foedus et tum sextum. </p></div> 
+<div type="textpart" n="11" subtype="section"><p> Graeci quoque in significandis huiuscemodi rerum numeris <foreign xml:lang="grc">τρίτον καὶ τέταρτον</foreign> dicunt, quod congruit cum eo quod Latine dicitur: <q>tertium quartumque.</q></p> </div></div> </div>
+<div type="textpart" n="16" subtype="book"><head>Liber Sextus Decimus</head> 
+<div type="textpart" n="18" subtype="chapter"><head>XVIII</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p>Lepida quaedam et memoratu et cognitu de parte geometriae quae <foreign xml:lang="grc">ὀπτική</foreign> appellatur, et item alia quae <foreign xml:lang="grc">κανονική,</foreign> et tertia itidem quae dicitur <foreign xml:lang="grc">μετρική.</foreign></p></div> 
+<div type="textpart" n="1" subtype="section"><p>PARS quaedam geometriae <foreign xml:lang="grc">ὀπτική</foreign> appellatur quae ad oculos pertinet, pars altera, quae ad auris, <foreign xml:lang="grc">κανονική</foreign> vocatur, qua musici ut fundamento artis suae utuntur. </p></div> 
+<div type="textpart" n="2" subtype="section"><p> Utraque harum spatiis et intervallis linearum et ratione numerorum constat.</p> </div> 
+<div type="textpart" n="3" subtype="section"><p><foreign xml:lang="grc">Ὀπτική</foreign> facit multa demiranda id genus, ut in speculo uno imagines unius rei plures appareant; item ut speculum in loco certo positum nihil imaginet, aliorsum translatum faciat imagines; item si rectus speculum spectes, imago fiat tua eiusmodi, ut <pb xml:id="v3.p.188"/> caput deorsum videatur, pedes sursum. Reddit etiam causas ea disciplina cur istae quoque visiones fallant, ut quae in aqua conspiciuntur maiora ad oculos fiant, quae procul ab oculis sunt, minora.</p> </div> 
+<div type="textpart" n="4" subtype="section"><p><foreign xml:lang="grc">Κανονική</foreign> autem longitudines et altitudines vocis emetitur. Longior mensura vocis <foreign xml:lang="grc">ῥυθμός</foreign> dicitur, <foreign xml:lang="grc">μέλος.</foreign> </p></div> 
+<div type="textpart" n="5" subtype="section"><p> Est et alia species <foreign xml:lang="grc">κανονικῆς,</foreign> quae appellatur <foreign xml:lang="grc">μετρική,</foreign> per quam syllabarum longarum et brevium et mediocrium iunctura et modus congruens cum principiis geometriae aurium mensura examinatum. </p></div> 
+<div type="textpart" n="6" subtype="section"><p> <q>Sed haec,</q> inquit M. Varro, <q>aut omnino non discimus aut prius desistimus quam intellegamus cur discenda sint. Voluptas autem,</q> inquit, <q>vel utilitas talium disciplinarum in postprincipiis existit, cum perfectae absolutaeque sunt; in principiis vero ipsis ineptae et insuaves videntur.</q> </p> </div></div> </div>
+<div type="textpart" n="18" subtype="book"><head>Liber Octavus Decimus</head> 
+<div type="textpart" n="15" subtype="chapter"><head>XV</head> 
+<div type="textpart" n="a" subtype="section"> <head>Argument</head> <p>Quod M. Varro in herois versibus observaverit rem nimis anxiae et curiosae observationis.</p></div> 
+<div type="textpart" n="1" subtype="section"><p>IN longis versibus qui <q>hexametri</q> vocantur, item in senariis, animadverterunt metrici primos duos pedes, item extremos duos, habere singulos posse integras partes orationis, medios haut umquam posse, sed constare eos semper ex verbis aut divisis aut mixtis atque confusis. </p></div> 
+<div type="textpart" n="2" subtype="section"><p> M. etiam Varro in libris <hi rend="italic"><choice><corr>disciplinarum</corr><sic>Disciplinarurm</sic></choice></hi> scripsit, observasse sese in versu hexametro, quod omnimodo quintus semipes verbum finiret et quod priores quinque semipedes aeque magnam vim haberent in efficiendo versu atque alii posteriores septem, idque ipsum ratione quadam geometrica fieri disserit. </p> </div></div> </div> <pb xml:id="v3.p.348"/> 
+</div></body></text></TEI>

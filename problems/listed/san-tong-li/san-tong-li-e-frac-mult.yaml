@@ -1,0 +1,32 @@
+id: san-tong-li-e-frac-mult
+title: How are days and speeds with fractions multiplied?
+statement: For whole n and fraction b/c, n*(b/c) = (bn)/c; for mixed numbers, (a + b/c)(d + e/f) = ((ca+b)(fd+e))/(cf) (rationals, positive denominators).
+kind: yes-no
+date:
+  earliest: -32
+  latest: 23
+  note: Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin "made the San tong li and Pu to explain the Chunqiu". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE.
+source:
+  text: san-tong-li
+  author: Liu Xin
+  work: San tong li (Triple Concordance astronomical system) of Liu Xin
+  locus: Hanshu 21 下, 統術
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints.
+  original: 推五步，置始見以來日數，至所求日，各以其行度數乘之。其星若日有分者，分子乘全為實，分母為法。其兩有分者，分母分度數乘全，分子從之，令相乘為實，分母相乘為法，實如法得一，名曰積度。數起星初見星宿所在宿度，算外，則星所在宿度也。
+  translation: If the star or the sun has a fraction, the numerator multiplies the whole for the dividend and the denominator is the divisor. If both have fractions, the denominators multiply the wholes and the numerators are added; multiply these for the dividend, the denominators for the divisor; dividend by divisor gives the accumulated degrees.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: rule for multiplying fractions Checked in Lean (OldestOpen.Listed.r3u30.c04_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u30.c04
+  resolution: OldestOpen.Listed.r3u30.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u30.c04_equiv)."

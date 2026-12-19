@@ -1,0 +1,49 @@
+id: theon-of-smyrna-expositio-c39
+title: In a harmonic proportion does the mean exceed and fall short by the same part of the extremes, and is (a+c)b = 2ac?
+statement: 6:2 = (6-3):(3-2); for positive whole a > b > c with a:c = (a-b):(b-c), (a-b)/a = (b-c)/c and (a+c)*b = 2*a*c; and 6-3 = 6/2, 3-2 = 2/2, (6+2)*3 = 24 = 2*(6*2).
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.114-115 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.114-115 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    ἁρμονικὴ δέ ἐστιν ἀναλογία, ἐπειδὰν τριῶν ὅρων
+
+     προτεθέντων ὅν ἔχει λόγον ὁ πρῶτος πρὸς τὸν τρίτον,
+    τὸν αὐτὸν ἡ τοῦ πρώτου ὑπεροχὴ πρὸς τὴν τοῦ δευ-
+    τέρον ὑπεροχὴν ἔχῃ· οἷον ϛʹ γʹ βʹ· ἡ γὰρ ἑξὰς πρὸς
+    τὴν δυάδα τριπλασία ἐστί· καὶ ἡ ὑπεροχὴ δὲ τῆς ἑξάδος
+    πρὸς τὰ γʹ τριὰς οὖσα τριπλασία ἐστὶ τῆς μονάδος,
+
+     ἥτις ὑπεροχή ἐστι τῆς τριάδος συγκρινομένης πρὸς τὰ
+    βʹ. συμβέβηκε δὲ ταύτῃ τῇ ἀναλογίᾳ, τὸν μέσον ὅρον
+    τῷ αὐτῷ μέρει κατὰ τοὺς ἄκρους ὑπερέχειν τε καὶ
+    ὑπερέχεσθαι· οἷον βʹ γʹ ϛʹ. καὶ γὰρ ὁ τῶν ϛʹ τῷ ἡμίσει
+    αὑτοῦ ὑπερέχει τῆς τριάδος καὶ ἡ δυὰς τῷ ἑαυτῆς ἡμίσει
+
+     ὑπερέχεται ὑπὸ τῆς τριάδος. καὶ τοὺς ἄκρους δὲ συντε-
+    θέντας ἀλλήλοις καὶ ὑπὸ τοῦ μέσου πολλαπλασιασθέντας
+    διπλασίους ἂν εὕροιμεν …
+  translation: "Harmonic proportion is when, of three terms, as the first is to the third so the excess of the first is to the excess of the second, as 6, 3, 2: 6 is triple 2, and the excess of 6 over 3, being 3, is triple the unit, the excess of 3 over 2. It happens to this proportion that the mean exceeds and is exceeded by the same part of the extremes, as 2, 3, 6: 6 exceeds 3 by its own half, and 2 is exceeded by 3 by its own half. And the extremes added together and multiplied by the mean are double the product of the extremes: 6 and 2 make 8, times 3 gives 24; and twice 6 is 12, and 24 is double it."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: H = 2ac/(a+c) Checked in Lean (OldestOpen.Listed.r3u42.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c16
+  resolution: OldestOpen.Listed.r3u42.c16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'The same part' read as the same fraction (the classical harmonic property, R8); read strictly as a unit fraction it fails, e.g. 35, 20, 14 (3/7). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u42.Fidelity.c16_equiv)."

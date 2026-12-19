@@ -1,0 +1,47 @@
+id: jiuzhang-suanshu-rule-zhengfu
+title: Are the rules for adding and subtracting positive and negative numbers right?
+statement: "For rationals a, b and positive p: in subtraction, same signs give |a-b| = ||a|-|b||, different signs give |a-b| = |a|+|b|, 0-p = -p and 0-(-p) = p; in addition, different signs give |a+b| = ||a|-|b||, same signs give |a+b| = |a|+|b|, 0+p = p and 0+(-p) = -p."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: VIII, after 3
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VIII, after 3. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    正負術曰〈今兩算得失相反要令正負以名之正算赤負算黑否則以邪〉
+    　　〈正爲異方程自有赤黑相取左右數相推求之術而其并減之勢不得交通故使赤〉
+    　　〈黑相消奪之於算或減或益同行異位殊爲二品各有并減之差見於下焉著此二〉
+    　　〈條特繫之禾以成此二條之意故赤黑相雜足以定上下之程減益雖殊足以通左〉
+    　　〈右之數差實雖分足以應同異之率然則其正無入負之負無入正之其率不妄也〉
+    　　同名相除〈此爲以赤除赤以黑除黑行求相減者爲法頭位也然則頭位〉
+    　　〈同名者當用此條頭位異名者當用下條〉異名相益〈益行減行當各以其〉
+    　　〈類矣其異名者非其類也非其類者猶無對也非所得減也故赤用黑對則除黑無〉
+    　　〈對則除赤赤黑并於本數此爲相益之皆所以爲消奪消奪之與減益成一實也術〉
+    [Page 0392/10]
+    　　〈本取要必除行首至於他位不嫌多少故或令相減或令相并理無同異一也〉正
+    　　無入負之負無入正之〈無入爲無對也無所得減則使消奪〉
+    　　〈者居位也其當以列實或減下實而中行正負雜者亦用此條此條者同名減實異〉
+    　　〈名益實正無入負之負無入正之也〉其異名相除同名相益
+    　　正無入正之負無入負之〈此條異名相除爲例故亦與上〉
+  translation: "The rule of positive and negative: same names subtract, different names add; positive with nothing opposite make it negative, negative with nothing make it positive. [Addition:] different names subtract, same names add; positive with nothing make it positive, negative with nothing make it negative."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: rules of signed-number arithmetic Checked in Lean (OldestOpen.Listed.r3u45.c04_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u45.c04
+  resolution: OldestOpen.Listed.r3u45.c04_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The result's sign (that of the first number) is the standard reading; the text names only the operation on magnitudes. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". main also fixed the sign of each signed difference/sum, which the cited words do not give (only magnitudes, and the name only against nothing); rewritten to the blind statement (R3) The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u45.Fidelity.c04_equiv)."

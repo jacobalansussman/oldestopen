@@ -1,0 +1,75 @@
+id: euclid-elements
+status: collected
+summary: Heiberg's Greek text of Elements I-XIII (1883-1888) in the Perseus Digital Library's TEI edition, with Heath's English translation (1908) from the same Perseus repository, both CC BY-SA 4.0. Heiberg's apparatus, Latin translation, appendices and the scholia are not in the digital text.
+files:
+  - path: elements-i-xiii.heiberg.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: "All thirteen books: definitions, postulates, common notions and propositions (Book X with its three sets of definitions), without Heiberg's critical apparatus. Four pairs of propositions are each encoded in a single div, so the div numbering skips a number: I.29 contains I.29 and I.30, II.6 contains II.6 and II.7, X.5 contains X.5 and X.6, XII.6 contains XII.6 and XII.7. The text of all four is present."
+    edition: "Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888; Perseus Digital Library TEI edition, urn:cts:greekLit:tlg1799.tlg001.perseus-grc2"
+    edition_year: 1883
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to https://www.perseus.tufts.edu/.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml
+    sha256: 88f8afa683dc953e7b07240c587348bc14d58426e1c6b775201056c3f5193ad6
+    bytes: 1958663
+  - path: elements-i-xiii.heath-1908.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: Heath's translation of Books I-XIII (definitions, postulates, common notions and propositions, with his page breaks and 134 of his short textual notes, mostly on Book I), without his long commentary. Every proposition has its own div (I.1-48, II.1-14, X.1-115, XII.1-18). Heath translates five common notions where the Greek file has nine.
+    edition: "Heath, T. L. (trans.) The Thirteen Books of Euclid's Elements, 3 vols. Cambridge: Cambridge University Press, 1908; Perseus Digital Library TEI edition, urn:cts:greekLit:tlg1799.tlg001.perseus-eng2"
+    edition_year: 1908
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg1799/tlg001/tlg1799.tlg001.perseus-eng2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to https://www.perseus.tufts.edu/.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg1799/tlg001/tlg1799.tlg001.perseus-eng2.xml
+    sha256: 08b5b1aa9e5452a38ac5e87d65eeb32d856cd8fadf2eb03a81e2a0c361795654
+    bytes: 1848815
+links:
+  - citation: "Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888 (scans, with apparatus, Latin translation, appendices and scholia in vol. V)."
+    url: https://archive.org/details/euclidisoperaomn01eucl
+    content: edition+translation
+    license: public domain (published 1883-1888)
+    reason: duplicate
+    note: The edition reproduced by the stored Greek text. The scans add Heiberg's apparatus, figures and Latin translation. Perseus cites archive.org euclidisoperaomn01eucluoft and euclidisoperaomn02eucluoft for vols. I-II, and HathiTrust coo.31924101918617 and coo.31924102028861 for vols. III-IV.
+  - citation: Heath, T. L. (trans.) The Thirteen Books of Euclid's Elements, 3 vols. Cambridge, 1908 (scan, with Heath's full commentary).
+    url: https://archive.org/details/thirteenbookseu00heibgoog
+    content: translation+commentary
+    license: public domain (published 1908)
+    reason: duplicate
+    note: The translation is stored from Perseus; the commentary is only in the scans.
+  - citation: "Heiberg, J. L., rev. E. S. Stamatis. Euclidis Elementa, 5 vols. Leipzig: Teubner, 1969-1977."
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+  - citation: "Vitrac, B. (trans.) Euclide, Les Elements, 4 vols. Paris: Presses Universitaires de France, 1990-2001."
+    url: null
+    content: translation+commentary
+    license: copyright
+    reason: copyright
+  - citation: "Fitzpatrick, R. (ed. and trans.) Euclid's Elements of Geometry: the Greek text of J. L. Heiberg (1883-1885) with an English translation. 2007, rev. 2008."
+    url: https://farside.ph.utexas.edu/Books/Euclid/Elements.pdf
+    content: edition+translation
+    license: no licence stated in the PDF; the translation is copyright
+    reason: duplicate
+    note: Heiberg's Greek text again, with a modern English translation; the Greek is already stored from Perseus.
+notes: |
+  The Perseus Greek text is Heiberg's main text only, without his apparatus; Heiberg's square brackets (suspected
+  interpolations) are encoded as <del>, as in common notions 4-6. Citation scheme: book / type (def, post, comm_not, prop; in Book X def1, prop1, def2,
+  prop2, def3, prop3) / number; Book X propositions are numbered continuously 1-115 across the three sections.
+  The Greek file merges four pairs of propositions (see coverage_note). The common notions differ in number
+  between the two files (Greek 9, Heath 5) because Heath translates only the five he accepted as genuine and
+  discusses the rest in his commentary. Proposition counts per book in the Greek file: I 47 divs (48
+  propositions), II 13 (14), III 37, IV 16, V 25, VI 33, VII 39, VIII 27, IX 36, X 114 (115), XI 39, XII 17 (18),
+  XIII 18. The Elephantine ostraca are catalogued separately (elephantine-geometrical-ostraca); papyrus fragments of the text such as P.Oxy. I 29 are not included here.
+checked: false

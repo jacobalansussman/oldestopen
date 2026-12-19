@@ -1,0 +1,32 @@
+id: "bmapt-no-67-mlc-2205-g-steps"
+title: "Working: Function G from Φ, decreasing: opposite 2,13;20 put 2,40; below each node, deduct from the node …"
+statement: "Each of these steps, as the text states it, holds: (1) 2.13.20 ... [2].40; EN 2.13.2.13.20 ... GAM 1 ... 2.40.17.46.40 [2*60+40+(2*60+13+20/60-(2*60+13+2/60+13/3600+20/216000))*1 = 2*60+40+17/60+46/3600+40/216000] (obv. 1-5); (2) 2.13.2.13.20 ... EN [2.12.44.26.40] ... [GAM 2] ... 2.40.53.20 [2*60+40+17/60+46/3600+40/216000+(2*60+13+2/60+13/3600+20/216000-(2*60+12+44/60+26/3600+40/216000))*2 = 2*60+40+53/60+20/3600] (obv. 5-9); (3) 2.12.44.26.40 ... 2.12.26.40 ... GAM 3 ... 2.41.46.40 [2*60+40+53/60+20/3600+(2*60+12+44/60+26/3600+40/216000-(2*60+12+26/60+40/3600))*3 = 2*60+41+46/60+40/3600] (obv. 9-13); (4) 2.12.26.40 ... 2.12.8.53.20 ... GAM 4 ... 2.42.57.46.40 [2*60+41+46/60+40/3600+(2*60+12+26/60+40/3600-(2*60+12+8/60+53/3600+20/216000))*4 = 2*60+42+57/60+46/3600+40/216000] (obv. 13-16); (5) 2.12.8.53.20 ... 2.11.51.6.40 ... GAM 5 ... [2].44.26.40 [2*60+42+57/60+46/3600+40/216000+(2*60+12+8/60+53/3600+20/216000-(2*60+11+51/60+6/3600+40/216000))*5 = 2*60+44+26/60+40/3600] (obv. 16-21); (6) 2.11.51.6.40 ... 2.11.33.20 ... GAM 6 ... 2.46.13.20 [2*60+44+26/60+40/3600+(2*60+11+51/60+6/3600+40/216000-(2*60+11+33/60+20/3600))*6 = 2*60+46+13/60+20/3600] (obv. 21 - rev. 4)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-67-mlc-2205). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-67-mlc-2205"
+  author: null
+  work: "MLC 2205, Babylonian procedure text for the Moon, System A (BMAPT No. 67)"
+  locus: "obv. 1 - rev. 7"
+  citation: "MLC 2205, Babylonian procedure text for the Moon, System A (BMAPT No. 67), obv. 1 - rev. 7. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 67."
+  witness: "The tablet itself."
+  original: "1. [a-na tar-ṣi] 2#.13.20 LA₂-u₂ [2].40 GAR-an\n#tr.en: [Opposite] 2,13;20, decreasing, you put down 2,40.\n2. [mim-ma ša₂ al]-la <<2.13.2.13>> 2.13.20 LA₂-u₂\n3. [i-maṭ-ṭ]u-u₂ EN 2.13.2.13.20 LA₂-u₂ TA 2.13.20\n#tr.en: until 2,13;2,13,20, decreasing,\n4. [E₁₁]-ma ša₂ re-hi GAM 1 DU-ma KI 2.40 TAB-ma GAR-an\n#tr.en: you deduct from 2,13;20, and what remains you multiply by 1, and you add it with 2,40 and you put it down.\n5. [a-na tar-ṣ]i 2.13.2.13.20 LA₂-u₂ 2.40.17.46.40 GAR-an\n#tr.en: [Opposite] 2,13;2,13,20, decreasing, you put down 2,40;17,46,40.\n6. [mim-ma ša₂ al-l]a 2.13.2.13.20 LA₂-u₂ i-maṭ-ṭu-u₂ EN\n#tr.en: [That which is le]ss than 2,13;2,13,20, decreasing, until\n7. [2.12.44.26.40] LA₂-u₂ T …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo67Mlc2205.r001_steps_true)."
+  year: null
+  note: "Problem: Function G from Φ, decreasing: opposite 2,13;20 put 2,40; below each node, deduct from the node, multiply the rest by 1, 2, 3, ... 7 in successive intervals of 0;17,46,40 and add to the node's G value."
+lean:
+  statement: "OldestOpen.Calc.BmaptNo67Mlc2205.r001_steps"
+  resolution: "OldestOpen.Calc.BmaptNo67Mlc2205.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Each step's G value is stated as the next 'opposite' value; the procedure's increments are not written out. Last rule (rev. 5-7, factor 7 down to 2,11;15,33,20) has no stated result. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.21/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="lat">Res Rustica, Books I-IX</title>
+              <author>Columella</author>
+            <editor>Harrison Boyd Ash</editor>
+            <editor>E.S. Forster</editor>
+            <editor>Edward H. Heffner</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:Mellon">The Mellon Foundation</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release">2011-03-14</date>
+         </publicationStmt>
+         <notesStmt> 
+            <note anchored="true">Keyboarding. Volume 3 missing.</note></notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Columella</author>
+                  <title>On Agriculture</title>
+                  <editor>Harrison Boyd Ash</editor>
+                  <editor>E. S. Forster</editor>
+                  <editor>Edward H. Heffner</editor>
+                  <imprint>
+                     <biblScope unit="volume">1-2</biblScope>
+                     <pubPlace>London</pubPlace>
+                     <pubPlace>Cambridge</pubPlace>
+                     <publisher>William Heinemann</publisher>
+                     <publisher>Harvard University</publisher>
+                     <date from="1941" to="1955" type="print">1941-1955</date>
+                  </imprint>
+               </monogr>
+               <ref target="http://www.archive.org/details/onagriculturewit01coluuof">Internet Archive</ref>
+               <ref target="http://www.archive.org/details/onagriculturewit02coluuoft">Internet Archive</ref>
+            </biblStruct>
+          
+         </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\d+).(\w+).(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+               <p>This pointer pattern extracts section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\d+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="chapter" n="chunk"/>
+            <refState unit="section"/>
+         </refsDecl>
+
+
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                    <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+                  </citeStructure>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+              <language ident="lat">Latin</language>
+              <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2017-10-31" who="Lisa Cerrato">Header changes to reflect information from two volumes.</change>
+         <change when="2016-11-16" who="Thibault Clérice">CapiTainS, Epidoc and Bumped URN</change>
+         <change when="2016-11-16" who="Thibault Clérice">Merged with ./phi0845.phi002.perseus-lat2 as composite work</change>
+      </revisionDesc>
+  </teiHeader>
+    <!-- Oldest Open excerpt: Columella, Res rustica II.12 and III.3 only, whole chapters copied verbatim (header and markup unchanged) from canonical-latinLit data/phi0845/phi002/phi0845.phi002.perseus-lat3.xml; the rest of the work is omitted. Page numbers (pb) are those of the Loeb edition, vol. 1 (H. B. Ash, 1941). Repository licence (canonical-latinLit README and license.md): Creative Commons Attribution-ShareAlike 4.0 International. -->
+
+   <text xml:lang="lat">
+      <body xml:base="urn:cts:latinLit:phi0845.phi002.perseus-lat3">
+         <div xml:lang="lat" type="edition">
+            <div type="textpart" n="2" subtype="book">
+<!-- Oldest Open excerpt: book=2/chapter=12; last page break before this point in the source: pb n="v.1.p.186" -->
+               <div type="textpart" n="12" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>Et ut iam percenseamus, quot operis in aream perducantur ea, quae terrae credidimus, tritici modii quattuor vel quinque bubulcorum operas occupant quattuor, occatoris unam, sartoris duas primum et unam cum iterum sariuntur, runcatoris unam, messoris unam et dimidiam; in totum summam operarum decem et dimidiam. Siliginis modii quinque totidem operas desiderant. Seminis1 modii novem vel decem totidem operas quot tritici modii quinque
+postulant.</p>
+                  </div>
+
+                  <div type="textpart" n="2" subtype="section">
+                     <p>Hordei modii quinque bubulci operas tres exigunt, occatoriam unam, sartoriam unam et dimidiam, messoriam unam: summam operarum sex et dimidiam. Fabae modii quattuor vel sex in vetereto duas operas bubulcorum detinent, at in restibili unam; occantur sesquiopera, sariuntur sesquiopera et una opera <note target="#n.v.1.p.186.2"/>iterum, tertium <note target="#n.v.1.p.186.3"/>sariuntur una opera, metuntur una: summa fit operarum octo
+vel septem.</p>
+                  </div>
+
+                  <div type="textpart" n="3" subtype="section">
+                     <p>Viciae modii sex vel septem in vetereto bubulcorum duas operas volunt, in restibili unam,
+
+<note xml:id="n.v.1.p.186.1">Seminis S: si seminis AR: Sesamii vel Sesami vulgo ante Schn.; sed Pontedera adorei proposuit.
+</note>
+                        <note xml:id="n.v.1.p.186.2">sariuntur s. e. u. opera Lundström: sariuntur sex una opera R plerique; om. SA: sarriuntur sesquiopera, iterum sarriuntur una opera, et tertio una vulgo.
+</note>
+                        <note xml:id="n.v.1.p.186.3">tertium add. Lundström.
+a I.e., in modern botanical usage, dicotyledonous.
+b The amount of seed required for sowing one iugerum; cf. II. 9. 1.
+
+</note>
+                        <pb n="v.1.p.188"/>
+
+item occantur una opera, metuntur una: summa fit operarum quattuor.<note target="#n.v.1.p.188.1"/>Ervi modii quinque totidem operis conseruntur, occantur una, item singulis sariuntur, runcantur, metuntur; quae cuncta sex operas occupant. Siliquae modii sex vel septem totidem operis obruuntur, metuntur una. Phaseoli modii quattuor obruuntur totidem operis, occantur
+una, metuntur una.</p>
+                  </div>
+
+                  <div type="textpart" n="4" subtype="section">
+                     <p>Cicerae vel cicerculae modii quattuor operas bubulcorum tres postulant, occantur una opera, runcantur una, velluntur una: summa fit sex operarum. Lentis sesquimodius totidem operis <note target="#n.v.1.p.188.2"/>obruitur,<note target="#n.v.1.p.188.3"/>occatur una, saritur duabus, runcatur una, vehitur una: summa fit operarum octo. Lupini modii decem obruuntur una, occantur una, metuntur una. Mihi sextarii quattuor totidemque panici bubulcorum operas occupant quattuor, occantur operis tribus, sariuntur tribus; quot operis
+carpantur, incertum est.</p>
+                  </div>
+
+                  <div type="textpart" n="5" subtype="section">
+                     <p>Ciceris modii tres operis totidem seminantur, occantur duabus, sariuntur una, runcantur una, velluntur tribus: summa fit undecim operarum. Lini decem modii vel octo quattuor iugis conseruntur, occantur tribus,<note target="#n.v.1.p.188.4"/>runcantur una, velluntur tribus: summa fit undecim operarum. Sesami sextarii sex tribus iugis a proscissione coluntur, <note target="#n.v.1.p.188.5"/>occantur <note target="#n.v.1.p.188.6"/>operis quattuor, sariuntur quattuor
+
+<note xml:id="n.v.1.p.188.1">sic codd., Lundström: vel trium add. Ald., Gesn., Schn.
+</note>
+                        <note xml:id="n.v.1.p.188.2">operas R, edd. ante Lundström.
+</note>
+                        <note xml:id="n.v.1.p.188.3">obruitur add. Madvig, Lundström; om. SA, vett. edd.: desiderat R, Ald., Gesn., Schn.
+</note>
+                        <note xml:id="n.v.1.p.188.4">operis tribus Ald., Gesn. Schn.
+</note>
+                        <note xml:id="n.v.1.p.188.5">coluntur R, edd.: tolluntur SA, Lundström.
+</note>
+                        <note xml:id="n.v.1.p.188.6">post occantur verba tribus runcantur una velluntur tribus summa fit e sententia antecedente repetunt SA, teste Lundström: occantur operis tribus, s. q., e. s. i. d., runcantur una, velluntur duabus.Summa fit Schn. praeeunte Pontedera.
+
+</note>
+                        <pb n="v.1.p.190"/>
+
+et sariuntur iterum duabus, metuntur duabus:</p>
+                  </div>
+
+                  <div type="textpart" n="6" subtype="section">
+                     <p>summa fit operarum quindecim. Cannabis seritur, ut supra docuimus, sed incertum est quantam impensam curamque desideret. At Medica obruitur non aratro, sed, ut dixi, ligneis rastellis. Iugerum agri eius occant duo,<note target="#n.v.1.p.190.1"/>sarit unus, metit unus.<note target="#n.v.1.p.190.2"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="7" subtype="section">
+                     <p>Hac consummatione operarum colligitur posse agrum ducentorum iugerum subigi duobus iugis bovum <note target="#n.v.1.p.190.3"/>totidemque bubulcis et sex mediastinis, si tamen vacet arboribus. At ubi<note target="#n.v.1.p.190.4"/>sit arbustum, tamen <note target="#n.v.1.p.190.5"/>eundem modum Saserna tribus hominibus adiectis adseverat probe satis excoli. Quae nos ratio docet sufficere posse iugum bovum tritici centum viginti quinque modiis totidemque leguminum, ut sit in assem <note target="#n.v.1.p.190.6"/>autumnalis satio modiorum ducentorum quinquaginta, et posthac nihilo minus conserantur <note target="#n.v.1.p.190.7"/>trimestrium modii <note target="#n.v.1.p.190.8"/>quinque et septuaginta.</p>
+                  </div>
+
+                  <div type="textpart" n="8" subtype="section">
+                     <p>Hoc deinde sic probatur. Semina, quae quarto sulco seruntur in iugeribus viginti quinque, desiderant bubulcorum operas centum decem et quinque; nam proscinditur is agri modus, quamvis durissimi, quinquaginta operis, iteratur quinque et
+viginti, tertiatur et conseritur quadraginta.</p>
+                  </div>
+
+                  <div type="textpart" n="9" subtype="section">
+                     <p>Cetera <note target="#n.v.1.p.190.9"/>legumina occupant operas sexaginta, id est menses duos. Pluviales quoque et feriarum computantur, quibus non aratur, dies quinque et quadraginta; item peracta sementi, quibus requiescunt, dies
+
+<note xml:id="n.v.1.p.190.1">occantur duabus R: occatur duabus M, Ald., Gesn.
+</note>
+                        <note xml:id="n.v.1.p.190.2">sarit una metit una R: sarritur una, metitur una M, Ald., Gesn.
+</note>
+                        <note xml:id="n.v.1.p.190.3">sic SA, Lundström: boum R, et vulgo.
+</note>
+                        <note xml:id="n.v.1.p.190.4">si Ald., Gesn., Schn.
+</note>
+                        <note xml:id="n.v.1.p.190.5">tamen om. SA, edd. ante Lundström.
+</note>
+                        <note xml:id="n.v.1.p.190.6">asse Ursinus, Schn.
+</note>
+                        <note xml:id="n.v.1.p.190.7"> conseram S: conssrant A et R plerique: conserat Ald., Gesn., Schn.
+</note>
+                        <note xml:id="n.v.1.p.190.8"> modios Ald., Gesn., Schn.
+</note>
+                        <note xml:id="n.v.1.p.190.9"> Cetera am. Schn.
+
+</note>
+                        <pb n="v.1.p.192"/>
+
+triginta. Sic in asse fiunt octo menses et dies decem. Supersunt tamen de anno tres reliqui menses et dies quinque et viginti, quos absumamus <note target="#n.v.1.p.192.1"/>aut in satione trimestrium aut in vecturis faeni et pabulorum et stercoris aliorumque utensilium.
+</p>
+                  </div>
+               </div>
+</div>
+            <div type="textpart" n="3" subtype="book">
+<!-- Oldest Open excerpt: book=3/chapter=3; last page break before this point in the source: pb n="v.1.p.252" -->
+               <div type="textpart" n="3" subtype="chapter">
+                  <div type="textpart" n="1" subtype="section">
+                     <p>Nunc prius quam de satione vitium disseram, non alienum puto velut quoddam fundamentum iacere disputationi futurae, ut ante perpensum et exploratum habeamus an locupletet patrem familiae vinearum cultus. Est enim paene adhuc supervacuum de his conserendis praecipere, dum quod prius est, nondum concedatur an omnino sint habendae. Idque adeo plurimi dubitent, ut multi refugiant et reformident talem positionem ruris, atque optabiliorem pratorum possessionem pascuorumque
+vel silvae caeduae iudicent;</p>
+                  </div>
+
+                  <div type="textpart" n="2" subtype="section">
+                     <p>nam de arbusto etiam inter auctores non exigua pugna fuit, abnuente Saserna genus id ruris, Tremelio maxime probante. Sed et hanc sententiam suo loco aestimabimus.<note target="#n.v.1.p.252.1"/>Interim studiosi agricolationis hoc primum docendi sunt, uberrimum esse reditum vinearum. Atque ut omittam veterem illam felicitatem arvorum,<note target="#n.v.1.p.252.2"/>quibus et ante iam Cato Marcus, et mox Varro Terentius, prodidit singula iugera vinearum sescenas urnas vini praebuisse—id enim maxime adseverat in primo libro rerum rusticarum Varro—nec una regione
+
+<note xml:id="n.v.1.p.252.1">estimavimus S: extimabimus ac: existimabimus M.
+</note>
+                        <note xml:id="n.v.1.p.252.2">arborum SA1.
+a I.e. the lower quality of the prolific vine is more than offset by the quantity of its yield.
+b I.e. the arbustum.
+c Varro, R.R. I. 2. 7, quoting Cato, Origines.
+d 1 urna = 1/2 amphora = about 3.42 U.S. (2.85 Brit.) gallons.
+
+</note>
+                        <pb n="v.1.p.254"/>
+
+piovenire solitum, verum et in Faventino <note target="#n.v.1.p.254.1"/>agro
+et in Gallico, qui nunc Piceno contribuitur;</p>
+                  </div>
+
+                  <div type="textpart" n="3" subtype="section">
+                     <p>his certe temporibus Nomentana regio celeberrima fama est inlustris, et praecipue quam possidet Seneca, vir excellentis ingenii atque doctrinae, cuius in praediis vinearum iugera singula culleos octonos reddidisse plerumque, compertum est. Nam illa videntur prodigialiter in nostris Ceretanis accidisse, ut aliqua vitis apud te excederet uvarum numerum duorum milium et apud me octingenae <note target="#n.v.1.p.254.2"/>stirpes insitae intra biennium septenos culleos peraequarent; ut primae vineae centenas amphoras iugeratim praeberent, cum prata et pascua et silvae, si centenos sestertios in singula iugera efficiant, optime domino consulere
+videantur.</p>
+                  </div>
+
+                  <div type="textpart" n="4" subtype="section">
+                     <p>Nam frumenta maiore <note target="#n.v.1.p.254.3"/>quidem parte <note target="#n.v.1.p.254.4"/>Italiae quando cum quarto responderint, vix meminisse possumus.<note target="#n.v.1.p.254.5"/>Cur ergo res infamis est? Non quidem suo sed hominum inquit vitio Graecinus: primum, quod in explorandis seminibus nemo adhibet diligentiam, et ideo pessimi generis plerique vineta conserunt; deinde sata non ita nutriunt, ut ante
+
+<note xml:id="n.v.1.p.254.1">florentino Sa: flor. expunet. et faventino in mar q. A.
+</note>
+                        <note xml:id="n.v.1.p.254.2">octingenae SAcM: ottingene a: octogenae vulgo.
+</note>
+                        <note xml:id="n.v.1.p.254.3">maiorem SAa, Sobel.
+</note>
+                        <note xml:id="n.v.1.p.254.4">partem SA, Sobel.
+</note>
+                        <note xml:id="n.v.1.p.254.5">possimus S (in possumus con.) A, Sobel.
+a Mod. Faenza.
+b A strip of land running along the Adriatic coast of Italy.
+c Lucius Annaeus Seneca, the philosopher.
+d 1 culleus = 20 amphorae = about 137 U.S. (114 Brit.) gallons.
+e See Introd., p. xi.
+f Perhaps the two iugera of grafted vines mentioned in III. 9. 6. For the varying number of vines planted to the iugerum, see V. 3.
+
+</note>
+                        <pb n="v.1.p.256"/>
+
+
+convalescant ac prosiliant, quam retorrcscant; sed
+et si forte adoleverint, neglegenter colunt.</p>
+                  </div>
+
+                  <div type="textpart" n="5" subtype="section">
+                     <p>Iam illud a principio nihil referre censent, quem locum conserant; immo etiam seligunt <note target="#n.v.1.p.256.1"/>deterrimam partem agrorum, tamquam sola sit huic stirpi maxime terra idonea, quae nihil aliud ferre possit. Sed ne ponendi quidem rationem aut perspiciunt, aut perspectam exsequuntur. Tum etiam dotem, id est instrumentum, raro vineis praeparant; cum ea res, si omissa sit, plurimas operas nec minus arcam patris
+familiae semper exhauriat.</p>
+                  </div>
+
+                  <div type="textpart" n="6" subtype="section">
+                     <p>Fructum vero plerique quam uberrimum praesentem consectantur, nec provident futuro tempori, sed quasi plane in diem vivant, sic imperant vitibus, et eas ita multis palmitibus onerant, ut posteritati non consulant. Haec omnia vel certe plurima ex his cum commiserunt, quidvis malunt quam suam culpam confiteri; querunturque non respondere sibi vineta, quae vel per avaritiam vel inscientiam <note target="#n.v.1.p.256.2"/>vel per neglegentiam
+perdiderunt.</p>
+                  </div>
+
+                  <div type="textpart" n="7" subtype="section">
+                     <p>At si qui <note target="#n.v.1.p.256.3"/>cum scientia sociaverint <note target="#n.v.1.p.256.4"/>diligentiam, non, ut ego existimo, quadragenas vel certe tricenas,<note target="#n.v.1.p.256.5"/>sed ut Graecinus, minimum computans licet, inquit, amphoras vicenas percipient <note target="#n.v.1.p.256.6"/>
+                        <note xml:id="n.v.1.p.256.1">sedeligunt S, Sobel.
+</note>
+                        <note xml:id="n.v.1.p.256.2">inscientiam cM, vett. edd.: inscientia a: inscientia quae perdiderunt SA1: inscitia vulgo.
+</note>
+                        <note xml:id="n.v.1.p.256.3">quis SAac: om. M.
+</note>
+                        <note xml:id="n.v.1.p.256.4">sociaverit SAcM, vett. edd.
+</note>
+                        <note xml:id="n.v.1.p.256.5">sic Gesn., Schn.: tricenas vel quadragenas certe ante Gesn.: tricenas v. c. ducenas SA: tricenas vel ducenas (decenas cM) certe acM.
+</note>
+                        <note xml:id="n.v.1.p.256.6">percipiant SA1: percipiunt a: percipiet M.
+
+</note>
+                        <pb n="v.1.p.258"/>
+
+ex singulis iugeribus, omnis istos, qui faenum suum et holera amplexantur, incremento patrimonii facile superabunt. Nec in hoc errat; quippe ut diligens ratiocinator <note target="#n.v.1.p.258.1"/>calculo posito videt id <note target="#n.v.1.p.258.2"/>genus agricolationis
+maxime rei familiari conducere.</p>
+                  </div>
+
+                  <div type="textpart" n="8" subtype="section">
+                     <p>Nam ut amplissimas impensas vineae poscant, non tamen excedunt septem iugera unius operam vinitoris, quem vulgus quidem parvi aeris, vel de lapide noxium posse comparari putat; sed ego plurimorum opinioni dissentiens pretiosum vinitorem in primis esse censeo. Isque licet sit <note target="#n.v.1.p.258.3"/>emptus sex, vel potius sestertiis octo milibus, cum ipsum solum septem <note target="#n.v.1.p.258.4"/>iugerum totidem milibus nummorum partum, vineasque cum sua dote, id est cum pedamentis et viminibus, binis milibus in singula iugera positas duco, fit tamen<note target="#n.v.1.p.258.5"/>in assem consummatum pretium sestertiorum viginti
+novem milium.</p>
+                  </div>
+
+                  <div type="textpart" n="9" subtype="section">
+                     <p>Huc accedunt semisses usurarum sestertia tria milia et quadringenti octoginta nummi biennii temporis, quo velut infantia vinearum cessat a fructu. Fit in assem summa sortis et usurarum triginta duorum milium quadringentorum octoginta nummorum. Quod quasi nomen si ut faenerator cum debitore ita rusticus cum vineis suis fecerit, eius summae ut in perpetuum praedictam usuram semissium dominus constituat, percipere <note target="#n.v.1.p.258.6"/>debet in annos singulos mille nongentos <note target="#n.v.1.p.258.7"/>quinquaginta sestertios nummos; qua computatione vincit tamen reditus septem iugerum, secundum opinionem Graecini, usuram triginta duorum milium quadringentorum
+
+<note xml:id="n.v.1.p.258.1">diligenter ratiocinatior SA1: diligenter ratiocinatio Sobel.
+</note>
+                        <note xml:id="n.v.1.p.258.2">videre et id SA1: videt et id c.
+</note>
+                        <note xml:id="n.v.1.p.258.3">sit licet SAa.
+</note>
+                        <note xml:id="n.v.1.p.258.4">septem edd.: octo SAacM, vett. edd.
+</note>
+                        <note xml:id="n.v.1.p.258.5">tamen SAacM, vett. edd.: tum vulgo.
+</note>
+                        <note xml:id="n.v.1.p.258.6">praecipere c.
+</note>
+                        <note xml:id="n.v.1.p.258.7">noningentos ac.
+
+</note>
+                        <pb n="v.1.p.260"/>
+                     </p>
+                  </div>
+
+                  <div type="textpart" n="10" subtype="section">
+                     <p>octoginta nummorum. Quippe ut deterrimi generis sint vineae, tamen si cultae, singulos utique culleos vini singula earum iugera peraequabunt; utque trecentis nummis quadragenae urnae veneant, <note target="#n.v.1.p.260.1"/>quod minimum pretium est annonae, consummant tamen septem cullei sestertia duo milia et centum nummos:</p>
+                  </div>
+
+                  <div type="textpart" n="11" subtype="section">
+                     <p>ea porro summa excedit usuram semissium. Atque hic calculus quem posuimus, Graecini rationem continet. Sed nos exstirpanda vineta censemus, quorum singula iugera minus quam ternos culleos praebent. Et adhuc tamen sic computavimus, quasi nullae sint viviradices, quae de pastinato eximantur; cum sola ea res omnem impensam terreni pretio suo liberet, si modo non provincialis sed Italicus ager
+est.</p>
+                  </div>
+
+                  <div type="textpart" n="12" subtype="section">
+                     <p>Neque id cuiquam <note target="#n.v.1.p.260.2"/>dubium esse debet, cum et nostram et Iulii Attici rationem dispexerit.<note target="#n.v.1.p.260.3"/>Nos iam <note target="#n.v.1.p.260.4"/>enim vicena milia malleorum per vineae iugerum inter ordines pangimus. Ille minus quattuor milibus deponit: cuius ut vincat ratio, nullus tamen vel iniquissimus locus non maiorem quaestum reddet
+quam acceperit impensam;</p>
+                  </div>
+
+                  <div type="textpart" n="13" subtype="section">
+                     <p>siquidem, ut cultoris neglegentia sex milia seminum intereant,<note target="#n.v.1.p.260.5"/>reliqua tamen decem milia tribus milibus nummorum libenter et cum lucro redemptorum erunt.<note target="#n.v.1.p.260.6"/>Quae summa tertia parte superat duo milia sestertiorum, quanti constare iugerum vinearum praediximus; quamquam nostra cura in tantum iam processit, ut non inviti
+
+<note xml:id="n.v.1.p.260.1">teneant c.
+</note>
+                        <note xml:id="n.v.1.p.260.2">cuiquam om. SA, sed add. in marg. A.
+</note>
+                        <note xml:id="n.v.1.p.260.3">dispexerit SAacM, et plerique: dispunxerit Schn.
+</note>
+                        <note xml:id="n.v.1.p.260.4">iam om. SA1.
+</note>
+                        <note xml:id="n.v.1.p.260.5">ingerunt acM, et in marg. A.
+</note>
+                        <note xml:id="n.v.1.p.260.6">redemptorum erunt SA1, Schn.:redemptor emerit A2acM, ei plerique.
+a Rooted cuttings.
+b See Chap. 6. sec. 3, below.
+
+</note>
+                        <pb n="v.1.p.262"/>
+
+sestertiis sescenis<note target="#n.v.1.p.262.1"/>nummis singula<note target="#n.v.1.p.262.2"/>milia viviradicis
+a me rustici mercentur.</p>
+                  </div>
+
+                  <div type="textpart" n="14" subtype="section">
+                     <p>Sed vix istud alius praestiterit. Nam nec quisquam nobis facile crediderit tantam in agellis esse nostris abundantiam vini quantam tu, Silvine, novisti. Mediocre itaque vulgatumque pretium viviradicis posui, quo celerius nullo dissentiente perduci possent in nostram sententiam, qui propter ignorantiam genus hoc agricolationis
+reformidant.</p>
+                  </div>
+
+                  <div type="textpart" n="15" subtype="section">
+                     <p>Sive ergo pastinationis reditus seu futurarum spes vindemiarum cohortari nos debet ad positionem vinearum. Quas quoniam docuimus rationis esse conserere, nunc institutionis earum praecepta dabimus.
+</p>
+                  </div>
+               </div>
+</div>
+         </div>
+      </body>
+   </text>
+</TEI>

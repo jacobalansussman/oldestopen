@@ -1,0 +1,64 @@
+id: bm-13901-23-steps
+title: Are the values in problem 23's procedure correct?
+statement: |
+  The procedure of problem 23 states these values, and each stated relation holds: (1) the reciprocal of 4 is 0;15
+  (4 × 0;15 = 1); (2) 0;15 × 0;41 40 = 0;10 25; (3) 1 + 0;10 25 = 1;10 25; (4) 1;05 is the square root of 1;10 25
+  (1;05² = 1;10 25 and 1;05 ≥ 0); (5) 1;05 − 1 = 0;05; (6) 0;05 × 2 = 0;10. As exact rational numbers:
+  (1) 4 × 1/4 = 1; (2) 1/4 × 25/36 = 25/144; (3) 1 + 25/144 = 169/144; (4) (13/12)² = 169/144 and 13/12 ≥ 0;
+  (5) 13/12 − 1 = 1/12; (6) 1/12 × 2 = 1/6.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 23, rev. ii 7'-11'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. ii 7'-11' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted); J. Høyrup, Algebra in Cuneiform (Berlin: Edition Open Access, 2017), pp. 75-77 and App. B (his rev. II 12-16)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r ii 7'. 4 pa-a-at er-[be₂]-⸢et⸣-tam ta-[la]-⸢pa⸣-at IGI 4-GAL₂-BI 15
+    r ii 8'. 15 a-na 41.40 [ta]-⸢na⸣-ši-ma 10.25 ta-la-pa-at
+    r ii 9'. 1 wa-ṣi-tam tu-ṣa-ab-ma 1.10.25-E 1.05 IB₂.SI₈
+    r ii 10'. 1 wa-ṣi-tam ša ⸢tu⸣-ṣi₂-bu ta-na-sa₃-ah-ma 5 a-na ši-na
+    r ii 11'. te-ṣi-ip-ma 10 NINDA im-ta-ha-ar
+  translation: |
+    You write down 4, the four sides. The reciprocal of 4 is 0;15.
+    You raise 0;15 by 0;41 40, and (it is) 0;10 25. You write it down.
+    You add 1, the projection and 1;10 25 squares 1;05.
+    You take away 1, the projection, which you added and you copy 0;05 twice and
+    0;10 rods squares itself.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    All six values are in rev. ii 7'-11' in the procedure's idiom ("the reciprocal of 4 is", "raise", "add", "X
+    squares Y", "take away", "repeat to two"). The operands of steps 3 and 5 (to 0;10 25, from 1;05) are implied by
+    the order of the procedure rather than repeated. With the edition's place values this is plain meaning, not word
+    for word.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P23Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted. J. Høyrup, Algebra in Cuneiform (Berlin:
+    Edition Open Access, 2017), pp. 75-77 (consulted), works through the same procedure with the same numbers.
+  year: null
+  note: |
+    All six relations check. The year of the first published solution is not known here, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P23Steps
+  resolution: OldestOpen.BM13901.P23Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;15 = 1/4, 0;10 25 = 25/144, 1;10 25 = 169/144, 1;05 = 13/12, 0;05 = 1/12, 0;10 = 1/6.
+
+  Every number is preserved, and Høyrup's transliteration (2017, App. B) has the same numbers. The reading is
+  restored because verb signs are restored or damaged (ta-[la]-⸢pa⸣-at, [ta]-⸢na⸣-ši-ma "you raise", ⸢tu⸣-ṣi₂-bu).
+  "You write down 4, the four sides" states no relation and is left out.

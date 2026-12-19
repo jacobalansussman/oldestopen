@@ -1,0 +1,49 @@
+id: nicomachus-introduction-to-arithmetic-i-8-7
+title: Is each part of an even-times-even number named by one term and valued by another, the middles answering each other or themselves?
+statement: "For the series 1, 2, ..., 2ⁿ: every divisor of 2ⁿ is some 2ⁱ with i ≤ n and the part it names has value 2ⁿ⁻ⁱ; with an even number of terms no term pairs with itself and the two middle terms 2^(n/2) and 2^(n/2+1) answer each other; with an odd number the middle term 2^(n/2) answers itself."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.8.7-8 (p.16-17)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.8.7-8 (p.16-17). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    καὶ ἐφ᾿ ὁσονοῦν. ἕκαστος δὴ τῶν προκειμένων γέγονε
+    μὲν κατὰ τὸν ἀπὸ μονάδος διπλασίονα ἀεὶ λύγον,
+    ὑπάρχει δὲ ἀρτιάκις ἄρτιος πάντως καὶ πᾶν δὲ μέρος,
+    ὃ ἂν εὑρεθῇ ἔχων, πάντως καὶ παρώνυμόν
+
+    ἐστιν ἑνὸς τῶν ἐντὸς αὐτοῦ καὶ μονάδος σύστημα
+    ἐν τούτῳ ὑπάρχει τοσοῦτον, ὁπόσος τῶν ἐντὸς αὐτοῦ
+    εἷς τις ἐστί, κατὰ ἀντιπερίστασιν μέντοι καὶ
+    ἀμοιβήν, ἐὰν μὲν ὦσιν ἄρτιοι αἱ ἐκθέσεις τῶν ἀπὸ
+    μονάδος διπλασιασμῶν· μία μὲν οὐχ οἵα τε μεσότης
+
+    εὑρεθῆναι, πᾶντως δὲ δύο, ἀφʼ ὧν ἀρχομένη ἡ ἀντιπερίστασις
+    καὶ ἀμοιβὴ μερῶν πρὸς δυνάμεις καὶ
+    1. ἀεὶ om. — ἑτέρως] ὅτι add. PSH — 2. ἐὰν GP.
+    ἂν cet. — 3. ἔσται H — ἐστι om. H — 2. 3. ἀρτιάκις
+    . . . αὐτὸ καὶ om. C — 5. διαφεύγειν ἐκφυγεῖν (διαφεύ-
+    ξεται) Io. Phil. οβ — …
+  translation: Every part it is found to have is named after one of the terms within it, and contains as many units as another of the terms within it, by reciprocal exchange; if the terms from the unit are even in number, a single middle cannot be found but necessarily two, from which the exchange proceeds ...; if odd, the middle is necessarily one, and it answers to itself, having no partner.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 2^n/2^k = 2^(n-k); elementary Checked in Lean (OldestOpen.Listed.r3u39.c23_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c23
+  resolution: OldestOpen.Listed.r3u39.c23_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c23_equiv)."

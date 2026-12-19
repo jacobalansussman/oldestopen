@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title>Antidosis</title>        
+        <author>Isocrates</author>
+        <editor role="translator">George Norlin</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>Elli Mylonas</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="1996">Perseus 2.0</date>
+        <idno type="filename">tlg0010.tlg019.perseus-eng2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Isocrates</author>
+            <title>Isocrates</title>
+            <editor role="translator">George Norlin</editor>
+            <imprint>             
+              <pubPlace>Cambridge, MA</pubPlace>
+              <pubPlace>London, UK</pubPlace>
+              <publisher>Harvard University Press</publisher>
+              <publisher>William Heinemann Ltd.</publisher>
+              <biblScope unit="volume">2</biblScope>
+              <date type="printing">1928</date>
+            </imprint>
+          </monogr><series><title>Loeb Classical Library</title></series>  
+          <ref target="https://archive.org/details/in.ernet.dli.2015.185377/page/184/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <refsDecl n="CTS">
+       <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+      </refsDecl>
+      <refsDecl>
+        <refState n="chunk context" unit="section"/>
+      </refsDecl>
+        <refsDecl xml:id="CTS">
+      <citeStructure match="/TEI/text/body" use="@xml:base">
+        <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </refsDecl>
+</encodingDesc>
+    
+    <profileDesc>
+      <langUsage>
+        <language ident="eng">English </language>
+        <language ident="grc">Greek </language>
+      </langUsage>
+
+      <textClass xml:id="gen.epideictic">
+        <keywords>
+          <term>Epideictic</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.prosecution">
+        <keywords>
+          <term>Forensic Prosecution</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.defense">
+        <keywords>
+          <term>Forensic Defense</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.estate.claim">
+        <keywords>
+          <term>Claim against an Estate</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2025-10-31" who="Lisa Cerrato">fixes to header such as titles, pub statement, refs decl and change log; fixes to lang attributes and notes</change>
+      <change when="2014-10-01" who="Stella Dee">edited markup</change>
+      <change when="2014-07" who="Stella Dee">split speeches and converted to unicode</change>  
+      <change when="2011-09-22" who="lcerrato"> fixed bibl to Aesch. Seven 1</change>
+      <change when="2010-06-16" who="lcerrato"> fixed bibls for Plut. Mor. to correct work title</change>
+      <change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+      <change when="2009-08-03" who="student">fixed Aristot. Nic. Eth. reference - zr</change>
+      <change when="2009-07-23" who="student">fixed section numbers - zr</change>
+      <change when="2009-06-26" who="student">fixed bibl errors - zr</change>
+      <change when="2009-06-24" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-19" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-11" who="student">fixed bibl errors - zr</change>
+      <change when="2009-06-11" who="rsingh04">fixed section error</change>
+      <change when="2009-05-19" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-04-29" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-04-17" who="lcerrato">fixing bad bibls</change>
+      <change when="2009-04-03" who="lcerrato">fixing bad bibl refs</change>
+      <change when="2009-03-02" who="rsingh04">fixed date, dateRange and dateStruct tags</change>
+      <change when="2009-02-05" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-01-07" who="lcerrato">fixed bibl refs to Bacchylides</change>
+      <change when="2008-12-18" who="lcerrato">fixing typos</change>
+      <change when="2008-11-19" who="lcerrato">fixed bad refs to Aristot. Nic. Eth. and Solon</change>
+      <change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+      <change when="2005-08-01" who="packel">split up letters and speeches</change>
+      <change when="2005-07-25" who="packel">Converted to XML</change>	
+      <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+      <change when="2001-10-09" who="dasmith">Fixed instances of zero for capital O.</change>
+      <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+      <change when="2000-03-01" who="dasmith">Only look up speeches in the orat. subdoc.</change>
+      <change when="2000-03-01" who="dasmith">Converted to TEI P3. Wrap letters in DIV1 so we can cite them as "L. 4.3" within document.</change>
+      <change when="2000-03" who="David Smith"/>
+      <change when="1992-10" who="David Smith">Fixed the notes, mostly citations</change>
+      <change when="1992-06" who="W. Merrill">put speeches in numerical order. Consolidated files.</change>
+      <change when="1992-04" who="W. Merrill">Put bios and intros to speeches into separate files. Change markup in accordance with orator dtd</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (isocrates-on-mathematical-education): Isocrates, Antidosis (Or. 15) 258-269, in G. Norlin's English translation (Loeb Classical Library, Isocrates vol. II, 1929; Perseus gives the printing date 1928), as encoded by the Perseus Digital Library (canonical-greekLit tlg0010.tlg019.perseus-eng2). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition or translation div are copied from source lines 137-139, and the matching closing tags were added, so the excerpt is well-formed; the section divs are copied verbatim from the source lines marked below. -->
+  <text xml:lang="eng">
+    <body xml:base="urn:cts:greekLit:tlg0010.tlg019.perseus-eng2">
+      <div n="urn:cts:greekLit:tlg0010.tlg019.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 399-410 -->
+<div n="258" subtype="section" type="textpart"> <p>But why should we be surprised at him when even among the professors of disputation<note resp="editor">The “eristics.” Cf. <bibl n="Isoc. L. 5.3">Isoc. Letter 5.3 ff.</bibl> See General Introd. p. xxi. In this passage, as well as in <bibl n="Isoc. L. 5.3">Isoc. Letter 5.3 ff.</bibl>, he may be resenting the criticisms of the Aristotelians. See Blass, <title>Die attische Beredsamkeit</title> ii. p. 65.</note> there are some who talk no less abusively of the art of speaking on general and useful themes than do the most benighted of men, not that they are ignorant of its power or of the advantage which it quickly gives to those who avail themselves of it, but because they think that by decrying this art they will enhance the standing of their own. </p> </div> 
+<div n="259" subtype="section" type="textpart"> <p> I could, perhaps, say much harsher things of them than they of me, but I refrain for a double reason. I want neither to descend to the level of men whom envy has made blind nor to censure men who, although they do no actual harm to their pupils are less able to benefit them than are other teachers. I shall, however, say a few words about them, first because they also have paid their compliments to me; second, in order that you, being better informed as to their powers, may estimate us justly in relation to each other; </p> </div> 
+<div n="260" subtype="section" type="textpart"> <p>and, furthermore, that I may show you clearly that we who are occupied with political discourse and whom they call contentious are more considerate than they; for although they are always saying disparaging things of me, I shall not answer them in kind but shall confine myself to the simple truth. </p> </div> 
+<div n="261" subtype="section" type="textpart"> <p> For I believe that the teachers who are skilled in disputation and those who are occupied with astronomy and geometry and studies of that sort<note resp="editor">Compare Socrates’ views, <bibl n="Xen. Mem. 4.7.2">Xen. Mem. 4.7.2 ff.</bibl></note> do not injure but, on the contrary, benefit their pupils, not so much as they profess, but more than others give them credit for. </p> </div> 
+<div n="262" subtype="section" type="textpart"> <p>Most men see in such studies nothing but empty talk and hair-splitting; for none of these disciplines has any useful application either to private or to public affairs; nay, they are not even remembered for any length of time after they are learned because they do not attend us through life nor do they lend aid in what we do, but are wholly divorced from our necessities. </p> </div> 
+<div n="263" subtype="section" type="textpart"> <p>But I am neither of this opinion nor am I far removed from it; rather it seems to me both that those who hold that this training is of no use in practical life are right and that those who speak in praise of it have truth on their side. If there is a contradiction in this statement, it is because these disciplines are different in their nature from the other studies which make up our education; </p> </div> 
+<div n="264" subtype="section" type="textpart"> <p>for the other branches avail us only after we have gained a knowledge of them, whereas these studies can be of no benefit to us after we have mastered them unless we have elected to make our living from this source, and only help us while we are in the process of learning. For while we are occupied with the subtlety and exactness of astronomy and geometry </p> </div> 
+<div n="265" subtype="section" type="textpart"> <p>and are forced to apply our minds to difficult problems, and are, in addition, being habituated to speak and apply ourselves to what is said and shown to us, and not to let our wits go wool-gathering, we gain the power, after being exercised and sharpened on these disciplines, of grasping and learning more easily and more quickly those subjects which are of more importance and of greater value.<note resp="editor">See <bibl n="Isoc. 12.26">Isoc. 12.26</bibl>; General Introd. p. xxiii.</note> </p> </div> 
+<div n="266" subtype="section" type="textpart"> <p>I do not, however, think it proper to apply the term “philosophy” to a training which is no help to us in the present either in our speech or in our actions, but rather I would call it a gymnastic of the mind and a preparation for philosophy. It is, to be sure, a study more advanced than that which boys in school pursue, but it is for the most part the same sort of thing; </p> </div> 
+<div n="267" subtype="section" type="textpart"> <p>for they also when they have labored through their lessons in grammar, music,<note resp="editor">A broad term including the study of poetry.</note> and the other branches, are not a whit advanced in their ability to speak and deliberate on affairs, but they have increased their aptitude for mastering greater and more serious studies. </p> </div> 
+<div n="268" subtype="section" type="textpart"> <p>I would, therefore, advise young men to spend some time on these disciplines,<note resp="editor">Compare Callicles’ similar view about the study of philosophy in <bibl n="Plat. Gorg. 484c">Plat. Gorg. 484c</bibl>.</note> but not to allow their minds to be dried up by these barren subtleties, nor to be stranded on the speculations of the ancient sophists, who maintain, some of them, that the sum of things is made up of infinite elements; Empedocles that it is made up of four, with strife and love operating among them; Ion, of not more than three; Alcmaeon, of only two; Parmenides and Melissus, of one; and Gorgias, of none at all.<note resp="editor">The fruitlessness of the speculations of the early philosophers (physicists) is shown, according to Isocrates, in the utter diversity of their views, for example, regarding the first principles or primary elements from which the world was created. At one extreme was Anaxagoras, who held that the primary elements were infinite in number; at the other was Gorgias, who in his nihilistic philosophy denied that there was any such thing as being or entity at all. Cf. <bibl n="Isoc. 10.3">Isoc. 10.3</bibl>; <bibl n="Xen. Mem. 1.1.14" >Xen. Mem. 1.1.14 ff.</bibl>; <bibl n="Plat. Soph. 242">Plat. Soph. 242</bibl>.</note> </p> </div> 
+<div n="269" subtype="section" type="textpart"> <p>For I think that such curiosities of thought are on a par with jugglers’ tricks which, though they do not profit anyone, yet attract great crowds of the empty-minded, and I hold that men who want to do some good in the world must banish utterly from their interests all vain speculations and all activities which have no bearing on our lives. </p> </div> 
+</div>
+</body>
+</text>
+</TEI>

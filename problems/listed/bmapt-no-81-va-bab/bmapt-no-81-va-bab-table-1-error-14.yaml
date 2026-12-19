@@ -1,0 +1,39 @@
+id: "bmapt-no-81-va-bab-table-1-error-14"
+title: "Wrong step (15'-16'): 2.13.4.48.53.20 / [2.13.22.3]5.13.20"
+statement: "As the source has it: 2.13.4.48.53.20 / [2.13.22.3]5.13.20 [133+22/60+35/3600+13/216000+20/12960000-(133+4/60+48/3600+53/216000+20/12960000) = 17/60+46/3600+40/216000] (15'-16'). Problem: Table of Φ (falling from 2,0;55,55,33,20 to the minimum 1,57;55,33,20, then rising, and 2,13;4,48,53,20 upward) in steps of 0;17,46,40, against a second lunar function (19;55,33,20 ... 1;30,44,26,40 subtractive, 2;58,31,6,40 additive ... 3,32;26,40)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-81-va-bab). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-81-va-bab"
+  author: null
+  work: "VA Bab, Bab 15557, Babylonian procedure text for the Moon, System A (BMAPT No. 81)"
+  locus: "face x cols 1'-2', lines 0'-21'"
+  citation: "VA Bab, Bab 15557, Babylonian procedure text for the Moon, System A (BMAPT No. 81), face x cols 1'-2', lines 0'-21'. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 81."
+  witness: "The tablet itself."
+  original: "0'. & [2.0.55.55.33.20 & 19.55.33.20]\n#tr.en: [2,0;55,55,33,20  19;55,33,20]\n1'. & [2.0.38].8.53.20 & 2 [0.13.20]\n#tr.en: [2,0;38],8,53,20  2[0;13,20]\n2'. & [2.0.20.2]2.13.20 & 19.5 [5.33.20]\n#tr.en: [2,0;20,2] 2,13,20  19;5[5,33,20]\n3'. & [2.0.2.3]5.33.20 & 19.2.[13.20]\n#tr.en: [2,0;2,3] 5,33,20  19;2,[13,20]\n4'. & [1.59.44.4]8.53.20 & 17.3 [3].30\n#tr.en: [1,59;44,4] 8,53,20  17;3[3],30\n5'. & [1.59.27].2.13.20 & 15.28.53.[20]\n#tr.en: [1,59;27],2,13,20  15;28,53,[20]\n6'. & [1.59.9.1]5.33.20 & 12.4 [8.5]3.2 [0]\n#tr.en: [1,59;9,1] 5,33,20  12;4[8,5] 3,2[0]\n7'. & [1.58.51.2]8.53.20 & 9.[3]3.20\n#tr.en: [1,58;51,2] 8,53,20  9;[3] 3,20\n8'. & [1.58.33.42].13.20 & 5.4 [2].13.20\n#tr.en: [1,58;33,42], …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo81VaBab.r001_error14_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.BmaptNo81VaBab.r001_error14"
+  resolution: "OldestOpen.Calc.BmaptNo81VaBab.r001_error14_false"
+  fidelity: "unchecked"
+  reading: "restored"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: restored by the editor, wrong as the source has it. Row 16' as read (2,13;22,35,13,20) breaks the constant step of column 1 (35,33,20 expected). Column 2 of rows 15'-18' has constant second difference 0;17,46,40; column 2 of rows 0'-14' not checked (sign change near the minimum)."
+other_formalizations: []
+notes: "Row 16' as read (2,13;22,35,13,20) breaks the constant step of column 1 (35,33,20 expected). Column 2 of rows 15'-18' has constant second difference 0;17,46,40; column 2 of rows 0'-14' not checked (sign change near the minimum). Listed by one reader in December 2026; the attribution and the status have not been checked independently."

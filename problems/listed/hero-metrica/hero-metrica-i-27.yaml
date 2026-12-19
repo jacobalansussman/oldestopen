@@ -1,0 +1,53 @@
+id: hero-metrica-i-27
+title: If magnitudes A, B, C, D (or more) are each four times the next, is a third of A equal to B, C, D and a third of D?
+statement: "For n >= 3 and positive reals a_0, ..., a_n with a_i = 4 a_(i+1) for i < n: a_0/3 = a_1 + ... + a_n + a_n/3."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-metrica). Dated by Hero's floruit. Neugebauer (1938) identified the lunar eclipse used in Dioptra ch. 35 with the eclipse of 62 CE, which places Hero in the second half of the 1st century CE. Before that, estimates ranged from c. 150 BCE (the Metrica cites works on chords in a circle, so it postdates …
+source:
+  text: hero-metrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Metrica
+  locus: I.27
+  citation: "Hero of Alexandria, Metrica, I.27. Edition named in the catalog: Schöne, H. (ed., trans.) Herons von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini opera quae supersunt omnia III). Leipzig: Teubner, 1903. Read in metrica.schoene-1903.grc.xml."
+  witness: "The single known manuscript, Codex Constantinopolitanus Palatii Veteris no. 1 (Seragliensis G.I.1, Istanbul, Topkapi Palace library), a parchment codex. Heath dated it to the 11th or 12th century, but it has since been recognized as a copy by the monk Ephrem (Prato 1993) of the mid- or later 10th century: Vitrac (2015) says copied about 950, the ExClass review of Acerbi and Vitrac's edition says the second half of the 10th century. It was later annotated by Maximus Planudes. Before its identification in 1896 the work was known through Eutocius (6th century), who cites Hero's Metrica for the square-root rule, and a fragment found by Tannery in a 13th-century Paris manuscript."
+  original: |-
+    κζ. Εἰς δὲ τὴν τοῦ τμήματος μέτρησιν προγράψομεν
+
+    ταῦτα. ἔστω ὁσαδηποτοῦν μεγέθη τετραπλάσια
+    ἀλλήλων τὰ Α, Β, Γ, ∠ ἢ
+    καὶ πλείονα ἀρχόμενα ἀπὸ
+    μεγίστου τοῦ Α· λέγω ὅτι τὸ
+    γ΄ τοῦ Α ἴσον ἐστὶν τοῖς
+
+    ΒΓ∠ καὶ τῷ γ΄ τοῦ ∠· ἐπεὶ
+    γὰρ τὸ Α τετραπλάσιόν ἐστι
+    τοῦ Β, τὸ Α ἄρα ἴσον ἐστὶ
+    τέτταρσι τοῖς Β. τὸ ἄρα
+    τρίτον τοῦ Α ἴσον ἐστὶ τῷ Β
+
+    καὶ τῷ γ΄ τοῦ Β. διὰ τὰ
+    αὐτὰ δὴ καὶ τὸ γ΄ τοῦ Β ἴσον
+    ἐστὶν τῷ Γ καὶ τῷ γ΄ τοῦ Γ.
+    ὁμοίως δὴ καὶ τοῦ Γ τὸ γ΄ ἴσον ἐστὶ τῷ ∠ καὶ τῷ γ΄
+    τοῦ ∠. ὥστε τὸ γ΄ τοῦ Ἂ ἴσον ἐστι τοῖς ΒΓ∠ καὶ
+
+    τῷ γ΄ τοῦ ∠.
+  translation: For the measurement of the segment we first write this. Let there be any number of magnitudes A, B, C, D, or even more, each four times the next, beginning from the greatest A; I say that a third of A is equal to B, C, D together with a third of D. For since A is four times B, A equals four B's, so a third of A equals B and a third of B; likewise a third of B equals C and a third of C, and a third of C equals D and a third of D. So a third of A equals B, C, D and a third of D.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Metrica, I.27). Checked in Lean (OldestOpen.Listed.r3u35.c35_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c35
+  resolution: OldestOpen.Listed.r3u35.c35_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'A, B, C, D or even more' read as four or more magnitudes. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c35_equiv)."

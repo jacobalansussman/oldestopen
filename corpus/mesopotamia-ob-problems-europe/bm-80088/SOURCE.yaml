@@ -1,0 +1,38 @@
+id: bm-80088
+status: link-only
+summary: "Nothing stored. BM 80088, a fragment of a mathematical text (problems on areas, per the British Museum catalogue), is edited only in Friberg and Al-Rawi, New Mathematical Cuneiform Texts (2016), §9.3, a copyrighted Springer book available digitally only behind a paywall. CDLI and ORACC DCCMT have catalogue entries without transliteration, and eBL has no transliteration."
+files: []
+store: []
+links:
+  - citation: "Friberg, J. and Al-Rawi, F. N. H. New Mathematical Cuneiform Texts. Sources and Studies in the History of Mathematics and Physical Sciences. Cham: Springer, 2016, §9.3 (chapter 9, 'More Mathematical Cuneiform Texts of Group 6 from Late Old Babylonian Sippar', pp. 371-389)."
+    url: https://doi.org/10.1007/978-3-319-44597-7_9
+    content: editio princeps (hand copy, transliteration, English translation, commentary)
+    license: copyright (2016); Springer e-book, paywalled
+    reason: copyright
+    note: The only edition.
+  - citation: "CDLI artifact record P500424 (New MCT, §09.3; catalogue data, no transliteration)"
+    url: https://cdli.earth/P500424
+    content: metadata
+    license: CDLI terms of use
+    reason: not-digitized
+    note: "No transliteration in the current CDLI record (checked 2026-12-13) or in the 2022 CDLI dump; no CDLI photograph or line art (https://cdli.earth/dl/photo/P500424.jpg answers 404). British Museum registration 1889,1014.635."
+  - citation: "Oracc DCCMT catalogue entry for P500424 (BM 080088; mathematical, subgenre 'reference'; primary publication New MCT §9.3; provenience Sippar)"
+    url: https://oracc.museum.upenn.edu/dccmt/P500424
+    content: metadata
+    license: This data is released under the CC0 license
+    reason: not-digitized
+    note: DCCMT catalogues the tablet but has no text of it, neither in its open data nor on its website (the edition page is empty; checked 2026-12-13).
+  - citation: electronic Babylonian Library (eBL) Fragmentarium, BM 80088
+    url: https://www.ebl.lmu.de/fragmentarium/BM.80088
+    content: metadata
+    license: not checked
+    reason: not-digitized
+    note: "eBL (API checked 2026-12-13) has no transliteration. Its description: 'Clay tablet; fragment; mathematical problem text; areas; Old Babylonian.' (from Leichty, Finkelstein and Walker, CBT 8, 1988, p. 213), 5.4 x 7.3 cm, collection Sippar; no photograph."
+notes: |
+  Friberg and Al-Rawi's 2016 book is the editio princeps; no other edition, open-access preprint or digital
+  transliteration was found. If CDLI or ORACC publishes a transliteration, it can be imported with
+  scripts/corpus.mjs import-cuneiform bm-80088 P500424.
+  The sources describe the fragment differently: the British Museum catalogue (via eBL) calls it a 'mathematical
+  problem text; areas', while the DCCMT catalogue gives the subgenre 'reference' (its term for tables and other
+  reference texts) rather than 'word-problem'.
+checked: false

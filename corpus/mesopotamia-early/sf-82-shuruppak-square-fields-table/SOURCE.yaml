@@ -1,0 +1,65 @@
+id: sf-82-shuruppak-square-fields-table
+status: collected
+summary: "Two complete open transliterations of SF 82 (VAT 12593, P010678): ORACC DCCMT (CC0) and CDLI (permissive terms), each with the ten obverse rows (squares of side 1 geš'u down to 1 geš₂ ninda, with their areas) and the surviving reverse rows (sides 50 down to 10 ninda, then a last, broken row). Deimel's public-domain hand copy (SF, 1923) and Neugebauer's MKT 1 are linked."
+files:
+  - path: P010678.oracc-dccmt.txt
+    content: transliteration
+    language: Sumerian
+    script: cuneiform, in Latin transliteration (ORACC conventions)
+    coverage: complete
+    coverage_note: Obverse lines 1-10 and reverse lines 1-6, each row in three cells separated by '|' (side, 'side sa₂', area); the rest of the reverse is lost. DCCMT reads the side of reverse row 6 as 9(aš).
+    edition: DCCMT (Digital Corpus of Cuneiform Mathematical Texts, Oracc), transliteration of P010678 (VAT 12593), after Deimel, SF (1923) no. 82
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P010678
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P010678.json
+    sha256: 317d80bd927fdd146826c895646f50146ceb8f483dde5735a6a041a40d3831a1
+    bytes: 1113
+  - path: P010678.cdli.atf
+    content: transliteration
+    language: Sumerian
+    script: cuneiform, in C-ATF transliteration
+    coverage: complete
+    coverage_note: Obverse rows 1-10 and reverse rows 1-6 plus a broken line 7, each row as three sub-lines (N.a side, N.b side sa2, N.c area), numerals in curviform (@c). CDLI reads reverse row 6 as side 5(disz@c) with the area restored as [1/4(iku@c)].
+    edition: CDLI transliteration of P010678 (SF 082), inscription version 1959541; CDLI's primary publication is Deimel, SF (1923) no. 82
+    edition_year: null
+    source_url: https://cdli.earth/inscriptions/1959541/atf
+    license: "CDLI terms of use: transliterations may be freely copied and re-used with credit to CDLI (https://cdli.earth)"
+    license_class: permissive-terms
+    license_url: https://cdli.earth/terms-of-use
+    retrieved: 2026-12-13
+    derived_from: https://cdli.earth/P010678
+    sha256: 5291b58c801344af54d4a7a2d683cc7856d6908abdc4e693b24b6598d0119aa1
+    bytes: 1044
+links:
+  - citation: "Deimel, A. Schultexte aus Fara (Wissenschaftliche Veröffentlichungen der Deutschen Orient-Gesellschaft 43). Leipzig: Hinrichs, 1923, no. 82."
+    url: https://archive.org/details/schultexte-aus-fara
+    content: edition (hand copy)
+    license: public domain (published 1923)
+    reason: other
+    note: "Not stored: a hand copy is a scan, and the corpus keeps scans only when no machine-readable transliteration exists; two open transliterations are stored here."
+  - citation: "Neugebauer, O. Mathematische Keilschrift-Texte I (Quellen und Studien zur Geschichte der Mathematik A 3/1). Berlin: Springer, 1935, p. 91."
+    url: null
+    content: edition+translation
+    license: copyright (German publication of 1935; not public domain under US law)
+    reason: copyright
+  - citation: 'Proust, C. "Early-Dynastic Tables from Southern Mesopotamia, or the Multiple Facets of the Quantification of Surfaces." In K. Chemla and C. Michel (eds), Mathematics, Administrative and Economic Activities in Ancient Worlds (Springer, 2020), ch. 9, text 1 (VAT 12593; transliteration and photographs by Proust); preprint arXiv:2011.03406'
+    url: https://arxiv.org/abs/2011.03406
+    content: study with transliteration and translation
+    license: copyright (arXiv non-exclusive distribution licence 1.0; published chapter doi:10.1007/978-3-030-48389-0_9)
+    reason: copyright
+    note: A copy of the preprint is kept in the store at local-only/mesopotamia-early/ms-3047-rectangles-and-progression/proust-2020-early-dynastic-tables.arxiv-2011.03406v1.pdf.
+notes: |
+  The two transliterations agree except in the last surviving reverse row: ORACC 9(aš) | 9(aš) sa₂ | [...], CDLI
+  5(disz@c) / 5(disz@c)# [sa2] / [1/4(iku@c)]. The catalog entry ('then 5 ninda, after which it is broken')
+  follows CDLI. Proust 2020 (text 1, collated from her own photographs) also reads the side as ⌈5(aš)⌉ with
+  the area restored as [1/4(iku)], which supports CDLI against DCCMT's 9(aš). The CDLI file has no '#atf: lang'
+  line, as served.
+  The ORACC .txt is a plain rendering of the CC0 JSON built from each word's 'frag' field; it drops one
+  half-bracket of several pairs on number signs (o 1, 4, 5; r 4, 5, 6), so that, for example, '[1(gešʾu) sa₂]'
+  appears as '1(gešʾu) sa₂]'. The JSON (derived_from) is authoritative for break marks.
+  The related Zabalam table AoF 39, 222 (aof-39-222-zabalam-square-fields-table) duplicates the obverse.
+checked: true

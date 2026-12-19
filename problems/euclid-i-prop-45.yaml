@@ -1,0 +1,51 @@
+id: euclid-i-prop-45
+title: Can a parallelogram equal to a given rectilineal figure be constructed in a given rectilineal angle?
+statement: |
+  Given a rectilineal figure, made of one or more triangles that do not overlap (their interiors are pairwise
+  disjoint), and a rectilineal angle XYZ (X, Y and Z not on one straight line), a parallelogram equal to the figure
+  can be constructed in the given angle: from the triangles' vertices and X, Y, Z one can construct with
+  straightedge and compass a parallelogram KFLM whose angle FKM equals the angle XYZ and whose area equals the area
+  of the figure.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306–283 BCE), and the usual date is c. 300 BCE."
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Elements
+  locus: "I.45"
+  citation: "Heiberg, J. L. (ed.), Euclidis Elementa, vol. I (Leipzig: Teubner, 1883), Book I, Prop. 45, enunciation, ll. 1-2 (line numbers restart in each proposition; Perseus TEI urn:cts:greekLit:tlg1799.tlg001.perseus-grc2:1.45); English: Heath, T. L. (trans.), The Thirteen Books of Euclid's Elements (Cambridge, 1908), vol. I, Prop. I.45."
+  witness: null
+  original: |
+    τῷ δοθέντι εὐθυγράμμῳ ἴσον παραλληλόγραμμον συστήσασθαι ἐν τῇ δοθείσῃ γωνίᾳ εὐθυγράμμῳ.
+  translation: |
+    To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Two idioms are glossed: "equal" as equal in area, and "in the given angle" as having one angle equal to it;
+    Euclid's proof ends "in the angle FKM, which is equal to the given angle E". "Rectilineal" (εὐθύγραμμον) is
+    used as a noun for any figure bounded by straight lines, and the statement keeps that generality.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.45 (construction), by I.42 and I.44 (Greek text: Heiberg, Euclidis Elementa vol. I, Leipzig 1883)"
+  year: null
+  note: |
+    The proof is in the Elements itself (composed c. 320–260 BCE); its exact year is not known. Euclid proves only
+    the case of a four-sided figure ABCD cut by the diagonal DB, and assumes that the diagonal lies inside. He
+    does not treat other figures, and his proof ends with ABCD; repeating the same step, one triangle at a time,
+    covers them. The Lean proof covers every figure of the kind formalized.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop45
+  resolution: OldestOpen.Euclid.BookI.Prop45_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Every figure bounded by straight lines can be cut into non-overlapping triangles by diagonals between its own
+  corners, so formalizing the figure this way loses none; Euclid's ABCD cut by DB is one case. Disconnected figures
+  are also allowed, and the claim holds for them too. The second formalization first allowed overlapping triangles,
+  whose crossing points are not given points; it was revised to adopt the non-overlap hypothesis before the two were
+  proved equivalent, so on that point they are not independent readings.

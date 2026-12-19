@@ -1,0 +1,32 @@
+id: plato-timaeus-mathematical-passages-53c
+title: Is every rectilinear plane surface made of triangles, all from two right triangles?
+statement: Every polygon (convex hull of a finite set P) is the union of triangles with vertices in P, and every non-degenerate triangle is divided by a point strictly inside one side into two right triangles.
+kind: yes-no
+date:
+  earliest: -365
+  latest: -347
+  note: Composition date of the text (catalog plato-timaeus-mathematical-passages). The Timaeus is one of Plato's late dialogues, written after the Republic and before his death in 347 BCE.
+source:
+  text: plato-timaeus-mathematical-passages
+  author: Plato
+  work: Plato, Timaeus, mathematical passages (proportions, the world-soul scale, the regular solids)
+  locus: Timaeus 53c-d
+  citation: "Plato, Timaeus, mathematical passages (proportions, the world-soul scale, the regular solids), Timaeus 53c-d. Edition named in the catalog: Burnet, J. (ed.) Platonis Opera, vol. IV. Oxford Classical Texts, 1902."
+  witness: Indirectly, Aristotle's discussions of the Timaeus (for example De caelo III.1 on building bodies from planes and De anima I.3 on the world soul), c. 360-322 BCE. The oldest manuscript is Paris, BnF, gr. 1807 (Plato codex 'A', c. 900 CE). The Timaeus was also transmitted in Latin from Cicero's partial translation (1st century BCE) and Calcidius's translation and commentary (4th century CE).
+  original: πρῶτον μὲν δὴ πῦρ καὶ γῆ καὶ ὕδωρ καὶ ἀὴρ ὅτι σώματά ἐστι, δῆλόν που καὶ παντί· τὸ δὲ τοῦ σώματος εἶδος πᾶν καὶ βάθος ἔχει. τὸ δὲ βάθος αὖ πᾶσα ἀνάγκη τὴν ἐπίπεδον περιειληφέναι φύσιν· ἡ δὲ ὀρθὴ τῆς ἐπιπέδου βάσεως ἐκ τριγώνων συνέστηκεν. τὰ δὲ τρίγωνα πάντα ἐκ δυοῖν ἄρχεται [section 53d] τριγώνοιν, μίαν μὲν ὀρθὴν ἔχοντος ἑκατέρου γωνίαν, τὰς δὲ ὀξείας· ὧν τὸ μὲν ἕτερον ἑκατέρωθεν ἔχει μέρος γωνίας ὀρθῆς πλευραῖς ἴσαις διῃρημένης, τὸ δʼ ἕτερον ἀνίσοις ἄνισα μέρη νενεμημένης. ταύτην δὴ πυρὸς ἀρχὴν καὶ τῶν ἄλλων σωμάτων ὑποτιθέμεθα κατὰ τὸν μετʼ ἀνάγκης εἰκότα λόγον πορευόμενοι· τὰς δʼ ἔτι τούτων ἀρχὰς ἄνωθεν θεὸς οἶδεν καὶ ἀνδρῶν ὃς ἂν ἐκείνῳ φίλος ᾖ. δεῖ δὴ λέγειν ποῖα [section 53e] κάλλιστα …
+  translation: The rectilinear plane surface is composed of triangles. All triangles originate from two triangles, each having one right angle and the others acute; one of them has on each side half of a right angle divided by equal sides, the other unequal parts of it assigned to unequal sides.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: triangulation of polygons; an altitude splits any triangle into two right triangles Checked in Lean (OldestOpen.Listed.r1u05.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c40
+  resolution: OldestOpen.Listed.r1u05.c40_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Only the blind side had a statement; the geometric claims (plane faces made of triangles, every triangle from two right triangles) are statable (R9 excludes only the physics), so the main def was added. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c40_equiv).'

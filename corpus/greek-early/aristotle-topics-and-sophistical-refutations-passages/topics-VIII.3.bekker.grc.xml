@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+    
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Topica</title>
+				<author>Aristotle</author>
+				<editor>Immanuel Bekker</editor>
+				<funder>Andrew W. Mellon Foundation</funder>
+				<respStmt>
+					<persName xml:id="DDD">Digital Divide Data</persName>
+					<resp>Keyboarding</resp>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<authority>A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon
+					Foundation</authority>
+				<publisher>University of Leipzig</publisher>
+				<pubPlace>Germany</pubPlace>
+				<idno type="filename">tlg0086.tlg044.1st1K-grc1.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a
+						Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+				</availability>
+				<date>2016</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Aristotelis Opera</title>
+						<author>Aristotle</author>
+						<editor>Immanuel Bekker</editor>
+						<imprint>
+							<publisher>Oxford University Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<biblScope unit="vol">1</biblScope>
+							<biblScope unit="pp" from="258" to="422">258-422</biblScope>
+							<date>1837</date>
+						</imprint>
+					</monogr>
+					<ref target="https://hdl.handle.net/2027/mdp.39015027645400?urlappend=%3Bseq=262">HathiTrust</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+				Architecture.</p>
+			  <refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+				<cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+			</refsDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+			</langUsage>
+		</profileDesc>
+	</teiHeader>
+    <!-- Oldest Open excerpt: Aristotle, Topics VIII.3 only (the catalogued passage is 158b29-159a1), the whole chapter copied verbatim (header and markup unchanged) from First1KGreek data/tlg0086/tlg044/tlg0086.tlg044.1st1K-grc1.xml; the rest of the work is omitted. Page numbers (pb) are those of the Oxford 1837 reprint of Bekker. -->
+
+	<text>
+		<body>
+
+			<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0086.tlg044.1st1K-grc1">
+<div type="textpart" subtype="book" n="8">
+<!-- Oldest Open excerpt: book=8/chapter=3; last page break before this point in the source: pb n="406" -->
+					<div type="textpart" subtype="chapter" n="3">
+						<p>Ἔστι δ᾿ ἐπιχειρεῖν τε χαλεπὸν καὶ ὑπέχειν ῥᾴδιον τὰς <lb/>αὐτὰς ὑποθέσεις. Ἔστι δὲ
+							τοιαῦτα τά τε φύσει πρῶτα καὶ <lb/>τὰ ἔσχατα. Τὰ μὲν γὰρ πρῶτα ὅρου δεῖται, τὰ δ᾿
+							ἔσχατα <lb/>διὰ πολλῶν περαίνεται βουλομένῳ τὸ συνεχὲς λαμβάνειν ἀπὸ <lb/>τῶν πρώτων,
+							ἢ σοφισματώδη φαίνεται τὰ ἐπιχειρήματα· <pb n="407"/> ἀδύνατον γὰρ ἀποδεῖξαί τι μὴ
+							ἀρξάμενον ἀπὸ τῶν οἰκείων <lb/>ἀρχῶν καὶ συνείραντα μέχρι τῶν ἐσχάτων. Ὁρίζεσθαι μὲν
+							<lb/>οὖν οὔτ᾿ ἀξιοῦσιν οἱ ἀποκρινόμενοι, οὔτ᾿ ἂν ὁ ἐρωτῶν ὁρίζηται <lb/>προσέχουσιν·
+							μὴ γενομένου δὲ φανεροῦ τί ποτ᾿ ἐστὶ <lb/>τὸ προκείμενον, οὐ ῥᾴδιον ἐπιχειρεῖν.
+							Μάλιστα δὲ τὸ τοιοῦτον <lb/>περὶ τὰς ἀρχὰς συμβαίνει· τὰ μὲν γὰρ ἄλλα διὰ τούτων
+							<lb/>δείκνυται, ταῦτα δ᾿ οὐκ ἐνδέχεται δι᾿ ἑτέρων, ἀλλ᾿ ἀναγκαῖον <lb/>ὁρισμῷ τῶν
+							τοιούτων ἕκαστον γνωρίζειν.</p>
+						<p>Ἔστι δὲ δυσεπιχείρητα καὶ τὰ λίαν ἐγγὺς τῆς ἀρχῆς· <lb/>οὐ γὰρ ἐνδέχεται πολλοὺς πρὸς
+							αὐτὰ λόγους πορίσασθαι, <lb/>ὀλίγων ὄντων τῶν ἀνὰ μέσον αὐτοῦ τε καὶ τῆς ἀρχῆς, δι᾿
+							<lb/>ὧν ἀνάγκη δείκνυσθαι τὰ μετὰ ταῦτα. Τῶν δὲ ὅρων δυσεπιχειρητότατοι <lb/>πάντων
+							εἰσὶν ὅσοι κέχρηνται τοιούτοις ὀνόμασιν, <lb/>ἃ πρῶτον μὲν ἄδηλά ἐστιν εἴτε ἁπλῶς εἴτε
+							πολλαχῶς <lb/>λέγεται, πρὸς δὲ τούτοις μηδὲ γνώριμα πότερον κυρίως ἢ <lb/>κατὰ
+							μεταφορὰν ὑπὸ τοῦ ὁρισαμένου λέγεται. Διὰ μὲν γὰρ <lb/>τὸ ἀσαφῆ εἶναι οὐκ ἔχει
+							ἐπιχειρήματα, διὰ δὲ τὸ ἀγνοεῖσθαι <lb/>εἰ παρὰ τὸ κατὰ μεταφορὰν λέγεσθαι τοιαῦτ᾿
+							ἐστίν, οὐκ <lb/>ἔχει ἐπιτίμησιν.</p>
+						<p>Ὅλως δὲ πᾶν πρόβλημα, ὅταν ᾖ δυσεπιχείρητον, ἢ ὅρου <lb/>δεῖσθαι ὑποληπτέον, ἢ τῶν
+							πολλαχῶς ἢ τῶν κατὰ μεταφορὰν <lb/>εἶναι λεγομένων, ἢ οὐ πόρρω τῶν ἀρχῶν, ἢ διὰ τὸ μὴ
+							φανερὸν <lb/>εἶναι πρῶτον ἡμῖν τοῦτ᾿ αὐτό, κατὰ τίνα ποτὲ τῶν εἰρημένων <lb/>τρόπον
+							ἐστὶν ὃ τὴν ἀπορίαν παρέχεται· φανεροῦ γὰρ <lb/>ὄντος τοῦ τρόπου δῆλον ὅτι ἢ ὁρίζεσθαι
+							ἂν δέοι ἢ διαιρεῖσθαι <lb/>ἢ τὰς ἀνὰ μέσον προτάσεις πορίζεσθαι· διὰ τούτων <lb/>γὰρ
+							δείκνυται τὰ ἔσχατα.</p>
+						<p>Πολλαῖς τε τῶν θέσεων μὴ καλῶς ἀποδιδομένου τοῦ ὁρισμοῦ <lb/>οὐ ῥᾴδιον διαλέγεσθαι
+							καὶ ἐπιχειρεῖν, οἷον πότερον ἓν <lb/>ἑνὶ ἐναντίον ἢ πλείω· ὁρισθέντων δὲ τῶν ἐναντίων
+							κατὰ τρόπον <pb n="408"/> ῥᾴδιον συμβιβάσαι πότερον ἐνδέχεται πλείω τῷ αὐτῷ <lb/>εἶναι
+							ἐναντία ἢ οὔ. Τὸν αὐτὸν δὲ τρόπον καὶ ἐπὶ τῶν ἄλλων <lb/>τῶν ὁρισμοῦ δεομένων. Ἔοικε
+							δὲ καὶ ἐν τοῖς μαθήμασιν <lb/>ἔνια δι᾿ ὁρισμοῦ ἔλλειψιν οὐ ῥᾳδίως γράφεσθαι, οἷον καὶ
+							ὅτι <lb/>ἡ παρὰ τὴν πλευρὰν τέμνουσα τὸ ἐπίπεδον ὁμοίως διαιρεῖ <lb/>τήν τε γραμμὴν
+							καὶ τὸ χωρίον. Τοῦ δὲ ὁρισμοῦ ῥηθέντος <lb/>εὐθέως φανερὸν τὸ λεγόμενον· τὴν γὰρ αὐτὴν
+							ἀνταναίρεσιν <lb/>ἔχει τὰ χωρία καὶ αἱ γραμμαί· ἔστι δ᾿ ὁρισμὸς τοῦ αὐτοῦ <lb/>λόγου
+							οὗτος. Ἁπλῶς δὲ τὰ πρῶτα τῶν στοιχείων τιθεμένων <lb/>μὲν τῶν ὁρισμῶν, οἷον τί γραμμὴ
+							καὶ τί κύκλος, ῥᾷστα <lb/>δεῖξαι, πλὴν οὐ πολλά γε πρὸς ἕκαστον ἔστι τούτων ἐπιχειρεῖν
+							<lb/>διὰ τὸ μὴ πολλὰ τὰ ἀνὰ μέσον εἶναι· ἂν δὲ μὴ <lb/>τιθῶνται οἱ τῶν ἀρχῶν ὁρισμοί,
+							χαλεπόν, τάχα δ᾿ ὅλως ἀδύνατον. <lb/>Ὁμοίως δὲ τούτοις καὶ ἐπὶ τῶν κατὰ τοὺς λόγους
+							<lb/>ἔχει.</p>
+						<p>Οὔκουν δεῖ λανθάνειν, ὅταν δυσεπιχείρητος ᾖ ἡ θέσις, <lb/>ὅτι πέπονθέ τι τῶν
+							εἰρημένων. Ὅταν δ᾿ ᾖ πρὸς τὸ ἀξίωμα <lb/>καὶ τὴν πρότασιν μεῖζον ἔργον διαλεγῆναι ἢ
+							τὴν θέσιν, διαπορήσειεν <lb/>ἄν τις πότερον θετέον τὰ τοιαῦτα ἢ οὔ. Εἰ γὰρ <lb/>μὴ
+							θήσει ἀλλ᾿ ἀξιώσει καὶ πρὸς τοῦτο διαλέγεσθαι, μεῖζον <lb/>προστάξει τοῦ ἐν ἀρχῇ
+							κειμένου· εἰ δὲ θήσει, πιστεύσει ἐξ <lb/>ἧττον πιστῶν. Εἰ μὲν οὖν δεῖ μὴ χαλεπώτερον
+							τὸ πρόβλημα <lb/>ποιεῖν, θετέον, εἰ δὲ διὰ γνωριμωτέρων συλλογίζεσθαι, <lb/>οὐ θετέον·
+							ἢ τῷ μὲν μανθάνοντι οὐ θετέον, ἂν μὴ γνωριμώτερον <lb/>ᾖ, τῷ δὲ γυμναζομένῳ θετέον, ἂν
+							ἀληθὲς μόνον <lb/>φαίνηται. Ὥστε φανερὸν ὅτι οὐχ ὁμοίως ἐρωτῶντί τε καὶ
+							<lb/>διδάσκοντι ἀξιωτέον τιθέναι. </p>
+					</div>
+</div>
+</div>
+		</body>
+	</text>
+</TEI>

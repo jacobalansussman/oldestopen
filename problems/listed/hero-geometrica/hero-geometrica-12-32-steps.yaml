@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-32-steps"
+title: "Working: Right triangle 12, 5, 13 by the same method: half sum 15; remainders 3, 10, 2 (summing to 15); 15 x …"
+statement: "Each of these steps, as the text states it, holds: (1) 12 + 5 + 13 = 30 [12 + 5 + 13 = 30] (12.32); (2) 1/2 x 30 = 15 [30/2 = 15] (12.32); (3) 15 - 12 = 3 [15 - 12 = 3] (12.32); (4) 15 - 5 = 10 [15 - 5 = 10] (12.32); (5) 15 - 13 = 2 [15 - 13 = 2] (12.32); (6) 3 + 10 + 2 = 15 [3 + 10 + 2 = 15] (12.32); (7) 15 x 2 = 30 [15*2 = 30] (12.32); (8) 30 x 3 = 90 [30*3 = 90] (12.32); (9) 90 x 10 = 900 [90*10 = 900] (12.32); (10) V900 = 30 [sqrt(900) = 30] (12.32)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.32 (p. 250)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.32 (p. 250). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein ungleichschenkliges rechtwinkliges Dreieck, dessen 32\n  Grundlinie = 12 Schoinien, die Kathete = 5 Schoinien, die\n e  Hypotenuse — 13 Schoinien; zu finden seinen Rauminhalt.\n  Mache wie nach der vorher beschriebenen Methode: 12 4- 5\n  J- 18 — 30, 12« 30 — 15, 15 — 12 — 3, 15 —- 5 — 10,\n  15 — 13 — 2; addiere sämtliche Reste, d. h. 3 4- 10 4- 2\n  = 15;*) 15 »« 2 — 30, 80 2« 3 = 90, 90 2« 10 — 900;\n  V900 = 30; so viel Schoinien wird der Rauminhalt des un-\n  gleichschenkligen Dreiecks sein. Und auch für ein beliebiges\n  Dreieck gilt diese Methode."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r069_steps_true)."
+  year: null
+  note: "Problem: Right triangle 12, 5, 13 by the same method: half sum 15; remainders 3, 10, 2 (summing to 15); 15 x 2 x 3 x 10 = 900; root 30."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r069_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r069_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,35 @@
+id: aristoxenus-on-arithmetic-even-odd
+title: Are even numbers those divisible into equal parts and odd those into unequal parts with a middle?
+statement: "For every n >= 1: n is even iff n = a + a for some a, and n is odd iff n is not a + a and n = a + 1 + a for some a."
+kind: yes-no
+date:
+  earliest: -350
+  latest: -300
+  note: Composition date of the text (catalog aristoxenus-on-arithmetic). Aristoxenus was born c. 375 BCE and flourished c. 335 BCE; he studied with the last Pythagoreans and then with Aristotle. The work is dated by his working life.
+source:
+  text: aristoxenus-on-arithmetic
+  author: Aristoxenus of Tarentum
+  work: Aristoxenus of Tarentum, On Arithmetic (lost; excerpt in Stobaeus)
+  locus: Stobaeus I prooem. 6, p. 20.11-13 Wachsmuth
+  citation: "Aristoxenus of Tarentum, On Arithmetic (lost; excerpt in Stobaeus), Stobaeus I prooem. 6, p. 20.11-13 Wachsmuth. Edition named in the catalog: Wachsmuth, C. (ed.) Ioannis Stobaei Anthologii libri duo priores (Wachsmuth and Hense, Ioannis Stobaei Anthologium, vol. I). Berlin: Weidmann, 1884, p. 20."
+  witness: John Stobaeus, Anthology I, prooemium, eclogue 6 (Wachsmuth's edition, vol. I, p. 20), compiled in the 5th century CE, with the lemma 'From Aristoxenus's On Arithmetic' (Ἐκ τῶν Ἀριστοξένου περὶ ἀριθμητικῆς).
+  original: |-
+    νάδων πλῆθος συγκείμενον. Τῶν δὲ ἀριθμῶν ἄρτιοι μέν
+    εἰσιν οἱ εἰς ἴσα διαιρούμενοι, περισσοὶ δὲ οἱ εἰς ἄνισα
+    καὶ μέσον ἔχοντες. Οὕτως ἐν περισσαῖς ἡμέραις αἱ κρί-
+  translation: Of numbers, even are those divided into equal (parts), odd those (divided) into unequal (parts) and having a middle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: an odd number cannot be halved; 2k+1 = k + 1 + k has a middle unit Checked in Lean (OldestOpen.Listed.r1u09.c46_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u09.c46
+  resolution: OldestOpen.Listed.r1u09.c46_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind includes 0 and drops 'into unequal parts'; numbers are positive whole numbers and odd has both clauses (R2). A fresh independent statement is still needed."

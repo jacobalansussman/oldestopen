@@ -1,0 +1,37 @@
+id: zenodorus-on-isometric-figures-v-29
+title: Has the sector AΔΓ to the trilinear ΔAB a greater ratio than a right angle to angle BΓA?
+statement: "In a triangle ABΓ right-angled at B, with Δ on ΓB produced and ΓΔ = ΓA: area(sector ΓAΔ) / area(part of the sector beyond AB) > (π/2) / ∠BΓA."
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.29 prop. 15 (p. 344)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.29 prop. 15 (p. 344). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    29 ιέ. Ἔστω τρίγωνον ὀρθογώνιον τὸ ΑΒΓ, καὶ περὶ κέντρον τὸ Γ διὰ τοῦ Α
+     περιφέρεια γεγράφθω ἡ Α∠, ὀρθὴ δέ ἔστω ἡ πρὸς τῷ Β γωνία δεῖξαι
+     ὅτι ὁ Α∠Γ τομεὺς
+     πρὸς τὸ μεὺςΑΒ τρίγραμμον μείζονα
+     λόγον ἔχει ἤπερ ὀρθὴ γωνία πρὸς τὴν ὑπὸ τῶν ΒΓΑ περιεχομένην.
+  translation: Let ABΓ be a right-angled triangle, and about the centre Γ through A let the arc AΔ be drawn, and let the angle at B be right; to show that the sector AΔΓ has to the trilinear [ΔAB] a greater ratio than a right angle has to the angle contained by BΓA.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: theta^2 > (pi/2)(theta - sin theta cos theta) (first reader: enunciation garbled in this text (line 726); proof in the text)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u24.c36
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved. The name of the trilinear is garbled in the text ('μεὺςΑΒ'); taken as ΔAB from the proof. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u24.Fid.c36_equiv)."

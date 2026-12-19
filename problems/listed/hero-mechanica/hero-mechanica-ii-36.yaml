@@ -1,0 +1,67 @@
+id: hero-mechanica-ii-36
+title: Is the centre of gravity of a quadrilateral found by dividing the line between the two triangles' centroids inversely as their weights?
+statement: "For every quadrilateral αβγδ whose diagonal βδ separates α and γ (strictly opposite sides of line βδ), with ε the midpoint of βδ, ξ on αε with αξ = 2ξε, η on γε with γη = 2ηε, and θ on ξη with ηθ·area(βδγ) = θξ·area(αβδ): ξ is the barycentre of triangle αβδ, η that of triangle βδγ, and θ that of the quadrilateral (the union of the two triangles)."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-mechanica). Dated by Hero's floruit (see hero-metrica). The Barulkos ('weight-lifter') was a separate short work, now inserted at the start of Book I.
+source:
+  text: hero-mechanica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Mechanics
+  locus: II.36, ed. p. 190-192
+  citation: "Hero of Alexandria, Mechanics, II.36, ed. p. 190-192. Edition named in the catalog: Carra de Vaux, B. 'Les mécaniques ou l'élévateur de Héron d'Alexandrie', Journal asiatique, 9th series, 1 (1893), 386-472, and 2 (1893), 152-269, 420-514. Read in nix-schmidt-1900-heronis-opera-vol2-1.pdf.txt."
+  witness: Greek fragments quoted in Pappus, Collection VIII (c. 300-320 CE), with further extracts appended to that book; the complete text survives only in an Arabic translation (attributed to Qusta ibn Luqa), in later manuscripts.
+  original: |-
+    86. Wir wollen das-
+    selbe für das Vier- 20
+    eck finden. .Es sei
+
+    also das gegebene
+    ' Viereck αβγδ.
+
+    Ziehen wir Bd und & N
+    halbieren es im n E 3 35
+
+    Punkte ες verbin- 9
+    den je die beiden
+    Punkte a, ε und &, y
+    und teilen die Ver-
+    bindungslinien ‘in 30
+    den Punkten £, ἡ,
+
+    sodals «& das Dop-
+
+    pelte! von £e, und: ; Fg om ^ Yr
+
+    yn das Doppelte.
+
+    von ne ist, so liegt der Schwerpunkt des Dreiecks afd 35
+    in f£, und der Schwerpunkt des Dreiecks 8óy im Punkte
+    n, und wir finden keinen Unterschied, wenn wir uns das
+
+    === page 239 ===
+    yl οὐ μοὶ lt μία! 191
+
+    MAS SIS u 2 ὦ dl Lgeblis sate yb
+    ae, SPR Pe of oua o4, 5 leta,
+    bS Us, Of Lgs Goo, JSF GE UJ. glans ecol wie
+    "δ Goo qur mm; Sede ἃς of
+    5 Ule, οἱ LY MHI ps …
+  translation: We will find the same for the quadrilateral. Let the given quadrilateral be αβγδ. Draw βδ and bisect it at ε, join αε and γε and divide them at ξ, η so that αξ is double ξε and γη double ηε; then the centre of gravity of triangle αβδ is at ξ and that of triangle βδγ at η, and we may think of each whole weight at ξ and η. So ξη is a balance with these two magnitudes at its ends; if we divide ξη at θ so that ηθ is to ξθ as the weight of triangle αβδ to that of triangle βδγ, the point θ at which the two loads balance is the centre of gravity of this quadrilateral.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (lever law) Checked in Lean (OldestOpen.Listed.r3u35.c17_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u35.c17
+  resolution: OldestOpen.Listed.r3u35.c17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Weights of uniform plates are taken as their areas. The quadrilateral need not be convex; its diagonal βδ lies inside it. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u35.c17_equiv)."

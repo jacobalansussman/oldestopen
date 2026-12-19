@@ -1,0 +1,56 @@
+id: menelaus-sphaerica-iii-lemma2
+title: Are the chord segments as the sines of the arc segments?
+statement: In a circle of centre O, if the line from O meets the chord AΓ at E (inside the chord and inside the radius OB, or on the chord produced beyond the circle) and the arc at B, with B distinct from A and Γ, then AE/EΓ = sin∠AOB / sin∠BOΓ. Proved.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: III, Lemma II, p.83-84
+  citation: "Menelaus of Alexandria, Sphaerica, III, Lemma II, p.83-84. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    Siin Circulo reé?a aliqua & centro edut?a arcum quemlibet
+    | ejufque fabtenfam diuiferit erunt feomenta fabtenfe δΊ-.
+    nubus [egmentorum arcus proportionalia.
+
+    Sit enim circulus ABT A, in quo fubtendat arcum aligne
+    relia AT, & de centro à ducatur utcunque Tea AB care |
+    test fabsen{a inB, exchi vero in B; © demittantur uim
+    E Tm : Y ᾿ 2 *
+
+    κ΄: 0 s
+    === page 100 ===
+    84 _Menelai Alevandrini
+
+    ad ΔΒ νοῶ ΔῈ, ΤῊ: dico AZ effe ad rH, boc eff finus |
+    arcus A B ad finum arcis VB, ficut ΔῈ ad ET. I
+    Quoniam enim rete |
+    AZ, ΓΗ normales fant A_T
+    ad candem ΔΒ, fimilia ἘΞ Ρ
+    erunt itiangula AED, e]
+    TEH; aque adeo ut
+    NR ad BE ite AZ ad
+    TH; &ita finus arcus UV
+    AB ad Sinum arcus E - Ba “ZA
+    TR. Q. E. D.
+  translation: If in a circle a straight line drawn from the centre divides any arc and its subtending chord, the segments of the chord are proportional to the sines of the segments of the arc; and likewise if the line from the centre meets the chord produced outside the circle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, III, Lemma II, p.83-84). Checked in Lean (OldestOpen.Listed.r4u08.c03_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c03
+  resolution: OldestOpen.Listed.r4u08.c03_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Menelaus's sine (R sin) gives the same ratio as sin of the central angle. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind omits B ≠ A, B ≠ Γ; with B = A (AΓ a diameter) its conclusion fails. The radius divides the arc, so B is distinct from its ends (R1). A fresh independent statement is still needed."

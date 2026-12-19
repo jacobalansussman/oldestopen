@@ -1,0 +1,38 @@
+id: eudemus-history-of-geometry-s2
+title: "Do similar segments admit equal angles: right in semicircles, acute in greater, obtuse in lesser?"
+statement: Similar segments have equal angles and a greater fraction gives a smaller angle; the angle in a semicircle is right, in a greater segment acute, in a lesser obtuse; and for a fixed k = 1/2 > 0, right angle minus the angle equals k times the excess of the arc's central angle 2 arccos(d/r) over pi.
+kind: yes-no
+date:
+  earliest: -335
+  latest: -290
+  note: Composition date of the text (catalog eudemus-history-of-geometry). Eudemus was a pupil and 'companion' of Aristotle and flourished in the second half of the 4th century BCE; his dates of birth and death are unknown, so the range is approximate.
+source:
+  text: eudemus-history-of-geometry
+  author: Eudemus of Rhodes
+  work: Eudemus of Rhodes, History of Geometry (lost)
+  locus: Simplicius in Phys. 61.13-18 (Eudemus)
+  citation: "Eudemus of Rhodes, History of Geometry (lost), Simplicius in Phys. 61.13-18 (Eudemus). Edition named in the catalog: Spengel, L. (ed.) Eudemi Rhodii Peripatetici fragmenta quae supersunt. Berlin, 1866 (a 2nd ed. of 1870 is reported but was not found on the Internet Archive or verified)."
+  witness: Quotations and reports in Pappus's commentary on Euclid X (c. 320 CE, preserved in Arabic), Proclus's Commentary on Euclid I (5th century CE), Simplicius's Commentary on the Physics (6th century CE) and Eutocius's Commentary on Archimedes's Sphere and Cylinder (6th century CE).
+  original: |-
+    ἡμικυκλίῳ καὶ τριτημόριον τριτημορίῳ· διὸ “λαὶ γωνίας ἴσας δέχεται
+
+     τὰ ὅμοια τμήματα. αἱ γοῦν τῶν ἡμικυκλίων πάντων ὀρθαί εἰσι,
+    καὶ x003E; τῶν μειζόνων ἐλάττονες ὀρθῶν καὶ τοσούτῳ ὅσῳ μεί-
+    ζονα ἡμικυκλίων τὰ τμήματα, τὰ τμήματα, καὶ αἱ τῶν ἐλαττόνων μείζονες
+    καὶ τοσούτῳ ὅσῳ ἐλάττονα τὰ τμήμάτα.
+  translation: Similar segments are those that are the same part of the circle, as a semicircle to a semicircle and a third part to a third part; therefore similar segments also admit equal angles. The angles of all semicircles are right, those of greater segments less than right, by as much as the segments are greater than semicircles, and those of lesser segments greater than right, by as much as the segments are less.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements III.31 Checked in Lean (OldestOpen.Listed.r2u01.c25_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u01.c25
+  resolution: OldestOpen.Listed.r2u01.c25_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'By as much as' is read as monotone: the greater the part of the circle, the smaller the angle. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". 'by as much as' is a proportional law, not mere monotonicity; quantitative clause added and proved (R10, R8); encodings differ for the rewrite A fresh independent statement is still needed."

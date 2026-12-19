@@ -1,0 +1,38 @@
+id: zenodorus-on-isometric-figures-v-15
+title: Can similar isosceles triangles be built on AB, ΓΔ with the same four sides in total?
+statement: Given isosceles triangles AEB, ΓZΔ with AE = ΓZ and AB > ΓΔ, there are points K, M, constructible with straightedge and compass from the six given points, such that AKB and ΓMΔ are isosceles triangles with AK:AB = ΓM:ΓΔ and AK + KB + ΓM + MΔ = AE + EB + ΓZ + ZΔ.
+kind: construction
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.15 prop. 8 (p. 328)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.15 prop. 8 (p. 328). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    15 η΄. Ἔστω ἐπὶ ἀνίσων βάσεων τῶν ΑΒ Γ∠ ἰσοσκελῆ τρίγωνα τὰ ΑΕΒ
+     Γ∠Ζ, καὶ ἡ μὲν ΑΕ τῇ ΓΖ ἴση ἔστω, ἡ δὲ ΑΒ τῆς ∠Γ μείζων
+     (ἀνόμοια ἄρα τὰ τρίγωνα)· δεῖ δὴ ἐπὶ τῶν ΑΒ Γ∠ ὅμοια ἰσοσκελῆ
+     τρίγωνα συστήσασθαι,
+     ὥστε τὰς δ΄ πλευρὰς αὐτῶν ἅμα ἴσας
+     εἶναι ταῖς ΑΕΒ ΓΖ∠ ἅμα.
+  translation: Let AEB, ΓΔZ be isosceles triangles on unequal bases AB, ΓΔ, with AE equal to ΓZ and AB greater than ΔΓ (so the triangles are dissimilar); it is required to construct similar isosceles triangles on AB, ΓΔ whose four sides together equal AEB, ΓZΔ together.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Zenodorus, On Isometric Figures, Pappus V.15 prop. 8 (p. 328)).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u24.c23
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. True: legs 2·AE·AB/(AB + ΓΔ) and 2·AE·ΓΔ/(AB + ΓΔ), found as a fourth proportional. Left unproved (the straightedge-and-compass construction was not formalized). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u24.Fid.c23_equiv)."

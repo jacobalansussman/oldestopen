@@ -1,0 +1,46 @@
+id: apollonius-cutting-off-of-an-area-c01
+title: Can a line always be drawn through a given point cutting off from two given lines segments containing a given area?
+statement: "Given two distinct lines, a point E on neither, given points G1, G2 on them and a given area K1K2*K3K4: if some line through E meets the lines at Z1, Z2 with G1Z1*G2Z2 equal to the area, then such Z1, Z2 exist constructible from the data."
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-cutting-off-of-an-area). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-cutting-off-of-an-area
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Cutting off of an Area (lost)
+  locus: Pappus VII 7 (Heiberg II p.108,27-109,4)
+  citation: "Apollonius of Perga, Cutting off of an Area (lost), Pappus VII 7 (Heiberg II p.108,27-109,4). Edition named in the catalog: Halley, E. Apollonii Pergaei de rationis sectione libri duo (with a restoration of the De spatii sectione). Oxford, 1706."
+  witness: Pappus, Collection VII (c. 320 CE), which describes the two books and their problem.
+  original: |-
+    27  περιεχούσας δοθέν. ῥηθήσεται γὰρ οὕτως· διὰ τοῦ
+
+    [Heiberg II p. 109]
+     1  δοθέντος σημείου εὐθεῖαν γραμμὴν ἀγαγεῖν τέμνου-
+     2  σαν ἀπὸ τῶν δοθεισῶν θέσει δύο εὐθειῶν πρὸς τοῖς
+     3  ἐπ’ αὐτῶν δοθεῖσι σημείοις χωρίον περιεχούσας ἴσον
+     4  τῷ δοθέντι. καὶ αὕτη δὲ διὰ τὰς αὐτὰς αἰτίας τὸ
+  translation: Through the given point to draw a straight line cutting off from two straight lines given in position, towards the points given on them, segments containing an area equal to the given.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: lost; solvable by application of areas (reconstructions by Halley); reduces to a quadratic"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u22.c43
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted: when the parallels through E fall on the given points (the 'seventh locus' of c44), every line gives AX x BY = OA x OB, so other areas are impossible. The source itself counts limits (diorismi). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". main asserted the problem always solvable and refuted it in the parallel (seventh-locus) case; Pappus gives the problem limits, so the faithful reading is 'whenever solvable, constructibly solvable' (R6, R8); c43_false removed, equivalence by definition The statement as it now stands is proved equivalent to the independent one (null)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

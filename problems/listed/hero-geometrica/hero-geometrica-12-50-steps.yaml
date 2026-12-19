@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-50-steps"
+title: "Working: Square inscribed in an isosceles triangle with base 16, height 12, area 96: side 192/28 = 6 6/7 …"
+statement: "Each of these steps, as the text states it, holds: (1) Grundlinie + Kathete = 28 [16 + 12 = 28] (12.50); (2) 16 x 12 = 192 [16*12 = 192] (12.50); (3) 192 : 28 = 6 6/7 [192/28 = 6 + 6/7] (12.50); (4) 6 6/7 x 6 6/7 = 47 1/49 [(6 + 6/7)^2 = 47 + 1/49] (12.50)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.50-57 (p. 258-262)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.50-57 (p. 258-262). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein anderes gleichschenkliges Dreieck, dessen Grundlinie\n| 7216, die Kathete = 12, der Flücheninhalt — 96; zu finden\n ein Quadrat  innerhalb  eines  solchen Dreiecks.  Mache  so:\n\n\n  2 zoootiyovran C.  3 5] C, Aoıneis S A.  7 08] O, óà\n tv reıyavav A.  8 «cl Be’ vo9 s'] «cl s' roO s' C, ts\" oe\n|.  ó$o| A, om. C.  ro 8) C, e\" vv méuzvov A.  9 ro?\n! &voO9cv] A, ro &votsv vov C.  10 zoisı] C, moíncov A.\n  12 voi] A, 'om. C.  14 A C, om. A  22 noooriderar] C,\n1 mooccid evrot A. ACRAS ; uovccr C.  23 uevovoı] C, sicl\nA.  ovuzocobvro, C.  4 ö] A, om. C.  29 x«i Eorar] C,\n koraı oov A.  30 Ao] A, zolvavov oetoymvıov C.\n\f=== page 292 ===\n  260  HERONIS\n\n  qe' zbgelv Evröog voU TOLOÖTOV TOLYWVOV TETE …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r074_steps_true)."
+  year: null
+  note: "Problem: Square inscribed in an isosceles triangle with base 16, height 12, area 96: side 192/28 = 6 6/7, area 47 1/49; then the areas of the side and top triangles."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r074_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r074_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "fractions garbled in OCR Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

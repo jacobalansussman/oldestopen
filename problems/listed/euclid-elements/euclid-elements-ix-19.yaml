@@ -1,0 +1,60 @@
+id: euclid-elements-ix-19
+title: Given three numbers, when can a fourth proportional be found?
+statement: "For numbers a, b, c (each at least 2): (1) if they are in continued proportion and a, c coprime, no fourth proportional exists; (2) if not in continued proportion and a, c coprime, no fourth proportional exists; (3) if in continued proportion and a, c not coprime, one exists iff a measures b*c; (4) if neither, one exists iff a measures b*c. Refuted: a=2, b=4, c=3 are not in continued proportion, 2 and 3 are coprime, yet 2 : 4 = 3 : 6."
+kind: classification
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg IX.19
+  citation: "Euclid, Elements (Books I-XIII), Heiberg IX.19. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    τριῶν ἀριθμῶν δοθέντων ἐπισκέψασθαι, πότε δυνατόν
+    ἐστιν αὐτοῖς τέταρτον ἀνάλογον προσευρεῖν.
+
+    ἔστωσαν οἱ δοθέντες τρεῖς ἀριθμοὶ οἱ Α, Β, Γ, καὶ
+    δέον ἔστω ἐπισκέψασθαι, πότε δυνατόν ἐστιν αὐτοῖς
+
+    τέταρτον ἀνάλογον προσευρεῖν.
+
+    ἤτοι οὖν οὔκ εἰσιν ἑξῆς ἀνάλογον, καὶ οἱ ἄκροι αὐτῶν
+    πρῶτοι πρὸς ἀλλήλους εἰσίν, ἢ ἑξῆς εἰσιν ἀνάλογον, καὶ
+    οἱ ἄκροι αὐτῶν οὔκ εἰσι πρῶτοι πρὸς ἀλλήλους, ἢ οὔτε
+    ἑξῆς εἰσιν ἀνάλογον, οὔτε οἱ ἄκροι αὐτῶν πρῶτοι πρὸς
+
+    ἀλλήλους εἰσίν, ἢ καὶ ἑξῆς εἰσιν ἀνάλογον, καὶ οἱ ἄκροι
+    αὐτῶν πρῶτοι πρὸς ἀλλήλους εἰσίν.
+
+    εἰ μὲν οὖν οἱ Α, Β, Γ ἑξῆς εἰσιν ἀνάλογον, καὶ οἱ ἄκροι
+    αὐτῶν οἱ Α, Γ πρῶτοι πρὸς ἀλλήλους εἰσίν, δέδεικται,
+    ὅτι ἀδύνατόν ἐστιν αὐτοῖς τέταρτον ἀνάλογον προσευρεῖν
+
+    ἀρι …
+  translation: "Given three numbers, to investigate when it is possible to find a fourth proportional to them. Either they are not in continued proportion and the extremes are prime to one another; or in continued proportion with extremes not prime; or neither; or both. ... Let A, B, C not be in continued proportion, the extremes again being prime to one another: I say that so also it is impossible to find a fourth proportional ... ; when A measures D (the product of B, C) it is possible, when it does not, impossible."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: counterexample A=2, B=4, C=3: A, C coprime, not in continued proportion, yet 2:4 = 3:6; the case 'not continued, extremes prime' is wrongly argued Checked in Lean (OldestOpen.Listed.r2u08.c28_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u08.c28
+  resolution: OldestOpen.Listed.r2u08.c28_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "final criterion (A measures B*C) is correct; only the coprime-extremes case analysis is false Listed by one reader in December 2026; the attribution and the status have not been checked independently. The second case is wrongly argued (a well-known flaw); the final criterion 'a measures b*c' is correct in every case. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r2u08.c28_equiv)."

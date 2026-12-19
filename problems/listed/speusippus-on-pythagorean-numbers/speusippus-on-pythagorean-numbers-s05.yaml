@@ -1,0 +1,37 @@
+id: speusippus-on-pythagorean-numbers-s05
+title: Is ten the smallest number with equally many incomposites and composites?
+statement: Ten has as many incomposites (1 and primes) as composites among 1..n, and no n from 1 to 9 does.
+kind: yes-no
+date:
+  earliest: -370
+  latest: -339
+  note: Composition date of the text (catalog speusippus-on-pythagorean-numbers). Speusippus (born c. 410 BCE), Plato's nephew, headed the Academy from 348/7 BCE until his death about eight years later. He is said to have drawn on the works of Philolaus.
+source:
+  text: speusippus-on-pythagorean-numbers
+  author: Speusippus
+  work: Speusippus, On Pythagorean Numbers (fragment in the Theologumena arithmeticae)
+  locus: 83.16-17
+  citation: "Speusippus, On Pythagorean Numbers (fragment in the Theologumena arithmeticae), 83.16-17. Edition named in the catalog: De Falco, V. (ed.) [Iamblichi] Theologoumena arithmeticae. Leipzig: Teubner, 1922."
+  witness: The anonymous Theologumena arithmeticae (late antique, often ascribed to Iamblichus), pp. 82.10-85.23 de Falco, which quotes the fragment; it survives in medieval manuscripts of the Theologumena.
+  original: |-
+    16	δευτέρους καὶ συνθέτους· ὁ δὲ δέκα ἔχει ἴσους, καὶ οὐδεὶς ἂν
+    17	ἄλλος ἐλάσσων τῶν δέκα τοῦτο ἔπαθεν ἀριθμός, πλείων δὲ
+    18	τάχα (καὶ γὰρ ὁ ιβ' καὶ ἄλλοι τινές), ἀλλὰ πυθμὴν αὐτῶν
+    19	ὁ δέκα· καὶ πρῶτος τοῦτο ἔχων καὶ ἐλάχιστος τῶν ἐχόν-
+    20	των τέλος τι ἔχει, καὶ ἴδιόν πως αὐτοῦ τοῦτο γέγονε τὸ ἐν
+  translation: ...and no other number smaller than ten has this property.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: check n = 1..9 directly, counting 1 as incomposite Checked in Lean (OldestOpen.Listed.r1u06.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u06.c02
+  resolution: OldestOpen.Listed.r1u06.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Source also says ten has it and is the first and smallest that does; main had only the n<10 part. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u06.c02_equiv).'

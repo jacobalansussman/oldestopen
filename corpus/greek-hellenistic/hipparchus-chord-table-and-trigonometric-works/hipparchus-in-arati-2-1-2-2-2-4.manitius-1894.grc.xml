@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+ <title xml:lang="lat">In Arati et Eudoxi phaenomena commentariorum libri iii</title>
+ <author>Hipparchus</author>
+<editor>Karl Manitius</editor>
+ <funder>Harvard Library Arcadia Fund</funder>
+ <principal>Gregory Crane</principal>
+ <respStmt>
+  <persName xml:id="DDD">Digital Divide Data</persName>
+  <resp>Corrected and encoded the text</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Gregory Crane</persName>
+  <resp>Editor-in-Chief, Perseus Digital Library</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Matt Munson</persName>
+  <resp>Project Manager (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Annette Gessner</persName>
+  <resp>Project Assistant (University of Leipzig)</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Thibault Clérice</persName>
+  <resp>Lead Developer (University of Leipzig) 2015 - 2017</resp>
+ </respStmt>
+ <respStmt>
+  <persName>Bruce Robertson</persName>
+  <resp>Technical Advisor</resp>
+ </respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>Harvard College Library</authority>
+<idno type="filename">tlg1431.tlg003.1st1K-grc1.xml</idno>
+<availability>
+ <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+ License</licence>
+</availability>
+<date>2017</date>
+<publisher>Harvard College Library</publisher>
+<pubPlace>United States</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Hipparchi in Arati et Eudoxi phaenomena commentariorum libri iii</title>
+  <editor>
+	<persName>
+	 <name>Karl Manitius</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg1431">Hipparchus</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1894</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/details/HipparchouTonAratouKaiEudoxouPhain">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+ <p>Text encoded in accordance with the latest EpiDoc standards</p>
+ <refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])"/>
+  <cRefPattern matchPattern="(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+  <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+ </refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+<change/>
+</revisionDesc>
+</teiHeader>
+<text>
+	<body>
+	 <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg1431.tlg003.1st1K-grc1">
+                <!-- Oldest Open excerpt (hipparchus-chord-table-and-trigonometric-works): Hipparchus, In Arati et Eudoxi Phaenomena, ed. Manitius (Teubner 1894), the passages where Hipparchus refers to his own separate treatises on simultaneous risings and on the general (geometrical) treatment of such problems: II.1.10-12, II.2.24, II.2.28-29 and II.4.1-3 (Manitius's book, chapter and section numbers as in the OGL file); lines copied verbatim from OGL First1KGreek tlg1431.tlg003.1st1K-grc1.xml, with book and chapter wrappers and the chapter 4 heading; everything else omitted. -->
+<div type="textpart" subtype="book" n="2">
+<div type="textpart" subtype="chapter" n="1">
+<div type="textpart" subtype="section" n="10"><p rend="merge">συλλογισμὸς αὐτῶν. εὐθέως οὖν 〈ἐπεὶ〉 τοῦ ἠστερισ-
+μένου Καρκίνου ἀνατεταλκότος ἡ τοῦ Λέοντος κεφαλὴ
+ἀναφέρεται ἐν τῷ ὑποκειμένῳ ὁρίζοντι, συνανατελλούσης <lb n="25"/>
+αὐτῇ τῆς η΄ μοίρας τοῦ Καρκίνου, ὁ Ἄρατος θεωρῶν τὴν
+κεφαλὴν τοῦ Λέοντος ἀνατέλλουσαν καὶ ὑπολαμβάνων
+<note type="footnote">2. 3. δυνατόν — τῆς νυκτὸς om. Vat., suprascr. m. 3 (in-
+certum utrum δυνατός an δυνατόν, quod praeb. P1P2). | δυνα-
+τός B edd. || 5. ἐστερισμ. A. || 6. καὶ ἓν*] καθʼ vulg. ||
+7. μόνον A || 8. οὔτε*] οὐδὲ A edd., οὐ B. || 10. ἀλλά τινα Ur. ||</note>
+
+<pb n="128"/>
+τὸ κατὰ τὸν Λέοντα δωδεκατημόριον ἀναφέρεσθαι,</p></div>
+<div type="textpart" subtype="section" n="11"><p rend="merge">τρισὶν ὅλοις ἡμιωρίοις ἀγνοήσει. πάλιν ὁ [μὲν]
+Σκορπίος ἄρχεται μὲν δύνειν ἀνατελλούσης Κριοῦ
+μοίρας ιγ΄ μέσης, ὅλος δὲ ὑπὸ τὸν ὁρίζοντα γίνεται
+ἀνατελλούσης τῆς Ϛ΄ μοίρας τοῦ Ταύρου. ἀποδεδείχαμεν <lb n="5"/>
+γὰρ τὰ τοιαῦτα πάντα ἐν τοῖς περὶ τῶν συνανατολῶν.</p></div>
+<div type="textpart" subtype="section" n="12"><p rend="merge">δῆλον οὖν ὅτι, χωρὶς τοῦ ἐν ἀνίσοις χρόνοις τὰ δώδεκα
+ζῴδια ἀναφέρεσθαι, διὰ τὸ καὶ ἀνισομεγέθη εἶναι τὰ
+ζῴδια καὶ ἀτάκτως κεῖσθαι πολὺ διαμαρτήσεται τῇ
+ὥρᾳ ὁ πρὸς τὸν φαινόμενον ἀστερισμὸν τῶν δώδεκα <lb n="10"/>
+ζῳδίων τὸν συλλογισμὸν ποιούμενος.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2">
+<div type="textpart" subtype="section" n="24"><p rend="merge">καὶ οὐ τῷ Σκορπίῳ. πλὴν ἐπεὶ οὕτως παραλέλοιπεν,
+οὐκ ἄχρηστον ἂν εἴη διὰ βραχέων ὑπομνῆσαι, διʼ ὧν
+πειθόμεθα τῷ Σκορπίῳ πρώτως αὐτὸν συγκαταδύνειν·
+τὸν μὲν γὰρ ἐπὶ πλεῖον περὶ αὐτοῦ λόγον ἐν τῇ τῶν <lb n="20"/>
+συνανατολῶν πραγματείᾳ κατακεχωρίκαμεν.</p>
+</div>
+<div type="textpart" subtype="section" n="28"><p rend="merge">τέλλειν τὴν Ϛ΄ μάλιστα μοῖραν τοῦ Ταύρου. ἕκαστον
+γὰρ τῶν εἰρημένων ἀποδείκνυται διὰ τῶν γραμμῶν <lb n="15"/>
+ἐν ταῖς καθόλου περὶ τῶν τοιούτων ἡμῖν συντεταγμέ-
+ναις πραγματείαις. ὁ ἄρα ἀριστερὸς ποὺς τοῦ Βοώτου</p></div>
+<div type="textpart" subtype="section" n="29"><p rend="merge">ἀντικαταδύνει τῇ ϛ΄ μοίρᾳ τοῦ Ταύρου. ὅτι δὲ καὶ
+πρῶτος ὁ ἀριστερὸς ποὺς τοῦ Βοώτου δύνει, χωρὶς
+τοῦτʼ ἀποδέδεικται ἐν τῷ περὶ αὐτοῦ λόγῳ, φανερὸν <lb n="20"/>
+δʼ ἂν εἴη καὶ ἐξ αὐτῆς τῆς θέσεως τοῦ Βοώτου· ὀρθὸς
+γὰρ βεβηκὼς ὁ Βοώτης ἐγκλίνει τῇ θέσει οὕτως, ὥστε
+τὸν ἀριστερὸν πόδα, πολλῷ νοτιώτερον ὄντα τῆς
+κεφαλῆς, προηγεῖσθαι τοῦ διὰ τῶν πόλων καὶ τῆς
+κεφαλῆς αὐτοῦ γραφομένου κύκλου πλεῖον ἥμισυ καὶ <lb n="25"/>
+τέταρτον μέρος ζῳδίου.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4">
+<head>Pars posterior. <lb n="15"/>
+Cap. IV.</head>
+<div type="textpart" subtype="section" n="1"><p>Ἃ μὲν οὖν ἐδόκει μοι χρήσιμα εἶναι τῶν ὑπὸ
+Ἀράτου καὶ Εὐδόξου λεγομένων ἐν τοῖς Φαινομένοις</p></div>
+<div type="textpart" subtype="section" n="2"><p rend="merge">ἐπισκέψασθαί τε καὶ ὑπογράψαι, ταῦτά ἐστιν. ἑξῆς
+δὲ ὑποτάξω περὶ ἑκάστου τῶν ἀπλανῶν ἄστρων ἐπὶ <lb n="20"/>
+κεφαλαίου, τίνι τε τῶν δώδεκα ζῳδίων συνανατέλλει
+καὶ συγκαταδύνει, καὶ ἀπὸ πόστης μοίρας τοῦ ζῳδίου
+ἀρξάμενον ἕως πόστης μοίρας ἔσχατον ἀνατέλλει ἢ
+[συγκατα]δύνει ἐν τοῖς περὶ τὴν Ἑλλάδα τόποις καὶ
+<note type="footnote">1. Κήτους] ἡνιόχου B edd. || 4. ἀλλὰ ὅλος B. ἀλλʼ ὅλος edd. ||
+5. ὁ . . . . λαμπρός*] οἱ . . . . λαμπροί Vat. B edd., οἱ . . . . λαμ-
+πρός P1P2. | χελωνίῳ Bedd. | 6. οὐδὲ*] οὔτε vulg. | ἀντικαταφέρ.*]
+συναναφέρ. vulg. || 10. μεχρὶ τῶν γον. B ed. pr., μέσφι αὐτῶν</note>
+
+<pb n="184"/>
+καθόλου ὅπου ἐστὶν ἡ μεγίστη ἡμέρα ὡρῶν ἰσημερινῶν</p></div>
+<div type="textpart" subtype="section" n="3"><p rend="merge">ιδ΄ καὶ ἡμιωρίου. τὰς δὲ κατὰ μέρος αὐτῶν ἀποδείξεις
+ἐν ἄλλοις συντετάχαμεν οὕτως, ὥστε ἐν παντὶ τόπῳ
+σχεδὸν τῆς οἰκουμένης δύνασθαι παρακολουθεῖν ταῖς
+διαφοραῖς τῶν συνανατολῶν καὶ συγκαταδύσεων.</p> <lb n="5"/>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

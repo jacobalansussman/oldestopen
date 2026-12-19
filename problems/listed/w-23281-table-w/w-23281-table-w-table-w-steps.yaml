@@ -1,0 +1,32 @@
+id: "w-23281-table-w-table-w-steps"
+title: "Working: Table of reciprocals (\"IGI n b\") of many-place numbers, in roughly increasing order of n from 6:24 …"
+statement: "Each of these steps, as the text states it, holds: (1) IGI 6.24 ⸢9⸣.[22.30] [384*33750 = 12960000] (r i 2'); (4) IGI 9.36 6.15 [576*375 = 216000] (r i 5'); (6) IGI 11.06.40 5.⸢24⸣ [40000*324 = 12960000] (r i 7'); (7) IGI 12.48 4.41.15 [768*16875 = 12960000] (r i 8'); (9) IGI 14.24 4.10 [864*250 = 216000] (r i 10'); (10) IGI 15.37.30 3.50.24 [56250*13824 = 777600000] (r i 11'); (11) IGI 16.40 3.36 [1000*216 = 216000] (r i 12'); (12) IGI 17.46.40 3.22.30 [64000*12150 = 777600000] (r i 13'); (13) IGI 18.45 3.12 [1125*192 = 216000] (r i 14'); (14) IGI 19.12 3.07.30 [1152*11250 = 12960000] (r i 15'); (16) IGI 21.20 2.48.45 [1280*10125 = 12960000] (r i 17'); (17) IGI 22.30 2.40 [1350*160 = 216000] (r i 18'); (18) IGI 23.42.13.20 2.31.52.30 [5120000*546750 = 2799360000000] (r i 19'); (19) IGI 24.18 2.28.08.53.20 [1458*32000000 = 46656000000] (r i 20'); (20) IGI 25.36 2.20.37.30 [1536*506250 = 777600000] (r i 21'); (31) IGI 26].40 2.15 [1600*135 = 216000] (t.e); (32) IGI ⸢27⸣.46.40 2.09.36 [100000*7776 = 777600000] (t.e); (33) IGI 28].48 2.05 [1728*125 = 216000] (t.e); (34) IGI 29.09.36 [2.03.27].24.26.[40] [104976*1600000000 = 167961600000000] (l.e); (35) IGI 30.22.30 1.[58].⸢31.06⸣.[40] [109350*25600000 = 2799360000000] (l.e)."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23281-table-w). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both. The colophon says …"
+source:
+  text: "w-23281-table-w"
+  author: null
+  work: "W 23281 (SpTU 4 173), metrological text and atypical reciprocal table (\"Table W\") from Uruk"
+  locus: "rev. col. i 2'-ii 44, upper and left edges"
+  citation: "W 23281 (SpTU 4 173), metrological text and atypical reciprocal table (\"Table W\") from Uruk, rev. col. i 2'-ii 44, upper and left edges. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 173."
+  witness: "The tablet itself."
+  original: "r i 1'. IGI ⸢5⸣ [...] & [...]\nr i 2'. IGI 6.24 & ⸢9⸣.[22.30]\nr i 3'. IGI 7.12 & 8\nr i 4'. IGI 8.40.50 & 6.57.33.20\n$ ruling\nr i 5'. IGI 9.36 & 6.15\nr i 6'. IGI 10.40 & 45.37.30\nr i 7'. IGI 11.06.40 & 5.⸢24⸣\nr i 8'. IGI 12.48 & 4.41.15\nr i 9'. IGI 13.30 & 2.26.40\n$ ruling\nr i 10'. IGI 14.24 & 4.10\nr i 11'. IGI 15.37.30 & 3.50.24\nr i 12'. IGI 16.40 & 3.36\nr i 13'. IGI 17.46.40 & 3.22.30\nr i 14'. IGI 18.45 & 3.12\nr i 15'. IGI 19.12 & 3.07.30\nr i 16'. IGI 20.15 & 2.⸢58⸣.46.40\n$ ruling\nr i 17'. IGI 21.20 & 2.48.45\nr i 18'. IGI 22.30 & 2.40\nr i 19'. IGI 23.42.13.20 & 2.31.52.30\nr i 20'. IGI 24.18 & 2.28.08.53.20\nr i 21'. IGI 25.36 & 2.20.37.30\nr i 22'. IGI 26.40 & 2.15\nr i 23'. IGI 27.46.40 & 2.09 …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23281TableW.r010_steps_true)."
+  year: null
+  note: "Problem: Table of reciprocals (\"IGI n b\") of many-place numbers, in roughly increasing order of n from 6:24 to 30:22:30, with a few larger values; each pair multiplies to a power of 60."
+lean:
+  statement: "OldestOpen.Calc.W23281TableW.r010_steps"
+  resolution: "OldestOpen.Calc.W23281TableW.r010_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating. 78 legible rows, first 20, last 5 and every row not multiplying to a power of 60 given as steps (rows not holding: 15). Rule: IGI n b with n*b = 60^k; rows with ! show editor's corrected sign in brackets in the edition (source reading used here). Many rows in ii 1-6 lost. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

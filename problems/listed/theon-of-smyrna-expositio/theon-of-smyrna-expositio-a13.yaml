@@ -1,0 +1,46 @@
+id: theon-of-smyrna-expositio-a13
+title: Are all heteromecic numbers even?
+statement: Every odd number plus one is even, and every heteromecic number n(n+1) with n >= 1 is even.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.26-27 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.26-27 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    τούτων δὲ ἑτερομήκεις μέν εἰσιν οἱ τὴν ἑτέραν
+    πλευρὰν τῆς ἑτέρας μονάδι μείζονα ἔχοντες. ἔστι δὲ ὁ
+    τοῦ περισσοῦ ἀριθμοῦ μονάδι πλεονάζων καὶ ἄρτιος·
+    5 inscr. περὶ περισσάκις ἀρτίων Α, ια in mg. 14 inscr.
+    περὶ ἰσάκις ἴσων A, ιβ in mg. 15 καὶ ἐπίπεδοι fort. del
+    γὰρ post ἐπειδὰν add. A 16 γεννήση: ση corr. ex σ?? A
+    18 inscr. περὶ τῶν ἀνισάκις ἀνίσων A ιγ in mg.
+    21 sqq. cf. Cantor mathemat. Beitr. zum Culturleben der
+    Völker p. 105 sqq. inser. περὶ ἑτερομηκῶν (corr. ex ἑτε-
+    ρομμιήκων) A 23 τοῦ περισσοῦ ἀριθμοῦ mut. in τῶ περισσῷ
+    ἀριθμῶ A.
+
+     [pb 27]
+    διὸ μόνον ἄρτιοι οἱ ἑτερομήκεις. ἡ γὰρ ἀρχὴ τῶν
+  translation: Heteromecic are those having one side greater than the other by a unit. The number exceeding an odd number by a unit is even; hence only even are the heteromecic.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n(n+1) is even Checked in Lean (OldestOpen.Listed.r3u41.c32_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c32
+  resolution: OldestOpen.Listed.r3u41.c32_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Main states the premise 'the number exceeding an odd by a unit is even' given as the reason; blind omits it (R10). A fresh independent statement is still needed."

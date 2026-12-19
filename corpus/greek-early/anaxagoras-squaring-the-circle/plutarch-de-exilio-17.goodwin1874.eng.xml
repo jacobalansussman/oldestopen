@@ -1,0 +1,109 @@
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+   <titleStmt>
+   	<title>Of Banishment, or Flying One's Country.</title>
+   	<author>Plutarch</author>
+   	<editor>William W. Goodwin</editor>
+   	<editor role="translator">John Patrick</editor>
+   	<sponsor>Perseus Project, Tufts University</sponsor>
+   	<principal>Gregory Crane</principal>
+   	<respStmt>
+   		<resp>Prepared under the supervision of</resp>
+   		<name>Lisa Cerrato</name>
+   		<name>Rashmi Singhal</name>
+   		<name>Bridget Almas</name>
+   		<name>Angelia Hanhardt</name>
+             <name>Michael Konieczny</name>
+   	</respStmt>
+   	<funder n="org:NEH">The National Endowment for the Humanities</funder>
+     <respStmt>
+       <persName>Lucy Parr</persName>
+       <orgName>Center for Hellenic Studies</orgName>
+       <resp>CTS conversion</resp>
+     </respStmt>
+   </titleStmt>
+   <publicationStmt>
+   	<publisher>Trustees of Tufts University</publisher>
+   	<pubPlace>Medford, MA</pubPlace>
+   	<authority>Perseus Project</authority>
+   	<date type="release" when="2010-12-13">Perseus 4.0</date>
+     <idno type="filename">tlg0007.tlg110.perseus-eng2.xml</idno>
+     <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+   </publicationStmt>
+   <sourceDesc>
+   	<biblStruct>
+   		<monogr>
+      <author>Plutarch</author>
+      <title>Plutarch's Morals.</title>
+      <respStmt>
+      	<resp>Translated from the Greek by several hands. Corrected and revised by</resp>
+      	<name>William W. Goodwin, PH. D.</name>
+      </respStmt>
+      <imprint>
+      	<pubPlace>Boston</pubPlace>
+      	<publisher>Little, Brown, and Company</publisher>
+      	<pubPlace>Cambridge</pubPlace>
+      	<publisher>Press of John Wilson and Son</publisher>
+      	<date>1874</date>
+      </imprint>
+      <biblScope unit="volume">3</biblScope>
+   		</monogr>
+   		<ref target="https://archive.org/details/plutarchsmoralst03plutuoft/page/15">The Internet Archive</ref>
+   	</biblStruct>
+   </sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+   <editorialDecl>
+   	<quotation marks="none"/>
+   	<correction status="high" method="silent">
+   		<p>optical character recognition</p>
+   	</correction>
+   </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the
+   	CTS/CITE Architecture</p>
+   <refsDecl n="CTS">
+   	<cRefPattern n="section" matchPattern="(\w+)"
+   		replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+   		<p>This pointer pattern extracts section.</p>
+   	</cRefPattern>
+   	<!-- <refsDecl doctype="TEI.2">
+   	<state unit="section"/> -->
+   </refsDecl>
+   <!--<refsDecl doctype="TEI.2">
+   	
+   	</refsDecl>-->
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+   <langUsage>
+   	<language ident="eng">English</language>
+   	<language ident="grc">Greek</language>
+   	<language ident="lat">Latin</language>
+   </langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+   <change who="GRC" when="2006">tagging</change>
+   <change who="Lucy Parr" when="2019-07-17">EpiDoc and CTS Conversion</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (anaxagoras-squaring-the-circle): English translation of Plutarch, De exilio, section 17, from Plutarch's Morals, ed. W. W. Goodwin, vol. III (Boston: Little, Brown, 1874), copied verbatim from canonical-greekLit data/tlg0007/tlg110/tlg0007.tlg110.perseus-eng2.xml (the sentence on Anaxagoras is in the second paragraph). The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div) are copied from source lines 99, 100, 101, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0007.tlg110.perseus-eng2">
+   <div n="urn:cts:greekLit:tlg0007.tlg110.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source lines 131-132 -->
+   <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg110.perseus-eng2" n="17"><p rend="indent">But is it not then an ignominious thing to be an exile? Yes, it is among fools, with whom it is a reproach to be poor, to be bald, or of low stature, and (with as much reason) to be a stranger or a pilgrim. But they that do not fall into these mistakes admire good men, though they happen to be poor or strangers or in exile. Do not we see the temple of Theseus venerated by all men, as well as the Parthenon and Eleusinium? And yet Theseus was banished from Athens, by whose means it is at this time inhabited; and lost his abode in that city, which he did not hold as a tenant, but himself built. And what remarkable thing is there remaining in Eleusis, if we are ashamed of Eumolpus, who coming thither from Thrace initiated the Greeks, and still does so, in the mysteries of religion? And whose son was Codrus, that reigned at Athens, but of that Melanthus who was banished from Messene? Will you not commend that speech of Antisthenes, who, when one said to him, Phrygia is thy mother, replied, She was also the mother of the Gods? And if any one reproach thee with thy banishment, why canst not thou answer, that the father of the great conqueror Hercules was an exile? And so was Cadmus the grandfather of Bacchus, who, being sent abroad in search for Europa, did return no more: <quote rend="blockquote"> <lg> <l>Sprung from Phoenicia, to Thebes he came; </l> <l>Thebes to his grandson Bacchus lays a claim, </l> <l>Who there inspires with rage the female rout, </l> <l>That worship him by running mad about.</l><note resp="editor" place="inline" anchored="true">From the <title rend="italic">Phryxus</title> of Euripides, <title rend="italic">Frag</title>. 816.</note> </lg> </quote> As for those things which Aeschylus obscurely insinuates in that expression of his, <pb xml:id="v.3.p.34"/> <quote rend="blockquote">And of Apollo, chaste God, banished heaven,</quote> I’ll favor my tongue, as Herodotus phrases it, and say nothing.</p> 
+   <p rend="indent">Empedocles, when he prefaces to his philosophy thus,— <quote rend="blockquote"> <lg> <l>This old decree of fate unchanged stands,— </l> <l>Whoso with horrid crimes defiles his hands, </l> <l>To long-lived Daemons this commission’s given </l> <l>To chase him many ages out of heaven. </l> <l>Into this sad condition I am hurled, </l> <l>Banished from God to wander through the world,—</l> </lg> </quote> does not here only point at himself; but in what he says of himself he shows the condition of us all, that we are pilgrims and strangers and exiles here in this world. For know, says he, O men, that it is not blood nor a spirit tempered with it that gave being and beginning to the soul, but it is your terrestrial and mortal body that is made up of these. And by the soft name of pilgrimage, he insinuates the origin of the soul, that comes hither from another place. And the truth is, she flies and wanders up and down, being driven by the divine decrees and laws; and afterwards, as in an island surrounded with a great sea, as Plato speaks, she is tied and linked to the body, just like an oyster to its shell, and because she is not able to remember nor relate, <quote rend="blockquote"> <lg> <l>From what a vast and high degree </l> <l>Of honor and felicity</l> </lg> </quote> she has removed,—not from Sardis to Athens, not from Corinth to Lemnos or Scyros, but having changed heaven and the moon for earth and an earthly life,—if she is forced to make little removes here from place to place, the soul hereupon is ill at ease and troubled at her new and strange state, and hangs her head like a decaying plant. And indeed some one country is found to be more agreeable to a plant than another, in which it thrives and flourishes better; but no place can deprive a man of his happiness, unless he pleases, no more than of his virtue and <pb xml:id="v.3.p.35"/> prudence. For Anaxagoras wrote his book of the Squaring of a Circle in prison; and Socrates, just when he was going to drink the poison that killed him, discoursed of philosophy, and exhorted his friends to the study of it; who then admired him as a happy man. But Phaëton and Tantalus, though they mounted up to heaven, yet, the poets tell us, through their folly fell into the extremest calamities.</p> </div>
+</div>
+</body>
+</text>
+</TEI>

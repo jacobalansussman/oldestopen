@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Ways and Means</title>
+				<author>Xenophon</author>
+				<editor role="translator">Edgar Carew Marchant </editor>
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>William Merrill</name>
+					<name>Elli Mylonas</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:AnnCPB">The Annenberg CPB Project</funder>
+
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Project</authority>
+				<date type="release" when="1996">Perseus 2.0</date> 
+				<idno type="filename">tlg0032.tlg011.perseus-eng2.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+					<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+				</availability>
+			</publicationStmt>
+
+
+			<notesStmt>
+				<note anchored="true">Text scanned at St. Olaf 1990.</note>
+			</notesStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Xenophon</author>
+						<title>Xenophon in Seven Volumes</title>
+						<title type="sub" xml:lang="lat">Scripta Minora</title>
+						<editor role="translator">Edgar Carew Marchant</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>							
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+							<biblScope unit="volume">7</biblScope>
+						</imprint>
+					</monogr>
+					<series>
+						<title>Loeb Classical Library</title>
+					</series>
+					<ref target="https://archive.org/details/scriptaminorawit00xenouoft/page/192/mode/2up">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+
+		</fileDesc>
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<cRefPattern n="section" matchPattern="(\w+).(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts chapter and section</p>
+				</cRefPattern>
+				<cRefPattern n="chapter" matchPattern="(\w+)"
+					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts chapter</p>
+				</cRefPattern>
+			</refsDecl>
+			<refsDecl>
+				<!--<refState unit="text"/>-->
+				<refState unit="chapter"/>
+				<refState unit="section"/>
+			</refsDecl>
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2026-07-27" who="Alison Babeu">Updated header info</change>
+			<change when="2016-12-05" who="Lisa Cerrato">CTS and EpiDoc conversion</change>
+			<change when="2014-08-01" who="Stella Dee">edited markup</change>
+			<change when="2014-07-01" who="Stella Dee">split speeches and converted to unicode</change>
+			<change when="1992-10-29" who="das">added HEAD's and REFDECL's; glued minor works together</change>
+			<change when="1992-08-11" who="das">changed chapters to div2's</change>
+			<change when="1992-06-01" who="wpm and das">tagged text to conform with prose.e dtd.</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (xenophon-ways-and-means-revenue-calculations): Xenophon, Ways and Means 3.6-3.11 and 4.13-4.33 in E. C. Marchant's Loeb translation, Scripta Minora (1925). Copied verbatim from PerseusDL canonical-greekLit data/tlg0032/tlg011/tlg0032.tlg011.perseus-eng2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 103, 105 and 106; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0032.tlg011.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0032.tlg011.perseus-eng2" type="translation" xml:lang="eng">
+<!-- source line 226 -->
+			<div type="textpart" subtype="chapter" n="3">
+<!-- source lines 264-308 -->
+				<div type="textpart" subtype="section" n="6">
+					<p><milestone unit="para" ed="P"/>Now such additions to our revenues as these
+						need cost us nothing whatever beyond benevolent legislation and measures of
+						control. Other methods of raising revenue that I have in mind will require
+						capital, no doubt. </p>
+				</div>
+				<div type="textpart" subtype="section" n="7">
+					<p>Nevertheless I venture to hope that the citizens would contribute eagerly
+						towards such objects, when I recall the large sums contributed by the state
+						when Lysistratus was in command and troops were sent to aid the
+							Arcadians,<note resp="Loeb" anchored="true"><date when="-0366"
+								>366</date> B.C.</note> and again in the time of Hegesileos.<note
+							resp="Loeb" anchored="true"><date when="-0361">361</date> B.C.
+							Hegesileos commanded at the battle of Mantinea.</note>
+					</p>
+				</div>
+				<div type="textpart" subtype="section" n="8">
+					<p>I am also aware that large expenditure is frequently incurred to send
+						warships abroad, though none can tell whether the venture will be for better
+						or worse, and the only thing certain is that the subscribers will never see
+						their money back nor even enjoy any part of what they contribute. </p>
+				</div>
+				<div type="textpart" subtype="section" n="9">
+					<p>But no investment can yield them so fine a return as the money advanced by
+						them to form the capital fund. For every subscriber of ten minae, drawing
+						three obols a day, gets nearly twenty per cent.—as much as he would get on
+							bottomry;<note resp="Loeb" anchored="true">3 obols a day are to be paid
+							by the state to every citizen, i.e., 180 drachmae a year, or nearly 2
+							minae, which is nearly 2 per cent. on 10 minae, and exactly 36 per cent.
+							on half that sum.</note> and every subscriber of five minae gets more
+						than a third of his capital back in interest. </p>
+				</div>
+				<div type="textpart" subtype="section" n="10">
+					<p>But most of the Athenians will get over a hundred per cent. in a year, for
+						those who advance one mina will draw an income of nearly two minae,
+						guaranteed by the state, which is to all appearances the safest and most
+						durable of human institutions. </p>
+				</div>
+				<div type="textpart" subtype="section" n="11">
+					<p><milestone unit="para" ed="P"/>I think, too, that if their names were to be
+						recorded in the roll of benefactors for all time, many foreigners also would
+						subscribe, and a certain number of states would be attracted by the prospect
+						of enrolment. I believe that even kings and despots and oriental governors
+						would desire to share in this reward. </p>
+				</div>
+<!-- added -->
+      </div>
+<!-- source line 328 -->
+			<div type="textpart" subtype="chapter" n="4">
+<!-- source lines 411-568 -->
+				<div type="textpart" subtype="section" n="13">
+					<p><milestone unit="para" ed="P"/>To make myself clearer on the subject of
+						alimony, I will now explain how the mines may be worked with the greatest
+						advantage to the state. Not that I expect to surprise you by what I am going
+						to say, as if I had found the solution of a difficult problem. For some
+						things that I shall mention are still to be seen by anyone at the present
+						day, and as for conditions in the past, our fathers have told us that they
+						were similar. </p>
+				</div>
+				<div type="textpart" subtype="section" n="14">
+					<p>But what may well excite surprise is that the state, being aware that many
+						private individuals are making money out of her, does not imitate them.
+						Those of us who have given thought to the matter have heard long ago, I
+						imagine, that Nicias son of Niceratus, once owned a thousand men in the
+						mines, and let them out to Socias the Thracian, on condition that Sosias
+						paid him an obol a day per man net and filled all vacancies as they
+						occurred. </p>
+				</div>
+				<div type="textpart" subtype="section" n="15">
+					<p>Hipponicus, again, had six hundred slaves let out on the same terms and
+						received a rent of a mina a day net. Philemonides had three hundred, and
+						received half a mina. There were others too, owning numbers in proportion, I
+						presume, to their capital. </p>
+				</div>
+				<div type="textpart" subtype="section" n="16">
+					<p>But why dwell on the past? At this day there are many men in the mines let
+						out in this way. </p>
+				</div>
+				<div type="textpart" subtype="section" n="17">
+					<p>Were my proposals adopted, the only innovation would be, that just as private
+						individuals have built up a permanent income by becoming slave owners, so
+						the state would become possessed of public slaves, until there were three
+						for every citizen. </p>
+				</div>
+				<div type="textpart" subtype="section" n="18">
+					<p>Whether my plan is workable, let anyone who chooses judge for himself by
+						examining it in detail.</p>
+					<p><milestone unit="para" ed="P"/>So let us take first the cost of the men.
+						Clearly the treasury is in a better position to provide the money than
+						private individuals. Moreover the Council can easily issue a notice inviting
+						all and sundry to bring slaves, and can buy those that are brought to it.
+					</p>
+				</div>
+				<div type="textpart" subtype="section" n="19">
+					<p>When once they are purchased, why should there be more hesitation about
+						hiring from the treasury than from a private person, the terms offered being
+						the same? At any rate men hire consecrated lands<note resp="Loeb"
+							anchored="true">The MSS. add 
+							<foreign xml:lang="grc">καὶ ἱερά</foreign>, <gloss>and temples,</gloss> 
+							for which <foreign xml:lang="grc">καὶ ἱερεῖα</foreign> 
+							(<gloss>victims for sacrifice</gloss>) has been
+							conjectured. But (1) <foreign xml:lang="grc">μισθοῦνται</foreign> is
+							not <gloss>contract to supply,</gloss> and (2) it appears that the sacrifices were,
+							in point of fact, paid for out of the rents received for the <foreign
+								xml:lang="grc">τεμένη,</foreign> and the victims were not
+							supplied by individuals on contract. Aristotle, <title>Ath. Pol.</title>
+							47, writing of the leases of state property, says nothing about
+							victims.</note> and houses, and farm taxes under the state. </p>
+				</div>
+				<div type="textpart" subtype="section" n="20">
+					<p><milestone unit="para" ed="P"/>The treasury can insure the slaves purchased
+						by requiring some of the lessees to become guarantors, as it does in the
+						case of the tax-farmers. In fact a tax-farmer can swindle the state more
+						easily than a lessee of slaves. </p>
+				</div>
+				<div type="textpart" subtype="section" n="21">
+					<p>For how are you to detect the export of public money? Money looks the same
+						whether it is private property or belongs to the state. But how is a man to
+						steal slaves when they are branded with the public mark and it is a penal
+						offence to sell or export them?</p>
+					<p><milestone unit="para" ed="P"/>So far, then, it appears to be possible for
+						the state to acquire and to keep men. </p>
+				</div>
+				<div type="textpart" subtype="section" n="22">
+					<p>But, one may ask, when labour is abundant, how will a sufficient number of
+						persons be found to hire it? Well, if anyone feels doubtful about that, let
+						him comfort himself with the thought that many men in the business will hire
+						the state slaves as additional hands, since they have abundance of capital,
+						and that among those now working in the mines many are growing old. Moreover
+						there are many others, both Athenians and foreigners, who have neither will
+						nor strength to work with their own hands, but would be glad to to make a
+						living by becoming managers. </p>
+				</div>
+				<div type="textpart" subtype="section" n="23">
+					<p><milestone unit="para" ed="P"/>Assume, however, that the total number of
+						slaves to begin with is twelve hundred. By using the revenue derived from
+						these the number might in all probability be raised to six thousand at the
+						least in the course of five or six years. Further, if each man brings in a
+						clear obol a day, the annual revenue derived from that number of men is
+						sixty talents. </p>
+				</div>
+				<div type="textpart" subtype="section" n="24">
+					<p>Out of this sum, if twenty talents are invested in additional slaves, the
+						state will have forty talents available for any other necessary purpose. And
+						when a total of ten thousand men is reached, the revenue will be a hundred
+						talents. </p>
+				</div>
+				<div type="textpart" subtype="section" n="25">
+					<p><milestone unit="para" ed="P"/>But the state will receive far more than that,
+						as anyone will testify who is old enough to remember how much the charge for
+						slave labour brought in before the trouble at Decelea.<note resp="Loeb"
+							anchored="true">In <date when="-0413">413</date> B.C., when great
+							numbers of slaves deserted, and labour in the mines dwindled.</note> And
+						there is another proof. During the history of the mines an infinite number
+						of men has worked in them; and yet the condition of the mines to-day is
+						exactly the same as it was in the time of our ancestors, and their memory
+						ran not to the contrary. </p>
+				</div>
+				<div type="textpart" subtype="section" n="26">
+					<p>And present conditions all lead to the conclusion that the number of slaves
+						employed there can never be greater than the works need. For the miners find
+						no limit to shaft or gallery. </p>
+				</div>
+				<div type="textpart" subtype="section" n="27">
+					<p>And, mark you, it is as possible now to open new veins as in former times.
+						Nor can one say with any certainty whether the ore is more plentiful in the
+						area already under work or in the unexplored tracts. </p>
+				</div>
+				<div type="textpart" subtype="section" n="28">
+					<p><milestone unit="para" ed="P"/>Then why, it may be asked, are fewer new
+						cuttings made nowadays than formerly? Simply because those interested in the
+						mines are poorer. For operations have only lately been resumed, and a man
+						who makes a new cutting incurs a serious risk. If he strikes good stuff he
+						makes a fortune; but if he is </p>
+				</div>
+				<div type="textpart" subtype="section" n="29">
+					<p>disappointed, he loses the money he has spent. Therefore people nowadays are
+						very chary of taking such a risk. </p>
+				</div>
+				<div type="textpart" subtype="section" n="30">
+					<p><milestone unit="para" ed="P"/>However, I think I can meet this difficulty
+						too, and suggest a plan that will make the opening of new cuttings a
+						perfectly safe undertaking. The Athenians, of course, are divided into ten
+						tribes. Now assume that the state were to offer each tribe an equal number
+						of slaves, and that when new cuttings were made, the tribes were to pool
+						their luck. </p>
+				</div>
+				<div type="textpart" subtype="section" n="31">
+					<p>The result would be that if one tribe found silver, the discovery would be
+						profitable to all; and if two, three, four, or half the tribes found, the
+						profits from these works would obviously be greater.</p>
+					<p><milestone unit="para" ed="P"/>Nothing that has happened in the past makes it
+						probable that all would fail to find. </p>
+				</div>
+				<div type="textpart" subtype="section" n="32">
+					<p>Of course, private individuals also are able to combine on this principle and
+						pool their fortunes in order to diminish the risk. Nevertheless there is no
+						reason to fear that a public company formed on this plan will conflict with
+						the interests of private persons, or be hampered by them. No, just as every
+						new adhesion to a confederacy brings an increase of strength to all its
+						members, so the greater the number of persons operating in the mines, the
+						more treasure they will discover and unearth. </p>
+				</div>
+				<div type="textpart" subtype="section" n="33">
+					<p><milestone unit="para" ed="P"/>I have now explained what regulations I think
+						should be introduced into the state in order that every Athenian may receive
+						sufficient maintenance at the public expense. </p>
+				</div>
+<!-- added -->
+      </div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

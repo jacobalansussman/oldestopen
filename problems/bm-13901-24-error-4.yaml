@@ -1,0 +1,70 @@
+id: bm-13901-24-error-4
+title: Do 0;12 30 and 0;12 30 added make 0;15?
+statement: |
+  As the tablet reads (left edge 5-6): 0;12 30 added to 0;12 30 is 0;15, that is, 0;12 30 + 0;12 30 = 0;15
+  (5/24 + 5/24 = 1/4).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 24, left edge 5-6"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, left edge 5-6 (transliteration by Robson; line numbers hers, problem numbers as conventionally counted). The translation given here renders the tablet's reading as her transliteration records it; her own translation is quoted with it."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    l.e. 5. ⸢25 mi-it⸣-har-tum ša-ni-⸢tum⸣ ba-ma-⸢at⸣ 25 te-he-pe 12.30 u₃ 2!(12).30 tu-ṣa-ab-ma
+    l.e. 6. 15 mi-[it-har-tum ša-lu]-uš-tum
+  translation: |
+    the second square-side is 0;25. You break off half of 0;25: 0;12 30. 0;12 30 and 0;12 30 you add and
+    0;15 is the third [square-side].
+    (Rendering made for this entry. Robson's own translation reads: "the second square-side is 0;25. You break off
+    half of 0;25 and you add 0;12 30 to 0;02 30 and the third [square-side] is 0;15.")
+  emendation: |
+    Robson transliterates 2!(12): the tablet has 12.30, which she reads as 2.30 (her translation: "0;02 30"). The
+    tablet's 12.30 is formalized.
+  attribution: plain-meaning
+  attribution_note: |
+    "X u₃ Y tu-ṣa-ab-ma Z" is the text's wording for X + Y = Z, as in l.e. 4, "20 u₃ 5 tu-ṣa-ab-ma 25". With the tablet's
+    12.30 as the second addend the line claims 0;12 30 + 0;12 30 = 0;15. That the scribe meant 2.30 is a claim about
+    his intention; the tablet's own reading is what is formalized. It is not word for word, because the place values
+    are the edition's.
+status: "false"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P24Error4_false): 0;12 30 + 0;12 30 = 0;25 (5/12), not
+    0;15 (1/4). E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted, marks the tablet's 12 as
+    an error for 2 (2!(12)).
+  year: null
+  note: |
+    False at every placement of the floating numbers (1500/15 = 100 is not a power of 60). No print edition was
+    consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P24Error4
+  resolution: OldestOpen.BM13901.P24Error4_false
+  fidelity: passed
+  reading: as-written
+error:
+  suspected: false
+  kind: copying
+  origin: unknown
+  propagated: false
+  expected: "0;12 30 + 0;02 30 = 0;15 (5/24 + 1/24 = 1/4)"
+  note: |
+    Dittography: the 12.30 just written was repeated in place of 2.30. The wrong number is on the tablet itself, not in
+    a restoration or the edition: Robson's 2!(12) records the tablet's 12 and her reading 2. BM 13901 is the only
+    witness, so the slip is that of the tablet's scribe; whether that scribe composed the text or copied an older one
+    is not known, hence origin unknown. Not propagated: the result 0;15 is the correct third side (0;12 30 + 0;02 30).
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;12 30 = 5/24, 0;02 30 = 1/24, 0;15 = 1/4.
+
+  The numbers 12.30, 12.30 and 15 are unbracketed; only "square-side, third" after the 15 is restored, and a few
+  signs of l.e. 5 are damaged but read.

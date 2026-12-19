@@ -1,0 +1,90 @@
+id: harmal-im-52672
+status: collected
+summary: ORACC DCCMT transliteration of the nine obverse lines (CC0), a provisional text based on Bruins's 1954 notes, with its English translation (CC BY-SA). Bruins's article, the only publication, is kept local-only in the store. The other face has never been transliterated.
+files:
+  - path: P254602.oracc-dccmt.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: "cuneiform, in Latin transliteration (ORACC ATF conventions: sign indices as subscript digits, logograms in capitals)"
+    coverage: complete
+    coverage_note: Obverse 1-9, everything Bruins transcribed. Bruins reports only scanty remains on the other face, which is unpublished.
+    edition: E. Robson, ORACC DCCMT "very preliminary edition" of P254602 (IM 52672), online 13 July 2023, based on Bruins, Sumer 10 (1954) 61
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254602
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P254602.json
+    note: 'Rendered from the ORACC open-data JSON (extracted 2024-06-28) with work/progress/collect/mesopotamia-ob-problems-excavated-01/tools/render2.py (in the store), not copied from raw/oracc/dccmt/P254602.txt: scripts/oracc-extract.mjs builds that file from the JSON "frag" strings, which lose the brackets and half-brackets on numbers and the flags ! and ?, and the script also drops excised <<...>> words and repeats a written word once per lemma. For this text the output is identical to raw/oracc/dccmt/P254602.txt. Every line was compared with the transliteration on the ORACC HTML page (store: raw/mesopotamia-ob-problems-excavated/harmal-im-52672/P254602.oracc-dccmt.html) after normalising accented sign indices (u2 = ú): all lines agree.'
+    sha256: e854907acd87a021a438002902f2a87b121ab234d5b6fac99614d1253a5faaff
+    bytes: 1013
+  - path: P254602.oracc-dccmt.translation.en.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The whole English translation on the ORACC page, one paragraph per translated passage, each labelled with the ORACC line where it starts; the page's footnotes follow under "Notes:".
+    edition: E. Robson, English translation on the ORACC DCCMT edition page of P254602
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254602/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014" (https://oracc.museum.upenn.edu/dccmt/); the Oracc licensing page also states CC BY-SA'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/harmal-im-52672/P254602.oracc-dccmt.html
+    note: Text of the <p class="tr"> paragraphs of the HTML page, tags removed; footnote markers written ^1, ^2.
+    sha256: bee9f269c56eb29a6cdbbdeae7c45c893cf7326622a3c6f64233b2aadd5a98a3
+    bytes: 1032
+store:
+  - path: raw/mesopotamia-ob-problems-excavated/harmal-im-52672/P254602.oracc-dccmt.html
+    content: raw
+    language: Akkadian (Old Babylonian), with Sumerian logograms; English
+    coverage: complete
+    coverage_note: "The ORACC p4 HTML edition page as fetched: lemmatised transliteration with the English translation."
+    edition: ORACC DCCMT HTML edition page of P254602
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254602/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014"'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: 56ed423d37813deede334021480fb69d7f3badc7d75f61637b47371392115155
+    bytes: 25528
+  - path: local-only/mesopotamia-ob-problems-excavated/harmal-im-52672/bruins-1954-sumer10-pp55-61.pdf
+    content: scan
+    language: English, with the Akkadian text in Latin transliteration
+    script: printed page images with an OCR text layer
+    coverage: complete
+    coverage_note: "The whole article: transliterations and notes for IM 54472, IM 31210 (pp. 57-61) and IM 52672 (p. 61); no hand copies or photographs."
+    edition: Bruins, E. M. "Some mathematical texts." Sumer 10 (1954) 55-61
+    edition_year: 1954
+    source_url: https://archive.org/details/sumer_1954_10_1
+    license: No licence stated; Internet Archive scan (periodicals collection, Graduate Theological Union copy) of the Iraqi journal Sumer, 1954. Published after 1930 outside the US, so treated as copyrighted.
+    license_class: restricted
+    license_url: null
+    retrieved: 2026-12-13
+    derived_from: https://archive.org/download/sumer_1954_10_1/sumer_1954_10_1.pdf (PDF pages 101-107, printed pp. 55-61)
+    sha256: dcde67cb7cc0ab3e3e144b81527eb707a96bdbf8325f6b4e585130831ab92fb6
+    bytes: 827363
+links:
+  - citation: Bruins, E. M. Some mathematical texts. Sumer 10 (1954) 55-61 (IM 52672 on p. 61).
+    url: https://archive.org/details/sumer_1954_10_1
+    content: edition (journal scan)
+    license: no licence stated; Iraqi journal published after 1930, treated as copyrighted
+    reason: copyright
+    note: The article pages are kept local-only in the store (see store:).
+  - citation: ORACC DCCMT HTML edition of P254602 (lemmatised transliteration with English translation)
+    url: https://oracc.museum.upenn.edu/dccmt/P254602/html
+    content: transliteration+translation
+    license: CC BY-SA 3.0 (DCCMT website footer)
+    reason: duplicate
+    note: The transliteration is stored from the CC0 JSON and the translation from this page (see files:); a copy of the page is in the store (see store:).
+  - citation: CDLI artifact record P254602 (catalogue data; no transliteration as of 2026-12-13)
+    url: https://cdli.earth/artifacts/254602
+    content: metadata
+    license: CDLI terms of use
+    reason: other
+notes: "The DCCMT editor's note (in the translation file): 'This very preliminary edition is based on the notes given by Bruins in Sumer 10 (1954): 61. Neither is reliable and this just serves as a place-holder until I can collate the tablet.' Bruins printed the nine lines in a normalised transcription (e.g. 'ina A-SHA KIL ish-te-en'), which DCCMT converted to ATF. DCCMT catalogue: excavation no. H3/269, findspot R211, Level 2."
+checked: false

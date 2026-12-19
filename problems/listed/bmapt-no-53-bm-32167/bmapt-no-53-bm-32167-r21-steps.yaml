@@ -1,0 +1,32 @@
+id: "bmapt-no-53-bm-32167-r21-steps"
+title: "Working: Piecewise-linear function of Phi (for the 29-day correction): opposite 2,13;20 put 2,40, 2,10;40 put …"
+statement: "Each of these steps, as the text states it, holds: (1) 9.20 ... 4.46.42.57.46.40 [520/3 + 328/27 * 28/3 = 23224/81] (rev i 5-7); (2) 8.20 ... 4.49.11.6.40 [23224/81 + 8/27 * 25/3 = 7808/27] (rev i 7-9); (3) 7.20 ... 4.51.21.28.53.20 [7808/27 + 8/27 * 22/3 = 23600/81] (rev i 9-12); (4) A.RA2 6.20 ... 4.53.14.4.26.40 [23600/81 + 8/27 * 19/3 = 23752/81] (rev i 12-14); (5) A.RA2 5.20 ... 4.54.48.53.20 [23752/81 + 8/27 * 16/3 = 7960/27] (rev i 15-17); (6) A.RA2 4 ... 4.56 [7960/27 + 8/27 * 4 = 296] (rev i 18-19); (7) A.RA2 2 ... 4.56.35.33.20 [296 + 8/27 * 2 = 8008/27] (rev i 20-22); (8) A.RA2 2 ... 4.56 [8008/27 - 8/27 * 2 = 296] (rev i 23-25); (9) A.RA2 4 ... 4.54.48.53.20 [296 - 8/27 * 4 = 7960/27] (rev i 25-27); (10) A.RA2 5.20 ... 4.53.14.4.26.40 [7960/27 - 8/27 * 16/3 = 23752/81] (rev i 27-29); (11) A.RA2 6.20 ... 4.51.21.28.53.20 [23752/81 - 8/27 * 19/3 = 23600/81] (rev i 30-32)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-53-bm-32167). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-53-bm-32167"
+  author: null
+  work: "BM 32167 + BM 32172 + BM 32451 + BM 32651 + BM 32663 + BM 32744 + BM 32752, Babylonian procedure text for the Moon, System A (BMAPT No. 53)"
+  locus: "rev i 3-37"
+  citation: "BM 32167 + BM 32172 + BM 32451 + BM 32651 + BM 32663 + BM 32744 + BM 32752, Babylonian procedure text for the Moon, System A (BMAPT No. 53), rev i 3-37. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 53."
+  witness: "The tablet itself."
+  original: "3. ana tar-ṣi 2.13.20 LA₂-u₂ 2.40 GAR-an mim-ma ša₂ al-la 2.13.20 LA₂-[u₂ LA₂-u₂ EN 2.10.40]\n#tr.en: Opposite 2,13;20, decreasing, you put 2,40. Whatever (the amount) by which it is less than 2,13;20, decreas[ing, until 2,10;40],\n4. LA₂-u₂ A.RA₂ 3.22.30 DU ma-lu-uš-ŠU₂ 17.46.40 GAR-an ana muh-hi a-[ha-miš₂ GAR.GAR-ma]\n#tr.en: decreasing, you multiply by 3;22,30; while it fills up you put down 0;17,46,40, you accumulate it together, and\n5. KI 2#.40# TAB#-ma# GAR#-an ana tar-ṣi 2.10.40 LA₂-u₂ 2.53#.20 GAR-an ša₂ al 2.1[0.40 LA₂-u₂ LA₂-u₂]\n#tr.en: you add it with 2,40, and you put it down. Opposite 2,10;40, decreasing, you put 2,53;20. Whatever (the amount) by which it [is less than]2,1[0;40, d …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo53Bm32167.r021_steps_true)."
+  year: null
+  note: "Problem: Piecewise-linear function of Phi (for the 29-day correction): opposite 2,13;20 put 2,40, 2,10;40 put 2,53;20, 1,58;31,6,40 put 4,46;42,57,46,40, ... up to 4,56;35,33,20 near the minimum and back down, each stretch with its own multiplier (9;20, 8;20, ..., 2)."
+lean:
+  statement: "OldestOpen.Calc.BmaptNo53Bm32167.r021_steps"
+  resolution: "OldestOpen.Calc.BmaptNo53Bm32167.r021_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "stretches after the first are 0;17,46,40 of Phi each (passing through the minimum 1,57;47,57,46,40); first stretch 2,13;20 to 2,10;40 (x 3;22,30 with 0;17,46,40) not checked; values absolute as in translation Flags on this record: restored by the editor. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,34 @@
+id: diophantus-arithmetica-i-8-dior
+title: In I.8, must the given ratio be less than that of the greater number to the less?
+statement: "For positive rationals A > B and r: if A + x = r(B + x) for some positive x, then r < A/B."
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: I.8
+  citation: "Diophantus of Alexandria, Arithmetica, I.8. Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Oportet datam rationem minorem esse ratione
+    maioris dati ad minorem.
+  translation: The given ratio must be less than the ratio of the greater given number to the smaller.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (A+x)/(B+x) decreases from A/B toward 1 as x grows Checked in Lean (OldestOpen.Listed.r4u08.c38_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u08.c38
+  resolution: OldestOpen.Listed.r4u08.c38_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u08.c38_equiv)."

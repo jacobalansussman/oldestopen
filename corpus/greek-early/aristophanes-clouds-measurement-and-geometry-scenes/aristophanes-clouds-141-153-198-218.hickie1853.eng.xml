@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+	        <titleStmt>
+		          <title>Clouds</title>
+		          <author>Aristophanes</author>
+	                  <editor role="translator">William James Hickie</editor>
+		          <sponsor>Perseus Project, Tufts University</sponsor>
+		          <principal>Gregory Crane</principal>
+		          <respStmt>
+			            <resp>Prepared under the supervision of</resp>
+			            <name>Lisa Cerrato</name>
+			            <name>William Merrill</name>
+			            <name>Elli Mylonas</name>
+			            <name>David Smith</name>
+		          </respStmt>
+		          <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+	        </titleStmt>
+         
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="2005-02" cert="medium">Perseus 3.0</date>
+            <idno type="filename">tlg0019.tlg003.perseus-eng2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+               <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+         </publicationStmt>
+   
+      
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <author>Aristophanes</author>
+                  <title>The Comedies of Aristophanes</title>	    
+                  <editor role="translator">William James Hickie</editor>
+                  <imprint>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Bohn</publisher>
+                     <date>1853</date>
+                  </imprint>
+                  <biblScope unit="volume">1</biblScope>
+            </monogr>
+            <ref target="https://books.google.com/books?id=Cm4NAAAAYAAJ">Google Books</ref>
+             <ref target="https://archive.org/details/in.ernet.dli.2015.515629/page/117/mode/2up">Internet Archive</ref>
+         </biblStruct>
+      </sourceDesc>
+      </fileDesc>
+	 
+      
+      
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+                <p>This pointer pattern extracts line.</p>
+            </cRefPattern>
+        </refsDecl>
+         
+         <refsDecl>
+	           <refState unit="line"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure use="@n" match=".//milestone[@unit='card']" delim=":" unit="card" n="chunk"/>
+          <citeStructure unit="line" delim=":" match=".//l" use="@n"/>
+        </citeStructure>
+      </refsDecl>
+
+            <refsDecl xml:id="CTS-card">
+                <citeStructure match="/TEI/text/body" use="@xml:base">
+                    <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                        use="@n" n="chunk" />
+                </citeStructure>
+            </refsDecl>
+</encodingDesc>
+
+      <profileDesc>
+         <langUsage>
+            <language ident="eng">English</language>
+            <language ident="grc">Greek</language> 
+            <language ident="lat">Latin</language> 
+         </langUsage>
+      </profileDesc>
+	
+ <revisionDesc>
+   <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+   <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+<change when="2024-06-10" who="Lisa Cerrato">EpiDoc and CTS updates: header compliance and line numbering verification</change>
+<change when="2014-07-01" who="Simona Stoyanova">converted to EpiDoc</change>
+<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+<change when="2009-07-15" who="CEH">edited entity tags CEH</change>
+<change when="2009-05-27" who="rsingh04">added cvs log keyword</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (aristophanes-clouds-measurement-and-geometry-scenes): English translation of Aristophanes, Clouds 141-153 and 198-218 by W. J. Hickie (The Comedies of Aristophanes, vol. I, London: Bohn, 1853), copied verbatim from canonical-greekLit data/tlg0019/tlg003/tlg0019.tlg003.perseus-eng2.xml; lines 154-197 are omitted between the two ranges. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 100, 101, 102, 125, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+   <text xml:lang="eng">
+      <body xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2">
+         <div n="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" type="translation" xml:lang="eng"> 
+	<div type="textpart" subtype="Prologue">
+<!-- source lines 297-311 -->
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="141">Tell it, then, to me without fear; for I here am come as a disciple to the thinking-shop.</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="143">I will tell you; but you must regard these as mysteries. Socrates lately asked Chaerephon about a flea, how many of its own feet it jumped; for after having bit the eyebrow of Chaerephon, it leaped away onto the head of Socrates.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="148" part="I">How then did he measure this?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="148b" part="F">Most cleverly. He melted some wax; and then took the flea </l>
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" n="150">and dipped its feet in the wax; and then a pair of Persian slippers stuck to it when cooled. Having gently loosened these, he measured back the distance.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="153">O King Jupiter! What subtlety of thought!</l> </sp> 
+<!-- source lines 384-445 -->
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="198">It is not permitted to them to remain without in the open air for a very long time.</l> </sp> 
+ <stage rend="italic">The pupils retire.</stage>  
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="200"> <stage rend="italic">(discovering a variety of mathematical instruments).</stage>  Why, what is this, in the name of heaven? Tell me.</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="201" part="I">This is Astronomy.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="201b" part="F">But what is this?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="202" part="I">Geometry.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="202b" part="F">What then is the use of this?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="203" part="I">To measure out the land.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="203b" part="F">What belongs to an allotment?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="204" part="I">No, but the whole earth.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="204b" part="F">You tell me a clever notion; for the contrivance is democratic and useful.</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+ <stage rend="italic">(pointing to a map).</stage>  
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="206">See, here’s a map of the whole earth. Do you see? This is <placeName key="perseus,Athens">Athens</placeName>.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="207b" part="F">What say you? I don’t believe you; for I do not see the Dicasts sitting.</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="209">Be assured that this is truly the Attic territory.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="210">Why, where are my fellow-tribesmen of Cicynna?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="211">Here they are. And <placeName key="tgn,7002677">Euboea</placeName> here, as you see, is stretched out a long way by the side of it to a great distance.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="213">I know that; for it was stretched by us and Pericles. But where is <placeName key="tgn,7011065">Lacedaemon</placeName>?</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="214b" part="F">Where is it? Here it is.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="215">How near it is to us! Pay great attention to this, to remove it very far from us.</l> </sp> 
+
+<sp> <speaker>Disciple.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="217" part="I">By Jupiter, it is not possible.</l> </sp> 
+
+<sp> <speaker>Strepsiades.</speaker> 
+<l xml:base="urn:cts:greekLit:tlg0019.tlg003.perseus-eng2" resp="perseus" rend="align(indent)" n="217b" part="F">Then you will weep for it. 
+ <stage rend="italic">Looking up and discovering Socrates.</stage>   Come, who is this man who is in the basket?</l> </sp> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

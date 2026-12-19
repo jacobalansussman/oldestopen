@@ -1,0 +1,51 @@
+id: euclid-phaenomena-17
+title: Of equal arcs equidistant on either side of the equator, does one cross the visible hemisphere while the other crosses the invisible?
+statement: In Euclid's cosmos (no zenith condition), for arcs of equal length ℓ on either side of an equinox E at equal distance d (d+ℓ≤π), the time one crosses the visible hemisphere equals the time the other crosses the invisible, and conversely.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-phaenomena). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-phaenomena
+  author: Euclid
+  work: Euclid, Phaenomena
+  locus: "17"
+  citation: "Euclid, Phaenomena, 17. Edition named in the catalog: Menge, H. (ed.) Phaenomena et scripta musica. Euclidis opera omnia vol. VIII. Leipzig: Teubner, 1916. Read in phaenomena-recensio-b-end.menge-1916.grc.xml."
+  witness: Two recensions. The best manuscript of the later recension (b) is Vatican, Vat. gr. 204 (10th century); the best of the older recension (a) is Vienna, Vind. gr. XXXI.13 (12th century).
+  original: |-
+    ιζ΄. Τῶν ἐφʼ ἑκάτερα τοῦ ἰσημερινοῦ περιφερειῶν ἴσων τε καὶ ἴσον
+     ἀπεχουσῶν τοῦ ἰσημερινοῦ ἔν ᾦ χρόνῳ ἡ
+     ἑτέρα ἐξαλλάσσει τὸ
+     φανερὸν ἡμισφαίριον, ἡ ἑτέρα τὸ ἀφανές, καὶ ἔν ᾧ χρόνῳ ἡ ἑτέρα
+     ἐξαλλάσσει τὸ ἀφανὲς ἡμισφαίριον, ἡ ἑτέρα τὸ φανερόν.
+
+    ἔστω ἐν κόσμῳ ὁρίζων ὁ ΑΒΓ, ἰσημερινὸς δὲ κύκλος ἔστω ὁ Β∠Γ, ὁ δὲ
+     τῶν ζῳδίων κύκλος θέσιν ἐχέτω ὡς
+     τὴν ΑΕΘ, καὶ τοῦ Β∠Γ
+     ἰσημερινοῦ ἔφʼ ἑκάτερα ἴσαι τε καὶ ἴσον ἀπέχουσαι περιφέρειαι ἔστωσαν αἱ
+     ΘΚ, ΖΗ. λέγω, ὅτι, ἐν ᾧ χρόνῳ ἡ ΘΚ ἐξαλλάσσει τὸ φανερὸν ἡμισφαίριον, ἡ
+     ΖΗ τὸ ἀφανές.
+
+     2. ἐξαλλάσσουσι τὸ ἀφανὲς ἡμισφαίριον] addidi. 4. Κ,
+     Θ, Η] Η, Θ, Κ Vat. 13. ιξ΄] ιη΄ Vat.
+
+     [pb 110]
+
+    κείσθω γὰρ τῇ ΖΗ ἴση τε καὶ ἀπεναντίον περιφέρεια ἡ ΛΜ. αἱ ΜΛ, ΘΚ …
+  translation: Of arcs on either side of the equator, equal and equally distant from the equator, in the time in which the one crosses the visible hemisphere the other crosses the invisible, and in the time in which the one crosses the invisible hemisphere the other the visible.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Phaenomena, 17). Checked in Lean (OldestOpen.Listed.r3u06.c11_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c11
+  resolution: OldestOpen.Listed.r3u06.c11_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind adds the zenith-between hypothesis of Prop. 14, which the enunciation of Prop. 17 does not state; main keeps the source's hypotheses and is proved without it (R17); different time models (main: instants of rising/setting of the arc's end points; blind: infimum of turns / measure of visible instants); identifying them needs the order-of-rising analysis, not attempted. A fresh independent statement is still needed."

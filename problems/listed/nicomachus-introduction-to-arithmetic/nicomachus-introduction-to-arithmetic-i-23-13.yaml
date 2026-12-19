@@ -1,0 +1,37 @@
+id: nicomachus-introduction-to-arithmetic-i-23-13
+title: In the triples derived from a superparticular triple, what becomes of the extremes?
+statement: For n ≥ 2, the three rules applied to (n+1)², n(n+1), n² and to n², n(n+1), (n+1)² give triples whose extremes are squares, whose last terms are the same, and whose first term is the lesser in the second case.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.23.13 (p.62)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.23.13 (p.62). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἐπὶ πασῶν δὲ τῶν διαζευχθεισῶν καὶ ἀφʼ ἧς ἀμφότεραι,
+
+    ὁ μὲν ἔσχατος τετράγωνος ὁ αὐτὸς μένει, ὁ δὲ
+    πρῶτος εἰς τὸν ἐλάττονα μεταβαίνει, πάντως δὲ οἱ
+    ἄκροι τετράγωνοι. ἀλλὰ μὴν καὶ ἑτέρως ἐκ τῶν
+  translation: From 9, 6, 4 come 9, 15, 25 or 4, 10, 25; from 16, 12, 9 come 16, 28, 49 or 9, 21, 49; from 25, 20, 16 come 25, 45, 81 or 16, 36, 81. In all the disjoined triples and the one from which both come, the last square remains the same, the first passes into the lesser, and the extremes are always squares.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: a^2, ab, b^2 maps to a^2, a(a+b), (a+b)^2 Checked in Lean (OldestOpen.Listed.r3u40.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c10
+  resolution: OldestOpen.Listed.r3u40.c10_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind gives the rule for arbitrary p, q and omits 'the first passes into the lesser' (R3, R10). A fresh independent statement is still needed."

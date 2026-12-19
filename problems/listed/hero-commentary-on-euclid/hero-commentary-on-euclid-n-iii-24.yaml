@@ -1,0 +1,53 @@
+id: hero-commentary-on-euclid-n-iii-24
+title: Does Hero's angle at g find the centre of a given segment, and where does it fall?
+statement: "For three distinct points A, B, G of a circle: the centre is constructible from A, B, G; and when BA = BG, every point E of line B-midpoint(AG) with angle BGE = angle GB(midpoint) is the centre, and the centre is the midpoint of AG, strictly on the far side of AG from B, or strictly on B's side exactly as the area of the closed segment on B's side equals, is less than, or exceeds half the disc."
+kind: construction
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 135.16-137.8
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 135.16-137.8. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Figura autem Yrmı hec est, in qua dixit: Cum fuerit
+    portio circuli data, et voluero ostendere, quomodo com-
+    pleatur circulus, cuius est portio illa, ponam, ut portio
+    data sit illa, supra qua sunt a, b, g, οὐ dividam arcum
+    abg in duo media supra punctum b, et protraham a 30
+
+    z
+
+    9. est erectus.
+
+    1) Evcumes III, 27, (28): δὲ in circulis equalibus eque linee
+    arcus resecent, arcus quoque equos esse; si autem linee inequales
+    fuerint, arcus quoque inequales, et a maiore linea maiorem ar-
+    cum, a minore vero minorem. abscindi necessarium est.
+
+    2) Eucumes III, 28 (29): Circulorwm equalium equos arcus
+    equas cordas habere necesse est.
+
+    8) Eucuies III, 29 (30): Datum arcum per equalia dividere.
+
+    4) EucLi …
+  translation: "Given a segment of a circle, to show how its circle is completed: let the segment be that on which are a, b, g; I bisect the arc abg at b, drop from b to the chord ag the perpendicular bd, and construct at the point g of line bg an angle equal to angle gbd. If the angle made falls on line gda, the centre is at d and the segment is a semicircle; if it falls outside the segment, as angle bge, the centre falls outside, as e, and the segment is less than a semicircle; if inside, as bgz, the centre is inside at z and the segment is greater than a semicircle."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (Elements III.25)"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u06.c27
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. A semicircle, less or greater segment is read by the centre's position relative to the chord. The claim is about the point Hero's construction finds; that this point is constructible is not part of the statement. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Completing the circle is a construction (R6: centre constructible) and 'segment less/greater than a semicircle' compares areas (R11); main had neither. Rewritten to the faithful statement; not proved (area of a circular segment). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r4u06.c27_equiv)."

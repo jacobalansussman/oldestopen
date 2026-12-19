@@ -1,0 +1,32 @@
+id: eratosthenes-sieve-i2
+title: Does each measurer produce its own square?
+statement: The square of each measurer is among the numbers it strikes; and 3 times 3 is 9.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: Iamblichus, In Nic. p. 40
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), Iamblichus, In Nic. p. 40. Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: τῷ δὲ δευτέρῳ τοὺς τέσσαρας μέσους διαλείποντας, τῷ δὲ τρίτῳ τοὺς ἕξ καὶ τετάρτῳ τοὺς ὀκτὼ καὶ ἁπλῶς ἑκάστῳ τοὺς δι- πλασίους τῆς ἑαυτοῦ τάξεως διαλείποντας. ἐκ δὴ τούτου φανερὸν ὅτι ἕκαστος κατὰ τὸ ἑαυτοῦ ὄνομα τοὺς παρωνύμως ἀφεστῶτας μετρήσει, ὡς ὁ γʹ δύο ὑπερβὰς τρίτους ἀεί, καὶ τοῦτο ἀκολούθως. ἀλλ’ ὁ μὲν πρῶτος κατά τὸ ἑαυτοῦ μέγεθος τρὶς τὸν μετ’ αὐτὸν πρώτως μετρούμενον μετρήσει, τὸν δὲ μετ’ ἐκεῖνον πεντάκις κατὰ τὸ τοῦ ἑξῆς μέγεθος, τὸν δὲ ἐκείνῳ ἐφεξῆς κατὰ τὸ τοῦ τρίτου, καὶ τοῦτο δι’ ὅλου παραπλησίως· ὁ δὲ δεύτερος μεταλαβὼν τὸ τοιοῦτον τὸν μὲν ἀπ’ αὐτοῦ πέμπτον τῷ τοῦ ἔμπροσθεν μέγεθει, τὸν δὲ ἀπ’ αὐτοῦ ἐκείνου πάλιν πέμπτον τῷ ἑαυτοῦ, τὸν δὲ ἐφεξῆς πάλιν πέμπτον τῷ τοῦ μετ’ αὐτ …
+  translation: … whenever each of those set out, taking up the measuring and multiplying itself, makes a square, as from three times three, 9.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: the first odd multiple of p struck from p onward that has not a smaller factor is p*p Checked in Lean (OldestOpen.Listed.r3u16.c40_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c40
+  resolution: OldestOpen.Listed.r3u16.c40_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the claim sits near the end of the long line 326 Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u16.c40_equiv)."

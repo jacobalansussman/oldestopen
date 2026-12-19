@@ -1,0 +1,35 @@
+id: apollonius-plane-loci-i-2
+title: Where is the vertex of a given angle standing on two given points?
+statement: For constructible A ≠ B, a constructible C0 off AB and a given angle θ in (0, π), one given circle contains every point X on C0's side of AB with angle AXB = θ.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-plane-loci). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-plane-loci
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Plane Loci (lost)
+  locus: Pappus VII 664.13-15 Hultsch
+  citation: "Apollonius of Perga, Plane Loci (lost), Pappus VII 664.13-15 Hultsch. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), with a detailed account of the propositions of both books; also Eutocius, commentary on the Conics (6th century CE; Heiberg 1893, vol. II pp. 178-184).
+  original: |-
+    13 ἐὰν ἀπὸ δύο δεδομένων σημείων κλασθῶσιν εὐθεῖαι
+    14 δεδομένην περιέχουσαι γωνίαν, τὸ κοινὸν αὐτῶν σημεῖον
+    15 ἅψεται θέσει δεδομένης περιφερείας κοίλης·
+  translation: If from two given points straight lines are inflected containing a given angle, their common point will touch a concave circumference given in position.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements III.21 and its converse"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u23.c19
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Pointwise: the circle on X's side of AB. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main was pointwise (each point on some given line/circle, unsigned, two branches allowed); the source asserts one given locus containing all such points, on the natural branch/sense (R14, R8). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u23.Fidelity.c19_equiv)."

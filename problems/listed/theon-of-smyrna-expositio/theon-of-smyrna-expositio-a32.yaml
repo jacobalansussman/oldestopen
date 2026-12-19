@@ -1,0 +1,51 @@
+id: theon-of-smyrna-expositio-a32
+title: Is the square on the diameter alternately one less and one more than double the square on the side?
+statement: "For side and diameter numbers s0 = d0 = 1, s' = s + d, d' = d + 2s: d_n^2 = 2 s_n^2 + (-1)^(n+1) for every n; d_n^2 + d_(n+1)^2 = 2(s_n^2 + s_(n+1)^2); and over any even number of terms the squares of the diameters total double those of the sides."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.44-45 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.44-45 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    τῆς ιζ΄ μονάδι πλέον ἢ διπλάσιον. καὶ κατὰ τὸ ἑξῆς
+    τῆς προσθήκης ὁμοίως γιγνομένης, ἔσται τὸ ἀνάλογον
+    ἐναλλάξ· ποτὲ μὲν μονάδι ἔλαττον, ποτὲ δὲ μονάδι πλέον
+
+     ἢ διπλάσιον τὸ ἀπὸ τῆς διαμέτρου τετράγωνον τοῦ ἀπὸ
+    τῆς πλευρᾶς· καὶ ῥηταὶ αἱ τοιαῦται καὶ πλευραὶ καὶ
+    τδιάμεροι.
+
+    [paragraph 46]
+
+    δ π β γ δ θ κε μθ
+    αἱ δὲ διάμετροι τῶν πλευρῶν ἐναλλὰξ παρὰ μίαν ποτὲ
+    1 δυάδος in ras. A 2 διαμέτρου] δύ A υ΄ τὸ θ΄ ἄρα τὸ
+    et nota vocis ἄρα supra vs., θ τὸ in ras. A 4 β΄] δύο A διά-
+    μετρον] δ΄ν A 5 ἔσται A1] μονάδων ἄρα A διαμέτρῳ]
+    δυνάμει A 6 ἔσται ζ΄: μδ΄ supra notam vocis ἔσται add. A2
+    ἔσται τὸ: nota voc. ἔσται mut. in ἄρα A 8 τοῦ κε ἄρα τὸ
+    μθ apogr.] τὸ κε ἄρα τοῦ μθ A 9 διάμετρον] δυνάμει A
+    10 nota vo …
+  translation: "And as the addition goes on in order likewise, the square on the diameter will be alternately a unit less and a unit more than double the square on the side; and such sides and diameters are rational. The diameters are alternately in power a unit greater and a unit less than double the sides, evenly; so all the diameters together will be double in power of all the sides, the alternate more and less by the same unit making equality, so that in all neither falling short of nor exceeding the double: what the previous diameter lacks in power the next exceeds."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: d^2 - 2s^2 = ±1 alternates by induction (Proclus, in Remp.) Checked in Lean (OldestOpen.Listed.r3u41.c41_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c41
+  resolution: OldestOpen.Listed.r3u41.c41_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'In all' read as sums over complete pairs. The rationality of the side and diameter numbers is automatic for integers. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c41_equiv)."

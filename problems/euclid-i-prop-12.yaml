@@ -1,0 +1,43 @@
+id: euclid-i-prop-12
+title: "Can a perpendicular be drawn to a given infinite straight line from a given point not on it?"
+statement: |
+  To a given infinite straight line AB (A ≠ B), from a given point C not on it, a perpendicular straight line can be
+  drawn: there is a point H on the line AB, constructible with straightedge and compass from A, B and C, such that
+  CH is perpendicular to AB.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.12"
+  citation: "Euclid, Elements I.12, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 12, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐπὶ τὴν δοθεῖσαν εὐθεῖαν ἄπειρον ἀπὸ τοῦ δοθέντος σημείου, ὃ μή ἐστιν ἐπʼ αὐτῆς, κάθετον εὐθεῖαν γραμμὴν ἀγαγεῖν.
+  translation: |
+    To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The Greek is 'to the given infinite straight line, from the given point which is not on it, to draw a
+    perpendicular straight line'; the statement keeps ἄπειρον, the condition on the point, and κάθετον.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.12 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid assumes that the circle with centre C through a point D on the other side of AB cuts the line in two
+    points, a meeting of line and circle that no postulate supplies, and I.8 rests on superposition. The Lean proof
+    uses the circle with centre C through A and takes the midpoint of the two cuts (I.10).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop12
+  resolution: OldestOpen.Euclid.BookI.Prop12_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The given infinite straight line is the whole line AB; H ≠ C because C is off the line.

@@ -1,0 +1,42 @@
+id: str-364-vii
+title: What are the length and width of the triangle?
+statement: "For all reals L, w: (L>0, w>0, w*L/2 = 3000, L > 100/3, and the line parallel to the upper width at depth 100/3 has length w*(L-100/3)/L = 40) holds exactly when (L,w) = (100,60) or (50,120)."
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: Composition date of the text (catalog str-364). No findspot; dated by script, orthography and terminology. Høyrup argues that the southern problem-text groups (Goetze's groups 1-4, Larsa and Uruk) were written after the adoption of 'algebra' in the south c. 1750 BCE and virtually certainly before c. 1720 BCE, after which the secession of the …
+source:
+  text: str-364
+  author: null
+  work: Str 364, Old Babylonian problem text in Strasbourg (group 3)
+  locus: rev. 10'-13'
+  citation: "Str 364, Old Babylonian problem text in Strasbourg (group 3), rev. 10'-13'. Edition named in the catalog: Frank, C. Straßburger Keilschrifttexte in sumerischer und babylonischer Sprache. Schriften der Straßburger Wissenschaftlichen Gesellschaft in Heidelberg, Neue Folge 9. Berlin & Leipzig: de Gruyter, 1928. No. 8."
+  witness: The tablet itself.
+  original: |-
+    10'.	 SAG.KAK US₂ u₃ SAG AN.<NA> NU ZU
+    #lem: santakkum[triangle]N +.; šiddam[length]N; u[and]CNJ; pūtam[width]N; elêm[upper]AJ; ul[not]MOD; īde[know]V +.
+
+    11'.	 1(BUR₃) 2(EŠE₃) *(GAN₂) A.ŠA₃ iš-tu SAG AN.<NA>
+    #lem: n; n; eqlum[area]N +.; ištu[from]PRP; pūtim[width]N; elîm[upper]AJ
+
+    12'.	 33.20 ur-dam-ma 40 DAL
+    #lem: n; urdamma[descend]'V; n; tallum[dividing line]N +.
+
+    13'.	 US₂ u₃ SAG EN.NAM
+  translation: "A triangle: the length and the upper width I do not know. ... the area is 1 bur 2 eše; 33;20 I went down; the dividing line is 40. What are the length and width?"
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: width 60 length 100 (or 120, 50) (first reader: statement only, no answer; depends on the diagram) Checked in Lean (OldestOpen.Listed.r1u01.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u01.c16
+  resolution: OldestOpen.Listed.r1u01.c16_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main had no def; blind states only existence; the words with the extant diagram determine the triangle, so per R5 the set of positive solutions is stated exactly (two solutions) and proved. A fresh independent statement is still needed.'

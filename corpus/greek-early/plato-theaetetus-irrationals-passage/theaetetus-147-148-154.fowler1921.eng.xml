@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+<title>Theaetetus</title>
+<author>Plato</author>
+	<editor role="translator">Harold North Fowler</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+<biblStruct>
+	<monogr>
+		<author>Plato</author>
+		<title>Plato in Twelve Volumes, translated by Harold N. Fowler</title>
+		
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<publisher>Cambridge, MA, Harvard University Press; London, William Heinemann Ltd.</publisher>
+			<date>1921</date>
+			<note>volumes renumbered in various printings</note>
+		</imprint>
+	</monogr>
+	<ref target="https://archive.org/details/b2900049x_0007">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+	
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Eucleides</persName></person>
+		<person><persName>Terpsion</persName></person>
+		<person><persName>Socrates</persName></person>
+		<person><persName>Theodorus</persName></person>
+		<person><persName>Theaetetus</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-03-30" who="Lisa Cerrato">EpiDoc and CTS conversion; fixing quotes and other items</change>
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="WPM">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="eng">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg006.perseus-eng2">
+			<div n="urn:cts:greekLit:tlg0059.tlg006.perseus-eng2" type="translation" xml:lang="eng">
+<!-- Oldest Open excerpt: Fowler's English translation of Plato, Theaetetus, Stephanus pages 147-148 and 154, copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg006/tlg0059.tlg006.perseus-eng2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="147">
+					<milestone unit="page" resp="Stephanus" n="147"/><milestone n="147a" unit="section" resp="Stephanus"/>
+
+
+<p><said who="#Socrates"><label>SOC.</label> Take this example.  If anyone should ask us about some common everyday thing, for instance, what clay is, and we should reply that it is the potters’ clay and the oven makers’ clay and the brickmakers’ clay, should we not be ridiculous?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Perhaps.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Yes in the first place for assuming that the questioner can understand from our answer what clay is, when we say <q type="emph">clay,</q> no matter whether we add <q type="emph">the image-makers’</q>
+<milestone n="147b" unit="section" resp="Stephanus"/>
+or any other craftsmen’s.  Or does anyone, do you think, understand the name of anything when he does not know what the thing is?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> By no means.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Then he does not understand knowledge of shoes if he does not know knowledge.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> No.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Then he who is ignorant of knowledge does not understand cobblery or any other art.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> That is true.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Then it is a ridiculous answer to the question <q type="emph">what is knowledge?</q> when we give the name of some art; 
+<milestone n="147c" unit="section" resp="Stephanus"/>
+for we give in our answer something that knowledge belongs to, when that was not what we were asked.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> So it seems.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Secondly, when we might have given a short, everyday answer, we go an interminable distance round;  for instance, in the question about clay, the everyday, simple thing would be to say <q type="emph">clay is earth mixed with moisture</q> without regard to whose clay it is.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> It seems easy just now, Socrates, as you put it;  but you are probably asking the kind of thing that came up among us lately when
+<milestone n="147d" unit="section" resp="Stephanus"/>
+your namesake, Socrates here, and I were talking together.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> What kind of thing was that, Theaetetus?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Theodorus here was drawing some figures for us in illustration of roots, showing that squares containing three square feet and five square feet are not commensurable in length with the unit of the foot, and so, selecting each one in its turn up to the square containing seventeen square feet and at that he stopped.  Now it occurred to us, since the number of roots appeared to be infinite, to try to collect them under one name,
+<milestone n="147e" unit="section" resp="Stephanus"/>
+	by which we could henceforth call all the roots. <note anchored="true" resp="Loeb">A simple form of the first statement would be:  the square roots of 3, 5, etc., are irrational numbers or surds.  The word <foreign xml:lang="grc">δύναμις</foreign> has not the meaning which we give in English to <gloss>power,</gloss> namely the result of multiplication of a number by itself, but that which we give to <gloss>root,</gloss> i.e. the number which, when multiplied by itself, produces a given result.  Here Theaetetus is speaking of square roots only;  and when he speaks of numbers and of equal factors he evidently thinks of rational whole numbers only, not of irrational numbers or fractions.  He is not giving an exhaustive presentation of his investigation, but merely a brief sketch of it to illustrate his understanding of the purpose of Socrates.  Toward the end of this sketch the word <foreign xml:lang="grc">δύναμις</foreign> is limited to the square roots of <q type="emph">oblong</q> numbers, i.e. to surds.  The modern reader may be somewhat confused because Theaetetus seems to speak of arithmetical facts in geometrical terms.  (Cf. Gow,  <title>Short History of Greek Mathematics</title>, p. 85.)</note></said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> And did you find such a name?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> I think we did.  But see if you agree.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Speak on.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> We divided all number into two classes.  The one, the numbers which can be formed by multiplying equal factors, we represented by the shape of the square and called square or equilateral numbers.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Well done!</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="148">
+					<p><said who="#Theaetetus"><label>THEAET.</label> The numbers between these, such as three
+
+<milestone unit="page" resp="Stephanus" n="148"/><milestone n="148a" unit="section" resp="Stephanus"/>
+	
+and five and all numbers which cannot be formed by multiplying equal factors, but only by multiplying a greater by a less or a less by a greater, and are therefore always contained in unequal sides, we represented by the shape of the oblong rectangle and called oblong numbers.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Very good;  and what next?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> All the lines which form the four sides of the equilateral or square numbers we called lengths, and those which form the oblong numbers we called surds, because they are not commensurable with the others
+<milestone n="148b" unit="section" resp="Stephanus"/>
+in length, but only in the areas of the planes which they have the power to form.  And similarly in the case of solids. <note anchored="true" resp="Loeb">That is, cubes and cube roots.</note></said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Most excellent, my boys!  I think Theodorus will not be found liable to an action for false witness.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> But really, Socrates, I cannot answer that question of yours about knowledge, as we answered the question about length and square roots.  And yet you seem to me to want something of that kind.  So Theodorus appears to be a false witness after all.</said></p>
+
+<milestone n="148c" unit="section" resp="Stephanus"/>
+
+<p><said who="#Socrates"><label>SOC.</label> Nonsense!  If he were praising your running and said he had never met any young man who was so good a runner, and then you were beaten in a race by a full grown man who held the record, do you think his praise would be any less truthful?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Why, no.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> And do you think that the discovery of knowledge, as I was just now saying, is a small matter and not a task for the very ablest men?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> By Zeus, I think it is a task for the very ablest.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Then you must have confidence in yourself, and believe that Theodorus is right,
+<milestone n="148d" unit="section" resp="Stephanus"/>
+and try earnestly in every way to gain an understanding of the nature of knowledge as well as of other things.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> If it is a question of earnestness, Socrates, the truth will come to light.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Well then—for you pointed out the way admirably just now—take your answer about the roots as a model, and just as you embraced them all in one class, though they were many, try to designate the many forms of knowledge by one definition.</said></p>
+
+<milestone n="148e" unit="section" resp="Stephanus"/>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> But I assure you, Socrates, I have often tried to work that out, when I heard reports of the questions that you asked, but I can neither persuade myself that I have any satisfactory answer, nor can I find anyone else who gives the kind of answer you insist upon;  and yet, on the other hand, I cannot get rid of a feeling of concern about the matter.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Yes, you are suffering the pangs of labor, Theaetetus, because you are not empty, but pregnant.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> I do not know, Socrates;  I merely tell you what I feel.</said></p></div>
+<!-- Oldest Open excerpt: the sections between these are omitted -->
+<div type="textpart" subtype="section" resp="perseus" n="154">
+					<p><said who="#Socrates"><label>SOC.</label> Let us stick close to the statement we made a moment ago, and assume that nothing exists by itself as invariably one:  then it will be apparent that black or white or any other color whatsoever is the result of the impact of the eye upon the appropriate motion, and therefore that which we call color
+
+<milestone unit="page" resp="Stephanus" n="154"/><milestone n="154a" unit="section" resp="Stephanus"/>
+will be in each instance neither that which impinges nor that which is impinged upon, but something between, which has occurred, peculiar to each individual.  Or would you maintain that each color appears to a dog, or any other animal you please, just as it does to you?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> No, by Zeus, I wouldn’t.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Well, does anything whatsoever appear the same to any other man as to you?  Are you sure of this?  Or are you not much more convinced that nothing appears the same even to you, because you yourself are never exactly the same?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Yes, I am much more convinced of the last.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Then, if that with which I compare myself in size, or which I touch,
+<milestone n="154b" unit="section" resp="Stephanus"/>
+were really large or white or hot, it would never have become different by coming in contact with something different, without itself changing;  and if, on the other hand, that which did the comparing or the touching were really large or white or hot, it would not have become different when something different approached it or was affected in some way by it, without being affected in some way itself.  For nowadays, my friend, we find ourselves rather easily forced to make extraordinary and absurd statements, as Protagoras and everyone who undertakes to agree with him would say.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> What do you mean?  What statements?</said></p>
+
+<milestone n="154c" unit="section" resp="Stephanus"/>
+
+<p><said who="#Socrates"><label>SOC.</label> Take a little example and you will know all I have in mind.  Given six dice, for instance, if you compare four with them, we say that they are more than the four, half as many again, but if you compare twelve with them, we say they are less, half as many;  and any other statement would be inadmissible;  or would you admit any other?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Not I.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Well then, if Protagoras, or anyone else, ask you, <q type="spoken">Theaetetus, can anything become greater or more in any other way than by being increased?</q> what reply will you make?</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> If I am to say what I think, Socrates, with reference to
+<milestone n="154d" unit="section" resp="Stephanus"/>
+the present question, I should say <q type="spoken">no,</q> but if I consider the earlier question, I should say <q type="spoken">yes,</q> for fear of contradicting myself.</said></p>
+
+				<p><said who="#Socrates"><label>SOC.</label> Good, by Hera!  Excellent, my friend!  But apparently, if you answer <q type="spoken">yes</q> it will be in the Euripidean spirit;  for our tongue will be unconvinced, but not our mind. <note anchored="true" resp="Loeb"><bibl n="Eur. Hipp. 612,">Eur. Hipp. 612</bibl><foreign xml:lang="grc">ἡ γλῶσσ’ ὀμώμοχ’, ἡ δὲ φρὴν ἀνώμοτος</foreign>, <quote>my tongue has sworn, but my mind is unsworn.</quote></note></said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> True.</said></p>
+
+<p><said who="#Socrates"><label>SOC.</label> Well, if you and I were clever and wise and had found out everything about the mind, we should henceforth spend the rest of our time testing each other out of the fulness of our wisdom,
+<milestone n="154e" unit="section" resp="Stephanus"/>
+rushing together like sophists in a sophistical combat, battering each other’s arguments with counter arguments.  But, as it is, since we are ordinary people, we shall wish in the first place to look into the real essence of our thoughts and see whether they harmonize with one another or not at all.</said></p>
+
+<p><said who="#Theaetetus"><label>THEAET.</label> Certainly that is what I should like.</said></p></div>
+</div></body></text>
+
+</TEI>

@@ -1,0 +1,32 @@
+id: "w-23021-factorization-algorithm-col-be-steps"
+title: "Working: Column b.e.: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by …"
+statement: "Each of these steps, as the text states it, holds: (1) igi 8.32 : 7.01.52.30 [512*1518750=60^5] (b.e. 1); (2) igi 4.16 : 14.03.45 [256*50625=60^4] (b.e. 2); (3) / 2 = 4.16 [512/2=256*60^0] (b.e. 2); (4) igi 2.08 : 28.07.30 [128*101250=60^4] (b.e. 3); (5) / 2 = 2.08 [256/2=128*60^0] (b.e. 3); (6) igi 1.04 : 56.15 [64*3375=60^3] (b.e. 4); (7) / 2 = 1.04 [128/2=64*60^0] (b.e. 4); (8) igi 32 : 1.52.30 [32*6750=60^3] (b.e. 5); (9) / 2 = 32 [64/2=32*60^0] (b.e. 5); (10) igi 16 : 3.45 [16*225=60^2] (b.e. 6); (11) / 2 = 16 [32/2=16*60^0] (b.e. 6); (12) igi 8 : 7.30 [8*450=60^2] (b.e. 7); (13) / 2 = 8 [16/2=8*60^0] (b.e. 7); (14) igi 4 : 15 [4*15=60^1] (b.e. 8); (15) / 2 = 4 [8/2=4*60^0] (b.e. 8); (16) igi 2 : 30 [2*30=60^1] (b.e. 9); (17) / 2 = 2 [4/2=2*60^0] (b.e. 9); (18) igi 1 : 1 [1*1=60^0] (b.e. 10); (19) / 2 = 1 [2/2=1*60^0] (b.e. 10)."
+kind: "yes-no"
+date:
+  earliest: -450
+  latest: -300
+  note: "Composition date of the text (catalog w-23021-factorization-algorithm). Found in the \"House of the āšipus\" (squares U 18) in Uruk, level IV, the house of the Šangû-Ninurta family (Šamaš-iddin and his sons Rīmūt-Anu and Anu-ikṣur). DCCMT and Friberg date these tablets to the late Achaemenid period; CDLI labels them Hellenistic. The range covers both."
+source:
+  text: "w-23021-factorization-algorithm"
+  author: null
+  work: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk"
+  locus: "b.e."
+  citation: "W 23021 (SpTU 4 176), factorization algorithm for many-place reciprocals from Uruk, b.e.. Edition named in the catalog: von Weiher, E. Uruk: Spätbabylonische Texte aus dem Planquadrat U 18, Teil IV. Ausgrabungen in Uruk-Warka, Endberichte. Mainz: von Zabern, 1993, no. 176."
+  witness: "The tablet itself."
+  original: "b.e. 1. [8.32 & 7.01.52.30]\nb.e. 2. [4.16 & 14.03.45]\nb.e. 3. 2.08 & [28.07.30]\nb.e. 4. 1.04 & [56.15]\nb.e. 5. 32 & 1.[52.30]\nb.e. 6. 16 & [3.45]\nb.e. 7. 8 & [7.30]\nb.e. 8. 4 & [15]\nb.e. 9. 2 & [30]\nb.e. 10. 1 IGI & [1]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.W23021FactorizationAlgorithm.r004_steps_true)."
+  year: null
+  note: "Problem: Column b.e.: chain of reciprocal pairs obtained by repeatedly multiplying by 3 or 5 or dividing by 2, 3 or 5 from a many-place regular number down to 1 (igi 1 is 1)."
+lean:
+  statement: "OldestOpen.Calc.W23021FactorizationAlgorithm.r004_steps"
+  resolution: "OldestOpen.Calc.W23021FactorizationAlgorithm.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "Floating place values: each pair multiplies to a power of 60; chain steps (x 3, / 2 ...) are the operations given in the ORACC translation, applied to the left-hand number. Flags on this record: restored by the editor, damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

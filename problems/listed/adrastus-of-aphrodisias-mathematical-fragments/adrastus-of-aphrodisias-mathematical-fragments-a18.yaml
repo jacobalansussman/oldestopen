@@ -1,0 +1,38 @@
+id: adrastus-of-aphrodisias-mathematical-fragments-a18
+title: Is the rectangle of diameter and circumference four times a quarter of the sphere's surface, which equals the circle?
+statement: "For radius r: the rectangle of diameter and circumference is four times a quarter of the sphere's surface (normalised Hausdorff measure), which equals the circle's area."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 160
+  note: Composition date of the text (catalog adrastus-of-aphrodisias-mathematical-fragments). Adrastus is placed in the first half of the 2nd century CE (Wikipedia) or its middle (Heath). Since Theon of Smyrna, who wrote probably c. 115-140, quotes him at length, the earlier part of the range is more likely.
+source:
+  text: adrastus-of-aphrodisias-mathematical-fragments
+  author: Adrastus of Aphrodisias
+  work: Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments)
+  locus: Theon, Expositio p. 126 Hiller
+  citation: "Adrastus of Aphrodisias, commentary on the Timaeus (mathematical fragments), Theon, Expositio p. 126 Hiller. Edition named in the catalog: Hiller, E. (ed.) Theonis Smyrnaei expositio rerum mathematicarum ad legendum Platonem utilium. Leipzig: Teubner, 1878 (source text). Read in theon-smyrnaeus-expositio-119-198-adrastus-astronomy.hiller.grc.xml."
+  witness: Long quotations in Theon of Smyrna's Expositio (especially the astronomy section, pp. 120 ff. Hiller); further quotations in Porphyry's commentary on Ptolemy's Harmonics (3rd century).
+  original: |-
+    τημόριον σταδίου. πάλιν γὰρ ἀποδείκνυται σχῆμα τὸ
+    ὑπὸ τῆς διαμέτρου καὶ τῆς κύκλου περιφερείας εἰς εὐ-
+
+     θεῖαν ἐξαπλουμένης περιεχόμενον ὀρθογώνιον τετραπλά-
+    σιον εἶναι τοῦ ἐμβαδοῦ τετάρτου μέρους τῆς σφαίρας,
+    ἴσου τῷ ἐμβαδῷ τοῦ κύκλου. διόπερ εὑρίσκεται τὸ ἀπὸ
+  translation: It is shown that the rectangle contained by the diameter and the circumference of the circle unrolled into a straight line is four times the area of the fourth part of the sphere, equal to the area of the circle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Measurement of a Circle 1; Sphere and Cylinder I.33"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u42.c41
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. True (Archimedes, Sphere and Cylinder I.33), but not proved here: Mathlib has no computation of the Hausdorff measure of a sphere. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same claim; surface as Hausdorff measure (main) vs derivative of ball volume (blind); conversion needs computing both, left. A fresh independent statement is still needed.'

@@ -1,0 +1,85 @@
+id: ezekiel-45-weights-and-measures
+status: collected
+summary: Masoretic text (Leningrad Codex, from tanach.us via the Sefaria API; public domain) of Ezekiel 45:9-15, the catalogued passage 45:10-14 with one verse of context on each side, and the JPS 1917 English of the same verses from the same source.
+files:
+  - path: ezekiel-45.9-15.wlc.hbo.txt
+    content: text
+    language: Biblical Hebrew
+    script: Hebrew square script, with vowel points and accents (Tiberian)
+    coverage: complete
+    coverage_note: "Complete for the catalogued passage 45:10-14: just balances, ephah and bath (45:10); ephah and bath of one measure, each a tenth of a homer (45:11); the shekel of twenty gerahs and the maneh written as 'twenty shekels, five and twenty shekels, ten and five shekel' (45:12); one sixth of an ephah from a homer of wheat and of barley (45:13); a tenth of a bath from the cor, ten baths to the homer (45:14). Context: 45:9 and 45:15 (one lamb in two hundred)."
+    edition: Leningrad Codex (Firkovich B 19 A, 1008-1009 CE), digital transcription distributed by tanach.us (Unicode/XML Leningrad Codex, derived from the Westminster Leningrad Codex), as published by Sefaria under the title 'Tanach with Ta'amei Hamikra' (release not stated)
+    edition_year: null
+    source_url: https://www.sefaria.org/api/v3/texts/Ezekiel.45.9-15?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain'. The upstream host tanach.us states: 'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (https://tanach.us/License.html)."
+    license_class: pd
+    license_url: https://tanach.us/License.html
+    retrieved: 2026-12-13
+    derived_from: raw/other/ezekiel-45-weights-and-measures/sefaria-v3-Ezekiel.45.9-15.json
+    note: Each verse string is copied verbatim from the API response; only a '#' header, a heading line and the chapter:verse numbers were added.
+    sha256: 3506cf8e615e82e6affad287381dbca269b9d709db25d71e1b2c9bc8f8a04101
+    bytes: 3341
+  - path: ezekiel-45.9-15.jps1917.eng.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same verses as the Hebrew file.
+    edition: "The Holy Scriptures According to the Masoretic Text: A New Translation. Philadelphia: Jewish Publication Society of America, 1917, as published by Sefaria ('The Holy Scriptures: A New Translation (JPS 1917)', via Open Siddur)"
+    edition_year: 1917
+    source_url: https://www.sefaria.org/api/v3/texts/Ezekiel.45.9-15?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: "Sefaria version licence: 'Public Domain' (published 1917)"
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: raw/other/ezekiel-45-weights-and-measures/sefaria-v3-Ezekiel.45.9-15.json
+    sha256: d0d6c70b15328074b9b972121c530b5b96bdf79fb08a2cf2b7ece63576d2c92b
+    bytes: 1894
+store:
+  - path: raw/other/ezekiel-45-weights-and-measures/sefaria-v3-Ezekiel.45.9-15.json
+    content: raw
+    language: Biblical Hebrew and English
+    coverage: complete
+    coverage_note: The Sefaria API v3 JSON response as downloaded, with the Hebrew and the JPS 1917 versions of Ezekiel 45:9-15.
+    edition: "Sefaria API v3, versions 'Tanach with Ta'amei Hamikra' and 'The Holy Scriptures: A New Translation (JPS 1917)'"
+    source_url: https://www.sefaria.org/api/v3/texts/Ezekiel.45.9-15?version=hebrew%7CTanach+with+Ta%27amei+Hamikra&version=english%7CThe+Holy+Scriptures%3A+A+New+Translation+%28JPS+1917%29
+    license: Public Domain (both versions, per Sefaria)
+    license_class: pd
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: 609d1dc5eb7b9041c845b6892d62e138ebbdbbc4fedac2bc85b52f8759768d98
+    bytes: 21433
+links:
+  - citation: "Kittel, R. (ed.) Biblia Hebraica, vol. 2. Leipzig: Hinrichs, 1906."
+    url: https://archive.org/details/torahneviimukhet02kitt
+    content: edition
+    license: public domain (1906)
+    reason: other
+    note: The edition named in the catalog (its text follows the Second Rabbinic Bible of 1524-1525, not the Leningrad Codex). Not stored because a machine-readable Masoretic text is stored; the scan was not opened to find the page.
+  - citation: Mechon Mamre, Ezekiel 45 (Hebrew and JPS 1917).
+    url: https://www.mechon-mamre.org/p/pt/pt1245.htm
+    content: edition+translation
+    license: no open licence; the page carries the notice 'Copyright 2002 Mechon Mamre' in its source
+    reason: terms
+    note: The digital text named in the catalog.
+  - citation: Unicode/XML Leningrad Codex (UXLC), Tanach.us, Ezekiel.
+    url: https://tanach.us/Books/Ezekiel.xml
+    content: edition
+    license: "'All biblical Hebrew text, in any format, may be viewed or copied without restriction' (tanach.us)"
+    reason: duplicate
+    note: The current release of the upstream text of the stored Hebrew file; Sefaria's import may be an older release.
+  - citation: Miqra according to the Masorah (MAM), Ezekiel 45, critical text after the Aleppo Codex, on Sefaria and Hebrew Wikisource.
+    url: https://www.sefaria.org/Ezekiel.45?ven=hebrew|Miqra_according_to_the_Masorah
+    content: edition
+    license: CC BY-SA (as stated by Sefaria)
+    reason: duplicate
+  - citation: "Swete, H. B. (ed.) The Old Testament in Greek according to the Septuagint, vol. III: Ezekiel 45 (First1KGreek TEI, CC BY-SA 4.0)."
+    url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg053/tlg0527.tlg053.1st1K-grc1.xml
+    content: edition
+    license: CC BY-SA 4.0 (First1KGreek); printed edition public domain
+    reason: other
+    note: "The Septuagint, an ancient translation. Its 45:12 differs from the Hebrew: in Swete's text 'καὶ τὰ στάθμια εἴκοσι ὀβολοί, πέντε σίκλοι, πέντε καὶ σίκλοι, δέκα καὶ πεντήκοντα σίκλοι ἡ μνᾶ ἔσται', a mina of fifty shekels. Not stored, since the entry concerns the Hebrew; in the store's mirror at mirror/First1KGreek/data/tlg0527/tlg053/."
+notes: |
+  The Hebrew of 45:12 reads literally 'twenty shekels, five and twenty shekels, ten and five shekel shall the maneh
+  be to you' (20 + 25 + 15 = 60). Ezekiel 45:1-8, just before this passage, is stored with the entry
+  ezekiel-40-48-temple-city-and-land-measurements.
+checked: false

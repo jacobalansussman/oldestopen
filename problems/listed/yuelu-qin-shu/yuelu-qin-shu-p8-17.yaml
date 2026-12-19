@@ -1,0 +1,32 @@
+id: yuelu-qin-shu-p8-17
+title: Is the ramp half its length times width times height?
+statement: The ramp with base l x w, height h has volume (l/2)wh.
+kind: yes-no
+date:
+  earliest: -250
+  latest: -206
+  note: Composition date of the text (catalog yuelu-qin-shu). The manuscript belongs to the Qin legal and administrative slips bought by the Yuelu Academy, whose dated documents (calendars and work diaries) fall in the reign of the First Emperor. Scholars describe Shu as a Qin copy, some decades older than the Zhangjiashan Suan shu shu. Its sources may be …
+source:
+  text: yuelu-qin-shu
+  author: null
+  work: Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers)
+  locus: Zhou-Dauben 2025 Problem 8.17, slip 193(0977)
+  citation: 'Yuelu Academy Qin bamboo-slip mathematical text "Shu" (Numbers), Zhou-Dauben 2025 Problem 8.17, slip 193(0977). Edition named in the catalog: Zhu Hanmin 朱漢民 and Chen Songchang 陳松長 (eds.), Yuelu shuyuan cang Qin jian (er) 岳麓書院藏秦簡（貳）. Shanghai: Shanghai cishu chubanshe, December 2011.'
+  witness: The bamboo slips themselves.
+  original: 投除之述(術)曰：半其袤，以廣、高乘之，即成尺數也。193(0977)
+  translation: "Method for the ramp (chu): halve its length, multiply by the width and the height, and that is the number of chi."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: volume of a right triangular prism Checked in Lean (OldestOpen.Listed.r3u16.c05_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c05
+  resolution: OldestOpen.Listed.r3u16.c05_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Ramp modelled as a wedge with sections shrinking in length. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same formula; solids modelled differently (main RSol/DSol in R x Pt, blind convex hull/explicit sets in Fin 3 -> R); bridging the measures is heavy, left (R11). A fresh independent statement is still needed.'

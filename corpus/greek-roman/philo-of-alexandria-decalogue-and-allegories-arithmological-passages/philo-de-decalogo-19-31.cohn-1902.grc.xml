@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+
+    <fileDesc>
+<titleStmt><title xml:lang="lat">De decalogo</title>
+  <author xml:lang="lat">Philo Judaeus</author>
+<editor>Leopold Cohn</editor>
+  <funder>European Social Fund Saxony</funder>
+  <principal>Gregory Crane</principal>
+  <respStmt>
+    <persName xml:id="DDD">Digital Divide Data</persName>
+    <resp>Corrected and encoded the text</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Gregory Crane</persName>
+    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Matt Munson</persName>
+    <resp>Project Manager (University of Leipzig)</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Annette Geßner</persName>
+    <resp>Project Assistant (University of Leipzig)</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Thibault Clérice</persName>
+    <resp>Lead Developer (University of Leipzig)</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Bruce Robertson</persName>
+    <resp>Technical Advisor</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Greta Franzini</persName>
+    <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Frederik Baumgardt</persName>
+    <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+  </respStmt>
+  <respStmt>
+    <persName>Simona Stoyanova</persName>
+    <resp>Project Manager (University of Leipzig), 2015</resp>
+    <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+  </respStmt>
+      </titleStmt>
+      <publicationStmt>
+<authority>University of Leipzig</authority>
+<idno type="filename">tlg0018.tlg023.1st1K-grc1.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+License</licence>
+</availability>
+<date>2014</date>
+<publisher>University of Leipzig</publisher>
+<pubPlace>Germany</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+  <title xml:lang="lat">Philonis Alexandrini Opera Quae Supersunt</title>
+<editor>
+<persName>
+  <name>Leopold Cohn</name>
+</persName>
+</editor>
+ <author xml:lang="lat">Philo Judaeus</author>
+<imprint>
+  <publisher>Reimer</publisher>
+  <pubPlace>Berlin</pubPlace>
+<date>1902</date>
+</imprint>
+<biblScope unit="volume">4</biblScope>
+</monogr>
+  <ref target="https://babel.hathitrust.org/cgi/pt?id=hvd.32044052757820;view=2up;seq=314">Hathi Trust</ref>
+</biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<p>Text encoded in accordance with the latest EpiDoc standards (January 2014) </p>
+    <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+    </encodingDesc>
+<profileDesc>
+ <abstract>
+  <p>
+   There are few complex symbols which do not have a Unicode equivalent. We used <foreign xml:lang="abbr">ABBREV</foreign>
+  </p>
+ </abstract>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Gregory Crane" when="2023-08-01">Original text was generated with OCR in 2013 and many errors had crept in. GRC, through manual and automated methods, made more than 114 corrections. Markup was also refined and changed throughout.</change>
+<change who="Lia H" when="2018-01-16">updated teiHeader</change>
+</revisionDesc>
+</teiHeader>
+  <!-- Oldest Open excerpt: Philo, De decalogo sections 19-31 (Cohn), copied verbatim from First1KGreek data/tlg0018/tlg023/tlg0018.tlg023.1st1K-grc1.xml with its teiHeader; only the section divs outside this range were omitted. -->
+<text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" xml:lang="grc">
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="19">
+<p>τοὺς μὲν οὖν αὐτοπροσώπως θεσπισθέντας δι’ αὐτοῦ μόνου
+συμβέβηκε καὶ νόμους εἶναι καὶ νόμων τῶν ἐν μέρει κεφάλαια, τοὺς δὲ  διὰ τοῦ προφήτου πάντας ἐπ’ ἐκείνους ἀναφέρεσθαι. <milestone unit="altref" n="6"/><lb n="20"/>
+</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="20">
+<p> λέξω δ’, ὡς
+ἂν οἷός τε ὦ, περὶ ἑκατέρων καὶ πρότερόν γε τῶν κεφαλαιωδεστέρων·
+<note xml:lang="mul" type="footnote">
+<lb/>1 ἡμέρων oin. Arm ἵν᾿ M : ἵνα ceteri ἐὰν om. M
+<lb/>2 ἐν om. G δίψη Η (v) 3.
+<lb/>4 ἀνευρίσκωσιν ἀπαυτοματισθέντων transp. H (Turn.) 
+<lb/>4 μάνα H 4.
+<lb/>5 προσόψιμα Η
+<lb/>5 pr. δὲ] τε Richt. ἀπ’ secludendum putavit Mang. ὀρτυγομήτρας codd. (cf. Exod. 16,13): ὀρτυγομητρῶν Mang. alt. δὲ] μὲν Η
+<lb/>6 τὸ om. M δὲ om. M
+<lb/>7 θαυμάζωσιν εἰ λόγια θεοῦ συμβέβηκεν εἶναι τοὺς νόμους M Arm : θαυμάζωσι Νεῖλον μηδ’ εἰ συμβέβηκεν εἶναι θεοῦ τοὺς νόμους ceteri (v) τοὺς νόμους corr. ex τοῖς νόμοις Η post νόμους add. ἀμφιγνοῶσιν mg. H2 (v)
+<lb/>9 ἀφθονίαν — εὖ ζῆν (10) om. M
+<lb/>10 ἀφορμὰς] ἀφθονίας Α
+<lb/>11 post ζῆν add. καὶ ὡς εἰκὸς Η et mg. P2 (v)
+<lb/>13 αἴτιαι corr. in αἰτίαι F περὶ om. M
+<lb/>14 οἶδεν ὁ θεὸς M: θεὸς οἶδε ceteri (v) δ’ ἅπερ M: δὲ ἃ cetori (Turn.)
+<lb/>16 τῶν νόμων] τοὺς νόμους M οὓς] τοὺς M
+<lb/>17 ἑαυτοῦ M: αὑτοῦ G, αὐτοῦ corr. in αὐτοῦ H, αὐτοῦ APF οὐ μόνον G οὓς] τοὺς M
+<lb/>18 τοῦ προφήτου APF μώσεως MAPFH, om. G ὃν] ὃς H ἐκ πάντων M: ἐξ ἀπάντων ceteri (v) ἱεροφάντην M: ὡς ἱεροφαντεῖν ceteri (v)
+<lb/>19 ἐπελέξατο M: εἵλετο ceteri (v) αὐτοπροσώπους Α 
+<lb/>20 pr. καὶ om. Arm
+<lb/>22 περὶ MF: καὶ περὶ ceteri (v) post γε add. περὶ Arm</note>  
+
+<pb n="v.4.p.273"/>
+ὧν εὐθέως ἄξιον θαυμάσαι τὸν ἀριθμὸν δεκάδι τῇ παντελείᾳ περατουμένων,
+ἣ πάσας μὲν ἀριθμῶν διαφορὰς ἀρτίων καὶ περιττῶν καὶ ἀρτιοπερίττων,
+ἀρτίων μὲν δυοῖν, περιττῶν δὲ τριῶν, ἀρτιοπερίττων δὲ πέντε,
+πάσας δὲ λόγων τῶν ἐν ἀριθμοῖς πολυπλασίων καὶ ἐπιμερῶν καὶ ὑποεπιμερῶν
+<lb n="5"/> περιέχει, πάσας δ’ ἀναλογίας,</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="21">
+<p>τήν τε ἀριθμητικήν, ἣ τῷ ἰσαρίθμῳ ὑπερέχει καὶ ὑπερέχεται, οἷον ἐπὶ τοῦ ἓν καὶ δύο καὶ τρία,
+καὶ τὴν γεωμετρικήν, καθ’ ἣν οἷος ὁ λόγος πρὸς τὸν πρῶτον τοῦ
+δευτέρου, τοιοῦτος καὶ ὁ πρὸς τὸν δεύτερον τοῦ τρίτου, ὡς ἔχει ἐπὶ
+τοῦ ἓν καὶ δύο καὶ τέσσαρα, ἔν τε διπλασίοις καὶ τριπλασίοις καὶ συνόλως
+<lb n="10"/> πολυπλασίοις καὶ πάλιν ἐν ἡμιολίοις καὶ ἐπιτρίτοις καὶ τοῖς παραπλησίοις,
+ἔτι μέντοι καὶ τὴν ἁρμονικήν, καθ’ ἣν ὁ μέσος τῶν ἄκρων τῷ ἴσῳ
+μορίῳ ὑπερέχει τε καὶ ὑπερέχεται, ὡς ἔχει ἐπὶ τοῦ τρίτου καὶ τετάρτου
+καὶ ἕκτου.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="22">
+<p>περιέχει δὲ ἡ δεκὰς καὶ τὰς τῶν τριγώνων καὶ τετραγώνων καὶ τῶν ἄλλων πολυγώνων ἐμφαινομένας ἰδιότητας καὶ τὰς τῶν συμφωνιῶν,
+ τήν τε διὰ τεσσάρων ἐν ἐπιτρίτῳ λόγῳ, τῷ τέσσαρα  <milestone unit="altpage2" n="p. 184 M."/> πρὸς
+<lb n="16"/> τρία, καὶ τὴν διὰ πέντε ἐν ἡμιολίῳ, τῷ τρία πρὸς δύο, καὶ τὴν διὰ
+πασῶν ἐν διπλασίῳ, τῷ δύο πρὸς ἕν, καὶ τὴν δὶς διὰ πασῶν ἐν τετραπλασίῳ,
+τῷ ὀκτὼ πρὸς δύο.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="23">
+<p>παρό μοι δοκοῦσι καὶ οἱ πρῶτοι τὰ ὀνόματα τοῖς πράγμασι θέμενοι — σοφοὶ γὰρ ἦσαν — εἰκότως αὐτὴν
+<lb n="20"/> προσαγορεῦσαι δεκάδα, ὡσανεὶ δεχάδα οὖσαν, παρὰ τὸ δέχεσθαι καὶ
+κεχωρηκέναι τὰ γένη πάντα τῶν ἀριθμῶν καὶ λόγων τῶν κατ’ ἀριθμὸν
+<note xml:lang="mul" type="footnote">
+<lb/>1 εὐθὺς M 1.2 περατουμένων codd.: περαιουμένων Turn., περανουμένων Mang. 
+<lb/>2 ἣ] εἰ M ἀριθμῶν] ἀριθμουμένων AP διαφορὰς ἀρτίων ἀριθμῶν transp. G 2.
+<lb/>3 καὶ ἀρτιοπερίττων om. L (Turn.)
+<lb/>3 δυοῖν ex δυεῖν corr. Η, δυεῖν FG 4.
+<lb/>5 ὑποεπιμερῶν M: ἐπιμορίων ceteri (v)
+<lb/>5 δὲ M, om. Arm ἡ τῷ] τῷ γὰρ Arm 5.
+<lb/>6 τῶν ἰσαρίθμων AP, τῶ ἴσω ἀριθμῶ M
+<lb/>6 ἐπὶ τὸ α' καὶ β' καὶ γ' M 7.
+<lb/>8 πρὸς τὸν πρῶτον τοῦ δευτέρου] τοῦ α' πρὸς τὸν τοῦ β' M 
+<lb/>8 τοιοῦτος om. AP1 ὁ MH: om. ceteri πρὸς τὸν δεύτερον τοῦ τρίτου] τοῦ β' πρὸς τὸν γ' M
+<lb/>9 τοῦ] τὸ F, om. M ἓν καὶ ἓν ὁ εῖς καὶ δύο καὶ τρεῖς καὶ τριάκοντα τέσσαρες M τέτταρα AP 9.
+<lb/>10 καὶ συνόλως πολυπλασίοις MF Arm: om. ceteri
+<lb/>12 post μορίῳ add. καὶ Η (v) ὑπερέχει τε καὶ ὑπερέχεται MF: ὑπερέχεται καὶ ὑπερέχει ceteri (v) τρίτου] α' MG; δευτέρου coni. Christophorson (Mang.), sed cf. de opif. mundi § 110 τετάρτου] δ' M, τέσσαρα G 
+<lb/>13 ἕκτου] ς' M, ἐς G ἕκτου καὶ τετάρτου καὶ τρίτου transp. Arm τῶν H: om. ceteri
+<lb/>15 τεττάρων FH ἐν om. APF τῷ] τοῦ G δ' M 15.
+<lb/>16 πρὸς τὸν τρία G
+<lb/>16 γ' M γ' M β' M 
+<lb/>17 β' M α' M δὶς καὶ διὰ Η
+<lb/>18 τῶ] τὰ Η η' M β M
+<lb/>20 ὡσανεὶ] οἱονεὶ Ἀρ’
+<lb/>21 συγκεχωρηκέναι Turn. τὰ γένη τῶν ἀριθμῶν πάντα καὶ κεχωρηκέναι transp. M πάντα τὰ γένη transp. AP λόγους M ἀριθμῶν corr. in ἀριθμὸν AFH</note>  
+
+<pb n="v.4.p.274"/>
+</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="24">
+<p> καὶ ἀναλογιῶν ἁρμονιῶν τε αὖ καὶ συμφωνιῶν. <milestone unit="altref" n="7"/> τὴν μέντοι δεκάδα
+πρὸς τοῖς εἰρημένοις καὶ διὰ ταῦτα εἰκότως ἄν τις θαυμάσειε περιέχουσαν
+τήν τε ἀδιάστατον φύσιν καὶ τὴν διαστηματικήν· ἡ μὲν οὖν
+ἀδιάστατος τάττεται κατὰ σημεῖον μόνον, ἡ δὲ διαστηματικὴ κατὰ τρεῖς
+ ἰδέας γραμμῆς καὶ ἐπιφανείας καὶ στερεοῦ·</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="25">
+<p>τὸ μὲν γὰρ δυσὶ σημείοις <lb n="5"/>
+περατούμενόν ἐστι γραμμή, τὸ δ’ ἐπὶ δύο διαστατὸν ἐπιφάνεια, ῥυείσης
+ἐπὶ πλάτος γραμμῆς, τὸ δ’ ἐπὶ τρία στερεόν, μήκους καὶ πλάτους βάθος
+προσλαβόντων, ἐφ’ ὧν ἵσταται ἡ φύσις· πλείους γὰρ τριῶν διαστάσεις
+ οὐκ ἐγέννησεν.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="26">
+<p>ἀρχέτυποι δὲ τούτων ἀριθμοὶ τοῦ μὲν ἀδιαστάτου
+σημείου τὸ ἕν, τῆς δὲ γραμμῆς τὰ δύο, καὶ ἐπιφανείας μὲν τρία, <lb n="10"/>
+στερεοῦ δὲ τέσσαρα, ὧν ἡ σύνθεσις ἑνὸς καὶ δυοῖν καὶ τριῶν καὶ
+τεσσάρων ἀποτελεῖ δεκάδα παραφαίνουσαν τοῖς ὁρατικοῖς καὶ ἕτερα
+ κάλλη·</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="27">
+<p>σχεδὸν γὰρ ἡ ἀπειρία τῶν ἀριθμῶν ταύτῃ μετρεῖται, διότι οἱ
+συστήσαντες αὐτὴν ὅροι τέσσαρές εἰσιν, ἓν καὶ δύο καὶ τρία καὶ τέτταρα,
+οἱ δ’ ἴσοι ὅροι ἑκατοντάδα γεννῶσιν ἐκ δεκάδων — δέκα γὰρ καὶ <lb n="15"/>
+εἴκοσι καὶ τριάκοντα καὶ τεσσαράκοντα γίνονται ἑκατόν —, ὁμοίως δὲ
+καὶ χιλιάδα ἐξ ἑκατοντάδων καὶ μυριάδα ἐκ χιλιάδων, μονὰς δὲ καὶ
+ δεκὰς καὶ ἑκατοντὰς καὶ χιλιὰς τέσσαρες ὅροι οἱ δεκάδα γεννῶντες·</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="28">
+<p>ἥτις
+δίχα τῶν πρόσθεν εἰρημένων καὶ ἑτέρας ἀριθμῶν ἐμφαίνει διαφοράς,
+τόν τε πρῶτον κόσμον, ὃς μονάδι μόνῃ μετρεῖται, οὗ παράδειγμα ὁ <lb n="20"/>
+τρεῖς, ὁ πέντε, ὁ ἑπτά, καὶ τὸν τετράγωνον, τὸν τέσσαρα, τὸν ἰσάκις
+ἴσον, καὶ μὲν δὴ τὸν κύβον, τὸν ὀκτώ, ὅς ἐστιν ἰσάκις ἴσος ἰσάκις,
+καὶ τὸν τέλειον, τὸν ἕξ, ἰσούμενον τοῖς ἑαυτοῦ μέρεσι, τρισὶ καὶ δυσὶ
+<note xml:lang="mul" type="footnote">
+<lb/>2 εἰκότως ἄν τις M: ἄν τις εἰκότως ceteri (v) θαυμάσειε MAP: θαυμάσαι FGH 
+<lb/>5 γραμμὴν καὶ ἐπιφάνειαν καὶ στερεόν coni. Mang. γὰρ om. F
+<lb/>6 δ’ AP: δὲ ceteri
+<lb/>7 δὲ Μ τρεῖς M βάθους MII, Λαὶ βάθος AP β' α' βάθους πλάτους Η
+<lb/>8 ἡ om. GH (v)
+<lb/>10 γ' M
+<lb/>11 δ' M α' M δυεῖν GH, β' M γ' M
+<lb/>12 τεττάρων APF, δ' M ἀποτελεῖ δεκάδα — τέτταρα (14) om. M ὁρατικοῖς APFG: ὁρατοῖς Η (Turn.) 
+<lb/>13 μετρεῖται] περατοῦται vel περαίνεται coni. Mang.
+<lb/>14 ἓν καὶ δύο καὶ τρία καὶ τέτταρα G: ἑνὸς καὶ δυοῖν δυεῖν 11) καὶ τριῶν καὶ τεττάρων APFH (v)
+<lb/>15 δ’ M: δὲ ceteri 15.
+<lb/>16 ι' γὰρ καὶ κ' G, δεκάδα γὰρ καὶ εἰκοσάδα M
+<lb/>16 λ' MG μ' MG γίνονται F: γίνεται MG, γεννῶσιν H (v), om. AP ρ' MAP 
+<lb/>18 δ' M δεκάδα] ι' M
+<lb/>20 κόσμον M: om. ceteri (v) ὃς] ὡς F μόνη MAPFG: μόνον Η (v) μετρεῖται μόνη transp. G
+<lb/>21 τρεῖς FH, γ' M: τρία APG (Mang.) ε' M ζ' M τέσσαρα APG, δ' M: τέταρτον FH (v)
+<lb/>22 τὸν κύβον .M: τὸν om. ceteri (v) ὀκτώ FG, η' M: ὄγδοον G mg. P (v), αὐτώ (sic) Α, αὐτόν P pr. ἰσάκις om. M
+<lb/>23 τὸν ἐξισούμενον M αὐτοῦ MF γ' καὶ β' καὶ α' M</note>  
+
+<pb n="v.4.p.275"/>
+ καὶ ἑνί. </p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="29">
+<p><milestone unit="altref" n="8"/>  <milestone unit="altpage2" n="p. 185 M."/> τί δὲ δεῖ καταλέγεσθαι τὰς δεκάδος ἀρετὰς ἀπείρους τὸ πλῆθος, πάρεργον ποιουμένους ἔργον μέγιστον, ὃ καθ’ αὑτὸ συμβέβηκεν
+αὐταρκεστάτην εἶναι ὑπόθεσιν τοῖς περὶ τὰ μαθήματα διατρίβουσι; τὰς
+μὲν οὖν ἄλλας ὑπερθετέον, μιᾶς δ’ οὐκ ἄτοπον ἴσως ἐπιμνησθῆναι
+<lb n="5"/> δείγματος ἕνεκα.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="30">
+<p>τὰς γὰρ ἐν τῇ φύσει λεγομένας κατηγορίας δέκα μόνας εἶναί φασιν οἱ ἐνδιατρίβοντες τοῖς τῆς φιλοσοφίας δόγμασιν·
+οὐσίαν, ποιόν, ποσόν, πρός τι, ποιεῖν, πάσχειν, ἔχειν, κεῖσθαι, τὰ ὧν
+οὐκ ἄνευ <add>πάντα</add>, χρόνον καὶ τόπον.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg023.1st1K-grc1" subtype="section" n="31">
+<p>οὐδὲν γάρ ἐστι τούτων ἀμέτοχον· οἷον ἐγὼ μετέχω μὲν οὐσίας δανεισάμενος ἀφ’ ἑκάστου τῶν στοιχείων,
+<lb n="10"/> ἐξ ὧν ἀπετελέσθη ὅδε ὁ κόσμος, γῆς καὶ ὕδατος καὶ ἀέρος καὶ πυρός,
+τὰ πρὸς τὴν ἐμὴν σύστασιν αὐταρκέστατα· μετέχω δὲ καὶ ποιότητος,
+καθ’ ἣν ἄνθρωπός εἰμι, καὶ ποσότητος, ᾗ πηλίκος· γίνομαι δὲ καὶ
+πρός τι, ὅταν μου πρὸς δεξιοῖς τις ἢ πρὸς εὐωνύμοις ᾖ· ἀλλὰ καὶ
+ποιῶ, τρίβων τι ἢ κείρων, καὶ πάσχω, κειρόμενος ἢ τριβόμενος ὑφ’
+<lb n="15"/> ἑτέρων· κἀν τῷ ἔχειν ἐξετάζομαι, ἢ περιβεβλημένος ἢ ὡπλισμένος, κἀν
+τῷ κεῖσθαι, σχεδόν τι καθεζόμενος ἢ κατακεκλιμένος· εἰμὶ δὲ πάντως
+κἀν τόπῳ καὶ χρόνῳ, τῶν προειρημένων οὐδενὸς δυναμένου χωρὶς
+ἀμφοῖν ὑφίστασθαι.</p>
+</div>
+</div>  </body>   </text> </TEI>   

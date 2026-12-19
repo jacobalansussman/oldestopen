@@ -1,0 +1,46 @@
+id: euclid-data-prop62
+title: If two lines have a given ratio, a figure given in form is on one and a parallelogram in a given angle on the other, with a given ratio between them, is the parallelogram given in form?
+statement: For a rectilinear figure F with corners V, two similar copies of F, and non-degenerate parallelograms ABD, A'B'D' in equal angles, if side V k V(k+1) of each copy has equal ratio to AB, A'B' and figure:parallelogram ratios are equal, then AB:AD = A'B':A'D'.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-data). Dated with Euclid (fl. c. 300 BCE under Ptolemy I).
+source:
+  text: euclid-data
+  author: Euclid
+  work: Euclid, Data
+  locus: Data prop. 62 (Menge 1896)
+  citation: "Euclid, Data, Data prop. 62 (Menge 1896). Edition named in the catalog: Menge, H. (ed.) Data cum commentario Marini et scholiis antiquis. Euclidis opera omnia vol. VI. Leipzig: Teubner, 1896. Read in data.menge-1896.grc.xml."
+  witness: Byzantine manuscripts, transmitted with the commentary (introduction) of Marinus of Neapolis (5th century CE). Pappus (c. 320 CE) describes the work in Collection VII; his description shows a different distribution of the propositions from the surviving text.
+  original: |-
+    Ἐὰν δύο εὐθεῖαι πρὸς ἀλλήλας λόγον ἔχωσι δεδο-
+    μένον καὶ ἀναγραφῇ ἀπὸ μὲν τῆς μιᾶς δεδομένον τῷ
+    εἴδει εἶδος, ἀπὸ δὲ τῆς ἑτέρας χωρίον παραλληλό-
+
+     γραμμον ἐν δεδομένῃ γωνίᾳ, ἔχῃ δὲ τὸ εἶδος πρὸς
+    1. ΑΖΒ] ΑΖΓΒ Vat., Γ add. m. 2 v. εἶδος] om. b. 3.
+    ΖB ἄρα b. 4. ἐπειδή – 5. ὑπόκειται] om. b. 5. τῷ] τοῦ b.
+    11. ἐστιν v. ἔστιν v. 13. ΛΓΚ] Γ add. m. 2 Vat.; ΑΓΚ b.
+    ἐστιν δοθεῖσα b. ἔστιν Pv. ὑπὸ τῶν b. 14. δο-
+    θεῖσα γωνία b. γάρ ἐστι b. ὑπό τῶν BΓΚ b. λοιπὴ
+
+     [pb 114]
+    τὸ παραλληλόγραμμον λόγον δεδομένον, δέδοται παρ-
+    αλληλόγραμμον τῷ εἴδει.
+  translation: If two straight lines have to one another a given ratio, and on the one a figure given in form be described, and on the other a parallelogrammic area in a given angle, and the figure have to the parallelogram a given ratio, the parallelogram is given in form.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Data, Data prop. 62 (Menge 1896)). Checked in Lean (OldestOpen.Listed.r2u03.c31_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u03.c31
+  resolution: OldestOpen.Listed.r2u03.c31_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Given' is read as determined by the data: two configurations that agree in everything called given agree in the conclusion. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main's line carrying the figure was the image of an arbitrary segment not tied to F (R3); now V must be F's corners. Equivalence needs similar-copy fact. A fresh independent statement is still needed."

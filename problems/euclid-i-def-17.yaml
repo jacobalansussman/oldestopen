@@ -1,0 +1,48 @@
+id: euclid-i-def-17
+title: "Does a diameter bisect the circle?"
+statement: |
+  Every diameter bisects the circle. For any circle with centre c and radius r > 0, taken as the plane figure (the
+  closed disc), and any diameter pq (a straight line through the centre whose ends p and q lie on the circumference,
+  with c between them), the two parts of the disc lying strictly on either side of the line pq have equal area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Definition 17"
+  citation: "Euclid, Elements I, Definition 17. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Definition 17, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 154."
+  witness: null
+  original: |
+    διάμετρος δὲ τοῦ κύκλου ἐστὶν εὐθεῖά τις διὰ τοῦ κέντρου ἠγμένη καὶ περατουμένη ἐφʼ ἑκάτερα τὰ μέρη ὑπὸ τῆς τοῦ κύκλου περιφερείας, ἥτις καὶ δίχα τέμνει τὸν κύκλον.
+  translation: |
+    A diameter of the circle is any straight line drawn through the centre and terminated in both directions by the circumference of the circle, and such a straight line also bisects the circle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    Only the closing relative clause, ἥτις καὶ δίχα τέμνει τὸν κύκλον, is an assertion; the rest of the definition
+    says what a diameter is and supplies the hypotheses. Proclus (In Eucl. 157.4-11 Friedlein) treats the clause as
+    an addition at the end and says Thales first proved it. δίχα τέμνειν is Euclid's fixed term for bisecting (I.9,
+    I.10), and 'the circle' is the plane figure of Def. 15, not its circumference.
+status: "true"
+proof:
+  citation: "Proclus, In primum Euclidis Elementorum librum commentarii, ed. G. Friedlein (Leipzig: Teubner, 1873), 157.10-158.2: a proof by superposition, with the report that Thales first proved it."
+  year: null
+  note: |
+    Euclid states the clause without proof. Proclus wrote in the 5th century CE; the year of the commentary is not
+    known. His argument applies one half of the circle to the other, the same superposition step as in I.4. The Lean
+    proof uses the point reflection through the centre, which preserves area, maps the disc onto itself and swaps
+    the two sides of every line through the centre.
+lean:
+  statement: OldestOpen.Euclid.BookI.Def17
+  resolution: OldestOpen.Euclid.BookI.Def17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  'Bisects' is formalized as equal area of the two open half-discs; the diameter itself has zero area, so open or
+  closed halves give the same result. The stronger form, that the two halves are congruent, is also proved in Lean
+  (Def17_congruent). Heiberg prints the clause without brackets.

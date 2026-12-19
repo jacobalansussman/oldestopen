@@ -1,0 +1,52 @@
+id: hero-geometrica-24-26-rule
+title: Is the diameter of the circle inscribed in a right triangle the sum of the legs less the hypotenuse, and also four times the area over the perimeter?
+statement: For every right triangle and its inscribed circle (disk in the triangle, circle meeting each side), the diameter equals the legs' sum minus the hypotenuse and equals 4·area/(sum of the three sides).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 24.26-27 (p. 432)
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.26-27 (p. 432). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: |-
+    Es sei ein rechtwink-
+      liges Dreieck, und es habe
+      die Kathete = 6 Fuß, die
+      Grundlinie = 8 Fuß, die
+      so Hypotenuse=10Fuß,und  °
+      es sei ein Kreis einge-
+      schrieben; zu finden dessen
+      Durchmesser. Ich mache
+      so: Kathete + Grundlinie
+      35 — 14 Fuß, 14 — 10 der
+      Hypotenuse = 4 Fuß; es
+      sei der Durchmesser des  Fig. 41.
+
+      Kreises = 4 Fuß.
+      Auch auf andere Weise wiederum  den Durchmesser  des 27
+      so eingeschriebenen  Kreises  zu  finden.  Ich mache so:  der
+      Flächeninhalt des Dreiecks ist = 24 Fuß, 4 >< 24 = 96 Fuß.
+      Addiere dann die 3 Seiten des Dreiecks; gibt zusammen
+      24 Fuß. Dann j; »« 96 — 4 Fuß; es sei der Durchmesser
+      des Kreises = 4 Fuß.
+  translation: "Let there be a right-angled triangle with perpendicular 6 feet, base 8 feet, hypotenuse 10 feet, and let a circle be inscribed; to find its diameter. I do thus: perpendicular + base = 14 feet, 14 − 10 of the hypotenuse = 4 feet; let the diameter be 4 feet. Also in another way to find the diameter of the circle so inscribed: the area is 24 feet, 4 × 24 = 96; add the 3 sides, 24; 96 : 24 = 4 feet."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: inradius r = area/s; for right triangles r = (a + b - c)/2 Checked in Lean (OldestOpen.Listed.r3u52.c35_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c35
+  resolution: OldestOpen.Listed.r3u52.c35_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The cited words concern a right triangle (6, 8, 10); both methods stated for every right triangle. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u52.c35_equiv)."

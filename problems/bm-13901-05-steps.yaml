@@ -1,0 +1,58 @@
+id: bm-13901-05-steps
+title: "Are the computations in the procedure of problem 5 right?"
+statement: |
+  Each value stated in the procedure of problem 5 is right: (1) a third of 1 added to 1 is 1;20 (1 + 1/3 × 1 = 4/3);
+  (2) half of 1;20 is 0;40 (1/2 × 4/3 = 2/3); (3) 0;40 × 0;40 = 0;26 40 (4/9); (4) 0;26 40 + 0;55 = 1;21 40 (4/9 +
+  11/12 = 49/36); (5) 1;10 is the square-side of 1;21 40 ((7/6)² = 49/36 and 7/6 ≥ 0); (6) 1;10 − 0;40 = 0;30 (7/6 −
+  2/3 = 1/2).
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 5, obv. i 25-29"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 25-29 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 25. [... ta-ša]-⸢ka-an⸣ ša-lu-uš-ti
+    o i 26. [...] tu-ṣa-ab 1.20 BA-šu 40
+    o i 27. [... a]-na 55 tu-ṣa-ab-ma
+    o i 28. [... ša tu]-uš-ta-ki-lu-ma ŠA₃ 1.10
+    o i 29. [... mi]-⸢it⸣-har-tum
+  translation: |
+    You put down [1, the projection]. You add a third of [1, the projection to 1]: 1;20. [You combine] its half,
+    0;40, [and 0;40]. You add 0;26 40 to 0;55 and [1;21 40 squares 1;10. Take away 0;40 that you] combined from the
+    middle of 1;10 and the square-side is 0;30].
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Each equality is the natural reading of the procedure's idioms (combine = multiply, 'A squares B' = B is the
+    square-side of A, take away from the middle = subtract). Several values are restorations forced by the
+    arithmetic.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P05Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    All six relations are exact rational identities. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P05Steps
+  resolution: OldestOpen.BM13901.P05Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Preserved: 'a third', 1.20, 'its half 40', 55, 'from the middle of 1.10'
+  and 'square-side'. Restored: the operand 1 of step 1, 0;26 40 (in the lost part of obv. i 27, though Robson's
+  translation prints it without brackets), 1;21 40, the square-side claim, the 0;40 taken away and the final 0;30.
+  The arithmetic forces every restored value.

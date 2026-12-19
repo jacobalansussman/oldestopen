@@ -1,0 +1,74 @@
+id: hero-geometrica-22-13
+title: Do Hero's summary rules for triangles, quadrilaterals, regular polygons and the circle hold?
+statement: "The summary rules all hold: equilateral triangle area = s^2*13/30 and height = sqrt(s^2-(s/2)^2); triangle area = base*height/2; square and oblong area and diagonal; regular 5..12-gon areas side^2 times 5/3, 13/5, 43/12, 29/6, 51/8, 15/2 and 38/5 (38/5 the closer), 66/7, 45/4; circle area d^2*11/14 = C^2*7/88 = (d/2)(C/2), C = 3d+d/7 = 22d/7, d = (d+C)*7/29; semicircle area d^2*11/28 = C'^2*7/44, arc C' = 22d/14, d = 14C'/22, C' = sqrt(area*44/7), d = sqrt(area*28/11) (refuted: C = 22d/7 is false)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …
+source:
+  text: hero-geometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Geometrica
+  locus: 22.13-24 (p. 392-398)
+  citation: "Hero of Alexandria (attributed), Geometrica, 22.13-24 (p. 392-398). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24).
+  original: "Den Flächeninhalt eines gleichseitigen Dreiecks zu finden.  e»
+
+
+    \ Seite X Seite, dies >< 13, davon ;; sei der Flücheninhalt.
+
+
+    \  0
+
+    \ ysıs] corr. ex 5 VB.
+
+    \ 7 mii$ox 3] S, mo s^ V.
+
+    \ 8 9] post ras. 1 litt. S, 2? V.
+
+    \  2 nal zAdvog] corruptum, zoóog «' Hultsch.  9 vovrov]|
+
+    \ SV, vo?ro Hultsch.  dt] S, om. V.  4 zÀcvog] V, mAatovg
+
+    \ S. vo)rov Ói| scripsi, z«0r« uiv SV, ro?vo uiv Hultsch.
+
+    \ 6 záyog] X S, om. V.  7 zoóóg «] om. V.  Tosvov] SV,
+
+    \ rovro Hultsch.  9 \"IrcAw&v] -v-e corr. in scrib. S.
+
+    \f=== page 426 ===
+
+    \  394  HERONIS
+
+
+    \  Tác Déosoo vo [' EP’ Eavro‘ UpsrAov And TÜV Gvv-
+
+    \  «y90£vrov xoi vv xcvcAsupbüévvov Molsı MÄEVORV TE-
+
+    \  ro«ycvixáv: é6vo 17) x&96c0g.
+
+    \  \"Eàv Óó& Enriowusv AAov vgvyóvov TO Eußad …"
+  translation: "To find the area of an equilateral triangle: side × side, this × 13, a thirtieth of it is the area. And again another way: side × side, take a quarter, from the rest the square root; this is the height ... If we seek the area of any other triangle, do always base × height, half of it is the area. To find the area of an equilateral quadrilateral: side × side; if you want the diagonal, take 2 × the area, its square root. Of an oblong: side × side; the diagonal: the sum of the squares of each side, its square root. Pentagon: side × side, × 5, a third of it. Hexagon: side × side, × 13, a fifth. Heptagon: × 43, a twelfth. Octagon: × 29, a sixth. Nonagon: × 51, an eighth. Decagon: × 15, half of it; and again otherwise × 38, a fifth. Hendecagon: × 66, a seventh. Dodecagon: × 45, a quarter. Circle from the diameter: diameter squared × 11, a fourteenth. Circumference: triple the diameter and add a seventh of the diameter; or diameter × 22, a seventh. Area from the circumference: circumference squared × 7, an eighty-eighth. From diameter and circumference: ... a quarter. Diameter from the circumference: × 7, a twenty-second."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: approximation: polygon and circle rules (first reader: mixes exact rules (triangle, diagonals) with approximations (polygons, pi = 22/7)) Checked in Lean (OldestOpen.Listed.r3u52.c30_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u52.c30
+  resolution: OldestOpen.Listed.r3u52.c30_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The hexagon and nonagon fractions are damaged in our copy; read as 13/5 and 51/8 (Hero's known values). The regular-polygon clauses are stated but not decided; the conjunction fails on the circumference clause. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main lacked the semicircle rules (it read 'diameter = 14/22 periphery' as a full-circle rule) and the 'more accurate' clause; blind lacked the d*C/4 area and semicircle rules; equilateral 'other way' gives the height (R10). A fresh independent statement is still needed."

@@ -1,0 +1,32 @@
+id: "han-sifen-li-constants-saturn-steps"
+title: "Working: Constants of Saturn: zhoulu 9096, rilu 9415, months 12 rem 138637/172824, new-moon day 54 rem 348 …"
+statement: "Each of these steps, as the text states it, holds: (1) 月法 [19*9096 = 172824]; (2) 日度法 [4*9096 = 36384]; (3) 合積月 月餘 [235*9415 = 12*172824+138637]; (4) 大餘 小餘 [12*27759 = 354*940+348]; (5) 大餘 [354-300 = 54]; (6) 虚分 [940-348 = 592]; (7) 積度 度餘 [(9415-9096)*1461 = 12*36384+29451]."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 274-279"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 274-279. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "土周率九千九十六　日率九千四百一十五　合積¶\n月十二　月餘十三萬八千六百三十七　月法十七¶\n萬二千八百二十四　大餘五十四　小餘三百四十¶\n八　虚分五百九十二　入月日二十三　日餘二千¶\n一百六十三　日度法三萬六千三百八十四　積度¶\n十二　度餘二萬九千四百五十一¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r035_steps_true)."
+  year: null
+  note: "Problem: Constants of Saturn: zhoulu 9096, rilu 9415, months 12 rem 138637/172824, new-moon day 54 rem 348, empty 592, day in month 23 rem 2163/36384, degrees 12 rem 29451."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r035_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r035_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "derivations reconstructed from the rule at ll.254-260 and 312; written column names the constant; for Venus and Mercury degrees = rilu x 1461; day-in-month (入月日) not checked: the ll.309-311 rule gives one day more than the table for Mars, Saturn, Venus, Mercury and a different remainder for Jupiter Listed by one reader in December 2026; the attribution and the status have not been checked independently."

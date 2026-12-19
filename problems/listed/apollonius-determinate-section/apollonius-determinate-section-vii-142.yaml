@@ -1,0 +1,38 @@
+id: apollonius-determinate-section-vii-142
+title: Given ΘΔ, ΔΚ and Λ, to cut ΔΚ at Η so that ΘΗ·ΗΚ has a given ratio to Λ·ΗΔ?
+statement: For Theta, Delta, K in that order on a line, any segment Lambda and any positive ratio, there is a point H strictly between Delta and K, constructible from the data, with (Theta H * H K)/(Lambda * H Delta) equal to the ratio.
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-determinate-section). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-determinate-section
+  author: Apollonius of Perga
+  work: Apollonius of Perga, On Determinate Section (lost)
+  locus: Pappus VII.142 (Hultsch p. 798,11; Heiberg II p. 111,21-26)
+  citation: "Apollonius of Perga, On Determinate Section (lost), Pappus VII.142 (Hultsch p. 798,11; Heiberg II p. 111,21-26). Edition named in the catalog: Jones, A. (ed. and trans.) Pappus of Alexandria, Book 7 of the Collection. New York: Springer, 1986."
+  witness: Pappus, Collection VII (c. 320 CE), with an account of the contents and an extensive set of lemmas.
+  original: |-
+    21  17. Pappus VII, 142 p. 798, 11 sq.:
+    22  [figure: points Θ, Δ, Η, Κ on a straight line; below, a line Λ] Ἀπῆκται ἄρα εἰς διω-
+    23  ρισμένης· δεδομένων τριῶν
+    24  εὐθειῶν τῶν ΘΔ, ΔΚ, Λ
+    25  τεμεῖν τὴν ΔΚ κατὰ τὸ Η καὶ ποιεῖν λόγον τοῦ ὑπὸ
+    26  ΘΗΚ πρὸς τὸ ὑπὸ Λ, ΗΔ ἴσου πρὸς ἴσον.
+  translation: "It is reduced to the Determinate Section: given three straight lines ΘΔ, ΔΚ, Λ, to cut ΔΚ at Η and make the ratio of the rectangle ΘΗ·ΗΚ to the rectangle under Λ and ΗΔ [given]."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: quadratic in the position of Η; solvable by application of areas, subject to a limit"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u22.c46
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. True (the function is decreasing from infinity to 0 on ΔΚ; the root is a quadratic surd), but constructibility was not proved. The words 'ἴσου πρὸς ἴσον' are unclear; read as a given ratio. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". blind assumes a solution exists; the problem has none failing (the ratio runs over all positives on Delta K), so main's outright construction follows R6 A fresh independent statement is still needed."

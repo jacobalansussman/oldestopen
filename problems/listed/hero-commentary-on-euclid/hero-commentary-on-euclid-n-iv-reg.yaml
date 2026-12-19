@@ -1,0 +1,49 @@
+id: hero-commentary-on-euclid-n-iv-reg
+title: Has every equilateral and equiangular figure a centre equidistant from its angles and its sides?
+statement: For every convex equilateral equiangular n-gon (n >= 3, ZMod n indexing) there is a point H strictly on the inner side of every side, equidistant from all vertices, with equal perpendiculars to all sides whose feet lie on the sides.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-commentary-on-euclid). Dated by Hero's floruit (see hero-metrica).
+source:
+  text: hero-commentary-on-euclid
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Commentary on Euclid's Elements (fragments)
+  locus: Curtze p. 152.12-154.10
+  citation: "Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 152.12-154.10. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873. Read in curtze-1899-anaritii-in-decem-libros-priores-elementorum-euclidis.pdf.txt."
+  witness: Quotations in Proclus, Commentary on the First Book of Euclid's Elements (5th century CE); the bulk of the extracts are in the Arabic commentary of an-Nairizi (c. 900), known from the Leiden manuscript (Codex Leidensis 399.1) and from Gerard of Cremona's Latin translation (12th century).
+  original: |-
+    Et postquam iam manifesta sunt ea, que diximus!),
+    et figure omnes sunt demonstrate, ergo non pretermittam,
+    quin faciam figuram, cum qua potest describi circulus
+
+    15 circa figuram equalium laterum et equalium angulorum
+    aut intra eam, et ad hoc declarandum premittam proposi-
+    tionem. Dicam ergo: Intra omnem figuram equalium
+    laterum et angulorum, quam recte continent linee,
+    est punctum, a quo omnes linee recte ad angulos
+
+    ?0figure protracte sunt equales; et hoc punctum
+    figure plurium angulorum est centrum, et centrum
+    circuli descripti circa eam et descripti intra
+    ipsam. Exempli causa ponam figuram abgdez, et ponam,
+    ut eius latera sunt equalia et anguli equales: dico igitur,
+
+    25 quod intra figura …
+  translation: "Within every figure of equal sides and equal angles contained by straight lines there is a point from which all straight lines drawn to the angles are equal; this point is the centre of the figure and the centre of the circle described about it and of the circle described within it. Take abgdez with equal sides and angles: within it is a point from which all lines to the angles are equal and all perpendiculars to the sides are equal."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hero of Alexandria, Commentary on Euclid's Elements (fragments), Curtze p. 152.12-154.10).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u06.c29
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved: Hero argues by bisecting successive angles, which would mean a long induction around the polygon in Lean. Left unproved. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content in different polygon encodings (ZMod n vs Fin (n+3), centre inside each side vs in the interior of the hull); translation not built. A fresh independent statement is still needed.'

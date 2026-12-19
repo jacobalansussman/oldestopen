@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Eclogarum Liber</title>                
+                <author>Ausonius, Decimus Magnus</author>
+               <editor>Hugh G. Evelyn-White</editor>
+               <sponsor>Perseus Project, Tufts University</sponsor>
+               <principal>Gregory Crane</principal>
+               <respStmt>
+                  <resp>Prepared under the supervision of</resp>
+                  <name>Bridget Almas</name>
+                  <name>Lisa Cerrato</name>
+                  <name>Rashmi Singhal</name>
+               </respStmt>
+               <funder n="org:Mellon">The Mellon Foundation</funder>
+            </titleStmt>
+           <publicationStmt>
+              <publisher>Trustees of Tufts University</publisher>
+              <pubPlace>Medford, MA</pubPlace>
+              <authority>Perseus Project</authority>
+              <date type="release">2011-07-09</date>
+           </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                   <monogr>
+                      <title>Ausonius</title>
+                      <author>Ausonius, Decimus Magnus</author>
+                      <editor>Hugh G. Evelyn-White</editor>
+                      <imprint>
+                         <publisher>William Heinemann Ltd.; Harvard University Press</publisher>
+                         <pubPlace>London; Cambridge, Massachusetts</pubPlace>
+                         <date>1919</date>
+                      </imprint>
+                      <biblScope unit="volume">1</biblScope>
+                   </monogr>
+                   <series>
+                      <title>Loeb Classical Library</title>
+                   </series>
+                    <ref target="https://archive.org/stream/deciausonius01ausouoft#page/208/mode/2up">Internet Archive</ref>
+                </biblStruct>
+         </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="line"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:l[@n='$2'])">
+               <p>This pointer pattern extracts line</p>
+            </cRefPattern>
+            <cRefPattern n="poem"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts poem and line</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="card"/>
+         </refsDecl>
+            <refsDecl xml:id="CTS">
+              <citeStructure match="/TEI/text/body" use="@xml:base">
+                <citeStructure unit="poem" delim=":" match="div/div[@subtype='poem']" use="@n" n="chunk">
+                  <citeStructure unit="line" delim="." match="l" use="@n"/>
+                </citeStructure>
+              </citeStructure>
+            </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="lat">Latin</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="2015-12-07" who="Thibault Clérice">Epidoc and CTS. URN updated accordingly</change>
+      </revisionDesc>
+   </teiHeader>
+<!-- Excerpt for Oldest Open (hesiod-fragment-lifespans-crow-to-nymphs): Ausonius, Eclogarum liber, poem 5 'De aetatibus animantium. Hesiodion' (17 lines), a Latin version of the Hesiodic chain of lifespans (man 96 years; crow nine times; stag four crows; raven three stags; phoenix nine ravens; the Hamadryad nymphs ten phoenixes), with an added close on the planetary periods and the great year. Latin text of H. G. Evelyn-White, Ausonius, vol. I (Loeb Classical Library, 1919). Copied verbatim from PerseusDL canonical-latinLit data/stoa0045/stoa007/stoa0045.stoa007.perseus-lat2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div (whose opening tag spans source lines 89-91) are copied from source lines 87-91, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. The stray '1' after 'aevi,' in line 10 is a footnote marker carried over from the printed page. -->
+    <text xml:lang="lat">
+        <body xml:base="urn:cts:latinLit:stoa0045.stoa007.perseus-lat2">
+         <div
+              xml:lang="lat"
+              type="edition">            
+<!-- source lines 289-310 -->
+            <div type="textpart" n="5" subtype="poem">
+               <head>DE AETATIBUS ANIMANTIUM. HESIODION</head>
+               <l n="1">TER binos deciesque novem super exit in annos</l>
+               <l n="2">iusta senescentum quos implet vita virorum,</l>
+               <l n="3">hos novies superat vivendo garrula cornix</l>
+               <l n="4">et quater egreditur cornicis saecula cervus,</l>
+               <l n="5">alipedem cervum ter vincit corvus et illum </l>
+               <l n="6">multiplicat novies Phoenix, reparabilis ales.</l>
+               <pb n="v.1.p.174"/>
+               <l n="7">quem nos perpetuo decies praevertimus aevo,</l>
+               <l n="8">Nymphae Hamadryades, quarum longissima vita est.</l>
+               <l n="9">Haec cohibet finis vivacia fata animantum.</l>
+               <l n="10">cetera secreti novit deus arbiter aevi,1 </l>
+               <l n="11">tempora quae Stilbon volvat, quae saecula Phaenon,</l>
+               <l n="12">quos Pyrois habeat, quos Iuppiter igne benigno</l>
+               <l n="13">circuitus, quali properet Venus alma recursu,</l>
+               <l n="14">qui Phoeben, quanti maneant Titana labores,</l>
+               <l n="15">donec consumpto, magnus qui dicitur, anno, </l>
+               <l n="16">rursus in anticum veniant vaga sidera cursum,</l>
+               <l n="17">qualia dispositi steterunt ab origine mundi.</l>
+
+            </div>
+</div>
+</body>
+</text>
+</TEI>

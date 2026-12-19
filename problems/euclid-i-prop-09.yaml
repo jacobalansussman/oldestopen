@@ -1,0 +1,45 @@
+id: euclid-i-prop-09
+title: "Can a given rectilineal angle be bisected?"
+statement: |
+  A given rectilineal angle BAC (A, B, C not in a straight line) can be bisected: there is a point F ≠ A,
+  constructible with straightedge and compass from A, B and C, with ∠BAF = ∠FAC and ∠BAF + ∠FAC = ∠BAC, so that AF
+  lies inside the angle.
+kind: construction
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.9"
+  citation: "Euclid, Elements I.9, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 9, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    τὴν δοθεῖσαν γωνίαν εὐθύγραμμον δίχα τεμεῖν.
+  translation: |
+    To bisect a given rectilineal angle.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    τὴν δοθεῖσαν γωνίαν εὐθύγραμμον δίχα τεμεῖν is 'to cut the given rectilineal angle in two'; 'bisect' is the
+    standard rendering of δίχα τεμεῖν, and εὐθύγραμμος (Def. 9) is kept.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.9 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I)."
+  year: null
+  note: |
+    Euclid uses I.3, I.1 and I.8, so it inherits I.1's gap (the circles meet) and I.8's (superposition, and
+    Proclus's case of I.7). He also does not say on which side of DE the equilateral triangle goes; on A's side its
+    apex can fall on A. The Lean proof uses the fourth vertex of the rhombus ABFE instead of Euclid's apex; both lie
+    on the bisector.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop09
+  resolution: OldestOpen.Euclid.BookI.Prop09_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The sum condition puts AF inside the angle: with unoriented angles a point on the opposite ray would also give
+  equal angles.

@@ -1,0 +1,60 @@
+id: bmapt-no-58-bm-34148
+status: partial
+summary: "The eBL edition of BM 34148 (CC BY-NC-SA 4.0): obverse 1-13 and reverse 1'-14', in eBL-ATF transliteration with Ossendrijver's English translation, but without the transliteration of reverse 6', which eBL's ATF omits (so the status is partial); the raw eBL record is in the store. BMAPT No. 58, ACT 200d, LBAT 87 and Aaboe 1975 are copyrighted and linked; reverse 6' is available only there."
+files:
+  - path: BM.34148.ebl.atf
+    content: transliteration
+    language: Akkadian (Late Babylonian astronomical procedure text, written largely in logograms and numbers)
+    script: cuneiform, in Latin transliteration (eBL-ATF), with interlinear English translation lines (#tr.en)
+    coverage: partial
+    coverage_note: "The whole tablet as eBL edits it, except one line: obverse 1-13 (section 1, rules involving the igigibbû-coefficient 4, the Sun's displacement and the Moon's 'disk') and reverse 1'-14' (section 2: month-by-month additions and subtractions of 1,58;45,42 and 2,6;15,42 for the latitude function E between 27 Psc and 13 Vir). Defect in the source: the ATF has no reverse line 6' (5' is followed by 7'); the English translation printed under 5' renders the missing line 6' ('until 13 Lib is (a distance of) 30. You multiply 30 by 0;15, it is 7;30')."
+    edition: "eBL (electronic Babylonian Library) edition of BM 34148: transliteration and English translation entered by M. Ossendrijver (eBL user 'Ossendrijver'), 2023-10-19 (eBL edit record). Ossendrijver also edited the tablet as BMAPT No. 58 (2012)"
+    edition_year: 2023
+    source_url: https://www.ebl.lmu.de/fragmentarium/BM.34148
+    license: The editions in the Library are published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (eBL 'About the Library' page; text in the official ebl-frontend repository, src/about/ui/fragmentarium.tsx)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-late/bmapt-no-58-bm-34148/BM.34148.ebl-api.json
+    note: "The 'atf' field of the eBL API record (https://www.ebl.lmu.de/api/fragments/BM.34148), copied verbatim; a final newline was added. eBL writes sexagesimal numbers with '.' between places (e.g. 1.57.47.57.46.40 for 1,57;47,57,46,40) and keeps Ossendrijver's English translation as #tr.en lines under each transliterated line."
+    sha256: 930922f8dfd3fa2a169362a1518176e942f0493231c1443f53d61885029fda41
+    bytes: 3009
+store:
+  - path: raw/mesopotamia-late/bmapt-no-58-bm-34148/BM.34148.ebl-api.json
+    content: raw
+    coverage: complete
+    coverage_note: "The full eBL API record of BM 34148: museum catalogue data (Sp.250; British Museum catalogue entry), references, edit record, and the edition as ATF and as parsed lines."
+    edition: eBL API record for BM 34148
+    source_url: https://www.ebl.lmu.de/api/fragments/BM.34148
+    license: The editions in the Library are published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (eBL 'About the Library' page; text in the official ebl-frontend repository, src/about/ui/fragmentarium.tsx)
+    license_class: cc-by-nc-sa
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    retrieved: 2026-12-13
+    sha256: 4119dd3be2207687d388f2774e53890060ae82d7b36a6cadb4672a7a1ce26131
+    bytes: 215003
+links:
+  - citation: "Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 58, pp. 388-389, Fig. F.61."
+    url: https://doi.org/10.1007/978-1-4614-3782-6
+    content: edition+translation+commentary
+    license: copyright (2012); Springer e-book behind a paywall
+    reason: copyright
+  - citation: "Neugebauer, O. Astronomical Cuneiform Texts. 3 vols. London: Lund Humphries (for the Institute for Advanced Study), 1955; reprint New York: Springer, 1983, No. 200d (vol. I pp. 217-219; photo vol. III pl. 236)."
+    url: https://doi.org/10.1007/978-1-4612-5507-9
+    content: edition+translation
+    license: copyright (1955, reprinted 1983); public-domain status not verified
+    reason: copyright
+  - citation: "Sachs, A. J. (ed.), with J. Schaumberger. Late Babylonian Astronomical and Related Texts, copied by T. G. Pinches and J. N. Strassmaier. Providence: Brown University Press, 1955, No. 87."
+    url: null
+    content: hand copy
+    license: copyright (US 1955; renewal not checked)
+    reason: copyright
+  - citation: Aaboe, A., AIHS 25/97 (1975) 191-193, as cited for this tablet in the British Museum catalogue quoted by eBL (presumably Aaboe, A. and Henderson, J. A. 'The Babylonian Theory of Lunar Latitude and Eclipses According to System A.' Archives Internationales d'Histoire des Sciences 25 (1975) 181-222).
+    url: null
+    content: study
+    license: copyright (1975)
+    reason: copyright
+    note: Not seen; the full reference is inferred.
+notes: |
+  BM 34148 (Sp.250) is CDLI P363838 (LBAT 87; catalogue data only, no transliteration) and has no ORACC text. The eBL record cites BMAPT No. 58 (pp. 388-389, Fig. F.61), ACT 200d, LBAT 87, the British Museum catalogue (Leichty, Finkel and Walker 2019, p. 237, which also cites Aaboe, AIHS 25/97 (1975) 191-193) and Oelsner 1986, p. 215. The missing reverse line 6' in eBL's ATF should be supplied from BMAPT or ACT if the text is used.
+  Verification (2026-12-14): the live eBL record, fetched again, is byte-identical to the stored one and still has no reverse 6' (neither in the 'atf' field nor in the parsed lines, where 5' is followed by 7'). The status was changed from collected to partial for that reason; no other open transliteration exists (CDLI P363838 and ORACC have none).
+checked: true

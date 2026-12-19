@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Meteorologica</title>
+                <author>Aristotle</author>
+                <editor>Francis H. Fobes</editor>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg0086.tlg026.1st1K-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2017</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Aristotelis Meteorologicorum Libri Quattuor</title>
+                            <editor>
+                                <persName>
+                                    <name>Francis H. Fobes</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0086">Aristotle</author>
+                            <imprint>
+                                <publisher>Harvard University Press</publisher>
+                                <pubPlace>Cambridge, MA</pubPlace>
+                                <date>1919</date>
+                            </imprint>
+                        </monogr>
+                        <ref target="https://archive.org/stream/aristotelismeteo00arisuoft#page/n55/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="book"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+    <!-- Oldest Open excerpt: Aristotle, Meteorologica III.5 only (Bekker 375b16-377a28), the whole chapter with Fobes's apparatus notes copied verbatim (header and markup unchanged) from First1KGreek data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml; the rest of the work is omitted. Page numbers (pb) are those of Fobes's edition (1919); lb numbers and marginal notes give Bekker lines and pages. -->
+
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0086.tlg026.1st1K-grc2">
+<div type="textpart" subtype="book" n="3">
+<!-- Oldest Open excerpt: book=3/chapter=5; last page break before this point in the source: pb n="109" -->
+                    <div type="textpart" subtype="chapter" n="5">
+                        <p>5 ὅτι δ᾿  οὔτε κύκλον σἷόν τε γενέσθαι τῆς ἴριδος οὔτε μεῖζον ἡμικυκλίου
+                            τμῆμα, καὶ περὶ τῶν ἄλλων τῶν συμβαινόντων περὶ αὐτήν, ἐκ τοῦ
+                            διαγράμματος ἔσται θεωροῦσι δῆλον. ἡμισφαιρίου γὰρ ὄντος ἐπὶ τοῦ
+                            ὁρίζοντος κύκλου τοῦ <note type="footnote">33 ἡ supra add. Ν1 ‖
+                                πορρώτερον ex πορώτερον corr. F1 ‖ ὁρᾷ] ὁρᾶται Ε 𝔚 Ν ‖ 375 b 1
+                                ἀνάκλασις ex ἀνακλάσεις (ut videtur) corr. E1 ‖ 2 ἐλάττω J F1, 𝔐
+                                𝔙1 ‖ 3 ἀμαυρώτερα E1 ‖ ἀντιστραμμένως E1 ‖ δὲ F1 ‖ 4 πλεῖον E1( ut
+                                videtur) 𝔚  𝔅rec.: πλείων (ut videtur) F1 ‖ περιφερείας ex
+                                περιφερίας corr. E1 ‖ προσπίπτειν ex προσπίπτει corr, 𝔙1 ‖ 5 οὖσα
+                                om, E ‖ 6 περιφερείας ex περιφερίας corr. Ε1 ‖ 7 ἔξωθεν] (-εν in
+                                ras. 𝔚rec.) ‖ ἴριδει (ut videtur) E1 ‖ ὥστε om. E1 ‖ 8 αὐτῆς 𝔐 𝔙1
+                                F ‖ φοινεικιοῦν (ut videtur) E1: φοινικιοῦν 𝔚 ‖ ἡ (post καὶ) om. Ε
+                                𝔚‖ 9 καλογον E1: ἁλουργὸν Jvar. ‖ ᾧ τὸ (ante B)] ᾧ Jcorr. F 𝔐 𝔙:
+                                ᾗ J1 ‖ ἡ πρώτη om. J F 𝔐 𝔅 Ecor.r m.1 ‖ ᾧ (ante τὸ A)] ᾗ J1 ‖ 10 ᾧ
+                                (ante τὸ Γ)] ὧν J1 F 𝔐 𝔙1 ‖ Γ] ε H1 Ν1 ‖ φοινικιοῦν J1 𝔚 ‖ (ante
+                                τὸ Δ)] ὦν J1 𝔐 𝔙1 ‖ τὸ (ante Δ) in ras. E ‖ a supra add. E: ᾱ 𝔐
+                                𝔙1 (ut videtur) F1: γ H1 Ν1 ‖ 11 ἐφ᾿  ᾧ om. E1 ‖ Ε] θ F1 H1 Ν1 ‖ δὲ
+                                ξανθὸν J F 𝔐 𝔙 ‖ οὗ τὸ] τὸ H N: ᾧ J F 𝔐 𝔙 ‖ 12 ἴρδες ex εἴριδες
+                                (ut videtur) corr. E1 ‖ 14 πᾶσαν Ecorr. 𝔚 ‖ ἀφικνεῖσθαι]
+                                ἀφικνεῖσθαι και δυνατει E1 ‖ 16 γενέσθαι ApΙ Ol: γίγνεσθαι E 𝔚 F Al
+                                ApWB ‖ εἴριδος E1 ‖ 17 τῶν (post ἄλλων) om. Ε1 ‖ 18 διαγράμματος]
+                                (-γ- in ras. 2 litt. E) ‖ θεωροῦσι ἔσται Erec. 𝔚1: ex θεωροῦσι
+                                corr. Ν1 ‖ 19 τοῦ (post κύκλου) supra add. F1</note>
+                            <pb n="110"/> ἐφ᾿  ᾧ τὸ Α, κέντρου δὲ τοῦ Κ, ἄλλου δέ τινος ἀνατέλλοντος
+                                <lb n="20"/> σημείου ἐφ᾿  ᾧ τὸ Η, ἐὰν ἀπὸ τοῦ Κ γραμμαὶ κατὰ κῶνον
+                            ἐκπίπτουσαι ποιῶσιν ὡσπερεὶ ἄξονα τὴν ἐφ᾿  ᾗ ΗΚ, καὶ ἀπὸ τοῦ Κ ἐπὶ τὸ
+                            ἐπιζευχθεῖσαι ἀνακλασθῶσιν ἀπὸ τοῦ ἡμισφαιρίου ἐπὶ τὸ Η ἐπὶ τὴν μείζω
+                            γωνίαν, πρὸς κύκλου περιφέρειαν προσπεσοῦνται αἱ ἀπὸ τοῦ Κ· καὶ ἐὰν μὲν
+                                <lb n="25"/> ἐπ᾿  ἀνατολῆς ἢ ἐπὶ δύσεως τοῦ ἄστρου ἡ ἀνάκλασις
+                            γένηται, ἡμικύκλιον ἀποληφθήσεται τοῦ κύκλου ὑπὸ τοῦ ὁρίζοντος τὸ ὑπὲρ
+                            γῆν γιγνόμενον, ἐὰν δ᾿  ἐπάνω, ἀεὶ ἔλαττον ἡμικυκλίου· ἐλάχιστον δέ,
+                            ὅταν ἐπὶ τοῦ μεσημβρινοῦ γένηται τὸ ἄστρον. ἔστω γὰρ ἐπ᾿  ἀνατολῆς
+                            πρῶτον, οὗ τὸ Η, καὶ ἀνακεκλάσθω <lb n="30"/> ἡ ΚM ἐπὶ τὸ Η, καὶ τὸ
+                            ἐπίπεδον ἐκβεβλήσθω ἐν ᾧ ἡ Α, τὸ ἀπὸ τοῦ τριγώνου ἐν ᾧ τὸ ΗΚΜ. κύκλος
+                            οὖν ἡ τομὴ ἔσται τῆς σφαίρας ὁ μέγιστος. ἔστω ὁ ἐφ᾿  ᾧ Α· διοίσει γὰρ
+                            οὐδὲν ἂν ὁποιονοῦν τῶν ἐπὶ τῆς ΗΚ κατὰ τὸ τρίγωνον τὸ ΚΜΗ ἐκβληθῇ τὸ
+                            ἐπίπεδον. αἱ οὖν ἀπὸ τῶν ἀναγόμεναι <note type="marginal">376a</note>
+                            γραμμαὶ ἐν τούτῳ τῷ λόγῳ οὐ συσταθήσονται τοῦ ἐφ᾿  ᾧ Α ἡμικυκλίου πρὸς
+                            ἄλλο καὶ ἄλλο σημεῖον· ἐπεὶ γὰρ <note type="footnote">20 οὓ Ε ‖ κύκλου
+                                𝔙1 F1 ‖ τοῦ ex τὸ corr. 𝔚1 ‖ 21 οὗ Η ‖ ἂν Ε 𝔚 ‖ ἀπὸ] Ocl: αἱ ἀπὸ
+                                J(α prior in ras. m.1) F 𝔐 𝔙 Ac ‖ 22 ἐκπίπτουσαι] Ac 0cl:
+                                ἐμπίπτουσαι 𝔙1 ΗΝ: ἐκπίπτωσιν Ε 𝔙 ‖ ποιοῦσιν Ε 𝔚: ποριήσωσιν Ocl
+                                ‖ ὡς περὶ J 𝔐 𝔙corr. m.1: ὥσπερ E OcI: ὡς περὶ τὸν 𝔚 ‖ ᾗ] OcV Ol:
+                                ὧν ἡ E: ἣν ἡ 𝔚: ᾗ ἡ OcG ‖ ΗΚ] OcV OlV: η 𝔙1 F1: κ OcG OlG ‖ 23
+                                καὶ]  αἱ J1: om. E 𝔚 ‖ ἐπὶ τὸ ἀπὸ μ Ε1 𝔚: ἀπὸ τοῦ κ 𝔐 ‖ M] η J:
+                                ex corr. F1: om., spatio relicto, Ν1 ‖ ἀνακλαθῶσιν Ε1 ‖ 24 ἐπὶ (2)]
+                                Ol: υπι E1: ὑπὸ Erec. 𝔚 ‖ 25 αἱ om. J F1 𝔐 𝔙 Ν Oc ‖ Κ] η Ν ‖ 26
+                                ἐπ᾿ ] (ἐ- ex corr. 𝔚1): ἀπ᾿  Ν ‖ δύσεως] δύσεως ὄντος 𝔙rec. ‖ ἡ
+                                om. 𝔚 ‖ 27 ἀπολειφθήσεται 𝔙1 F1 𝔚1 ‖ τὸ om. E 𝔚 ‖ 28 γῆν] τὴν
+                                γῆν J ‖ ἂν J F 𝔐 𝔙 ΗΝ ‖ ἀεὶ ἔλαττον] Ap: ἐλάττων ἀεὶ E1: ἔλαττον
+                                ἀεὶ Ecorr. 𝔚: ἀεὶ ἐλάττω OlV: δὴ ἐλάττω OlG ἡμικύκλιον Ν ‖ 30 ἔστω
+                                γὰρ om. E1: (ἔστω ex corr. F1) ‖ ἀνατολῆς] Alp: ἀνατολῇ J H: ἀνατο F
+                                ἀνακεκλάσθω ex ἀνακλάσθω corr. Ε1 ‖ 31 τὸ (ante ἐπίπεδον) om. N ‖
+                                ἐκκεκλήσθω Ν1 ‖  ἐν ᾧ ἡ A] OlV: (ἐν marg, ἡ α in ras. E1): ἐν ἡ τὸ α
+                                𝔙 F1: om. H Ν: ἐν τῷ τὸ α OlG 33 ἔσται om. F ‖ ὁ (2)] τὸ Ε 𝔚 ‖ A
+                                in ras.6 vel 7 litt. 1 ‖ διοίσει] (-ει in ras. Ε) ‖ 34 ἂν om. 𝔚 ‖
+                                ὁποιονοῦν] Ac OlV Op: ex ὁποῖον corr. J1(-ον in ras.) OlG: ὁποιανοῦν
+                                E 𝔚 ‖ κη 𝔙 ‖ κατὰ ρίγωνον Ecorr. ‖ 34—376a 1 τὸ KMH]  Ol: marg.
+                                E1: om. 𝔚 Ac ‖ 376 a 1 τὸ] AcI OlG: om. 𝔙rec. Hcorr. (ut videtur)
+                                AcWB OlV τῶν] AcIW Ol: τῆς E 𝔚: τοῦ H Ν AB ‖ H K] κέν〈τρου〉 2 οὐ
+                                om. 𝔚 ‖ συνσταθήσονται E1 ‖ 8 ἡμικυκλίου ex ἡμικλκλίου corr. J1 ‖
+                                ἐπεί ex ἐπὶ corr.1</note>
+                            <pb n="111"/> τὰ τε Κ Η σημεῖα δέδοται καὶ ἡ HΚ, δεδομένη ἂν εἴη <lb
+                                n="5"/> καὶ ἡ ΜΗ, ὥστε καὶ λόγος τῆς ΜΗ πρὸς ΜΚ. δεδομένης οὖν
+                            περιφερείας ἐφάψεται τὸ Μ. ἔστω δὴ αὕτη ἐφ᾿  ἧς τὰ ΝΜ· ὥστε ἡ τομὴ τῶν
+                            περιφερειῶν δέδοται. πρὸς ἄλλη δέ γε ἢ τῇ ΜΝ περιφερείᾳ ἀπὸ τῶν αὐτῶν
+                            σημείων ὁ αὐτὸς λόγος ἐν τῷ αὐτῷ ἐπιπέδῳ οὐ συνίσταται. <lb n="10"/>
+                            ἐκκείσθω οὖν τις γραμμὴ ἡ ΔΒ, καὶ τετμήσθω ὡς ἡ ΜΗ πρὸς ΜΚ ἡ Δ πρὸς B.
+                            μείζων δὲ ἡ ΜΗ τῆς ΚΜ, ἐπείπερ ἐπὶ τὴν μείζω γωνίαν ἡ ἀνάκλασις τοῦ
+                            κώνου· ὑπὸ γὰρ τὴν μείζω γωνίαν ὑποτείνει τοῦ τριγώνου. <del>μείζων ἄρα
+                                καὶ ἡ Δ τῆς B.</del> προσπεπορίσθω οὖν πρὸς τὴν B, <lb n="15"/> ἐφ᾿ 
+                            ἧς τὸ Ζ· ὥστ᾿  εἶναι ὅπερ τὴν Δ πρὸς τὴν B, τὴν ΒΖ πρὸς τὴν Δ. εἶτα ὅπερ
+                            ἡ Ζ πρὸς τὴν ΚΗ, ἡ τὸ B πρὸς ἄλλην πεποιήσθω τὴν ΚΠ, καὶ ἀπὸ τοῦ ἐπὶ τὸ
+                            Μ ἐπεζεύχθω ἡ τὸ ΜΠ. ἔσται οὖν τὸ Π πόλος τοῦ κύκλου, πρὸς ὃν αἱ ἀπὸ τοῦ
+                            Κ γραμμαὶ προσπίπτουσιν· ἔσται γὰρ ὅπερ <note type="footnote">4 ΚH] Ac
+                                Ol: η κ 𝔐 𝔙 F Ν 𝔚: deest codex H ‖ σημεῖον Ν1 ‖ K] Ac: κμ J F,
+                                𝔙1 𝔚 OlG: κη 𝔐 𝔙rec. N Fcorr.m.1 OlV: κ (ut videtur) E1: quid
+                                voluerit Erec., incertum δεδομένοι F ‖ 5 ἡ] ὁ F1 ‖ λόγος] ὁ λόγος E
+                                𝔚 F Nrec. Ol ‖ τῆς MH ex τῆς μη ωστε και ο λογος της μη corr. E1 ‖
+                                MK ex corr. E: τὸ Cam.: τὴν μκ Mor, ‖ 6 τεριφερίας E1; ex
+                                περιφερείας, ἀπὸ τῶν αὐτῶν σημείων, ὁ αὐτὸς λόγος corr. Ν1 ‖
+                                ἐφάψεται ex corr. E ‖ δὲ 𝔐 𝔙 F ‖ 7 τὰ] τὸ F1 Ol ‖ μ ν 𝔐 ἡ τομὴ ex
+                                ἡ τομὶ corr. E1: εἰ τὸ μὴ 𝔙1; τὸ μν Ol ‖ περιφερειῶν ex περιφεριῶν
+                                corr. Ε1 ‖ 8 ἄλλῃ δὲ γε ἢ τῇ MΝ περιφερείᾳ] Ol: ἄλλῃ δε γη η τῆ μν
+                                περιφερείᾳ E1; ἄλλῃ δε γη τη, τῆ μν περιφερεία corr. E1; ἄλλη δε γη
+                                τη τε ημ, τη μν περιφερείᾳ var. E1; ἄλληλα δὲ γε τῆ, τῆ μν
+                                περιφερείᾳ Erec,: ἄλληλα δὲ γε, ἢ τῆ τε η. ἢ τῆ μη περιφερείᾳ 𝔚:
+                                ἄλλῃ δὲ γε τῇ τε η καὶ τῇ μν περιφερείᾳ J F1, 𝔙1: ἄλλω δὲ γε σημείω
+                                τῆς (νμ F) περιφερείας Fcorr. m.1. N: ἄλλῃ δὲ γε τῆς μν περιφερείας
+                                𝔙rec.: ἄλλῃ δὲ γε καὶ τῆς μν περιφερείας 𝔐: ἄλλῳ σημείῳ τῆς
+                                περιφερείας Ap; ἄλλῃ δὲ τῇ πρὸς τῇ μν περιφερείᾳ Mor. ‖ αὐτῶν om. E1
+                                10 ἡ (ante ΔΒ) del. Fcorr. ‖ τεμνήσθω E1 ‖ ὡς supra add. Ν1 ‖ ἡ
+                                (ante ΜΗ)] ὁ F1 ‖ 11 πρὸς (1)] πρὸς τὴν 𝔐 ‖ ἡ Δ — ΚΜ om. E1 N ‖ B]
+                                Ol: τὸ β Erec. (vide supra) 𝔐 ‖ ΚΜ] μκ Erec. (vide supra) 𝔐 Ap Op
+                                12 ἐπείπερ ex corr. E ἀνακλασεις E1 ‖ 13 τὴν om. Ε 𝔐 ‖ μίζω E1 ‖
+                                ὑποτίνει E1 ‖ τοῦ] τὴν τοῦ Fcorr. m. 1 H N: om. 𝔙rec. ‖ KMH] Ap:
+                                μκη E1 𝔚 Hcorr.m.1 τριγώνου](-ι- in ras. Erec,) ‖ 14 μείζων — τῆς B
+                                habent Ecorr. Fcorr. H N (cf. Ap Op) ‖ 15 εἶνα Ε1 ‖ τὴν (post πρὸς)]
+                                Ap Op: om. Ε1 𝔚: τὸ Erec, βξ 𝔙1 ‖ 16 τὴν (ante Δ)]Ap Op: om. E 𝔚
+                                Ζ] Ap Op: ζβ Ε1, 𝔚 ‖ τὴν ante ΚΗ)] Ap (Op): τὸ J F 𝔙1 ‖ 17 κη 𝔙1
+                                ἐπὶ] Ap: ἐπὶ μὲν 𝔐 𝔙 F1, H ‖ 18 πμ Ε1 𝔚 Ap ‖ ἔστω Ε1 ‖ πόλος ex
+                                πῶλος corr. F1</note>
+                            <pb n="112"/> ἡ Ζ πρὸς ΚΗ, καὶ ἡ Β πρὸς ΚΠ, καὶ ἡ Δ πρὸς <lb n="20"/>
+                            ΠΜ. μὴ γὰρ ἔστω, ἀλλ᾿  ἢ πρὸς ἐλάττω ἢ πρὸς μείζω τῆς ΠΜ· οὐδὲν γὰρ
+                            διοίσει. ἔστω πρὸς ΠΡ. τὸν αὐτὸν ἄρα λόγον αἱ καὶ ΚΠ καὶ ἡ ΠΡ πρὸς
+                            ἀλλήλας ἕξουσιν ὃνπερ αἱ ΔΒ Ζ. αἱ δὲ Δ Β Ζ ἀνὰ λόγον ἦσαν, ὅνπερ ἡ Δ
+                            πρὸς Β, ἡ ΖΒ πρὸς Δ· ὥστε ὅπερ ἡ ΠΗ <lb n="25"/> πρὸς τὴν ΠΡ, ἡ τὸ ΠΡ
+                            πρὸς τὴν ΠΚ. ἂν οὖν ἀπὸ τῶν Κ αἱ ΗΡ καὶ ΚΡ ἐπὶ τὸ Ρ ἐπιζευχθῶσιν, αἱ
+                            ἐπιζευχθεῖσαι αὗται τὸν αὐτὸν ἕξουσι λόγον ὅνπερ ἡ ΗΠ πρὸς τὴν ΠΡ· περὶ
+                            γὰρ τὴν αὐτὴν γωνίαν τὴν ἀνάλογον αἵ τε τοῦ ΗΠΡ τριγώνου καὶ τοῦ ΚΡΠ.
+                            ὥστε καὶ ἡ ΠΡ πρὸς <lb n="30"/> τὴν ΚΡ τὸν αὐτὸν ἕξει λόγον, καὶ ἡ τὸ ΗΠ
+                            πρὸς τὴν ΠΡ. ἔχει δὲ καὶ ἡ ΜΗ πρὸς ΚΜ τοῦτον τὸν λόγον· ὅνπερ γὰρ ἡ τὸ Δ
+                            πρὸς τὴν Β ἀμφότεραι. ὥστε ἀπὸ τῶν ΗΚ σημείων <note type="marginal"
+                                >376b</note> οὐ μόνον πρὸς τὴν Ν περιφέρειαν συσταθήσονται τὸν αὐτὸν
+                            ἔχουσαι λόγον, ἀλλὰ καὶ ἄλλοθι· ὅπερ ἀδύνατον. ἐπεὶ οὖν <note
+                                type="footnote">20 ΚΗ ex κη καὶ ἀπὸ τοῦ π corr. F1: τὴν κη H N: τὴν
+                                ηκ Ap (Op) ‖ ΚΠ] κη 𝔙1 F1(?) 𝔚: τὴν κπ Ap: πκ Op ‖ 21 ΠΜ] μπ 𝔐 𝔙
+                                F N: τὴν μπ H: τὴν πμ Ap: (ἡ πρ Op) ‖ ἔστω γὰρ 𝔐 𝔙 F ‖ ἀλλ᾿  ἢ]
+                                ἀλλὰ E1( ut videtur) 𝔚 ‖ 22 τῆς] τῶ 𝔙1: τοῦ Frec. ‖ ΠΜ] Ap: μπ
+                                Erec. 𝔐 𝔙 F Op ‖ γὰρ om. 𝔐 𝔙1 ‖ ἔστω] ἔστω γάρ H N ‖ 23 ΗΚ καὶ
+                                ΚΠ] κ καὶ ηπ (ut videtur) E1: ηκ καὶ ἡ κπ 𝔚 ‖ ἡ om. E 𝔚 ‖ 24 Δ Β Ζ
+                                prius] ζ β δ E1 (ut videtur) 𝔚 𝔙 corr. Ap OpV: ζ β OpG ‖ Δ Β Ζ
+                                alterum] β δ Ε1(ut videtur) 𝔚 Ap ‖ 25 ὅνπερ] ὅνπερ ἄρα 𝔐 𝔙1 F1:
+                                ὅπερ var. F1: ὡς Ap Op ‖ post Δ priorem in E ras. unius litt. ‖ ἡ ΖΒ
+                                πρὸς Ap Op: ἡ βζ πρὸς E1 𝔚: ἡ ζδ πρὸς β ἡ πρὸς 𝔙1 ἡ δζ πρὸς β (?)
+                                ἡ ζβ πρὸς F1 ‖ ὥστ᾿  εἴπερ 𝔙1: ex ὥστε εἴπερ corr. F1 ‖ ΠΗ] π Op ‖
+                                26 τὴν (ante ΠΡ)] AcW: om. Ε 𝔚 AcIB Op ‖ ἡ τὸ] ἡ J F 𝔐 𝔙 Ecorr.
+                                m.1 Ac: om. Op ‖ ΠΡ alterum] Op: ρπ Ac ‖ τὴν (ante ΠΚ) om. 𝔚  Ac Op
+                                ‖ ΠΚ] κπ H Ν: κρ Op ‖ 27 ἐπιζευχθῶσιν ex ἐπειζευχθῶσιν corr. E1 ‖ 28
+                                λόγον ἕξουσι 𝔐 ‖ ΗΠ] ApB: π E1 𝔚: κπ 𝔙1, ApIW: πη Ecorr. H N ‖ 29
+                                τὴν (ante ΠΡ om. Ε 𝔚 Ap ‖ ἀνάλογοι 𝔐 ‖ 30 τοῦ (ante ΗΠΡ) ex τὸ
+                                corr. J1 ‖ τετραγώνου F1 ‖ καὶ (ante τοῦ) καὶ αἱ E 𝔚: om. N ‖ ἡ ΠΡ]
+                                (Op): ἡ ρ E1: ρπ 𝔚: ἡ ηρ Jrec. 𝔐 𝔙rec. ‖ 31 τὴν (ante ΚΡ)] (Op):
+                                om. E 𝔚 Ap ‖ ΚΡ] κπ ex κη (ut videtur) corr. F1: πκ (fortasse
+                                recte) H Ν ApWB: ηκ ApI ‖ λόγον] λόγ ὃν E1: λόγον ὃν corr. Ε1 𝔐
+                                Fcorr. ‖ τὸ om. Ap Op ‖ ΗΠ] Ap: κπ 𝔙1 Op ‖ τὴν (ant ΠΡ) om. E 𝔚 ‖
+                                ΠΡ] (-ρ in ras. E) ‖ 32 ΜΗ] Op: ημ ApWB: κμ ApI ‖ ΚΜ] τὴν κμ F: μκ Ε
+                                𝔚 Ap Op ‖ τοῦτον τὸν] τουτὸν αὐτὸν E1: τὸν αὐτὸν Ecorr. 𝔚 ‖ ὅνπωρ]
+                                ὃν J 𝔐 ‖ γὰρ om. Ecorr. 1 𝔚 𝔙 F H Ν ‖ 376 b 1 Δ] δε, κμ 1 (ut
+                                videtur) N ‖ τὴν] Ap Op: τὸ Ε 𝔚 Hcorr. m.1 ‖ B in ras. E ‖
+                                ἀμφόρεται in ras. Erec. ‖ 2 τὴν] τῇ Ε1 𝔚 Ol ‖ νμ Erec.: corr. F1 ‖
+                                περιφερείᾳ E1 𝔚 Ol ‖ 3 ἄλλοθι ex ἄλλοθεν corr. 𝔙1 ‖ ἐπεὶ ex ἐπὶ
+                                corr. E1</note>
+                            <pb n="113"/> ἡ Δ οὔτε πρὸς ἔλαττον τοῦ ΜΠ οὔτε πρὸς μείζω (ὁμοίως <lb
+                                n="5"/> γὰρ δειχθήσεται), δῆλον ὅτι πρὸς αὐτὴν ἂν εἴη τὴν ἐφ᾿  ᾗ Μ
+                            Π. ὥστ᾿  ἔσται ὅπερ ἡ ΜΠ πρὸς ΠΚ, ἡ ΠΗ πρὸς τὴν ΜΠ <del>καὶ λοιπὴ ἡ τὸ
+                                ΜΗ πρὸς ΜΚ</del>. ἐὰν οὖν τῷ ἐφ᾿  ᾧ τὸ πόλῳ χρώμενος, διαστήματι δὲ
+                            τῷ ἐφ᾿  ᾧ Μ Π, κύκλος γραφῇ, ἁπασῶν ἐφάψεται τῶν γωνιῶν ἃς ἀνακλώμεναι
+                                <lb n="10"/> ποιοῦσιν αἱ ἀπὸ τοῦ ΜΑ κύκλου· εἰ δὲ μή, ὁμοίως
+                            δειχθήσονται τὸν αὐτὸν ἔχουσαι λόγον αἱ ἄλλοθι καὶ ἄλλοθι τοῦ ἡμικυκλίου
+                            συνιστάμεναι, ὅπερ ἦν ἀδύνατον. ἐὰν οὖν περιαγάγῃς τὸ ἡμικύκλιον τὸ ἐφ᾿ 
+                            ᾧ τὸ Α περὶ τὴν ἐφ᾿  ᾗ Η Κ Π διάμετρον, αἱ ἀπὸ τοῦ ΗΚ ἀνακλώμεναι πρὸς
+                            τὸ ἐφ᾿  ᾧ τὸ <lb n="15"/> Μ ἐν πᾶσι τοῖς ἐπιπέδοις ὁμοίως ἕξουσι, καὶ
+                            ἴσην ποιήσουσι γωνίαν τὴν ΚΜ καὶ ἣν ποιήσουσι δὲ γωνίαν αἱ ΗΠ καὶ ΜΠ ἐπὶ
+                            τῆς ΗΠ, ἀεὶ ἴση ἔσται. τρίγωνα οὖν ἐπὶ τῆς ΗΠ καὶ ΚΠ ἴσα τῷ ΗΜΠ ΚΜΠ
+                            συνεστήκασι. τούτων δὲ αἱ κάθετοι ἐπὶ τὸ αὐτὸ σημεῖον πεσοῦνται τῆς ΗΠ
+                                <lb n="20"/> καὶ ἴσαι ἔσονται. πιπτέτωσαν ἐπὶ τὸ Ο. κέντρον ἄρα τοῦ
+                            κύκλου τὸ Ο, ἡμικύκλιον δὲ τὸ περὶ τὴν ΜΝ ἀφῄρηται <note type="footnote"
+                                >4 ἐλάττω Jrec, Ε 𝔚: ἐλάττων Nrec.: ἐλάττονα Ap; ἐλάττω ἐστὶ Op ‖
+                                τοῦ] τῆς 𝔚 𝔙rec. Ncorr.m.1 Ap Op ‖ πμ E 𝔚 Ap Op ‖ 5 δειχθήσεται]
+                                Ap: δείξομεν Ε 𝔚 Op ‖ τῆ ἐφʼ ἧ  πη E1: τὴν ἐφ᾿  ἧ πη 𝔚: (τὴν πμ
+                                Ap) ‖ 6 ΜΠ] ηπ E1( ut videtur) 𝔚: πμ Ap ‖ πρὸς (1) ex τὸ (ut
+                                videtur) corr. F1 ‖ Ap: πμ 1 (ut videtur) 𝔚: κπ Ν ‖ ΠΗ] τὸ πμ E1(
+                                ut videtur) 𝔚: ηπ Ap ApWB: κπ ApI ‖ 6—7 πρὸς τὴν ΜΠ in ras. E1;
+                                πρὸς κπ 𝔚: πρὸς τὴν πμ Ap: πρὸς πμ Ap ‖ 7 καὶ λοιπὴ ἡ τὸ πη. πρὸς
+                                ηκ 𝔚: καὶ λοιπὴ ἡ τὸ ημ πρὸς μ〈κ〉 corr. H1: om. cet.: καὶ ἡ ημ πρὸς
+                                μκ Ap ‖ τὸ (post ᾧ)] Ol: om. 𝔚 ‖ 8 πὸλῳ ex πολλω corr. E1 ‖ δὲ om.
+                                F ‖ τῷ ἐφ᾿  ᾧ Ol: τῷ ἐφ᾿  ᾗ J F 𝔐 𝔙1: τῷ ἐφ᾿  ἧς τὸ Ε 𝔚: om. Ap ‖
+                                π μ E1 𝔚 Ap Ol ‖ 9 ἁπῶν E1 ‖ ἀφάψεται J1 ‖ ἃς om. E1 ‖ 10 μα Jrec.:
+                                μη corr. F1: κ ἐπὶ τὸ η τοῦ α 𝔐: μδ 𝔙1: om. N: μ OlG: μν (?) OlV
+                                11 αἱ om. E1 ‖ ἄλλοθεν καὶ ἄλλοθεν 𝔙1 ‖ 12 ἂν Ε 𝔚 ‖ οὖν om. 𝔙1 ‖
+                                περιαγάγῃς (-αγ- altera in ras. E): περιάγης 𝔚 ‖ 13 τὸ (ante
+                                ἡμικύκλιον)] τε ὡς F1 ‖ Η Κ Π] κπ Ε1 𝔚: ‘η κ corr. E1: ηκ 𝔙 H1 N:
+                                ἡ κπ Ol ‖ 14 φ᾿  E1 ‖ 15 M in ras. Nrec.; γ supra add. N1 ‖ ποιήσωσι
+                                J1 ‖ 16 ΚΜΗ] (-μη in ras. N1): πμη corr. 𝔙: κπμ ApI: ηπμ ApWB1 ‖ ἣν
+                                ποιοῦσιν E1 𝔚 Ap: ἢν ποιήσωσι Ol ‖ δὲ] (δ- in ras. Ε) ‖ 17 ΜΠ] OlV:
+                                μς OlG ‖ ἐπὶ (1)] Ol: ἐπί τε Erec. 𝔚 ‖ HΠ, ἀεὶ ἴση] Ap: ηπ εἰ ἴση
+                                Ecorr. (vide infra) 𝔚: ηπ ἴση OlV: ηπα ἴση OlG ‖ ἀεὶ — ΗΠ (18) om.
+                                E1 ‖ 18 ΚΠ ex ηπ corr. E1 ‖ τῷ] τῷ κη corr. J1: om. Frec.: τὰ Nrec.
+                                ΗΜΠ] Ap: ηκπ 𝔚: ημπ καὶ Eras. II ‖ ΚΜΠ] Ap: κπμ J: om. E1 𝔚 ‖ 19
+                                σημεῖον ex σημιον corr. E1 ‖ 20 κέντρον om. 𝔙1 F1: κ‵ 𝔙rec. ‖ 21
+                                μη F1 𝔚 (?)</note>
+                            <pb n="114"/> ἀπὸ τοῦ ὁρίζοντος· τῶν μὲν γὰρ ἄνω τὸν ἥλιον οὐ κρατεῖν,
+                            τῶν δὲ <gap reason="omitted"/>προσπτεριζομένων<gap reason="omitted"/>
+                            κρατεῖν, καὶ διαχεῖν τὸν ἀέρα· καὶ διὰ τοῦτο τὴν ἶριν οὐ συμβάλλειν τὸν
+                            κύκλον· γίγνεσθαι δὲ καὶ νύκτωρ ἀπὸ τῆς σελήνης ὀλιγάκις· οὔτε γὰρ ἀεὶ
+                                <lb n="25"/> πλήρης, ἀσθενεστέρα τε τὴν φύσιν ὥστε κρατεῖν τοῦ
+                            ἀέρος· μάλιστα δ᾿  ἵστασθαι τὴν ἶριν, ὅπου μάλιστα κρατεῖται ὁ ἥλιος·
+                            πλείστη γὰρ ἐν αὐτῇ ἰκμὰς ἐνέμεινεν. πάλιν ἔστω ὁρίζων μὲν ἐφ᾿  οὗ τὸ
+                            ΑΚΓ, ἐπανατεταλκέτω δὲ τὸ Η, ὁ δ᾿  ἄξων ἔστω νῦν ἐφ᾿  οὗ τὸ ΗΠ. τὰ μὲν
+                            οὖν ἄλλα πάντα <lb n="30"/> ὁμοίως δειχθήσεται ὡς καὶ πρότερον, ὁ δὲ
+                            πόλος τοῦ κύκλου ὁ ἐφ᾿  Π κάτω ἔσται τοῦ ὁρίζοντος τοῦ ἐφ᾿  τὸ ΑΓ,
+                            ἀρθέντος τοῦ ἐφ᾿  ᾧ τὸ Η σημείου. ἐπὶ δὲ τῆς αὐτῆς ὅ τε πόλος <note
+                                type="marginal">377a</note> καὶ τὸ κέντρον τοῦ κύκλου καὶ τὸ τοῦ
+                            ὁρίζοντος νῦν τὴν ἀνατολήν· ἔστι γὰρ οὗτος ἐφ᾿  ᾧ τὸ HΠ. ἐπεὶ δὲ τῆς
+                            διαμέτρου τῆς ΑΓ τὸ ΚΗ ἐπάνω, τὸ κέντρον εἴη ἂν ὑποκάτω τοῦ ὁρίζοντος
+                            πρότερον τοῦ ἐφ᾿  ᾧ τὸ ΑΓ, ἐπὶ τῆς ΚΠ γραμμῆς, <lb n="5"/> ἐφ᾿  οὗ τὸ Β.
+                            ὥστ᾿  ἔλαττον ἔσται τὸ ἐπάνω τμῆμα ἡμικυκλίου τὸ ἐφ᾿  ᾧ Ψ Υ· τὸ γὰρ ΨΥΟ
+                            ἡμικύκλιον ἦν, νῦν δὲ ἀποτέτμηται ἀπὸ τοῦ ΑΓ ὁρίζοντος. τὸ δὴ ΟΥ ἀφανὲς
+                                <note type="footnote">22 ὑπὸ 𝔐 𝔙rec. Fcorr. m. 1 H N ‖ τῶν
+                                μὲν—ἐνέμεινεν (28) om. E1 Α ‖ τῶν (ante μὲν)] τὰ (ut videtur) Ν1: in
+                                restat τ- solum ‖ 23 πρὸς τῇ γῇ στηριζομένων Jrec. Evar. Ol; πρὸς τῇ
+                                γῇ προσπτεριζομένων 𝔐: πτεριζομένων (SS. διασκορπιζομένων) Η;
+                                πτζομένων N; προσπεριποριζομένων Cam.: num προσποριζομένων vel
+                                προσπεριοριζομένων? ‖ 24 συμβάλλλειν Erec. (Vide supra): συμβάλλει
+                                𝔙1 F1 ‖ 27 μάλιστα — ἐνέμεινεν (28) om. O ‖ δ᾿  ἵστασθαι ex corr.
+                                Nrec.: διίστασθαι 𝔚 ‖ ὁ— ἐνέμεινεν (28) om. 𝔚 ‖ 28
+                                πλείστη—ἐνέμεινεν del. Id. ‖ ἰκμὰς] ἡ ἰκμὰς J F 𝔐 𝔙 ‖ 29 ὁρίζων]
+                                Al Ol: ὁ ὁρίζων Ε 𝔚 ‖ τὸ (ante ΑΚΓ)] AlIB: om. Ε AlW ‖ ΑΚΓ] (-κ- in
+                                ras. Erec.): (ittera altera in H erasa): αβγ Nrec. (-β- in ras.) AlB
+                                Op: αγ AlIW ἐπανατεταλκέτω] (ἐπ- in ras. Erec.) ‖ 30 οὗ] ᾧ Ε1 𝔚: ὧν
+                                Ol ‖ νπ Ol ‖ 31—32 τοῦ κύκλου, ὡς ὁ 𝔚: ὁ Η: om. Ν ‖ 32 τὸ] τοῦ 𝔙1,
+                                aut F1 aut corr. F1 ‖ ακυ E1( ut videtur) 𝔚 ‖ 377 a 1 τὸ ᾱ J F1: οὗ
+                                τὸ η Fcorr.: οὗ τοῦ α (ut videtur) 𝔙1: τὸ ω 𝔙corr. ‖ σημιου E1 ‖ 2
+                                τὸ (ante τοῦ) om. 𝔚 ‖ 3 αὐτὸς Ε 𝔚 ‖ ἐπεὶ] ἐπὶ J Ν1 (ut videtur) E1
+                                ‖ 4 τῆς] (-ς in ras. Erec.) ‖ ΑΓ om. E1 ‖ ὑποκάτω] ὑπὸ τοῦ κάτω Ν 5
+                                ὁριζον E1 ‖ ΚΠ] ηκπ Erec. ‖ 6 Β] Op: ο Erec. 𝔙rec. Fcorr. m.1: ῡ 𝔐
+                                ‖ 7 τὸ ante ἐφ᾿ )] τοῦ E 𝔚 Hrec. ‖  ψ Υ] ψγ (ut videtur) 𝔙1: ψυο
+                                𝔐rec.: ψ Fcorr.: ψυω Ald. ‖ γὰρ] γ Ν ‖ ΨΥΟ] ψυ ον E1: ψω Erec.
+                                𝔙rec.: ψγο 𝔙1: ψυω corr. F1 ‖ 8 ὑπὸ 𝔙corr. Fcorr. m.1 H Ν ‖ δὴ]
+                                δὲ Ε1 F1: γὰρ δὴ Erec. ΟΥ] υω J1 𝔙rec. Erec. in ras.: γω 𝔚</note>
+                            <pb n="115"/> ἔσται αὐτοῦ, ἐπαρθέντος τοῦ ἡλίου· ἐλάχιστον δ᾿ , ὅταν ἐπὶ
+                                <lb n="10"/> μεσημβρίας· ὅσον γὰρ ἀνώτερον τὸ Η, κατώτερον ὅ τε
+                            πόλος καὶ τὸ κέντρον τοῦ κύκλου ἔσται. ὅτι δ᾿  ἐν μὲν ταῖς ἐλάττοσιν
+                            ἡμέραις ταῖς μετ᾿  ἰσημερίαν τὴν μετοπωρινὴν ἐνδέχεται ἀεὶ γίγνεσθαι
+                            ἶριν, ἐν δὲ ταῖς μακροτέραις ἡμέραις ταῖς ἀπὸ ἰσημερίας τῆς ἑτέρας ἐπὶ
+                            τὴν ἰσημερίαν τὴν ἑτέραν περὶ <lb n="15"/> μεσημβρίαν οὐ γίγνεται ἶρις,
+                            αἴτιον ὅτι τὰ μὲν πρὸς ἄρκτον τμήματα πάντα μείζω ἡμικυκλίου καὶ ἀεὶ ἐπὶ
+                            μείζω ἡμικυκλίου, τὸ δ᾿  ἀφανὲς μικρόν, τὰ δὲ πρὸς μεσημβρίαν τμήματα
+                            τοῦ ἰσημερινοῦ, τὸ μὲν ἄνω τμῆμα μικρόν, τὸ δ᾿  ὑπὸ γῆν μέγα, καὶ ἀεὶ δὴ
+                            μείζω τὰ πορρώτερα· ὥστ᾿  ἐν <lb n="20"/> μὲν ταῖς πρὸς θερινὰς τροπὰς
+                            ἡμέραις διὰ τὸ μέγεθος τοῦ τμήματος, πρὶν ἐπὶ τὸ μέσον ἐλθεῖν τοῦ
+                            τμήματος καὶ ἐπὶ τὸν μεσημβρινὸν τὴν τὸ Η, κάτω ἤδη τελέως γίγνεται ἡ τὸ
+                            Π, διὰ τὸ πόρρω ἀφεστάναι τῆς γῆς τὴν μεσημβρίαν διὰ τὸ μέγεθος τοῦ
+                            τμήματος. ἐν δὲ ταῖς πρὸς τὰς χειμερινὰς <lb n="25"/> τροπὰς ἡμέραις,
+                            διὰ τὸ μὴ πολὺ ὑπὲρ γῆς εἶναι τὰ τμήματα τῶν κύκλων, τοὐναντίον
+                            ἀναγκαῖον γίγνεσθαι· βραχὺ γὰρ ἀρθείσης τῆς ἐφ᾿  ᾧ τὸ Η, ἐπὶ τῆς
+                            μεσημβρίας γίγνεται ὁ ἥλιος.</p>
+                    </div>
+</div>
+</div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,40 @@
+id: eratosthenes-sieve-s4
+title: Which numbers does 7 measure, and how many times?
+statement: For j >= 1, the row number at index 2+7j equals 7 times the j-th row number, and successive such indices differ by 7.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.3 (Hoche p. 32)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.3 (Hoche p. 32). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    ἀεί. πάλιν δὲ ἄνωθεν ὁ τρίτος ὁ ζ ὁ τὸ μέτρον
+    παραλαβὼν μετρήσει τοὺς ἓξ διαλείποντας, ἀλλὰ
+    τὸν μὲν πρώτιστον κατὰ τὴν τοῦ γ ποσότητα πρώτου
+
+    κειμένου, τὸν δὲ δεύτερον κατὰ τὴν τοῦ ε· δευτεροταγὴς
+    γὰρ οὗτος· τὸν δὲ τρίτον κατὰ τὴν τοῦ ζ·
+
+     τρίτην γὰρ ἔχει καὶ οὗτος τάξιν ἐν τῷ στίχῳ. καὶ
+  translation: "Again from the top the third, 7, taking up the measuring, will measure those leaving six between: the very first by the quantity of 3, the first placed; the second by that of 5, for it is second in order; the third by that of 7, for it too has the third place in the row."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: every seventh odd number from 21 is 7*(2k+1) Checked in Lean (OldestOpen.Listed.r3u16.c33_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c33
+  resolution: OldestOpen.Listed.r3u16.c33_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main added the "only those" direction, not asserted (R4). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u16.c33_equiv).'

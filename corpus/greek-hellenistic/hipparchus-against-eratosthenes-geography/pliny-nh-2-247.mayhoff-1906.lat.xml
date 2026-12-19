@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+                <!-- Oldest Open excerpt (hipparchus-against-eratosthenes-geography): Pliny, Naturalis historia 2.247 (book 2, Perseus chapter 108, the paragraph from section 247 to the start of 248): Eratosthenes's circumference of 252,000 stades and Hipparchus's addition of a little under 26,000 stades 'in coarguendo eo'; copied verbatim from Perseus canonical-latinLit phi0978.phi001.perseus-lat2.xml (ed. Mayhoff, Teubner 1906), with Mayhoff's apparatus as notes; everything else omitted. -->
+        <div type="textpart" subtype="book" n="2">
+          <div type="textpart" subtype="chapter" n="108">
+            <p><milestone unit="section" n="247"/><note place="unspecified">Vitr. I 6, 9. Censorin. d. nat. 13, 2. MCap. VI 596. 609.
+cfr. Berger Eratosth. fragm. p. 121.— (11) cfr. Berger Hipparchi
+geogr. fragm. p. 27.</note> De longitudine ac latitudine haec sunt, quae digna
+memoratu putem. universum autem<note place="unspecified">autem hunc <hi rend="bold">E</hi><hi rend="sup">3</hi><hi rend="italics">va.S</hi></note> circuitum Erato-5
+sthenes, in<note place="unspecified">in <hi rend="italics">om.</hi><hi rend="bold">eap</hi></note> omnium quidem litterarum subtilitate, set<note place="unspecified">set <hi rend="italics">ego.</hi>
+et <hi rend="bold">p</hi><hi rend="italics">v. om. ll. D</hi></note> in<note place="unspecified">in <hi rend="italics">om. p</hi></note>
+hac utique<note place="unspecified">???ui???e <hi rend="bold">F</hi><hi rend="sup">1</hi>. quippe <hi rend="bold">a</hi></note> praeter ceteros<note place="unspecified">ceteras <hi rend="bold">Ay</hi></note> solers, quem cunctis probari
+video, CCLII milium stadiorum prodidit, quae mensura
+Romana conputatione efficit<note place="unspecified">effecit <hi rend="bold">AFRea</hi></note> trecentiens<note place="unspecified">trecenties (tric- <hi rend="bold">y</hi>)
+et <hi rend="bold">AF</hi><hi rend="sup">2</hi><hi rend="bold">y</hi></note> quindeciens centena
+milia passuum: inprobum ausum, verum<note place="unspecified">uero <hi rend="bold">R</hi></note> ita subtili argumentatione
+<note place="unspecified">argumentatione <hi rend="bold">DFdREapz</hi><hi rend="italics">v</hi>(<hi rend="italics">H</hi>). con-
+putat- <hi rend="bold">AR</hi><hi rend="sup">2</hi><hi rend="italics">inmarg.y G</hi></note> conprehensum, ut pudeat non credere. Hipparchus
+, et in coarguendo eo et in reliqua omni<note place="unspecified">omni <hi rend="italics">om.</hi><hi rend="bold">DFR</hi><hi rend="sup">1</hi></note> diligentia
+ mirus, adicit<note place="unspecified">adiecit <hi rend="bold">y</hi></note> stadiorum paulo minus <hi rend="overline">XXVI</hi><note place="unspecified"><hi rend="overline">XXVI</hi><hi rend="bold">ARTy</hi><hi rend="italics">S.</hi><hi rend="overline">XXV</hi><hi rend="italics">rv</hi></note>. <milestone unit="section" n="248"/><note place="unspecified">cfr. Berger Eratosth. fragm. p. 124.</note></p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

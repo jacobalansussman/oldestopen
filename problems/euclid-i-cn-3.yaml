@@ -1,0 +1,54 @@
+id: euclid-i-cn-3
+title: "If equals are subtracted from equals, are the remainders equal?"
+statement: |
+  If equals are subtracted from equals, the remainders are equal, for each kind of magnitude in Book I. (1) Straight
+  lines: if B lies strictly between A and C and E strictly between D and F, with AC = DF and AB = DE, then BC = EF.
+  (2) Straight lines taken together: if L₁ and L₂ together equal M₁ and M₂ together, and L₁ = M₁, then L₂ = M₂. (3)
+  Angles: if X lies strictly between A and C and Y strictly between D and F, with ∠ABC = ∠DEF and ∠ABX = ∠DEY, then
+  ∠XBC = ∠YEF. (4) Angles taken together, as for straight lines. (5) Rectilineal figures: if the wholes S₁ ∪ R₁ and
+  S₂ ∪ R₂ have equal areas, where S₁ and R₁ do not overlap (their common part has zero area) and neither do S₂ and
+  R₂, and the parts taken away, S₁ and S₂, have equal areas, then the remainders R₁ and R₂ have equal areas. Here a
+  straight line has two distinct ends; an angle is rectilineal (its arms do not lie in a straight line) and is
+  measured in radians; straight lines or angles 'taken together' are a nonempty list of them, whose magnitude is the
+  sum of their lengths or angles; a rectilineal figure is a nonempty finite union of triangles, measured by its
+  area.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I, Common Notion 3"
+  citation: "Euclid, Elements I, Common Notion 3. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 3, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155."
+  witness: null
+  original: |
+    καὶ ἐὰν ἀπὸ ἴσων ἴσα ἀφαιρεθῇ, τὰ καταλειπόμενά ἐστιν ἴσα.
+  translation: |
+    If equals be subtracted from equals, the remainders are equal.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ ἐὰν ἀπὸ ἴσων ἴσα ἀφαιρεθῇ, τὰ καταλειπόμενά ἐστιν ἴσα is literally 'if equals are taken away from equals,
+    the remainders are equal'. 'Subtracted' is the standard rendering of ἀφαιρεῖν.
+status: "true"
+proof:
+  citation: "Euclid gives no proof: the common notions are his axioms. Settled directly in the Euclidean plane ℝ² by additivity of length, angle and area; checked in Lean. In Hilbert's system angle subtraction is §7 Theorem 14, and polygons of equal area taken from polygons of equal area leave polygons of equal content (§18): D. Hilbert, Grundlagen der Geometrie (1899), trans. E. J. Townsend, The Foundations of Geometry (Chicago: Open Court, 1902)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion3
+  resolution: OldestOpen.Euclid.BookI.CommonNotion3_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Book I's angle subtractions (I.14, I.15) take an angle away from sums equal to two right angles; the clauses for
+  angles taken together cover them. The figure clause covers I.35, where the triangle DGE is taken from equal
+  triangles.
+
+  The second formalization's clauses for magnitudes taken together were added at the fix step, after its author had
+  seen the main statement, so for those clauses the proved equivalence is not independent evidence; the adversarial
+  review checked them directly against the text.

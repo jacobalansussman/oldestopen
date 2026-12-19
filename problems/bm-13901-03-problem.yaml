@@ -1,0 +1,52 @@
+id: bm-13901-03-problem
+title: "A third of the area taken away and a third of the side added give 0;20: what is the side?"
+statement: |
+  A third of a square's area is taken away, and a third of its side is added to the area; the result is 0;20 (=
+  1/3). The side is 0;30 (= 1/2): the only positive rational number s with s² − s²/3 + s/3 = 1/3 is 1/2.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 3, obv. i 9-10"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 9-10 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 9. ša-lu-uš-ti A.ŠA₃ as-su₂-<uh> ša-lu-uš-ti mi-it-har-tim a-na ŠA₃{bi}
+    o i 10. A.ŠA₃{lim} u₂-ṣi-ib-ma 20-E …
+  translation: |
+    I took away a third of the area. I added a third of the square-side to inside the area and it was 0;20. …
+  emendation: |
+    Obv. i 9 as-su₂-<uh>: Robson supplies the sign uh, which the scribe left out of 'I took away' (spelling only; no
+    effect on the mathematics).
+  attribution: plain-meaning
+  attribution_note: |
+    The data are in the text's own idiom: a third of the area taken away, a third of the side added 'to inside the
+    area', 20. The question is implicit, and the place value 0;20 is fixed by the procedure's own sums.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P03Problem_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    3(s² − s²/3 + s/3 − 1/3) = (2s − 1)(s + 1), so 1/2 is the only positive solution; the other root, −1, is not a
+    length. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P03Problem
+  resolution: OldestOpen.BM13901.P03Problem_true
+  fidelity: passed
+  reading: as-written
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. Whether the third of the side is added to the original area or to what
+  remains of it, the equation is the same. The statement is undamaged up to 20 (the half-damaged ⸢wa⸣ of obv. i 10
+  belongs to the procedure).

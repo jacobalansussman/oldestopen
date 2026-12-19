@@ -1,0 +1,51 @@
+id: bryson-quadrature-of-the-circle-b5
+title: Is the rectilinear figure drawn between the inscribed and circumscribed figures equal to the circle, so that the circle can be squared?
+statement: The c19 claim holds and every polygon has a square of equal area (false, since c19 is false).
+kind: yes-no
+date:
+  earliest: -400
+  latest: -350
+  note: Composition date of the text (catalog bryson-quadrature-of-the-circle). Bryson was a generation younger than Antiphon, a pupil of Socrates or of Euclid of Megara.
+source:
+  text: bryson-quadrature-of-the-circle
+  author: Bryson of Heraclea
+  work: Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia)
+  locus: Philoponus in APo 111-112 (Alexander's account)
+  citation: "Bryson of Heraclea, quadrature of the circle by inscribed and circumscribed figures (testimonia), Philoponus in APo 111-112 (Alexander's account). Edition named in the catalog: Wallies, M. (ed.) Ioannis Philoponi in Aristotelis Analytica posteriora commentaria (Commentaria in Aristotelem Graeca XIII.3). Berlin, 1909."
+  witness: "Aristotle, Posterior Analytics I.9, 75b37-76a3 and Sophistical Refutations 11, 171b16-172a4 (c. 350-322 BCE); the method is described by Themistius (on An. Post. 19.11-20 Wallies), Philoponus (on An. Post. 111.20-114.17 Wallies) and the commentary on Soph. El. ascribed to Alexander (90.10-21 Wallies). That commentary is spurious: Wallies prints it as 'Alexandri quod fertur', OGL marks it '[Sp.]', and it is usually ascribed to Michael of Ephesus, so it is a 12th-century witness."
+  original: |-
+    τοσοῦτόν φησιν. δὲ Ἀλέξανδρός φησι τὸν Βρύσωνα ἐπιχειρῆσαι
+    τετραγωνίσια τὸν κύκλον τὸν τρόπον τοῦτον. | παντός, φησίν, ἐγγραφομένου 118 r
+    ἐν τῷ κύκλῳ εὐθυγράμμου σχήματος μείζων ἐστὶν ὁ κύκλος, τοῦ
+    δὲ περιγραφομένου ἐλάττων ἐγγράφεσθαι δὲ λέγεται ἐν κύκλῳ εὐθύγραμμον
+    τὸ ἐντὸς τοῦ κύκλου γραφόμενον, περιγράφεσθαι δὲ τὸ ἐκτός)· ἀλλὰ καὶ
+
+     τὸ μεταξὺ τοῦ τε ἐγγραφομένου ἰαὶ περιγραφομένον εὐθυγράμμου γραφόμενον
+
+    εὐθύγραμμον σχῆμα τοῦ μὲν περιγραφομένον ἐστὶν ἔλαττον τοῦ δὲ
+    ἐγγραφομένου μεῖζον· τὰ δὲ τοῦ αὐτοῦ μέζονα καὶ ἐλάττονα ἴσα ἀλλήλοις
+    ἐστίν· ὁ κύκλος ἄρα ἴσος ἐστὶ τῷ μεταξὺ γραφομένῳ εὐθυγράμμῳ τοῦ τε
+    ἐγγραφομένου καὶ περιγραφομέου. ἔχομεν δὲ παντὶ δοθέντι εὐθυγράμμῳ
+  translation: Every rectilinear figure inscribed in the circle is less than the circle and every circumscribed one greater; and the rectilinear figure drawn between the inscribed and circumscribed is less than the circumscribed and greater than the inscribed; things greater and less than the same are equal; so the circle equals the rectilinear figure drawn between; and we can square every given rectilinear figure.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: same invalid inference as b1 and b4 Checked in Lean (OldestOpen.Listed.r1u05.c20_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u05.c20
+  resolution: OldestOpen.Listed.r1u05.c20_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted as c19, with a square of the midpoint area. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main used regular polygons and omitted the source's second step (every rectilinear figure can be squared); blind states both (R3). Refuted through c19. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u05.c20_equiv)."

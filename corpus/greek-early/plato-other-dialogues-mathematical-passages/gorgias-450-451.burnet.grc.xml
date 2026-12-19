@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Γοργίας</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+	<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1903</date>
+			</imprint>
+			<biblScope unit="volume">3</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb03platuoft/page/361/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Καλλίκλης</persName></person>
+		<person><persName>Σωκράτης</persName></person>
+		<person><persName>Χαιρεφῶν</persName></person>
+		<person><persName>Γοργίας</persName></person>
+		<person><persName>Πῶλος</persName></person>
+	</particDesc>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change when="2017-06-23" who="Lisa Cerrato">EpiDoc and CTS conversion.</change> 
+	<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+     <change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg023.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg023.perseus-grc2" type="edition" xml:lang="grc">
+<!-- Oldest Open excerpt: Plato, Gorgias, Stephanus pages 450-451 (450a-451e: arithmetic, logistic and geometry among the arts that work through speech; arithmetic about the odd and even, logistic about their quantities relative to themselves and to each other, 450d-451c), copied verbatim (header and markup unchanged) from canonical-greekLit data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml; the rest of the dialogue is omitted. -->
+<div type="textpart" subtype="section" resp="perseus" n="450"> <p><said who="#Σωκράτης"><label>ΣΩ.</label> ἆρʼ οὖν,<milestone n="450" unit="page" resp="Stephanus"/><milestone unit="section" resp="Stephanus" n="450a"/>ἣν νυνδὴ ἐλέγομεν, ἡ ἰατρικὴ περὶ τῶν καμνόντων ποιεῖ δυνατοὺς εἶναι φρονεῖν καὶ λέγειν;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ἀνάγκη.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ ἡ ἰατρικὴ ἄρα, ὡς ἔοικεν, περὶ λόγους ἐστίν.</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τούς γε περὶ τὰ νοσήματα;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> μάλιστα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> οὐκοῦν καὶ ἡ γυμναστικὴ περὶ λόγους ἐστὶν τοὺς περὶ εὐεξίαν τε τῶν σωμάτων καὶ καχεξίαν;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> πάνυ γε.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> καὶ μὴν καὶ αἱ ἄλλαι τέχναι, ὦ Γοργία, οὕτως <milestone unit="section" resp="Stephanus" n="450b"/> ἔχουσιν· ἑκάστη αὐτῶν περὶ λόγους ἐστὶν τούτους, οἳ τυγχάνουσιν ὄντες περὶ τὸ πρᾶγμα οὗ ἑκάστη ἐστὶν ἡ τέχνη.</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> φαίνεται.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> τί οὖν δή ποτε τὰς ἄλλας τέχνας οὐ ῥητορικὰς καλεῖς, οὔσας περὶ λόγους, εἴπερ ταύτην ῥητορικὴν καλεῖς, ἣ ἂν ᾖ περὶ λόγους;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ὅτι, ὦ Σώκρατες, τῶν μὲν ἄλλων τεχνῶν περὶ χειρουργίας τε καὶ τοιαύτας πράξεις ὡς ἔπος εἰπεῖν πᾶσά ἐστιν ἡ ἐπιστήμη, τῆς δὲ ῥητορικῆς οὐδέν ἐστιν τοιοῦτον χειρούργημα, ἀλλὰ πᾶσα ἡ πρᾶξις καὶ ἡ κύρωσις διὰ λόγων <milestone unit="section" resp="Stephanus" n="450c"/> ἐστίν. διὰ ταῦτʼ ἐγὼ τὴν ῥητορικὴν τέχνην ἀξιῶ εἶναι περὶ λόγους, ὀρθῶς λέγων, ὡς ἐγώ φημι.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἆρʼ οὖν μανθάνω οἵαν αὐτὴν βούλει καλεῖν; τάχα δὲ εἴσομαι σαφέστερον. ἀλλʼ ἀπόκριναι· εἰσὶν ἡμῖν τέχναι. ἦ γάρ;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ναί.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> πασῶν δὴ οἶμαι τῶν τεχνῶν τῶν μὲν ἐργασία τὸ πολύ ἐστιν καὶ λόγου βραχέος δέονται, ἔνιαι δὲ οὐδενὸς ἀλλὰ τὸ τῆς τέχνης περαίνοιτο ἂν καὶ διὰ σιγῆς, οἷον γραφικὴ καὶ ἀνδριαντοποιία καὶ ἄλλαι πολλαί. τὰς τοιαύτας <milestone unit="section" resp="Stephanus" n="450d"/> μοι δοκεῖς λέγειν, περὶ ἃς οὐ φῂς τὴν ῥητορικὴν εἶναι· ἢ οὔ;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> πάνυ μὲν οὖν καλῶς ὑπολαμβάνεις, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἕτεραι δέ γέ εἰσι τῶν τεχνῶν αἳ διὰ λόγου πᾶν περαίνουσι, καὶ ἔργου ὡς ἔπος εἰπεῖν ἢ οὐδενὸς προσδέονται ἢ βραχέος πάνυ, οἷον ἡ ἀριθμητικὴ καὶ λογιστικὴ καὶ γεωμετρικὴ καὶ πεττευτική γε καὶ ἄλλαι πολλαὶ τέχναι, ὧν ἔνιαι σχεδόν τι ἴσους τοὺς λόγους ἔχουσι ταῖς πράξεσιν, αἱ δὲ πολλαὶ πλείους, καὶ τὸ παράπαν πᾶσα ἡ πρᾶξις καὶ τὸ <milestone unit="section" resp="Stephanus" n="450e"/> κῦρος αὐταῖς διὰ λόγων ἐστίν. τῶν τοιούτων τινά μοι δοκεῖς λέγειν τὴν ῥητορικήν.</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ἀληθῆ λέγεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ οὔτοι τούτων γε οὐδεμίαν οἶμαί σε βούλεσθαι ῥητορικὴν καλεῖν, οὐχ ὅτι τῷ ῥήματι οὕτως εἶπες, ὅτι ἡ διὰ λόγου τὸ κῦρος ἔχουσα ῥητορική ἐστιν, καὶ ὑπολάβοι ἄν τις, εἰ βούλοιτο δυσχεραίνειν ἐν τοῖς λόγοις, <q>τὴν ἀριθμητικὴν ἄρα ῥητορικήν, ὦ Γοργία, λέγεις;</q> ἀλλʼ οὐκ οἶμαί σε οὔτε τὴν ἀριθμητικὴν οὔτε τὴν γεωμετρίαν ῥητορικὴν λέγειν.</said></p></div>
+<div type="textpart" subtype="section" resp="perseus" n="451"> 
+<p><said who="#Γοργίας"><milestone n="451" unit="page" resp="Stephanus"/><milestone unit="section" resp="Stephanus" n="451a"/><label>ΓΟΡ.</label> ὀρθῶς γὰρ οἴει, ὦ Σώκρατες, καὶ δικαίως ὑπολαμβάνεις.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἴθι νυν καὶ σὺ τὴν ἀπόκρισιν ἣν ἠρόμην διαπέρανον. ἐπεὶ γὰρ ῥητορικὴ τυγχάνει μὲν οὖσα τούτων τις τῶν τεχνῶν τῶν τὸ πολὺ λόγῳ χρωμένων, τυγχάνουσιν δὲ καὶ ἄλλαι τοιαῦται οὖσαι, πειρῶ εἰπεῖν ἡ περὶ τί ἐν λόγοις τὸ κῦρος ἔχουσα ῥητορική ἐστιν. ὥσπερ ἂν εἴ τίς με ἔροιτο ὧν νυνδὴ ἔλεγον περὶ ἡστινοσοῦν τῶν τεχνῶν· <q>ὦ Σώκρατες, τίς <milestone unit="section" resp="Stephanus" n="451b"/> ἐστιν ἡ ἀριθμητικὴ τέχνη;</q> εἴποιμʼ ἂν αὐτῷ, ὥσπερ σὺ ἄρτι, ὅτι τῶν διὰ λόγου τις τὸ κῦρος ἐχουσῶν. καὶ εἴ με ἐπανέροιτο· <q>τῶν περὶ τί;</q> εἴποιμʼ ἂν ὅτι τῶν περὶ τὸ ἄρτιόν τε καὶ περιττὸν <del>γνῶσις</del>, ὅσα ἂν ἑκάτερα τυγχάνῃ ὄντα. εἰ δʼ αὖ ἔροιτο· <q>τὴν δὲ λογιστικὴν τίνα καλεῖς τέχνην;</q> εἴποιμʼ ἂν ὅτι καὶ αὕτη ἐστὶν τῶν λόγῳ τὸ πᾶν κυρουμένων· καὶ εἰ ἐπανέροιτο· <q>ἡ περὶ τί;</q> εἴποιμʼ ἂν ὥσπερ οἱ ἐν τῷ δήμῳ <milestone unit="section" resp="Stephanus" n="451c"/> συγγραφόμενοι, ὅτι τὰ μὲν ἄλλα καθάπερ ἡ ἀριθμητικὴ ἡ λογιστικὴ ἔχει—περὶ τὸ αὐτὸ γάρ ἐστιν, τό τε ἄρτιον καὶ τὸ περιττόν—διαφέρει δὲ τοσοῦτον, ὅτι καὶ πρὸς αὑτὰ καὶ πρὸς ἄλληλα πῶς ἔχει πλήθους ἐπισκοπεῖ τὸ περιττὸν καὶ τὸ ἄρτιον ἡ λογιστική. καὶ εἴ τις τὴν ἀστρονομίαν ἀνέροιτο, ἐμοῦ λέγοντος ὅτι καὶ αὕτη λόγῳ κυροῦται τὰ πάντα, <q>οἱ δὲ λόγοι οἱ τῆς ἀστρονομίας,</q> εἰ φαίη, <q>περὶ τί εἰσιν, ὦ Σώκρατες;</q> εἴποιμʼ ἂν ὅτι περὶ τὴν τῶν ἄστρων φορὰν καὶ ἡλίου καὶ σελήνης, πῶς πρὸς ἄλληλα τάχους ἔχει.</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ὀρθῶς γε λέγων σύ, ὦ Σώκρατες.</said></p>
+
+<p><said who="#Σωκράτης"><milestone unit="section" resp="Stephanus" n="451d"/><label>ΣΩ.</label> ἴθι δὴ καὶ σύ, ὦ Γοργία. τυγχάνει μὲν γὰρ δὴ ἡ ῥητορικὴ οὖσα τῶν λόγῳ τὰ πάντα διαπραττομένων τε καὶ κυρουμένων· ἦ γάρ;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ἔστι ταῦτα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> λέγε δὴ τῶν περὶ τί; <add>τί</add> ἐστι τοῦτο τῶν ὄντων, περὶ οὗ οὗτοι οἱ λόγοι εἰσὶν οἷς ἡ ῥητορικὴ χρῆται;</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> τὰ μέγιστα τῶν ἀνθρωπείων πραγμάτων, ὦ Σώκρατες, καὶ ἄριστα.</said></p>
+
+<p><said who="#Σωκράτης"><label>ΣΩ.</label> ἀλλʼ, ὦ Γοργία, ἀμφισβητήσιμον καὶ τοῦτο λέγεις <milestone unit="section" resp="Stephanus" n="451e"/> καὶ οὐδέν πω σαφές. οἴομαι γάρ σε ἀκηκοέναι ἐν τοῖς συμποσίοις ᾀδόντων ἀνθρώπων τοῦτο τὸ σκολιόν, ἐν ᾧ καταριθμοῦνται ᾁδοντες ὅτι <quote type="paraphrase">ὑγιαίνειν μὲν ἄριστόν</quote> ἐστιν, τὸ δὲ <quote type="continued">δεύτερον καλὸν γενέσθαι, τρίτον δέ</quote>, ὥς φησιν ὁ ποιητὴς τοῦ σκολιοῦ, <quote type="continued">τὸ πλουτεῖν ἀδόλως</quote>.</said></p>
+
+<p><said who="#Γοργίας"><label>ΓΟΡ.</label> ἀκήκοα γάρ· ἀλλὰ πρὸς τί τοῦτο λέγεις;</said></p></div>
+</div>
+		</body>
+	</text>
+
+</TEI>

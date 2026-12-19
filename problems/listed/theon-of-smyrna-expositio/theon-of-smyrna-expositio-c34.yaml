@@ -1,0 +1,50 @@
+id: theon-of-smyrna-expositio-c34
+title: Is every three-term proportion resolved by subtraction back into the one it came from and finally into equality?
+statement: For a proportion a<b<c of numbers (ac=b^2), the resolution (a, b-a, c-a-2(b-a)) is a proportion of positive numbers which Adrastus' composition turns back into (a,b,c); repeating the resolution reaches three equal positive numbers.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.110-111 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.110-111 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    πᾶσαι δʼ αἱ τοιαῦται ἀναλογίαι καὶ οἱ ἐν αὐταῖς
+
+     λόγοι πάντες, καθάπερ συνεστᾶσιν ἐκ πρώτου τοῦ τῆς
+    ἰσότητος λόγου, οὕτως καὶ ἀναλύονται εἰς ἔσχατον τοῦ-
+    τον. ἂν γὰρ ἐξ ὁποιασοῦν ἀναλογίας ἐν τρισὶν ὅροις
+    ἀνίσοις οὕτως ἀφελόντες ἀπὸ μὲν τοῦ μέσου τὸν ἐλά-
+    χιστον, ἀπὸ δὲ τοῦ μεγίστου τόν τε ἐλάχιστον καὶ δύο
+
+     τοιούτους ὁποῖος ἐλείφθη τοῦ μέσου ἀφαιρεθέντος ἀπʼ
+    9 πολλαπλασιεπιμόριος ἀναλογία ἡ διπλασιεπίτριτος] ἐπι-
+    μερὴς ἀναλογία διπλάσιος δὲ ἐπίτριτος A, fort. add. 〈οἷον ἐκ
+    τῶν θ΄ ιβ΄ ιϛ΄ ἔσται ἡ〉 12 ὁ om. apogr. 14 πολυπλασι-
+    επιμόριος A1 ἡ] ὁ A 19 inscr. ὅτι ἀναλύονται αἱ
+    ἀναλογίαι εἰς ἰσότητα A, ϛ in mg. 23 οὕτως del. vid.
+    25 ἐλήφθη A
+
+     [pb 111]
+    αὐτοῦ τοῦ ἐλαχίστου τοὺς γενομένους τάξωμ …
+  translation: All such proportions and all the ratios in them, as they are composed from the first ratio of equality, so they are resolved finally into it. For if from any proportion of three unequal terms we subtract from the middle the least, and from the greatest the least and twice what was left of the middle, and set the results in order, first the least, then what was left of the middle, last what was left of the extreme, the proportion so resolved will be resolved into the one before it from which it was composed. This always being done, the resolution will come at last to the proportion of equality, from which all were first composed; and that is resolved no further, only into the ratio of equality.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: inverse of the Adrastus construction Checked in Lean (OldestOpen.Listed.r3u42.c13_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c13
+  resolution: OldestOpen.Listed.r3u42.c13_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. When the resolved terms are no longer in increasing order Theon's rule is applied with the least extreme first, as he says ('the least'). The last step (equality only into the ratio of equality) is not stated. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main stated resolve(compose t)=t, the converse of the source's 'resolved into the one from which it was composed'; blind's increasing listing is the source's least/middle/greatest (R10, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u42.Fidelity.c13_equiv)."

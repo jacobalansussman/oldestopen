@@ -1,0 +1,78 @@
+id: bm-13901-16-steps
+title: Are the scribe's values in problem 16's procedure correct?
+statement: |
+  The procedure of problem 16 states these values, and each stated relation holds: (1) a third of 1 is 0;20
+  (1/3 × 1 = 0;20); (2) half of 1 is 0;30; (3) 0;30 × 0;20 = 0;10; (4) 0;10 × 0;10 = 0;01 40; (5) 0;01 40 + 0;05 =
+  0;06 40; (6) 0;20 is the square root of 0;06 40 (0;20² = 0;06 40 and 0;20 ≥ 0); (7) 0;10 + 0;20 = 0;30. As exact
+  rational numbers: (1) 1/3 × 1 = 1/3; (2) 1/2 × 1 = 1/2; (3) 1/2 × 1/3 = 1/6; (4) 1/6 × 1/6 = 1/36;
+  (5) 1/36 + 1/12 = 1/9; (6) (1/3)² = 1/9 and 1/3 ≥ 0; (7) 1/6 + 1/3 = 1/2.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 16, rev. i 21'-25'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 21'-25' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted). For rev. i 22' also H. Brunke, \"On Systems of the Second Degree - Some Thoughts (and a Lot of Pictures)\", Cuneiform Digital Library Preprints 21.0 (2021), https://cdli.earth/articles/cdlp/21.0, App. B.2.2, pp. 97-98 (transliteration after O. Neugebauer, MKT III, p. 4; his rev. i 23-28 are Robson's rev. i 20'-25')."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 21'. [1 wa-ṣi-tim ta-la-pa-at] ša-lu-uš-ti 1 wa-ṣi-tim 20
+    r i 22'. [ba-ma-at 1] ⸢te⸣-he-pe 30 a-na 30 ta-na-ši-ma 10
+    r i 23'. [10 u₃ 10 tu-uš]-⸢ta⸣-kal 1.40 a-na 5 tu-ṣa-ab-ma
+    r i 24'. [6.40-E 20 IB₂.SI₈] 10 ša tu-uš-ta-ki-lu a-na 20 tu-ṣa-ab-ma
+    r i 25'. [30] mi-it-har-tum
+    (Brunke's transliteration of rev. i 22', his line 25, after Neugebauer: "30 a-na 20 ta-na-ši-ma 10". The ORACC
+    "30 a-na 30" is a typing slip of the digital transliteration; see notes.)
+  translation: |
+    [You put down 1, the projection.] A third of 1, the projection is 0;20.
+    You break off [half of 1, the projection]. You multiply 0;30 by 0;20 and (it is) 0;10.
+    [You] combine [0;10 and 0;10]. You add 0;01 40 to 0;05 and
+    [0;06 40 squares 0;20]. You add 0;10 that you combined to 0;20 and
+    the square-side is 0;30.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    Each value is stated in the procedure's idiom: "a third of 1", "you break off half of 1 ... 0;30", "you multiply
+    0;30 by 0;20 and (it is) 0;10", "combine" as multiply, "you add", "X squares Y" as a square root. Several results
+    are written only as the next step's operand. Some operands and results are restorations; that is recorded by the
+    reading, not the grade.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P16Steps_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted, with the second factor of rev. i 22' as read in
+    Robson's translation and in H. Brunke, Cuneiform Digital Library Preprints 21.0 (2021), App. B.2.2, p. 97, after
+    Neugebauer, MKT III, p. 4.
+  year: null
+  note: |
+    All seven relations check: 1/3, 1/2, 1/6, 1/36, 1/9, √(1/9) = 1/3, 1/2. No print edition was consulted, so no
+    year is given.
+lean:
+  statement: OldestOpen.BM13901.P16Steps
+  resolution: OldestOpen.BM13901.P16Steps_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 0;20 = 1/3, 0;30 = 1/2, 0;10 = 1/6, 0;01 40 = 1/36, 0;06 40 = 1/9.
+
+  The second factor of step 3. The ORACC transliteration of rev. i 22' prints "30 a-na 30 ta-na-ši-ma 10", with the
+  second 30 unbracketed and unmarked, which would make the product false (0;30 × 0;30 = 0;15). The tablet's reading
+  is 20, and 0;30 × 0;20 = 0;10 is formalized: Robson's own translation of the line has "You multiply 0;30 by 0;20 and
+  (it is) 0;10", without the « » < > marks she uses for the tablet's errors (17!(16), «46» <21>); Brunke (2021,
+  p. 97), transliterating problem 16 after Neugebauer (MKT III, p. 4), reads "30 a-na 20 ta-na-ši-ma 10", and every
+  other number of the problem in his copy matches the ORACC edition; 0;20 is the "third of 1" of step 1, and the
+  procedure needs the half coefficient 0;30 × 0;20 = 0;10, the result the later steps use. So the 30 is a typing slip
+  of the digital transliteration. This corrects the transliteration back to the tablet's reading; it is not an
+  emendation of the tablet, so source.emendation is null and no error entry is made for the slip.
+
+  Restored by the editor: "you put down 1, the projection" (rev. i 21'), "half of 1" (ba-ma-at 1; the verb ⸢te⸣-he-pe
+  survives), the factors 10 and 10 of step 4 (the product 1.40 is preserved), the sum 6.40 of step 5 and all of step
+  6 ("[6.40-E 20 IB₂.SI₈]"; the 20 is preserved later in the line), and the result [30] of step 7.

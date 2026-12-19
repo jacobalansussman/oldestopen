@@ -1,0 +1,50 @@
+id: apollonius-cutting-off-of-a-ratio-i-0
+title: Can a line always be drawn through a given point cutting off from two given lines, at given points, segments in a given ratio?
+statement: "For any two distinct lines, a point E on the first and Z on the second, a point Θ on neither, and a ratio N1N2 : O1O2, there are constructible points K ≠ E on the first line and Λ ≠ Z on the second, with Θ on the line KΛ and EK : ZΛ equal to the given ratio. Refuted: for the parallel lines y = 1, y = 0 with E = (0,1), Z = (0,0) and Θ = (0,-1), every line through Θ cuts EK : ZΛ = 2, so the ratio 1 cannot be cut off."
+kind: construction
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-cutting-off-of-a-ratio). Dated with Apollonius (c. 240-190 BCE).
+source:
+  text: apollonius-cutting-off-of-a-ratio
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Cutting off of a Ratio
+  locus: Lib. I, enunciation
+  citation: "Apollonius of Perga, Cutting off of a Ratio, Lib. I, enunciation. Edition named in the catalog: Halley, E. (trans.) Apollonii Pergaei de rationis sectione libri duo ex Arabico versi. Oxford, 1706."
+  witness: An Arabic translation in the Bodleian Library, Oxford, first studied by Edward Bernard and translated into Latin by Halley (1706); its shelfmark is not given here. The Arabic is also in Istanbul, Süleymaniye, Ayasofya 4830 (copied 1229-30), a primary witness used for the modern edition. Pappus, Collection VII, summarises the Greek original and gives lemmas.
+  original: |-
+    vel fele interlecent j & datum fit in utroque illarum
+    pundum; fitque etiam ratio data : & praeterea da-
+    tum fit pundum extra redas datas. Ducere oportet
+    ^ pundo dato lineam redam, quae occurrens redis
+    politione datis, ab iplis auferat legmenta quae fint
+    inter le in ratione dati.
+
+    j . '....Vi • ») .. » v: ;• . • •«•...
+
+    Primo fint duae redae politione datae invicem parallelae- ut
+    A B, r A ; & fumatur in redii A B pundum E, & in r A pun-
+  translation: Let there be two infinite straight lines given in position in the same plane, either parallel or cutting one another, and a point given on each; let there be a given ratio, and moreover a point given outside the given lines. It is required to draw from the given point a straight line which, meeting the lines given in position, cuts off from them segments adjacent to the given points which are to one another in the given ratio.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Proved in the text itself (Apollonius of Perga, Cutting off of a Ratio, Lib. I, enunciation). Checked in Lean (OldestOpen.Listed.r4u01.c32_false).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u01.c32
+  resolution: OldestOpen.Listed.r4u01.c32_false
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as a construction for all data (R6); it fails when the given point is on the line through the two given points, a case no locus of Book I covers. The book's own cases carry limits (diorisms), stated separately. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u01.c32_equiv)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

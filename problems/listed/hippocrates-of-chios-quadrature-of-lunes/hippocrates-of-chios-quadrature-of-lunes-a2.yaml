@@ -1,0 +1,45 @@
+id: hippocrates-of-chios-quadrature-of-lunes-a2
+title: Do the three lunes on the hexagon sides with the semicircle on AB equal the trapezium?
+statement: If CD = 2AB and CE, EF, FD are hexagon sides (each equal to the radius) in the semicircle on CD, then the three lunes on CE, EF, FD (their discs outside the circle on CD) together with the closed semicircle on AB have the area of the trapezium CEFD.
+kind: yes-no
+date:
+  earliest: -450
+  latest: -410
+  note: Composition date of the text (catalog hippocrates-of-chios-quadrature-of-lunes). Hippocrates was apparently in Athens during much of the second half of the 5th century BCE (Heath suggests c. 450-430). The intermediate source, Eudemus's History of Geometry, was written c. 330-300 BCE.
+source:
+  text: hippocrates-of-chios-quadrature-of-lunes
+  author: Hippocrates of Chios
+  work: Hippocrates of Chios, quadrature of lunes (Eudemus's account in Simplicius)
+  locus: Simplicius in Phys. 56.22-57.17 (Alexander's report)
+  citation: "Hippocrates of Chios, quadrature of lunes (Eudemus's account in Simplicius), Simplicius in Phys. 56.22-57.17 (Alexander's report). Edition named in the catalog: Diels, H. (ed.) Simplicii in Aristotelis Physicorum libros quattuor priores commentaria (Commentaria in Aristotelem Graeca IX). Berlin, 1882, pp. 60.22-68.32."
+  witness: Simplicius, Commentary on Aristotle's Physics I.2, pp. 60.22-68.32 Diels (written after 529 CE), quoting Eudemus 'word for word' with his own additions; Simplicius also gives (pp. 56-57) a shorter, different account from Alexander of Aphrodisias. Aristotle alludes to the quadrature 'by means of segments' (Sophistical Refutations 11, 171b15; Physics I.2, 185a16).
+  original: |-
+    Εστω εὐθεῖα ἡ ΑΒ, καὶ περὶ αὐτὴν ἡμικύκλιον περιγεγράφθω. καὶ
+    κείσθω τῆς ΑΒ διπλῆ ἡ ΓΔ, καὶ περὶ τὴν ΓΔ ἡμικύκλιον περιγεγράφθω,
+
+    2 περιγεγραμμένην Eb ΑΓΒ Spcngel: ΑΒΓ libii καὶ τετμήσθω ἡ ΑΒ aEb: ora.
+
+     καὶ ἐγγραφέσθωσαν εἰς τὸ ἡμικύκλιον τοὐ εἰς τὸν κύκλον ἐγγραφομένου
+    DF 3 post Δ add. τετμημένον D et mrg. F 7 ΑΓΒ DE: ΑΒΓ aF 1) καὶ
+    τῶν ἀπὸ F 11 ἡ ὑποτείνουσα ἀπὸ DEb ιβ (2 cf. VI 20) DEF: δεκαδύῳ a
+    11 ΑΒΓ — ἔστι δὲ τὸ (15) om. F ἐστὶ τὸ ΑΒΓ a 15 ἡμικυκλίου om. Eb 17 ἀφαι-
+    ρείσθω Eb ἀπὸ F 19 τὸν om. DEb 20 προδεδειγμένου DEbF: προαποδεδειγμένου a
+    22 περιγεγράφθω καὶ ἐγραφέσθωσαν εἰς τὸ ἡμικύκλιον F 23 τῆς DEbF cf. p. 57,4.9:
+    τῇ a γεγράφθω D 24 ἐγγεγράφθωσαν a αὐτὸ post εἰς add. α τοῦ εἰς
+    ’τ …
+  translation: "Let AB be a straight line with a semicircle about it; let CD be double AB with a semicircle about it, and let the sides CE, EF, FD of the inscribed hexagon be inscribed in it, with semicircles described about them. Each semicircle on a hexagon side equals the semicircle on AB, since the hexagon side equals the radius; and the semicircle on CD is four times that on AB. So the semicircle on CD equals the four semicircles. Remove the common segments cut off by the hexagon sides: the remaining lunes CHE, EΘF, FKD together with the semicircle on AB are equal to the trapezium CEFD."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Hippocrates of Chios, quadrature of lunes (Eudemus's account in Simplicius), Simplicius in Phys. 56.22-57.17 (Alexander's report)).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r1u03.c50
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. True; not proved here: needs areas of disks and circular segments. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same claim; main's extra hypotheses (C != D, E and F on one side) follow from the others and its half-disc region has area pi(AB/2)^2/2, so equivalence now proved; main still has no proof of its own. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u03.Fidelity.c50_equiv)."

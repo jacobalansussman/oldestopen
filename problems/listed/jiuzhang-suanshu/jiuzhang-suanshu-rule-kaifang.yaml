@@ -1,0 +1,53 @@
+id: jiuzhang-suanshu-rule-kaifang
+title: Does the counting-board procedure extract square roots?
+statement: Digit-by-digit square-root extraction gives root x and remainder r with x²+r = N < (x+1)²; r≠0 implies N is not a square; and the two rules for roots of fractions hold.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IV, after 16
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IV, after 16. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰置積爲實借一算步之超一等〈言百之面〉
+    [Page 0390/134]
+    　　〈十也言萬之面百也〉議所得以一乘所借一算爲法
+    　　而以除〈先得黃甲之面上下相命是自乘而除也〉除已倍法爲
+    　　定法〈倍之者豫張兩面朱羃定袤以待復除故曰定法〉其復除折
+    　　法而下〈欲除朱羃者本當副置所得成方倍之爲定法以折議乘而以除如〉
+    　　〈是當復步之而止乃得相命故使就上折下〉復置借算步之如
+    　　初以復議一乘之〈欲除朱羃之角黃乙之羃其意如初之所得也〉
+    　　所得副以加定法以除以所得副從定法
+    　　〈再以黄乙之面加定法者是則張兩青羃之袤〉復除折下如前若
+    　　開之不盡者爲不可開當以面命之〈術或有以〉
+    [Page 0390/135]
+    　　〈借算加定法而命分者雖麤相近不可用也凡開積爲方方之自乘當還復其積分〉
+    　　〈令不加借算而命分則常微少其加借算而命分則又微多其數不可得而定故惟〉
+    　　〈以面命之爲不失耳譬猶以三除十以其餘爲三分之一而復其數可舉不以面命〉
+    　　〈之加定法如前求其微數微數無名者以爲分子其一退以十爲母其再退以百爲〉
+    　　〈母退之彌下其分彌細則朱羃雖有所乘之數不足言之也〉若實有分
+    　　者通分內子爲定實乃開之訖開其母報
+    　　除〈臣淳風等謹按分母可開者竝通之積先合二母旣開之後一母尚存故開分〉
+    　　〈母求一母爲法以報除也〉若母不可開者又以母再乘
+    　　定實乃開之訖令如母而一〈臣淳風等謹按分母不可〉
+  translation: "Extracting the square root: set the area as dividend; borrow a rod and move it, skipping one place; divide; double the divisor for the fixed divisor; shift back; multiply the borrowed rod by the estimate, add to the fixed divisor, divide ...; if it does not come out it cannot be extracted: name it by the side. With a fraction: convert for the fixed dividend, extract, extract the denominator and divide; if the denominator cannot be extracted, multiply by the denominator, extract, divide by the denominator."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: digit-by-digit square root, (a+b)^2 = a^2+2ab+b^2 (Liu Hui's commentary) Checked in Lean (OldestOpen.Listed.r3u44.c18_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c18
+  resolution: OldestOpen.Listed.r3u44.c18_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Naming an inexact root 'by its side' is terminology and not stated. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Source asserts only 'not exhausted → cannot be extracted' (R4); blind's iff and its ≤ in place of the remainder identity differ; main implies blind. A fresh independent statement is still needed."

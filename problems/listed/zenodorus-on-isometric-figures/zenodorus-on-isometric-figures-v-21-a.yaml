@@ -1,0 +1,37 @@
+id: zenodorus-on-isometric-figures-v-21-a
+title: Is the rectangle contained by the diameter and the circumference four times the circle?
+statement: Four times a disc's area equals diameter times circumference 2πr.
+kind: yes-no
+date:
+  earliest: -200
+  latest: -140
+  note: Composition date of the text (catalog zenodorus-on-isometric-figures). Heath could only place him between 200 BCE and 90 CE, but Diocles's On Burning Mirrors (which mentions Zenodorus in Arcadia) and the Herculaneum Life of Philonides allowed Toomer (1972) to put him in the early 2nd century BCE.
+source:
+  text: zenodorus-on-isometric-figures
+  author: Zenodorus
+  work: Zenodorus, On Isometric Figures
+  locus: Pappus V.21 (p. 336)
+  citation: "Zenodorus, On Isometric Figures, Pappus V.21 (p. 336). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878 (appendix with Theon's extracts in Latin). Read in pappus-collectio-5-ch1-33.hultsch1876.ogl.grc.xml."
+  witness: Theon of Alexandria, commentary on Ptolemy's Almagest Book I (4th century CE), which reproduces a number of the propositions; Pappus, Collection V (c. 320 CE, pp. 308 ff. Hultsch), follows Zenodorus closely.
+  original: |-
+    ΑΒ πρὸς τὸ ἀπὸ Γ∠, ἀλλὰ τοῦ μὲν ΑΒ κύκλου τετραπλάσιόν ἐστι τὸ
+     περιεχύμενον όρθογώνιον
+     ὑπό τε τῆς ΑΒ εὐθείας καὶ τῆς τοῦ
+     κύκλου περιφερείας, τοῦ δὲ Γ∠ κύκλου τετραπλάσιόν ἐστιν τὸ ὑπὸ τῆς
+     Γ∠ εὐθείας καὶ τῆς τοῦ Γ∠ κύκλου περιφερείας (τοῦτο γὰρ
+  translation: ...but the rectangle contained by the straight line AB and the circumference of the circle is four times the circle AB, and that contained by ΓΔ and the circumference of circle ΓΔ is four times circle ΓΔ (for this has been shown before).
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Archimedes, Measurement of a Circle 1; V.6-8 Checked in Lean (OldestOpen.Listed.r3u24.c30_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u24.c30
+  resolution: OldestOpen.Listed.r3u24.c30_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Uses Mathlib's area of a disc, πr². Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". same content; main measures circle lengths by 2πr/rθ, blind by μH[1]; no Mathlib bridge, left not proved A fresh independent statement is still needed."

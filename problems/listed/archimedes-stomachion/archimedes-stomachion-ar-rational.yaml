@@ -1,0 +1,50 @@
+id: archimedes-stomachion-ar-rational
+title: Is each of the fourteen pieces in a rational ratio to the square?
+statement: In any square ABGD with the Stomachion construction's points, each of the fourteen pieces has area a rational multiple of the square's.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-stomachion). Dated within Archimedes's lifetime; its place in his output is unknown.
+source:
+  text: archimedes-stomachion
+  author: Archimedes of Syracuse
+  work: Archimedes, Stomachion (fragments)
+  locus: Suter 1899 pp. 494-496
+  citation: "Archimedes, Stomachion (fragments), Suter 1899 pp. 494-496. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in suter-1899-loculus-archimedius-abh-gesch-math-9.pdf.txt."
+  witness: A fragment of the Greek introduction in the Archimedes Palimpsest (10th century, Walters Art Museum, Baltimore), and a separate Arabic fragment describing the construction of the figure, translated by H. Suter (1899). Ausonius and others mention the puzzle.
+  original: |-
+    das ganze Quadrat in vierzehn Teile. Wir beweisen nun, dafs jeder der
+
+    4) Das griech. z wird gewöhnlich arab. durch „sch“ wiedergegeben, ich er-
+    innere an „Arschimides“ für „Archimedes‘‘.
+
+    6) Antwarpr liest ,sitomáschion", der Vokal nach t ist willkürlich, da da:
+    Wort im arab. Text nicht vokalisiert ist.
+
+    6) Der Text spricht allerdings nur von einem Parallelogramm, in welchem
+    AD = DB sein soll, also von einem Rhombus, allein der Verlauf der Darstellung
+    zeigt, dafs die Figur ein Quadrat sein soll; immerhin gilt die ganze Ableitung
+    für jedes beliebige Parallelogramm.
+    === page 519 ===
+    ‘des Quadrates, resp. des Dr. O BG,
+
+    Der Loculus Archimedius oder das Syntemachion des Archimedes. 495
+
+    vierzeh …
+  translation: We now prove that each of the fourteen parts stands in a rational ratio to the whole square. Since ZG is the diagonal of the rectangle ZG, the triangle DZG is half this rectangle, a quarter of the square; the triangle GNC is a quarter of DZG ... so GNC is 1/16 of the square ... ONC is 1/48 ... the quadrilateral DOCZ 1/6 ... EFQ and GCQ each 1/24 ... EGQ 1/12 ... FQCZ 1/12 ... ZLF 1/24 ... BHT 1/16 ... KHT 1/48, BKH 1/24 ... ALZ 1/12 ... ABM = BML, each 1/12 ... there remains the pentagon LFEHT, 7/48 of the square. So the whole figure ABGD is divided into fourteen parts which stand in rational ratio to it.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (areas computed piece by piece) Checked in Lean (OldestOpen.Listed.r4u01.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u01.c29
+  resolution: OldestOpen.Listed.r4u01.c29_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Proved with the exact fractions 1/16, 1/48, 1/6, 1/24, 1/24, 1/12, 1/12, 1/24, 1/48, 1/24, 1/12, 1/12, 1/12, 7/48. A quadrilateral or pentagon is its region, written as the union of the triangles cut off by a diagonal. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Same claim; pieces as unions of triangles vs convex hulls, Z as foot vs midpoint; conversion needs the figure's coordinates; left. A fresh independent statement is still needed."

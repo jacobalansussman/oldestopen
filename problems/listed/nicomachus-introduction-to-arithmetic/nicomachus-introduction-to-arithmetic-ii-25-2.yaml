@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-25-2
+title: Is the harmonic opposite to the arithmetic in its ratios and in the parts by which the mean exceeds and is exceeded?
+statement: "For integers 0 < a < c: a harmonic mean b has b² < ac and b − a ≠ c − b; an arithmetic mean has ac < b² and (b−a)/a ≠ (c−b)/c; a geometric mean has (b−a)/a = (c−b)/b."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.25.2-3 (p.109-110)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.25.2-3 (p.109-110). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    Ἰδίωμα δὲ ἔχει ὑπεναντίον, ὡς προέφαμεν, τῳ
+    κατὰ τὴν ἀριθμητικήν· ἐκεῖ μὲν γὰρ ἐν τοῖς ἐλάττοσιν
+    ὅροις μείζονες ἦσαν οἱ λόγοι, ἐλάττονες δὲ ἐν
+    τοῖς μείζοσιν, ὧδε δὲ ἀνάπαλιν οἱ μὲν ἐν τοῖς μείζοσι
+    μείζονες, οἱ δὲ ἐν τοῖς ἐλάττοσιν ἐλάττονες, ἵνα ὡς
+
+    ἐν μεσότητι ἀμφοῖν τῇ γεωμετρικῇ εἰκότως ἡ τῶν
+    ἑκατέρωθι λόγων ἰσότης μεταίχμιον οὖσα τοῦ μείζονος
+
+     καὶ τοῦ ἐλάττονος ἐνθεωρῆται. ἔτι ἐν μὲν τῇ
+    ἀριθμητικῇ ὁ μέσος ἑαυτοῦ μέρει τῷ αὐτῷ μείζων
+    τε καὶ ἐλάττων τῶν ἑκατέρωθι φαίνεται, αὐτῶν δὲ
+
+    ἐκείνων ἄλλῳ καὶ ἄλλῳ μείζων ἢ ἐλάττων, ἐν δὲ τῇ
+    ἁρμονικῇ ταύτῃ ὑπεναντίως· ἑαυτοῦ μὲν γὰρ ὁ μέσος
+    ἑτέρῳ τε καὶ ἑτέρῳ μείζων τε καὶ ἐλάττων τῶν
+    ἑκατέρωθί ἐστιν, αὐτῶν δὲ ἐκείνων τῶν ἑκατέρωθι
+    3. β, γ. Ϛ] καὶ ὅ …
+  translation: "It has a property opposite, as we said, to the arithmetic: there the ratios were greater in the smaller terms, smaller in the greater; here conversely greater in the greater, smaller in the smaller ... Further, in the arithmetic the mean is greater and less than those on either side by the same part of itself, but by different parts of them; in the harmonic conversely the mean is greater and less by different parts of itself, but by the same part of the extremes, either half of each or a third of both; the geometric, as between both, neither in the mean only nor in the extremes only, but in both, mean and extreme."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: b = 2ac/(a+c); elementary Checked in Lean (OldestOpen.Listed.r3u40.c46_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c46
+  resolution: OldestOpen.Listed.r3u40.c46_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Either half of each or a third of both' refers to the examples 2, 3, 6 and 3, 4, 6 and is not stated as exhaustive (10, 12, 15 uses fifths). Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main omitted the recalled arithmetic comparison ('there the ratios were greater in the smaller terms'), which the cited words assert (R10); added and proved. Equivalence left: ℤ versus ℕ encodings and the main's unrestricted mean. A fresh independent statement is still needed."

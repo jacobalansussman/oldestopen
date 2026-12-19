@@ -1,0 +1,40 @@
+id: theon-of-smyrna-expositio-b17
+title: Is the leimma of 256:243 less than a semitone?
+statement: 256/243 < 17/16, 18 x 13 < 243, 1/18 < 1/16, and (256/243)^2 < 9/8.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.69-70 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.69-70 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    υπϚ΄ τῶν σμγ΄. ὅτι δὲ τοῦτο τὸ διάστημα τὸ τῶν σνϚ΄
+    πρὸς σμγ΄, τουτέστι τὰ ιγ΄, ἔλαττόν ἐστιν ἡμιτονίου,
+    δῆλον. τοῦ γὰρ τόνου ἐπογδόου ὄντος τὸ ἡμιτόνιον
+    δὶς ἐπόγδοον ἔσται, τουτέστιν ἐφεκκαιδέκατον. τὰ δὲ
+
+    ιγ΄ τῶν σμγ΄ ἐστιν ἐν λόγῳ πλείονι ὀκτωκαιδεκάτου, ὅ
+    ἐστι μέρος ἔλαττον ἑκκαιδεκάτου. οὐδὲ γὰρ οἷόν τε τὸ
+    ἐπόγδοον διαίρεσιν ἐπιδέξασθαι, εἰ καὶ οἱ μὴ λόγῳ
+  translation: That this interval of 256 to 243, that is the 13, is less than a semitone is clear. The tone being sesquioctave, the semitone will be doubled sesquioctave, that is sesquisixteenth. And 13 is to 243 in a ratio greater than an eighteenth, which is a smaller part than a sixteenth.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 256/243 < sqrt(9/8) Checked in Lean (OldestOpen.Listed.r3u41.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c50
+  resolution: OldestOpen.Listed.r3u41.c50_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the text takes the half-tone as 'twice sesquioctave i.e. sesquisixteenth' Listed by one reader in December 2026; the attribution and the status have not been checked independently. Theon's semitone 17:16 is the arithmetic half of 18:16; the squared comparison states 'less than half a tone' directly. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c50_equiv)."

@@ -1,0 +1,62 @@
+id: eudorus-of-alexandria-timaeus-psychogony-fragments
+status: testimonia
+summary: The Greek of all three Plutarch passages that report Eudorus (De animae procreatione in Timaeo 1013B, 1019E-1020A and 1020C), as a TEI excerpt of sections 2-3 and 15-16 of the Perseus encoding of Bernardakis's Teubner text (1895, CC BY-SA), with the same sections of Goodwin's revised English translation (1874) from the same Perseus folder.
+files:
+  - path: plutarch-de-an-procr-1012e-1013e-1019c-1020e.bernardakis.grc.xml
+    content: testimonium
+    language: Ancient Greek
+    script: Greek
+    coverage: complete
+    coverage_note: Perseus sections 2-3 (Stephanus 1012E-1013E) and 15-16 (1019C-1020E), whole. Section 3 contains 1013B, 'ὁ μὲν Εὔδωρος οὐδετέρους ἀμοιρεῖν οἴεται τοῦ εἰκότος' (Eudorus thinks neither the Xenocratean nor the Crantorian reading lacks plausibility); section 2 gives the two readings it refers to. Section 15 defines the arithmetic and subcontrary (harmonic) means with the terms 6, 9, 12 and 6, 8, 12; section 16 opens with Eudorus's method of finding the means ('ἁπλῶς καὶ σαφῶς Εὔδωρος ἀποδείκνυσι'), the worked example 6 and 18 with mean 9, the multiplication of the terms by 6, and 'ὁ μὲν οὖν Εὔδωρος ἐπακολουθήσας Κράντορι πρῶτον ἔλαβε τὸν τπδʼ' (384 = 6 x 64), against which Plutarch prefers 192 and its leimma 256:243 (doubled 512:486).
+    edition: "Bernardakis, G. N. (ed.) Plutarchi Chaeronensis Moralia, vol. VI. Leipzig: Teubner, 1895 (De animae procreatione in Timaeo, pp. 154 ff.); TEI by the Perseus Digital Library, urn:cts:greekLit:tlg0007.tlg134.perseus-grc2, sections 2, 3, 15, 16"
+    edition_year: 1895
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg134/tlg0007.tlg134.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license (teiHeader); printed edition 1895, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0007/tlg134/tlg0007.tlg134.perseus-grc2.xml
+    note: "Source lines 1-89 (teiHeader through the edition div) and 91, 92, 114, 115 (sections 2, 3, 15, 16, one line each) copied verbatim; an XML comment and the closing tags of the edition div, body, text and TEI were added. Well-formed (xmllint). The Perseus text has digitization errors that are kept as they stand: Bernardakis's numeral stigma is encoded as σʼ (so 6 appears as σʼ, e.g. 'σʼ καὶ θʼ καὶ ιβʼ'), 'ὁὲν' for 'ἐὰν' in section 16, and running heads converted into Greek letters inside the text ('δε ἀνιμαε προξρεατιονε ἰν τιμαεο', 'Ἰν τιμαεο πλατονις.')."
+    sha256: 674bc11f262855feaa2d295f59097e4bc6a40746656daf4a7a66a200fcaff314
+    bytes: 21898
+  - path: plutarch-de-an-procr-sections-2-3-15-16.goodwin1874.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same four sections (2-3, 15-16) of the English translation, which the catalog notes renders Eudorus's verdict at 1013B the wrong way round ('Eudorus will allow to neither side any share of probability').
+    edition: "Goodwin, W. W. (ed.) Plutarch's Morals, vol. 2. Boston: Little, Brown, 1874 (translation 'by several hands', revised; this treatise translated by John Philips); TEI by the Perseus Digital Library, urn:cts:greekLit:tlg0007.tlg134.perseus-eng2, sections 2, 3, 15, 16"
+    edition_year: 1874
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg134/tlg0007.tlg134.perseus-eng2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license (teiHeader); printed edition 1874, public domain
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0007/tlg134/tlg0007.tlg134.perseus-eng2.xml
+    note: Source lines 1-90 (teiHeader through the translation div) and 98-101, 116-118 (sections 2, 3, 15, 16) copied verbatim; an XML comment and the closing tags were added. Well-formed (xmllint).
+    sha256: cc8bf9cf7a2f55e9bfbc76859af8d1a4b3c6cb195e4563dfee5d8a42eee0f294
+    bytes: 15522
+links:
+  - citation: "Bernardakis, G. N. (ed.) Plutarchi Chaeronensis Moralia, vol. VI. Leipzig: Teubner, 1895 (page images)."
+    url: https://archive.org/details/moralia06plut
+    content: edition
+    license: public domain (1895)
+    reason: duplicate
+    note: The printed source of the stored Greek; useful for checking the Perseus digitization errors listed above.
+  - citation: Cherniss, H. (ed., trans.) Plutarch's Moralia XIII.1 (Loeb Classical Library). Cambridge, Mass., 1976.
+    url: null
+    content: edition+translation
+    license: copyright (1976)
+    reason: copyright
+  - citation: Mazzarelli, C. 'Raccolta e interpretazione delle testimonianze e dei frammenti del medioplatonico Eudoro di Alessandria.' Rivista di Filosofia Neo-Scolastica 77 (1985), 197-209 and 535-555.
+    url: null
+    content: edition of fragments+translation (Italian)
+    license: copyright (1985)
+    reason: copyright
+notes: |
+  Eudorus's own writings are lost; these are reports in Plutarch, so the Greek is stored as testimonium and the entry
+  is marked testimonia. Every passage the catalog describes is stored. Perseus orders the sections of this
+  treatise as in its source (sections 21-30 stand between 10 and 11), but sections 2-3 and 15-16 are each continuous.
+  Strabo 17.1.5 (Eudorus and Aristo on the Nile), used in the catalog for dating, is not part of the Timaeus material
+  and is not stored.
+checked: false

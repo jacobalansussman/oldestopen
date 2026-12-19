@@ -1,0 +1,49 @@
+id: nicomachus-introduction-to-arithmetic-ii-17-4
+title: Do the odd numbers from 1 heap up to the squares and the even numbers from 2 to the heteromecic numbers; does unity alone leave numbers unchanged?
+statement: Odd numbers from 1 sum to squares, evens from 2 to heteromecics; unity times itself (plane or solid) is unity and leaves every number unchanged; no k ≥ 2 leaves any number m ≥ 1 unchanged; the dyad changes every number.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.17.4-6 (p.92-93)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.17.4-6 (p.92-93). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    καὶ γὰρ δὴ καὶ κατὰ σωρείαν ἑκατέρου ἀποτελοῦνται
+    φύσει, ἀλλʼ οὐχ ἡμῶν θεμένων, τῇ μὲν τοῦ
+    ἀπὸ μονάδος περισσοῦ ἐπ᾿ ἄπειρον ἡ τετραγώνων
+    φύσις, τῇ δὲ τοῦ ἀπὸ δυάδος ἀρτίου ἐπ᾿ ἄπειρον ἡ
+    τῶν ἑτερομηκῶν. πᾶσα ἄρα ἀνάγκη, τὸν μὲν τετράγωνον
+
+     οἴεσθαι πάλιν τῆς ταυτοῦ φύσεως μετέχειν·
+    τὸν γὰρ αὐτὸν λόγον καὶ ὅμοιον καὶ ἀπαράλλακτον
+    καὶ ἐν ἰσότητι κείμενον αἱ πλευραὶ αὐτοῦ ἀποδεικνύουσι
+    πρὸς ἑαυτάς, τὸν δὲ ἑτερομήκη τῆς θατέρου·
+    ὃν γὰρ μονὰς πρὸς δυάδα τρόπον παρήλλακται
+
+     μονάδι μόνῃ διαφέρουσα, τοῦτον καὶ παντὸς
+    ἑτερομήκους αἱ πλευραὶ πρὸς ἀλλήλας διαλλάσσουσιν,
+    2. ἑτερομήκες G — προμήκις G — 5. 6. ὡς . . . μονάδι
+    om P — 6. δυσὶν] δισσαὶ CS — 9. ἐπὶ δυ.] ἐστὶ δυ. H
+    — 12. ὁ περισσὸς om. — ὁ ante …
+  translation: By heaping up, the squares are produced from the odd numbers from unity, and the heteromecic numbers from the even numbers from the dyad. ... Unity, multiplied by itself in plane or solid fashion, is not altered, nor does it remove any other number from its original state; this cannot be found in any other number. The dyad, whether it multiplies itself or another, makes a change.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 2+4+...+2n = n(n+1); 1+3+...+(2n-1) = n^2 Checked in Lean (OldestOpen.Listed.r3u40.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c28
+  resolution: OldestOpen.Listed.r3u40.c28_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind adds k·k·k ≠ k as a separate clause; main's general 'no other number leaves any number unchanged' is the cited claim (R3). A fresh independent statement is still needed."

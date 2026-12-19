@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="grc">Σφῆκες</title>
+                <author>Aristophanes</author>
+                <editor>F. W. Hall</editor>
+                <editor>W. M. Geldart</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                    <name/>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+                <respStmt>
+                    <persName>Aurélien Berra</persName>
+                    <orgName/>
+                    <resp>Digital editor</resp>
+                </respStmt>
+            </titleStmt>
+            <extent/>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <date type="release" when="1996">Perseus 2.0</date>
+                <idno type="filename">tlg0019.tlg004.perseus-grc2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+                </availability>
+            </publicationStmt>
+            
+            <sourceDesc>
+                <biblStruct>
+                    <monogr>
+                        <author>Aristophanes</author>
+                        <title>Aristophanis Comoediae</title>
+                        <editor>F. W. Hall</editor>
+                        <editor>William M. Geldart</editor>
+                        <imprint>
+                            <pubPlace>Oxford</pubPlace>
+                            <publisher>Clarendon Press</publisher>
+                            <date>1906</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/aristophaniscomo01arisuoft/page/n185/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+            <refsDecl n="CTS">
+               <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:l[@n='$1'])">
+                    <p>This pointer pattern extracts line.</p>
+                </cRefPattern>
+            </refsDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="scene" delim=":" match="div/div[@type]" use="concat((.//l)[1]/@n, '-', (.//l)[last()]/@n)" n="chunk"/>
+          </citeStructure>
+        </refsDecl>
+
+                <refsDecl xml:id="CTS-card">
+                    <citeStructure match="/TEI/text/body" use="@xml:base">
+                        <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                            use="@n" n="chunk" />
+                    </citeStructure>
+                </refsDecl>
+</encodingDesc>
+        
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+        
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+          <change who="Charles Pletcher" when="2026-08-27">Add CTS-card refsDecl</change>
+            <change when="2023-03-06" who="Lisa Cerrato">EpiDoc and CTS updates: header compliance and line numbering verification</change>
+            <change when="2018-05-12" who="Aurélien Berra" >Convert to TEI P5 and EpiDoc. Test full compliance with CapiTainS CTS via HookTest and revise file: harmonise language @ident to grc and lat, de-duplicate lines where needed adding letters to numbers in @n, fix Latin content in some bibl tags erroneously in Greek, update EpiDoc schema metadata.</change>
+            <change when="2013-09-13" who="balmas01">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change>
+            <change when="2013-06-13" who="gcrane">tagging now should be compatible with CTS</change>
+            <change when="2011-09-07" who="rsingh04">adding rend=displayNum to lb tags</change>
+            <change when="2011-01-13" who="gcrane">more refinements making these files SDL compatible</change>
+            <change when="2010-12-25" who="gcrane">base file -- main difference is that this uses LB milestones rather than L tags</change>
+            <change when="2010-06-22" who="gcrane">*)euripi/dhs was misspelled as *euripi/dhs</change>
+            <change when="2010-06-21" who="gcrane">small fixes to Greek errors -- mainly accent issues with the speaker names</change>
+            <change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection. created separate work directory in texts module to keep hopper files separate from in progress files</change>
+            <change when="2005-08-01" who="packel">removed stray item tags</change>
+            <change when="2005-07-25" who="packel">Converted to XML</change>
+            <change when="2004-04-21" who="mimno">added card 1s</change>
+            <change when="2003-09-14" who="amahoney">fix typo in 657, nu for upsilon</change>
+            <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+            <change when="2000-03-06" who="amahoney">remove spurious headers, which mess up short toc</change>
+            <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change>
+            <change when="2000-02-17" who="amahoney">use n on the one sp interrupted by a card break</change>
+            <change when="2000-02-01" who="amahoney">bring up to P3</change>
+            <change when="1992-10-01" who="Bill Merrill">Replaced LYRIC Meter= tag with SPEECH Meter=</change>
+            <change when="1992-08" who="Bill Merrill">Refined tagging</change>
+            <change when="1988" who="EM, Scott Ettinger and Roger Travis">Text scanned at U. Chicago in 1988. Basic SGML tagging by Lowell Bowditch</change>
+        </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (aristophanes-wasps-revenue-reckoning): Aristophanes, Wasps (F. W. Hall and W. M. Geldart, Oxford Classical Texts, 1906), copied verbatim from canonical-greekLit data/tlg0019/tlg004/tlg0019.tlg004.perseus-grc2.xml: lines 650-665 (Bdelycleon's reckoning of the revenue, 'not with pebbles but on the hand', and the jurors' pay of 150 talents, 655-664), with lines 605-620 (Philocleon's speech on bringing home his pay, the three-obol piece at 609) and 682-695 (the three obols at 684 and 690) as context. The source's lines 621-649 and 666-681 are omitted between the ranges. In the source these speeches sit inside the textpart divs 'epirrheme' (605-620) and 'antepirrheme' (650-695); those two opening tags are not copied, so here the speeches stand directly inside the Agon div. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 113, 114, 115, 1373, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+    <text xml:lang="grc">
+        <body xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2">
+            <div n="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" type="edition" xml:lang="grc">
+                <div type="textpart" subtype="Agon">
+<!-- source lines 1506-1524 -->
+                        <milestone ed="p" n="605" unit="card"/>
+                        <sp>
+                            <speaker>Φιλοκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="605">ὃ δέ γʼ ἥδιστον τούτων ἐστὶν πάντων, οὗ ʼγὼ ʼπελελήσμην,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="606">ὅταν οἴκαδʼ ἴω τὸν μισθὸν ἔχων, κἄπειθʼ ἥκονθʼ ἅμα πάντες</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="607">ἀσπάζωνται διὰ τἀργύριον, καὶ πρῶτα μὲν ἡ θυγάτηρ με</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="608">ἀπονίζῃ καὶ τὼ πόδʼ ἀλείφῃ καὶ προσκύψασα φιλήσῃ</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="609">καὶ παππίζουσʼ ἅμα τῇ γλώττῃ <add>τὸ</add> τριώβολον ἐκκαλαμᾶται,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="610">καὶ τὸ γύναιόν μʼ ὑποθωπεῦσαν φυστὴν μᾶζαν προσενέγκῃ,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="611">κἄπειτα καθεζομένη παρʼ ἐμοὶ προσαναγκάζῃ, <q>φάγε τουτί,</q></l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="612"><q rend="merge">ἔντραγε τουτί·</q> τούτοισιν ἐγὼ γάνυμαι, κοὐ μή με δεήσῃ</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="613">ἐς σὲ βλέψαι καὶ τὸν ταμίαν, ὁπότʼ ἄριστον παραθήσει</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="614">καταρασάμενος καὶ τονθορύσας. ἀλλʼ ἢν μή μοι ταχὺ μάξῃ,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="615">τάδε κέκτημαι πρόβλημα κακῶν, σκευὴν βελέων ἀλεωρήν.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="616">κἂν οἶνόν μοι μὴ ʼγχῇς σὺ πιεῖν, τὸν ὄνον τόνδʼ ἐσκεκόμισμαι</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="617">οἴνου μεστόν, κᾆτʼ ἐγχέομαι κλίνας· οὗτος δὲ κεχηνὼς</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="618">βρωμησάμενος τοῦ σοῦ δίνου μέγα καὶ στράτιον κατέπαρδεν.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="620">ἆρʼ οὐ μεγάλην ἀρχὴν ἄρχω καὶ τοῦ Διὸς οὐδὲν ἐλάττω, </l>
+                        </sp>
+<!-- source lines 1594-1629 -->
+                        <sp>
+                            <speaker>Βδελυκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="650">χαλεπὸν μὲν καὶ δεινῆς γνώμης καὶ μείζονος ἢ ʼπὶ τρυγῳδοῖς</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="651">ἰάσασθαι νόσον ἀρχαίαν ἐν τῇ πόλει ἐντετοκυῖαν.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="652" part="I">ἀτὰρ ὦ πάτερ ἡμέτερε Κρονίδη —</l>
+                        </sp>
+                        <sp>
+                            <speaker>Φιλοκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="652b" part="F">παῦσαι καὶ μὴ πατέριζε.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="653">εἰ μὴ γὰρ ὅπως δουλεύω ʼγώ, τουτὶ ταχέως με διδάξεις,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="654">οὐκ ἔστιν ὅπως οὐχὶ τεθνήξεις, κἂν χρῇ σπλάγχνων μʼ ἀπέχεσθαι.</l>
+                        </sp>
+                        <sp>
+                            <speaker>Βδελυκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="655">ἀκρόασαί νυν ὦ παππίδιον χαλάσας ὀλίγον τὸ μέτωπον·</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="656">καὶ πρῶτον μὲν λόγισαι φαύλως, μὴ ψήφοις ἀλλʼ ἀπὸ χειρός,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="657">τὸν φόρον ἡμῖν ἀπὸ τῶν πόλεων συλλήβδην τὸν προσιόντα·</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="658">κἄξω τούτου τὰ τέλη χωρὶς καὶ τὰς πολλὰς ἑκατοστάς,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="659">πρυτανεῖα μέταλλʼ ἀγορὰς λιμένας μεσθοὺς καὶ δημιόπρατα.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="660">τούτων πλήρωμα τάλαντʼ ἐγγὺς δισχίλια γίγνεται ἡμῖν.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="661">ἀπὸ τούτου νυν κατάθες μισθὸν τοῖσι δικασταῖς ἐνιαυτοῦ</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="662">ἓξ χιλιάσιν, κοὔπω πλείους ἐν τῇ χώρᾳ κατένασθεν,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="663">γίγνεται ἡμῖν ἑκατὸν δήπου καὶ πεντήκοντα τάλαντα.</l>
+                        </sp>
+                        <sp>
+                            <speaker>Φιλοκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="664">οὐδʼ ἡ δεκάτη τῶν προσιόντων ἡμῖν ἄρʼ ἐγίγνεθʼ ὁ μισθός.</l>
+                        </sp>
+                        <sp>
+                            <speaker>Βδελυκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="665" part="I">μὰ Δίʼ οὐ μέντοι.</l>
+                        </sp>
+                        <sp>
+                            <speaker>Φιλοκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="665b" part="F">καὶ ποῖ τρέπεται δὴ ʼπειτα τὰ χρήματα τἄλλα;</l>
+                        </sp>
+<!-- source lines 1652-1668 -->
+                        <sp>
+                            <speaker>Βδελυκλέων</speaker>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="682">οὐ γὰρ μεγάλη δουλεία ʼστὶν τούτους μὲν ἅπαντας ἐν ἀρχαῖς</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="683">αὐτούς τʼ εἶναι καὶ τοὺς κόλακας τοὺς τούτων μισθοφοροῦντας;</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="684">σοὶ δʼ ἤν τις δῷ τοὺς τρεῖς ὀβολούς, ἀγαπᾷς· οὓς αὐτὸς ἐλαύνων</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="685">καὶ πεζομαχῶν καὶ πολιορκῶν ἐκτήσω πολλὰ πονήτας.</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="686">καὶ πρὸς τούτοις ἐπιταττόμενος φοιτᾷς, ὃ μάλιστά μʼ ἀπάγχει,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="687">ὅταν εἰσελθὸν μειράκιόν σοι κατάπυγον, Χαιρέου υἱός,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="688">ὡδὶ διαβὰς διακινηθεὶς τῷ σώματι καὶ τρυφερανθείς,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="689">ἥκειν εἴπῃ πρῲ κἀν ὥρᾳ δικάσονθʼ, ὡς ὅστις ἂν ὑμῶν</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="690">ὕστερος ἔλθῃ τοῦ σημείου, τὸ τριώβολον οὐ κομιεῖται·</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="691">αὐτὸς δὲ φέρει τὸ συνηγορικὸν δραχμήν, κἂν ὕστερος ἔλθῃ·</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="692">καὶ κοινωνῶν τῶν ἀρχόντων ἑτέρῳ τινὶ τῶν μεθʼ ἑαυτοῦ,</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="693">ἤν τίς τι διδῷ τῶν φευγόντων, ξυνθέντε τὸ πρᾶγμα δύʼ ὄντε</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="694">ἐσπουδάκατον, κᾆθʼ ὡς πρίονθʼ ὁ μὲν ἕλκει ὁ δʼ ἀντενέδωκε·</l>
+                            <l xml:base="urn:cts:greekLit:tlg0019.tlg004.perseus-grc2" n="695">σὺ δὲ χασκάζεις τὸν κωλακρέτην, τὸ δὲ πραττόμενόν σε λέληθεν. </l>
+                        </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>

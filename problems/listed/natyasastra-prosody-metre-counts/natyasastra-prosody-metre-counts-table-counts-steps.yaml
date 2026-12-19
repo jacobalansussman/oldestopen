@@ -1,0 +1,32 @@
+id: natyasastra-prosody-metre-counts-table-counts-steps
+title: "Working: For each class from gayatri (6 syllables) to utkrti (26), the number of possible metres formed from …"
+statement: "Each of these steps, as the text states it, holds: (1) vṛttāni ca catuṣṣaṣṭir (64) [gāyatrī 6] [64 = 2^6] (14.57); (2) śataṃ viṃśatir aṣṭau ca [uṣṇih 7] [100+20+8 = 2^7] (14.57); (3) ṣaṭpañcāśac chate dve ca [anuṣṭubh 8] [56+200 = 2^8] (14.58); (4) śatāni pañca ... dvādaśaiva ca [bṛhatī 9] [500+12 = 2^9] (14.58); (5) sahasraṃ ... caturviṃśatir eva ca [paṅkti 10] [1000+24 = 2^10] (14.59); (6) dve sahasre ca catvāriṃśat tathāṣṭa ca [triṣṭubh 11] [2000+40+8 = 2^11] (14.59); (7) sahasrāṇy api catvāri navatiś ca ṣaḍuttarā [jagatī 12] [4000+90+6 = 2^12] (14.60); (8) aṣṭau sahasrāṇi śataṃ dvyadhikā navatiḥ [atijagatī 13] [8000+100+92 = 2^13] (14.61); (9) śatāni trīṇy aśītiś ca sahasrāṇy api ṣoḍaśa ... catvāri [śakvarī 14] [300+80+16000+4 = 2^14] (14.62); (10) dvātriṃśac ca sahasrāṇi sapta ... śatāni ... aṣṭau ṣaṣṭiś ca [atiśakvarī 15] [32000+700+68 = 2^15] (14.63); (11) pañcaṣaṣṭisahasrāṇi sahasrārdhañ ca ... ṣaṭtriṃśac [aṣṭi 16] [65000+500+36 = 2^16] (14.64); (12) ekatriṃśatsahasrāṇi ... dvisaptatiḥ ... śatasahasrañ ca [atyaṣṭi 17] [31000+72+100000 = 2^17] (14.65); (13) śatasahasre dve śatam ekaṃ ... dviṣaṣṭiś ca sahasrāṇi catvāriṃśac ca ... … [200000+100+62000+40+4 = 2^18] (14.66-67); (14) sahasrāṇi caturviṃśatir ... śatasahasrāṇi pañca vṛttaśatadvayam aṣṭāśītiś ca … [24000+500000+200+88 = 2^19] (14.68-69); (15) śatasahasrāṇi daśa ... catvāriṃśat tathā cāṣṭau sahasrāṇi śatāni ca pañca … [1000000+48000+500+76 = 2^20] (14.69-70); (16) śatasahasrāṇāṃ ... viṃśatir ... sapta ... navatiś ... sahasrāṇi śataṃ caikaṃ … [2000000+97000+100+52 = 2^21] (14.71-72); (17) catvāriṃśat tathaikañ ca lakṣāṇām ... sahasrāṇi navatiś caturuttarā śatatrayaṃ … [4100000+94000+300+4 = 2^22] (14.73-74); (18) śatasahasrāṇām aśītis tryadhikā ... aṣṭāśīti sahasrāṇi ... ṣaṭ śatāni ... aṣṭau … [8300000+88000+600+8 = 2^23] (14.74-75); (19) śatasahasrāṇi saptaṣaṣṭiś ca saptatiḥ sapta ... sahasrāṇi ṣoḍaśe dve śate ... … [6700000+77000+216+10000000 = 2^24] (14.76-77); (20) koṭitrayañ ... pañcatriṃśadbhir ... pañcāśadbhiḥ sahasraiś caturbhir ... … [30000000+3500000+54000+400+32 = 2^25] (14.77-78); (21) ṣaṭ koṭayas ... lakṣāṇām ekasaptatiḥ catuṣṣaṣṭi śatāny aṣṭau sahasrāṇy aṣṭa … [60000000+7100000+64+800+8000 = 2^26] (14.79)."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 500
+  note: "Composition date of the text (catalog natyasastra-prosody-metre-counts). Wikipedia summarizes the scholarly estimates: Lidova dates the first complete compilation to between 200 BCE and 200 CE, and other estimates range from 500 BCE to 500 CE. Kane held that the text was altered and expanded between the 3rd and 8th centuries CE, and it was revised in 9th-century …"
+source:
+  text: natyasastra-prosody-metre-counts
+  author: Bharata (traditional attribution)
+  work: Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules
+  locus: NS 14.57-79
+  citation: "Natyasastra of Bharata, chapter on metres (chandovidhana), numbers of possible metres and the prastara rules, NS 14.57-79. Edition named in the catalog: Ramakrishna Kavi, M. and others (eds.) Natyasastra with the Commentary of Abhinavagupta. 4 vols. Gaekwad's Oriental Series 36, 68, 124, 145. Baroda: Oriental Institute, 1926-1964. The metre chapter (ch. 14, with the counts and variant readings) is in vol. 2 (GOS 68, 1934)."
+  witness: Manuscripts of several recensions, which differ in chapter numbering (not individually checked here). The work was commented on by Abhinavagupta in Kashmir (Abhinavabharati, c. 1000 CE).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.NatyasastraProsodyMetreCounts.r003_steps_true).
+  year: null
+  note: "Problem: For each class from gayatri (6 syllables) to utkrti (26), the number of possible metres formed from heavy and light syllables: 64, 128, 256, ... 67,108,864, i.e. doubling with each added syllable."
+lean:
+  statement: OldestOpen.Calc.NatyasastraProsodyMetreCounts.r003_steps
+  resolution: OldestOpen.Calc.NatyasastraProsodyMetreCounts.r003_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: numbers spelled in words; right side 2^n is the class rule (n syllables). Lakh and koti places implied in 14.77 (35 lakh) and 14.71 (97 thousand) read from context. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

@@ -1,0 +1,58 @@
+id: bm-13901-17-problem
+title: Which three squares have areas summing to 10 12;45, each side a seventh of the one before?
+statement: |
+  Three squares with sides c1, c2, c3: the areas added together make 10 12;45 (= 2451/4), and each side is a seventh
+  of the one before, c2 = c1/7 and c3 = c2/7. Find the sides. As formalized: exactly one triple of positive rational
+  numbers (c1, c2, c3) has c1² + c2² + c3² = 2451/4, c2 = c1/7 and c3 = c2/7, namely c1 = 24;30 (= 49/2),
+  c2 = 3;30 (= 7/2), c3 = 0;30 (= 1/2). The ratio word "a seventh" is restored by the editor.
+kind: find
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to the
+    southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 17, rev. i 26'-27'"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, rev. i 26'-27' (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    r i 26'. [A.ŠA₃ ša]-la-aš ⸢mi-it-ha-ra⸣-ti-ia ak-mur-ma 10.⸢12.45⸣
+    r i 27'. ⸢mi-it-har-tum⸣ [...]-a-at mi-it-har-⸢tim⸣
+  translation: |
+    I summed [the areas of] my three square-sides and (it was) 10 12;45.
+    A square-side was a seventh of the (other) square-side.
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The sentences give the summed areas and the ratio of the sides in the scribe's idiom; "find the sides" is the
+    implicit question of the problem format. "A square-side was a seventh of the square-side" does not itself say
+    that the ratio runs as a chain from first to second to third; the procedure's model sides 49, 7, 1 fix it.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P17Problem_true). The text and its numbers are taken from
+    E. Robson's ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    With c1 = 49t, c2 = 7t, c3 = t the condition is 2451 t² = 2451/4, so t = 1/2 for positive t. The tablet's
+    procedure reaches the same sides (bm-13901-17-steps). No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P17Problem
+  resolution: OldestOpen.BM13901.P17Problem_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. 10 12;45 = 612 3/4 = 2451/4, 24;30 = 49/2, 3;30 = 7/2, 0;30 = 1/2.
+
+  Restored: the first part of the statement ([A.ŠA₃ ša], "the areas of" and the start of "three") and the ratio word,
+  of which only -a-at survives ([...]-a-at), which Robson translates "a seventh". The ratio is fixed by the
+  procedure's preserved model sides 49, 7, 1 (rev. i 28') and its answers 24;30, 3;30, 0;30 (rev. i 33'-35'). The
+  total is half-bracketed here (10.⸢12.45⸣) and preserved in full in rev. i 32'. Positivity excludes the negated
+  triple.

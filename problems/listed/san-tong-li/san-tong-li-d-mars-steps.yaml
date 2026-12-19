@@ -1,0 +1,32 @@
+id: "san-tong-li-d-mars-steps"
+title: "Working: Mars's cycle: direct 53/92 du 276 d, station 10, retrograde 17/62 62 d, station 10, direct 276 d …"
+statement: "Each of these steps, as the text states it, holds: (1) 凡見六百三十四日 [276+10+62+10+276 = 634] (2686); (2) 定行星三百一度 [2*276*53/92-62*17/62 = 301] (2686); (3) 一見七百八十日 [634+146 = 780] (2686); (4) 凡行星四百一十五度 [301+114 = 415] (2686); (5) 日行萬三千八百二十四分度之七千三百五十五 [(780+15689700/29867373)*7355/13824 = 415+8218005/29867373] (2686)."
+kind: "yes-no"
+date:
+  earliest: -32
+  latest: 23
+  note: "Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin \"made the San tong li and Pu to explain the Chunqiu\". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE."
+source:
+  text: "san-tong-li"
+  author: "Liu Xin"
+  work: "San tong li (Triple Concordance astronomical system) of Liu Xin"
+  locus: "Hanshu 21 下, 五步 火"
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 五步 火. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: "Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints."
+  original: "火，晨始見，去日半次。順，日行九十二分度五十三，二百七十六日，始留，十日而旋。逆，日行六十二分度十七，六十二日。復留，十日而旋。復順，日行九十二分度五十三，二百七十六日而伏。凡見六百三十四日，除逆，定行星三百一度。伏，日行不盈九十二分度七十三分，伏百四十六日千五百六十八萬九千七百分，行星百一十四度八百二十一萬八千五分。一見，七百八十日千五百六十八萬九千七百分，凡行星四百一十五度八百二十一萬八千五分。通其率，故曰日行萬三千八百二十四分度之七千三百五十五。"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SanTongLi.r031_steps_true)."
+  year: null
+  note: "Problem: Mars's cycle: direct 53/92 du 276 d, station 10, retrograde 17/62 62 d, station 10, direct 276 d; visible 634 d, net 301 du; hidden 146 d 15,689,700 moving 114 du 8,218,005; one appearance 780 d 15,689,700, 415 du 8,218,005; mean 7355/13824 du a day."
+lean:
+  statement: "OldestOpen.Calc.SanTongLi.r031_steps"
+  resolution: "OldestOpen.Calc.SanTongLi.r031_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "分 = 1/29,867,373 Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,53 @@
+id: euclid-surface-loci-l2a
+title: If the square on AΔ equals the squares on ΓΔ and ΔB, does Γ lie on a parabola through the midpoint of AB?
+statement: "For A≠B, Δ on line AB and Γ≠Δ with ΓΔ⊥AB: if AΔ² = ΓΔ² + ΔB² then Γ lies on the parabola with vertex the midpoint Z of AB, axis ZB, parameter 2AB; and if Δ lies between Z and B and ΓΔ² = 2AB·ZΔ then AΔ² = ΓΔ² + ΔB²."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-surface-loci). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-surface-loci
+  author: Euclid
+  work: Euclid, Surface Loci (lost)
+  locus: Pappus VII 313, auxiliary locus, equal case (Heiberg p.275-276)
+  citation: "Euclid, Surface Loci (lost), Pappus VII 313, auxiliary locus, equal case (Heiberg p.275-276). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), which lists the work (two books) in the 'Treasury of Analysis' and gives two lemmas to it (pp. 1004-1014 Hultsch); Proclus on loci on surfaces.
+  original: |-
+    Δύο δοθέντων τῶν Α, Β καὶ ὀρθῆς
+     τῆς Γ∠ λόγος ἔστω τοῦ
+     ἀπὸ Α∠ πρὸς τὰ ἀπὸ Γ∠, ∠Β. λέγω, ὅτι τὸ Γ ἄπτεται
+     κώνου τομῆς, ἐάν τε ᾖ λόγος ἴσος πρὸς ἴσον ἢ μείζων πρὸς ἐλάσσονα ἢ
+     ἐλάσσων πρὸς μείζονα.
+
+    ἔστω γὰρ πρότερον ὁ λόγος ἴσος
+     πρὸς ἴσον. καὶ ἐπεὶ ἴσον
+     ἐστὶν τὸ ἀπὸ Α∠ τοῖς ἀπὸ Γ∠, ∠Β, κείσθω τῇ Β∠
+     ἴση ἡ ∠Ε ἴσον ἄρα ἐστὶ τὸ ὑπὸ ΒΑΕ τῷ ἀπὸ ∠Γ. τετμήσθω δίχα ἡ
+     ΑΒ τῷ Ζ· δοθὲν ἄρα τὸ Ζ.
+     καὶ ἔσται διπλῆ ἡ ΑΕ τῆς ΖΔ· ὥστε
+     τὸ ὑπὸ ΒΑΕ τὸ δίς ἐστιν ὑπὸ τῶν ΑΒ, Ζ∠. καί ἐστιν ἡ διπλῆ τῆς ΑΒ
+     δοθεῖσα· τὸ ἄρα ὑπὸ δοθείσης καὶ τῆς Ζ∠ ἴσον ἐστὶν τῷ ἀπὸ τῆς
+     ∠Γ. τὸ Γ ἄρα ἅπτεται θέσει παραβολῆς
+     ἐρχομένης διὰ
+     τοῦ Ζ.
+
+    συντεθήσεται δὴ ὁ τόπος οὕτως·
+
+    ἔστω τὰ δοθέντα Α, Β, ὁ δὲ λόγος ἔστω ἴσος πρὸς 1. …
+  translation: "Two points A, B being given and ΓΔ at right angles, let the ratio of the square on AΔ to the squares on ΓΔ, ΔB be equal to equal. I say that Γ lies on a section of a cone ... Γ lies on a parabola given in position passing through Z. The locus is put together thus: ... the line ZΓH makes the locus."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (analysis and synthesis) Checked in Lean (OldestOpen.Listed.r3u06.c16_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c16
+  resolution: OldestOpen.Listed.r3u06.c16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Both directions: the analysis (Γ on the parabola) and the synthesis (the parabola makes the locus). Fidelity: the two independent statements first differed; a review against the source ruled "blind was right". Main asserted the full converse for every point of the parabola; the synthesis only claims the part ΖΓΗ over ZB (Δ between Z and B) makes the locus (R3, R17). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Fidelity.r3u06.c16_equiv).'

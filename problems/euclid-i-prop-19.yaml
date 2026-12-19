@@ -1,0 +1,44 @@
+id: euclid-i-prop-19
+title: "In any triangle, is the greater angle subtended by the greater side?"
+statement: |
+  In any triangle the greater angle is subtended by the greater side: if in a triangle ABC the angle ABC is greater
+  than the angle BCA, then the side AC, which subtends ABC, is greater than the side AB, which subtends BCA.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.19"
+  citation: "Euclid, Elements I.19, enunciation and setting-out. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 19, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    παντὸς τριγώνου ὑπὸ τὴν μείζονα γωνίαν ἡ μείζων πλευρὰ ὑποτείνει. ἔστω τρίγωνον τὸ ΑΒΓ μείζονα ἔχον τὴν ὑπὸ ΑΒΓ γωνίαν τῆς ὑπὸ ΒΓΑ· λέγω, ὅτι καὶ πλευρὰ ἡ ΑΓ πλευρᾶς τῆς ΑΒ μείζων ἐστίν.
+  translation: |
+    In any triangle the greater angle is subtended by the greater side. Let ABC be a triangle having the angle ABC greater than the angle BCA; I say that the side AC is also greater than the side AB.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is Heath's translation, the passive keeping the Greek order (datum first, here the greater angle);
+    Euclid's setting-out, quoted here, states the direction in so many words.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.19 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by contradiction from I.5 and I.18."
+  year: null
+  note: |
+    Euclid's reductio adds no new gap but rests on I.18. The Lean proof is Mathlib's dist_lt_of_angle_lt (law of
+    sines).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop19
+  resolution: OldestOpen.Euclid.BookI.Prop19_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The converse of I.18, not I.18 again: the Greek differs from I.18 in word order (datum first) and in using ὑπό
+  with the accusative. Aristotle, before Euclid, uses the result in the same construction: ὑπὸ γὰρ τὴν μείζω γωνίαν
+  ὑποτείνει τοῦ τριγώνου (Meteorologica III.5, 376a12; Heath's note on I.18 calls it the exact wording). That does
+  not change this entry's date or status.

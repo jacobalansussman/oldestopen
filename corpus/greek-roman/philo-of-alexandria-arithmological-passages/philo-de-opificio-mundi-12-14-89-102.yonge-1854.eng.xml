@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>On the Creation of the World</title>
+ <author xml:lang="lat">Philo Judaeus</author>
+ <editor role="translator">Charles Duke Yonge</editor>
+<sponsor>University of Leipzig</sponsor>
+<funder>European Social Fund Saxony</funder>
+<principal xml:id="GRC">Gregory Crane</principal>
+<respStmt>
+<persName xml:id="Jouve">Jouve</persName>
+<resp>Digital conversion and edition</resp>
+</respStmt>
+<respStmt>
+<persName>Gregory Crane</persName>
+<resp>Digital editing</resp>
+</respStmt>
+<respStmt>
+<persName>Greta Franzini</persName>
+<orgName>University of Leipzig</orgName>
+<resp>Project Manager</resp>
+</respStmt>
+<respStmt>
+<persName>Bruce Robertson</persName>
+<orgName>Mount Allison University</orgName>
+<resp>Technical Advisor</resp>
+</respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>University of Leipzig</authority>
+<idno type="filename">tlg0018.tlg001.1st1K-eng1.xml</idno>
+<availability>
+<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+</availability>
+<date type="release">2023-08-01</date>
+<publisher>University of Leipzig</publisher>
+<pubPlace>Germany</pubPlace>
+</publicationStmt>
+<sourceDesc>
+<listBibl >
+<biblStruct>
+<monogr>
+<author xml:lang="lat">Philo Judaeus</author>
+<editor role="translator">Charles Duke Yonge</editor>
+<title>The Works of Philo Judaeus, the Contemporary of Josephus</title>
+<imprint>
+<publisher>Henry G. Bohn</publisher>
+<pubPlace>London</pubPlace>
+<date>1854</date>
+</imprint>
+<biblScope unit="volume">1</biblScope>
+</monogr>
+ <ref target="https://archive.org/details/worksphilojudaeu01philuoft/page/n13/mode/2up">Internet Archive</ref></biblStruct>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture.</p>
+     <refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+      </refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="eng">English</language>
+ <language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+    <change when="2023-07-27" who="Lisa Cerrato">Further markup refinement: removed straight quote marks, used q/quote tags, fixed target ref, removed duplicate notes and changed attributed, added missing paragraphs and indentation.</change>
+<change when="2023-05-15" who="Gregory Crane">In 2023, GRC broke the translations up into works, cleaned up tagging of notes, and used digital files from CCEL.org to follow the sections as the appear in the David Scholer edition of the Yonge translation. He corrected 88+ errors but some surely remain.</change>
+</revisionDesc>
+</teiHeader>
+    
+<!-- Oldest Open excerpt: Philo, De opificio mundi sections 12-14 and 89-102 in Yonge's translation, copied verbatim from First1KGreek data/tlg0018/tlg001/tlg0018.tlg001.1st1K-eng1.xml with its teiHeader; only the section divs outside these ranges were omitted. -->
+<text>
+<body>
+    <pb n="v.1.p.1"/>
+    <div type="translation" n="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" xml:lang="eng">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="12">
+    <p rend="align(indent)">But the great Moses, thinking that a thing which has not been uncreated is as alien as possible from that which is visible before our eyes (for everything which is the subject of our ^ senses exists in birth and in changes, and is not always in the same condition), has attributed eternity to that which is invisible and discerned only by our intellect as a kinsman and a brother, while of that which is the object of our external senses he had predicated generation as an appropriate description. Since, then, this world is visible and the object of our external senses, it follows of necessity that it must have been created; on which account it was not without a wise purpose that he recorded its creation, giving a very venerable account of God.
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="13">
+<milestone unit="chapter" n="3"/>
+    <p rend="align(indent)">And he says that the world was made in six days, not because the Creator stood in need of a length of time (for it is natural that God should do everything at once, not merely by uttering a command, but by even thinking of it); but because the things created required arrangement; and number is akin to arrangement; and, of all numbers, six is, by the laws of nature, the most productive: for of all the numbers, from the unit upwards, it is the first perfect one, being made equal to its parts, and being made complete by them; the number three being half of it, and the number two a third of it, and the unit a sixth of it, and, so to say, it is formed so as to be both male and female, and is made up of the power of both natures; for in existing things the odd number is the male, and the even number is the female; accordingly, of odd numbers the first is the number three, and of even numbers the first is two, and the two numbers multiplied together make six.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="14">
+<p>It was fitting therefore, that the world, being the most perfect <pb n="v.1.p.4"/> of created things, should be made according to the perfect number, namely, six: and, as it was to have in it the causes of both, which arise from combination, that it should be formed according to a mixed number, the first combination of odd and even numbers, since it was to embrace the character both of the male who sows the seed, and of the female who receives it.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="89">
+<milestone unit="chapter" n="30"/>
+    <p rend="align(indent)">But after the whole world had been completed according to the perfect nature of the number six, the Father hallowed the day following, the seventh, praising it, and calling it holy. For that day is the festival, not of one city or one country, but of all the earth; a day which alone it is right to call the day of festival for all people, and the birthday of the world.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="90">
+<p>And I know not if any one would be able to celebrate the nature of the number seven in adequate terms, since it is superior to every form of expression. But it does not follow that because it is more admirable than anything that can be said of it, that on that account one ought to keep silence; but rather we ought to try, even if one cannot say everything which is proper, or even that which is most proper, at all events to utter such things as may be attainable by our capacities.
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="91">
+    <p rend="align(indent)">The number seven is spoken of in two ways; the one within the number ten which is measured by repeating the unit alone seven times, and which consists of seven units; the other is the number outside ten, the beginning of which is altogether the unit increasing according to a twofold or threefold, or any <pb n="v.1.p.27"/> other proportion whatever; as are the numbers sixty-four, and seven hundred and twenty-nine; the one number of which is increased by doubling on from the unit, and the other by trebling. And it is not well to examine either species superficially, but the second has a most manifest pre-eminence.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="92">
+<p>For in every case the number which is combined from the unit in double or treble ratio, or any other ratio, whatsoever, is the seventh number, a cube and a square, embracing both species, both that of the incorporeal and that of the corporeal essence. That of the incorporeal essence according to the superficies which quadrangular figures present, and that of the corporeal essence according to the other figure which cubes make;</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="93">
+<p>and the clearest proof of this is afforded by the numbers already spoken of. In the seventh number increasing immediately from the unit in a twofold ratio, namely, the number sixty-four, is a square formed by the multiplication of eight by eight, and it is also a cube by the multiplication of four and four, four times. And again, the seventh number from the unit being increased in a threefold ratio, that is to say, the number seven hundred and twenty-nine, is a square, the number seven and twenty being multiplied by itself; and it is also a cube, by nine being multiplied by itself nine times.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="94">
+<p>And in every case a man making his beginning from the unit, and proceeding on to the seventh number, and increasing in the same ratio till he comes to the number seven, will at all times find the number, when increased, both a cube and a square. At all events, he who begins with the number sixty-four, and combines them in a doubling ratio, will make the seventh number four thousand and ninety-six, which is both a square and a cube, having sixty-four as its square root, and sixteen as its cube root.
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="95">
+<milestone unit="chapter" n="31"/>
+    <p rend="align(indent)">And we must also pass on to the other species of the number seven, which is contained in the number ten, and which displays an admirable nature, and one not inferior to the previously mentioned species. The number seven consists of one, and two and four, numbers which have two most harmonious ratios, the twofold and the fourfold ratio; the former of which affects the diapason harmony, while the fourfold ratio causes that of the double diapason. It also comprehends other divisions, existing in some kind of yoke-like combination. For it is divided first of all into the number one, and the number six; then into the two and the five; and last of all, into <pb n="v.1.p.28"/> the three and the four.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="96">
+<p>And the proportion of these numbers is a most musical one; for the number six bears to the number one a six-fold ratio, and the six-fold ratio causes the greatest possible difference between existing tones; the distance namely, by which the sharpest tone is separated from the flattest, as we shall show when we pass on from numbers to the discussion of harmony. Again, the ratio of four to two displays the greatest power in harmony, almost equal to that of the diapason, as is most evidently shown in the rules of that art. And the ratio of four to three effects the first harmony, that in the thirds, which is the diatessaron.
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="97">
+<milestone unit="chapter" n="32"/>
+    <p rend="align(indent)">The number seven displays also another beauty which it possesses, and one which is most sacred to think of. For as it consists of three and four, it displays in existing things a line which is free from all deviation and upright by nature. And in what way it does so I must show.</p>
+<p rend="align(indent)">The rectangular triangle, which is the beginning of all qualities, consists of the numbers three<note place="inline" resp="Yonge">This discussion about numbers is not very intelligible; but here Philo is probably referring to the problem of Euclid on the subject of the square of the hypothenuse. Thus, if 3 and 4 represent the sides containing the angle, and 5 the side subtending it, we get 3 * 3 = 9;  4 * 4 = 16; 5 * 5 = 25.</note> and four, and five; and the three and the four, which are the essence of the seven, contain the right angle; for the obtuse angle and the acute angle show irregularity, and disorder, and inequality; for one may be more acute or more obtuse than another. But a right angle does not admit of comparison, nor is one right angle more a right angle than another: but one remains similar to another, never changing its peculiar nature. But if the right-angled triangle is the beginning of all figures and of all qualities, and if the essence of the number seven, that is to say, the numbers three and four together, supply the most necessary part of this, namely, the right angle, then seven may be rightly thought to be the fountain of every figure and of every quality.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="98">
+<p>And besides what has been already advanced, this also may be asserted that three is the number of a plane figure, since a point has been laid down to be, according to a unit, and a line according to the number two, and a plane superficies according to <pb n="v.1.p.29"/> to the number three. Also, four is the number of a cube, by the addition of one to the number of a plane superficies, depth being added to the superficies. From which it is plain that the essence of the number seven is the foundation of geometry and trigonometry; and in a word, of all incorporeal and corporeal substances.
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="99">
+<milestone unit="chapter" n="33"/>
+    <p rend="align(indent)">And such great sanctity is there in the number seven, that it has a preeminent rank beyond all the other numbers in the first decade. For of the other numbers, some produce without being produced, others are produced but have no productive power themselves; others again both produce and are produced. But the number seven alone is contemplated in no part. And this proposition we must confirm by demonstration. Now the number one produces all the other numbers in order, being itself produced absolutely by no other; and the number eight is produced by twice four, but itself produces no other number in the decade. Again, four has the rank of both, that is, of parents and of offspring; for it produces eight when doubled, and it is produced by twice two.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="100">
+<p>But seven alone, as I said before, neither produces nor is produced, on which account other philosophers liken this number to Victory, who had no mother, and to the virgin goddess, whom the fable asserts to have sprung from the head of Jupiter: and the Pythagoreans compare it to the Ruler of all things. For that which neither produces, nor is produced, remains immovable. For generation consists in motion, since that which is generated, cannot be so without motion, both to cause production, and to be produced. And the only thing which neither moves nor is moved, is the Elder, Ruler, and Lord of the universe, of whom the number seven may reasonably be called a likeness. And Philolaus gives his testimony to this doctrine of mine in the following Words:—<q rend="double">for God,</q> says he <q rend="double">is the ruler and Lord of all things, being one, eternal, lasting, immovable, himself like to himself, and different from all other beings.</q>
+</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="101">
+<milestone unit="chapter" n="34"/>
+    <p rend="align(indent)">Among the things then which are perceptible only by intellect, the number seven is proved to be the only thing free from motion and accident; but among things perceptible by the external senses, it displays a great and comprehensive power, contributing to the improvement of all terrestrial things, and affecting even the periodical changes of the moon. And <pb n="v.1.p.30"/> in what manner it does this, we must consider. The number seven when compounded of numbers beginning with the unit, makes eight-and-twenty, a perfect number, and one equalised in its parts. And the number so produced, is calculated to reproduce the revolutions of the moon, bringing her back to the point from which she first began to increase in a manner perceptible by the external senses, and to which she returns by waning. For she increases from her first crescent-shaped figure, to that of a half circle in seven days; and in seven more, she becomes a full orb; and then again she turns back, retracing the same path, like a runner of the diaulos,<note place="inline" resp="Yonge">This refers to the Greek games. <quote>The straight race was called <foreign xml:lang="grc">στάδιον</foreign> or <foreign xml:lang="grc">δρόμος</foreign>. In the <foreign xml:lang="grc">δίαυλος δρόμος</foreign> the runners turned round the goal, and came back to the starting place.</quote>—Smith in v. Stadium.</note> receding from an orb full of light, to a half circle again in seven days, and lastly, in an equal number she diminishes from a half circle to the form of a crescent; and thus the number before mentioned is completed.</p>
+</div>
+
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0018.tlg001.1st1K-eng1" n="102">
+<p>And the number seven by those persons who are in the habit of employing names with strict propriety is called the perfecting number; because by it, everything is perfected. And any one may receive a confirmation of this from the fact, that every organic body has three dimensions, length, depth, and breadth; and four boundaries, the point, the line, the superficies, and the solid; and by these, when combined, the number seven is made up.</p>
+    <p rend="align(indent)">But it would be impossible for bodies to be measured by the number seven, according to the combination of the three dimensions, and the four boundaries, if it did not happen that the ideas of the first numbers, one, two, three and four, in in which the number ten is founded, comprised the nature of the number seven. For the aforesaid numbers have four boundaries, the first, the second, the third, the fourth, and three intervals. The first interval being that between one and two; the second, that between two and three; the third, that between three and four.
+</p>
+</div>
+</div>
+</body></text></TEI>

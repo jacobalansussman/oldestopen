@@ -1,0 +1,51 @@
+id: bm-13901-05-answer
+title: "Is 0;30 the side of the square of problem 5?"
+statement: |
+  The text's answer, side 0;30 (= 1/2), satisfies the problem: 0;30² + 0;30 + (1/3) × 0;30 = 0;55, that is, 1/4 +
+  1/2 + 1/6 = 11/12.
+kind: yes-no
+date:
+  earliest: -1800
+  latest: -1720
+  note: |
+    Composition date of BM 13901 (catalog bm-13901): no findspot; dated by script, orthography and terminology to
+    the southern Old Babylonian problem texts, c. 1800-1720 BCE (middle chronology). The tablet is the only witness.
+source:
+  text: bm-13901
+  author: null
+  work: BM 13901
+  locus: "problem 5, obv. i 24 and 28-29"
+  citation: "E. Robson, edition of BM 13901 (P254406), Digital Corpus of Cuneiform Mathematical Texts (ORACC DCCMT), http://oracc.org/dccmt/P254406, obv. i 24 and 28-29 (transliteration and translation by Robson; line numbers hers, problem numbers as conventionally counted; '…' marks words of a line or lines left out)."
+  witness: "BM 13901 (British Museum; CDLI P254406)"
+  scribe: null
+  original: |
+    o i 24. [...]-ti mi-it-har-ti-ia
+    o i 28. [... ša tu]-uš-ta-ki-lu-ma ŠA₃ 1.10
+    o i 29. [... mi]-⸢it⸣-har-tum
+  translation: |
+    [I summed the area and my square-side and a third] of my square-side [and it was 0;55]. … [1;21 40 squares 1;10.
+    Take away 0;40 that you] combined from the middle of 1;10 and the square-side is 0;30].
+  emendation: null
+  attribution: plain-meaning
+  attribution_note: |
+    The scribe's claim that 0;30 is the square-side means it satisfies the problem; that is the plain meaning of the
+    genre, not a translation of a surviving sentence.
+status: "true"
+proof:
+  citation: |
+    Direct computation, checked in Lean (OldestOpen.BM13901.P05Answer_true). The values are taken from E. Robson's
+    ORACC DCCMT edition of BM 13901 (P254406), the edition consulted.
+  year: null
+  note: |
+    0;30² + 0;30 + 0;10 = 0;15 + 0;30 + 0;10 = 0;55. No print edition was consulted, so no year is given.
+lean:
+  statement: OldestOpen.BM13901.P05Answer
+  resolution: OldestOpen.BM13901.P05Answer_true
+  fidelity: passed
+  reading: restored
+other_formalizations: []
+notes: |
+  Numbers are sexagesimal, with the place values of Robson's translation (a,b;c d = 60a + b + c/60 + d/3600); the
+  tablet writes no absolute place value. The answer number is lost: of obv. i 29 only '[... mi]-⸢it⸣-har-tum' ('the
+  square-side') survives. Robson restores 0;30, the value forced by the preserved 1.10 less 0;40 ('its half 40',
+  obv. i 26). The condition 0;55 is also restored (see bm-13901-05-problem).

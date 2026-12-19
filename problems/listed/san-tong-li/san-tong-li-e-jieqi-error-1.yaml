@@ -1,0 +1,39 @@
+id: "san-tong-li-e-jieqi-error-1"
+title: "Wrong step (2700): 加大餘四十五小餘千一百"
+statement: "As the source has it: 加大餘四十五小餘千一百 [562120/8 = 45*1539+1100] (2700). Problem: For the eight nodes add 45 days 1,100; for the 24 qi triple the small remainder and add 15 days 1,010."
+kind: "yes-no"
+date:
+  earliest: -32
+  latest: 23
+  note: "Composition date of the text (catalog san-tong-li). The Hanshu says that under Emperor Cheng (33-7 BCE) Liu Xiang wrote his Wu ji lun and his son Liu Xin \"made the San tong li and Pu to explain the Chunqiu\". Liu Xin died in 23 CE. The system reworks Deng Ping's 81-fraction (Taichu) system adopted in 104 BCE."
+source:
+  text: "san-tong-li"
+  author: "Liu Xin"
+  work: "San tong li (Triple Concordance astronomical system) of Liu Xin"
+  locus: "Hanshu 21 下, 統術"
+  citation: "San tong li (Triple Concordance astronomical system) of Liu Xin, Hanshu 21 下, 統術. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the San tong li 三統曆)."
+  witness: "Hanshu ch. 21B (compiled by Ban Gu, d. 92 CE), in later manuscripts and prints."
+  original: "求八節，加大餘四十五，小餘千一百。求二十四氣，三其小餘，加大餘十五，小餘千一十。"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.SanTongLi.r038_error1_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.SanTongLi.r038_error1"
+  resolution: "OldestOpen.Calc.SanTongLi.r038_error1_false"
+  fidelity: "unchecked"
+  reading: "edited"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: wrong as the source has it. units 1/1539 day (eighth: 1/4617 for the 24-qi thirds); an eighth year is 45 d 1,010/1539, so 千一百 is wrong (perhaps for 千一十)"
+other_formalizations: []
+notes: "units 1/1539 day (eighth: 1/4617 for the 24-qi thirds); an eighth year is 45 d 1,010/1539, so 千一百 is wrong (perhaps for 千一十) Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

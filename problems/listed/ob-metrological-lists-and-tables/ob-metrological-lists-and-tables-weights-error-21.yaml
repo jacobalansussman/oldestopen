@@ -1,0 +1,39 @@
+id: "ob-metrological-lists-and-tables-weights-error-21"
+title: "Wrong step (37b): 2/3 giŋ₄ 20 še kug-babbar ; (46.20)"
+statement: "As the source has it: 2/3 giŋ₄ 20 še kug-babbar ; (46.20) [(2/3)*1+20*(1/180) = 46/60+20/60^2] (37b). Problem: Old Babylonian metrological table of weight (silver): each measure from 1/2 grain up to 1 sargal talent is paired with its sexagesimal number, counted in gin (shekel)."
+kind: "yes-no"
+date:
+  earliest: -2000
+  latest: -1600
+  note: "Composition date of the text (catalog ob-metrological-lists-and-tables). Range of the Old Babylonian school copies. The underlying metrological systems are older (third millennium)."
+source:
+  text: "ob-metrological-lists-and-tables"
+  author: null
+  work: "Old Babylonian standard metrological lists and metrological tables"
+  locus: "Q002431 composite (weights), whole list"
+  citation: "Old Babylonian standard metrological lists and metrological tables, Q002431 composite (weights), whole list. Edition named in the catalog: Hilprecht, H. V. Mathematical, Metrological and Chronological Tablets from the Temple Library of Nippur. BE 20/1. Philadelphia: University of Pennsylvania, 1906."
+  witness: "School tablets from Nippur (the largest group, especially capacity lists and tables), Kish, Larsa, Ur, Isin, Sippar, Mari, Susa and elsewhere; counted in the group entries."
+  original: "0a. ; 1/2 še kug-babbar ; 10\n1. ; 1 še kug-babbar ; 20\n1a. ; (1.1/2) še kug-babbar ; 30\n2. ; 2 še kug-babbar ; 40\n2a. ; (2.1/2) še kug-babbar ; 50\n3. ; 3 še kug-babbar ; 1\n4. ; 4 še kug-babbar ; (1.20)\n5. ; 5 še kug-babbar ; (1.40)\n6. ; 6 še kug-babbar ; 2\n7. ; 7 še kug-babbar ; (2.20)\n8. ; 8 še kug-babbar ; (2.40)\n9. ; 9 še kug-babbar ; 3\n10. ; 10 še kug-babbar ; (3.20)\n11. ; 11 še kug-babbar ; (3.40)\n12. ; 12 še kug-babbar ; 4\n13. ; 13 še kug-babbar ; (4.20)\n14. ; 14 še kug-babbar ; (4.40)\n15. ; 15 še kug-babbar ; 5\n16. ; 16 še kug-babbar ; (5.20)\n17. ; 17 še kug-babbar ; (5.40)\n18. ; 18 še kug-babbar ; 6\n19. ; 19 še kug-babbar ; (6.20)\n20. ; 20 še kug-babbar ; (6.40)\n21. ; 21 še kug-babba …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.ObMetrologicalListsAndTables.r002_error21_false)."
+  year: null
+  note: null
+lean:
+  statement: "OldestOpen.Calc.ObMetrologicalListsAndTables.r002_error21"
+  resolution: "OldestOpen.Calc.ObMetrologicalListsAndTables.r002_error21_false"
+  fidelity: "unchecked"
+  reading: "as-written"
+error:
+  suspected: false
+  kind: "unknown"
+  origin: "unknown"
+  propagated: null
+  expected: null
+  note: "Step flags: wrong as the source has it. Base unit gin (1 se = 1/180 gin, 1 mana = 60 gin, 1 talent = 3600 gin). Numerals floating; eq fixes the place so that number = measure in gin. \"igi n-gal2 gin\" read as 1/n gin. Rows: 180. Steps give the first 20 rows, the last 5 and every row that breaks the rule (number = measure in the base unit, floating place). Rows that break the rule (numeral not the …"
+other_formalizations: []
+notes: "Base unit gin (1 se = 1/180 gin, 1 mana = 60 gin, 1 talent = 3600 gin). Numerals floating; eq fixes the place so that number = measure in gin. \"igi n-gal2 gin\" read as 1/n gin. Rows: 180. Steps give the first 20 rows, the last 5 and every row that breaks the rule (number = measure in the base unit, floating place). Rows that break the rule (numeral not the measure times a power of 60): 37b. Flags on this record: wrong as the source has it. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

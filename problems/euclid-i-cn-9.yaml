@@ -1,0 +1,48 @@
+id: euclid-i-cn-9
+title: "Is it impossible for two straight lines to enclose a space?"
+statement: |
+  Two straight lines do not enclose a space: for any two straight lines, the lines AB and CD (A ≠ B, C ≠ D), there
+  is no nonempty bounded open region of the plane whose whole boundary lies on the two lines.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition range of the Elements (catalog euclid-elements). Heiberg brackets this sentence as a later addition, so it may be later than Euclid. Heath (note on I.4) judges that it was interpolated as a postulate at the same time as a scholium in the proof of I.4, and afterwards placed among the common notions."
+source:
+  text: euclid-elements
+  author: "Unknown (an addition to the Elements, bracketed by Heiberg)"
+  work: Elements
+  locus: "I, Common Notion 9"
+  citation: "Euclid, Elements I, Common Notion 9. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Common Notion 9, Perseus digital text, with Heiberg's brackets checked in the archive.org scan of the printed edition. English: our translation (T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908), p. 155, translates only five common notions, not this one)."
+  witness: null
+  original: |
+    [καὶ δύο εὐθεῖαι χωρίον οὐ περιέχουσιν.]
+  translation: |
+    Two straight lines do not enclose a space.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    καὶ δύο εὐθεῖαι χωρίον οὐ περιέχουσιν is literally 'two straight lines do not enclose a space (an area)'. The
+    scholium's use of it, that two straight lines with the same ends coincide, is a consequence that needs an extra
+    premise, not a second meaning of the words. The grade is for the bracketed sentence and is credited to that
+    text, not to Euclid.
+status: "true"
+proof:
+  citation: "No proof in the text (an interpolated axiom). Settled by direct proof in the Euclidean plane ℝ², checked in Lean. It is also the case of two lines of Zaslavsky's count of the bounded regions of a line arrangement, as stated in R. P. Stanley, An introduction to hyperplane arrangements, in Geometric Combinatorics (IAS/Park City Mathematics Series 13, AMS, 2007), Lecture 2, Theorem 2.5."
+  year: null
+  note: |
+    Lean: the lines have zero area, so the region has a point off both; a ray from that point avoids both lines,
+    starts in the region and, the region being bounded, leaves it, so it crosses the region's boundary off the
+    lines.
+lean:
+  statement: OldestOpen.Euclid.BookI.CommonNotion9
+  resolution: OldestOpen.Euclid.BookI.CommonNotion9_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Heiberg prints it in square brackets as a later addition ([θ΄. Καὶ δύο εὐθεῖαι χωρίον οὐ περιέχουσιν.] in the
+  printed edition); the Perseus digital text lacks the brackets. Heath does not translate it; the translation is
+  ours. Full lines are used instead of finite straight lines, which changes nothing: a bounded boundary lying on two
+  lines lies on a finite piece of each. The scholium's conclusion (two straight lines with the same ends coincide)
+  is not part of this entry.

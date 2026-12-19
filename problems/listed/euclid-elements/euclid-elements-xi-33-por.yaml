@@ -1,0 +1,39 @@
+id: euclid-elements-xi-33-por
+title: If four lines are proportional, is the first to the fourth as the solid on the first to the similar solid on the second?
+statement: If a:b = b:c = c:d (positive), then a/d = (a/b)^3, and for similar parallelepipeds with corresponding edges |u| = a and |u'| = b, a/d = vol/vol'.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg XI.33-por
+  citation: "Euclid, Elements (Books I-XIII), Heiberg XI.33-por. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐκ δὴ τούτου φανερόν, ὅτι ἐὰν τέσσαρες εὐθεῖαι ἀνάλογον
+    ὦσιν, ἔσται ὡς ἡ πρώτη πρὸς τὴν τετάρτην, οὕτω τὸ
+    ἀπὸ τῆς πρώτης στερεὸν παραλληλεπίπεδον πρὸς τὸ ἀπὸ
+
+    τῆς δευτέρας τὸ ὅμοιον καὶ ὁμοίως ἀναγραφόμενον, ἐπείπερ
+    καὶ ἡ πρώτη πρὸς τὴν τετάρτην τριπλασίονα λόγον ἔχει
+    ἤπερ πρὸς τὴν δευτέραν.
+  translation: From this it is manifest that, if four straight lines be proportional, as the first is to the fourth, so will a parallelepipedal solid on the first be to the similar and similarly described parallelepipedal solid on the second, inasmuch as the first has to the fourth the ratio triplicate of that which it has to the second.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg XI.33-por). Checked in Lean (OldestOpen.Listed.r3u02.c16_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u02.c16
+  resolution: OldestOpen.Listed.r3u02.c16_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Proportional' read as continued proportion (the 'inasmuch' clause requires it; R8). The 'inasmuch' clause is stated too (R10). Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u02.Fid.c16_equiv)."

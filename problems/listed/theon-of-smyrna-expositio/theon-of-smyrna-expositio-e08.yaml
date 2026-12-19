@@ -1,0 +1,56 @@
+id: theon-of-smyrna-expositio-e08
+title: Is the square on the diameter to the circle as 14 to 11, the circumference being 3 1/7 diameters?
+statement: "For every diameter d: d*(pi*d) is four times a quarter of the sphere's surface (derivative of ball volume), which equals the circle's area; pi*d = (3+1/7)*d; d^2 : circle = 14:11; and the source's arithmetic 22, 5 1/2, 49, 38 1/2, 98, 77, gcd 7. False (pi != 22/7)."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.126-127 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.126-127 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    τημόριον σταδίου. πάλιν γὰρ ἀποδείκνυται σχῆμα τὸ
+    ὑπὸ τῆς διαμέτρου καὶ τῆς κύκλου περιφερείας εἰς εὐ-
+
+     θεῖαν ἐξαπλουμένης περιεχόμενον ὀρθογώνιον τετραπλά-
+    σιον εἶναι τοῦ ἐμβαδοῦ τετάρτου μέρους τῆς σφαίρας,
+    ἴσου τῷ ἐμβαδῷ τοῦ κύκλου. διόπερ εὑρίσκεται τὸ ἀπὸ
+    τῆς διαμέτρου τετράγωνον πρὸς τὸ ἐμβαδὸν τοῦ κύκλου
+    λόγον ἔχον, ὃν ιδ΄ πρὸς ια΄· ἐπεὶ γάρ ἐστιν ἡ περιφέ-
+
+     ρεια τῆς διαμέτρου τριπλασία καὶ ἔτι τῷ ἑβδόμῳ μεί-
+    ζων, οἵων ἐστὶν ἡ διάμετρος ζ΄, τοιούτων ἡ περιφέρεια
+    γίνεται κβ΄· τὸ δὲ τέταρτον αὐτῆς ε΄ς΄· ὥστε καὶ οἵων
+    τὸ τετράγωνον μθ΄, τοιούτων ὁ κύκλος λη ς΄, καὶ διὰ
+    τὸ ἐπιτρέχον ἥμισυ διπλασιασθέντων οἵων τὸ τετρά-
+
+     γωνον ??η΄, τοιούτων ὁ κύκλος οζ΄· τούτων δὲ ἐν ἐλα-
+    χίστοις καὶ π …
+  translation: "Again it is shown that the rectangle contained by the diameter and the circumference of the circle unrolled into a straight line is four times the area of the fourth part of the sphere, equal to the area of the circle. Hence the square on the diameter is found to have to the area of the circle the ratio of 14 to 11: since the circumference is three times the diameter and a seventh more, of which the diameter is 7 the circumference is 22 and its fourth 5 1/2; so of which the square is 49 the circle is 38 1/2, and doubling because of the half, the square 98 and the circle 77; in the least numbers prime to each other the ratio is 14 to 11, the greatest common measure of both being 7, which measures 98 fourteen times and 77 eleven times."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: Archimedes, Sphere and Cylinder I.33 and Measurement of a Circle 2 Checked in Lean (OldestOpen.Listed.r3u42.c20_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c20
+  resolution: OldestOpen.Listed.r3u42.c20_false
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Theon states 3 1/7 (Archimedes' upper bound) as the exact ratio, so the 14:11 is false as an equality; the first clause (d * C = 4 * area) is true. The clause about a quarter of the sphere's surface is left out. Circumference taken as 2 pi r; the rectangle and square as products of lengths. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". The written text has 'of the fourth part of the sphere'; main dropped it as if an editor's insertion (R7, R10). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u42.Fidelity.c20_equiv)."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="grc">Στρώματα</title>
+        <author>Clement of Alexandria</author>
+        <editor>Otto Stählin</editor>
+      
+      <sponsor>Perseus Project, Tufts University</sponsor>
+      <principal>Gregory Crane</principal>
+      <respStmt>
+        <resp>Prepared under the supervision of</resp>
+        <name>Lisa Cerrato</name>
+        <name>Rashmi Singhal</name> 
+        <name>Bridget Almas</name>
+      </respStmt>   
+      <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </titleStmt>
+      
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="2011-09-12">Perseus 4.0</date>
+        <idno type="filename">tlg0555.tlg004.perseus-grc2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+      
+      <sourceDesc>
+          <biblStruct>
+            <monogr>
+              <author>Clement of Alexandria</author>
+              <editor>Otto Stählin</editor>
+              <title xml:lang="mul">Clemens Alexandrinus Stromata</title>
+              <imprint>
+                <publisher>Hinrichs</publisher>
+                <pubPlace>Leipzig</pubPlace>
+                <date>1906-1909</date></imprint>
+              <biblScope unit="volume">2-3</biblScope>
+            </monogr>
+            <ref target="https://books.google.com/books?id=TTYYAAAAYAAJ&amp;pg=PA3#v=onepage&amp;q&amp;f=false" n="V2">Google Books</ref>
+            <ref target="https://archive.org/details/clemensalexandri17clemuoft/page/2/mode/2up" n="V3">Internet Archive</ref>
+          </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+<encodingDesc>
+  <editorialDecl><p>Keyboarding</p></editorialDecl>
+  <refsDecl n="CTS">
+    <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+      <p>This pointer pattern extracts book and chapter and section.</p>
+    </cRefPattern>
+    <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+      <p>This pointer pattern extracts book and chapter.</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(\w+)"
+      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts book.</p>
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+	<language ident="lat">Latin</language>
+	<language ident="grc">Greek</language>
+      </langUsage>
+    </profileDesc>
+    
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2024-11-07" who="Lisa Cerrato">EpiDoc and CTS conversion; merged perseus Greek (books 1-6) with OGL Greek (books 7-8)</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (books-of-hermes-clement-testimonium): Clement of Alexandria, Stromata VI chapter 4 (sections 35-38; O. Stählin, Clemens Alexandrinus vol. II, Leipzig 1906, pp. 448-451), copied verbatim from canonical-greekLit data/tlg0555/tlg004/tlg0555.tlg004.perseus-grc2.xml: the whole chapter, i.e. the procession of the Egyptian priests and the forty-two books of Hermes (35.1-37.3) and, as context, the following anecdote of Alexander and the Indian gymnosophists (38). The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div edition, div book 6) are copied from source lines 92, 93, 94 and 13081, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+ <text xml:lang="grc">
+ <body xml:base="urn:cts:greekLit:tlg0555.tlg004.perseus-grc2">
+   <div n="urn:cts:greekLit:tlg0555.tlg004.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" n="6">
+<!-- source lines 14087-14164 -->
+<div type="textpart" subtype="chapter" n="4">
+<div type="textpart" subtype="section" n="35"><p>Εὕροιμεν δ’ ἂν καὶ ἄλλο μαρτύριον εἰς βεβαίωσιν τοῦ τὰ 
+κάλλιστα τῶν δογμάτων τοὺς ἀρίστους <pb n="757_P" ed="alt"/> τῶν φιλοσόφων παρ’ ἡμῶν 
+σφετερισαμένους ὡς ἴδια αὐχεῖν τὸ καὶ παρὰ τῶν ἄλλων βαρβάρων
+ἀπηνθίσθαι τῶν εἰς ἑκάστην αἵρεσιν συντεινόντων τινά, μάλιστα δὲ
+Αἰγυπτίων τά τε ἄλλα καὶ τὸ περὶ τὴν μετενσωμάτωσιν τῆς ψυχῆς
+<milestone n="2" unit="subsection"/> δόγμα. μετίασι γὰρ οἰκείαν τινὰ φιλοσοφίαν Αἰγύπτιοι· αὐτίκα τοῦτο <pb n="269_S" ed="alt"/> 
+ἐμφαίνει μάλιστα ἡ ἱεροπρεπὴς αὐτῶν θρῃσκεία. </p>
+<milestone n="3" unit="subsection"/> <p>Πρῶτος μὲν γὰρ προέρχεται ὁ ᾠδός, ἕν τι τῶν τῆς μουσικῆς 
+ἐπιφερόμενος συμβόλων. τοῦτόν φασι δύο βίβλους ἀνειληφέναι δεῖν
+ἐκ τῶν Ἑρμοῦ, ὧν θάτερον μὲν ὕμνους περιέχει θεῶν, ἐκλογισμὸν
+δὲ βασιλικοῦ βίου τὸ δεύτερον.</p>
+<milestone n="4" unit="subsection"/> <p>Μετὰ δὲ τὸν ᾠδὸν ὁ ὡροσκόπος, ὡρολόγιόν τε μετὰ χεῖρα καὶ 
+φοίνικα ἀστρολογίας ἔχων σύμβολα, πρόεισιν. τοῦτον τὰ ἀστρολογούμενα
+<pb n="p.V2_449"/> 
+τῶν Ἑρμοῦ βιβλίων τέσσαρα ὄντα τὸν ἀριθμὸν ἀεὶ διὰ στόματος
+ἔχειν χρή, ὧν τὸ μέν ἐστι περὶ τοῦ διακόσμου τῶν ἀπλανῶν
+φαινομένων ἄστρων, <add>τὸ δὲ περὶ τῆς τάξεως τοῦ ἡλίου καὶ τῆς
+σελήνης καὶ περὶ τῶν πέντε πλανωμένων,</add> τὸ δὲ περὶ τῶν συνόδων
+καὶ φωτισμῶν ἡλίου καὶ σελήνης, τὸ δὲ λοιπὸν περὶ τῶν
+ἀνατολῶν.</p></div>
+<div type="textpart" subtype="section" n="36"><p>Ἑξῆς δὲ ὁ ἱερογραμματεὺς προέρχεται, ἔχων πτερὰ ἐπὶ τῆς 
+κεφαλῆς βιβλίον τε ἐν χερσὶ καὶ κανοῦν, ἐν ᾧ τό τε γραφικὸν μέλαν
+καὶ σχοῖνος ᾗ γράφουσι. τοῦτον τὰ <del>τε</del> ἱερογλυφικὰ καλούμενα περί
+τε τῆς κοσμογραφίας καὶ γεωγραφίας <del>τῆς τάξεως τοῦ ἡλίου καὶ τῆς
+σελήνης καὶ περὶ τῶν πέντε πλανωμένων,</del> χωρογραφίας τε τῆς
+Αἰγύπτου καὶ τῆς τοῦ Νείλου διαγραφῆς περί τε τῆς <del>καταγραφῆς</del>
+<add>κατα</add>σκευῆς τῶν ἱερῶν καὶ τῶν ἀφιερωμένων αὐτοῖς χωρίων περί
+τε μέτρων καὶ τῶν ἐν τοῖς ἱεροῖς χρησίμων <pb n="758_P" ed="alt"/> εἰδέναι χρή. </p>
+<milestone n="2" unit="subsection"/> <p>Ἔπειτα ὁ στολιστὴς τοῖς προειρημένοις ἕπεται, ἔχων τόν τε 
+τῆς δικαιοσύνης πῆχυν καὶ τὸ σπονδεῖον. οὗτος <add>οἶδε</add> τὰ παιδευτικὰ
+πάντα καὶ <add>τὰ</add> μοσχοσφραγιστικὰ καλούμενα· δέκα δέ ἐστι τὰ εἰς τὴν
+τιμὴν ἀνήκοντα τῶν παρ’ αὐτοῖς θεῶν καὶ τὴν Αἰγυπτίαν εὐσέβειαν
+περιέχοντα, οἷον περὶ θυμάτων, ἀπαρχῶν, ὕμνων, εὐχῶν, πομπῶν,
+ἑορτῶν καὶ τῶν τούτοις ὁμοίων.</p></div>
+<div type="textpart" subtype="section" n="37"><p>Ἐπὶ πᾶσι δὲ ὁ προφήτης ἔξεισι, προφανὲς τὸ ὑδρεῖον ἐγκεκολπισμένος, 
+ᾧ ἕπονται οἱ τὴν ἔκπεμψιν τῶν ἄρτων βαστάζοντες.
+<milestone n="2" unit="subsection"/> οὗτος, ὡς ἂν προστάτης τοῦ ἱεροῦ, τὰ ἱερατικὰ καλούμενα δέκα 
+βιβλία ἐκμανθάνει (περιέχει δὲ περί τε νόμων καὶ θεῶν καὶ τῆς ὅλης
+παιδείας τῶν ἱερέων)· ὁ γάρ τοι προφήτης παρὰ τοῖς Αἰγυπτίοις
+καὶ τῆς διανομῆς τῶν προσόδων ἐπιστάτης ἐστίν.</p>
+<milestone n="3" unit="subsection"/> <p>Δύο μὲν οὖν καὶ τεσσαράκοντα αἱ πάνυ ἀναγκαῖαι τῷ Ἑρμῇ 
+γεγόνασι βίβλοι· ὧν τὰς μὲν τριάκοντα ἓξ τὴν πᾶσαν Αἰγυπτίων
+περιεχούσας φιλοσοφίαν οἱ προειρημένοι ἐκμανθάνουσι, τὰς δὲ λοιπὰς
+<pb n="p.V2_450"/>
+ἓξ οἱ παστοφόροι ἰατρικὰς οὔσας περί τε τῆς τοῦ σώματος κατασκευῆς
+καὶ περὶ νόσων καὶ περὶ ὀργάνων καὶ φαρμάκων καὶ περὶ
+ὀφθαλμ<add>ι</add>ῶν καὶ τὸ τελευταῖον περὶ τῶν γυναικείων.</p></div>
+<div type="textpart" subtype="section" n="38"><p>Καὶ τὰ μὲν Αἰγυπτίων ὡς ἐν βραχεῖ φάναι τοιαῦτα· Ἰνδῶν δὲ 
+ἡ φιλοσοφία καὶ αὐτῶν διαβεβόηται.</p>
+<milestone n="2" unit="subsection"/> <p>Ἀλέξανδρος γοῦν ὁ Μακεδὼν δέκα λαβὼν Ἰνδῶν γυμνοσοφιστὰς 
+τοὺς δοκοῦντας ἀρίστους εἶναι καὶ βραχυλογωτάτους προβλήματα
+αὐτοῖς προὔθηκε, τὸν μὴ ἀποκρινόμενον εὐστόχως ἀνελεῖν ἀπειλήσας,
+<milestone n="3" unit="subsection"/> ἕνα <add>δὲ</add> τὸν πρεσβύτατον αὐτῶν ἐπικρίνειν κελεύσας. ὁ μὲν οὖν 
+πρῶτος ἐξετασθείς, πότερον οἴεται τοὺς ζῶντας εἶναι πλείονας ἢ τοὺς
+<milestone n="4" unit="subsection"/> τεθνεῶτας, τοὺς ζῶντας ἔφη· οὐ γὰρ εἶναι τοὺς τεθνεῶτας. ὁ δεύτερος 
+δέ, πότερον τὴν γῆν ἢ τὴν θάλασσαν μείζονα θηρία τρέφειν,
+<milestone n="5" unit="subsection"/> τὴν γῆν ἔφη· ταύτης γὰρ μέρος εἶναι τὴν θάλασσαν. ὁ δὲ τρίτος, 
+ποῖόν ἐστι τῶν ζῴων πανουργότατον, ὃ μέχρι νῦν οὐκ ἐγνώσθη,
+<milestone n="6" unit="subsection"/> εἶπεν, ἄνθρωπος. ὁ δὲ τέταρτος ἀνακρινόμενος, τίνι λογισμῷ τὸν 
+Σάββαν ἀπέστησαν ἄρχοντα <pb n="759_P" ed="alt"/> αὐτῶν ὄντα, ἀπεκρίθη· καλῶς ζῆν βουλόμενοι 
+<milestone n="7" unit="subsection"/> αὐτὸν ἢ καλῶς ἀποθανεῖν. ὁ δὲ πέμπτος ἐρωτηθείς, πότερον 
+οἴεται τὴν ἡμέραν πρότερον ἢ τὴν νύκτα γεγονέναι, εἶπεν· <add>ἡ
+νὺξ</add> ἡμέρᾳ μιᾷ· τῶν γὰρ ἀπόρων ἐρωτήσεων ἀνάγκη καὶ τὰς ἀποκρίσεις
+<milestone n="8" unit="subsection"/> ἀπόρους εἶναι. ὁ δὲ ἕκτος ἐρωτηθείς, πῶς ἄν τις φιληθείη 
+<milestone n="9" unit="subsection"/> μάλιστα, ἂν κράτιστος ὤν, ἔφη, μὴ φοβερὸς ᾖ. ὁ δὲ ἕβδομος ἐρωτηθείς, 
+πῶς ἄν τις ἐξ ἀνθρώπων γένοιτο θεός, εἰ πράξειεν, εἶπεν, ἃ
+<milestone n="10" unit="subsection"/> πρᾶξαι ἄνθρωπον μὴ δυνατόν ἐστιν. ὁ δὲ ὄγδοος ἐρωτηθείς, τί ἰσχυρότερον, 
+<milestone n="11" unit="subsection"/> ζωὴ ἢ θάνατος, ζωή, ἔφη, τοσαῦτα κακὰ φέρουσα. ὁ δὲ 
+ἔνατος ἐξετασθείς, μέχρι τίνος ἀνθρώπῳ καλῶς ἔχει ζῆν, μέχρι οὗ,
+<milestone n="12" unit="subsection"/> ἔφη, μὴ νομίζῃ τὸ τεθνάναι τοῦ ζῆν ἄμεινον. κελεύσαντος δὲ τοῦ 
+Ἀλεξάνδρου καὶ τὸν δέκατον εἰπεῖν τι (δικαστὴς γὰρ ἦν), ἕτερος,
+ἔφη, ἑτέρου χεῖρον εἶπεν. τοῦ δὲ Ἀλεξάνδρου φήσαντος· οὐκοῦν καὶ
+<pb n="p.V2_451"/>
+σὺ πρῶτος ἀποθανῇ τοιαῦτα κρίνων; καὶ πῶς <add>ἄν</add>, εἶπεν, βασιλεῦ,
+ἀληθὴς εἴης, φήσας πρῶτον ἀποκτεῖναι τὸν <del>πρῶτον</del> ἀποκρινάμενον
+κάκιστα;</p>
+</div></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

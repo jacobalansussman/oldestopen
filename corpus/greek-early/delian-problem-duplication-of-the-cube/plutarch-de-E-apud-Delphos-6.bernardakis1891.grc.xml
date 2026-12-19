@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τοῦ Ε τοῦ ἐν Δελφοῖς</title>
+<author>Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>Rashmi Singhal</name>
+<name>Bridget Almas</name>
+    <name>Angelia Hanhardt</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+    <respStmt>
+        <persName>Lucy Parr</persName>
+        <orgName>Center for Hellenic Studies</orgName>
+        <resp>CTS conversion</resp>
+    </respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+<date type="release" when="2010-12-13">Perseus 4.0</date>
+<idno type="filename">tlg0007.tlg090.perseus-grc2.xml</idno>
+  <availability>
+              <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+              <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Plutarch</author>
+<title xml:lang="lat">Moralia</title>
+<editor>Grēgorios N. Vernardakēs</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1891</date>
+</imprint>
+<biblScope unit="volume">3</biblScope>
+</monogr>
+<ref target="https://archive.org/details/moralia03plut/page/n11">The Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+Architecture</p>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+)"
+replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts section.</p>
+</cRefPattern>
+</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="lat">Latin</language>
+    <language ident="eng">English</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change who="RS" when="2010-05">tagged and parsed</change>
+<change who="Lucy Parr" when="2019-07-09">EpiDoc and CTS Conversion</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, De E apud Delphos, section 6 (Stephanus 386e-387e; the Delian altar is at 386e), source line 104 copied verbatim from canonical-greekLit tlg0007.tlg090.perseus-grc2.xml, inside the source teiHeader and wrapper tags. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg090.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0007.tlg090.perseus-grc2" type="edition" xml:lang="grc"> 
+<!-- source lines 104-104 -->
+<div n="6" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg090.perseus-grc2" type="textpart"> <p rend="indent">ταῦτα τοῦ Νικάνδρου διελθόντος, οἶσθα γὰρ <milestone n="386e" unit="stephpage" xml:id="stephpage-386e"/> δὴ Θέωνα τὸν ἑταῖρον, ἤρετο τὸν Ἀμμώνιον, εἰ διαλεκτικῇ παρρησίας μέτεστιν οὕτω περιυβρισμένῃ<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">οὕτω περιυβρισμένῃ</foreign>] <foreign xml:lang="grc">αὑτῆς περιυβρισμένης</foreign>?</note> ἀκηκουίᾳ·<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">ἀκηκουίᾳ</foreign> *: <foreign xml:lang="grc">ἀκηκοῦια</foreign> </note> τοῦ δʼ Ἀμμωνίου λέγειν παρακελευομένου <milestone n="20" unit="tlnum"/> καὶ βοηθεῖν, <q>ἀλλʼ ὅτι μέν</q> ἔφη <q>διαλεκτικώτατος ὁ θεός ἐστιν, οἱ πολλοὶ τῶν χρησμῶν δηλοῦσιν τοῦ γὰρ αὐτοῦ δήπουθέν ἐστι καὶ λύειν καὶ ποιεῖν ἀμφιβολίας. ἔτι δʼ, ὥσπερ Πλάτων<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">Πλάτων</foreign>] cf. p. 579 c</note> ἔλεγε, χρησμοῦ δοθέντος ὅπως τὸν ἐν Δήλῳ βωμὸν διπλασιάσωσιν, <milestone n="25" unit="tlnum"/> ὃ τῆς ἄκρας; ἕξεως περὶ γεωμετρίαν ἔργον ἐστίν, οὐ <pb xml:id="v.3.p.7"/> τοῦτο προστάττειν τὸν θεὸν ἀλλὰ καὶ<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">καὶ</foreign>] deleverim</note> γεωμετρεῖν διακελεύεσθαι τοῖς Ἕλλησιν · οὕτως ἄρα χρησμοὺς <milestone n="386f" unit="stephpage" xml:id="stephpage-386f"/> ἀμφιβόλους ἐκφέρων ὁ θεὸς αὔξει καὶ συνίστησι διαλεκτικὴν ὡς ἀναγκαίαν τοῖς μέλλουσιν ὀρθῶς <milestone n="5" unit="tlnum"/> αὐτοῦ συνήσειν. ἐν δὲ διαλεκτικῇ δήπου μεγίστην ἔχει δύναμιν ὁ συναπτικὸς οὑτοσὶ σύνδεσμος, ἅτε δὴ τὸ λογικώτατον σχηματίζων ἀξίωμα · πῶς γὰρ τοιοῦτο τὸ συνημμένον, εἴ γε τῆς μὲν ὑπάρξεως τῶν πραγμάτων ἔχει καὶ τὰ θηρία γνῶσιν, ἀκολούθου <milestone n="10" unit="tlnum"/> δὲ θεωρίαν καὶ κρίσιν ἀνθρώπῳ μόνῳ παραδέδωκεν ἡ φύσις; ὅτι γάρ <q>ἡμέρα καὶ φῶς ἔστιν</q> αἰσθάνονται δήπου καὶ λύκοι καὶ κύνες καὶ <milestone n="387a" unit="stephpage" xml:id="stephpage-387a"/> ὄρνιθες· ὅτι δʼ <q>εἰ ἡμέρα, φῶς ἔστιν</q> οὐδὲν ἄλλο συνίησι πλὴν ἄνθρωπος, ἡγουμένου καὶ λήγοντος <milestone n="15" unit="tlnum"/> ἐμφάσεώς τε καὶ συναρτήσεως τούτων πρὸς ἄλληλα καὶ σχέσεως καὶ διαφορᾶς μόνος ἔχων ἔννοιαν, ἐξ αἱ ἀποδείξεις τὴν κυριωτάτην ἀρχὴν λαμβάνουσιν. ἐπεὶ τοίνυν φιλοσοφία μέν ἐστι περὶ ἀλήθειάν ἀληθείας δὲ φῶς ἀπόδειξις ἀποδείξεως δʼ <milestone n="20" unit="tlnum"/> ἀρχὴ τὸ συνημμένον, εἰκότως ἡ τοῦτο συνέχουσα καὶ ποιοῦσα δύναμις ὑπὸ σοφῶν ἀνδρῶν τῷ μάλιστα <milestone n="387b" unit="stephpage" xml:id="stephpage-387b"/> τὴν ἀλήθειαν ἠγαπηκότι θεῷ καθιερώθη· καὶ μάντις μὲν ὁ θεὸς μαντικὴ δὲ τέχνη περὶ τὸ μέλλον ἐκ τῶν παρόντων ἢ παρῳχημένων. οὐδενὸς γὰρ. <milestone n="25" unit="tlnum"/> οὔτʼ ἀναίτιος ἡ γένεσις οὔτʼ ἄλογος ἡ πρόγνωσις· ἀλλʼ ἐπεὶ πάντα τοῖς γεγονόσι τὰ γιγνόμενα τά τε γενησόμενα τοῖς γιγνομένοις ἕπεται καὶ συνήρτηται κατὰ διέξοδον ἀπʼ ἀρχῆς εἰς τέλος περαίνουσαν, ὁ <pb xml:id="v.3.p.8"/> τὰς αἰτίας εἰς ταὐτὸ συνδεῖν τε πρὸς ἄλληλα καὶ συμπλέκειν φυσικῶς ἐπιστάμενος οἶδε καὶ προλέγειν <quote rend="blockquote"> τὰ τʼ ἐόντα<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">τ’ ἐόντα</foreign> Homerus: <foreign xml:lang="grc">τε ὄντα</foreign> </note> τὰ τʼ ἐσσόμενα πρὸ τʼ ἐόντα. </quote><note anchored="true" place="inline" resp="editor" xml:lang="lat">Hom. A 70</note> καὶ καλῶς Ὅμηρος πρῶτον ἔταξε τὰ παρόντα εἶτα <milestone n="5" unit="tlnum"/> τὸ μέλλον καὶ τὸ παρῳχημένον· ἀπὸ γὰρ τοῦ ὄντος <milestone n="387c" unit="stephpage" xml:id="stephpage-387c"/> ὁ συλλογισμὸς κατὰ τὴν τοῦ συνημμένου δύναμιν, ὡς <q>εἰ τόδʼ ἐστί, τόδε προηγεῖται</q> καὶ πάλιν <q>εἰ τόδʼ ἐστί, τόδε γενήσεται</q> τὸ γὰρ τεχνικὸν καὶ λογικὸν ὥσπερ εἴρηται γνῶσις ἀκολουθίας, τὴν δὲ <milestone n="10" unit="tlnum"/> πρόσληψιν ἡ αἴσθησις τῷ λόγῳ δίδωσιν. ὅθεν, εἰ καὶ γλίσχρον<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">γλίσχρον</foreign> W: <foreign xml:lang="grc">αἰσχρὸν</foreign> </note> εἰπεῖν, οὐκ ἀποστρέψομαι τοῦτον εἶναι τὸν τῆς ἀληθείας τρίποδα τὸν λόγον, ὃς τὴν τοῦ λήγοντος πρὸς τὸ προηγούμενου ἀκολουθίαν θέμενος εἶτα προσλαβὼν τὴν ὕπαρξιν ἐπάγει τὸ <milestone n="15" unit="tlnum"/> συμπέρασμα τῆς ἀποδείξεως. τὸν οὖν Πύθιον, εἰ <milestone n="387d" unit="stephpage" xml:id="stephpage-387d"/> δὴ μουσικῇ θʼ ἣδεται καὶ κύκνων φωναῖς καὶ κιθάρας ψόφοις, τί θαυμαστόν ἐστι διαλεκτικῆς φιλίᾳ τοῦτʼ ἀσπάζεσθαι τοῦ λόγου τὸ μέρος καὶ ἀγαπᾶν, ᾧ μάλιστα καὶ πλείστῳ προσχρωμένους <milestone n="20" unit="tlnum"/> ὁρᾷ τοὺς φιλοσόφους; ὁ δʼ Ἡρακλῆς, οὔπω τὸν Προμηθέα λελυκὼς οὐδὲ τοῖς περὶ τὸν Χείρωνα καὶ Ἄτλαντα σοφισταῖς διειλεγμένος ἀλλὰ νέος ὢν καὶ κομιδῇ Βοιώτιος, ἀναιρῶν τὴν διαλεκτικὴν καὶ καταγελῶν τοῦ <q>εἰ</q> τὸ πρῶτον, τὸ δεύτερον<note anchored="true" place="inline" resp="editor" xml:lang="lat"> <foreign xml:lang="grc">εἰ τὸ πρῶτον, καὶ τὼ δεύτερον</foreign> <quote xml:lang="lat">si primum, est et secundum</quote> Emperius</note> ὑποσπᾶν <milestone n="25" unit="tlnum"/> ἔδοξε βίᾳ τὸν τρίποδα καὶ διαμάχεσθαι πρὸς <milestone n="387e" unit="stephpage" xml:id="stephpage-387e"/> τὸν θεὸν ὑπὲρ τῆς τέχνης· ἐπεὶ προϊών γε τῷ <pb xml:id="v.3.p.9"/> χρόνῳ καὶ οὗτος ἔοικε μαντικώτατος ὁμοῦ γενέσθαι καὶ διαλεκτικώτατος.</q> </p> </div> 
+</div></body></text>
+</TEI>

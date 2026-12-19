@@ -1,0 +1,32 @@
+id: "bmapt-no-82-bm-36705-s4-steps"
+title: "Working: Multiply 1,16;13,10,11,24,36 by 9;20 and by 0;10: 1;58,33,49,11,4,56; add it to 27;33,16,30 …"
+statement: "Each of these steps, as the text states it, holds: (1) 1.16.13.10.11.24.36 A.RA2 9.20 DU-ma 11.51.22.55.6.29.36 [(1*60+16+13/60+10/60^2+11/60^3+24/60^4+36/60^5) * (9+20/60) = (11*60+51+22/60+55/60^2+6/60^3+29/60^4+36/60^5)] (obv. 12); (3) 27.33.16.30 u3 1.58.33.49.11.4.56 GAR.GAR 29.31.50.19.11.4.56 [(27+33/60+16/60^2+30/60^3) + (1+58/60+33/60^2+49/60^3+11/60^4+4/60^5+56/60^6) = (29+31/60+50/60^2+19/60^3+11/60^4+4/60^5+56/60^6)] (obv. 13-15)."
+kind: "yes-no"
+date:
+  earliest: -400
+  latest: -50
+  note: "Composition date of the text (catalog bmapt-no-82-bm-36705). Babylonian procedure texts date from c. 400 (mostly 350) to 50 BCE; this tablet is not dated more precisely."
+source:
+  text: "bmapt-no-82-bm-36705"
+  author: null
+  work: "BM 36705 + BM 36725 + BM 37475 + BM 37484, Babylonian procedure text for the Moon, System A (BMAPT No. 82)"
+  locus: "obv. 12-15"
+  citation: "BM 36705 + BM 36725 + BM 37475 + BM 37484, Babylonian procedure text for the Moon, System A (BMAPT No. 82), obv. 12-15. Edition named in the catalog: Ossendrijver, M. Babylonian Mathematical Astronomy: Procedure Texts. Sources and Studies in the History of Mathematics and Physical Sciences. New York: Springer, 2012, No. 82. Read in BM.36705.ebl.atf."
+  witness: "The tablet itself."
+  original: "12. A.RA₂ 9.20 DU-ma 11.51.22.55.6.29.36 A.RA₂ 10 [DU-ma]\n#tr.en: by 9;20, it is 11,51;22,55,6,29,36, [you multiply] it by 0;10, [it is]\n13. 1.58.39.33.49.11.4.5627.33.16.30 ($___$) [x x?]\n#tr.en: 1;58,(39),33,49,11,4,56. 27;33,16,30 [...]\n14. u₃ 1.58.33.49.11.4.56 a-na muh-hi a-ha-miš₂ GAR.GAR-[ma]\n#tr.en: and 1;58,33,49,11,4,56you accumulatetogether,[it is]\n15. 29.31.50.19.11.4.56 ŠID AB₂ KUR ina ZI MURUB₄ AB₂ a-na AB₂ [x x]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.BmaptNo82Bm36705.r004_steps_true)."
+  year: null
+  note: "Problem: Multiply 1,16;13,10,11,24,36 by 9;20 and by 0;10: 1;58,33,49,11,4,56; add it to 27;33,16,30: 29;31,50,19,11,4,56 days, the month with mean displacement."
+lean:
+  statement: "OldestOpen.Calc.BmaptNo82Bm36705.r004_steps"
+  resolution: "OldestOpen.Calc.BmaptNo82Bm36705.r004_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "obv. 13: scribe wrote a superfluous 39 (eBL: 1;58,(39),33,...); correct 1;58,33,49,11,4,56 as in obv. 14; 0;10 restored [DU-ma] Listed by one reader in December 2026; the attribution and the status have not been checked independently."

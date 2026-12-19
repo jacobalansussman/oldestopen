@@ -1,0 +1,49 @@
+id: hero-catoptrica-frag-2
+title: Are the broken lines from eye to mirror to object at unequal angles longer than those at equal angles?
+statement: "On a mirror line AB with E strictly between A and B, eye Γ and object Δ strictly on the same side, ∠AEΓ = ∠ΔEB, and any other point Z of the line at which ΓZ, ZΔ do not make equal angles with the line: ΓE + EΔ < ΓZ + ZΔ, and if Z lies between A and E then ∠ΔZE < ∠ΓZA."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 100
+  note: Composition date of the text (catalog hero-catoptrica). Dated by Hero's floruit (see hero-metrica). The Greek original is lost.
+source:
+  text: hero-catoptrica
+  author: Hero (Heron) of Alexandria
+  work: Hero of Alexandria, Catoptrica
+  locus: Olympiodorus, In Meteor. 212-213 (Nix-Schmidt pp. 370-372)
+  citation: "Hero of Alexandria, Catoptrica, Olympiodorus, In Meteor. 212-213 (Nix-Schmidt pp. 370-372). Edition named in the catalog: Schmidt, W. (ed., trans.) in Nix, L. and Schmidt, W., Herons von Alexandria Mechanik und Katoptrik (Heronis Alexandrini opera quae supersunt omnia II.1). Leipzig: Teubner, 1900. Read in catoptrica-greek-fragment-olympiodorus.nix-schmidt1900.ogl.grc.xml."
+  witness: A medieval Latin translation from the Greek, presumed to be by William of Moerbeke (13th century), formerly transmitted as Ptolemy's De speculis. Damianus (On hypotheses in optics, ch. 14) quotes a proposition from 'the mechanician Heron in his own Catoptrica' that appears in this work.
+  original: |-
+    ἡ ΓΕ Ε∠. λέγω ὅτι ἡ ὑπὸ ΑΕΓ γωνία ἴση ἐστὶ τῇ ὑπὸ
+    ∠ΕΒ. εἰ γὰρ μὴ ἔστιν ἴση, ἔστω ἕτερον σημεῖον τοῦ
+    κατόπτρου, ἐν ᾧ προσπίπτουσα ἡ ὄψις πρὸς ἀνίσους
+    γωνίας ἀνακλᾶται, τὸ Ζ, καὶ ἐπεζεύχθω ἡ ΓΖ, Ζ∠.
+    δῆλον ὅτι ἡ ὑπὸ ΓΖΑ γωνία μείζων ἐστὶ τῆς ὑπὸ
+
+    ∠ΖΕ γωνίας. λέγω ὅτι αἱ ΓΖ, Ζ∠ εὐθεῖαι, αἵτινες τὰς
+    ἀνίσους γωνίας περιέχουσιν ὑποκειμένης τῆς ΑΒ εὐθείας,
+    μείζονές εἰσι τῶν ΓΕ, Ε∠ εὐθειῶν, αἵτινες τὰς
+    ἴσας γωνίας περιέχουσι μετὰ τῆς ΑΒ. ἤχθω γὰρ κάθετος
+    ἀπὸ τοῦ ∠ ἐπὶ τὴν ΑΒ κατὰ τὸ Η σημεῖον
+
+    213 | καὶ ἐκβεβλήσθω ἐπʼ εὐθείας ὡς ἐπὶ τὸ Θ. φανερὸν
+    δὴ ὅτι αἱ πρὸς τῷ γωνίαι ἴσαι εἰσίν. ὀρθαὶ γάρ
+    εἰσι. καὶ ἔστω ἡ ∠Η τῇ ΗΘ ἴση, καὶ ἐπεζεύχθω ἡ
+    ΘΖ καὶ ἡ ΘΕ. αὕτη μὲν ἡ κατασκευή. ἐπεὶ οὖν ἴση
+    ἐστὶν ἡ ∠ τῇ Η …
+  translation: Let E be the point of the mirror where the falling sight is reflected to the seen object, and let ΓE, EΔ be joined. I say that the angle AEΓ equals the angle ΔEB. For if not, let Z be another point of the mirror where the sight falling is reflected at unequal angles, and join ΓZ, ZΔ. It is clear that the angle ΓZA is greater than the angle ΔZE. I say that the straight lines ΓZ, ZΔ, which contain the unequal angles with AB lying under them, are greater than the straight lines ΓE, EΔ, which contain the equal angles with AB.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (reflect object in mirror, triangle inequality) Checked in Lean (OldestOpen.Listed.r3u33.c15_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u33.c15
+  resolution: OldestOpen.Listed.r3u33.c15_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Angle clause stated for Z on the A side of E, as the lettering requires. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main dropped the source's hypothesis that ΓZ, ZΔ contain unequal angles; restored it (R17, keep the source's own hypothesis). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u33.Fidelity.c15_equiv)."

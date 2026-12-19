@@ -1,0 +1,32 @@
+id: "yale-babylonian-collection-ob-tables-mlc651-steps"
+title: "Working: Reciprocal of 1,20,54,31,6,40 by factoring: times 9 is 12,8,10,40; times 1,30 is 18,12,16; times …"
+statement: "Each of these steps, as the text states it, holds: (1) 1.20.54.31.6.40 9 [(1*60^5+20*60^4+54*60^3+31*60^2+6*60+40)*9 = 12*60^5+8*60^4+10*60^3+40*60^2] (1); (2) 12.8.10.40 1.30 [(12*60^3+8*60^2+10*60+40)*(1+30/60) = 18*60^3+12*60^2+16*60] (2); (3) 18.12.16 3.45 [(18*60^2+12*60+16)*(3+45/60) = 1*60^3+8*60^2+16*60] (3)."
+kind: "yes-no"
+date:
+  earliest: -1900
+  latest: -1600
+  note: "Composition date of the text (catalog yale-babylonian-collection-ob-tables). Old Babylonian (CDLI). Most are unprovenanced; CDLI attributes a few to Larsa or Uruk."
+source:
+  text: "yale-babylonian-collection-ob-tables"
+  author: null
+  work: "Yale Babylonian Collection, Old Babylonian mathematical tables and calculation tablets"
+  locus: "MLC 651 (P254739)"
+  citation: "Yale Babylonian Collection, Old Babylonian mathematical tables and calculation tablets, MLC 651 (P254739). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. American Oriental Series 29. New Haven: American Oriental Society and American Schools of Oriental Research, 1945, pp. 11-36 (tables and calculations)."
+  witness: "The tablets themselves."
+  original: "1. 1.20.54.31.6#.40 9#?\n2. 12.8.10.40 1.30\n3. 18#.12#.16# 3.45\n4. [n].51.25!.37.30\n5. 30?.[n].6.37.50.30\n6. [n].15#?.20\n@edge\n1. 40\n@reverse\n1. 1#.20.54.31.6.40\n2. igi-bi 44.29.37.50.15?.20"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.YaleBabylonianCollectionObTables.r002_steps_true)."
+  year: null
+  note: "Problem: Reciprocal of 1,20,54,31,6,40 by factoring: times 9 is 12,8,10,40; times 1,30 is 18,12,16; times 3,45 is 1,8,16; ...; its reciprocal 44,29,37,50,15?,20."
+lean:
+  statement: "OldestOpen.Calc.YaleBabylonianCollectionObTables.r002_steps"
+  resolution: "OldestOpen.Calc.YaleBabylonianCollectionObTables.r002_steps_true"
+  fidelity: "unchecked"
+  reading: "as-written"
+other_formalizations: []
+notes: "Floating. Rows 4-6 ([n].51.25.37.30, 30?.[n].6.37.50.30, [n].15.20) and edge 40 too damaged to check. The true reciprocal is 44,29,40,39,50. Flags on this record: damaged. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

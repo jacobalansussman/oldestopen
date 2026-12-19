@@ -1,0 +1,36 @@
+id: diophantus-arithmetica-iv-31c
+title: "When is a x^2 = b x + c rational: must a times c plus the square of half b be a square?"
+statement: 5 = 2^2+1, and for positive rationals a,b,c, if ax^2=bx+c has a positive rational root then ac+(b/2)^2 is a rational square.
+kind: yes-no
+date:
+  earliest: -150
+  latest: 350
+  note: Composition date of the text (catalog diophantus-arithmetica). Diophantus quotes Hypsicles (c. 150 BCE) and is quoted by Theon of Alexandria (later 4th century), which gives Heath's limits of 150 BCE to 350 CE. A letter of Psellus says that Anatolius (bishop of Laodicea c. 280) dedicated a treatise to him, so the usual date is c. 250 CE. Knorr (1993) argued …
+source:
+  text: diophantus-arithmetica
+  author: Diophantus of Alexandria
+  work: Diophantus of Alexandria, Arithmetica
+  locus: Arithmetica IV.31 (Tannery I, Latin p. facing Greek)
+  citation: "Diophantus of Alexandria, Arithmetica, Arithmetica IV.31 (Tannery I, Latin p. facing Greek). Edition named in the catalog: Tannery, P. (ed.) Diophanti Alexandrini opera omnia cum Graecis commentariis. 2 vols. Leipzig: Teubner, 1893-1895. Read in tannery-1893-diophanti-opera-vol1.pdf.txt."
+  witness: Theon of Alexandria's quotation from the definitions (later 4th century). Six books survive in Byzantine Greek manuscripts, and four further books (IV-VII) in an Arabic translation attributed to Qusta ibn Luqa, identified in a manuscript at Mashhad in the late 1960s.
+  original: |-
+    Sed 5, coefficiens z*, est quadratus plus unitate;
+    oportet hunc coefficientem, in 18 multiplicatum, addito
+    quadrato a dimidio 3 coefficiente x, hoc est 24, fa-
+    cere quadratum.
+  translation: But 5, the coefficient of x^2, is a square plus one; this coefficient, multiplied into 18, with the square of half of 3, the coefficient of x, that is 2 1/4, added, must make a square.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: quadratic formula; stated in the text as the condition used Checked in Lean (OldestOpen.Listed.r4u09.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u09.c29
+  resolution: OldestOpen.Listed.r4u09.c29_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The general condition the text applies to 5x^2 = 3x + 18; stated as a necessary condition ('must'). Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind adds \"3x+18=5x^2 has no rational root\", which lies on line 11142, outside the cited lines 11144-11147 (R3). A fresh independent statement is still needed."

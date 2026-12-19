@@ -1,0 +1,32 @@
+id: aristotle-minor-works-mathematical-passages-ee-2
+title: If the triangle has two right angles, must the quadrilateral have four?
+statement: "For any S: if every triangle (three points not on a line) has angle sum S, then every quadrilateral ABCD with ABC not on a line and crossing diagonals has angle sum 2S."
+kind: yes-no
+date:
+  earliest: -360
+  latest: -322
+  note: Composition date of the text (catalog aristotle-minor-works-mathematical-passages). Aristotle joined Plato's Academy in 367 BCE and died in 322 BCE. The Categories is usually counted among his early works and De anima among his later ones; no closer date is needed for these passages.
+source:
+  text: aristotle-minor-works-mathematical-passages
+  author: Aristotle
+  work: Aristotle, mathematical passages in the Categories, De anima, Eudemian Ethics, De incessu animalium and De generatione et corruptione
+  locus: Eudemian Ethics II.6, 1222b31-36
+  citation: "Aristotle, mathematical passages in the Categories, De anima, Eudemian Ethics, De incessu animalium and De generatione et corruptione, Eudemian Ethics II.6, 1222b31-36. Edition named in the catalog: Bekker, I. (ed.) Aristotelis Opera, vols. I-II. Berlin: Reimer, 1831."
+  witness: Byzantine manuscripts of the Aristotelian corpus, on which Bekker's edition (1831) is based. No manuscript date was verified for this entry.
+  original: "[line 15] λάβωμεν οὖν ἄλλην ἀρχὴν τῆς ἐπιούσης σκέψεως. εἰσὶ δὴ πᾶσαι μὲν αἱ οὐσίαι κατὰ φύσιν τινὲς ἀρχαί, διὸ καὶ ἑκάστη πολλὰ δύναται τοιαῦτα γεννᾶν, οἷον ἄνθρωπος ἀνθρώπους καὶ ζῷον ὂν ὅλως ζῷα καὶ φυτὸν φυτά. πρὸς δὲ τούτοις ὅ γʼ ἄνθρωπος καὶ πράξεών τινών ἐστιν ἀρχὴ μόνον [line 20] τῶν ζῴων· τῶν γὰρ ἄλλων οὐθὲν εἴποιμεν ἂν πράττειν. τῶν δʼ ἀρχῶν ὅσαι τοιαῦται, ὅθεν πρῶτον αἱ κινήσεις, κύριαι λέγονται, μάλιστα δὲ δικαίως ἀφʼ ὧν μὴ ἐνδέχεται ἄλλως, ἣν ἴσως ὁ θεὸς ἄρχει. ἐν δὲ ταῖς ἀκινήτοις ἀρχαῖς, οἷον ἐν ταῖς μαθηματικαῖς, οὐκ ἔστι τὸ κύριον, καίτοι λέγεταί γε [line 25] καθʼ ὁμοιότητα· καὶ γὰρ ἐνταῦθα κινουμένης τῆς ἀρχῆς πάντα μάλιστʼ ἂν τὰ δεικνύμενα μεταβάλλοι, αὐτὰ δʼ αὑτὰ οὐ μεταβ …"
+  translation: For if, the triangle having two right angles, the quadrilateral must have four right angles, clearly the cause is that the triangle has two right angles. And if the triangle changes, the quadrilateral must change too, e.g. if three, six, if four, eight.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Elements I.32; a quadrilateral splits into two triangles, so its angle sum is twice the triangle's Checked in Lean (OldestOpen.Listed.r1u07.c11_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r1u07.c11
+  resolution: OldestOpen.Listed.r1u07.c11_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "unit: right angles Listed by one reader in December 2026; the attribution and the status have not been checked independently. The counterfactual cases (three, six; four, eight) hold vacuously in Euclidean geometry, where S must be two right angles. Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main let 'triangles' be collinear distinct points (proof got S = pi from a degenerate triangle, R1); blind fixed S = pi, dropping 'if three, six'. Now non-degenerate, general S; equivalent via I.32. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r1u07.Fidelity.c11_equiv)."

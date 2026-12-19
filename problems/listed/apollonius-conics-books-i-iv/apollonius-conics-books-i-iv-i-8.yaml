@@ -1,0 +1,60 @@
+id: apollonius-conics-books-i-iv-i-8
+title: If the section's diameter is parallel to a side or meets it beyond the vertex, does the section grow without limit and cut off any given length on the diameter?
+statement: 'Main states I.3 as in the source: If a cone is cut by a plane through the vertex, the section is a triangle. ((The plane cuts the base.) -/ def c01 : Prop := ∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ∀ g1 g2 : Ha.E3, LinearIndependent ℝ ![g1, g2] → (∃ Q ∈ Ha.openDisk O u1 u2 ρ, Q ∈ Ha.plane V g1 g2) → ∃ B ∈ Ha.circ O u1 u2 ρ, ∃ Γ ∈ Ha.circ O u1 u2 ρ, B ≠ Γ ∧ Ha.plane V g1 g2 ∩ Ha.coneSolid V O u1 u2 ρ = convexHull ℝ {V, B, Γ} /-- apollonius-conics-books-i-iv-i-4 (I.4): "If either of the vertically opposite surfaces is cut by some plane parallel to the circle along which the line describing the surface is carried, the plane enclosed within the surface will be a circle having its centre on the axis, and the figure enclosed by the circle and the conic surface cut off by the plane on the side of the vertex will be a cone." The figure cut off is the part of the solid within the surface that is cut (axial parameter `l` of the same sign as `κ`) lying between the vertex and the cutting plane (`|l| ≤ |κ|`). -/ def c02 : Prop := ∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ∀ κ : ℝ, κ ≠ 0 → ∃ (K : Ha.E3) (r : ℝ), (∃ μ : ℝ, K = V + μ • (O - V)) ∧ 0 < r ∧ Ha.plane (V + κ • (O - V)) u1 u2 ∩ Ha.solidDouble V O u1 u2 ρ = Ha.disk K u1 u2 r ∧ Ha.ConeOK V K u1 u2 r ∧ {X | X ∈ Ha.solidDouble V O u1 u2 ρ ∧ ∃ l x y : ℝ, X = V + l • (O - V) + x • u1 + y • u2 ∧ 0 ≤ l * κ ∧ l * κ ≤ κ ^ 2} = Ha.coneSolid V K u1 u2 r /-- apollonius-conics-books-i-iv-i-5 (I.5): "If an oblique cone is cut by a plane through the axis perpendicular to the base, and is also cut by another plane perpendicular to the axial triangle, which cuts off on the side of the vertex a triangle similar to the axial triangle but placed subcontrariwise, the section is a circle; let such a section be called subcontrary." -/ def c03 : Prop := ∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ¬ Ha.Right V O u1 u2 → inner ℝ (V - O) u2 = 0 → ∀ K H : Ha.E3, K ∈ openSegment ℝ V (O + ρ • u1) → H ∈ openSegment ℝ V (O - ρ • u1) → ∠ V K H = ∠ V (O - ρ • u1) (O + ρ • u1) → Ha.IsCircle (Ha.plane K (H - K) u2 ∩ Ha.surf V O u1 u2 ρ) /-- apollonius-conics-books-i-iv-i-6 (I.6): "If a cone is cut by a plane through the axis, and a point is taken on the surface of the cone not on a side of the axial triangle, and from it a line is drawn parallel to a line drawn from the circumference of the circle perpendicular to the base of the triangle, it will meet the axial triangle and, produced to the other part of the surface, will be bisected by the triangle." -/ def c04 : Prop := ∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ∀ X ∈ Ha.lateral V O u1 u2 ρ, X ∉ segment ℝ V (O + ρ • u1) → X ∉ segment ℝ V (O - ρ • u1) → ∃ μ : ℝ, μ ≠ 0 ∧ X + μ • u2 ∈ convexHull ℝ {V, O + ρ • u1, O - ρ • u1} ∧ X + (2 * μ) • u2 ∈ Ha.lateral V O u1 u2 ρ /-- apollonius-conics-books-i-iv-i-7 (I.7): "If a cone is cut by a plane through the axis and also by another plane cutting the plane of the base in a straight line perpendicular to the base of the axial triangle or to it produced, the lines drawn from the section on the surface made by the cutting plane parallel to the line perpendicular to the base of the triangle will fall on the common section of the cutting plane and the axial triangle and, produced to the other part of the section, will be bisected by it; and if the cone is right, the line in the base will be perpendicular to the common section of the cutting plane and the axial triangle; but if it is oblique, it will not always be perpendicular, but only when the plane through the axis is perpendicular to the base." -/ def c05 : Prop := ∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ∀ m α : ℝ, (∀ X, X ∈ Ha.cutPlane V O u1 u2 m α → X ∈ Ha.nappe V O u1 u2 ρ 1 → ∃ μ : ℝ, X + μ • u2 ∈ Ha.diam V O u1 m α ∧ X + (2 * μ) • u2 ∈ Ha.cutPlane V O u1 u2 m α ∧ X + (2 * μ) • u2 ∈ Ha.nappe V O u1 u2 ρ 1) ∧ (Ha.Right V O u1 u2 → inner ℝ u2 (α • u1 + (V - O)) = 0) ∧ (¬ Ha.Right V O u1 u2 → (inner ℝ u2 (α • u1 + (V - O)) = 0 ↔ inner ℝ (V - O) u2 = 0)) /-- apollonius-conics-books-i-iv-i-7c (I.7, corollary): "From this it is clear that ZH is a diameter of the section, since it bisects the lines drawn parallel to some line ΔE, and that it can happen that parallels are bisected by the diameter ZH even if they are not at right angles to it." -/ def c06 : Prop := (∀ (V O u1 u2 : Ha.E3) (ρ : ℝ), Ha.ConeOK V O u1 u2 ρ → ∀ m α : ℝ, ∀ X Y : Ha.E3, X ∈ Ha.cutPlane V O u1 u2 m α → X ∈ Ha.nappe V O u1 u2 ρ 1 → Y ∈ Ha.cutPlane V O u1 u2 m α → Y ∈ Ha.nappe V O u1 u2 ρ 1 → X ≠ Y → (∃ κ : ℝ, Y - X = κ • u2) → midpoint ℝ X Y ∈ Ha.diam V O u1 m α) ∧ (∃ (V O u1 u2 : Ha.E3) (ρ m α : ℝ), Ha.ConeOK V O u1 u2 ρ ∧ inner ℝ u2 (α • u1 + (V - O)) ≠ 0 ∧ ∃ X Y : Ha.E3, X ∈ Ha.cutPlane V O u1 u2 m α ∧ X ∈ Ha.nappe V O u1 u2 ρ 1 ∧ Y ∈ Ha.cutPlane V O u1 u2 m α ∧ Y ∈ Ha.nappe V O u1 u2 ρ 1 ∧ X ≠ Y ∧ ∃ κ : ℝ, Y - X = κ • u2) /-- apollonius-conics-books-i-iv-i-8 (I.8): "If a cone is cut by a plane through the axis and also by another plane cutting the base of the cone in a straight line perpendicular to the base of the axial triangle, and the diameter of the section is either parallel to one side of the triangle or meets it beyond the vertex of the cone, and the surface of the cone and the cutting plane are produced indefinitely, the section also will increase indefinitely, and some line drawn from the section of the cone parallel to the line in the base of the cone will cut off from the diameter of the section, towards its vertex, a line equal to any given line.")'
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-conics-books-i-iv). Apollonius lived c. 240-190 BCE by the usual modern dating (Heath preferred a birth c. 262 BCE); Eutocius, citing Heraclides, says he flourished under Ptolemy III Euergetes (246-222 BCE). Books I-III were sent to Eudemus of Pergamum as a revised second edition; Book IV and the later books went to …
+source:
+  text: apollonius-conics-books-i-iv
+  author: Apollonius of Perga
+  work: Apollonius of Perga, Conics, Books I-IV (Greek)
+  locus: I.8
+  citation: "Apollonius of Perga, Conics, Books I-IV (Greek), I.8. Edition named in the catalog: Heiberg, J. L. (ed.) Apollonii Pergaei quae Graece exstant cum commentariis antiquis, 2 vols. Leipzig: Teubner, 1891-1893."
+  witness: The Greek text survives in Eutocius's edition (c. 500 CE) of Books I-IV; the best manuscript is Vatican, Vat. gr. 206 (12th-13th century), with Eutocius's commentary in Vat. gr. 204 (10th century). Books I-IV were also translated into Arabic by Hilal ibn Abi Hilal al-Himsi (died 883/4).
+  original: |-
+    Si conus per axem plano secatur et alio quoque
+    plano secatur, quod basim coni secundum rectam secat
+    ad basim trianguli per axem positi perpendicularem,
+    === page 48 ===
+    σι
+
+    10
+
+    -
+    οι
+
+    20
+
+    τ
+    οι
+
+    80 K9NNIK9N α΄.
+
+    κατ᾽ εὐθεῖαν πρὸς ὀρϑὰς οὖσαν τῇ βάσει τοῦ διὰ τοῦ
+    ἄξονος τριγώνου, 1) δὲ διάμετρος τῆς γινομένης ἐν τῇ
+    ἐπιφανείᾳ τομῆς ἤτοι παρὰ μίαν N τῶν τοῦ τριγώνου
+    πλευρῶν ἢ συμπίπτῃ αὐτῇ ἐκτὸς τῆς κορυφῆς τοῦ
+    κώνου, προσεκβάλληται δὲ dj τε τοῦ κώνου ἐπιφάνεια
+    καὶ τὸ τέμνον ἐπίπεδον εἰς ἄπειρον, καὶ ἡ τομὴ εἰς
+    ἄπειρον αὐξηϑήσεται, καὶ ἀπὸ τῆς διαμέτρου τῆς τομῆς
+    πρὸς τῇ κορυφῇ πάσῃ τῇ δοϑείσῃ εὐθείᾳ ἴσην ἀπο-
+    λήψεταί τις εὐθεῖα ἀγομένη ἀπὸ τῆς τοῦ κώνου τομῆς
+    παρὰ τὴν ἐν τῇ βάσει τοῦ κώνου εὐϑεῖα …
+  translation: If a cone is cut by a plane through the axis and by another plane cutting the base in a line perpendicular to the base of the axial triangle, and the diameter of the section is either parallel to one side of the triangle or meets it beyond the vertex, and the surface and the cutting plane are produced indefinitely, the section also will increase indefinitely, and some line drawn from the section parallel to the line in the base will cut off from the diameter, towards the vertex of the section, a line equal to any given line.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Apollonius of Perga, Conics, Books I-IV (Greek), I.8).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u18.c07
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Not proved. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Both statements say the same (same content; main's extra side/endpoint cases are vacuous under |m|<rho or symmetric); conversion between the encodings not attempted (would need the touching/plane-encoding bridges) (R13). A fresh independent statement is still needed."

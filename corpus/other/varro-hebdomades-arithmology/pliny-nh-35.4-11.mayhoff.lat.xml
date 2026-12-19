@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+<!-- Excerpt for Oldest Open (varro-hebdomades-arithmology): Pliny, Natural History XXXV chapter 2 (sections 4-11), on portraits (imagines); section 11: 'M. Varro benignissimo invento insertis voluminum suorum fecunditati etiam septingentorum inlustrium aliquo modo imaginibus', the 700 portraits of Varro's Imagines (Hebdomades). Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+        <div type="textpart" subtype="book" n="35">
+          <head>C. PLINI SECUNDI</head>
+          <head>NATURALIS HISTORIAE</head>
+          <head>LIBER XXXV</head>
+          <div type="textpart" subtype="chapter" n="2">
+            <p><milestone unit="section" n="4"/><milestone unit="paragraph" n="2" /> Imaginum<note place="unspecified">imaginum <hi rend="bold">BdT</hi><hi rend="italics">v.</hi>
+-nem <hi rend="italics">r.</hi></note> quidem pictura, qua<note place="unspecified">quam <hi rend="bold">dh</hi><hi rend="italics">v.a.S.</hi></note> maxime similes<note place="unspecified">similis <hi rend="bold">VR.</hi></note>
+in aevum<note place="unspecified">in deum <hi rend="bold">B.</hi></note> propagabantur figurae, in totum<note place="unspecified">quod
+in totum <hi rend="italics">v.a.S.</hi></note> exolevit. aerei<note place="unspecified">aurei <hi rend="italics">Durandus. sed cfr. § 14.</hi></note>
+ponuntur<note place="unspecified"><hi rend="italics">dist.
+ego.</hi></note> clipei argentea facie<note place="unspecified">argentea facie <hi rend="italics">ego.</hi> -teae facies <hi rend="italics">ll.v. cfr. Blümneri techn.
+IV 244 sqq. 318.</hi></note>, surdo figurarum<note place="unspecified">figurabunduf crimine <hi rend="bold">B.</hi></note> discrimine
+;<note place="unspecified"><hi rend="italics">dist. G.</hi></note> statuarum capita permutantur, volgatis<note place="unspecified">uvl-
+gatif <hi rend="bold">B</hi><hi rend="sup">2</hi><hi rend="italics">v.a.S.</hi> mulg- <hi rend="bold">VR.</hi></note> iam pridem
+salibus etiam carminum. adeo materiam conspici malunt
+omnes quam se<note place="unspecified">se <hi rend="italics">om.</hi><hi rend="bold">B.</hi></note> nosci. et inter haec pinacothecas<note place="unspecified">in apothecaf <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> veteribus
+ tabulis consuunt<note place="unspecified">conferciunt <hi rend="italics">vet. Dal.</hi></note> alienasque effigies colunt, ipsi honorem
+<note place="unspecified">honore <hi rend="bold">VR.</hi></note> non nisi in pretio ducentes, ut frangat<note place="unspecified">fragat
+<hi rend="bold">VR.</hi></note> heres
+furisque<note place="unspecified">forasque <hi rend="bold">h.</hi> -risque <hi rend="italics">D.</hi> furis <hi rend="italics">v.a.Brot.</hi> -risue <hi rend="italics">coni.
+Brot.</hi></note> detrahat laque<add>o</add><note place="unspecified">laqueo <hi rend="italics">ego cum D</hi> (<hi rend="italics">sed pro dat. accipiendum</hi>). -eū <hi rend="bold">BV</hi><hi rend="italics">S.</hi>
+-eus <hi rend="bold">R</hi>(?)<hi rend="bold">dh</hi><hi rend="italics">v.</hi> -eis <hi rend="italics">U.</hi></note>.<milestone unit="section" n="5"/><note place="unspecified">Cic. de fin. V 1, 3. II 31, 101. Diog. Laert. X 18.</note> itaque nullius effigie vivente
+imagines pecuniae, non suas, relincunt<note place="unspecified">relinquit <hi rend="bold">R.</hi> -qunt <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note>. iidem<note place="unspecified">iidem <hi rend="bold">d</hi><hi rend="italics">C.</hi>
+id- <hi rend="italics">ll.v</hi>(<hi rend="italics">D</hi>).</note> palaestras<note place="unspecified"><hi rend="italics">an</hi> palaestrae?</note>
+athletarum imaginibus et ceromata sua exornant, Epicuri<note place="unspecified">epicuri <hi rend="italics">v.</hi> -curi ui <hi rend="bold">B</hi><hi rend="sup">1</hi>. -curiof <hi rend="bold">B</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> -culi <hi rend="italics">r.</hi></note>
+voltus per cubicula gestant ac circumferunt secum. natali
+
+<pb xml:id="v.4b.p.230"/>
+
+eius* sacrificant, feriasque omni mense *vicesima luna<note place="unspecified">uicesima luna <hi rend="italics">huc transposui. post</hi> eius <hi rend="italics">habent ll. v, post</hi>
+feriasque <hi rend="italics">U, post</hi> custodiunt (<hi rend="italics">v. 2</hi>) <hi rend="italics">J. cfr. Cic. et CFW Müller
+grat. p. 553.</hi></note>*
+custodiunt, quas icadas<note place="unspecified">igadaf <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> vocant, ii<note place="unspecified">ii <hi rend="bold">dh</hi><hi rend="italics">v</hi>(<hi rend="italics">Brot.</hi>). hii <hi rend="bold">V.</hi> hi <hi rend="bold">R</hi>(?)<hi rend="italics">C</hi>(<hi rend="italics">S</hi>).
+<hi rend="italics">in</hi><hi rend="bold">B</hi><hi rend="italics">spat. vac.</hi></note> maxime, qui se ne<note place="unspecified">si ne <hi rend="bold">R.</hi></note>
+viventes quidem nosci<note place="unspecified">noci <hi rend="bold">V.</hi></note> volunt. ita est<note place="unspecified">&amp; (<hi rend="italics">pro</hi> est) <hi rend="bold">B.</hi></note> profecto: artes<note place="unspecified">artis
+<hi rend="bold">VRh</hi><hi rend="italics">S.</hi></note> desidia
+ perdidit, et quoniam animorum imagines non sunt<note place="unspecified">sint <hi rend="bold">R.</hi></note>,
+ne<add>g</add>leguntur<note place="unspecified">negleguntur (neglig- <hi rend="italics">v</hi>) <hi rend="italics">J.</hi> nec leg- <hi rend="bold">B.</hi>
+legentur <hi rend="italics">r.</hi></note> etiam corporum.<milestone unit="section" n="6"/><note place="unspecified">cfr. Seneca de benef. III 28, 2.</note> aliter apud maiores in atriis
+haec erant, quae spectarentur; non signa externorum artificum
+ nec aera aut marmora: expressi cera vultus singulis
+disponebantur armariis<note place="unspecified">amaris <hi rend="bold">R.</hi></note>, ut essent imagines, quae comitarentur
+ gentilicia funera, semperque defuncto aliquo totus
+aderat familiae eius qui umquam fuerat populus. stemmata
+<note place="unspecified">ftemmata <hi rend="bold">Bh</hi><hi rend="italics">v.</hi> ite- <hi rend="italics">r.</hi></note> vero lineis<note place="unspecified">linteis <hi rend="italics">Fröhner anal. crit. p. 17 coll. § 51.</hi></note> discurrebant ad imagines pictas.<milestone unit="section" n="7"/><note place="unspecified">cfr. Suet. Nero 38.</note> tabulina<note place="unspecified">tabulina
+<hi rend="italics">ll.v</hi>(<hi rend="italics">S</hi>). -blina <hi rend="bold">h</hi>(?)<hi rend="italics">B.</hi></note>
+codicibus implebantur et monimentis rerum in magistratu
+gestarum. aliae foris et circa limina animorum<note place="unspecified">amicorum <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi> domitarum <hi rend="italics">H
+cum Gron.</hi></note> ingentium<note place="unspecified">ingentium <hi rend="bold">B</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). gent- <hi rend="italics">rH.</hi></note>
+imagines erant<note place="unspecified">orant <hi rend="bold">V.</hi></note> adfixis hostium spoliis, quae nec emptori
+refigere<note place="unspecified">refringere <hi rend="italics">v.a. H.</hi></note> liceret<note place="unspecified">licent <hi rend="bold">R.</hi> -ere <hi rend="bold">V.</hi></note>, triumphabantque<note place="unspecified">triumphabantque <hi rend="italics">ll. G.</hi>
+quae <hi rend="italics">v.</hi></note> etiam dominis mutatis
+<add>a</add>et<add>erna</add>e<note place="unspecified">aeternae <hi rend="italics">ego.</hi> &amp; me (etiā <hi rend="bold">B</hi><hi rend="sup">2</hi>) <hi rend="italics">ll.</hi> ipsae <hi rend="italics">G</hi>(<hi rend="italics">D</hi>).
+ornamenta erant (<hi rend="italics">post</hi> domus) <hi rend="italics">man. Dal. v.</hi> emptae <hi rend="italics">U cum J.</hi>
+tamen <hi rend="italics">coni. S.</hi></note> domus. erat<note place="unspecified">erat <hi rend="bold">B</hi><hi rend="italics">S.</hi> et erat (he- <hi rend="bold">V</hi>) <hi rend="italics">rG.</hi> eratque <hi rend="italics">v.</hi></note> haec stimulatio<note place="unspecified">stimulatio <hi rend="italics">G</hi> (summa et <hi rend="italics">add. v</hi>). ftimmatio <hi rend="bold">B</hi><hi rend="sup">1</hi>. eftima- (<hi rend="italics">del.</hi>
+haec) <hi rend="bold">B</hi><hi rend="sup">2</hi>. stima (summa <hi rend="bold">d</hi>) ratio <hi rend="italics">r</hi><hi rend="bold">d.</hi></note> ingens, exprobrantibus<note place="unspecified">probrantibus <hi rend="bold">R.</hi> ex-
+probant reb, <hi rend="bold">B.</hi></note>
+tectis cotidie inbellem<note place="unspecified">imbellem <hi rend="bold">dh</hi><hi rend="italics">v.a.S.</hi> in bellum <hi rend="bold">VR.</hi></note> dominum intrare in alienum triumphum
+.<milestone unit="section" n="8"/><note place="unspecified">M. Valerius Messala: cfr. Peter hist. Rom. fragm. p. 265.—cfr. Plin. VII 54. Plutarch. Caes. 52. Suet. Caes. 59.</note> exstat Messalae oratoris indignatio, quae<note place="unspecified">quae <hi rend="italics">ll.v</hi>(<hi rend="italics">S</hi>). qua <hi rend="bold">dh</hi>(?)<hi rend="italics">G.</hi></note> prohibuit
+ inseri genti suae Laevinorum<note place="unspecified">laeuinorum <hi rend="italics">B.</hi> blae-<hi rend="bold">V</hi><hi rend="sup">2</hi>.
+ble- <hi rend="bold">B</hi><hi rend="sup">1</hi><hi rend="bold">d</hi><hi rend="italics">v.</hi> belui- <hi rend="bold">R.</hi> blaenio- <hi rend="bold">V</hi><hi rend="sup">1</hi>. plebino- <hi rend="bold">B</hi><hi rend="sup">2</hi>.</note> alienam imaginem.
+
+<pb xml:id="v.4b.p.231"/>
+
+similis causa Messalae seni expressit volumina illa quae
+de familiis condidit, cum Scipionis Pomponiani transisset
+atrium vidissetque adoptione testamentaria Salvittones<note place="unspecified">saluittones <hi rend="italics">U cum Oudendorpio.</hi> -nis <hi rend="bold">V</hi><hi rend="italics">v</hi>(<hi rend="italics">S</hi>). faeuittonif
+<hi rend="bold">B.</hi> saluitiones <hi rend="bold">d.</hi> -nis <hi rend="bold">R.</hi> salutiones <hi rend="italics">H.</hi> -nis <hi rend="italics">C.</hi></note>—
+hoc enim fuerat cognomen—Africanorum dedecori<note place="unspecified">dedecore
+<hi rend="bold">dTh</hi><hi rend="italics">v.a.S.</hi></note> inrepentes
+<note place="unspecified">inrepentes <hi rend="bold">R</hi>(?)<hi rend="bold">TH</hi><hi rend="italics">cum Gron.</hi> -te <hi rend="italics">r</hi><hi rend="bold">dh.</hi> -tem
+(<hi rend="italics">praem.</hi> notam <hi rend="italics">v</hi>) <hi rend="italics">J.</hi></note> Scipionum nomini<note place="unspecified">nomine <hi rend="bold">B</hi><hi rend="sup">1</hi>. (<hi rend="italics">de dativo cfr. XIX 128.
+XXIX 74</hi>).</note>. Sed—pace<note place="unspecified">pacem <hi rend="bold">V.</hi></note> Messalarum
+dixisse liceat—etiam mentiri clarorum imagines erat
+aliquis virtutum amor multoque honestius quam mereri,
+ne quis suas expeteret<note place="unspecified">exteret <hi rend="bold">R.</hi></note>.</p>
+            <p><milestone unit="section" n="9"/><note place="unspecified">Suet. Tib. 70.</note> Non est praetereundum et novicium inventum, siquidem
+ non<note place="unspecified">non <hi rend="italics">ll.</hi><hi rend="bold">dTh</hi><hi rend="italics">cod.
+Poll.S.</hi> nunc <hi rend="italics">J</hi>(<hi rend="italics">U</hi>). icones <hi rend="italics">D.</hi> non solum <hi rend="italics">v.</hi></note> ex auro argentove<note place="unspecified">argentumue <hi rend="bold">B</hi><hi rend="sup">1</hi>.</note>, at<note place="unspecified">at <hi rend="italics">ego.</hi> aut <hi rend="italics">ll.v.</hi></note> certe ex aere in bibliothecis
+ dicantur<note place="unspecified">ducantur <hi rend="bold">VR.</hi></note> illis<note place="unspecified">illi <hi rend="italics">v.a.S.</hi></note>, quorum inmortales animae in locis
+iisdem locuntur, quin immo<note place="unspecified">qui
+immo <hi rend="bold">VR.</hi></note> etiam quae non sunt finguntur,
+pariuntque desideria non traditos<note place="unspecified">traditi <hi rend="italics">v.a.Brot.</hi></note> vultus, sicut<note place="unspecified">sicuti <hi rend="bold">VR.</hi></note> in Homero
+evenit<note place="unspecified">deuenit <hi rend="bold">B.</hi>
+id eu- <hi rend="italics">J coll. IX 159.</hi></note>.<milestone unit="section" n="10"/><note place="unspecified">cfr. Plin. VII 115. Isid. VI 5, 2.</note> quo<note place="unspecified">quo <hi rend="italics">ll.v an</hi> utique?</note> mains, ut equidem arbitror, nullum est felicitatis
+ specimen quam semper omnes scire cupere, qualis<note place="unspecified">qualef <hi rend="bold">BV.</hi></note>
+fuerit<note place="unspecified">fuerint <hi rend="bold">B.</hi></note> aliquis. Asini Pollionis<note place="unspecified">polionif <hi rend="bold">B</hi><hi rend="italics">S.</hi></note> hoc Romae inventum, qui
+primus bibliothecam dicando ingenia hominum rem<note place="unspecified">re <hi rend="bold">d</hi><hi rend="sup">1</hi>. rei <hi rend="bold">R</hi><hi rend="sup">2</hi><hi rend="bold">d</hi><hi rend="sup">2</hi>.</note> publica
+<add>m</add><note place="unspecified">publicam <hi rend="italics">v.</hi> -cae <hi rend="bold">V.</hi> -ce <hi rend="bold">Rdh.</hi> p. <hi rend="bold">B.</hi></note> fecit. an priores coeperint<note place="unspecified">coeperunt <hi rend="bold">R.</hi></note> Alexandreae et Pergami
+reges<note place="unspecified">regef <hi rend="bold">B</hi><hi rend="italics">v. om.r.</hi></note>, qui bibliothecas magno certamine instituere, non
+facile dixerim.<milestone unit="section" n="11"/><note place="unspecified">Corn. Nep. Attic. 18, 5. 6.</note> imaginum amorem<note place="unspecified">amorem <hi rend="bold">B</hi><hi rend="italics">G</hi>(<hi rend="italics">S</hi>). -re <hi rend="italics">rv</hi>(<hi rend="italics">H</hi>).</note> flagrasse quondam<note place="unspecified">quos-
+dam <hi rend="italics">Brot.</hi></note> testes
+sunt Atticus<note place="unspecified">et atticus <hi rend="bold">Rh</hi><hi rend="italics">v.a.S.</hi></note> ille Ciceronis edito de iis volumine, M.<note place="unspecified">et M. <hi rend="bold">dh</hi><hi rend="italics">v.a. U.</hi></note> Varro
+benignissimo<note place="unspecified">benignissimo <hi rend="bold">Bd</hi><hi rend="italics">v.</hi> -me <hi rend="italics">r.</hi></note> invento insertis voluminum<note place="unspecified">uoluminum <hi rend="bold">B</hi><hi rend="italics">v.</hi> -nibus <hi rend="italics">r.</hi></note> suorum fecunditati
+
+<pb xml:id="v.4b.p.232"/>
+
+ <add>etia</add>m<note place="unspecified"><hi rend="italics">et</hi>
+p. 232, 1 fecunditati etiam <hi rend="italics">ego.</hi> -atium <hi rend="bold">B</hi><hi rend="sup">1</hi><hi rend="bold">VR.</hi> -ati <hi rend="bold">B</hi><hi rend="sup">2</hi><hi rend="italics">S.</hi> -ati
+hominum <hi rend="italics">D.</hi> -antium (-ati <hi rend="italics">v</hi>) non nominibus tantum <hi rend="bold">d</hi><hi rend="italics">v.</hi></note> septingentorum<note place="unspecified">feptingintorum <hi rend="bold">B.</hi></note> inlustrium aliquo<note place="unspecified">sed et aliquo <hi rend="bold">h</hi><hi rend="italics">v.a.S.</hi></note> modo imaginibus
+, non passus intercidere figuras aut vetustatem aevi
+contra homines valere, inventor<note place="unspecified">inuentor
+<hi rend="italics">ll.H.</hi> -tione <hi rend="italics">B.</hi> -ni <hi rend="italics">v.</hi></note> muneris<note place="unspecified">munerif <hi rend="bold">BT</hi><hi rend="italics">v.</hi> munquis <hi rend="bold">R.</hi> mumqu-<hi rend="bold">V</hi><hi rend="sup">1</hi>.
+numqu- <hi rend="bold">V</hi><hi rend="sup">2</hi>.</note> etiam dis invidiosi
+<note place="unspecified">inuidiosi <hi rend="italics">ll.H.</hi> -sus <hi rend="italics">B.</hi> -sis <hi rend="italics">v.</hi></note>, quando inmortalitatem non solum dedit, verum
+etiam in omnes<note place="unspecified">omnif
+<hi rend="bold">B</hi><hi rend="italics">SJ.</hi></note> terras misit, ut praesentes esse ubique
+c<add>e</add>u di<note place="unspecified">ceu di <hi rend="italics">U cum M Hertzio.</hi> cludi <hi rend="italics">ll.</hi> credi <hi rend="bold">d</hi><hi rend="sup">2</hi><hi rend="italics">in ras.</hi><hi rend="bold">h</hi>
+(<hi rend="italics">praem.</hi> et <hi rend="italics">Brot.</hi>). et claudi (cludi <hi rend="italics">S</hi>) <hi rend="italics">v</hi>(<hi rend="italics">S</hi>).</note> possent. et hoc quidem alienis<note place="unspecified">lineis <hi rend="italics">coni. OJahn.</hi></note> ille praestitit.</p>
+          </div></div>
+</div></body></text></TEI>

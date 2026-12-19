@@ -1,0 +1,32 @@
+id: "hero-geometrica-21-14-steps"
+title: "Working: Regular pentagon of side 35 feet: 1225 x 12 / 7 = 2100; from another book of Heron: side 10, 100 x 5 …"
+statement: "Each of these steps, as the text states it, holds: (1) 35 x 35 = 1225 [35*35 = 1225] (21.14); (2) 1225 x 12 = 14700 [1225*12 = 14700] (21.14); (3) 1/7 x 14700 = 2100 [14700/7 = 2100] (21.14); (4) 5 x 100 = 500, 1/3 x 500 = 166 2/3 [5*100/3 = 166 + 2/3] (21.15)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "21.14-15 (p. 382)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 21.14-15 (p. 382). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein gleichseitiges Fünfeck, in dem jede Seite = 35 Fuß;\n  zu finden seinen Flächeninhalt. Ich mache so: 35 x 35 =\n  1225, 1225 x 12 — 14700, 12« 14700— 2100; so viel\n  Fuß wird der Flächeninhalt sein.\n  In einem anderen Buche Herons*) wurde es gefunden\n  so: es sei jede Seite = 10 Fuß; 102« 10— 100, 5 2« 100\n  — 500, $ x 500 = 1663; so groß der Flächeninhalt."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r136_steps_true)."
+  year: null
+  note: "Problem: Regular pentagon of side 35 feet: 1225 x 12 / 7 = 2100; from another book of Heron: side 10, 100 x 5 / 3 = 166 2/3."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r136_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r136_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "approximate polygon coefficients Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,32 @@
+id: bm-80209-r8
+title: What are two circles whose areas sum to 5 39 40, if one circumference exceeds the other by 10?
+statement: There is no pair of positive rationals (c1, c2) with c1 - c2 = 10 and c1^2/12 + c2^2/12 = 5*60 + 39 + 40/60; over the reals the only such pair is (5 + sqrt 2013, -5 + sqrt 2013).
+kind: find
+date:
+  earliest: -1700
+  latest: -1595
+  note: Composition date of the text (catalog bm-80209).
+source:
+  text: bm-80209
+  author: null
+  work: BM 80209, Old Babylonian catalogue text with problems on squares and circles
+  locus: rev. 8
+  citation: "BM 80209, Old Babylonian catalogue text with problems on squares and circles, rev. 8. Edition named in the catalog: Pinches, T. G. (copies). Cuneiform Texts from Babylonian Tablets in the British Museum 44. London: British Museum, 1963, no. 39."
+  witness: The tablet itself.
+  original: A.ŠA₃ 2 GUR₂ UL.GAR 5.39.40 GUR₂ UGU GUR₂ 10 DIRI
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: The source gives no answer. Solved here by direct computation and checked in Lean (OldestOpen.Listed.Answerless1.bm_80209_r8_answer_true).
+  year: null
+  note: No rational circumferences. Reading 5 39 40 as 5,39;40 (as rev. 6, 7, 9 require), with area = circumference^2/12, the real solution is c1 = 5 + sqrt 2013 (about 49.87), c2 = -5 + sqrt 2013 (about 39.87). For circumferences 50 and 40 the sum would be 5,41;40.
+lean:
+  statement: OldestOpen.Listed.Answerless1.bm_80209_r8_answer
+  resolution: OldestOpen.Listed.Answerless1.bm_80209_r8_answer_true
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "As listed: The areas of 2 circles summed: 5 39 40; circle exceeds circle by 10. The text has no (sic); the number fails the pattern of rev. 6-9. Listed by one reader in December 2026; the attribution has not been checked independently."

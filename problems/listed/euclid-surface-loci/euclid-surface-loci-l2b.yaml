@@ -1,0 +1,53 @@
+id: euclid-surface-loci-l2b
+title: If the ratio of AΔ² to BΔ² + ΔΓ² is less to greater, does Γ lie on an ellipse, and if greater to less, on a hyperbola?
+statement: "For distinct A, B: for every ratio k < 1 there is an ellipse containing every point Γ with foot Δ on AB (ΓΔ ⊥ AB, Γ ≠ Δ) and AΔ² = k(BΔ² + ΔΓ²); and for every k > 1 there is such a hyperbola."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-surface-loci). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-surface-loci
+  author: Euclid
+  work: Euclid, Surface Loci (lost)
+  locus: Pappus VII 313, auxiliary locus, unequal cases (Heiberg p.276-280)
+  citation: "Euclid, Surface Loci (lost), Pappus VII 313, auxiliary locus, unequal cases (Heiberg p.276-280). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: Pappus, Collection VII (c. 320 CE), which lists the work (two books) in the 'Treasury of Analysis' and gives two lemmas to it (pp. 1004-1014 Hultsch); Proclus on loci on surfaces.
+  original: |-
+    Ἔστω δὴ πάλιν τὰ δύο δοθέντα σημεῖα τὰ Α, Β καὶ εὐθεῖά τε ἡ ∠Γ καὶ
+     ὀρθή, λόγος δὲ ἔστω τοῦ ἀπὸ Α∠ 17. ε΄
+     praemisit Hultsch cum aliis. 18. εὐθεῖά τε ἡ ∠Γ καὶ ὀρθή]
+     ἐφάπτεται ἡ ∠Γ καὶ ὀρθή cod., κατήχθω ὀρθὴ ἡ ∠Γ Hultsch
+     cum Commandino.
+     [pb 277] πρὸς τὰ ἀπὸ B∠, ∠Γ ἐπὶ μὲν τῆς πρώτης πτώσεως
+     ἐλάσσων πρὸς μείζονα, ἐπὶ δὲ τῆς δευτέρας μείζων πρὸς ἐλάσσονα. λέγω,
+     ὅτι τὸ ἅπτεται κώνου τομῆς, ἐπὶ μὲν τῆς πρώτης πτώσεως ἐλλείψεως, ἐπὶ δὲ
+     τῆς δευτέρας ὑπερβολῆς.
+
+    ἐπεὶ γὰρ λόγος ἐστὶν τοῦ ἀπὸ Α∠ πρὸς τὰ ἀπὸ Β∠, ∠Γ, ὁ
+     αὐτὸς αὐτῷ γεγονέτω ὁ τοῦ ἀπὸ Β∠ πρὸς τὸ ἀπὸ ΔΕ· ἐπὶ μὲν οὖν τῆς
+     πρώτης πτώσεως ἐλάσσων ἐστὶν ἡ Β∠ τῆς ∠Ε, ἐπὶ δὲ τῆς
+     δευτέρας μείζων ἐστὶν ἡ Β  τῆς ∠Ε. κείσθω οὖν τῇ Ε∠ ἴση ἡ …
+  translation: "Again let the two given points be A, B, and ΔΓ a straight line at right angles, and let the ratio of the square on AΔ to the squares on BΔ, ΔΓ be, in the first case, less to greater, in the second greater to less. I say that Γ lies on a section of a cone: in the first case an ellipse, in the second a hyperbola."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: with AΔ² = k(ΔΓ² + ΔB²), k < 1 gives a hyperbola and k > 1 an ellipse; Hultsch/Commandino swap the cases; Heiberg notes an uncorrectable error ruining the proof Checked in Lean (OldestOpen.Listed.r3u06.c17_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u06.c17
+  resolution: OldestOpen.Listed.r3u06.c17_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "as printed by Heiberg from the codex Flags on this record: corrected by the editor (the source reading is kept). Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted as the scribe wrote it: for k < 1 the locus is a hyperbola (unbounded; e.g. A=(0,0), B=(2,0), k=1/2 gives y² = x²+4x-4), and no ellipse, being bounded, contains it. Hultsch and Commandino exchange the cases; Heiberg notes an error in the proof that cannot be corrected. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u06.c17_equiv)."

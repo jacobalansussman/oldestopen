@@ -1,0 +1,50 @@
+id: jiuzhang-suanshu-rule-liangying
+title: With two excesses or two deficits, are the number of people |e₁−e₂|/|a₁−a₂| and the price |a₁e₂−a₂e₁|/|a₁−a₂|?
+statement: "For positive rationals with a₁≠a₂: if na₁ = P+e₁ and na₂ = P+e₂ (two excesses), then n = |e₁−e₂|/|a₁−a₂|, P = |a₁e₂−a₂e₁|/|a₁−a₂|, and P = n·aᵢ − eᵢ; if na₁+f₁ = P and na₂+f₂ = P (two deficits), then n = |f₁−f₂|/|a₁−a₂|, P = |a₁f₂−a₂f₁|/|a₁−a₂|, and P = n·aᵢ + fᵢ."
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: VII, after 6
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), VII, after 6. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰兩盈兩不足相與同共買物者置所
+    　　出率盈不足各居其下令維乘所出率以
+    　　少減多餘爲實兩盈兩不足以少減多餘
+    　　爲法有分者通之副置所出率以少減多
+    　　餘以約法實實爲物價法爲人數〈按此術兩盈者〉
+    [Page 0391/108]
+    　　〈兩設皆逾於正數兩不足者兩設皆不足於正數其所以變化則兩不足亦猶兩盈〉
+    　　〈而或有勢同而情違者當其爲實俱令不足其相乘減則遺其所不足焉故其餘所〉
+    　　〈以爲實者無朒數以損焉葢出而有餘兩盈兩設皆逾於正數假令與共買物人出〉
+    　　〈八盈三人出九盈十齊其假令同其兩盈兩盈俱三十舉齊則兼去其餘所以爲實〉
+    　　〈者無盈數兩盈以少減多餘爲法齊之八十者是十假令而凡盈三十是三以十齊〉
+    　　〈之齊之二十七者是三假令而凡盈三十是十以三齊之兩盈共十三以三減十餘〉
+    　　〈七假令爲一實故令以三減十餘七爲法所出率以少減多餘謂之設差因設差爲〉
+    　　〈少設則兩盈之差是爲定實故以少設約法則爲人數約實則得物價〉
+    　　其一術曰置所出率以少減多餘爲法兩
+    [Page 0391/109]
+    　　盈兩不足以少減多餘爲實實如法而一
+    　　得人數以所出率乘之減盈増不足卽物
+  translation: "The rule for two excesses or two deficits: set out the contributions, the excesses or deficits each below; multiply crosswise, subtract the smaller from the greater for the dividend; subtract the smaller excess (or deficit) from the greater for the divisor. Subtract the smaller contribution from the greater; with the remainder divide divisor and dividend: the dividend gives the price, the divisor the number of people. Another rule: ... divide: the number of people; multiply by a contribution, subtract the excess or add the deficit: the price."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: linear equations Checked in Lean (OldestOpen.Listed.r3u44.c50_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c50
+  resolution: OldestOpen.Listed.r3u44.c50_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Subtract the smaller from the greater' is written as an absolute value. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u44.c50_equiv)."

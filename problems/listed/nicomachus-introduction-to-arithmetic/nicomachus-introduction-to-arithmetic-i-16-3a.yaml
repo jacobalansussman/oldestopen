@@ -1,0 +1,43 @@
+id: nicomachus-introduction-to-arithmetic-i-16-3a
+title: Do the perfect numbers end alternately in 6 and 8, and are they always even?
+statement: Every perfect number is even and consecutive perfect numbers end alternately in 6 and 8; refuted (2^12(2^13-1) and 2^16(2^17-1) are consecutive and both end in 6).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.16.3 (p.40)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.16.3 (p.40). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ‚ηρκη· καὶ παρέπεται αὐτοῖς μίαν παρὰ μίαν εἰς
+
+    ἑξάδα ἢ ὀγδοάδα καταλήγειν καὶ πάντως εἶναι νἐ
+    ἀρτίοις.
+  translation: And it follows them that they end alternately in 6 or 8, and are always even.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: 33550336 and 8589869056, the 5th and 6th perfect numbers, both end in 6 Checked in Lean (OldestOpen.Listed.r3u39.c39_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c39
+  resolution: OldestOpen.Listed.r3u39.c39_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Refuted without settling odd perfect numbers: if all perfect numbers are even, Euler's theorem makes 33550336 and 8589869056 consecutive perfect numbers, both ending in 6. The 'always even' clause alone is the open odd-perfect-number question. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind's Nat.nth form also implies infinitely many perfect numbers, an open problem the text does not assert (R3). A fresh independent statement is still needed."

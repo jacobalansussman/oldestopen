@@ -1,0 +1,62 @@
+id: hero-definitions-73
+title: Which regular plane figures fill the plane about a point?
+statement: For n >= 3 and k >= 1, k copies of the angle (n-2)π/n of a regular n-gon make exactly 2π iff (n,k) is (3,6), (4,4) or (6,3).
+kind: yes-no
+date:
+  earliest: 50
+  latest: 300
+  note: Composition date of the text (catalog hero-definitions). Transmitted under Hero's name and dedicated to a Dionysius. It contains definitions from Posidonius, so it is not earlier than the 1st century BCE; Drachmann counts it, with the Metrica, as directly from Hero's hand (1st century CE). Knorr (Historia Mathematica 20, 1993) attributed it instead to …
+source:
+  text: hero-definitions
+  author: Hero (Heron) of Alexandria (attribution discussed)
+  work: Hero of Alexandria, Definitions (Definitiones)
+  locus: Def. 73 (p. 48-50)
+  citation: "Hero of Alexandria, Definitions (Definitiones), Def. 73 (p. 48-50). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: Byzantine manuscripts, where the definitions are followed by later additions apparently gathered by a Byzantine editor (perhaps 11th century, per Heath).
+  original: "0  Von den ebenen gleichwinkligen und gleichseitigen Fi-
+
+    |  guren aber füllen diese allein den Raum der Ebene: das
+
+    \  Dreieck, das Quadrat und das Sechseck.  Das Dreieck nüm-
+
+    \  lich füllt, wenn es von seinem Scheitelpunkt aus fünf
+
+    \  andere hinzunimmt, den Raum der Ebene aus ohne irgend-
+
+    \  5 welchen Platz dazwischen zu lassen, und ebenso das Quadrat,
+
+
+    \  13 M  Hultsch, cfr. Proclus in Eucl. p. 176, 10; weilgovs
+
+    \  CFV.  nzoöcı C.  14 ?vosc] auig C.  15 coLyóvov] zoL-
+
+    \  yovov C, corr. m. 2.  16 &youevn] des. V.  19 icoycviav]
+
+    \  Friedlein, om. CF.  20 cvuzAnoóv F, sed corr.  22 coro) F.
+
+    \  rooohkaßor]| F, moocicov O
+
+    \  Heronis  op. vol. IV ed. Heiberg.  4  7
+
+    \f=== page 82 ===
+
+    50  HERONIS
+
+
+    uEoo undeui …"
+  translation: "Of the plane equiangular and equilateral figures only these fill the space of the plane: the triangle, the square and the hexagon. The triangle, taking from its vertex five others, fills the space of the plane leaving no gap between, and likewise the square taking three, and the hexagon taking two."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: interior angles 60, 90, 120 degrees are the only regular-polygon angles dividing 360 (Proclus in Eucl. p. 304) Checked in Lean (OldestOpen.Listed.r3u46.c17_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u46.c17
+  resolution: OldestOpen.Listed.r3u46.c17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Stated as the filling of the four right angles about a point, as the scholium explains; not as a tiling of the whole plane. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u46.c17_equiv)."

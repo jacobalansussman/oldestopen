@@ -1,0 +1,37 @@
+id: hypsicles-anaphoricus-c-quadrants
+title: Do quadrants equally distant from an equinoctial point rise in equal times?
+statement: "For latitude 0 ≤ φ, ε > 0, φ+ε < π/2 and any time τ: the quadrant from -π/2 to 0 rises in τ iff the quadrant from 0 to π/2 does, and the quadrant from π/2 to π iff the one from π to 3π/2."
+kind: yes-no
+date:
+  earliest: -175
+  latest: -120
+  note: Composition date of the text (catalog hypsicles-anaphoricus). Dated with Hypsicles (c. 190-120 BCE per MacTutor). Heath doubted whether the treatise as transmitted is by Hypsicles himself.
+source:
+  text: hypsicles-anaphoricus
+  author: Hypsicles of Alexandria (attributed)
+  work: Hypsicles, Anaphoricus (On Rising-Times)
+  locus: Prop. IV, Mentel p. 14
+  citation: "Hypsicles, Anaphoricus (On Rising-Times), Prop. IV, Mentel p. 14. Edition named in the catalog: Manitius, K. Des Hypsikles Schrift Anaphorikos nach Ueberlieferung und Inhalt kritisch behandelt. Dresden, 1888."
+  witness: Byzantine manuscripts of the 'Little Astronomy' collection (including Vatican, Vat. gr. 204, 10th century); an Arabic translation exists.
+  original: |-
+    partibus ijo.atvero quadrans,<^M,asquali
+    tempore afeendit ac quadrans n A. C^a-
+    drans vero Act jcquali tempore afeendit,
+    ac quadrans ct  asqualiter enim diftant
+    ab asquinodiali. Igitur quadrans  , af-
+  translation: ... and the quadrant [Capricorn–Aries] rises in a time equal to the quadrant [Aries–Cancer], and the quadrant [Cancer–Libra] in a time equal to the quadrant [Libra–Capricorn]; for they are equally distant from the equinoctial [point].
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: symmetry about the equator; Euclid, Phaenomena Checked in Lean (OldestOpen.Listed.r3u25.c10_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u25.c10
+  resolution: OldestOpen.Listed.r3u25.c10_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Quadrant letters are garbled in the OCR; identified from the semicircle 'after Capricorn' and the times 105 and 75 that follow. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main excluded the equator; source sets no latitude bound, widened to 0≤φ (R3); then identical up to the sky-model encoding. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u25.Fid.c10_equiv)."

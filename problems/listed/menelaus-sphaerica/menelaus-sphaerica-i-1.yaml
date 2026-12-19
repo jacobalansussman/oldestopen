@@ -1,0 +1,48 @@
+id: menelaus-sphaerica-i-1
+title: Can an angle equal to a given spherical angle be made at a given point on a given great arc?
+statement: On the unit sphere, for any point B and any point A that is not B or its antipode (the arc BA), and any spherical triangle DGE, there is a point Z such that BAZ is a spherical triangle and the spherical angle at B between the arcs BA and BZ equals the spherical angle at D between DG and DE.
+kind: construction
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.1, p.2
+  citation: "Menelaus of Alexandria, Sphaerica, I.1, p.2. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    Ad punflum datum in arcu circuli magni dati in fuperficie
+    Sphere, oporteat angulum facere equalem angulo dato,
+    ^. fub dhobus arcubus circulorum ie e in ea fuper- |
+    “"ficie'contento, — γ.
+
+    IT pun&um datum B in fuperficie data, arcus autem cir-
+    culi magní dati ‘fic arcus A B, ὃς angulus datusT AE : & o-
+    porteat conftruere ad pun&um B angulüm zqualem anguloT A E.
+    Defcribatur polo A & quolibet, intervallo arcus ET, &
+    polo etiam 8 eodemque intervallo arcus A Z, & capiatur arcus
+    AZ arcui ET equalis, & tranfeat per duo pun&a B,Z arcus
+    circuli magni BZ: dico angulum ABZ angulo TAE zqua-
+    lem effe. nl
+    Quoniam duo arcus TA, AE funt arcus circulorum mag-
+    norum per polos circuli r B :
+    tranfeuntium, utriu …
+  translation: At a given point on an arc of a given great circle on the surface of the sphere, to make an angle equal to a given angle contained by two arcs of great circles on that surface. Let the given point be B, the arc AB, the given angle GDE ... draw the great-circle arc BZ; I say angle ABZ equals angle GDE.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, I.1, p.2). Checked in Lean (OldestOpen.Listed.r4u06.c36_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r4u06.c36
+  resolution: OldestOpen.Listed.r4u06.c36_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The statement asserts existence only; no notion of construction on the sphere is set up. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r4u06.c36_equiv)."

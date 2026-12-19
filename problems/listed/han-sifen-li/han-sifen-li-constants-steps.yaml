@@ -1,0 +1,32 @@
+id: "han-sifen-li-constants-steps"
+title: "Working: List of the system's constants: ji 1520, ji-months 18800, bu 76, bu-months 940, zhang 19 …"
+statement: "Each of these steps, as the text states it, holds: (1) 紀月萬八千八百 [1520*235/19 = 18800] (l.94); (2) 蔀月九百四十 [76*235/19 = 940] (l.95); (3) 章月二百三十五 [19*12+7 = 235] (l.96); (4) 周天千四百六十一 日法四 [1461/4 = 365+1/4] (l.96-97); (5) 蔀日二萬七千七百五十九 [1461*76/4 = 27759] (l.97); (6) 通法四百八十七 沒法七 [1461/21 = 487/7] (l.98); (7) 日餘百六十八 [7*24 = 168] (l.99); (8) 大周三十四萬三千三百三十五 [1461*235 = 343335] (l.99-101); (9) 月周千一十六 [254*4 = 1016] (l.101)."
+kind: "yes-no"
+date:
+  earliest: 85
+  latest: 178
+  note: "Composition date of the text (catalog han-sifen-li). The system was adopted by edict in the 2nd year of Yuanhe (85 CE) after Bian Xin and Li Fan examined the errors of the Taichu system. The text that survives in the Xu Hanshu treatise reflects the documentation collected by Cai Yong and Liu Hong around 178 CE, so the wording may include later …"
+source:
+  text: "han-sifen-li"
+  author: "Bian Xin and Li Fan (compilers of the 85 CE system); text as recorded by later historians"
+  work: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE"
+  locus: "Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 94-101"
+  citation: "Han Quarter Remainder astronomical system (Han sifen li), adopted 85 CE, Xu Hanshu zhi 3 (Lüli xia), Siku WYG juan 13, ll. 94-101. Edition named in the catalog: Cullen, C. The Foundations of Celestial Reckoning: Three Ancient Chinese Astronomical Systems. London: Routledge, 2017 (includes the Han si fen li 漢四分曆). Read in xu-hanshu-zhi-03-luli-xia.siku-wyg.kanripo.lzh.txt."
+  witness: "Treatise 3 (Lüli xia) of Sima Biao's Xu Hanshu (late 3rd century), transmitted with the Hou Hanshu."
+  original: "紀法千五百二十(月令章句曰/紀還復故歴)　紀月萬八千八百¶\n蔀法七十六(月令章句曰七/十六嵗為蔀首)　蔀月九百四十　章法¶\n十九　章月二百三十五(月令章句曰十九/嵗七閏月為一章)周天千四¶\n百六十一　日法四　蔀日二萬七千七百五十九¶\n沒數二十一為章閏　通法四百八十七　沒法七因¶\n為章閏　日餘百六十八　中法四十二　大周三十¶\n<pb:KR2a0009_WYG_013-6a>¶\n四萬三千三百三十五　月周千一十六　月食數之¶"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HanSifenLi.r009_steps_true)."
+  year: null
+  note: "Problem: List of the system's constants: ji 1520, ji-months 18800, bu 76, bu-months 940, zhang 19, zhang-months 235, circuit 1461, day-divisor 4, bu-days 27759, mo 21, tongfa 487, mofa 7, riyu 168, zhongfa 42, grand circuit 343335, moon circuit 1016."
+lean:
+  statement: "OldestOpen.Calc.HanSifenLi.r009_steps"
+  resolution: "OldestOpen.Calc.HanSifenLi.r009_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "中法 written 四十二 in both editions; the working (qi = 15 7/x days, 168/x = 5 1/4) requires 32; not checked as a step Listed by one reader in December 2026; the attribution and the status have not been checked independently."

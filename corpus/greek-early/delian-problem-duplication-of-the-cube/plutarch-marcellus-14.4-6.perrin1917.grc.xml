@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+
+    <title xml:lang="grc">Μάρκελλος</title>
+<author>Plutarch</author>
+<editor>Bernadotte Perrin</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+    <name>Bridget Almas</name>
+    <name>Lisa Cerrato</name>
+    <name>Rashmi Singhal</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+    <date type="release" when="2010-10-22">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg022.perseus-grc2.xml</idno>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+
+<monogr>
+<author>Plutarch</author>
+<title>Plutarch's Lives</title>
+    <editor>Bernadotte Perrin</editor>
+<imprint>
+<pubPlace>Cambridge, MA</pubPlace>
+<publisher>Harvard University Press</publisher>
+<pubPlace>London</pubPlace>
+<publisher>William Heinemann Ltd.</publisher>
+<date>1917</date>
+</imprint>
+<biblScope unit="volume">5</biblScope>
+</monogr>
+    <series>
+        <title>Loeb Classical Library</title>
+    </series>
+    <ref target="https://archive.org/details/plutarchslives05plut/page/436/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+    <refsDecl n="CTS">
+        <cRefPattern n="section"
+            matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p>
+        </cRefPattern>
+        <cRefPattern n="chapter"
+            matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts chapter.</p>
+        </cRefPattern>
+    </refsDecl>
+    <refsDecl>
+        <refState unit="chapter" delim="."/>
+        <refState unit="section"/>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2018-02-20" who="Lisa Cerrato">EpiDoc and CTS file conversion work</change>
+    <change when="2010-03-01" who="RS">tagged and parsed</change>
+</revisionDesc>
+</teiHeader>
+<!-- Oldest Open excerpt: Plutarch, Marcellus 14.4-6 in the Perseus numbering (14.5-6 in some editions): Eudoxus and Archytas began instrumental mechanics, solving the problem of two mean proportionals by instruments, and Plato objected. Source lines 181-183 copied verbatim from canonical-greekLit tlg0007.tlg022.perseus-grc2.xml, inside the source teiHeader and wrapper tags (chapter 14). -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2">
+    <div n="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="14">
+<!-- source lines 181-183 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="4"><p>ὧν ὡς μὲν ἔργον ἄξιον σπουδῆς οὐδὲν ὁ ἀνὴρ προὔθετο, γεωμετρίας δὲ παιζούσης ἐγεγόνει πάρεργα τὰ πλεῖστα, πρότερον φιλοτιμηθέντος Ἱέρωνος τοῦ βασιλέως καὶ πείσαντος Ἀρχιμήδη τρέψαι τι τῆς τέχνης ἀπὸ τῶν νοητῶν ἐπὶ τὰ σωματικά καὶ τὸν λόγον ἁμῶς γέ πως διʼ αἰσθήσεως μίξαντα ταῖς χρείαις ἐμφανέστερον καταστῆσαι τοῖς πολλοῖς.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="5"><p>τὴν γὰρ ἀγαπωμένην ταύτην καὶ περιβόητον ὀργανικὴν ἤρξαντο μὲν κινεῖν οἱ περὶ Εὔδοξον καὶ Ἀρχύταν, ποικίλλοντες τῷ γλαφυρῷ γεωμετρίαν, καὶ λογικῆς καὶ γραμμικῆς ἀποδείξεως οὐκ εὐποροῦντα προβλήματα διʼ αἰσθητῶν καὶ ὀργανικῶν παραδειγμάτων ὑπερείδοντες, ὡς τὸ περὶ δύο μέσας ἀνὰ λόγον πρόβλημα καὶ στοιχεῖον ἐπὶ πολ λὰ τῶν γραφομένων ἀναγκαῖον εἰς ὀργανικὰς ἐξῆγον ἀμφότεροι κατασκευάς, μεσογράφους τινὰς ἀπὸ καμπύλων γραμμῶν καὶ τμημάτων μεθαρμόζοντες· </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="6"><p>ἐπεὶ δὲ Πλάτων ἠγανάκτησε καὶ διετείνατο πρὸς αὐτούς ὡς ἀπολλύντας καὶ διαφθείροντας τὸ γεωμετρίας ἀγαθόν, ἀπὸ τῶν ἀσωμάτων <pb n="p.472"/> καὶ νοητῶν ἀποδιδρασκούσης ἐπὶ τὰ αἰσθητά, καὶ προσχρωμένης αὖθις αὖ σώμασι πολλῆς καὶ φορτικῆς βαναυσουργίας δεομένοις, οὕτω διεκρίθη γεωμετρίας ἐκπεσοῦσα μηχανική, καὶ περιορωμένη πολὺν χρόνον ὑπὸ φιλοσοφίας μία τῶν στρατιωτίδων τεχνῶν ἐγεγόνει.</p></div> 
+</div></div></body></text>
+</TEI>

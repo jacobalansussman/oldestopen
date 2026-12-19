@@ -1,0 +1,48 @@
+id: theon-of-smyrna-expositio-a17
+title: Do successive squares have the heteromecic as mean, but not conversely?
+statement: "For every n >= 1: n^2 < n(n+1) < (n+1)^2 and n^2 : n(n+1) = n(n+1) : (n+1)^2; and n(n+1) < (n+1)^2 < (n+1)(n+2) but n(n+1)(n+1)(n+2) is not (n+1)^2 (n+1)^2, so the square is not a proportional mean of the successive heteromecic numbers."
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.28-30 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.28-30 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    οἱ μὲν οὖν τετράγωνοι πάντες τοὺς ἐτερομιήκεις
+    περιλαμβάνουσι κατὰ τὴν γεωμετρικὴν ἀναλογίαν καὶ
+    μέσους αὐτοὺς ποιοῦσι [τουτέστι τοὺς μονάδι μείζονας
+    τὴν ἑτέραν πλευρὰν τῆς ἑτέρας ὑπερέχοντας]· οἱ δὲ
+
+     ἑτερομήκεις οὐκ ἔτι τοὺς τετραγώνους περιλαμβάνουσιν
+    ὡς μέσους εἶναι κατὰ ἀναλογίαν. οἷον αʹ βʹ γʹ δʹ εʹ,
+    οὖτοι τῷ μὲν ἰδίῳ πλήθει πολλαπλασιαζόμενοι ποιοῦσι
+    τετραγώνους· ἅπαξ τε γὰρ αʹ αʹ καὶ δὶς βʹ δʹ καὶ τρὶς
+    γʹ θʹ καὶ τετράκις δʹ ιϛʹ καὶ πεντάκις εʹ κε· καὶ οὐκ
+
+     ἐκβαίνουσι τῶν ἰδίων ??ρων· ἣ τε γὰρ δυὰς ἑαυτὴν
+    3 inscr. περὶ τετραγώνων ἀριθμῶν Α, ις in mg. τε-
+    τράγωνοι 〈δέ〉 εἰσιν?? 5 δ θ ιϛ κε λϛ supra numerorum se-
+    rien add. Α. ὅς apogr.] ὅ Α. 16 inscr. ὅτι οἱ τετράγω-
+    νοι μιέσους τοὺς ἑτ …
+  translation: "All squares take the heteromecic between them in geometric proportion and make them means... Two successive squares 1 and 4 have the heteromecic 2 as mean (1, 2, 4: double, double); 4 and 9 have 6 (4, 6, 9: sesquialter, sesquialter); and so for those that follow. The heteromecic do not take the squares as means: between the successive heteromecic 2 and 6 the square 4 lies in order but in no proportion (2, 4, 6: double, then sesquialter); again 6, 9, 12: sesquialter, then sesquitertian; and the same for those that follow."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: n^2 : n(n+1) = n(n+1) : (n+1)^2; n(n+1):(n+1)^2 differs from (n+1)^2:(n+1)(n+2) Checked in Lean (OldestOpen.Listed.r3u41.c33_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u41.c33
+  resolution: OldestOpen.Listed.r3u41.c33_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u41.c33_equiv)."

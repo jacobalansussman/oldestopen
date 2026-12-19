@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-ii-2-1
+title: How is any continued proportion reduced to equality?
+statement: "For positive whole numbers p, m, q with pq = m^2: if not all equal, the triple (least extreme x, m - x, greatest - x - 2(m - x)) consists of positive numbers in continued proportion; and repeating the step finitely often yields three equal terms."
+kind: construction
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.1-2 (p.64-65)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.1-2 (p.64-65). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    [section 2]
+
+    β. Δοθέντων σοι τριῶν ὅρων ἐν ᾑτινιοῦν σχέσει
+    καὶ ἀναλογίᾳ, εἴτε πολλαπλασίῳ εἴτε ἐπιμορίῳ εἴτε
+    ἐπιμερεῖ εἴτε συνθέτῳ ἀπὸ τούτων πολλαπλασιεπιμορίῳ
+    ἤτοι πολλαπλασιεπιμερεῖ, μόνον ἵνα ἐν τῷ αὐτ ῷ
+    λόγῳ ὁ μέσος πρὸς τὸν ἐλάττονα θεωρῆται, ἐν ᾧ ὁ
+
+    μείζων πρὸς τὸν μέσον ἢ ἀνάπαλιν, αἰεὶ τὸν ἐλάττονα
+    ἀφαίρει ἀπὸ τοῦ μέσου, ἐάν τε πρῶτος ᾖ κείμενος
+    ἐάν τε ἔσχατος, καὶ τίθει αὐτὸν μὲν τὸν
+    II. lo. Phil. rec. I ε—ιβ: rec. II ε— ια. — Soterichi
+    Schol. ined. (cod. H) — Boëth. II. 2.
+    8. ἀναλυομένου G -μενα PSH — 9. ἐπὶ om. H —
+    αὔξησιν — 12. 13. λοιπόν, ἵν᾿ ὡς ἀλ. ᾖ, ἀποδ. ὅτι
+    στοιχεῖόν ἐστι καὶ ὅτι καὶ αἱ ἀναλ. C — 14. ἔφοδον] οὖν
+    add. P δὲ H — καθολικῶς P
+    II. Ἡ ἔφοδος P — 16. σχέσει] θέσει …
+  translation: Given three terms in any relation and proportion, multiple, superparticular, superpartient, or the compounds, provided the middle is to the less as the greater to the middle, always subtract the less from the middle, set the less as first term, the remainder of the middle as second, and what is left of the greatest after removing one first and two seconds as third; the resulting terms will be in another relation prior by nature; doing the same again you will find three more elementary terms, and this always, until they are reduced to equality.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: inverse of the I.23 rules; elementary Checked in Lean (OldestOpen.Listed.r3u40.c11_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c11
+  resolution: OldestOpen.Listed.r3u40.c11_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The 'prior by nature' clause is read as: again a continued proportion with smaller middle. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c11_equiv)."

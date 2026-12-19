@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="grc">τὰ Μετὰ τὰ Φυσικά</title>
+				<author>Aristotle</author>
+				<editor>William David Ross</editor>
+				
+				<sponsor>Perseus Project, Tufts University</sponsor>
+				<principal>Gregory Crane</principal>
+				<respStmt>
+					<resp>Prepared under the supervision of</resp>
+					<name>Lisa Cerrato</name>
+					<name>William Merrill</name>
+					<name>Elli Mylonas</name>
+					<name>David Smith</name>
+				</respStmt>
+				<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+			</titleStmt>
+			
+			<publicationStmt>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date type="release" when="1996" cert="high">Perseus 2.0</date>
+				<idno type="filename">tlg0086.tlg025.perseus-grc2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title>Aristotle's Metaphysics</title>
+						<author>Aristotle</author>
+						<editor>William David Ross</editor>
+						<imprint>
+							<publisher>Clarendon Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<date type="printing">1924</date>
+						</imprint>
+						<biblScope unit="volume">1-2</biblScope>
+					</monogr>
+					<series>
+						<title>Oxford Classical Texts</title>
+					</series>
+					<ref target="https://archive.org/details/aristotlesmetaph0001aris/page/n171/mode/2up">Internet Archive</ref>
+					<ref target="https://archive.org/details/aristotlesmetaph0002aris/page/n13/mode/2up">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		
+		<encodingDesc>
+			<refsDecl n="CTS">
+				<!--<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts book and chapter and section.</p>
+</cRefPattern>-->
+				<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and section.</p>
+				</cRefPattern>
+				<cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p>
+				</cRefPattern>
+			</refsDecl>
+			
+				<refsDecl xml:id="CTS">
+		  <citeStructure match="/TEI/text/body" use="@xml:base">
+		    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    </citeStructure>
+		  </citeStructure>
+		</refsDecl>
+</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek </language>
+				<language ident="eng">English </language>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+		  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+			<change when="2024-03-20" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+			<change when="2011-01-01" who="gcrane">QUOTE tags added; DEL tags added; ADD tags added; GAP entities added</change>
+			<change when="2010-06-16" who="rsingh04">cleaned up bad place tags in a few texts and cleaned up the document format</change>
+			<change when="2009-10-09" who="rsingh04">more reorganizing of texts module by collection</change>
+			<change when="2009-10-08" who="rsingh04">began reorganizing texts module by collection.  created separate work directory in texts module to keep hopper files separate from in progress files</change>
+			<change when="2009-05-27" who="rsingh04">added cvs log keyword</change>
+			<change when="1993" who="wpm">Tagged in conformance with Prose.g dtd.</change>
+		</revisionDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (eurytus-pebble-numbers): Aristotle, Metaphysics N 5 (Perseus book 14, section 5), the whole chapter, 1092a9-1092b25, with the report on Eurytus at 1092b8-13 (Bekker milestones 1092b and lines 5-15). Greek text of W. D. Ross (Oxford, 1924). Copied verbatim from PerseusDL canonical-greekLit data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, edition div, book div 14, section div 5) are copied from source lines 96, 97, 98, 537 and 552; the section div is closed in the copied line, and the closing tags of the book div, edition div, body, text and TEI were added, so the excerpt is well-formed. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2" n="14">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0086.tlg025.perseus-grc2:14" n="5">
+<!-- source line 553 -->
+<p>εἰ οὖν καὶ τὸ μὴ τιθέναι τὸ ἀγαθὸν ἐν ταῖς ἀρχαῖς καὶ <milestone resp="Bekker" unit="line" n="10"/>τὸ τιθέναι οὕτως ἀδύνατον, δῆλον ὅτι αἱ ἀρχαὶ οὐκ ὀρθῶς ἀποδίδονται οὐδὲ αἱ πρῶται οὐσίαι. οὐκ ὀρθῶς δʼ ὑπολαμβάνει οὐδʼ εἴ τις παρεικάζει τὰς τοῦ ὅλου ἀρχὰς τῇ τῶν ζῴων καὶ φυτῶν, ὅτι ἐξ ἀορίστων ἀτελῶν τε ἀεὶ τὰ τελειότερα, διὸ καὶ ἐπὶ τῶν πρώτων οὕτως ἔχειν φησίν, ὥστε μηδὲ <milestone resp="Bekker" unit="line" n="15"/>ὄν τι εἶναι τὸ ἓν αὐτό. εἰσὶ γὰρ καὶ ἐνταῦθα τέλειαι αἱ ἀρχαὶ ἐξ ὧν ταῦτα· ἄνθρωπος γὰρ ἄνθρωπον γεννᾷ, καὶ οὐκ ἔστι τὸ σπέρμα πρῶτον. ἄτοπον δὲ καὶ τὸ τόπον ἅμα τοῖς στερεοῖς τοῖς μαθηματικοῖς ποιῆσαι (ὁ μὲν γὰρ τόπος τῶν καθʼ ἕκαστον ἴδιος, διὸ χωριστὰ τόπῳ, τὰ δὲ μαθηματικὰ <milestone resp="Bekker" unit="line" n="20"/>οὐ πού), καὶ τὸ εἰπεῖν μὲν ὅτι ποὺ ἔσται, τί δέ ἐστιν ὁ τόπος μή.—ἔδει δὲ τοὺς λέγοντας ἐκ στοιχείων εἶναι τὰ ὄντα καὶ τῶν ὄντων τὰ πρῶτα τοὺς ἀριθμούς, διελομένους πῶς ἄλλο ἐξ ἄλλου ἐστίν, οὕτω λέγειν τίνα τρόπον ὁ ἀριθμός ἐστιν ἐκ τῶν ἀρχῶν. πότερον μίξει; ἀλλʼ οὔτε πᾶν <milestone resp="Bekker" unit="line" n="25"/>μικτόν, τό τε γιγνόμενον ἕτερον, οὐκ ἔσται τε χωριστὸν τὸ ἓν οὐδʼ ἑτέρα φύσις· οἱ δὲ βούλονται. ἀλλὰ συνθέσει, ὥσπερ συλλαβή; ἀλλὰ θέσιν τε ἀνάγκη ὑπάρχειν, καὶ χωρὶς ὁ νοῶν νοήσει τὸ ἓν καὶ τὸ πλῆθος. τοῦτʼ οὖν ἔσται ὁ ἀριθμός, μονὰς καὶ πλῆθος, ἢ τὸ ἓν καὶ ἄνισον. καὶ ἐπεὶ τὸ ἐκ τινῶν <milestone resp="Bekker" unit="line" n="30"/>εἶναι ἔστι μὲν ὡς ἐνυπαρχόντων ἔστι δὲ ὡς οὔ, ποτέρως ὁ ἀριθμός; οὕτως γὰρ ὡς ἐνυπαρχόντων οὐκ ἔστιν ἀλλʼ ἢ ὧν γένεσις ἔστιν. ἀλλʼ ὡς ἀπὸ σπέρματος; ἀλλʼ οὐχ οἷόν τε τοῦ ἀδιαιρέτου τι ἀπελθεῖν. ἀλλʼ ὡς ἐκ τοῦ ἐναντίου μὴ ὑπομένοντος; ἀλλʼ ὅσα οὕτως ἔστι, καὶ ἐξ ἄλλου τινός ἐστιν <milestone resp="Bekker" unit="line" n="35"/>ὑπομένοντος. ἐπεὶ τοίνυν τὸ ἓν ὁ μὲν τῷ πλήθει ὡς ἐναντίον τίθησιν, <milestone unit="page" resp="Bekker" n="1092b"/> <milestone resp="Bekker" unit="line" n="1"/>ὁ δὲ τῷ ἀνίσῳ, ὡς ἴσῳ τῷ ἑνὶ χρώμενος, ὡς ἐξ ἐναντίων εἴη ἂν ὁ ἀριθμός· ἔστιν ἄρα τι ἕτερον ἐξ οὗ ὑπομένοντος καὶ θατέρου ἐστὶν ἢ γέγονεν. ἔτι τί δή ποτε τὰ μὲν ἄλλʼ ὅσα ἐξ ἐναντίων ἢ οἷς ἔστιν ἐναντία φθείρεται κἂν ἐκ <milestone resp="Bekker" unit="line" n="5"/>παντὸς ᾖ, ὁ δὲ ἀριθμὸς οὔ; περὶ τούτου γὰρ οὐθὲν λέγεται. καίτοι καὶ ἐνυπάρχον καὶ μὴ ἐνυπάρχον φθείρει τὸ ἐναντίον, οἷον τὸ νεῖκος τὸ μῖγμα (καίτοι γε οὐκ ἔδει· οὐ γὰρ ἐκείνῳ γε ἐναντίον).—οὐθὲν δὲ διώρισται οὐδὲ ὁποτέρως οἱ ἀριθμοὶ αἴτιοι τῶν οὐσιῶν καὶ τοῦ εἶναι, πότερον ὡς ὅροι (οἷον αἱ <milestone resp="Bekker" unit="line" n="10"/>στιγμαὶ τῶν μεγεθῶν, καὶ ὡς Εὔρυτος ἔταττε τίς ἀριθμὸς τίνος, οἷον ὁδὶ μὲν ἀνθρώπου ὁδὶ δὲ ἵππου, ὥσπερ οἱ τοὺς ἀριθμοὺς ἄγοντες εἰς τὰ σχήματα τρίγωνον καὶ τετράγωνον, οὕτως ἀφομοιῶν ταῖς ψήφοις τὰς μορφὰς τῶν φυτῶν), ἢ ὅτι <del>ὁ</del> λόγος ἡ συμφωνία ἀριθμῶν, ὁμοίως δὲ καὶ ἄνθρωπος <milestone resp="Bekker" unit="line" n="15"/>καὶ τῶν ἄλλων ἕκαστον; τὰ δὲ δὴ πάθη πῶς ἀριθμοί, τὸ λευκὸν καὶ γλυκὺ καὶ τὸ θερμόν; ὅτι δὲ οὐχ οἱ ἀριθμοὶ οὐσία οὐδὲ τῆς μορφῆς αἴτιοι, δῆλον· ὁ γὰρ λόγος ἡ οὐσία, ὁ δʼ ἀριθμὸς ὕλη. οἷον σαρκὸς ἢ ὀστοῦ ἀριθμὸς ἡ οὐσία οὕτω, τρία πυρὸς γῆς δὲ δύο· καὶ ἀεὶ ὁ ἀριθμὸς ὃς ἂν ᾖ <milestone resp="Bekker" unit="line" n="20"/>τινῶν ἐστιν, ἢ πύρινος ἢ γήϊνος ἢ μοναδικός, ἀλλʼ ἡ οὐσία τὸ τοσόνδʼ εἶναι πρὸς τοσόνδε κατὰ τὴν μῖξιν· τοῦτο δʼ οὐκέτι ἀριθμὸς ἀλλὰ λόγος μίξεως ἀριθμῶν σωματικῶν ἢ ὁποιωνοῦν. οὔτε οὖν τῷ ποιῆσαι αἴτιος ὁ ἀριθμός, οὔτε ὅλως ὁ ἀριθμὸς οὔτε ὁ μοναδικός, οὔτε ὕλη οὔτε λόγος καὶ εἶδος <milestone resp="Bekker" unit="line" n="25"/>τῶν πραγμάτων. ἀλλὰ μὴν οὐδʼ ὡς τὸ οὗ ἕνεκα. </p></div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

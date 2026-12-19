@@ -1,0 +1,61 @@
+id: varro-hebdomades-arithmology
+status: testimonia
+summary: "The Hebdomades vel De imaginibus is lost. Stored: the two Latin testimonia, as TEI excerpts from Perseus canonical-latinLit: Gellius, Noctes Atticae III.10 (Gellius's summary of book I on the number seven, with the 28-day lunar course and 1 + 2 + ... + 7 = 28, the 273-day pregnancy, and Varro's statement of his age and output) and III.11 (Varro 'in primo De Imaginibus' on Homer and Hesiod), in the text of Rolfe's Loeb (1927); and Pliny, NH XXXV.4-11 (section 11 on Varro's 700 portraits), Mayhoff's Teubner text. No translations are stored."
+files:
+  - path: gellius-3.10-11.rolfe.lat.xml
+    content: testimonium
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Testimonium, not the lost work. Noctes Atticae III.10 complete: III.10.1 'M. Varro in primo librorum qui inscribuntur Hebdomades vel De Imaginibus, septenarii numeri ... virtutes potestatesque multas variasque dicit'; III.10.6 'lunae curriculum confici integris quater septenis diebus', with the sum of the numbers from one to seven giving twenty-eight; III.10.7-8 the stages of the embryo and birth 'post ducentos septuaginta tres dies'; III.10.17 Varro 'iam duodecimam annorum hebdomadam ingressum esse et ad eum diem septuaginta hebdomadas librorum conscripsisse'. III.11 complete (on the ages of Homer and Hesiod; III.11.3 'M. autem Varro in primo De Imaginibus', III.11.7 Varro's epigram for Homer's portrait). The Perseus encoding keeps Rolfe's textual notes as <note> elements and marks corrections with <choice>. teiHeader kept verbatim; source lines 1-103, 1289 and 1398-1425 copied unchanged, with an XML comment and the closing tags added."
+    edition: "Rolfe, J. C. (ed. and trans.) The Attic Nights of Aulus Gellius, vol. I. Loeb Classical Library. Cambridge, Mass.: Harvard University Press and London: Heinemann, 1927 (Latin text); TEI encoding by the Perseus Digital Library, canonical-latinLit urn:cts:latinLit:phi1254.phi001.perseus-lat2"
+    edition_year: 1927
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1254/phi001/phi1254.phi001.perseus-lat2.xml
+    license: "CC BY-SA 4.0 (license.md of the canonical-latinLit repository: 'Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License'; the file's teiHeader has no licence statement); printed edition 1927, public domain"
+    license_class: cc-by-sa
+    license_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/license.md
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi1254/phi001/phi1254.phi001.perseus-lat2.xml
+    sha256: 2799552ec3b0c1f82a52069b48aa90dd02832ba5d96d41babef9b96c9103738b
+    bytes: 14013
+  - path: pliny-nh-35.4-11.mayhoff.lat.xml
+    content: testimonium
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Testimonium. Natural History XXXV chapter 2 = sections 4-11, on portraits (imagines); section 11: 'imaginum amorem flagrasse quondam testes sunt Atticus ille Ciceronis edito de iis volumine, M. Varro benignissimo invento insertis voluminum suorum fecunditati etiam septingentorum inlustrium aliquo modo imaginibus', i.e. the 700 portraits of Varro's Imagines. Mayhoff's apparatus is kept as <note> elements. teiHeader kept verbatim; source lines 1-75, 76673-76676 and 76720-76825 copied unchanged, with an XML comment and the closing tags added."
+    edition: "Mayhoff, K. (ed.) C. Plini Secundi Naturalis historiae libri XXXVII, vol. V (libri XXXI-XXXVII). Leipzig: Teubner (the Perseus header gives 1906 for the edition); TEI encoding by the Perseus Digital Library, canonical-latinLit urn:cts:latinLit:phi0978.phi001.perseus-lat2"
+    edition_year: 1906
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml
+    license: CC BY-SA 4.0 (license.md of the canonical-latinLit repository; the file's teiHeader has no licence statement); printed edition before 1931 (Mayhoff's Teubner volumes all appeared before his death in 1914), public domain
+    license_class: cc-by-sa
+    license_url: https://github.com/PerseusDL/canonical-latinLit/blob/master/license.md
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml
+    sha256: c7ca2e88bba09b5ff193e18d6dda583b3d61c2b3b3d63116b6b3c5464c831269
+    bytes: 19399
+links:
+  - citation: Gellius, Noctes Atticae III.10-11, Latin text and Rolfe's English translation (Loeb 1927) on LacusCurtius (the source cited in the catalog entry).
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/3*.html
+    content: edition+translation
+    license: public domain per LacusCurtius (one asterisk in the URL)
+    reason: other
+    note: Same Rolfe text as the stored Perseus excerpt; not stored twice.
+  - citation: "Hosius, C. (ed.) A. Gellii Noctium Atticarum libri XX. 2 vols. Leipzig: Teubner, 1903."
+    url: null
+    content: edition
+    license: public domain (published 1903)
+    reason: other
+    note: The standard older critical text; not stored because Rolfe's text is already available in machine-readable form.
+  - citation: Marshall, P. K. (ed.) A. Gellii Noctes Atticae. 2 vols. Oxford Classical Texts. Oxford, 1968 (revised 1990).
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+notes: |
+  The arithmetic Gellius reports is III.10.6: four sevens make the 28 days of the moon's course, and the numbers from
+  one to seven added together also make 28 (the seventh triangular number). The pregnancy figure of III.10.8, 273
+  days, is thirty-nine sevens. Other ancient references to the Imagines/Hebdomades, such as Cicero, Ad Atticum
+  XVI.11.3 (on Varro's 'peplographia') and Ausonius, Mosella 305-307 (the 'hebdomades'), are not stored: they
+  mention the work but give none of its arithmology.
+checked: false

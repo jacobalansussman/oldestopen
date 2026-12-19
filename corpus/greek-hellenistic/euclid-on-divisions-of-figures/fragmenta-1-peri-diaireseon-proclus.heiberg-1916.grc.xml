@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Fragmenta</title>
+                <author>Euclid</author>
+                <editor>Heinrich Menge</editor>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg1799.tlg016.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2017</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref
+                            target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/n3/mode/2up"
+                            >Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1">
+                <!-- Oldest Open excerpt (euclid-on-divisions-of-figures): fragment 1 (Peri diaireseon: Proclus, In Euclidem 68.23 sqq. and 144.18 sqq.), Heiberg p. 227; lines copied verbatim from OGL First1KGreek tlg1799.tlg016.1st1K-grc1.xml (Euclid, Fragmenta, ed. Heiberg in Euclidis opera omnia VIII, 1916); all other chapters omitted. -->
+                <pb n="227"/>
+                <div type="textpart" subtype="chapter" n="1">
+                    <head>Περὶ διαιρέσεων.</head>
+                    <div type="textpart" subtype="section" n="1">
+                        <p>1. Proclus Comm. in Eucl. p. 68,23sqq. (ed. Friedlein): Πολλὰ μὲν οὖν καὶ
+                            ἄλλα τοῦ ἀνδρὸς τούτου <del>Euclidis</del> μαθηματικὰ συγγράμματα
+                            θαυμαστῆς ἀκριβείας καὶ ἐπιστημονικῆς θεωρίας μεστά· τοιαῦτα γὰρ καὶ τὰ
+                            Ὀπτικὰ <lb n="5"/> καὶ τὰ Κατοπτρικά, τοιαῦται δὲ καὶ αἰ κατὰ μουσικὴν
+                            στοιχειώσεις, ἔτι δὲ τὸ Περὶ διαιρέσεων βιβλίον.</p>
+                        <p>ldem ibid. p. 144,18sqq. δεύτερον δὲ ἀπὸ τῆς ὁλότητος τελειοῦται <del>sc.
+                                ὁ τοῦ σχήματος λόγος</del> τῆς εἰς τὰ ἀνόμοια μέρη διακρινομένης,
+                            ὅθεν δὴ καὶ αὐτὸς ἑκάστῳ <lb n="10"/> τῶν εἰδῶν ἐπιφέρει τὸ ὅλον, καὶ
+                            τῶν σχημάτων ἕκαστον εἰς διάφορα αὐτῶν εἴδη τέμνεται. καὶ γὰρ ὁ κύκλος
+                            εἰς ἀνόμοια τῷ λόγῳ καὶ ἕκαστον τῶν εὐθυγράμμων διαιρετόν ἐστιν, ὃ καὶ
+                            αὐτὸς ὁ Στοιχειωτὴς ἐν ταῖς Διαιρέσεσι πραγματεύεται τὸ μὲν εἰς ὅμοια τὰ
+                            δοθέντα σχήματα <lb n="15"/> διαιρῶν, τὸ δὲ εἰς ἀνόμοια.</p>
+                        <p>Cfr. Studien über Euklid p. 36 sqq. sine dubio cum hoc opere Euclidis
+                            adfinitate quadam coniunctus est liber III Metricorum Heronis, sed non
+                            ita, ut inde Euclidea peti possint.</p>
+                        <lb n="20"/>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

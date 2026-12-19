@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-i-23-1
+title: Which numbers are double superbipartient?
+statement: "For every k >= 1, 8k : 3k is double superbipartient (8k = 2·3k + 2·(3k/3), with 2 < 3 coprime)."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.23.1-2 (p.58-59)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.23.1-2 (p.58-59). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    σις τοῦ ἀριθμοῦ· αὕτη τε καὶ ἡ σὺν τῇ ὑπο προθέσει
+    ἀντονομαζομένη αὐτῇ ἔστιν, ὅταν ἀριθμὸς τὸν
+    συγκρινόμενον ἀριθμὸν ὅλον τε ἔχῃ ἐν ἑαυτῷ πλεονάκις
+    ἢ ἅπαξ (τουτέστι δὶς ἢ τρὶς ἢ ὁσακιςοῦν) καὶ
+    πρὸς τούτῳ μέρη τινὰ αὐτοῦ πλείονα ἑνὸς ἢ β ἢ γ
+
+     ἢ δ ἢ ε καὶ ἐφεξῆς. ταῦτα δὲ οὐκ ἔστι μὲν ἡμίση διὰ
+    τὰ προλεχθέντα ἤτοι δὲ τρίτα ἢ τέταρτα ἢ πέμπτα
+
+     καὶ κατὰ τὴν ὁμοίαν ἀκολουθίαν. οὐ χαλεπὸν δὲ ἐκ
+    τῶν προφρασθέντων νοῆσαι καὶ τὰ τούτου εἴδη, ὡς
+    ὁμοίως καὶ ἀπαραλλάκτως τοῖς πρὸ αὐτοῦ ποικίλλεται,
+
+    διπλασιεπιδιμερής, εἶτα διπλασιεπιτριμερής,
+    εἶτα διπλασιεπιτετραμερής, καὶ ἀνάλογον· οἷον ὁ
+    μὲν η τοῦ γ διπλασιεπιδιμερὴς καὶ ὁ ιϚ τοῦ διπλασιεπιδιμερὴς
+    καὶ καθόλου οἱ ἀπὸ ὀγδοάδος ὀγδοάδι
+    διαφέροντες τῶν …
+  translation: "Its species vary like the preceding: double superbipartient, then double supertripartient, double superquadripartient, and so on; as 8 of 3 is double superbipartient, and 16 of 6, and in general those from 8 differing by 8 of those from 3 differing by 3, rank with rank."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 8/3 = 2 + 2/3 Checked in Lean (OldestOpen.Listed.r3u40.c07_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c07
+  resolution: OldestOpen.Listed.r3u40.c07_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c07_equiv)."

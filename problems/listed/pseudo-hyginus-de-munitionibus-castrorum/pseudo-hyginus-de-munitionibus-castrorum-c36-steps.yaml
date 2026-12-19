@@ -1,0 +1,32 @@
+id: pseudo-hyginus-de-munitionibus-castrorum-c36-steps
+title: "Working: The number 4,000 contains 500 eight times, so 8 half-strips arise, 240 feet; with the alae's 300 …"
+statement: "Each of these steps, as the text states it, holds: (1) numerum IIII ... quotiens habeo D: quod est VIII [4000/500 = 8] (36); (2) Fit CCXL [8*30 = 240] (36); (3) alarium pedes CCC: fit in unum DXL [240 + 300 = 540] (36); (4) tensurae cohortium III; faciunt pedes DCCXX [3*240 = 720] (36); (5) reliqui pedes CLXXX, quo VI hemistrigia [720 - 540 = 180 = 6*30] (36); (7) Reliqui pedes CXX ... singulis LX [180 - 60 = 120 = 2*60] (36)."
+kind: yes-no
+date:
+  earliest: 81
+  latest: 300
+  note: Composition date of the text (catalog pseudo-hyginus-de-munitionibus-castrorum). The date is disputed. Proposals run from the reign of Domitian (the earliest) through the early 2nd century (Domaszewski, citing the mention of Daci among auxiliaries) to the 3rd century. The wide range is deliberate.
+source:
+  text: pseudo-hyginus-de-munitionibus-castrorum
+  author: Anonymous (formerly attributed to Hyginus Gromaticus)
+  work: Pseudo-Hyginus, De munitionibus castrorum (On the fortification of camps)
+  locus: "36"
+  citation: "Pseudo-Hyginus, De munitionibus castrorum (On the fortification of camps), 36. Edition named in the catalog: Lange, L. (ed.) Hygini Gromatici liber de munitionibus castrorum. Göttingen, 1848."
+  witness: Codex Arcerianus, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 36.23A, 6th-7th century (text heavily corrupt).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r016_steps_true).
+  year: null
+  note: "Problem: The number 4,000 contains 500 eight times, so 8 half-strips arise, 240 feet; with the alae's 300 this is 540; three cohort plots make 720, leaving 180 (6 half-strips); roads 60, and the remaining 120 go to the scamna of tribunes and legates, 60 each."
+lean:
+  statement: OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r016_steps
+  resolution: OldestOpen.Calc.PseudoHyginusDeMunitionibusCastrorum.r016_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: cap. 35 gives the half as 4,500 but here the number is 4,000 (IIII); the road count giving 60 feet at 10 feet each is unclear (one road plus four would give 50) Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

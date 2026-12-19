@@ -1,0 +1,74 @@
+id: quintilian-institutio-oratoria-geometry-passage
+status: collected
+summary: Latin text of Institutio oratoria I.10.32-49 (the catalogued geometry passage I.10.34-49, with two sections of context before it; I.10.49 ends the chapter), a TEI excerpt from Perseus canonical-latinLit (H. E. Butler's Loeb text, 1920; repository licence CC BY-SA 4.0), and Butler's English translation of the same sections from the same repository.
+files:
+  - path: quintilian-io-1.10.32-49.butler.lat.xml
+    content: text
+    language: Latin
+    script: Latin
+    coverage: complete
+    coverage_note: "Passage entry: I.10.34-49 complete, with I.10.32-33 (on music) as context; I.10.49 is the last section of the chapter. I.10.39-40 the false proposition that figures with equal perimeters enclose equal areas; I.10.41 circle, square, triangles, equilateral triangle; I.10.42-44 the iugerum of 240 by 120 feet against the square of 180 feet a side, the square of side 10 (40 round, 100 inside), the 15 by 5 rectangle ('quartam deducent') and the 19 by 1 rectangle; I.10.45-49 eclipses (Sulpicius Gallus, Pericles), vision and 'sectione in infinitum'. Sections are div elements numbered by the standard section numbers."
+    edition: "Butler, H. E. (ed. and trans.) The Institutio Oratoria of Quintilian, vol. 1. Loeb Classical Library. London: Heinemann; Cambridge, MA: Harvard University Press, 1920; TEI encoding by the Perseus Digital Library, canonical-latinLit urn:cts:latinLit:phi1002.phi001.perseus-lat2"
+    edition_year: 1920
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/dec4cd4eacc2fb15239e769bb45e8cc4770ee2412/data/phi1002/phi001/phi1002.phi001.perseus-lat2.xml
+    license: "Repository licence (license.md and README of PerseusDL/canonical-latinLit): 'Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License'. The teiHeader states no licence of its own. Printed edition 1920, public domain."
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi1002/phi001/phi1002.phi001.perseus-lat2.xml
+    note: Source lines 1-115 (XML declaration, teiHeader and the opening of text, body and edition div), 147-148 (opening of book 1), 2914 (opening of chapter 10), 3170-3316 (sections 32-49), 3317 (end of chapter 10) and 3618 (end of book 1) copied unchanged; an XML comment after the TEI start tag, omission comments ([...]) and the closing tags of the edition div, body, text and TEI were added.
+    sha256: 7dfaf4e5ee3280661032f2627cbb87ec5e93f619e6d6c6b68c97ec9e9ef831b2
+    bytes: 17596
+  - path: quintilian-io-1.10.32-49.butler.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The same sections as the Latin file (I.10.32-49), with Butler's footnotes encoded inline.
+    edition: Butler, H. E. (trans.) The Institutio Oratoria of Quintilian, vol. 1. Loeb Classical Library, 1920; TEI encoding by the Perseus Digital Library, canonical-latinLit urn:cts:latinLit:phi1002.phi001.perseus-eng2
+    edition_year: 1920
+    source_url: https://github.com/PerseusDL/canonical-latinLit/blob/dec4cd4eacc2fb15239e769bb45e8cc4770ee2412/data/phi1002/phi001/phi1002.phi001.perseus-eng2.xml
+    license: Repository licence CC BY-SA 4.0 (license.md of PerseusDL/canonical-latinLit); the teiHeader states no licence of its own. Printed translation 1920, public domain.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-latinLit/data/phi1002/phi001/phi1002.phi001.perseus-eng2.xml
+    note: Source lines 1-125, 162-163, 3309, 3609-3773, 3774 and 4099 copied unchanged, with an XML comment, omission comments and closing tags added, as for the Latin file.
+    sha256: eb77356c04a52b26939741c79ec2b53d011828a8d04b8a765e00e3ca5d4f9b37
+    bytes: 20907
+store: []
+links:
+  - citation: Butler, H. E. (ed. and trans.) The Institutio Oratoria of Quintilian, vol. 1 (Books I-III). Loeb Classical Library. London and New York, 1920 (scan; printed source of both stored files).
+    url: http://www.archive.org/details/institutioorator00quin
+    content: edition+translation
+    license: public domain (1920)
+    reason: duplicate
+    note: The scan named in the Perseus teiHeader; not opened for this entry.
+  - citation: "Radermacher, L. (ed.) M. Fabi Quintiliani Institutionis oratoriae libri XII, pars prior (libri I-VI). Leipzig: Teubner, 1907."
+    url: null
+    content: edition
+    license: public domain (1907)
+    reason: other
+    note: The critical edition named first in the catalog. A scan was not looked for, since the public-domain Loeb text covers the passage.
+  - citation: Winterbottom, M. (ed.) M. Fabi Quintiliani Institutionis oratoriae libri duodecim. Oxford Classical Texts. Oxford, 1970 (the standard critical text).
+    url: null
+    content: edition
+    license: copyright
+    reason: copyright
+  - citation: "Russell, D. A. (ed. and trans.) Quintilian: The Orator's Education, vol. 1 (Books 1-2). Loeb Classical Library 124. Cambridge, MA, 2001."
+    url: null
+    content: edition+translation
+    license: copyright
+    reason: copyright
+  - citation: The Latin Library, Quintilian, Institutio oratoria I (Latin text; the catalog's digital link).
+    url: https://www.thelatinlibrary.com/quintilian/quintilian.institutio1.shtml
+    content: edition
+    license: no licence stated; source edition not named
+    reason: other
+    note: Not stored; the openly licensed Perseus text is used instead.
+notes: |
+  The Perseus Latin text has at least one digitization slip in the passage: I.10.42 begins 'lugeri mensuram' for
+  'Iugeri mensuram' (capital I read as l); the stored file keeps the source unchanged. The numbers are written as
+  words in the Latin (ducentos et quadraginta, centeni et octogeni, deni, quini deni, undeviceni), so they are not
+  affected by numeral errors.
+checked: false

@@ -1,0 +1,32 @@
+id: "hero-geometrica-14-3-steps"
+title: "Working: The 18 by 12 rectangle divided into an isosceles triangle (base 18, sides 15, height 12, area 108) …"
+statement: "Each of these steps, as the text states it, holds: (1) 225 - 81 = 144 [15*15 - 9*9 = 144] (14.3); (2) V144 = 12 [sqrt(144) = 12] (14.3); (3) 12 x 9 = 108 [12*9 = 108] (14.3); (4) 6 x 5 = 30 [6*5 = 30] (14.4); (5) 225 + 169 = 394 [225 + 169 = 394] (14.5); (6) 394 - 16 = 378 [394 - 16 = 378] (14.5); (7) 1/2 x 378 = 189 [378/2 = 189] (14.5); (8) 189 : 15 = 12 3/5 [189/15 = 12 + 3/5] (14.5); (9) 225 + 16 = 241, 241 - 169 = 72 [225 + 16 - 169 = 72] (14.5); (10) 1/2 x 72 = 36, 36 : 15 = 2 2/5 [72/2/15 = 2 + 2/5] (14.5); (11) 3 1/5 x 15 = 48 [(3 + 1/5)*15 = 48] (14.6); (12) 1/2 x 48 = 24 [48/2 = 24] (14.6); (13) 108 + 2*30 + 2*24 = 216 [108 + 2*30 + 2*24 = 216] (14.7)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "14.3-7 (p. 274-278)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 14.3-7 (p. 274-278). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Dasselbe Parallelogramm geteilt in verschiedene Arten e\n 9 von Dreiecken, in 1 spitzwinkliges gleichschenkliges, 2 un-\n  gleichschenklige rechtwinklige und 2 stumpfwinklige, eben-\n  falls ungleiehschenklige. Die Grundlinie des gleichschenk-\n. ligen spitzwinkligen Dreiecks — 18 Schoinien, jede der\n  gleichen Seiten aber — 15 Schoinien.  15 x 15 — 225;\n6 3 Grundlinie oder  9>< 9 — 81; 225 — 81 = 144;  Y144\n  — 12; so viel Schoinien die Kathete.*) 12 >< 1 Grundlinie\n  *) Zu  berechnen  wäre  die Hypotenuse;  die Kathete  ist\n  gegeben.\n\n  1 0yoıwio» (pr.)—Endorov] AV, om. C. (81 AV, x0 C.  3 ijvot\n  —4 £] om. V.  9 yfjg] C, om. A.  6 naoaAAnAöyoruunov—\n|. 13 18] A, om. C.  14 zeocAAnAóyoeuuov] …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r084_steps_true)."
+  year: null
+  note: "Problem: The 18 by 12 rectangle divided into an isosceles triangle (base 18, sides 15, height 12, area 108), two right triangles 5-12-13 (30 each) and two obtuse triangles 4, 13, 15 (24 each): total 216."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r084_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r084_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "the triangles are put together as Heron describes; Heiberg notes the hypotenuse, not the height, would need computing Listed by one reader in December 2026; the attribution and the status have not been checked independently."

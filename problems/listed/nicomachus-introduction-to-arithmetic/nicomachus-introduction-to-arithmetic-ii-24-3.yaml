@@ -1,0 +1,51 @@
+id: nicomachus-introduction-to-arithmetic-ii-24-3
+title: Are the differences in a geometric proportion in the same ratio as the terms, and by how much do terms and differences exceed one another?
+statement: "For 0 < a < b < c: b² = ac iff (c−b)/(b−a) = c/b, and then also (c−b)/(b−a) = b/a; in r-fold ratio the terms and differences differ by (r−1) times the lesser."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.24.3 (p.106)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.24.3 (p.106). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    Ἴδιον δὲ ἔχει ἡ γεωμετρικὴ μεσότης, ὃ μηδεμία
+
+    4. τετραπλ. ἢ] πενταπλάσιον add. CS τετραπλασίονα
+    α, δ, ιϚ, ξδ, σνϚ καὶ ἀεὶ οὕτως — 5. ἐκτεθέσι P —
+    10. τοῦτο om. C — μέχρις οὐ C μέχρις ἂν ἐθέλ S —
+    11. ἀναμίξ] ἀνάπαλιν C — 13. τοῦτον ἔχει δ P uncis incl.
+    — 13. 14. πάλιν . . . ιϚ om. C — 17. γὰρ] ὃν add. P —
+    19. διασώσει — 24. διπλάσιον P — 24. 25. ἔχει.
+    λόγον om. CSH.
+
+     [pb 128]
+    τῶν λοιπῶν, τὸ τὰς τῶν ὅρων διαφορὰς ἐν λόγῳ
+    πρὸς ἀλλήλας τῷ αὐτῷ εἶναι, ἐν ᾧ καὶ οἱ ὅροι πρὸς
+    τούς συνεχεῖς οἱ μείζονες πρὸς τούς ἐλάττονας, καὶ
+    τὰς ἀνάπαλιν ὡς οἱ ἀνάπαλιν· ἔτι καὶ ἕτερον ἰδίωμα
+
+     τὸ τούς μείζονας ὅρους διαφορὰν ἔχειν πρὸς τούς
+    ἐλάττονας αὐτούς τούς ἐλάττονας καὶ κατὰ τὰ αὐτὰ
+    διαφορὰν πρὸς διαφορὰν α …
+  translation: The geometric mean has as peculiar, which none of the rest has, that the differences of the terms are to one another in the same ratio as the terms, the greater to the smaller, and conversely; and that in double ratio the greater terms differ from the smaller by the smaller themselves and difference from difference by the smaller difference; in triple, terms and differences differ by twice the smaller, in quadruple three times, in quintuple four times, and so on always.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: (c-b)/(b-a) = r; rb - b = (r-1)b Checked in Lean (OldestOpen.Listed.r3u40.c41_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c41
+  resolution: OldestOpen.Listed.r3u40.c41_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'None of the rest has' is stated as the converse direction. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Source says 'which none of the others has', so the converse is asserted (R4, R10); blind has only the forward direction. A fresh independent statement is still needed."

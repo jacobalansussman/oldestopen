@@ -1,0 +1,52 @@
+id: nicomachus-introduction-to-arithmetic-i-10-1
+title: Can 24, 28 and 40 be halved more than once, but never down to the unit?
+statement: Each of 24, 28, 40 is divisible by 4 and is no power of two; and one of them (24) is divisible by 8.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.10.1-3 (p.21-22)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.10.1-3 (p.21-22). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    εἰς δύο ἶσα διαιρεθῆναι δυνάμενος διαιρούμενα ὁμοίως
+    τὰ ἑαυτοῦ μέρη ἔχῃ, ἔστι δʼ ὅτε καὶ τῶν μερῶν τὰ
+    μέρη, μέχρι μέντοι μονάδος μὴ δυνάμενος τὴν τῶν
+    μερῶν λύσιν ἀγαγεῖν· οἷός ἐστιν
+
+    ὁ κδ, ὁ κη, ὁ μ·
+
+    ἥμισυ μὲν γὰρ ἕκα αστος τούτων ἴδιον ἔχει καὶ πάντως
+    ἡμίσους ἥμισυ· ἔστι δʼ ὅτε ἐν αὐτοῖς τις εὑρίσκεται
+    καὶ ἐπὶ πλέον τὸν διχασμὸν ἐπιδεχόμενος εἰς
+    τὰ μέρη, οὐδεὶς μέντοι τὸ παράπαν μέχρι τῆς φύσει
+
+     ἀτόμου μονάδος τὰ μέρη μεριστὰ εἰς ἡμίση ἕξει. τῷ
+
+    μὲν οὖν πλείονας μιᾶς τομῆς ἐπιδέχεσθαι ὁμοιοῦται
+    μὲν τῷ ἀρτιάκις ἀρτίῳ, ἀφίσταται δὲ τοῦ ἀρτιοπερίσσου,
+    τῷ δὲ μὴ ἀπολήγειν ποτὲ εἰς μονάδα αὐτοῦ
+    τὰς τομὰς ὁμοιοῦται μὲν τῷ ἀρτιοπερίσσῳ, ἀφίσταται
+
+     δὲ τοῦ ἀρτιάκις ἀρτίου. συμβέκηκε δʼ αὐτῷ
+  translation: "The odd-times-even is halved, and its parts too, sometimes the parts of the parts, but the division cannot reach the unit: such are 24, 28, 40; each has a half and a half of the half, some admit further halving, but none down to the unit."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: numbers 2^k*m, k>=2, m odd>1; elementary Checked in Lean (OldestOpen.Listed.r3u39.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c29
+  resolution: OldestOpen.Listed.r3u39.c29_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u39.c29_equiv)."

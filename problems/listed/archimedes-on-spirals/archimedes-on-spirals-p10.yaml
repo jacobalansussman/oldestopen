@@ -1,0 +1,32 @@
+id: archimedes-on-spirals-p10
+title: If n lines exceed one another by a common difference equal to the least, is (n+1) times the square on the greatest plus the rectangle of the least and their sum three times the sum of their squares?
+statement: "For every n >= 2 and a > 0, with lines a, 2a, ..., na: n(na)^2 + (na)^2 + a(a+2a+...+na) = 3(a^2+(2a)^2+...+(na)^2)."
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-on-spirals). The preface to Dositheus laments the death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-on-spirals
+  author: Archimedes of Syracuse
+  work: Archimedes, On Spirals
+  locus: Prop. 10, p. 23 Mugler
+  citation: "Archimedes, On Spirals, Prop. 10, p. 23 Mugler. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913. Read in de-lineis-spiralibus.mugler-ogl.grc.xml."
+  witness: The Archimedes Palimpsest (10th century) preserves parts of it; otherwise Codex A via Marc. gr. 305 (1449-1472) and Moerbeke's Latin translation (1269).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Archimedes, On Spirals, Prop. 10, p. 23 Mugler). Checked in Lean (OldestOpen.Listed.r3u14.c03_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u14.c03
+  resolution: OldestOpen.Listed.r3u14.c03_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "i.e. (n+1)n^2 + (1+2+...+n) = 3(1^2+...+n^2) Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main allowed n = 1; 'lines exceeding one another' needs at least two (R18 analogy); fixed to n >= 2 and equivalence proved. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u14.Fid.c03_equiv). The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

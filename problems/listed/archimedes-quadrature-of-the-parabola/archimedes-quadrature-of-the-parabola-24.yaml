@@ -1,0 +1,32 @@
+id: archimedes-quadrature-of-the-parabola-24
+title: Is every segment bounded by a straight line and a parabola four-thirds of the triangle with the same base and equal height?
+statement: For every parabola, every chord from parameter s to t (s < t), and every point X whose perpendicular distance to the base line equals the segment's height, the area of the segment equals 4/3 of the area of triangle (pt s, pt t, X).
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-quadrature-of-the-parabola). The preface to Dositheus reports the recent death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-quadrature-of-the-parabola
+  author: Archimedes of Syracuse
+  work: Archimedes, Quadrature of the Parabola
+  locus: 24, p.193-195
+  citation: "Archimedes, Quadrature of the Parabola, 24, p.193-195. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913."
+  witness: Moerbeke's Latin translation (1269), made from Codex A and a second, lost manuscript of mechanical and optical works; Greek copies of Codex A from Marc. gr. 305 (1449-1472).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (exhaustion, using Props. 20-23) Checked in Lean (OldestOpen.Archimedes.QP.Prop24_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Archimedes.QP.Prop24
+  resolution: OldestOpen.Archimedes.QP.Prop24_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Same statement as Prop. 17 (there from the mechanical method, here by exhaustion via Props. 20-23); the Lean proof is shared. Conventions: a parabola is a rigid motion of y = a x^2 (a > 0); the segment is the closed region between the chord from pt s to pt t and the arc; its base is the line through pt s and pt t; its height is the greatest perpendicular from the arc to the base; area is Lebesgue measure. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are."

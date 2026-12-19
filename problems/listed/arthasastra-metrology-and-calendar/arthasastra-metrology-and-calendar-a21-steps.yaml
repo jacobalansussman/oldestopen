@@ -1,0 +1,32 @@
+id: arthasastra-metrology-and-calendar-a21-steps
+title: "Working: Part of the day gone by shadow length: shadow 8 man-lengths 1/18, 6 man-lengths 1/14, 3 man-lengths …"
+statement: "Each of these steps, as the text states it, holds: (1) aṣṭa.pauruṣyām aṣṭādaśa.bhāgaḥ [1/(2*(8+1)) = 1/18] (2.20.39); (2) ṣaṭ.pauruṣyāṃ catur.daśa.bhāgaḥ [1/(2*(6+1)) = 1/14] (2.20.39); (3) tri.pauruṣyām aṣṭa.bhāgaḥ [1/(2*(3+1)) = 1/8] (2.20.39); (4) dvi.pauruṣyāṃ ṣaḍ.bhāgaḥ [1/(2*(2+1)) = 1/6] (2.20.39); (5) pauruṣyāṃ catur.bhāgaḥ [1/(2*(1+1)) = 1/4] (2.20.39); (6) aṣṭa.aṅgulāyāṃ trayo daśa.bhāgāḥ [1/(2*(8/12+1)) = 3/10] (2.20.39); (7) catur.aṅgulāyāṃ trayo^aṣṭa.bhāgāḥ [1/(2*(4/12+1)) = 3/8] (2.20.39); (8) acchāyo madhya.ahna [1/(2*(0+1)) = 1/2] (2.20.39)."
+kind: yes-no
+date:
+  earliest: -300
+  latest: 300
+  note: Composition date of the text (catalog arthasastra-metrology-and-calendar). Traditionally attributed to Kautilya, minister of Candragupta Maurya (c. 300 BCE). Olivelle (2013) distinguishes sources of c. 150 BCE-50 CE, a recension by Kautilya c. 50-125 CE, and a final redaction c. 175-300 CE; Trautmann and others argued for multiple authors. Borderline.
+source:
+  text: arthasastra-metrology-and-calendar
+  author: Kautilya (Canakya, Visnugupta, traditional)
+  work: Kautilya, Arthasastra, measures of space and time, weights and calendar (book 2, chapters 19-20)
+  locus: KA 2.20.39
+  citation: "Kautilya, Arthasastra, measures of space and time, weights and calendar (book 2, chapters 19-20), KA 2.20.39. Edition named in the catalog: Shamasastry, R. (ed.) Arthasastra of Kautilya. Mysore, 1909; English translation, 1915. Read in sa_kauTilya-arthazAstra.xml."
+  witness: Few manuscripts, of the second millennium CE; the text was rediscovered by R. Shamasastry in a manuscript in Mysore in 1905.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.ArthasastraMetrologyAndCalendar.r021_steps_true).
+  year: null
+  note: "Problem: Part of the day gone by shadow length: shadow 8 man-lengths 1/18, 6 man-lengths 1/14, 3 man-lengths 1/8, 2 man-lengths 1/6, one man-length 1/4, 8 angulas 3/10, 4 angulas 3/8, no shadow midday."
+lean:
+  statement: OldestOpen.Calc.ArthasastraMetrologyAndCalendar.r021_steps
+  resolution: OldestOpen.Calc.ArthasastraMetrologyAndCalendar.r021_steps_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: man-length = 12 angulas (2.20.10); every row fits f = 1/(2(s+1)), s the shadow in man-lengths; the rule is not stated in the text Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are.

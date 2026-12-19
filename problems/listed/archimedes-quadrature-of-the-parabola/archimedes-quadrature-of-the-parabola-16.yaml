@@ -1,0 +1,32 @@
+id: archimedes-quadrature-of-the-parabola-16
+title: Is the parabolic segment equal to one third of the triangle formed by the chord end B, the point D where the parallel to the diameter through B meets the tangent at the other end, and that other end?
+statement: For a parabolic segment on chord BC, with D on the diameter through B and on the tangent at C, the area of the segment is one third of the area of triangle BDC.
+kind: yes-no
+date:
+  earliest: -245
+  latest: -212
+  note: Composition date of the text (catalog archimedes-quadrature-of-the-parabola). The preface to Dositheus reports the recent death of Conon (active c. 245 BCE).
+source:
+  text: archimedes-quadrature-of-the-parabola
+  author: Archimedes of Syracuse
+  work: Archimedes, Quadrature of the Parabola
+  locus: 16, p.182-185
+  citation: "Archimedes, Quadrature of the Parabola, 16, p.182-185. Edition named in the catalog: Heiberg, J. L. (ed.) Archimedis opera omnia cum commentariis Eutocii, 2nd ed., vol. II. Leipzig: Teubner, 1913."
+  witness: Moerbeke's Latin translation (1269), made from Codex A and a second, lost manuscript of mechanical and optical works; Greek copies of Codex A from Marc. gr. 305 (1449-1472).
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (double reductio) Checked in Lean (OldestOpen.Listed.r3u15.c01_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u15.c01
+  resolution: OldestOpen.Listed.r3u15.c01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Parabola = rigid motion of y = a x^2 (as in Archimedes/QuadratureParabola.lean); tangent at parameter t has direction (1, 2at). Proved by computing both areas. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Both faithful; parabola encodings differ (region vs convex hull of the arc); conversion needs the hull-equals-region lemma, left (R11). A fresh independent statement is still needed. The source words are neither quoted nor translated here because the edition that was read is in copyright; the locus above says where they are.'

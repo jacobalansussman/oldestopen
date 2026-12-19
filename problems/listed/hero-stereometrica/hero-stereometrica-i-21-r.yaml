@@ -1,0 +1,43 @@
+id: hero-stereometrica-i-21-r
+title: Is the surface of a column the average of the circles of base and top times the length?
+statement: The lateral surface area of any frustum (pi/4 times its 2-dim Hausdorff measure) equals half the sum of the two end circumferences times the height.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 1000
+  note: Composition date of the text (catalog hero-stereometrica). Stereometrica I bears Hero's name and parts go back to him (ch. 1 = Metrica II.11), but like the Geometrica it seems to have been edited by Patricius (cited at I.22). Stereometrica II appears to be Byzantine (Heath).
+source:
+  text: hero-stereometrica
+  author: Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius
+  work: Hero of Alexandria (attributed), Stereometrica I and II
+  locus: Stereom. I 21.2
+  citation: "Hero of Alexandria (attributed), Stereometrica I and II, Stereom. I 21.2. Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in stereometrica.heiberg-1914.grc.xml."
+  witness: Byzantine manuscripts (not individually verified for this entry).
+  original: |-
+    εἰ δὲ θέλεις τὴν
+    ἐπιφάνειαν μετρῆσαι, λαβὲ ἔδρας καὶ ἐφέδρας τοὺς
+    κύκλους καὶ μίξας ἆρον τὸ U+2220΄· ἐπὶ ταῦτα τὸ μῆκος·
+    καὶ τοσούτου ἡ ἐπιφάνεια ἔσται τοῦ κίονος.
+  translation: If you wish to measure the surface, take the circles of the base and of the top, and having added them take the half; this times the length; and so much will the surface of the column be.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: lateral surface depends on perimeters, not on areas of the end circles"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r3u52.c46
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Circles read as perimeters, length as height; false when d1 ≠ d2 (counterexample d1 = 2, d2 = 4, L = 1). Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main used the closed formula pi(r1+r2)l (R11); blind used Mathlib's unnormalized muH[2], which is 4/pi times area. Unproved. A fresh independent statement is still needed."

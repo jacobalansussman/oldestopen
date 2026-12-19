@@ -1,0 +1,74 @@
+id: haddad-104
+status: collected
+summary: ORACC DCCMT transliteration of the whole tablet, four columns with ten problems (CC0), with its English translation (CC BY-SA). The editio princeps by al-Rawi and Roaf (Sumer 43, 1984/87) is copyrighted and not online; it is only linked.
+files:
+  - path: P254567.oracc-dccmt.txt
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: "cuneiform, in Latin transliteration (ORACC ATF conventions: sign indices as subscript digits, logograms in capitals)"
+    coverage: complete
+    coverage_note: "Obverse columns i (41 lines) and ii (43 lines) and reverse columns i (42 lines) and ii (43-44 lines): all ten problems."
+    edition: E. Robson, ORACC DCCMT transliteration of P254567 (Haddad 104), lemmatised 2011, after al-Rawi and Roaf, Sumer 43 (1984) 175-218
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254567
+    license: This data is released under the CC0 license
+    license_class: cc0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/oracc/_x/dccmt/dccmt/corpusjson/P254567.json
+    note: 'Rendered from the ORACC open-data JSON (extracted 2024-06-28) with work/progress/collect/mesopotamia-ob-problems-excavated-01/tools/render2.py (in the store), not copied from raw/oracc/dccmt/P254567.txt: scripts/oracc-extract.mjs builds that file from the JSON "frag" strings, which lose the brackets and half-brackets on numbers and the flags ! and ?, and the script also drops excised <<...>> words and repeats a written word once per lemma. For this text it restores fourteen lines, among them the excised <<A>>, <<U₂>> and <<pu-ṭur-ma>> (rev. i 11, 31, 36; rev. ii 35), the corrections šu-bu!(UB) and pa-ar-si-ik-tum!(KA), the query ne-eq?-re-bu-um, and removes the words that the old extraction printed three times (er-bi-na-ma-tim in obv. ii 23, sa-ma-ni-na-ma-tim in rev. ii 6). Every line was compared with the transliteration on the ORACC HTML page (store: raw/mesopotamia-ob-problems-excavated/haddad-104/P254567.oracc-dccmt.html) after normalising accented sign indices (u2 = ú): all lines agree.'
+    sha256: c4f2a12eb7cf183c4e9fb5454a5fb937a94d3adfa33970c0a5c8d6565718b469
+    bytes: 12446
+  - path: P254567.oracc-dccmt.translation.en.txt
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: The whole English translation on the ORACC page, one paragraph per translated passage, each labelled with the ORACC line where it starts; the page's footnotes follow under "Notes:".
+    edition: E. Robson, English translation on the ORACC DCCMT edition page of P254567
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254567/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014" (https://oracc.museum.upenn.edu/dccmt/); the Oracc licensing page also states CC BY-SA'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-excavated/haddad-104/P254567.oracc-dccmt.html
+    note: Text of the <p class="tr"> paragraphs of the HTML page, tags removed; footnote markers written ^1, ^2.
+    sha256: 68f7377122a963534c08214baa2f77c6fa83bf9b83ad7dc414f435f7e8c30dd5
+    bytes: 15433
+store:
+  - path: raw/mesopotamia-ob-problems-excavated/haddad-104/P254567.oracc-dccmt.html
+    content: raw
+    language: Akkadian (Old Babylonian), with Sumerian logograms; English
+    coverage: complete
+    coverage_note: "The ORACC p4 HTML edition page as fetched: lemmatised transliteration with the English translation."
+    edition: ORACC DCCMT HTML edition page of P254567
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254567/html
+    license: 'DCCMT website footer: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014"'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: null
+    sha256: c9975cde60ba22dbe3d24e173d35037ffbaf5fb4ebc0d2962076a12cb4680721
+    bytes: 510840
+links:
+  - citation: al-Rawi, F. N. H. and Roaf, M. Ten Old Babylonian mathematical problems from Tell Haddad, Himrin. Sumer 43 (1984, published 1987) 175-218.
+    url: null
+    content: edition+translation (with hand copy)
+    license: copyright (Iraqi journal, 1987)
+    reason: copyright
+    note: Not online (the Internet Archive has Sumer only to vol. 17, 1961).
+  - citation: ORACC DCCMT HTML edition of P254567 (lemmatised transliteration with English translation)
+    url: https://oracc.museum.upenn.edu/dccmt/P254567/html
+    content: transliteration+translation
+    license: CC BY-SA 3.0 (DCCMT website footer)
+    reason: duplicate
+    note: The transliteration is stored from the CC0 JSON and the translation from this page (see files:); a copy of the page is in the store (see store:).
+  - citation: CDLI artifact record P254567 (catalogue data; no transliteration as of 2026-12-13)
+    url: https://cdli.earth/artifacts/254567
+    content: metadata
+    license: CDLI terms of use
+    reason: other
+notes: "Museum number: the ORACC DCCMT catalogue gives IM 095858 for P254567 (excavation no. Haddad 104), while the live CDLI record gives IM 095771, the number that Friberg and al-Rawi and CDLI P430702 use for a different Tell Haddad fragment (catalog entry haddad-im-95771). CDLI has no transliteration of P254567."
+checked: false

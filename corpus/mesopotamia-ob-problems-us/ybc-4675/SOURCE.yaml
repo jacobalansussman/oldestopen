@@ -1,0 +1,67 @@
+id: ybc-4675
+status: collected
+summary: "E. Robson's ORACC DCCMT edition of the whole tablet (CC BY-SA 3.0), as the ATF source the ORACC website serves: transliteration of obverse 1-20 and reverse 1-16 with lemmatisation and English translation. The text is not in ORACC's CC0 open-data release (its JSON there is empty). The edition it follows, Neugebauer and Sachs, MCT (1945) Text B, is public domain in the US but could not be downloaded from HathiTrust, so it is only linked."
+files:
+  - path: P254990.oracc-dccmt.atf
+    content: transliteration
+    language: Akkadian (Old Babylonian), with Sumerian logograms
+    script: cuneiform, in Latin transliteration (ORACC ATF, Unicode)
+    coverage: complete
+    coverage_note: "The whole text: obverse 1-20 (preceded by a note on the labelled trapezium drawing) and reverse 1-16, each line followed by its #lem lemmatisation line, then the English translation (@translation labeled en project) in 19 units. The drawing itself is not reproduced."
+    edition: E. Robson, ORACC DCCMT (Digital Corpus of Cuneiform Mathematical Texts) edition of P254990 (YBC 4675), lemmatised 2012, after Neugebauer and Sachs, MCT (1945) pp. 44-46, Text B
+    edition_year: null
+    source_url: https://oracc.museum.upenn.edu/dccmt/P254990/html
+    license: '"Unless otherwise stated, all Oracc content is licensed under a Creative Commons Attribution Share-Alike 3.0 Unported License" (DCCMT About page); DCCMT pages: "Released under a Creative Commons Attribution Share-Alike license 3.0, Eleanor Robson 2014"'
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+    retrieved: 2026-12-13
+    derived_from: raw/mesopotamia-ob-problems-us/ybc-4675/oracc-dccmt-P254990-html.2026-12-13.html
+    note: The page shows the edition as ATF source inside a single <pre> element; the file is that element's content with the HTML entities decoded (&amp; to &, &lt;um&gt; to <um>), otherwise unchanged.
+    sha256: e6acd75b1fd1c0bbfaf206730202a49b76764e06a23a6eb8f486d59533d2c770
+    bytes: 8543
+store: []
+links:
+  - citation: "Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts (American Oriental Series 29). New Haven: American Oriental Society and American Schools of Oriental Research, 1945, pp. 44-46, Text B, pls. 1 and 26; commentary pp. 46-48 (CDLI: MCT 044)."
+    url: https://catalog.hathitrust.org/Record/000167366
+    content: edition+translation (transliteration, English translation, commentary, hand copy and photo plates)
+    license: "public domain in the US: US publication of 1945, no renewal in the Catalog of Copyright Entries renewals for 1971-1975 (NYPL cce-renewals transcription, searched 2026-12-13); HathiTrust gives the Michigan copies rights code pd (Bibliographic API, checked 2026-12-13)"
+    reason: other
+    note: The primary edition. Full view at HathiTrust (mdp.39015026160013, mdp.39015017376834; umn.31951d00175747z under CC BY-NC-ND 4.0), but every babel.hathitrust.org request from the collector's scripts was refused by HathiTrust's bot block (HTTP 403, 2026-12-13), so no scan was taken. The Internet Archive copies (mathematicalcune0000neug, mathematicalcune0029oneu) are lending-only.
+  - citation: "Friberg, J. Amazing Traces of a Babylonian Origin in Greek Mathematics. Singapore: World Scientific, 2007, section 11.3c."
+    url: null
+    content: study
+    license: copyright (2007)
+    reason: copyright
+  - citation: Christine Proust, CultureMATH (cited by CDLI as 'Proust, Christine, CultureMATH xxx no. 2b')
+    url: null
+    content: study (French)
+    license: not checked
+    reason: other
+    note: Listed in CDLI's publication history for P254990; the page itself was not located.
+  - citation: CDLI artifact record P254990 (MCT 044, YBC 04675; catalogue data, no transliteration)
+    url: https://cdli.earth/P254990
+    content: metadata
+    license: CDLI terms of use
+    reason: other
+    note: No transliteration in the current CDLI record (checked 2026-12-13) or in the 2022 CDLI dump.
+  - citation: electronic Babylonian Library (eBL) Fragmentarium, YBC 4675
+    url: https://www.ebl.lmu.de/fragmentarium/YBC.4675
+    content: metadata
+    license: not checked
+    reason: not-digitized
+    note: eBL's record (API checked 2026-12-13) has no transliteration, only the Yale catalogue description.
+  - citation: Yale Peabody Museum collections record for YBC 4675 (YPM BC 018740)
+    url: https://collections.peabody.yale.edu/search/Record/YPM-BC-018740
+    content: metadata
+    license: not checked
+    reason: other
+notes: |
+  The DCCMT catalogue marks this text "public: no" and its file in the ORACC open-data zip
+  (mirror/oracc/_x/dccmt/dccmt/corpusjson/P254990.json) is empty, so scripts/corpus.mjs lookup reports no ORACC
+  text. The ORACC website nevertheless serves the full edition at the URL above, with no restriction, under the
+  site-wide CC BY-SA 3.0 statement, and the catalog entry already cites it. Because the text has not been built
+  into ORACC's usual HTML view, the page shows the ATF source, including the #lem lines and the translation.
+  The translation has a slip at r 13: it gives the long length as "3 07", but the transliteration (r 14) and the
+  arithmetic (3 cables + 6) give 3.06. CDLI assigns the tablet, tentatively, to Larsa; DCCMT says provenience
+  unknown. YBC 9852 duplicates the end of the procedure (catalog entry; not checked here).
+checked: false

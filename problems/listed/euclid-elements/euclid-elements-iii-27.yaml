@@ -1,0 +1,36 @@
+id: euclid-elements-iii-27
+title: In equal circles, are angles standing on equal circumferences equal?
+statement: In equal circles, angles at the centres (chords not diameters) or at the circumferences standing on arcs of equal length are equal.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg III.27
+  citation: "Euclid, Elements (Books I-XIII), Heiberg III.27. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    ἐν τοῖς ἴσοις κύκλοις αἱ ἐπὶ ἴσων περιφερειῶν βεβηκυῖαι
+    γωνίαι ἴσαι ἀλλήλαις εἰσίν, ἐάν τε πρὸς τοῖς κέντροις ἐάν
+    τε πρὸς ταῖς περιφερείαις ὦσι
+    βεβηκυῖαι.
+  translation: In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg III.27).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r2u04.c44
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Left unproved: needs that arc length determines the arc (arc length strictly increasing in the central angle), which Mathlib does not provide. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind also requires the centre off the chord in the circumference clause, dropping diameters (R3); main still unproved (R13). A fresh independent statement is still needed.'

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">    
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">Analytica priora</title>
+				<author>Aristotle</author>
+				<editor>Immanuel Bekker</editor>
+				<funder>Andrew W. Mellon Foundation</funder>
+				<respStmt>
+          <resp>Published original versions of the electronic texts</resp>
+          <orgName ref="http://www.graeco-arabic-studies.org/">A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon Foundation</orgName>
+          <persName>Mark Schiefsky, Harvard University</persName>
+          <persName>Gregory R. Crane, Universität Leipzig</persName>
+          <persName>Uwe Vagelpohl, University of Warwick</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Keyboarding</resp>
+          <orgName xml:id="DDD">Digital Divide Data</orgName>
+        </respStmt>
+        <respStmt>
+          <resp>Editor-in-Chief, Perseus Digital Library</resp>
+          <persName>Gregory R. Crane</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Project Manager (University of Leipzig)</resp>
+          <persName>Matt Munson</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Project Assistant (University of Leipzig)</resp>
+          <persName>Annette Geßner</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Lead Developer (University of Leipzig)</resp>
+          <persName>Thibault Clérice</persName>
+        </respStmt>
+        <respStmt>
+          <resp>Technical Advisor</resp>
+          <persName>Bruce Robertson</persName>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+				<authority>A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon
+					Foundation</authority>
+				<publisher>University of Leipzig</publisher>
+				<pubPlace>Germany</pubPlace>
+				<idno type="filename">tlg0086.tlg001.1st1K-grc1.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a
+						Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+				</availability>
+				<date>2016</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Aristotelis Opera</title>
+						<author>Aristotle</author>
+						<editor>Immanuel Bekker</editor>
+						<imprint>
+							<publisher>Oxford University Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<biblScope unit="vol">1</biblScope>
+							<biblScope unit="pp" from="61" to="181">61-181</biblScope>
+							<date>1837</date>
+						</imprint>
+					</monogr>
+					<ref target="https://hdl.handle.net/2027/mdp.39015027645400?urlappend=%3Bseq=70">HathiTrust</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+				Architecture.</p>
+			  <refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+).(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])"/>
+				<cRefPattern matchPattern="(.+).(.+)" n="part" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+				<cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+			</refsDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+			</langUsage>
+		</profileDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (bryson-quadrature-of-the-circle): Aristotle, Analytica posteriora I.9 complete (Bekker 75b37-76a30; I. Bekker, Aristotelis Opera vol. I, Oxford 1837, pp. 194-195), copied verbatim from OGL First1KGreek data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml, chapter div n=9 of book posteriora, part 1. It names Bryson's quadrature (75b40) as a proof from true, indemonstrable and immediate premisses that still fails to give knowledge, because it proves 'κατὰ κοινόν', from what would hold of other kinds as well. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div, div, div) are copied from source lines 89, 90, 91, 3050, 3053, 3367, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text>
+		<body>
+			<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0086.tlg001.1st1K-grc1">
+				<div type="textpart" subtype="book" n="posteriora">
+					<div type="textpart" subtype="part" n="1">
+						<div type="textpart" subtype="chapter" n="9">
+<!-- source lines 3368-3395 -->
+							<p>Ἐπεὶ δὲ φανερὸν ὅτι ἕκαστον ἀποδεῖξαι οὐκ ἔστιν ἀλλ᾿ <lb/>ἢ ἐκ τῶν ἑκάστου ἀρχῶν,
+								ἂν τὸ δεικνύμενον ὑπάρχῃ ᾗ ἐκεῖνο, <lb/>οὐκ ἔστι τὸ ἐπίστασθαι τοῦτο, ἂν ἐξ ἀληθῶν
+								καὶ ἀναποδείκτων <lb/>δειχθῇ καὶ ἀμέσων. Ἔστι γὰρ οὕτω δεῖξαι, ὥσπερ <lb/>Βρύσων τὸν
+								τετραγωνισμόν. Κατὰ κοινόν τε γὰρ δεικνύουσιν <lb/>οἱ τοιοῦτοι λόγοι, ὃ καὶ ἑτέρῳ
+								ὑπάρξει· διὸ καὶ ἐπ᾿ ἄλλων <lb/>ἐφαρμόττουσιν οἱ λόγοι οὐ συγγενῶν. Οὐκοῦν οὐχ ᾗ
+								<lb/>ἐκεῖνο ἐπίσταται, ἀλλὰ κατὰ συμβεβηκός· οὐ γὰρ ἂν ἐφήρμοττεν <lb/>ἡ ἀπόδειξις
+								καὶ ἐπ᾿ ἄλλο γένος.</p>
+							<lb/>
+							<p>Ἐκαστον δ᾿ ἐπιστάμεθα μὴ κατὰ συμβεβηκός, ὅταν κατ᾿ <lb/>ἐκεῖνο γινώσκωμεν καθ᾿ ὃ
+								ὑπάρχει, ἐκ τῶν ἀρχῶν τῶν ἐκείνου <lb/>ᾗ ἐκεῖνο, οἷον τὸ δυσὶν ὀρθαῖς ἴσας ἔχειν, ᾧ
+								ὑπάρχει καθ᾿ <lb/>αὑτὸ τὸ εἰρημένον, ἐκ τῶν ἀρχῶν τῶν τούτου. Ὤστ᾿ εἰ καθ᾿ <lb/>αὑτὸ
+								κἀκεῖνο ὑπάρχει ᾧ ὑπάρχει, ἀνάγκη τὸ μέσον ἐν τῇ <lb/>αὐτῇ συγγενείᾳ εἶναι. Εἰ δὲ
+								μή, ἀλλ᾿ ὡς τὰ ἁρμονικὰ δι᾿ <lb/>ἀριθμητικῆς. Τὰ δὲ τοιαῦτα δείκνυται μὲν ὡσαύτως,
+								διαφέρει <pb n="195"/> δέ· τὸ μὲν γὰρ ὅτι ἑτέρας ἐπιστήμης (τὸ γὰρ ὑποκείμενον
+								<lb/>γένος ἕτερον), τὸ δὲ διότι τῆς ἄνω, ἧς καθ᾿ αὑτὰ τὰ <lb/>πάθη ἐστίν. Ὥστε καὶ
+								ἐκ τούτων φανερὸν ὅτι οὐκ ἔστιν <lb/>ἀποδεῖξαι ἕκαστον ἁπλῶς, ἀλλ᾿ ἢ ἐκ τῶν ἑκάστου
+								ἀρχῶν. <lb/>Ἀλλὰ τούτων αἱ ἀρχαὶ ἔχουσι τὸ κοινόν.</p>
+							<p>Εἰ δὲ φανερὸν τοῦτο, φανερὸν καὶ ὅτι οὐκ ἔστι τὰς ἑκάστου <lb/>ἰδίας ἀρχὰς
+								ἀποδεῖξαι· ἔσονται γὰρ ἐκεῖναι ἁπάντων <lb/>ἀρχαί, καὶ ἐπιστήμη ἡ ἐκείνων κυρία
+								πάντων. Καὶ γὰρ ἐπίσταται <lb/>μᾶλλον ὁ ἐκ τῶν ἀνώτερον αἰτίων εἰδώς· ἐκ τῶν
+								<lb/>προτέρων γὰρ οἶδεν, ὅταν ἐκ μὴ αἰτιατῶν εἰδῇ αἰτίων. Ὥστ᾿ <lb/>εἰ μᾶλλον οἶδε
+								καὶ μάλιστα, κἂν ἐπιστήμη ἐκείνη εἴη καὶ <lb/>μᾶλλον καὶ μάλιστα. Ἡ δ᾿ ἀπόδειξις οὐκ
+								ἐφαρμόττει ἐπ᾿ <lb/>ἄλλο γένος, ἀλλ᾿ ἢ ὡς εἴρηται αἱ γεωμετρικαὶ ἐπὶ τὰς μηχανικὰς
+								<lb/>ἢ ὀπτικὰς καὶ αἱ ἀριθμητικαὶ ἐπὶ τὰς ἁρμονικάς.</p>
+							<p>Χαλεπὸν δ᾿ ἐστὶ τὸ γνῶναι εἰ οἶδεν ἢ μή. Χαλεπὸν γὰρ <lb/>τὸ γνῶναι εἰ ἐκ τῶν
+								ἑκάστου ἀρχῶν ἴσμεν ἢ μή· ὅπερ ἐστὶ <lb/>τὸ εἰδέναι. Οἰόμεθα δ᾿, ἂν ἔχωμεν ἐξ
+								ἀληθινῶν τινῶν συλλογισμὸν <lb/>καὶ πρώτων, ἐπίστασθαι. Τὸ δ᾿ οὐκ ἔστιν, ἀλλὰ
+								<lb/>συγγενῆ δεῖ εἶναι τοῖς πρώτοις. </p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

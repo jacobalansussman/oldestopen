@@ -1,0 +1,42 @@
+id: apollonius-arithmetical-work-on-large-numbers-v-rule
+title: How is a given verse multiplied out?
+statement: For every verse (list of letters d 10^e, d in 1..9, e <= 2) with sum of exponents 4K + r, r < 4, the product of the letters taken in order is 10000^K times 10^r times the product of the digits.
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-arithmetical-work-on-large-numbers). Dated with Apollonius (c. 240-190 BCE). Heiberg suggested the system belonged to the Okytokion; Heath thought this unproven.
+source:
+  text: apollonius-arithmetical-work-on-large-numbers
+  author: Apollonius of Perga
+  work: Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II)
+  locus: Pappus II ch.17
+  citation: "Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II), Pappus II ch.17. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. I. Berlin, 1876."
+  witness: Pappus, Collection II (c. 320 CE; the surviving end of the book), Hultsch vol. I, which expounds Apollonius's method in a series of propositions and applies it to a hexameter line.
+  original: |-
+    17 Τούτου δὴ τοῦ θεωρήματος προτεθεωρημένου πρόδηλον, πῶς
+     ἔστιν τὸν δοθέντα στίχον πολλαπλασιάσαι καὶ εἰπεῖν τὸν γενόμενον ἀριθμὸν
+     ἐκ τοῦ τὸν πρῶτον ἀριθμὸν
+     ὃν εἴληφε τὸ πρῶτον τῶν γραμμάτων
+     ἐπὶ τὸν δεύτερον ἀριθμὸν ὃν εἴληφε τὸ δεύτερον τῶν γραμμάτων
+     πολλαπλασιασθῆναι καὶ τὸν γενόμενον ἐπὶ τὸν τρίτον ἀριθμὸν ὃν εἴληφε τὸ
+     τρίτον γράμμα καὶ κατὰ τὸ ἑξῆς περαίνεσθαι μέχρι τοῦ διεξοδεύεσθαι τὸν
+     στίχον, ὃν εἶπεν Ἀπολλώνιος
+     ἐν ἀρχῇ κατὰ τὸν
+     στίχον οὕτως.
+  translation: This theorem having been established beforehand, it is clear how to multiply the given verse and to state the number produced from multiplying the first number, which the first of the letters has taken, by the second number, which the second letter has taken, and the product by the third number, which the third letter has taken, and so on in order until the verse is gone through, the verse which Apollonius gave at the beginning.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: follows from theorem 26 in the text Checked in Lean (OldestOpen.Listed.r3u17.c44_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u17.c44
+  resolution: OldestOpen.Listed.r3u17.c44_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The method's mathematical content is stated: the iterated product of the letters is what theorem 26 gives. Fidelity: the two independent statements first differed; a review against the source ruled \"main was right\". Blind has no def; multiplying a verse by theorem 26 is a statable arithmetic claim inside a methodological passage (R9). A fresh independent statement is still needed."

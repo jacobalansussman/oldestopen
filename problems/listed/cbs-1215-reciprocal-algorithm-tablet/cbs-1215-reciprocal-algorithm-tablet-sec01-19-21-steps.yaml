@@ -1,0 +1,32 @@
+id: cbs-1215-reciprocal-algorithm-tablet-sec01-19-21-steps
+title: "Working: Each of the other 20 sections finds a reciprocal of a many-place number from successive doublings of …"
+statement: "Each of these steps, as the text states it, holds: (1) 2.5 12 [25] [125*12 = 25*60] (sec 1 col I l.1); (2) 25 2.24 [25*144 = 3600] (sec 1 col I l.2); (3) 28.48 1.15 [36] [1728*75 = 36*3600] (sec 1 col I l.3)."
+kind: yes-no
+date:
+  earliest: -1900
+  latest: -1600
+  note: Composition date of the text (catalog cbs-1215-reciprocal-algorithm-tablet). Old Babylonian (CDLI; Proust 2016).
+source:
+  text: cbs-1215-reciprocal-algorithm-tablet
+  author: null
+  work: CBS 1215, computations of reciprocals by factorisation
+  locus: CBS 1215 sections 1-19 and 21 (Proust 2012, appendix 1; Sachs 1947)
+  citation: "CBS 1215, computations of reciprocals by factorisation, CBS 1215 sections 1-19 and 21 (Proust 2012, appendix 1; Sachs 1947). Edition named in the catalog: Neugebauer, O. and Sachs, A. Mathematical Cuneiform Texts. AOS 29. New Haven, 1945, p. 36 (brief description). Read in proust-2012-reverse-algorithms-preprint-hal-01139635.pdf."
+  witness: The tablet itself.
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct computation, checked in Lean (OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r002_steps_true).
+  year: null
+  note: "Problem: Each of the other 20 sections finds a reciprocal of a many-place number from successive doublings of 2:05, by the same factor-splitting and re-inversion. Section 1 shown: reciprocal of 2:05 is 28:48."
+lean:
+  statement: OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r002_steps
+  resolution: OldestOpen.Calc.Cbs1215ReciprocalAlgorithmTablet.r002_steps_true
+  fidelity: unchecked
+  reading: restored
+other_formalizations: []
+notes: "Bulk: sample steps from section 1 only; the transliteration in the appendix is column-interleaved and partly restored, so the other sections are not itemised. Floating place values. Listed by one reader in December 2026; the attribution and the status have not been checked independently. The source words are not quoted here because the edition that was read is in copyright; the locus above says where they are."

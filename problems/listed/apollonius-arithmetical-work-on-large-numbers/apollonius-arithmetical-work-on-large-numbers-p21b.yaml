@@ -1,0 +1,46 @@
+id: apollonius-arithmetical-work-on-large-numbers-p21b
+title: What is the product of more than three tens-numbers and some units when the count of tens leaves 1, 2 or 3 on division by four?
+statement: "For more than three tens-numbers 10a_i (1 <= a_i <= 9) and at least one unit u_j (1..9), with count m = 4O + r, r in {1,2,3}: their product is 10000^O times 10^r times the product of the bases and units."
+kind: yes-no
+date:
+  earliest: -230
+  latest: -180
+  note: Composition date of the text (catalog apollonius-arithmetical-work-on-large-numbers). Dated with Apollonius (c. 240-190 BCE). Heiberg suggested the system belonged to the Okytokion; Heath thought this unproven.
+source:
+  text: apollonius-arithmetical-work-on-large-numbers
+  author: Apollonius of Perga
+  work: Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II)
+  locus: Pappus II ch.11
+  citation: "Apollonius of Perga, arithmetical system for large numbers (tetrads; lost work known from Pappus II), Pappus II ch.11. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. I. Berlin, 1876."
+  witness: Pappus, Collection II (c. 320 CE; the surviving end of the book), Hultsch vol. I, which expounds Apollonius's method in a series of propositions and applies it to a hexameter line.
+  original: |-
+    11 Ἀλλὰ δὴ τὸ πλῆθος τῶν Α Β Γ ∠ Ε μὴ μετρείσθω
+     ὑπὸ
+     τετράδος· μετρούμενον δὴ ἤτοι α΄ ἢ β΄ ἢ γ΄ λείψει. εἰ μὲν οὖν ἕνα
+     λείψει, ἔσται ὁ ἐκ τῶν Α Β Γ ∠ Ε Ζ Η Θ στερεὸς μυριάδων ὁμωνύμων
+     τῷ Ο, ὅσος ἐστὶν ὁ ἐκ τῶν Κ Λ Μ Ν Ξ στερεὸς ἐπὶ τὸν ἐκ τῶν Ζ Η Θ
+     γενόμενος δεκάκις, εἰ δὲ δύο λείψει, ἑκατοντάκις γενόμενος ὁ
+     εἰρημένος
+     στερεός. εἰ δέ τρεῖς λείψει, ὅσων ὁ ἐκ
+     τῶν Κ Α Μ Ν Ξ 2. ΖΗΘ ABS 3. ΑΒ Γ∠Ε A, αβγδε
+     BS, item proximo versu 4. 5. καὶ ἔστωσαν — Κ Λ Μ Ν Ξ post δεκάδος
+     vs. 2. transponit Wa 5. ΚΛΜΝΞ ABS ac simliter posthac ὁ add. Wa 6.
+     τῷ Ο Wa pro τῶι σ μοναδες (sine acc.) A(BS) 7. στερεῷ Hu pro ἑτέρωι
+     ἐκ τῶν ΚΛΜ ABS, Ν add. Wa 10—12. μονάδων ubique S, μ A, μ΄ vel
+     μονάδες B 12. ὁ Wa, ὁ …
+  translation: But let the count of Α Β Γ Δ Ε not be measured by four; measured it will leave 1 or 2 or 3. If it leaves one, the product of Α ... Ζ Η Θ will be of myriads of the order named by Ο as many as the product of Κ Λ Μ Ν Ξ times the product of Ζ Η Θ taken ten times; if two, a hundred times the said product; if three, as many as the product of Κ Λ Μ Ν Ξ times that of Ζ Η Θ taken a thousand times, so many myriads of order Ο. The linear proof is clear from the element.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: 'Ground given by the reader: in the text ("from the element") Checked in Lean (OldestOpen.Listed.r3u17.c41_true).'
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u17.c41
+  resolution: OldestOpen.Listed.r3u17.c41_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind drops the source hypotheses "more than three" tens-numbers (ch. 10) and the units Z H Theta (R17). A fresh independent statement is still needed.'

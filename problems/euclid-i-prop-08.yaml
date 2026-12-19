@@ -1,0 +1,43 @@
+id: euclid-i-prop-08
+title: "If two triangles have two sides equal and the bases equal, are the angles contained by the equal sides equal?"
+statement: |
+  If two triangles ABC and DEF have AB = DE and AC = DF, and the base BC equal to the base EF, then the angles BAC
+  and EDF contained by the equal sides are equal.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.8"
+  citation: "Euclid, Elements I.8, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 8, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    ἐὰν δύο τρίγωνα τὰς δύο πλευρὰς [ταῖς] δύο πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρα, ἔχῃ δὲ καὶ τὴν βάσιν τῇ βάσει ἴσην, καὶ τὴν γωνίαν τῇ γωνίᾳ ἴσην ἕξει τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην.
+  translation: |
+    If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The enunciation translates to the statement apart from tense; 'base' is the third side, and only the angle
+    contained by the equal sides is claimed.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.8 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), by superposition and I.7; a proof without superposition, in ℝ², is checked in Lean."
+  year: null
+  note: |
+    Euclid applies one triangle to the other, which his postulates do not license, and the point G of his proof may
+    fall inside triangle DEF, the case of I.7 that Proclus supplies (see euclid-i-prop-07). The Lean proof uses
+    side-side-side congruence in ℝ² (law of cosines).
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop08
+  resolution: OldestOpen.Euclid.BookI.Prop08_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  Only the angle between the equal sides is claimed, not the other angles or the areas. Heiberg brackets the article
+  ταῖς, with no effect on the meaning.

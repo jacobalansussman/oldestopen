@@ -1,0 +1,41 @@
+id: euclid-elements-vi-20-por2
+title: If three straight lines are proportional, is the figure on the first to the similar figure on the second as the first line is to the third?
+statement: "(1) If a:b = b:x (positive) then a:x = (a:b)^2; (2) for any rectilineal figure F with side AB and similarity f, area F : area f(F) = (AB : f(A)f(B))^2; (3) if AB : f(A)f(B) = f(A)f(B) : X then area F : area f(F) = AB : X."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg VI.20 porism2
+  citation: "Euclid, Elements (Books I-XIII), Heiberg VI.20 porism2. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    καὶ ἐὰν τῶν ΑΒ, ΖΗ τρίτην ἀνάλογον λάβωμεν τὴν
+    Ξ, ἡ ΒΑ πρὸς τὴν Ξ διπλασίονα λόγον ἔχει ἤπερ ἡ ΑΒ
+    πρὸς τὴν ΖΗ. ἔχει δὲ καὶ τὸ πολύγωνον πρὸς τὸ πολύγωνον
+
+    ἢ τὸ τετράπλευρον πρὸς τὸ τετράπλευρον διπλασίονα
+    λόγον ἤπερ ἡ ὁμόλογος πλευρὰ πρὸς τὴν ὁμόλογον
+    πλευράν, τουτέστιν ἡ ΑΒ πρὸς τὴν ΖΗ· ἐδείχθη δὲ τοῦτο
+    καὶ ἐπὶ τῶν τριγώνων· ὥστε καὶ καθόλου φανερόν, ὅτι,
+    ἐὰν τρεῖς εὐθεῖαι ἀνάλογον ὦσιν, ἔσται ὡς ἡ πρώτη πρὸς
+  translation: And if we take a third proportional X to AB, ZH, BA has to X a ratio duplicate of that which AB has to ZH. But the polygon has to the polygon, or the quadrilateral to the quadrilateral, a ratio duplicate of that which the corresponding side has to the corresponding side, that is AB to ZH; and this was proved for triangles too; so that it is manifest generally that, if three straight lines be proportional, as the first is to the third, so is the figure on the first to the similar and similarly described figure on the second.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg VI.20 porism2). Checked in Lean (OldestOpen.Listed.r2u06.c26_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u06.c26
+  resolution: OldestOpen.Listed.r2u06.c26_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Similar figures are images under a distance-scaling bijection; the area of the image scales by k^2. Fidelity: the two independent statements first differed; a review against the source ruled "neither". Main stated only the final clause (R10); blind stated all clauses but only for convex polygons (R3). Main now states all three in full generality. A fresh independent statement is still needed.'

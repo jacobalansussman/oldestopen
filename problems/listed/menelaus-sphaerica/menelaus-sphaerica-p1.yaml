@@ -1,0 +1,53 @@
+id: menelaus-sphaerica-p1
+title: Are any two sides of a trilateral greater than the third?
+statement: For points A, B, C on the unit sphere of R^3, not on one great circle (linearly independent), with each great-circle arc AB, BC, CA less than a semicircle (arc = central angle), each arc is less than the sum of the other two.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: Pappus, Collection VI 2 (Hultsch p.474,15-476,17)
+  citation: "Menelaus of Alexandria, Sphaerica, Pappus, Collection VI 2 (Hultsch p.474,15-476,17). Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    15	α΄. Ἐὰν ἐπὶ σφαιρικῆς ἐπιφανείας τρεῖς περιφέρειαι
+    16	μεγίστων κύκλων τέμνωσιν ἀλλήλας, ὧν ἑκάστη ἐλάττων
+    17	ἐστὶν ἡμικυκλίου, δύο τῆς λοιπῆς μείζονές εἰσιν πάντη με-
+    18	ταλαμβανόμεναι.
+
+    [Apparatus, p. 474, lines 15-18]
+    15. ᾱ A¹ in marg. (B), Θεώρημα πρῶτον S
+
+    [Hultsch p. 476]
+    1	Τεμνέτωσαν γὰρ ἀλλήλας μεγίστων κύκλων περιφέρειαι
+    2	κατὰ τὰ Α Β Γ σημεῖα· λέγω ὅτι αἱ δύο τῆς λοιπῆς μεί-
+    3	ζονές εἰσιν πάντη μεταλαμβα-
+    4	νόμεναι.
+    5	Εἰλήφθω γὰρ τὸ κέντρον
+    6	τῆς σφαίρας, τὸ δ' αὐτὸ καὶ
+    7	τῶν ΑΒ ΒΓ ΓΑ περιφερειῶν,
+    8	καὶ ἔστω τὸ Δ, καὶ ἐπεζεύ-
+    9	χθωσαν αἱ ΔΑ ΔΒ ΔΓ. ἐπεὶ
+    10	οὖν στερεὰ γωνία ἡ πρὸς τῷ Δ
+    11	ὑπὸ γ΄ γωνιῶν ἐπιπέδων τῶν ὑπὸ ΑΔΒ ΒΔΓ ΓΔΑ περι-
+    12	έχεται, δύο τῆς λοιπῆς μείζονές εἰσιν πάντ …
+  translation: If on a spherical surface three arcs of great circles cut one another, each of which is less than a semicircle, any two are greater than the remaining one, taken in any way. ... Menelaus in the Sphaerica calls such a figure a trilateral.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: in the text (via the solid angle at the centre, Elements XI.20) Checked in Lean (OldestOpen.Listed.r3u38.c48_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u38.c48
+  resolution: OldestOpen.Listed.r3u38.c48_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Pappus's own proposition, the only Greek witness naming Menelaus's trilateral Listed by one reader in December 2026; the attribution and the status have not been checked independently. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u38.c48_equiv)."

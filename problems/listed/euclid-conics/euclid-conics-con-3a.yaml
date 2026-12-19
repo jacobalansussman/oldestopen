@@ -1,0 +1,39 @@
+id: euclid-conics-con-3a
+title: If two tangents to a conic are drawn from one point, are the rectangles under the segments of chords parallel to them as the squares on the tangents?
+statement: "For any ellipse, parabola or one hyperbola branch, tangents from T touching at P and Q (P!=Q), and chords A1A2 parallel to TP and B1B2 parallel to TQ cutting one another at a point X strictly inside both chords: (XA1*XA2)/(XB1*XB2) = TP^2/TQ^2."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-conics). Dated with Euclid (fl. c. 300 BCE).
+source:
+  text: euclid-conics
+  author: Euclid
+  work: Euclid, Conics (lost)
+  locus: Archimedes, Con. et sph. 3 (fr. 12)
+  citation: "Euclid, Conics (lost), Archimedes, Con. et sph. 3 (fr. 12). Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. II. Berlin, 1877."
+  witness: "Pappus, Collection VII (c. 320 CE): 'The four books of Euclid's Conics were completed by Apollonius, who added four more'; also Apollonius, Conics I preface (c. 200 BCE), on Euclid's incomplete synthesis of the three- and four-line locus."
+  original: |-
+    Εἰ κα κώνου τομᾶς ὁποιασοῦν εὐθεῖαι ἐπιψαύωντι ἀπὸ τοῦ αὐτοῦ σαμείου
+     ἀγμέναι, ἔωντι δὲ καὶ ἄλλαι εὐθεῖαι ἐν τᾷ τοῦ κώνου τομᾷ παρὰ τὰς
+     ἐπιψαυούσας ἀγμέναι καὶ τέμνουσαι ἀλλάλας, τὰ περιεχόμενα ὑπὸ
+     τῶν τμαμάτων τὸν αὐτὸν ἑξοῦντι λόγον ποτ᾿ ἄλλαλα, ὃν τὰ τετράγωνα τὰ
+     ἀπὸ τᾶν ἐπιψαυουσᾶν· ὁμόλογον δὲ ἐσσεῖται τὸ περιεχόμενον ὑπὸ τῶν τᾶς
+     ἑτέρας γραμμᾶς τμαμάτων τῷ τετραγώνῳ τῷ ἀπὸ τᾶς ἐπιψαυούσας τᾶς
+     παραλλήλου αὐτᾷ.
+  translation: '"If straight lines drawn from the same point touch any section of a cone, and other straight lines are drawn in the section of the cone parallel to the tangents and cutting one another, the rectangles contained by the segments will have to one another the same ratio as the squares on the tangents; and the rectangle contained by the segments of one line will correspond to the square on the tangent parallel to it. This is proved in the elements of conics."'
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Apollonius, Conics III.17"
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r2u02.c18
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Apollonius III.17; true, left unproved here (needs the power-of-a-point property for all three conic types). Fidelity: the two independent statements first differed; a review against the source ruled \"neither\". Main let the chords' lines meet anywhere, beyond 'lines drawn in the section cutting one another' (R3), now X lies inside both chords; blind took a hyperbola with both branches, but a 'section of a cone' is one branch (R12). No proof yet. A fresh independent statement is still needed."

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+    
+		<fileDesc>
+			<titleStmt>
+				<title xml:lang="lat">De sophisticis elenchis</title>
+				<author>Aristotle</author>
+				<editor>Immanuel Bekker</editor>
+				<funder>Andrew W. Mellon Foundation</funder>
+				<respStmt>
+					<resp>Published original versions of the electronic texts</resp>
+					<orgName ref="http://www.graeco-arabic-studies.org/">A Digital Corpus for Graeco-Arabic
+						Studies, funded by the Andrew W. Mellon Foundation</orgName>
+					<persName>Mark Schiefsky, Harvard University</persName>
+					<persName>Gregory R. Crane, Universität Leipzig</persName>
+					<persName>Uwe Vagelpohl, University of Warwick</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Keyboarding</resp>
+					<orgName xml:id="DDD">Digital Divide Data</orgName>
+				</respStmt>
+				<respStmt>
+					<resp>Editor-in-Chief, Perseus Digital Library</resp>
+					<persName>Gregory R. Crane</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Project Manager (University of Leipzig)</resp>
+					<persName>Matt Munson</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Project Assistant (University of Leipzig)</resp>
+					<persName>Annette Geßner</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Lead Developer (University of Leipzig)</resp>
+					<persName>Thibault Clérice</persName>
+				</respStmt>
+				<respStmt>
+					<resp>Technical Advisor</resp>
+					<persName>Bruce Robertson</persName>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<authority>A Digital Corpus for Graeco-Arabic Studies, funded by the Andrew W. Mellon
+					Foundation</authority>
+				<publisher>University of Leipzig</publisher>
+				<pubPlace>Germany</pubPlace>
+				<idno type="filename">tlg0086.tlg040.1st1K-grc1.xml</idno>
+				<availability>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a
+						Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+				</availability>
+				<date>2016</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Aristotelis Opera</title>
+						<author>Aristotle</author>
+						<editor>Immanuel Bekker</editor>
+						<imprint>
+							<publisher>Oxford University Press</publisher>
+							<pubPlace>Oxford</pubPlace>
+							<biblScope unit="vol">1</biblScope>
+							<biblScope unit="pp" from="423" to="472">423-472</biblScope>
+							<date>1837</date>
+						</imprint>
+					</monogr>
+					<ref target="https://hdl.handle.net/2027/mdp.39015027645400?urlappend=%3Bseq=424">HathiTrust</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
+				Architecture.</p>
+			  <refsDecl n="CTS">
+				<cRefPattern n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" matchPattern="(.+)"/>
+			</refsDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="grc">Greek</language>
+			</langUsage>
+		</profileDesc>
+	</teiHeader>
+<!-- Excerpt for Oldest Open (antiphon-quadrature-of-the-circle): Aristotle, Sophistici elenchi 11, the first paragraph of the chapter (from Bekker 171b3; OGL sections 1-12; I. Bekker, Aristotelis Opera vol. I, Oxford 1837, pp. 440-442), copied verbatim from OGL First1KGreek data/tlg0086/tlg040/tlg0086.tlg040.1st1K-grc1.xml. It contrasts Hippocrates's quadrature by lunes (a geometrical pseudographema) with Bryson's (eristic), and adds 'Ἢ ὡς Ἀντιφῶν ἐτετραγώνιζεν' (172a7, at the OGL milestone section 8). The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, div, div) are copied from source lines 88, 89, 91, 531, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text>
+		<body>
+			<div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0086.tlg040.1st1K-grc1">
+				<div type="textpart" subtype="chapter" n="11">
+<!-- source lines 532-587 -->
+					<milestone unit="section" n="1"/>
+					<p>Ἔτι τὸ φάναι ἢ ἀποφάναι ἀξιοῦν οὐ δεικνύντος ἐστίν, ἀλλὰ πεῖραν λαμβάνοντος. Ἡ γὰρ
+						πειραστική ἐστι διαλεκτική τις καὶ θεωρεῖ οὐ τὸν εἰδότα ἀλλὰ τὸν ἀγνοοῦντα <pb n="441"/>
+						καὶ προσποιούμενον. Ὁ μὲν οὖν κατὰ τὸ πρᾶγμα θεωρῶν τὰ κοινὰ διαλεκτικός, ὁ δὲ τοῦτο
+						φαινομένως ποιῶν σοφιστικός. <milestone unit="section" n="2"/>Καὶ
+						συλλογισμὸς ἐριστικὸς καὶ σοφιστικός ἐστιν εἷς μὲν ὁ φαινόμενος συλλογισμός, περὶ ὧν ἡ
+						διαλεκτικὴ πειραστική ἐστι, κἂν ἀληθὲς τὸ συμπέρασμα ᾖ· τοῦ γὰρ διὰ τί ἀπατητικός ἐστι·
+						καὶ ὅσοι μὴ ὄντες κατὰ τὴν ἑκάστου μέθοδον παραλογισμοὶ δοκοῦσιν εἶναι κατὰ τὴν τέχνην.
+							<milestone unit="section" n="3"/>Τὰ γὰρ ψευδογραφήματα οὐκ ἐριστικά
+						(κατὰ γὰρ τὰ ὑπὸ τὴν τέχνην οἱ παραλογισμοί), οὐδέ γ᾿ εἴ τί ἐστι ψευδογράφημα περὶ
+						ἀληθές, οἷον τὸ Ἱπποκράτους ἢ ὁ τετραγωνισμὸς ὁ διὰ τῶν μηνίσκων. Ἀλλ᾿ ὡς Βρύσων
+						ἐτετραγώνιζε τὸν κύκλον, εἰ καὶ τετραγωνίζεται ὁ κύκλος, ἀλλ᾿ ὅτι οὐ κατὰ τὸ πρᾶγμα, διὰ
+						τοῦτο σοφιστικός. <milestone unit="section" n="4"/>Ὥστε ὅ τε περὶ τῶνδε
+						φαινόμενος συλλογισμὸς ἐριστικὸς λόγος, καὶ ὁ κατὰ τὸ πρᾶγμα φαινόμενος συλλογισμός, κἂν
+						ᾖ συλλογισμός, ἐριστικὸς λόγος· φαινόμενος γάρ ἐστι κατὰ τὸ πρᾶγμα, ὥστ᾿ ἀπατητικὸς καὶ
+						ἄδικος. Ὥσπερ γὰρ ἡ ἐν ἀγῶνι ἀδικία εἶδός τι ἔχει καὶ ἔστιν ἀδικομαχία τις, οὕτως ἐν
+						ἀντιλογίᾳ ἀδικομαχία ἡ ἐριστική ἐστιν· ἐκεῖ τε γὰρ οἱ πάντως νικᾶν προαιρούμενοι πάντων
+						ἅπτονται καὶ ἐνταῦθα οἱ ἐριστικοί. <milestone unit="section" n="5"/>Οἱ
+						μὲν οὖν τῆς νίκης αὐτῆς χάριν τοιοῦτοι ἐριστικοὶ ἄνθρωποι καὶ φιλέριδες δοκοῦσιν εἶναι,
+						οἱ δὲ δόξης χάριν τῆς εἰς χρηματισμὸν σοφιστικοί· ἡ γὰρ σοφιστική ἐστιν, ὥσπερ εἴπομεν,
+						χρηματιστική τις ἀπὸ σοφίας φαινομένης, διὸ φαινομένης ἀποδείξεως ἐφίενται. Καὶ τῶν
+						λόγων τῶν αὐτῶν μέν εἰσιν οἱ φιλέριδες καὶ σοφισταί, ἀλλ᾿ οὐ τῶν αὐτῶν ἕνεκεν. <milestone unit="section" n="6"/>Καὶ λόγος ὁ αὐτὸς μὲν ἔσται σοφιστικὸς καὶ
+						ἐριστικός, ἀλλ᾿ οὐ κατὰ ταὐτόν, ἄλλ᾿ ᾗ μὲν νίκης φαινομένης, ἐριστικός, ᾗ δὲ σοφίας,
+						σοφιστικός· καὶ γὰρ ἡ σοφιστική ἐστι φαινομένη σοφία τις ἀλλ᾿ οὐκ οὖσα. Ὁ δ᾿ ἐριστικός
+						ἐστί πως οὕτως ἔχων πρὸς τὸν διαλεκτικὸν ὡς ὁ ψευδογράφος πρὸς τὸν γεωμετρικόν· <pb n="442"/> ἐκ γὰρ τῶν αὐτῶν τῇ διαλεκτικῇ παραλογίζεται καὶ ὁ ψευδογράφος τὸν
+						γεωμέτρην. <milestone unit="section" n="7"/>Ἀλλ᾿ ὁ μὲν οὐκ ἐριστικός,
+						ὅτι ἐκ τῶν ἀρχῶν καὶ συμπερασμάτων τῶν ὑπὸ τὴν τέχνην ψευδογραφεῖ· ὁ δ᾿ ὑπὸ τὴν
+						διαλεκτικὴν περὶ μὲν τἆλλα ὅτι ἐριστικός ἐσται δῆλον. Οἷον ὁ τετραγωνισμὸς ὁ μὲν διὰ τῶν
+						μηνίσκων οὐκ ἐριστικός, ὁ δὲ Βρύσωνος ἐριστικός· καὶ τὸν μὲν οὐκ ἔστι μετενεγκεῖν ἀλλ᾿ ἢ
+						πρὸς γεωμετρίαν μόνον διὰ τὸ ἐκ τῶν ἰδίων εἶναι ἀρχῶν, τὸν δὲ πρὸς πολλούς, ὅσοι μὴ
+						ἴσασι τὸ δυνατὸν ἐκ ἑκάστῳ καὶ τὸ ἀδύνατον· ἁρμόσει γάρ. <milestone unit="section" n="8"/>Ἢ ὡς Ἀντιφῶν ἐτετραγώνιζεν. Ἢ εἴ τις μὴ φαίη βέλτιον εἶναι
+						ἀπὸ δείπνου περιπατεῖν διὰ τὸν Ζήνωνος λόγον, οὐκ ἰατρικός· κοινὸς γάρ. Εἰ μὲν οὖν πάντῃ
+						ὁμοίως εἶχεν ὁ ἐριστικὸς πρὸς τὸν διαλεκτικὸν τῷ ψευδογράφῳ πρὸς τὸν γεωμέτρην, οὐκ ἂν
+						ἦν περὶ ἐκείνων ἐριστικός. Νῦν δ᾿ οὐκ ἔστιν ὁ διαλεκτικὸς περὶ γένος τι ὡρισμένον, οὐδὲ
+						δεικτικὸς οὐδενός, οὐδὲ τοιοῦτος οἷος ὁ καθόλου. Οὔτε γάρ ἐστιν ἅπαντα ἐν ἑνί τινι
+						γένει, οὔτε εἰ εἴη, οἷόν τε ὑπὸ τὰς αὐτὰς ἀρχὰς εἶναι τὰ ὄντα. <milestone unit="section" n="9"/>Ὥστ᾿ οὐδεμία τέχνη τῶν δεικνυουσῶν τινὰ φύσιν ἐρωτητική
+						ἐστιν· οὐ γὰρ ἔξεστιν ὁποτερονοῦν τῶν μορίων δοῦναι· συλλογισμὸς γὰρ οὐ γίνεται ἐξ
+						ἀμφοῖον. Ἡ δὲ διαλεκτικὴ ἐρωτητική ἐστιν. Εἰ δ᾿ ἐδείκνυεν, εἰ καὶ μὴ πάντα, ἀλλὰ τά γε
+						πρῶτα καὶ τὰς οἰκείας ἀρχὰς οὐκ ἂν ἠρώτα. Μὴ διδόντας γὰρ οὐκ ἂν ἔτι εἶχεν ἐξ ὧν ἔτι
+						διαλέξεται πρὸς τὴν ἔνστασιν. <milestone unit="section" n="10"/>Ἡ δ᾿
+						αὐτὴν καὶ πειραστική. Οὐδὲ γὰρ ἡ πειραστικὴ τοιαύτη ἐστὶν οἵα ἡ γεωμετρία, ἀλλ᾿ ἣν ἂν
+						ἔχοι καὶ μὴ εἰδώς τις. Ἔξεστι γὰρ πεῖραν λαβεῖν καὶ τὸν μὴ εἰδότα τὸ πρᾶγμα τοῦ μὴ
+						εἰδότος, εἴπερ καὶ δίδωσιν οὐκ ἐξ ὧν οἶδεν οὐδ᾿ ἐκ τῶν ἰδίων, ἀλλ᾿ ἐκ τῶν ἑπομένων, ὅσα
+						τοιαῦτά ἐστιν ἃ εἰδότα μὲν οὐδὲν κωλύει μὴ εἰδέναι τὴν τέχνην, μὴ εἰδότα δ᾿ ἀνάγκη
+						ἀγνοεῖν. Ὥστε φανερὸν ὅτι οὐδενὸς ὡρισμένου ἡ πειραστικὴ ἐπιστήμη ἐστίν. <milestone unit="section" n="11"/>Διὸ καὶ <pb n="443"/> περὶ πάντων ἐστί·
+						πᾶσαι γὰρ αἱ τέχναι χρῶνται καὶ κοινοῖς τισίν. Διὸ πάντες καὶ οἱ ἰδιῶται τρόπον τινὰ
+						χρῶνται τῇ διαλεκτικῇ καὶ πειραστικῇ· πάντες γὰρ μέχρι τινὸς ἐγχειροῦσιν ἀνακρίνειν τοὺς
+						ἐπαγγελλομένους. Ταῦτα δ᾿ ἐστὶ τὰ κοινά· ταῦτα γὰρ οὐδὲν ἧττον ἴσασιν αὐτοί, κἂν δοκῶσι
+						λίαν ἔξω λέγειν. <milestone unit="section" n="12"/>Ἐλέγχουσιν οὖν
+						ἅπαντες· ἀτέχνως γὰρ μετέχουσι τούτου οὗ ἐντέχνως ἡ διαλεκτική ἐστι, καὶ ὁ τέχνῃ
+						συλλογιστικῇ πειραστικὸς διαλεκτικός. Ἐπεὶ δ᾿ ἐστὶ πολλὰ μὲν ταῦτα καὶ κατὰ πάντων, οὐ
+						τοιαῦτα δ᾿ ὥστε φύσιν τινὰ εἶναι καὶ γένος, ἀλλ᾿ οἷον αἱ ἀποφάσεις, τὰ δ᾿ οὐ τοιαῦτα
+						ἀλλὰ ἴδια, ἔστιν ἐκ τούτων περὶ ἁπάντων πεῖραν λαμβάνειν, καὶ εἶναι τέχνην τινά, καὶ μὴ
+						τοιαύτην εἶναι οἷαι αἱ δεικνύουσαι. Διόπερ ὁ ἐριστικὸς οὐκ ἔστιν οὕτως ἔχων πάντῃ ὡς ὁ
+						ψευδογράφος· οὐ γὰρ ἔσται παραλογιστικὸς ἐξ ὡρισμένου τινὸς γένους ἀρχῶν, ἀλλὰ περὶ πᾶν
+						γένος ἔσται ὁ ἐριστικός.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

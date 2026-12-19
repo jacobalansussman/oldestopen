@@ -1,0 +1,40 @@
+id: eratosthenes-sieve-s8
+title: How many parts have the struck numbers?
+statement: A number struck by exactly one measurer and equal to it times itself has exactly one divisor strictly between 1 and itself; one struck by one measurer by another's quantity, or by two measurers, has at least two; every struck number is not prime.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -194
+  note: Composition date of the text (catalog eratosthenes-sieve). Eratosthenes was born c. 284 BCE (Heath) and died c. 194 BCE; the work in which he described the sieve is not known, so the range is his adult working life.
+source:
+  text: eratosthenes-sieve
+  author: Eratosthenes of Cyrene
+  work: Eratosthenes, the Sieve (method for finding prime numbers)
+  locus: I.13.4 (Hoche p. 33)
+  citation: "Eratosthenes, the Sieve (method for finding prime numbers), I.13.4 (Hoche p. 33). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866."
+  witness: Nicomachus of Gerasa, Introduction to Arithmetic I.13 (c. 100 CE), which describes the 'sieve' (koskinon) and names Eratosthenes; Iamblichus repeats it.
+  original: |-
+    ὑπὸ κοσκίνου διακριθέντες, οἱ δὲ ὑπὸ ἑνὸς μόνου
+    μετρηθέντες κατὰ τὴν ἑαυτῶν ποσότητα, ἓν μόνον
+
+     μόριον ἑτερώνυμον ἕξουσι πρὸς τῷ παρωνύμῳ, οἱ δὲ
+    ὑπὸ ἑνὸς μέν, ἑτέρου δὲ ποσότητι καὶ μὴ τῇ ἑαυτοῦ
+    ἢ ὑπὸ δύο ὁμοῦ μετρηθέντες πλείονα ἔξουσι τὰ ἑτερώνυμα
+    μέρη πρὸς τῷ παρωνύμῳ· οὗτοι οὖν ἔσονται
+    δεύτεροι καὶ σύνθετοι. τὸ δὲ τρίτον μέρος τὸ κοινὸν
+  translation: Those measured by one only, by its own quantity, will have only one part named otherwise besides the one named from themselves; those measured by one, but by the quantity of another and not its own, or by two together, will have more parts named otherwise besides the one named from themselves; these will be secondary and composite.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: elementary: p*p has divisors 1, p only besides itself; other composites have more Checked in Lean (OldestOpen.Listed.r3u16.c37_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u16.c37
+  resolution: OldestOpen.Listed.r3u16.c37_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The case 'by one only, by another's quantity' is vacuous: such a number has two struck divisors. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u16.c37_equiv)."

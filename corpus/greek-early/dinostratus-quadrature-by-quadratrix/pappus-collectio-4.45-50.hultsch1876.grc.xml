@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="lat">Synagoge</title>
+                <editor>Friedrich Hultsch</editor>
+                <author xml:lang="lat">Pappus Alexandrinus</author>
+                <sponsor>Harvard College Library</sponsor>
+                <funder>Harvard Library Arcadia Fund</funder>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <persName xml:id="DDD">Digital Divide Data</persName>
+                    <resp>Corrected and encoded the text</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Gregory Crane</persName>
+                    <resp>Editor-in-Chief, Perseus Digital Library</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Matt Munson</persName>
+                    <resp>Project Manager (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Annette Gessner</persName>
+                    <resp>Project Assistant (University of Leipzig) 2015 - 2017</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Thibault Clérice</persName>
+                    <resp>Lead Developer (University of Leipzig)</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Bruce Robertson</persName>
+                    <resp>Technical Advisor</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority>Harvard College Library</authority>
+                <idno type="filename">tlg2032.tlg001.1st1K-grc1.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+                        License</licence>
+                </availability>
+                <date>2018</date>
+                <publisher>Harvard College Library</publisher>
+                <pubPlace>United States</pubPlace>
+            </publicationStmt>
+            <sourceDesc>
+                <listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Pappi Alexandrini collectionis quae supersunt</title>
+                            <editor>
+                                <persName>
+                                    <name>Friedrich Hultsch</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg2032" xml:lang="lat">Pappus Alexandrinus</author>
+                            <imprint>
+                                <publisher>Weidmann</publisher>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1876</date>
+                            </imprint>
+                            <biblScope unit="volume">1 of 3</biblScope>
+                            <!-- Volumes 2 and 3 still need to be added as they are part of this work. -->
+                        </monogr>
+                        <ref target="https://archive.org/stream/pappialexandrin00hultgoog#page/n33/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Text encoded in accordance with the latest EpiDoc standards</p>
+            <refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="chapter"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
+                <cRefPattern matchPattern="(.+)" n="book"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
+                />
+            </refsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="grc">Greek</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change/>
+        </revisionDesc>
+    </teiHeader>
+<!-- Oldest Open excerpt: Pappus, Collection IV (OGL book div 3 = Pappus Book IV), OGL chapters 45-50 = Hultsch sections 30-32 (pp. 250-258): the quadratrix of Dinostratus and Nicomedes, its generation, Sporus objections, the theorem with its double reductio proof, and the rectification and quadrature of the circle. Source lines 4231-4360 copied verbatim from First1KGreek tlg2032.tlg001.1st1K-grc1.xml, inside the source teiHeader and wrapper tags. -->
+    <text>
+        <body>
+            <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg2032.tlg001.1st1K-grc1">
+                <div type="textpart" subtype="book" n="3">
+<!-- source lines 4231-4360 -->
+                    <div type="textpart" subtype="chapter" n="45">
+                        <p>45 λ΄. Εἰς τὸν τετραγωνισμὸν τοῦ κύκλου παρελήφθη τις <note
+                                type="footnote">2. post ἡ ΓΗ add ἐπεὶ καὶ ἡ ΛΓ τῆς Α&#8736; Eutoc.
+                                8. τὰς ΗΖ ΓΘ Pappus p. 62, 1 Eutoc., ΖΓΘ ΑΒ1, ηζ γθ B3S 12. ἐπεὶ —
+                                14. ἡ Α&#8736;] conf. supra ad p. 62, 2. 3 17, τὸ ὑπὸ ΒΜΑ Pappus p.
+                                62,5</note>
+                            <pb n="252"/> ὑπὸ Δεινοστράτου καὶ Νικομήδους γραμμή καί τινων ἄλλων
+                            νεωτέρων ἀπὸ τοῦ περὶ αὐτὴν συμπτώματος λαβοῦσα τοὔνομα· καλεῖται γάρ
+                            ὐπ᾿ αὐτῶν τετραγωνίζουσα καὶ γένεσιν ἔχει τοιαύτην.</p>
+                        <p>Ἐκκείσθω τετράγωνον τὸ ΑΒΓ&#8736; καὶ περὶ κέντρον τὸ <lb n="5"/> Α
+                            περιφέρεια γεγράφθω ἡ ΒΕ&#8736; καὶ κινείσθω ἡ μὲν ΑΒ οὕτως ὥστε τὸ μὲν
+                            Α σημεῖον μένειν τὸ δὲ Β φέρεσθαι κατὰ τὴν ΒΕ&#8736; περιφέρειαν, ἡ δέ
+                            ΒΓ παράλληλος ἀεὶ διαμένουσα τῇ Α&#8736; τῷ σημείῳ φερομένῳ κατὰ τῆς ΒΑ
+                            συνακολουθείτω, καὶ ἐν ἴσῳ χρόνῳ ἥ τε ΑΒ κινουμένη <lb n="10"/> ὁμαλῶς
+                            τὴν ὑπὸ ΒΑ&#8736; γωνίαν, τουτέστιν τὸ Β σημεῖον τὴν ΒΕ&#8736;
+                            περιφέρειαν, διανυέτω , καὶ ἡ ΒΓ τὴν ΒΑ εὐθεῖαν παροδευέτω, τουτέστιν τὸ
+                            Β σημεῖον κατὰ τῆς ΒΑ φερέσθω. συμβήσεται δῆλον τῇ Α&#8736; εὐθείᾳ ἅμα
+                            ἐφερμόζειν ἑκατέραν τήν τε ΑΒ καὶ τὴν ΒΓ. τοιαύτης δὴ γινομένης
+                            κινήσεμως <lb n="15"/> τεμοῦσιν ἀλλήλας ἐν τῇ φορᾷ αἱ ΒΓ ΒΑ εὐθεῖαι κατά
+                            τι σημεῖον αἰεὶ συμμεθιστάμενον αὑταῖς, ὑφ᾿ οὗ σημείου γράφεταί τις ἐν
+                            τῷ μεταξὺ τόπῳ τῶν τε ΒΑ&#8736; εὐθειῶν καὶ τῆς ΒΕ&#8736; περιφερείας
+                            γραμμὴ ἐπὶ τὰ αὐτὰ κοίλη, οἵα ἐστὶν ἡ ΒΖΗ, ἣ καὶ χρειώδης εἶναι δοκεῖ
+                            πρὸς τὸ τῷ δοθέντι <lb n="20"/> κύκλῳ τετράγωνον ἴσον εὑρεῖν. τὸ δὲ
+                            ἀρχικὸν αὐτῆς σύμτοιοῦτόν ἐστιν. ἥτις γάρ ἂν διαχθῇ τυχοῦσα πρὸς τὴν
+                            περιφέρειαν, ὡς ἡ ΑΖΕ, ἔσται ὡς ὅλη ἡ περιφέρεια πρὸς τὴν Ε&#8736;, ἡ ΒΑ
+                            εὐθεῖα πρὸς τὴν ΖΘ· τοῦτο γὰρ ἐκ τῆς γενέσεως τῆς γραμμῆς φανερὸν
+                            ἐστιν.</p>
+                        <lb n="25"/>
+                    </div>
+
+                    <div type="textpart" subtype="chapter" n="46">
+                        <p>46 λα΄. Δυσαρεστεῖται δὲ αὐτῇ ὁ Σπόρος εὐλόγως διὰ <note type="footnote"
+                                >1. ὑπὸ νικοστράτου B νικοδήμου ΑΒ3, νικομήδου Β1 Το, corr. S 5. τὸ
+                                ΑΒ Γ&#8736; AS, coniunx. B καὶ add. Το auctore Co 6. ἡ add. Hu 9.
+                                τῶι B A Το, τὸ β Β, τῷ et τὸ β Paris. 2368 S σημεῖον φέρον ἐν ὧι ΑBS
+                                , corr. Το κατὰ τῆς ΒΑ To pro κατὰ τῆς Β 10. συνακολουθεῖ τῶι AS,
+                                συνακολουθεῖ τὸ Β, corr. Sca Το καὶ add. Το κινουμένης ΑΒ3S, corr.
+                                B1 12. περιφέρειαν add. Το auctore Co 13. παροδευέτω Hu, /////ευέτω
+                                A (sed initio vestigia litterarum παρ comparent), . . . . .ευέτω
+                                Β1S, παραλευέτω Β3, παραδεβέτω e “cod. Vat.” affert alque inde
+                                παραβαινέτω scribit Το 14. δῆλον] δὴ vel δηλονότι coni. Hu εκατερα
+                                A, ἑκατέρα B, corr. S 20. ἣ add. Hu χρειῶδες ABS, corr. To auctore
+                                Co 22, 23. πρὸς τὴν —</note>
+                            <pb n="254"/> ταῦτα. πρῶτον μὲν γάρ πρὸς ὃ δοκεῖ χρειώδης εἶναι πρᾶγμα,
+                            τοῦτʼ ἐν ὑποθέσει λαμβάνει. πῶς γὰρ δυνατόν, δύο σημείων ἀρξαμένων ἀπὸ
+                            τοῦ Β κινεῖσθαι, τὸ μὲν κατʼ εὐθείας ἐπὶ τὸ Α, τὸ δὲ κατὰ περιφερείας
+                            ἐπὶ τὸ &#8736; ἐν ἴσῳ χρόνῳ συναποκαταστῆσαι μή πρότερον τὸν λόγον τῆς
+                            ΑB εὐθείας <lb n="5"/> πρὸς τὴν ΒΕ&#8736; περιφέρειαν ἐπιστάμενον; ἐν
+                            γὰρ τούτῳ τῷ λόγῳ καὶ τά τάχη τῶν κινήσεων ἀνάγκη εἶναι. ἐπεὶ πῶς οἷόν
+                            τε συναποκαταστῆναι τάχεσιν ἀκρίτοις χρώμενα, πλὴν εἶ μὴ ἂν κατὰ τύχην
+                            ποτέ συμβῇ; τοῦτο δὲ πῶς οὐκ ἀλογον; ἔπειτα δὲ τύ πέρας αὐτῆς ᾧ χρῶνται
+                            πρὸς τὸν τετραγμωνισμὸν <lb n="10"/> τοῦ κύκλου, τουτέστιν καθʼ ὃ τέμνει
+                            σημεῖον τὴν Α&#8736; εὐθεῖαν, οὐχ εὑρίσκεται. νοείσθω δὲ ἐπὶ τῆς
+                            προκειμένης τὰ λεγόμενα καταγραφῆς ὁπόταν χὰρ αἱ ΓΒ ΒΑ φερόμεναι
+                            συναποκατασταθῶσιν, ἐφαρμόσουσιν τῇ Α&#8736; καὶ τομὴν οὐκέτι ποιήσουσιν
+                            ἐν ἀλλήλαις· παύεται γὰρ ἡ τομὴ <lb n="15"/> πρὸ τῆς ἐπὶ τὴν Α&#8736;
+                            ἐφαρμογῆς ἥπερ τομὴ πέρας αὖ ἐγένετο τῆς γραμμῆς, καθʼ ὃ τῇ Α&#8736;
+                            εὐθείᾳ συνέπιπτεν. πλὴν εἰ μὴ λέγοι τις ἐπινοεῖσθαι προσεκβαλλομένην τὴν
+                            γραμμήν, ὡς ὑποτιθέμεθα τὰς εὐθείας, ἕως τῆς Α&#8736;· τοῦτο δʼ οὐχ
+                            ἕπεται ταῖς ὑποκειμέναις ἀρχαῖς, ἀλλʼ ὡς ἂν ληφθείη <lb n="20"/> τὸ Η
+                            σημεῖον προειλημμένου τοῦ τῆς περιφερείας πρὸς τὴν εὐθεῖαν λόγου. χωρὶς
+                            δέ τοῦ δοθῆναι τὸν λόγον τοῦτον οὐ χρὴ τῇ τῶν εὑρόντων ἀνδρῶν δόξῃ
+                            πιστεύοντας παραδέχεσθαι τὴν γραμμήν μηχανικωτέραν πως οὖσαν
+                                <del>καὶ</del>
+                            <note type="footnote">2. post δυνατὸν add. φη ησὶ Το (inquit Co) 4. ἐπὶ
+                                τὸ &#8736;Ε Η ἴσωι A, ἐπὶ τὸ θεη ἴσῳ Β, corr, S 5. συναποκαταστῆναι
+                                ABS, corr. Hu τὸν λόγον S, τόλον et initio superscr. ὸν A (prima
+                                manu), unde τὸ ὅλον B et Torelli “cod. Vat.ʼʼ 6. 7. ἐν γὰρ τῷ αὐτῷ
+                                λόγῳ coni. Hu 7. ἀνάγκη εἶναι Hu, ἀναγκαῖον ΑΒS, ἀναγκῖον εἶναι To
+                                (omisso- posthac ἐπεὶ) 7. 8. ἐπει πως οιονται (sine acc.) A, πῶς
+                                οἴονται γὰρ Το, corr, ΒS 8, συναποκαταστῆσαι coni. Hu ἀκράτοις To
+                                invitis ABS χρώμενα ΑΒ, χρώμεθα S. χρώμενον coni. Hu 9. ἂν del. To
+                                (probat ac συμβαίη coni. Hu) ποτὲ Τo pro νότε 13. γὰρ add. Hu 14.
+                                τὴν Α&#8736; ABS, ἐπὶ τὴν Α&#8736; Το corr. Hu 16. πρὸ Το auctore Co
+                                pro πρὸς αὐ Hu pro ἂν 19. ὐπο τε θέμεθα A, corr. ΒS 20. ἀλλʼ ὡς δʼ
+                                ἂν AB To, ἄλλως δʼ ἂν S, corr. Hu 21. 22. προ- ελήφ θαι δεῖ τὸν —
+                                λόγον voluit Co cum vertit: sed utcumque sumatur</note>
+                            <pb n="256"/> εἰς πολλὰ προβλήματα χρησιμεύουσαν τοῖς
+                                <del>μηχανικοῖς.</del> ἀλλά πρότερον παραδεκτέον ἐστὶ τὸ δι᾿ αὐτῆς
+                            δεικνύμενον πρόθλημα.</p>
+                    </div>
+
+                    <div type="textpart" subtype="chapter" n="47">
+                        <p>47 Τετραγώνου γάρ ὄντος τοῦ ΑΒΓ&#8736; καὶ τῆς μέν περὶ τὲ κέντρον <lb
+                                n="5"/> τὸ Γ περιφερείας τῆς ΒΕ&#8736;, τῆς δέ ΒΗΘ τετραγωνιζούσης
+                            γινομένῃς, ὡς προείρηται, δείκνυται, ὡς ἡ &#8736;ΕΒ περιφέρεια πρὸς τὴν
+                            ΒΓ εὐθεῖαν, οὕτως ἡ ΒΓ πρὸς <lb n="10"/> τὴν ΓΘ εὐθεῖαν. εἰ γὰρ μὴ
+                            ἔσκιμ, ἤτοι πρὸς μείζονα ἔσται τῆς ΓΘ ἢ πρὸς ἐλάσσονα.</p>
+                    </div>
+
+                    <div type="textpart" subtype="chapter" n="48">
+                        <p>48 Ἔστω πρότερον, εἰ δυνατόν, πρὸς μείζονα τὴν ΓΚ, καὶ περὶ κέντρον τό Γ
+                            περιφέρεια ἡ ΖΗΚ γεγράφθω τέμνουσα <lb n="15"/> τήν γραμμὴν κατὰ τὸ Η,
+                            καὶ κάθετος ἡ ΗΛ, καὶ ἐπιζευχθεῖσα ἡ ΓΗ ἐκβεβλήσθω ἐπὶ τὸ Ε. ἐπεὶ οὖν
+                            ἐστιν ὡς ἡ &#8736;ΕΒ περιφέρεια πρὸς τὴν ΒΓ εὐθεῖαν, οὕτως ἡ ΒΓ, <lb
+                                n="20"/> τουτέστιν ἡ Γ&#8736;, πρὸς τὴν ΓΚ, ὡς δὲ ἡ Γ&#8736; πρὸς
+                            τὴν ΓΚ, ἡ ΒΕ&#8736; περιφέρεια πρὸς τὴν ΖΗΚ περιφέρειαν (ὡς γὰρ ἡ
+                            διάμετρος τοῦ κύκλου πρὸς τὴν διάμετρον, ἡ περιφέρεια <lb n="25"/> τοῦ
+                            κύκλου πρὸς τὴν περιφέρειαν), φανερὸν ὅτι ἴση ἐστὶν ἡ ΖΗΚ περιφέρεια τῇ
+                            ΒΓ εὐθείᾳ. καὶ ἐπειδὴ διὰ τὸ σύμπτωμα τῆς γραμμῆς ἐστιν ὡς ἡ ΒΕ&#8736;
+                            περιφέρεια πρὸς τὴν Ε&#8736;, οὕτως ἡ ΒΓ πρὸς τὴν ΗΛ, καὶ ὡς ἦρ ἡ ΖΗΚ
+                            πρὸς τὴν ΗΚ περιφέρειαν , οὕτως ἡ ΒΓ εὐθεῖα πρὸς τὴν <lb n="30"/> ΗΛ.
+                            καὶ ἐδείχθη ἴση ἡ ΖΗΚ περιφέρεια τῇ ΒΓ εὐθείᾳ· ἴση ἄρα καὶ ἡ ΗΚ
+                            περιφέρεια τῇ ΗΛ εὐθείᾳ, ὅπερ ἄτοπον. οὐκ ἄρα ἐστὶν ὡς ἡ ΒΕ&#8736;
+                            περιφέρεια πρὸς τὴν ΒΓ εὐθεῖαν, οὕτως ἡ ΒΓ πρὸς μείζονα τῆς ΓΘ.</p>
+                    </div>
+
+                    <div type="textpart" subtype="chapter" n="49">
+                        <p>49 λβ΄. Λέγω δέ ὅτι οὐδέ πρὸς ἐλάσσονα. εἰ γὰρ δυνατόν, <lb n="35"/> ἔστω
+                            πρὸς τὴν ΚΓ, καὶ περὶ κέντρον τὸ Γ περιφέρεια <pb n="258"/> γεγράφθω ἡ
+                            ΖΜΚ, καὶ πρὸς ὀρθὰς τῇ Γ&#8736; ἡ ΚΗ τέμνουσα τὴν τετραγωνίζουσαν κατὰ
+                            τὸ Η, καὶ ἐπιζευχθεῖσα ἡ ΓΗ ἐκβεβλήσθω ἐπὶ τὸ Ε. ὁμοίως δὴ τοῖς
+                            προγεγραμμένοις δείξομεν καὶ τὴν ΖΜΚ περιφέρειαν τῇ ΒΓ εὐθείᾳ ἴσην , καὶ
+                            ὡς τὴν ΒΕ&#8736; περιφέρειαν πρὸς τὴν Ε&#8736; τουτἐστιν <lb n="5"/> ὡς
+                            τὴν ΖΜΚ πρὸς τὴν ΜΚ , πὕτως τὴν ΒΓ εὐθεῖαν πρὸς τὴν ΗΚ. ἐξ ὧν φανερὸν
+                            ὅτι ἴση ἔσται ἡ ΜΚ περιφέρεια τῇ ΚΗ εὐθείᾳ , ὅπερ ἄτοπον. οὖκ ἄρα ἔσται
+                            ὡς ἧ ΒΕ&#8736; περιφέρεια πρὸς τὴν ΒΓ ἐθεῖαν, οὕτως ἡ ΒΓ πρὸς ἐλάσσονα
+                            τῆς ΓΘ. ἐδείχθη δέ ὅτι οὐδὲ πρὸς μείζονα· <lb n="10"/> πρὸς αὐτὴν ἄρα
+                            τὴν ΓΘ.</p>
+                    </div>
+
+                    <div type="textpart" subtype="chapter" n="50">
+                        <p>50 Ἔστι δὲ καὶ τοῦτο φανερὸν ὅτι ἡ τῶν ΘΓ ΓΒ εὐθειῶν τρίτη ἀνάλογον
+                            λαμβανομένη εὐθεῖα ἴση ἔσται τῇ ΒΕ&#8736; περιφερείᾳ, καὶ ἡ τετραπλασίων
+                            αὐτῆς τῇ τοῦ ὅλου κύκλου περιφερείᾳ. εὑρημένης δέ τῇ τοῦ κύκλου
+                            περιφερείᾳ ἴσης <lb n="15"/> εὐθείας πρόδηλον ὡς δὴ καὶ αὐτῷ τῷ κύκλῳ
+                            ῥᾴδιον ἴσον τετράγωνον συστήσασθαι· τὸ γάρ ὑπὸ τῆς περιμέτρου τοῦ κύκλου
+                            καὶ τῆς ἐκ τοῦ κέντρου διπλάσιόν ἐστι τοῦ κύκλου, ὡς Ἀρχιμήδης
+                            ἀπέδειξεν.</p>
+                    </div>
+</div></div></body></text>
+</TEI>

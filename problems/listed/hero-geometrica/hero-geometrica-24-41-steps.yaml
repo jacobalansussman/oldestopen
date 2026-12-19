@@ -1,0 +1,32 @@
+id: "hero-geometrica-24-41-steps"
+title: "Working: Circle of diameter 28, circumference 88, area 616: an eighth sector is 14 x 11 / 2 = 77, and 8 x 77 …"
+statement: "Each of these steps, as the text states it, holds: (1) 1/2 x Durchmesser = 14 [28/2 = 14] (24.41); (2) 14 x 11 = 154 [14*11 = 154] (24.41); (3) 1/2 x 154 = 77 [154/2 = 77] (24.41); (4) 8 x 77 = 616 [8*77 = 616] (24.41); (5) 154 x 88 = 13552 [154*88 = 13552] (24.42); (6) 1/7 x 13552 = 1936 [13552/7 = 1936] (24.42); (7) V1936 = 44 [sqrt(1936) = 44] (24.42)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "24.41-42 (p. 442)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 24.41-42 (p. 442). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Es sei ein Kreis, dessen Durchmesser\n  —= 28 Fuß, der Umkreis — 88 Fuß, der\n  20 Flächeninhalt  =  616  Fuß  [siehe die\n  Methode der Kreisberechnung in der vor-\n  hergehenden Darstellung]; du willst dar-\n  aus ein Achtelsektor**) entnehmen. Ich\n  mache so: 5 >< Durchmesser — 14 Fuß,\n  35 14><11= 154 Fuß, 12« 154— 77 Fuß.\n  8><77 = 616 Fuß; was zu finden war.\n  Eine Methode, wenn du aus dem\n  Flächeninhalt eines Kreises dessen Um-\n  kreis finden willst. Mache so: wenn der\n  so Flächeninhalt = 154 Fuß, nimmst du\n  151 2« 88 — 13552 Fuß; 4 >< 13552\n  — 1936 Fuß, Y1936 — 44 Fuß; es sei\n  der Umkreis = 44 Fuß.*)  Fig. 56."
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r173_steps_true)."
+  year: null
+  note: "Problem: Circle of diameter 28, circumference 88, area 616: an eighth sector is 14 x 11 / 2 = 77, and 8 x 77 = 616; from area 154 the circumference is root of 154 x 88 / 7 = 1936, i.e. 44."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r173_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r173_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

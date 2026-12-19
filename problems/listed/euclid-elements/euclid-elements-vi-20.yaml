@@ -1,0 +1,36 @@
+id: euclid-elements-vi-20
+title: Do similar polygons divide into similar triangles in the ratio of the wholes, and are they in the duplicate ratio of corresponding sides?
+statement: "For a convex polygon P0..P(n-1) (n>=3, fan triangles P0 Pi Pi+1 non-degenerate) and its image under a similarity f: each fan triangle is similar to its image and in the same area ratio as the polygons, and the polygons' areas are in the squared ratio of the sides P0P1."
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: Composition date of the text (catalog euclid-elements). Proclus (In Euclidem 68.6-20 Friedlein) places Euclid in the time of Ptolemy I (reigned 306-283 BCE), after Plato's pupils and before Archimedes, who cites him. The usual date for the Elements is therefore c. 300 BCE; the range allows for uncertainty about Euclid's working life.
+source:
+  text: euclid-elements
+  author: Euclid
+  work: Euclid, Elements (Books I-XIII)
+  locus: Heiberg VI.20
+  citation: "Euclid, Elements (Books I-XIII), Heiberg VI.20. Edition named in the catalog: Heiberg, J. L. (ed.) Euclidis Elementa. Euclidis opera omnia vols. I-V. Leipzig: Teubner, 1883-1888."
+  witness: The 3rd-century BCE Elephantine ostraca in Berlin (catalogued separately as elephantine-geometrical-ostraca) work exercises connected with Book XIII. Papyrus fragments of the text itself survive from the Roman period, e.g. P.Oxy. I 29 (enunciation of II.5 with figure). The oldest complete manuscripts are Oxford, Bodleian Library, MS D'Orville 301 (copied in 888 CE) and Vatican, Vat. gr. 190 (9th-10th century), the latter the only major witness to the text before Theon of Alexandria's 4th-century recension.
+  original: |-
+    τὰ ὅμοια πολύγωνα εἴς τε ὅμοια τρίγωνα διαιρεῖται
+    καὶ εἰς ἴσα τὸ πλῆθος καὶ ὁμόλογα τοῖς ὅλοις, καὶ τὸ
+    πολύγωνον πρὸς τὸ πολύγωνον διπλασίονα λόγον ἔχει
+    ἤπερ ἡ ὁμόλογος πλευρὰ πρὸς τὴν ὁμόλογον πλευράν.
+  translation: Similar polygons are divided into similar triangles, and into triangles equal in number and in the same ratio as the wholes, and the polygon has to the polygon a ratio duplicate of that which the corresponding side has to the corresponding side.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Euclid, Elements (Books I-XIII), Heiberg VI.20). Checked in Lean (OldestOpen.Listed.r2u06.c24_true).
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r2u06.c24
+  resolution: OldestOpen.Listed.r2u06.c24_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Polygon region taken as the convex hull of its vertices (Euclid's figure is convex); both have n-2 triangles by construction. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main measured the convex hull of an arbitrary vertex list, which is not the polygon when it is non-convex (R11); added convexity. Same content as blind now, but map vs index-wise similarity conversion is heavy. A fresh independent statement is still needed."

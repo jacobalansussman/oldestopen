@@ -1,0 +1,32 @@
+id: "hero-geometrica-13-3-steps"
+title: "Working: Rhombus with side 25, diagonals 30 and 40: area 15 x 40 = 600 = 300 modii; cut along each diagonal …"
+statement: "Each of these steps, as the text states it, holds: (1) 15 x 40 = 600 [30/2*40 = 600] (13.3); (2) 1/2 x 600 = 300 [600/2 = 300] (13.3); (3) 625 - 225 = 400 [625 - 15*15 = 400] (13.4); (4) V400 = 20 [sqrt(400) = 20] (13.4); (5) 20 x 15 = 300 [20*15 = 300] (13.4); (6) 625 - 400 = 225 [625 - 20*20 = 225] (13.5); (7) V225 = 15 [sqrt(225) = 15] (13.5); (8) 15 x 20 = 300 [15*20 = 300] (13.5)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "13.3-6 (p. 270-272)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 13.3-6 (p. 270-272). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Eine andere Figur einer Rhombe, in der jede Seite —\n:9 25 Schoinien, der eine Durchmesser — 30 Schoinien, der\n  andere — 40 Schoinien.  >> 30 — 15; 15 x 40 = 600; |\n  und es ist der Flücheninhalt der Rhombe — 600 Schoinien.\n  i x 600 = 300; und er ist 300 Modien Land.\n  Eine solche Figur einer Rhombe geschnitten nach dem\ni5 einen Durchmesser, dessen Zahl — 30 Schoinien, bildet 2\n  gleichschenklige spitzwinklige Dreiecke, nach demjenigen\n  Durchmesser aber, dessen Zahl — 40 Schoinien, bildet sie\n  zwei stumpfwinklige Dreiecke. Die Grundlinie eines jeden\n\n\n  2 ówwyoviov] A, ówwyóvov C.  6 n] A, óxvO C.\n  9 &Aiog] eras. C.  Al zs] A, om. M:  12 duayo C.  18 &orl]\n  CO, Eoraı A.  Nuioswg Toü] A, …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r081_steps_true)."
+  year: null
+  note: "Problem: Rhombus with side 25, diagonals 30 and 40: area 15 x 40 = 600 = 300 modii; cut along each diagonal into two triangles of 300 each (heights 20 and 15)."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r081_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r081_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

@@ -1,0 +1,50 @@
+id: menelaus-sphaerica-i-27
+title: If two sides make a semicircle, do arcs from their vertex making equal angles with them cut off equal pieces of the third side, and conversely?
+statement: "In a spherical triangle ABΓ with AB + BΓ a semicircle, for two distinct points Δ ≠ E inside the arc AΓ: angle ABΔ = angle EBΓ iff AΔ = EΓ, and in either case BΔ + BE is a semicircle."
+kind: yes-no
+date:
+  earliest: 80
+  latest: 130
+  note: Composition date of the text (catalog menelaus-sphaerica). Ptolemy (Almagest VII.3) reports Menelaus's star observations at Rome in the first year of Trajan (98 CE), and Plutarch makes him a speaker in De facie (ch. 17). The Sphaerica is dated by this floruit.
+source:
+  text: menelaus-sphaerica
+  author: Menelaus of Alexandria
+  work: Menelaus of Alexandria, Sphaerica
+  locus: I.27, p.33
+  citation: "Menelaus of Alexandria, Sphaerica, I.27, p.33. Edition named in the catalog: Maurolico, F. (ed.) Latin version of Menelaus's Sphaerica, published with Theodosius's Sphaerica. Messina, 1558. Read in halley-costard-1758-menelai-sphaericorum-libri-iii.pdf.txt."
+  witness: The Greek is lost. Pappus (Collection VI, p. 476.16 Hultsch, c. 300-320 CE) cites the Sphaerica for the term 'trilateral'. The Arabic translation (apparently by Ishaq ibn Hunayn, d. 910) survives in several versions, including the recension of Abu Nasr Mansur ibn Iraq made in 1007-08 CE (Leiden manuscript 930); Gerard of Cremona's Latin version is in manuscripts of the 13th-15th centuries, and there is a Hebrew version by Jacob ben Machir (c. 1273).
+  original: |-
+    δὲ trianguli Spharici duo latera ftmul fumpta aqualia fus-
+
+    E dude & ab angulo [ub aiio content cadant
+    in latus reliquum duo alit arcus, cum priorgbus lateribus
+    equales angulos. continentes: abjcindent bi arcus à re-
+    quo latere portiones equales. Et é contra, fi arcus
+    in latus rels cadentes. abfciderint ab eodem duos
+
+    - arcus equales: continebunt cum lateribus femictrculo
+    «qualibus angulos equales, arcufque ipf in utreque
+    cafu erunt. femicirculo equales.
+
+    In triangulo Spharico ABT fint arcus AB, BT fimul fumpti
+    «quales femicirculo,& de punéto B prodeant ad arcum AT duo
+    arcus circulorum magnorum B Δ, BE, qui contineant cum ipfis
+    AB, BT angulos zquales ABA, EBL’: dico quod AA zqualis
+
+    eft ipfi …
+  translation: If two sides of a spherical triangle taken together are equal to a semicircle, and from the angle contained by them two arcs fall on the remaining side containing equal angles with the former sides, they cut off equal portions of the remaining side. Conversely, if they cut off equal arcs, they contain equal angles with the sides; and the arcs themselves in either case are together equal to a semicircle.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved in the text itself (Menelaus of Alexandria, Sphaerica, I.27, p.33).
+  year: null
+  note: Stated in Lean; not yet proved in Lean.
+lean:
+  statement: OldestOpen.Listed.r4u07.c17
+  resolution: null
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. True (the map Δ ↦ its mirror under swapping A, Γ); not proved in Lean. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main allowed Δ = E (then it says I.26); 'two other arcs' are two distinct arcs, so Δ ≠ E added (R1). The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r4u07.Fid.c17_equiv)."

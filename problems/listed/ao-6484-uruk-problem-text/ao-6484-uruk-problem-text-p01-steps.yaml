@@ -1,0 +1,32 @@
+id: "ao-6484-uruk-problem-text-p01-steps"
+title: "Working: Sum the doubling series from 1 to the 10th term (1, 2, 4, ... 8,32): take 1 from 8,32, add the …"
+statement: "Each of these steps, as the text states it, holds: (1) 8.[32] [2^9 = 512] (obv. 1); (2) 1 TA 8.32 LA2-ma re-hi 8.31 [512 - 1 = 511] (obv. 1-2); (3) 8.31 a-na 8.32 TAB-ma 7.03 [511 + 512 = 1023] (obv. 2)."
+kind: "yes-no"
+date:
+  earliest: -305
+  latest: -64
+  note: "Composition date of the text (catalog ao-6484-uruk-problem-text). Seleucid period; the Louvre dates the tablet to the first half of the 2nd century BCE. The problems may have been copied or adapted from older material, but no older witness is known."
+source:
+  text: "ao-6484-uruk-problem-text"
+  author: null
+  work: "AO 6484, Seleucid problem text from Uruk"
+  locus: "obv. 1-2"
+  citation: "AO 6484, Seleucid problem text from Uruk, obv. 1-2. Edition named in the catalog: Thureau-Dangin, F. Tablettes d'Uruk à l'usage des prêtres du temple d'Anu au temps des Séleucides. Textes cunéiformes du Louvre 6. Paris: Geuthner, 1922, no. 33 (copy)."
+  witness: "The tablet itself."
+  original: "o 1. ⸢TA 1 EN 10 ša₂⸣ a-na 2-ma BAL{it} ⸢GAR.GAR-ma 8⸣.[32 : 1 TA 8.32 LA₂-ma]\no 2. re-ḫi 8.31 : 8.31 a-na 8.32 TAB-ma 7.⸢03⸣ [...]"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.Ao6484UrukProblemText.r001_steps_true)."
+  year: null
+  note: "Problem: Sum the doubling series from 1 to the 10th term (1, 2, 4, ... 8,32): take 1 from 8,32, add the remainder 8,31 to 8,32, giving 17,03."
+lean:
+  statement: "OldestOpen.Calc.Ao6484UrukProblemText.r001_steps"
+  resolution: "OldestOpen.Calc.Ao6484UrukProblemText.r001_steps_true"
+  fidelity: "unchecked"
+  reading: "restored"
+other_formalizations: []
+notes: "transliteration has 7.03 for the sum, translation 17 03 Flags on this record: transliteration and translation disagree. Listed by one reader in December 2026; the attribution and the status have not been checked independently."

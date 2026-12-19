@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+
+    <title xml:lang="grc">Μάρκελλος</title>
+<author>Plutarch</author>
+<editor>Bernadotte Perrin</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+    <name>Bridget Almas</name>
+    <name>Lisa Cerrato</name>
+    <name>Rashmi Singhal</name>
+</respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+    <date type="release" when="2010-10-22">Perseus 4.0</date>
+    <idno type="filename">tlg0007.tlg022.perseus-grc2.xml</idno>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+
+<monogr>
+<author>Plutarch</author>
+<title>Plutarch's Lives</title>
+    <editor>Bernadotte Perrin</editor>
+<imprint>
+<pubPlace>Cambridge, MA</pubPlace>
+<publisher>Harvard University Press</publisher>
+<pubPlace>London</pubPlace>
+<publisher>William Heinemann Ltd.</publisher>
+<date>1917</date>
+</imprint>
+<biblScope unit="volume">5</biblScope>
+</monogr>
+    <series>
+        <title>Loeb Classical Library</title>
+    </series>
+    <ref target="https://archive.org/details/plutarchslives05plut/page/436/mode/2up">Internet Archive</ref>
+</biblStruct>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+    <quotation marks="none"/>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+    <refsDecl n="CTS">
+        <cRefPattern n="section"
+            matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p>
+        </cRefPattern>
+        <cRefPattern n="chapter"
+            matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts chapter.</p>
+        </cRefPattern>
+    </refsDecl>
+    <refsDecl>
+        <refState unit="chapter" delim="."/>
+        <refState unit="section"/>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+    <change when="2018-02-20" who="Lisa Cerrato">EpiDoc and CTS file conversion work</change>
+    <change when="2010-03-01" who="RS">tagged and parsed</change>
+</revisionDesc>
+</teiHeader>
+<!-- Excerpt for Oldest Open (plato-mathematical-testimonia): Plutarch, Life of Marcellus 14 (Greek text of B. Perrin, Plutarch's Lives vol. V, Loeb Classical Library, London and Cambridge, MA, 1917), copied verbatim from canonical-greekLit data/tlg0007/tlg022/tlg0007.tlg022.perseus-grc2.xml. At 14.5-6 Plutarch says that the art of mechanics was started by Eudoxus and Archytas, who solved by mechanical constructions problems such as the finding of two mean proportionals, and that Plato was indignant and protested that they were destroying the good of geometry, so that mechanics was separated from geometry; 14.7-9 concern Archimedes and Hiero. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 99, 100 and 101 and their closing tags were added; the whole of chapter 14 (source lines 177-186, which open and close its div) is copied verbatim. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2">
+    <div n="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 177-186 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2" n="14">
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="1"><p>τότε δʼ ἐν Σικελίᾳ πρῶτον μὲν ἀδικηθεὶς ὑπὸ Ἱπποκράτους στρατηγοῦ στρατηγοῦ, ὃς Καρχηδονίοις χαριζόμενος καὶ τυραννίδα κτώμενος αὑτῷ πολλοὺς διέφθειρε Ῥωμαίων πρὸς Λεοντίνοις, εἷλε<note anchored="true" place="inline" resp="editor" xml:lang="eng"><foreign xml:lang="grc">εἷλε</foreign> with Reiske and Coraës: <gap reason="lost"/> <foreign xml:lang="grc">καὶ εἷλε</foreign>, the lacuna to be filled from Livy xxiv. 30, 1.</note> τὴν τῶν Λεοντίνων πόλιν κατὰ κράτος, καὶ Λεοντίνους μὲν οὐκ ἠδίκησε, τῶν δὲ αὐτομόλων ὅσους ἔλαβε μαστιγώσας ἀπέκτεινε.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="2"><p>τοῦ δʼ Ἱπποκράτους πρῶτον μὲν λόγον εἰς τὰς Συρακούσας προπέμψαντος ὡς Λεοντίνους ἡβηδὸν ἀποσφάττει Μάρκελλος, ἔπειτα δὲ τεταραγμένοις ἐπιπεσόντος καὶ τὴν πόλιν καταλαβόντος, ἄρας Μάρκελλος τῷ στρατῷ παντὶ πρὸς τὰς Συρακούσας ἐχώρει. καὶ καταστρατοπεδεύσας πλησίον εἰσέπεμψε μὲν πρέσβεις περὶ τῶν ἐν Λεοντίνοις διδάξοντας, ὡς δὲ οὐδὲν ἦν ὄφελος μὴ πειθομένων Συρακουσίων (ἐκράτουν γὰρ οἱ περὶ τὸν Ἱπποκράτην), </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="3"><p>προσβολὰς ἐποιεῖτο κατὰ γῆν ἅμα <pb n="p.470"/> καὶ κατὰ θάλατταν, Ἀππίου μὲν τὸν πεζὸν ἐπάγοντος στρατόν, αὐτὸς δὲ πεντήρεις ἔχων ἑξήκοντα παντοδαπῶν ὅπλων καὶ βελῶν πλήρεις, ὑπὲρ δὲ μεγάλου ζεύγματος νεῶν ὀκτὼ πρὸς ἀλλήλας συνδεδεμένων μηχανὴν ἄρας ἐπέπλει πρὸς τὸ τεῖχος, τῷ πλήθει καὶ τῇ λαμπρότητι τῆς παρασκευῆς καὶ τῇ δόξῃ τῇ περὶ αὑτὸν πεποιθώς· ἧς ἄρα λόγος οὐδεὶς ἦν Ἀρχιμήδει καὶ τοῖς Ἀρχιμήδους μηχανήμασιν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="4"><p>ὧν ὡς μὲν ἔργον ἄξιον σπουδῆς οὐδὲν ὁ ἀνὴρ προὔθετο, γεωμετρίας δὲ παιζούσης ἐγεγόνει πάρεργα τὰ πλεῖστα, πρότερον φιλοτιμηθέντος Ἱέρωνος τοῦ βασιλέως καὶ πείσαντος Ἀρχιμήδη τρέψαι τι τῆς τέχνης ἀπὸ τῶν νοητῶν ἐπὶ τὰ σωματικά καὶ τὸν λόγον ἁμῶς γέ πως διʼ αἰσθήσεως μίξαντα ταῖς χρείαις ἐμφανέστερον καταστῆσαι τοῖς πολλοῖς.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="5"><p>τὴν γὰρ ἀγαπωμένην ταύτην καὶ περιβόητον ὀργανικὴν ἤρξαντο μὲν κινεῖν οἱ περὶ Εὔδοξον καὶ Ἀρχύταν, ποικίλλοντες τῷ γλαφυρῷ γεωμετρίαν, καὶ λογικῆς καὶ γραμμικῆς ἀποδείξεως οὐκ εὐποροῦντα προβλήματα διʼ αἰσθητῶν καὶ ὀργανικῶν παραδειγμάτων ὑπερείδοντες, ὡς τὸ περὶ δύο μέσας ἀνὰ λόγον πρόβλημα καὶ στοιχεῖον ἐπὶ πολ λὰ τῶν γραφομένων ἀναγκαῖον εἰς ὀργανικὰς ἐξῆγον ἀμφότεροι κατασκευάς, μεσογράφους τινὰς ἀπὸ καμπύλων γραμμῶν καὶ τμημάτων μεθαρμόζοντες· </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="6"><p>ἐπεὶ δὲ Πλάτων ἠγανάκτησε καὶ διετείνατο πρὸς αὐτούς ὡς ἀπολλύντας καὶ διαφθείροντας τὸ γεωμετρίας ἀγαθόν, ἀπὸ τῶν ἀσωμάτων <pb n="p.472"/> καὶ νοητῶν ἀποδιδρασκούσης ἐπὶ τὰ αἰσθητά, καὶ προσχρωμένης αὖθις αὖ σώμασι πολλῆς καὶ φορτικῆς βαναυσουργίας δεομένοις, οὕτω διεκρίθη γεωμετρίας ἐκπεσοῦσα μηχανική, καὶ περιορωμένη πολὺν χρόνον ὑπὸ φιλοσοφίας μία τῶν στρατιωτίδων τεχνῶν ἐγεγόνει.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="7"><p>καὶ μέντοι καὶ Ἀρχιμήδης, Ἱέρωνι τῷ βασιλεῖ συγγενὴς ὢν καὶ φίλος, ἔγραψεν ὡς τῇ δοθείσῃ δυνάμει τὸ δοθὲν βάρος κινῆσαι δυνατόν ἐστι· <pb n="paris.1624.306"/> καὶ νεανιευσάμενος, ὥς φασι, ῥώμῃ τῆς ἀποδείξεως εἶπεν ὡς, εἰ γῆν εἶχεν ἑτέραν, ἐκίνησεν ἂν ταύτην μεταβὰς εἰς ἐκείνην.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="8"><p>θαυμάσαντος δὲ τοῦ Ἱέρωνος, καὶ δεηθέντος εἰς ἔργον ἐξαγαγεῖν τὸ πρόβλημα καὶ δεῖξαί τι τῶν μεγάλων κινούμενον ὑπὸ σμικρᾶς δυνάμεως, ὁλκάδα τριάρμενον τῶν βασιλικῶν πόνῳ μεγάλῳ καὶ χειρὶ πολλῇ νεωλκηθεῖσαν, ἐμβαλὼν ἀνθρώπους τε πολλοὺς καὶ τὸν συνήθη φόρτον, αὐτὸς ἄπωθεν καθήμενος, οὐ μετὰ σπουδῆς, ἀλλὰ ἠρέμα τῇ χειρὶ σείων ἀρχήν τινα πολυσπάστου προσηγάγετο λείως καὶ ἀπταίστως καὶ ὥσπερ διὰ θαλάττης ἐπιθέουσαν.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg022.perseus-grc2:14" n="9"><p>ἐκπλαγεὶς οὖν ὁ βασιλεὺς καὶ συννοήσας τῆς τέχνης τὴν δύναμιν, ἔπεισε τὸν Ἀρχιμήδην ὅπως αὐτῷ τὰ μὲν ἀμυνομένῳ, τὰ δʼ ἐπιχειροῦντι μηχανήματα κατασκευάσῃ πρὸς πᾶσαν ἰδέαν πολιορκίας, οἷς αὐτὸς μὲν οὐκ ἐχρήσατο, τοῦ βίου τὸ πλεῖστον ἀπόλεμον καὶ πανηγυρικὸν βιώσας, τότε δʼ ὑπῆρχε τοῖς Συρακουσίοις εἰς δέον ἡ παρασκευή καὶ μετὰ τῆς παρασκευῆς ὁ δημιουργός.<pb n="p.474"/></p></div></div> 
+</div>
+</body>
+</text>
+</TEI>

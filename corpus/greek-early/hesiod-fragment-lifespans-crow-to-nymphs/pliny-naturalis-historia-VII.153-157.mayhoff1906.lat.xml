@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naturalis Historia</title>
+        <author>Pliny the Elder</author>
+        <editor>Karl Friedrich Theodor Mayhoff</editor>
+       <sponsor>Perseus Project, Tufts University</sponsor>
+       <principal>Gregory Crane</principal>
+       <respStmt>
+        <persName>Annette Gessner</persName>
+        <orgName xml:lang="deu">Universität Leipzig</orgName>
+        <resp>Digital editor</resp>
+       </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Electronic edition</edition>
+        <!--<respStmt>
+          <resp>Postprocessing of TEI XML by</resp>
+          <name>Gregory Crane</name>
+        </respStmt>-->
+        <funder n="org:Google">Google Digital Humanities Awards Program</funder>
+      </editionStmt>
+      <publicationStmt>
+        <p>Unpublished electronic edition</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title>Naturalis Historia</title>
+            <author>Pliny the Elder</author>
+            <editor>Karl Friedrich Theodor Mayhoff</editor>
+            <imprint>
+              <pubPlace>Lipsiae</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1906</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+<encodingDesc>
+  <refsDecl n="CTS">
+    <cRefPattern n="chapter" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter</p>
+    </cRefPattern>
+    <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='edition']/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book</p>  
+    </cRefPattern>
+  </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2016-03-01" who="Annette Gessner">CTS and EpiDoc conversion of this new version of Mayhoff's Pliny, URN bumped</change>
+</revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (hesiod-fragment-lifespans-crow-to-nymphs): Pliny the Elder, Natural History VII.153-157 (book VII, chapter 48, first paragraph): 'Hesiodus, qui primus aliqua de hoc prodidit, fabulose, ut reor, multa hominum aevo praeferens, cornici novem nostras attribuit aetates, quadruplum eius cervis, id triplicatum corvis, et reliqua fabulosius in phoenice ac Nymphis' (153), followed by Pliny's examples of long lives. Latin text of K. Mayhoff (Leipzig: Teubner, 1906), with his apparatus as inline notes. Copied verbatim from PerseusDL canonical-latinLit data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml. The teiHeader above is the source's, unchanged. The opening tags of the enclosing elements (text, body, edition div, book div 7, chapter div 48) are copied from source lines 73, 74, 75, 18016 and 19872, and the matching closing tags were added, so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+  <text xml:lang="lat">
+    <body xml:base="urn:cts:latinLit:phi0978.phi001.perseus-lat2">
+      <div type="edition" xml:lang="lat">
+<div type="textpart" subtype="book" n="7">
+          <div type="textpart" subtype="chapter" n="48">
+<!-- source lines 19873-19930 -->
+            <p><milestone unit="section" n="153"/><note place="unspecified">Hesiod. fr. 163 Göttl. Auson. XXXII 1–9.—</note><milestone unit="paragraph" n="49" /> De spatio<note place="unspecified">desparatio <hi rend="bold">R.</hi> desper- <hi rend="bold">a.</hi> de spa////o <hi rend="bold">F</hi><hi rend="sup">1</hi></note> atque longinquitate vitae homiuum
+non locorum modo situs, verum e<add>t</add><add>t</add>emp<add>o</add>ra<note place="unspecified">et tempora
+<hi rend="italic">D coll. § 155.</hi> exempla <hi rend="italic">ll.v</hi></note> ac sua cuique
+sors nascendi incertum<note place="unspecified"><hi rend="italic">an</hi> incertum iudicium?</note> fecere. Hesiodus, qui primus
+aliqua de hoc prodidit, fabulose, ut reor, multa<note place="unspecified">mul-
+ta de <hi rend="italic">v</hi></note> hominum
+aevo <add>p</add>r<add>a</add>eferens<note place="unspecified">praeferens <hi rend="italic">ego.</hi> ref- <hi rend="italic">ll.v</hi></note>, cornici novem nostras attribuit aetates,
+quadruplum<note place="unspecified">quadrupum <hi rend="bold">F.</hi> -pe-
+dū <hi rend="bold">a</hi></note> eius cervis, id<note place="unspecified">in (<hi rend="italic">pro</hi> id) <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note> triplicatum corvis, et reliqua
+fabulosius in phoenice ac Nymphis.<milestone unit="section" n="154"/><note place="unspecified">Anacr. fr. 8 Bergk. Lucian. macrob. 10. Phlegon fr. 29 IV
+Mü.— (9–16) Val. M. VIII 13 ext. 5–7. Aug. CD XV 9. 12.
+Theopomp. fr. 69. Hellan. fr. 89. Damast. fr. 6. Ephor. fr. 24 Mü.
+Cens. DN 17, 3. Alex. Polyh. fr. 30 Mü. Xenoph. FHG III 209 n.
+- (p. 54, 1–5) Aug. CD XV 12. Sol. 1, 34. Plut. Numa 18 ext.
+Macrob. I 12, 2.</note> Anacreon poeta<note place="unspecified">in hoc nice <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> in poemate <hi rend="bold">F</hi><hi rend="sup">2</hi></note> Arganthonio
+<note place="unspecified">Arganthonio <hi rend="italic">B.</hi> -tonio <hi rend="italic">v.</hi> archant- <hi rend="bold">F</hi><hi rend="sup">2</hi>. arguant- (-uat- <hi rend="bold">R</hi>) <hi rend="italic">r</hi></note> Tartesiorum regi CL<note place="unspecified">CLII <hi rend="italic">Augustin.</hi></note> tribuit annos, Cinyrae Cypriorum
+ decem annis amplius, Aegimio<note place="unspecified">egemio <hi rend="bold">R.</hi> emigio <hi rend="bold">a</hi></note> CC, Theopompus
+Epimenidi Gnosio CLVII<note place="unspecified">CLVII
+<hi rend="italic">v</hi>(<hi rend="italic">D</hi>). cluih <hi rend="bold">D</hi><hi rend="sup">2</hi>. clui <hi rend="bold">D</hi><hi rend="sup">1</hi><hi rend="bold">F.</hi> duih <hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> CLIII <hi rend="italic">r H. cfr.§ 175 et Val.</hi></note>; Hellanicus quosdam in Aetolia
+Epiorum<note place="unspecified">aetolia ephiorum <hi rend="bold">F</hi><hi rend="sup">2</hi><hi rend="bold">R</hi><hi rend="sup">2</hi>.-liepio- <hi rend="bold">R</hi><hi rend="sup">1</hi>. etholie pio- <hi rend="bold">a</hi></note> gentis ducen<add>os</add><note place="unspecified">ducenos <hi rend="italic">ego.</hi> -ntos <hi rend="italic">v.</hi> -nta <hi rend="italic">ll.</hi> CC <hi rend="italic">H</hi></note> explere, cui adstipulatur Dama<add>s</add>tes<note place="unspecified">Damastes <hi rend="italic">G.</hi> -mi-
+ates <hi rend="italic">ll.v</hi></note>
+memorans Pictoreum<note place="unspecified">pictoreum <hi rend="bold">R</hi>(?)<hi rend="bold">E</hi><hi rend="sup">2</hi><hi rend="italic">v.</hi> -rum <hi rend="bold">E</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -rium <hi rend="bold">DF.</hi> Titor-
+mum <hi rend="italic">U 164</hi></note> ex his praecipuum corpore viribusque
+etiam CCC vixisse, Ephorus<note place="unspecified">uixiss&amp; ephorus <hi rend="bold">F</hi><hi rend="sup">1</hi>. -sse teph- <hi rend="bold">a</hi></note> Arcadum reges tricenis annis,
+<milestone unit="section" n="155?"/>Alexander Cornelius Dandonem<note place="unspecified">Can-
+donem <hi rend="bold">Fd</hi></note> quendam in Illyrico D<note place="unspecified">D <hi rend="italic">om.</hi><hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi></note>
+vixisse, Xenophon<note place="unspecified">nophon <hi rend="bold">F.</hi> -hom <hi rend="bold">a</hi></note> in peripl<add>o</add><note place="unspecified">in periplo <hi rend="italic">G.</hi>
+-iplu <hi rend="italic">D.</hi> -ip <hi rend="bold">F</hi><hi rend="sup">2</hi>. -etri//// <hi rend="bold">F</hi><hi rend="sup">1</hi>. -etriplu <hi rend="bold">EadTs.</hi>
+-etropu <hi rend="bold">R.</hi> Impetrim
+<hi rend="italic">C.</hi> -trim Pu <hi rend="italic">v</hi></note> Lutmiorum<note place="unspecified">lutmiorum <hi rend="italic">ll.S.</hi> lutinio- <hi rend="bold">ds</hi><hi rend="italic">v.</hi> Latinorumque <hi rend="italic">C.</hi>
+maritimorum (<hi rend="italic">om.</hi> insulae) <hi rend="italic">G.</hi> Thyniorum <hi rend="italic">H</hi><hi rend="sup">1</hi><hi rend="italic">coll. V 151.</hi> Tyrio-
+rum <hi rend="italic">H</hi><hi rend="sup">2</hi>. Latmiorum <hi rend="italic">Salm. e Val.</hi> Latriniorum <hi rend="italic">U coll. IV 97</hi></note> insulae<note place="unspecified">insule <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a.</hi> -ula <hi rend="bold">F</hi><hi rend="sup">2</hi></note> regem
+DC atque, ut parce mentitus, filium eius DCCC. quae omnia
+
+<pb xml:id="v.2.p.54"/>
+
+ inscitia temporum acciderunt. annum enim alii aestate<note place="unspecified">aestate unum <hi rend="italic">va.D</hi></note> 
+determinabant et alterum hieme, alii quadripertitis temporibus
+, sicut Arcades, quorum anni trimenstres fuere, quidam
+lunae senio, ut Aegyptii. itaque apud eos<note place="unspecified">eos aliqui et <hi rend="italic">va.D</hi></note> et singula<note place="unspecified">singuli <hi rend="bold">d</hi><hi rend="italic">D</hi></note> milia
+annorum vixisse produntur.<milestone unit="section" n="156"/><note place="unspecified">Herod. I 163. Cic. Cato 69. Cens. DN 17, 3.— Polyb. XXXVII 10, 1. Cic. Cato 13. Val. M. VIII 13 ext. 4. 1. 2. Cens. DN 15, 3.— (9) Liv. XXX 26, 7. Val. M. VIII 13, 3.4.— cfr.
+supra § 62. XI 223.</note> sed ut ad confessa transeamus,
+Arganthonium<note place="unspecified">arcanthonium <hi rend="bold">D.</hi>-toniū <hi rend="bold">a.</hi>-dorium <hi rend="bold">R.</hi> archantonium <hi rend="bold">Ed.</hi>
+-adonium <hi rend="bold">F.</hi><hi rend="italic">cfr. §154</hi></note> Gaditanum LXXX annis regnasse prope certum
+ est; putant quadragensimo coepisse. Masinissam LX
+annis regnasse indubitatum est, Gorgian<note place="unspecified">gorgoniam <hi rend="bold">R.</hi>-niani <hi rend="bold">a.</hi> gorg////an <hi rend="bold">F</hi><hi rend="sup">1</hi></note> Siculum CVIII vixisse
+. Q. Fabius Maximus LXIII<note place="unspecified">LXVI <hi rend="bold">F</hi><hi rend="sup">2</hi>. LX//// <hi rend="bold">F</hi><hi rend="sup">1</hi>. LXVIII <hi rend="bold">a</hi></note> annis augur fuit. M. Perpenna
+<note place="unspecified">perenna <hi rend="bold">F</hi><hi rend="sup">1</hi><hi rend="bold">a</hi> (<hi rend="italic">item 11</hi>). Perperna <hi rend="italic">S</hi></note> et nuper L. Volusius Saturninus omnium, quos in
+consulatu sententiam rogaverant, superstites fuere. Perpenna
+ septem reliquit ex iis<note place="unspecified">his <hi rend="bold">Fa</hi></note> quos censor legerat; vixit annos
+LXXXXVIII<note place="unspecified">LXXXXVIII (<hi rend="bold">D?</hi>)<hi rend="bold">R</hi><hi rend="italic">v.</hi> -VII <hi rend="bold">Eadz.</hi> LXXXVI/// <hi rend="bold">F</hi><hi rend="sup">1</hi>.-VIII <hi rend="bold">F</hi><hi rend="sup">2</hi></note>.<milestone unit="section" n="157"/><note place="unspecified">(16) Val. M. ib. 1. 2. 6.—</note> qua in re et illud adnotare succurrit, unum
+omnino quinquennium fuisse quo senator nullus moreretur,
+cum Flaccus et Albinus censores lustrum condidere, usque
+ad proximos censores, ab anno urbis DLXXVIIII<note place="unspecified">DLXXVIII <hi rend="bold">Ez.</hi>-V <hi rend="bold">a</hi></note>. M. Valerius
+Cor<add>vin</add>us<note place="unspecified">Coruinus <hi rend="italic">v e Val..</hi> cornelius <hi rend="italic">ll</hi></note> centum annos inplevit, cuius inter primum et
+sextum consulatum XLVI anni fuere. idem sella curuli
+semel ac viciens sedit, quotiens nemo alius. aequavit eius
+vitae spatia<note place="unspecified">spatium <hi rend="italic">va.S</hi></note> Metellus pontifex.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

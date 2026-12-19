@@ -1,0 +1,59 @@
+id: thucydides-estimation-passages
+status: collected
+summary: Greek text of Thucydides I.10 and III.20 (each chapter whole, containing the catalogued I.10.4-5 and III.20.3-4) in H. Stuart Jones's Oxford text as encoded by Perseus (CC BY-SA), checked against a scan of the c. 1910 printing, with Crawley's public-domain English translation of the same chapters from Perseus. Nothing is missing for the catalogued passages.
+files:
+  - path: thucydides-I.10-III.20.jones1910.grc.xml
+    content: text
+    language: Ancient Greek
+    script: Greek (polytonic)
+    coverage: complete
+    coverage_note: "Complete for the catalogued passages: Histories I.10 (sections 1-5; the army at Troy from Homer's 1,200 ships and the crews of 120 and 50, 'τὸ μέσον' at I.10.5) and III.20 (sections 1-4; the Plataeans count the brick courses many times to make their ladders, III.20.3-4), each chapter whole. TEI excerpt: the teiHeader and the enclosing div start tags are copied verbatim from the source; closing tags were added and are marked."
+    edition: "H. Stuart Jones (ed.), Thucydidis Historiae, 2 vols., Oxford Classical Texts, Oxford: Clarendon Press (first published 1900-1901; the Perseus source description gives 'published 1910, reprint 1942'); Perseus Digital Library TEI edition urn:cts:greekLit:tlg0003.tlg001.perseus-grc2"
+    edition_year: 1910
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to https://www.perseus.tufts.edu/.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml
+    note: Mirror snapshot of canonical-greekLit at commit daa9bbe. Both chapters were compared with the page images of the c. 1910 printing of Jones's vol. I (https://archive.org/details/historiaerecogno01thucuoft, Internet Archive date '[1910?-11?]', NOT_IN_COPYRIGHT; I.10 on scan pages n33-n34, III.20 on n200) and agree word for word, so the stored text is Jones's pre-1931 text, not J. E. Powell's 1942 revision.
+    sha256: 5f08963c4ee235c3df21f3c68c6e0f017509afe5aaac62983217e453c46c1129
+    bytes: 14814
+  - path: thucydides-I.10-III.20.crawley1914.eng.xml
+    content: translation
+    language: English
+    script: Latin
+    coverage: complete
+    coverage_note: Histories I.10 and III.20, each chapter whole, in Richard Crawley's translation. TEI excerpt made the same way as the Greek file.
+    edition: "R. Crawley (trans.), Thucydides, The Peloponnesian War, London and Toronto: J. M. Dent and Sons / New York: E. P. Dutton, 1914 (translation first published 1874); Perseus Digital Library TEI edition urn:cts:greekLit:tlg0003.tlg001.perseus-eng6"
+    edition_year: 1914
+    source_url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng6.xml
+    license: Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license. Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to https://www.perseus.tufts.edu/.
+    license_class: cc-by-sa
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    retrieved: 2026-12-13
+    derived_from: mirror/canonical-greekLit/data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng6.xml
+    note: "Mirror snapshot at commit daa9bbe. Scan of the printing named in the source description: https://archive.org/details/pelocrawleyr00thucuoft."
+    sha256: 690ebc081534ded2c2532c18a415d13c31790727e91acda2b1fd4863704c3523
+    bytes: 12208
+links:
+  - citation: Jones, H. S. (ed.), revised by Powell, J. E. Thucydidis Historiae. 2 vols. Oxford Classical Texts, 1942.
+    url: null
+    content: edition
+    license: copyright (UK publication 1942; Powell's revision of the apparatus is protected in the US until the end of 2037)
+    reason: copyright
+    note: Not used. The stored Greek text was checked against the pre-1931 printing and does not depend on the 1942 revision.
+  - citation: "Jones, H. S. (ed.) Thucydidis Historiae, vols. I-II. Oxford: Clarendon Press, [c. 1910] (Internet Archive scans of the University of Toronto copies)."
+    url: https://archive.org/details/historiaerecogno01thucuoft
+    content: edition
+    license: public domain (Internet Archive NOT_IN_COPYRIGHT; printed c. 1910)
+    reason: duplicate
+    note: "Vol. II: https://archive.org/details/historiaerecogno02thucuoft. Used only to check the Perseus text."
+notes: |
+  Perseus's TEI header (sourceDesc) names Jones's Oxford text, 'published 1910' with a 'reprint 1942', and links the
+  Internet Archive scans of the c. 1910 printing. The catalog's first edition is Jones revised by Powell (1942). The
+  two catalogued chapters were checked against the c. 1910 scan and are identical to it, so the stored file is Jones's
+  public-domain text, made available by Perseus under CC BY-SA.
+  Perseus asks that reuse credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the
+  GitHub source file, and that corrections be offered to Perseus.
+checked: false

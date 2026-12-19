@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc >
+         <titleStmt>
+            <title xml:lang="lat">De Re Publica</title>
+            
+            <author>M. Tullius Cicero</author>
+            <editor>Carl Friedrich Wilhelm Mueller</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="2009-10-07">Perseus 4.0</date>
+            <idno type="filename">phi0474.phi043.perseus-lat2.xml</idno>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+         </publicationStmt>
+        
+         
+         <sourceDesc>
+            <biblStruct >
+               <monogr>
+                  <author>M. Tullius Cicero</author>
+                  <title xml:lang="lat">Librorum de Re Publica Sex</title>
+                  <editor>Carl Friedrich Wilhelm Mueller</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1889</date>
+                  </imprint>
+               </monogr>
+               <ref target="https://archive.org/details/mtuliciceronisl00mlgoog/page/n6/mode/2up">Internet Archive</ref>
+            </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <editorialDecl><correction><p>OCR cleanup</p></correction></editorialDecl>
+         
+         <refsDecl n="CTS">
+            <cRefPattern n="section"
+                         matchPattern="(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts book and section.</p>
+            </cRefPattern>
+            <cRefPattern n="book"
+                         matchPattern="(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book.</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+         <refsDecl xml:id="CTS">
+            <citeStructure match="/TEI/text/body" use="@xml:base">
+               <citeStructure  unit="book" delim=":" match="div/div[@subtype=book']" use="@n">
+                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+               </citeStructure>
+            </citeStructure> 
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc >
+         <langUsage>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Greek</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-07" who="Lisa Cerrato">Header, encoding fixes and various corrections to markup to conform to best practices. Bumped URN.</change>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="lat"> 
+  <body xml:base="phi0474.phi043.perseus-lat2.xml"> 
+
+<!-- Excerpt for Oldest Open (sulpicius-gallus-on-eclipses): Cicero, De re publica I.20-25 and I.30: I.21-22 Philus recalls C. Sulpicius Gallus explaining Archimedes' planetary sphere and its eclipses at M. Marcellus' house; I.23-24 Scipio recalls Gallus, legate in Macedonia, teaching the frightened army after the lunar eclipse that it was no portent and happens at fixed times; I.25 the parallel of Pericles; I.30 Aelius Sextus quoting Ennius against Gallus's astronomical studies ('contra Galli studia disputanti'). Lines copied verbatim from the Perseus file; only this comment and the closing tags were added. -->
+<div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi043.perseus-lat2"> 
+<pb n="p.272"/> 
+<div type="textpart" n="1" subtype="book" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2"> 
+<div type="textpart" n="20" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"> <p> Tum Laelius: Non inpedio, praesertim quoniam feriati sumus; sed possumus audire aliquid an serius venimus? <label type="speaker">PH.</label> Nihil est adhuc disputatum, et, quoniam est integrum, libenter tibi, Laeli, ut de eo disseras, equidem concessero. <label type="speaker">L.</label> Immo vero te audiamus, nisi forte Manilius interdictum aliquod inter duos soles putat esse componendum, ut ita caelum possideant, ut uterque possederit. Tum Manilius: Pergisne eam, Laeli, artem inludere, in qua primum excellis ipse, deinde sine qua scire nemo potest, quid sit suum, quid alienum? Sed ista mox; nunc audiamus Philum, quem video maioribus iam de rebus quam me aut quam P. Mucium consuli. </p> </div>
+
+<div type="textpart" n="21" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"><p rend="align(indent)"><milestone unit="chapter" n="14"/>
+Tum Philus: Nihil novi vobis adferam, neque quod a me sit cogitatum aut inventum; nam memoria teneo C. Sulpicium Gallum, doctissimum, ut scitis, hominem, cum idem hoc visum diceretur et esset casu apud M. Marcellum, qui cum eo consul fuerat, sphaeram, quam M. Marcelli avus captis Syracusis ex urbe locupletissima atque ornatissima sustulisset, cum aliud nihil ex tanta praeda domum suam deportavisset, iussisse proferri; cuius ego sphaerae cum persaepe propter Archimedi gloriam nomen audissem, speciem ipsam non sum tanto opere admiratus; erat enim illa venustior et nobilior in volgus, quam ab eodem Archimede factam posuerat in templo Virtutis Marcellus idem. </p> </div> 
+
+<div type="textpart" n="22" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"> <p> Sed posteaquam coepit rationem huius operis scientissime Gallus exponere, plus in illo Siculo ingenii, quam videretur natura humana ferre potuisse, iudicavi fuisse. Dicebat enim Gallus sphaerae illius alterius solidae atque plenae vetus esse inventum, et eam a Thalete Milesio primum esse <pb n="p.282"/> tornatam, post autem ab Eudoxo Cnidio, discipulo, ut ferebat, Platonis, eandem illam astris stellisque, quae caelo inhaererent, esse descriptam; cuius omnem ornatum et descriptionem sumptam ab Eudoxo multis annis post non astrologiae scientia, sed poetica quadam facultate versibus Aratum extulisse. Hoc autem sphaerae genus, in quo solis et lunae motus inessent et earum quinque stellarum, quae errantes et quasi vagae nominarentur, in illa sphaera solida non potuisse finiri, atque in eo admirandum esse inventum Archimedi, quod excogitasset, quem ad modum in dissimillimis motibus inaequabiles et varios cursus servaret una conversio. Hanc sphaeram Gallus cum moveret, fiebat, ut soli luna totidem conversionibus in aere illo, quot diebus in ipso caelo, succederet, ex quo et in <del>caelo</del> sphaera solis fieret eadem illa defectio et incideret luna tum in eam metam, quae esset umbra terrae, cum sol e regione <gap reason="lost" rend=". . . ."/> </p> </div> 
+
+<div type="textpart" n="23" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1" rend=". . . ."> <p> <milestone unit="chapter" n="15"/> <gap reason="lost" extent="8 pages"/> fuit, quod et ipse hominem diligebam et in primis patri meo Paulo probatum et carum fuisse cognoveram. Memini me admodum adulescentulo, cum pater in Macedonia consul esset et essemus in castris, perturbari exercitum nostrum religione et metu, quod serena nocte subito candens et plena luna defecisset. Tum ille, cum legatus noster esset anno fere ante, quam consul est declaratus, haud dubitavit postridie palam in castris docere nullum esse prodigium, idque et tum factum esse et certis temporibus esse semper futurum, cum sol ita locatus fuisset, ut lunam suo lumine non posset attingere. Ain tandem? inquit Tubero; docere hoc poterat ille homines paene agrestes et apud imperitos audebat haec dicere? <label type="speaker">S.</label> Ille vero et magna quidem cum <gap reason="lost" rend=". . . ."/> <gap reason="lost" extent="2 pages+"/> </p> </div> 
+
+<div type="textpart" n="24" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"> <p> <emph rend="italic">neque in</emph>solens ostentatio neque oratio <pb n="p.283"/> abhorrens a persona hominis gravissimi; rem enim magnam adsecutus <emph rend="italic">est</emph>, quod hominibus perturbatis inanem religionem timoremque deiecerat. </p> </div>
+
+<div type="textpart" n="25" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"><p rend="align(indent)"><milestone unit="chapter" n="16"/>
+Atque eius modi quiddam etiam bello illo maximo, quod Athenienses et Lacedaemonii summa inter se contentione gesserunt, Pericles ille, et auctoritate et eloquentia et consilio princeps civitatis suae, cum obscurato sole tenebrae factae essent repente Atheniensiumque animos summus timor occupavisset, docuisse civis suos dicitur, id quod ipse ab Anaxagora, cuius auditor fuerat, acceperat, certo illud tempore fieri et necessario, cum tota se luna sub orbem solis subiecisset; itaque, etsi non omni intermenstruo, tamen id fieri non posse nisi certo intermenstruo tempore. Quod cum disputando rationibusque docuisset, populum liberavit metu; erat enim tum haec nova et ignota ratio, solem lunae oppositu solere deficere, quod Thaletem Milesium primum vidisse dicunt. Id autem postea ne nostrum quidem Ennium fugit; qui ut scribit, anno trecentesimo quinquagesimo fere post Romam conditam <quote rend="align(blockquote)"> <l>Nonis Iunis soli luna obstitit et nox.</l> </quote> Atque hac in re tanta inest ratio atque sollertia, ut ex hoc die, quem apud Ennium et in maximis annalibus consignatum videmus, superiores solis defectiones reputatae sint usque ad illam, quae Nonis Quinctilibus fuit regnante Romulo; quibus quidem Romulum tenebris etiamsi natura ad humanum exitum abripuit, virtus tamen in caelum dicitur sustulisse. </p> </div>
+
+<div type="textpart" n="30" subtype="section" xml:base="urn:cts:latinLit:phi0474.phi043.perseus-lat2:1"><p rend="align(indent)"><milestone unit="chapter" n="18"/>
+Tum Laelius: Non audeo quidem, inquit, ad ista, Scipio, dicere, neque tam te aut Philum aut Manilium. <gap reason="lost" rend=". ."/> </p>
+<p rend="align(indent)"> <gap reason="lost" extent="2 pages" rend=". . . ."/> in ipsius paterno genere fuit noster ille amicus, dignus huic ad imitandum, <quote rend="align(blockquote)"> <l>Egregie cordatus homo, catus Aelius Sextus,</l> </quote> qui <q>egregie cordatus</q> et <q>catus</q> fuit et ab Ennio dictus est, non quod ea quaerebat, quae numquam inveniret, sed quod ea respondebat, quae eos, qui quaesissent, et cura et negotio solverent, cuique contra Galli studia disputanti in ore semper erat ille de Iphigenia Achilles: <quote rend="align(blockquote)"> <l>Ástrologorum sígna in caelo quíd fit observátionis,</l> <l>Cúm capra aut nepa aút exoritur nómen aliquod béluarum!</l> <l>Quód est ante pedes némo spectat, caéli scrutanúr plagas.</l> </quote> Atque idem (multum enim illum audiebam et libenter) <pb n="p.286"/> Zethum illum Pacuvii nimis inimicum doctrinae esse dicebat; magis eum delectabat Neoptolemus Ennii, qui se ait <q>philosophari velle, sed paucis; nam omnino haud placere</q>. Quodsi studia Graecorum vos tanto opere delectant, sunt alia liberiora et transfusa latius, quae vel ad usum vitae vel etiam ad ipsam rem publicam conferre possumus. Istae quidem artes, si modo aliquid valent, <emph rend="italic">id valent</emph>, ut paulum acuant et tamquam inritent ingenia puerorum, quo facilius possint maiora discere. </p> </div>
+</div></div>
+</body></text></TEI>

@@ -1,0 +1,41 @@
+id: euclid-i-prop-17
+title: "In any triangle, are two angles taken together in any manner less than two right angles?"
+statement: |
+  In any triangle ABC, any two angles taken together are less than two right angles: ∠ABC + ∠BCA, ∠BAC + ∠ACB and
+  ∠CAB + ∠ABC are each less than two right angles.
+kind: yes-no
+date:
+  earliest: -320
+  latest: -260
+  note: "Composition date of the Elements (catalog euclid-elements): Proclus places Euclid under Ptolemy I (reigned 306-283 BCE), and the work is usually dated c. 300 BCE."
+source:
+  text: euclid-elements
+  author: "Euclid"
+  work: Elements
+  locus: "I.17"
+  citation: "Euclid, Elements I.17, enunciation. Greek: J. L. Heiberg (ed.), Euclidis Elementa I (Leipzig: Teubner, 1883), Book I, Proposition 17, Perseus digital text. English: T. L. Heath, The Thirteen Books of Euclid's Elements I (Cambridge, 1908)."
+  witness: null
+  original: |
+    παντὸς τριγώνου αἱ δύο γωνίαι δύο ὀρθῶν ἐλάσσονές εἰσι πάντῃ μεταλαμβανόμεναι.
+  translation: |
+    In any triangle two angles taken together in any manner are less than two right angles.
+  emendation: null
+  attribution: word-for-word
+  attribution_note: |
+    The statement is the literal translation; πάντῃ μεταλαμβανόμεναι ('taken together in any manner') means every
+    pair, and Euclid's proof goes through all three.
+status: "true"
+proof:
+  citation: "Euclid's own proof, Elements I.17 (ed. Heiberg, 1883; trans. Heath, 1908, vol. I), from I.16 and I.13."
+  year: null
+  note: |
+    It inherits I.16's betweenness gap. Euclid's proof does not use the parallel postulate; the Lean proof uses the
+    angle sum of a triangle in ℝ² (two right angles) and the positivity of each angle.
+lean:
+  statement: OldestOpen.Euclid.BookI.Prop17
+  resolution: OldestOpen.Euclid.BookI.Prop17_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: |
+  The triangle must be non-degenerate: for points in a straight line two angles can be 0 and π.

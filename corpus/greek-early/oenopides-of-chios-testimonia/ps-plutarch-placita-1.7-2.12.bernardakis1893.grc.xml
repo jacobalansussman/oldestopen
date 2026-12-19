@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title xml:lang="grc">Περὶ τῶν ἀρεσκόντων τοῖς φιλοσόφοις φυσικῶν δογμάτων</title>
+<title>Placita Philosophorum</title>
+<author>Pseudo-Plutarch</author>
+<editor>Grēgorios N. Vernardakēs</editor>
+    <sponsor>Perseus Project, Tufts University</sponsor>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+        <resp>Prepared under the supervision of</resp>
+        <name>Lisa Cerrato</name>
+        <name>Rashmi Singhal</name>
+        <name>Bridget Almas</name>
+    </respStmt>
+<funder n="org:NEH">The National Endowment for the Humanities</funder>
+</titleStmt>
+<extent/>
+    
+<publicationStmt>
+<publisher>Trustees of Tufts University</publisher>
+<pubPlace>Medford, MA</pubPlace>
+<authority>Perseus Project</authority>
+    <date type="release" when="2010-12-13">Perseus 4.0</date>
+    <idno type="filename">tlg0094.tlg003.perseus-grc2.xml</idno>
+    <availability>
+        <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+        <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+    </availability>
+</publicationStmt>
+    
+    <sourceDesc>
+        <biblStruct>
+            <monogr>
+                <author>Plutarch</author>
+                <title xml:lang="lat">Moralia</title>
+                <editor>Grēgorios N. Vernardakēs</editor>
+                <imprint>
+                    <pubPlace>Leipzig</pubPlace>
+                    <publisher>Teubner</publisher>
+                    <date>1888</date>
+                </imprint>
+                <biblScope unit="volume">5</biblScope>
+            </monogr>
+            <ref target="https://archive.org/details/moralia05plut/page/264/mode/2up">The Internet Archive</ref>
+        </biblStruct>
+    </sourceDesc>
+</fileDesc>
+    
+<encodingDesc>
+<editorialDecl>
+<correction method="silent">
+<p>optical character recognition</p>
+</correction>
+</editorialDecl>
+    
+<!-- <refsDecl doctype="TEI.2">
+<state unit="book" delim="."/>
+<state unit="chapter"/>
+</refsDecl>
+    
+<refsDecl doctype="TEI.2">
+<state unit="stephpage" n="chunk"/>
+</refsDecl>-->
+    
+    <refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+).(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" n="chapter">
+            <p>This pointer pattern extracts book and chapter.</p>
+        </cRefPattern>
+        <cRefPattern matchPattern="(\w+)"
+            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" n="book">
+            <p>This pointer pattern extracts book.</p>
+        </cRefPattern>
+    </refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+    
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+</langUsage>
+</profileDesc>
+    
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+        <change who="Lisa Cerrato" when="2023-05-23">EpiDoc and CTS Conversion</change>
+        <change who="RS" when="2010-05">tagged and parsed</change>
+   </revisionDesc>
+    </teiHeader>
+<!-- Excerpt for Oldest Open (oenopides-of-chios-testimonia): [Plutarch], Placita philosophorum (De placitis philosophorum) I 7 (heading and one entry) and II 12 (whole chapter) (G. N. Bernardakis, Plutarchi Chaeronensis Moralia vol. V, Leipzig: Teubner, 1893), copied verbatim from canonical-greekLit data/tlg0094/tlg003/tlg0094.tlg003.perseus-grc2.xml. I 7 'What god is': Diogenes, Cleanthes and Oenopides hold that god is the soul of the world. II 12 'On the division of the heaven into circles': Pythagoras is said to have been the first to conceive the obliquity of the zodiac circle, which Oenopides of Chios appropriates as his own idea. The teiHeader above is the source's, unchanged. The opening tags of text, body, the edition div, the book 1 div, the chapter I 7 div and the book 2 div are copied from source lines 101, 102, 105, 107, 153 and 315, and their closing tags were added; from I 7 only the heading (line 154) and the entry naming Oenopides (line 159) are copied; chapter II 12 (lines 396-399) is copied whole and verbatim. -->
+<text xml:lang="grc">
+<body xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2">
+<div n="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2" type="edition" xml:lang="grc">  <pb xml:id="v.5.p.264"/> 
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2" n="1"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2:1" n="7"> 
+<!-- source line 154 -->
+<head>Τίς Τίς ὁ θεός.</head> 
+<!-- source line 159 -->
+<p rend="align(indent)">Διογένης καὶ Κλεάνθης καὶ Οἰνοπίδης τὴν τοῦ κόσμου ψυχήν. <milestone unit="tlnum" n="10"/> </p> 
+</div>
+</div>
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2" n="2"> 
+<!-- source lines 396-399 -->
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0094.tlg003.perseus-grc2:2" n="12"> 
+<head rend="align(center)">Περὶ διαιρέσεως οὐρανοῦ, εἰς πόσους κύκλους διαιρεῖται.</head> <milestone unit="stephpage" n="888c"/> 
+<p rend="align(indent)"> <milestone unit="tlnum" n="5"/>Θαλῆς Πυθαγόρας οἱ ἀπʼ αὐτοῦ μεμερίσθαι τὴν τοῦ παντὸς οὐρανοῦ σφαῖραν εἰς κύκλους πέντε, οὕστινας προσαγορεύουσι ζώνας· καλεῖται δʼ αὐτῶν <milestone unit="tlnum" n="10"/> ὁ μὲν ἀρκτικός τε καὶ ἀειφανής, ὁ δὲ θερινὸς τροπικός, ὁ δʼ ἰσημερινός, ὁ δὲ χειμερινὸς τροπικός, ὁ δʼ ἀνταρκτικός τε καὶ ἀφανής· λοξὸς δὲ τοῖς τρισὶ μέσοις ὁ καλούμενος ζῳδιακὸς ὑποβέβληται, παρεπιψαύων τῶν μέσων τριῶν· πάντας αὐτοὺς ὁ μεσημβρινὸς <milestone unit="tlnum" n="15"/> πρὸς ὀρθὰς ἀπὸ τῶν ἄρκτων ἐπὶ τὸ ἀντίξουν τέμνει. </p> 
+<p rend="align(indent)">Πυθαγόρας πρῶτος ἐπινενοηκέναι λέγεται τὴν λόξωσιν τοῦ ζῳδιακοῦ κύκλου, ἥντινα Οἰνοπίδης ὁ Χῖος ὡς ἰδίαν ἐπίνοιαν σφετερίζεται. </p> </div> 
+</div>
+</div>
+</body>
+</text>
+</TEI>

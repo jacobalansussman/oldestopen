@@ -1,0 +1,41 @@
+id: geminus-theory-of-mathematics-mixed-lines
+title: Do two equal-speed motions along a square's sides produce the diagonal?
+statement: For any square ABCD (AB ⟂ AD, AB = AD > 0), the point A + τ(B−A) + τ(D−A), for τ from 0 to 1, traces exactly the segment from A to the opposite vertex B + D − A.
+kind: yes-no
+date:
+  earliest: -90
+  latest: 50
+  note: Composition date of the text (catalog geminus-theory-of-mathematics). Dated with Geminus (usually c. 70 BCE; Neugebauer argued for the 1st century CE).
+source:
+  text: geminus-theory-of-mathematics
+  author: Geminus
+  work: Geminus, The Theory (Doctrine) of the Mathematics (lost)
+  locus: Proclus in Eucl. 105.25-106.8
+  citation: "Geminus, The Theory (Doctrine) of the Mathematics (lost), Proclus in Eucl. 105.25-106.8. Edition named in the catalog: Friedlein, G. (ed.) Procli Diadochi in primum Euclidis Elementorum librum commentarii. Leipzig: Teubner, 1873."
+  witness: Pappus, Collection VIII (c. 320 CE), citing a work 'on the classification of the mathematics'; Proclus, In Euclidem (5th century), which uses it extensively and once calls it Philokalia; Eutocius (6th century), citing 'the sixth book of the theory of the mathematics'; scholia to Euclid I; the Arabic commentary of an-Nayrizi (c. 900), quoting Geminus as 'Aganis'; extracts in the Anonymi variae collectiones printed with Heron.
+  original: |-
+    καὶ μικτόν, καὶ ὀρθῶς ὁ Γεμῖνος ἐκ πλειόνων μὲν
+
+    [Friedlein p. 106] (Wikisource page 114, revision 155433 of 2024-03-29T07:38:11Z, pagequality 1)
+    κινήσεων καὶ τῶν ἁπλῶν τινα γραμμῶν ὑφίστασθαι
+    διδοὺς οὐ μέντοι πᾶσαν εἶναι τὴν τοιαύτην μικτήν,
+    ἀλλὰ τὴν ἐξ ἀνομοίων. καὶ γὰρ εἰ τετράγωνον
+    νοήσειας καὶ δύο κινήσεις, τὴν μὲν κατὰ τὸ μῆκος, τὴν
+    δὲ κατὰ τὸ πλάτος γινομένην, ἰσοταχεῖς, ὑποστήσεται
+    ἡ διαγώνιος, εὐθεῖα οὖσα· καὶ οὐ διὰ τοῦτο ἡ εὐθεῖα
+  translation: If you conceive a square and two motions of equal speed, one along the length and one along the breadth, the diagonal will arise, being a straight line; and the straight line is not for that reason mixed.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: composition of two uniform motions is uniform straight motion; elementary Checked in Lean (OldestOpen.Listed.r3u32.c02_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u32.c02
+  resolution: OldestOpen.Listed.r3u32.c02_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Geminus's claim that a line from several motions is mixed only if the motions are dissimilar is a definition, not stated. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u32.c02_equiv)."

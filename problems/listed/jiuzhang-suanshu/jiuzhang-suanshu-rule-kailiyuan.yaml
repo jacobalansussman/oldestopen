@@ -1,0 +1,42 @@
+id: jiuzhang-suanshu-rule-kailiyuan
+title: Is a sphere's diameter the cube root of 16/9 of its volume?
+statement: Every ball of radius r > 0 in space has (2r)³ = 16·volume/9.
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: IV, after 24
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), IV, after 24. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰置積尺數以十六乘之九而一所得
+    [Page 0390/146]
+    　　開立方除之卽丸徑〈立圓卽丸也爲術者蓋依周三徑一之率〉
+  translation: "Rule: multiply the volume by 16, divide by 9, extract the cube root: this is the diameter of the ball."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: true volume is pi d^3/6; Liu Hui shows the rule is wrong (mouhe fanggai), Zu Geng's 21/11 rule Checked in Lean (OldestOpen.Listed.r3u44.c21_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c21
+  resolution: OldestOpen.Listed.r3u44.c21_false
+  fidelity: passed
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Equivalent to V = 9d³/16; true volume πd³/6. Liu Hui refutes it. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Fidelity.r3u44.c21_equiv)."

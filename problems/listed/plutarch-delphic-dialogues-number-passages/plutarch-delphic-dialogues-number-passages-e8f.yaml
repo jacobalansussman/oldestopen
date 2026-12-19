@@ -1,0 +1,32 @@
+id: plutarch-delphic-dialogues-number-passages-e8f
+title: Do only five and six, multiplied by themselves, bring themselves back?
+statement: For 2<=n<=9, n*n ends in n iff n is 5 or 6; and 6*6=36, 5*5=25.
+kind: yes-no
+date:
+  earliest: 80
+  latest: 120
+  note: Composition date of the text (catalog plutarch-delphic-dialogues-number-passages). Two of Plutarch's 'Pythian' dialogues, written while he was a priest at Delphi; not precisely dated.
+source:
+  text: plutarch-delphic-dialogues-number-passages
+  author: Plutarch of Chaeronea
+  work: Plutarch, On the E at Delphi and On the Obsolescence of Oracles, number passages
+  locus: De E 8, 388c-d
+  citation: "Plutarch, On the E at Delphi and On the Obsolescence of Oracles, number passages, De E 8, 388c-d. Edition named in the catalog: Bernardakis, G. N. (ed.) Plutarchi Chaeronensis Moralia, vol. III. Leipzig: Teubner, 1891."
+  witness: Byzantine manuscripts of the Moralia (not individually verified for this entry).
+  original: εἶπον οὖν κάλλιστα τὸν Εὔστροφον τῷ ἀριθμῷ λύειν τὴν ἀπορίαν; ἐπεὶ γάρ ἔφην εἰς τὸ [stephpage 388a] ἄρτιον νενεμημένου παντὸς ἀριθμοῦ καὶ τὸ περιττὸν τὸν ἡ μὲν μονὰς ἀμφοτέρων ἐπίκοινός ἐστι τῇ [tlnum 25] δυνάμει (διὸ καὶ προστιθεμένη τὸν μὲν περιττὸν ἀριθμὸν ἄρτιον ποιεῖ τὸν δʼ ἄρτιον περιττόν̓) ἀρχὴν δὲ τοῦ μὲν ἀρτίου τὰ δύο τοῦ δὲ περιττοῦ τὰ τρία ποιοῦνται, τὰ δὲ πέντε γεννᾶται τούτων πρὸς ἀλλήλους μιγνυμένων εἰκότως; ἔσχηκε τιμὴν πρῶτος ἐκ πρώτων ἀποτελούμενος, καὶ γάμος ἐπωνόμασται [tlnum 5] τῇ τοῦ ἀρτίου πρὸς τὸ θῆλυ περιττοῦ δʼ αὖ πρὸς τὸ ἄρρεν ὁμοιότητι· ταῖς γὰρ εἰς ἴσα τομαῖς τῶν ἀριθμῶν, ὁ μὲν ἄρτιος πάντῃ διιστάμενος ὑπολείπει τινὰ δεκτικὴν ἀρχὴν οἷον ἐν ἑαυτῷ καὶ χώραν, [stephp …
+  translation: "Of the other numbers, when they multiply themselves, ending in others by the increase, only five and six, multiplied so many times, bring themselves back and preserve themselves: six times six is thirty-six and five times five twenty-five."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: direct computation: d^2 = d mod 10 only for 0,1,5,6 (first reader: true of last digits 2-9, but 1 (and 0) also reproduce themselves; unity not counted as a number) Checked in Lean (OldestOpen.Listed.r3u37.c46_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u37.c46
+  resolution: OldestOpen.Listed.r3u37.c46_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Read for the numbers within the decad, by last digit; unity is excluded as not a number (1·1 = 1 would otherwise be a counterexample). Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Blind includes 1 and is false; "of the other numbers" excludes unity, which De E 8 sets apart (R12). A fresh independent statement is still needed.'

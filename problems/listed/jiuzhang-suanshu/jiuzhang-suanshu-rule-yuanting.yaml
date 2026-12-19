@@ -1,0 +1,41 @@
+id: jiuzhang-suanshu-rule-yuanting
+title: Is a circular frustum's volume (c₁c₂+c₁²+c₂²)·h/36, c the circumferences?
+statement: For distinct positive r₁, r₂ and h>0, the circular frustum has volume (c₁c₂+c₁²+c₂²)h/36 with cᵢ=2πrᵢ (false).
+kind: yes-no
+date:
+  earliest: -200
+  latest: 179
+  note: 'Composition date of the text (catalog jiuzhang-suanshu). Liu Hui (263 CE) says the work was rearranged from texts damaged after the Qin book burning by Zhang Cang (d. 152 BCE) and Geng Shouchang (fl. 57-52 BCE). Qian Baocong and many later historians place its completion in the 1st century CE (Wikipedia: "its latest stage being from the 1st century CE") …'
+source:
+  text: jiuzhang-suanshu
+  author: null
+  work: Jiuzhang suanshu (Nine Chapters on Mathematical Procedures)
+  locus: V, after 11
+  citation: "Jiuzhang suanshu (Nine Chapters on Mathematical Procedures), V, after 11. Edition named in the catalog: Qian Baocong 錢寶琮 (ed.), Suanjing shishu 算經十書. Beijing: Zhonghua shuju, 1963. Read in jiuzhang-suanshu.sbck-weiboxie.wikisource.txt."
+  witness: Printed editions descending from the Northern Song government printing of 1084; a Southern Song edition survives for the first five chapters only. The full text was recovered by Dai Zhen in the 1770s from quotations in the Yongle dadian for the Siku quanshu. The text is transmitted with Liu Hui's commentary (263 CE) and the Tang commentary of Li Chunfeng and colleagues.
+  original: |-
+    術曰上下周相乘又各自乘并之以高乘
+    　　之三十六而一〈此術周三徑一之義合以三除上下周各爲上下徑〉
+  translation: "The rule: multiply the upper and lower circumferences together, and each by itself; add them; multiply by the height; divide by 36."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Ground given by the reader: exact only with pi = 3; true divisor is 12 pi Checked in Lean (OldestOpen.Listed.r3u44.c28_false)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u44.c28
+  resolution: OldestOpen.Listed.r3u44.c28_false
+  fidelity: unchecked
+  reading: edited
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Exact only with π = 3. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Frustum has distinct radii (R1); blind allows a cylinder. A fresh independent statement is still needed.'

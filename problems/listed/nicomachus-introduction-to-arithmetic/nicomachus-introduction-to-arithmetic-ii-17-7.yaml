@@ -1,0 +1,51 @@
+id: nicomachus-introduction-to-arithmetic-ii-17-7
+title: Are the powers of 5 and 6 (and of 1) the only ones that always end where they began?
+statement: For all k >= 1, 5^k ends in 5, 6^k in 6 and 1^k in 1 (mod 10); and among the units 1..9, the only n with n^k ending in n for every k >= 1 are 1, 5 and 6.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: II.17.7-8 (p.93-94)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, II.17.7-8 (p.93-94). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    ἰσάκις ἶσοι ἰσάκις. αὐτῶν δὲ τῶν κύβων ὅσοι πρὸς
+
+     τῷ ἰσάκις ἶσοι ἰσάκις εἶναι ἔτι ἔχουσι καὶ τὸ αἰεὶ
+    καταλήγειν κατὰ πᾶσαν πολυπλασίασιν εἰς τὸ αὐτό,
+    ἀφ᾿ οὗπερ ἤρξαντο, σφαιρικοὶ καλοῦνται, οἱ δʼ
+    P
+     αὐτοὶ καὶ ἀποκαταστατικοί, ὥςπερ ἀμέλει ὁ ἀπὸ τῆς
+    ε πλευρᾶς καὶ ὁ ἀπὸ τῆς Ϛ· ὅσαις γὰρ ἂν αὐξήσεσιν
+
+     αὐξήσω τούτων ἑκάτερον, εἰς τὸ αὐτὸ συμπέρασμα
+    ἀεὶ τελευτήσει πάντως, ὁ μὲν ἀπὸ τοὺ Ϛ εἰς
+    αὐτὸ τὸ Ϛ, ὁ δὲ ἀπὸ τοῦ ε εἰς αὐτὸ τὸ ε· οἷον πεντάκις
+    ε εἰς τὸ ε τελευτήσει καὶ τοῦτο πεντάκις καὶ
+    εἰ δέοι πάλιν πεντάκις τοῦτο καὶ μέχρις ἀπείρου
+
+     ἑτέρα τις τελευτὴ οὐχ εὑρεθήσεται, πλὴν εἰ μὴ ἡ ε,
+    καὶ ἀπὸ τοῦ Ϛ τὸν αὐτὸν τρόπον ἡ Ϛ καὶ ἄλλη οὐδεμία·
+    ὥςτε καὶ ἡ μονὰς δυνάμει σφαιρική ἐστι καὶ
+    ἀποκαταστατ …
+  translation: "Those cubes which, besides being equal-times-equal-times-equal, always end in every multiplication in the same number from which they began are called spherical or recurrent, such as those from the side 5 and from 6: however often I increase either, it always ends in the same, that from 6 in 6 and that from 5 in 5 ... so unity too is potentially spherical and recurrent ... these numbers alone of the equal-times-equal return to the same beginning in all increases."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 5^k ends in 5, 6^k ends in 6; among digits 1-9 only 1, 5, 6 are automorphic Checked in Lean (OldestOpen.Listed.r3u40.c29_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c29
+  resolution: OldestOpen.Listed.r3u40.c29_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. Ending = units digit (last letter of the Greek numeral); sides restricted to the units 1..9. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c29_equiv)."

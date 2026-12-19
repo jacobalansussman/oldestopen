@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="grc">Βούσιρις</title>        
+        <author>Isocrates</author>
+        <editor>Larue Van Hook</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>Elli Mylonas</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="1996">Perseus 2.0</date>
+        <idno type="filename">tlg0010.tlg010.perseus-grc2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+          <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+        </availability>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Isocrates</author>
+            <title>Isocrates</title>
+            <editor>Larue Van Hook</editor>
+            <imprint>             
+              <pubPlace>Cambridge, MA</pubPlace>
+              <pubPlace>London, UK</pubPlace>
+              <publisher>Harvard University Press</publisher>
+              <publisher>William Heinemann Ltd.</publisher>
+              <biblScope unit="volume">3</biblScope>
+              <date type="printing">1945</date>
+            </imprint>
+          </monogr><series><title>Loeb Classical Library</title></series>  
+          <ref target="https://archive.org/details/isocrateswitheng03isocuoft/page/102/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <refsDecl n="CTS">
+       <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+      </refsDecl>
+      <refsDecl>
+        <refState n="chunk context" unit="section"/>
+      </refsDecl>
+        <refsDecl xml:id="CTS">
+      <citeStructure match="/TEI/text/body" use="@xml:base">
+        <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </refsDecl>
+</encodingDesc>
+    
+    <profileDesc>
+      <langUsage>
+        <language ident="eng">English </language>
+        <language ident="grc">Greek </language>
+      </langUsage>
+
+      <textClass xml:id="gen.epideictic">
+        <keywords>
+          <term>Epideictic</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.prosecution">
+        <keywords>
+          <term>Forensic Prosecution</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.forensic.defense">
+        <keywords>
+          <term>Forensic Defense</term>
+        </keywords>
+      </textClass>
+      <textClass xml:id="gen.estate.claim">
+        <keywords>
+          <term>Claim against an Estate</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+      <change when="2025-10-14" who="Lisa Cerrato">fixes to header such as titles, pub statement, refs decl and change log; fixes to lang attributes and notes</change>
+      <change when="2014-10-01" who="Stella Dee">edited markup</change>
+      <change when="2014-07" who="Stella Dee">split speeches and converted to unicode</change>  
+      <change when="2009-11-24" who="rsingh04">moved more xml files around based on copyright status</change>
+      <change when="2009-06-24" who="lcerrato">fixed bad bibls</change>
+      <change when="2009-06-11" who="student">fixed bibl errors - zr</change>
+      <change when="2006-02-10" who="packel">places/dates now actually tagged</change>
+      <change when="2005-08-01" who="packel">split up letters and speeches</change>
+      <change when="2005-07-25" who="packel">Converted to XML</change> 
+      <change when="2003-07-01" who="yorkc">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.) </change>
+      <change when="2000-10-24" who="lcerrato">repetition of end of word in 7.38 eliminated </change>
+      <change when="2000-03-22" who="dasmith">Corrected title of fifth letter.</change> 
+      <change when="2000-03-04" who="dasmith">Added separate funder entity to TEI header.</change> 
+      <change when="2000-03-01" who="dasmith">Only look up speeches in the orat. subdoc.</change> 
+      <change when="2000-03-01" who="dasmith">Can't have tags in change log.</change>
+      <change when="2000-03-01" who="dasmith">Erroneously copied "text xml:lang=eng" from English file.</change> 
+      <change when="2000-03-01" who="dasmith">Converted to TEI P3. Wrap letters in DIV1 so we can cite them as "L. 4.3" within doc.</change>
+      <change when="2000-03" who="David Smith"/>
+      <change when="1995-06" who="Lisa Cerrato">made section after 11.21 11.22. It was 11.37.</change>
+      <change when="1992-06" who="W. Merrill">put speeches in numerical order. Consolidated files.</change>
+      <change when="1992-04" who="W. Merrill">Threw out isoc.gk.sgml because first letter of each line was missing. Started from scratch again from isoc.gk.raw. Change markup in accordance with orator dtd</change>
+    </revisionDesc>
+  </teiHeader>
+<!-- Excerpt for Oldest Open (isocrates-on-mathematical-education): Isocrates, Busiris (Or. 11) 21-24, containing 22-23 on the Egyptian priests, whom Busiris set to study medicine and philosophy and the younger of them astronomy, arithmetic (logismoi) and geometry, with one section of context either side. Greek text of L. Van Hook's Loeb edition, Isocrates vol. III (Cambridge, Mass. and London, 1945), as encoded by the Perseus Digital Library (canonical-greekLit tlg0010.tlg010.perseus-grc2). The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition or translation div are copied from source lines 124-126, and the matching closing tags were added, so the excerpt is well-formed; the section divs are copied verbatim from the source lines marked below. -->
+  <text xml:lang="grc">
+    <body xml:base="urn:cts:greekLit:tlg0010.tlg010.perseus-grc2">
+      <div n="urn:cts:greekLit:tlg0010.tlg010.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 270-295 -->
+      <div subtype="section" type="textpart" n="21">
+        <p>καὶ μὲν δὴ καὶ τῆς περὶ τὴν φρόνησιν ἐπιμελείας εἰκότως ἄν τις ἐκεῖνον αἴτιον νομίσειεν.
+          τοῖς γὰρ ἱερεῦσι παρεσκεύασεν εὐπορίαν μὲν ταῖς ἐκ τῶν ἱερῶν προσόδοις, σωφροσύνην δὲ ταῖς
+          ἁγνείαις ταῖς ὑπὸ τῶν νόμων προστεταγμέναις, σχολὴν δὲ ταῖς τῶν κινδύνων καὶ τῶν ἄλλων ἔργων ἀτελείαις·</p>
+      </div>
+      <div subtype="section" type="textpart" n="22">
+        <p> μεθʼ ὧν ἐκεῖνοι βιοτεύοντες τοῖς μὲν σώμασιν ἰατρικὴν ἐξεῦρον ἐπικουρίαν, οὐ
+          διακεκινδυνευμένοις φαρμάκοις χρωμένην ἀλλὰ τοιούτοις, ἃ τὴν μὲν ἀσφάλειαν ὁμοίαν ἔχει τῇ
+          τροφῇ τῇ καθʼ ἡμέραν, τὰς δʼ ὠφελείας τηλικαύτας ὥστʼ ἐκείνους ὁμολογουμένως ὑγιεινοτάτους
+          εἶναι καὶ μακροβιωτάτους, ταῖς δὲ ψυχαῖς φιλοσοφίας ἄσκησιν κατέδειξαν, ἣ καὶ νομοθετῆσαι
+          καὶ τὴν φύσιν τῶν ὄντων ζητῆσαι δύναται. </p>
+      </div>
+      <div subtype="section" type="textpart" n="23">
+        <p>καὶ τοὺς μὲν πρεσβυτέρους ἐπὶ τὰ μέγιστα τῶν πραγμάτων ἔταξεν, τοὺς δὲ νεωτέρους
+          ἀμελήσαντας τῶν ἡδονῶν ἐπʼ ἀστρολογίᾳ καὶ λογισμοῖς καὶ γεωμετρίᾳ διατρίβειν ἔπεισεν, ὧν
+          τὰς δυνάμεις οἱ μὲν ὡς πρὸς ἔνια χρησίμους ἐπαινοῦσιν, οἱ δʼ ὡς πλεῖστα πρὸς ἀρετὴν
+          συμβαλλομένας ἀποφαίνειν ἐπιχειροῦσιν. </p>
+      </div>
+      <div subtype="section" type="textpart" n="24">
+        <p>μάλιστα δʼ ἄξιον ἐπαινεῖν καὶ θαυμάζειν τὴν εὐσέβειαν αὐτῶν καὶ τὴν περὶ τοὺς θεοὺς
+          θεραπείαν. ὅσοι μὲν γὰρ σφᾶς αὐτοὺς οὕτω κατεσχημάτισαν ὥστʼ ἢ κατὰ σοφίαν ἢ κατʼ ἄλλην
+          τινʼ ἀρετὴν ὑπολαμβάνεσθαι μειζόνως ἢ κατὰ τὴν ἀξίαν, οὗτοι μὲν βλάπτουσι τοὺς
+          ἐξαπατηθέντας· ὅσοι δὲ τῶν θείων πραγμάτων οὕτω προέστησαν ὥστε καὶ τὰς ἐπιμελείας καὶ τὰς
+          τιμωρίας εἶναι δοκεῖν ἀκριβεστέρας τῶν συμβαινόντων, οἱ δὲ τοιοῦτοι πλεῖστα τὸν βίον τὸν
+          τῶν ἀνθρώπων ὠφελοῦσιν. </p>
+      </div>
+</div>
+</body>
+</text>
+</TEI>

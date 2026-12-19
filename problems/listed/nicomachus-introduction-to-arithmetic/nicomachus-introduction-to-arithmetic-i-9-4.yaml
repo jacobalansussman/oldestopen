@@ -1,0 +1,54 @@
+id: nicomachus-introduction-to-arithmetic-i-9-4
+title: Are the even-times-odd numbers the doubled odd numbers, differing by 4 and fifth from one another?
+statement: Even-times-odd numbers are exactly twice the odd numbers; the first seven are 6..30; after 2o comes 2o+4, with no even-times-odd number and exactly three numbers between.
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.9.4-5 (p.20)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.9.4-5 (p.20). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    τῶν ἡμισευμάτων εὐθὺς τετύχηκε. γεννᾶται
+    δὲ καὶ οὗτος τῶν ἀπὸ μονάδος δυάδι διαφερόντων,
+
+    ὅ ἐστι περισσῶν, εὐτάκτως ἐκτεθέντων, μέχρις οὗ
+    βούλει, δυάδι πολυπλασιασθέντων· οἱ γὰρ ἀποτελούμενοι
+    γένοιντο ἂν τάξει οὗτοι
+
+    Ϛ, ι, ιδ, ιη, κβ, κϛ, λ,
+
+    καὶ μέχρις ἂν προχωρεῖν ἐθέλῃς· διαφέρουσι δὲ
+
+    ἀλλήλων τετράδι οἱ μείζονες ἀεὶ τῶν ἐγγὺς ἐλαττόνων·
+    αἴτιον δὲ τούτου, ὅτι οἱ ἐξ ἀρχῆς γνώμονες
+    αὐτῶν, τουτέστιν οἱ περισσοί, δυάδι ἀλλήλων ὑπερ
+
+     φέροντες δυάδι ἐμηκύνθησαν, ἵνα οὗτοι γένωνται,
+    δυὰς δὲ δυάδα πολυπλασιάσασα τετράδα ποιεῖ. ἐν
+
+    οὖν τῷ φυσικῷ ὕφει τοῦ ἀριθμοῦ εὑρεθήσονται οἱ
+    ἀρτιοπέρισσοι πέμπτοι μὲν ἀπʼ ἀλλήλων, τετράδι δὲ
+    ὑπερέχοντες, τρεῖς δὲ ὑπερβαίνοντες, δυάδι δὲ μηκυνομένων
+    1. αὐτοῦ S ἑ …
+  translation: "It is generated from the odd numbers set out in order and multiplied by 2: 6, 10, 14, 18, 22, 26, 30; each exceeds the next lesser by 4, because their odd generators differ by 2 and were doubled; in the natural series they are fifth from one another, exceeding by 4 and skipping three."
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: 2(2k+1); successive values differ by 4; elementary Checked in Lean (OldestOpen.Listed.r3u39.c27_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u39.c27
+  resolution: OldestOpen.Listed.r3u39.c27_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The list is checked as the doubles of 3 to 15; the source says the generators start from the unit. Fidelity: the two independent statements first differed; a review against the source ruled \"blind was right\". Main left out 'skipping three' (three numbers between successive ones), which blind states (R10); added to main. The statement as it now stands is proved equivalent to the independent one (OldestOpen.Listed.r3u39.c27_equiv)."

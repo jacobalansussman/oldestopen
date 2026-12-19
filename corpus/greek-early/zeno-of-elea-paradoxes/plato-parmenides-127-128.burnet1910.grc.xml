@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+
+<fileDesc>
+
+<titleStmt>
+	<title xml:lang="grc">Παρμενίδης</title>
+<author>Plato</author>
+	<editor>John Burnet</editor>
+<sponsor>Perseus Project, Tufts University</sponsor>
+<principal>Gregory Crane</principal>
+<respStmt>
+<resp>Prepared under the supervision of</resp>
+<name>Lisa Cerrato</name>
+<name>William Merrill</name>
+<name>Elli Mylonas</name>
+<name>David Smith</name>
+</respStmt>
+<funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+
+</titleStmt>
+
+
+
+	<publicationStmt>
+		<publisher>Trustees of Tufts University</publisher>
+		<pubPlace>Medford, MA</pubPlace>
+		<authority>Perseus Project</authority>
+		<date type="release">1996</date>
+		<availability>
+			<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+			<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+		</availability>
+	</publicationStmt> 
+	<notesStmt>
+		<note anchored="true">Text was scanned at St. Olaf Spring, 1992.</note>
+		<note>Perseus 2.0</note>
+	</notesStmt>
+<sourceDesc>
+		<biblStruct>
+		<monogr>
+			<author>Plato</author>
+			<title xml:lang="lat">Platonis Opera</title>
+			<editor>John Burnet</editor>                       
+			<imprint>
+				<pubPlace>Oxford</pubPlace>
+				<publisher>Clarendon Press</publisher>
+				<date>1910</date>
+			</imprint>
+			<biblScope unit="volume">2</biblScope>
+		</monogr> 
+		<ref target="https://archive.org/details/operarecognovitb02platuoft/page/n16/mode/1up">Internet Archive</ref>
+	</biblStruct>
+</sourceDesc>
+
+
+</fileDesc>
+
+<encodingDesc>
+	<refsDecl n="CTS">
+		<cRefPattern n="section" matchPattern="(\w+)"
+			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
+			<p>This pointer pattern extracts section</p>
+		</cRefPattern>
+	</refsDecl>
+
+<!--<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="section"/>
+</refsDecl>
+<refsDecl doctype="TEI.2">
+<state unit="text"/>
+<state unit="page"/>
+</refsDecl>-->
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+	
+<profileDesc>
+<langUsage>
+<language ident="grc">Greek</language>
+<language ident="eng">English</language>
+</langUsage>
+	<particDesc>
+		<person><persName>Κέφαλος</persName></person>
+	</particDesc>
+</profileDesc>
+
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2017-04-13" who="Lisa Cerrato">EpiDoc and CTS conversion; speaker to said tags, quotes and language conversion</change>	
+<change when="2014-07-01" who="Stella Dee">split composite text and converted to unicode</change>
+<change when="1992-07-01" who="DAS">Tagged in conformance with Prose.e dtd.</change>
+</revisionDesc>
+
+</teiHeader>
+<!-- Excerpt for Oldest Open (zeno-of-elea-paradoxes): Plato, Parmenides 127a-128e (Stephanus pages 127 and 128 complete): Zeno, about forty, reads his book to the young Socrates; its first hypothesis ('if things are many, they must be both like and unlike'); Zeno explains that the book defends Parmenides against those who mock the One, and that he wrote it in his youth. Greek text of J. Burnet's Oxford Classical Text, vol. II (1910 printing, per the source's sourceDesc). Copied verbatim from PerseusDL canonical-greekLit data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml. The teiHeader above is the source's, unchanged. The opening tags of text, body and the edition div are copied from source lines 102, 103 and 104; the opening tag of each enclosing textpart div is copied from its source line (marked); the closing tags of the enclosing divs and of the edition div, body, text and TEI were added (marked), so the excerpt is well-formed; everything else is copied verbatim from the source lines marked below. -->
+	<text xml:lang="grc">
+		<body xml:base="urn:cts:greekLit:tlg0059.tlg009.perseus-grc2">
+			<div n="urn:cts:greekLit:tlg0059.tlg009.perseus-grc2" type="edition" xml:lang="grc">
+<!-- source lines 113-121 -->
+				<div type="textpart" subtype="section" resp="perseus" n="127">				
+				
+					<p><said who="#Κέφαλος" rend="merge"><milestone n="127" unit="page"/>
+						<milestone unit="section" resp="Stephanus" n="127a"/>
+						<milestone unit="para" ed="P"/>ταῦτα εἰπόντες ἐβαδίζομεν, καὶ κατελάβομεν τὸν Ἀντιφῶντα οἴκοι, χαλινόν τινα χαλκεῖ ἐκδιδόντα σκευάσαι· ἐπειδὴ δὲ ἐκείνου ἀπηλλάγη οἵ τε ἀδελφοὶ ἔλεγον αὐτῷ ὧν ἕνεκα παρεῖμεν, ἀνεγνώρισέν τέ με ἐκ τῆς προτέρας ἐπιδημίας καί με ἠσπάζετο, καὶ δεομένων ἡμῶν διελθεῖν τοὺς λόγους, τὸ μὲν πρῶτον ὤκνει—πολὺ γὰρ ἔφη ἔργον εἶναι— ἔπειτα μέντοι διηγεῖτο. ἔφη δὲ δὴ ὁ Ἀντιφῶν λέγειν τὸν Πυθόδωρον ὅτι ἀφίκοιντό ποτε εἰς Παναθήναια τὰ μεγάλα
+<milestone unit="section" resp="Stephanus" n="127b"/>Ζήνων τε καὶ Παρμενίδης. τὸν μὲν οὖν Παρμενίδην εὖ μάλα ἤδη πρεσβύτην εἶναι, σφόδρα πολιόν, καλὸν δὲ κἀγαθὸν τὴν ὄψιν, περὶ ἔτη μάλιστα πέντε καὶ ἑξήκοντα· Ζήνωνα δὲ ἐγγὺς τῶν τετταράκοντα τότε εἶναι, εὐμήκη δὲ καὶ χαρίεντα ἰδεῖν, καὶ λέγεσθαι αὐτὸν παιδικὰ τοῦ Παρμενίδου γεγονέναι. καταλύειν δὲ αὐτοὺς ἔφη παρὰ τῷ
+<milestone unit="section" resp="Stephanus" n="127c"/>Πυθοδώρῳ ἐκτὸς τείχους ἐν Κεραμεικῷ· οἷ δὴ καὶ ἀφικέσθαι τόν τε Σωκράτη καὶ ἄλλους τινὰς μετʼ αὐτοῦ πολλούς, ἐπιθυμοῦντας ἀκοῦσαι τῶν τοῦ Ζήνωνος γραμμάτων—τότε γὰρ αὐτὰ πρῶτον ὑπʼ ἐκείνων κομισθῆναι—Σωκράτη δὲ εἶναι τότε σφόδρα νέον. ἀναγιγνώσκειν οὖν αὐτοῖς τὸν Ζήνωνα αὐτόν, τὸν δὲ Παρμενίδην τυχεῖν ἔξω ὄντα· καὶ εἶναι πάνυ βραχὺ ἔτι λοιπὸν τῶν λόγων ἀναγιγνωσκομένων, ἡνίκα
+<milestone unit="section" resp="Stephanus" n="127d"/>αὐτός τε ἐπεισελθεῖν ἔφη ὁ Πυθόδωρος ἔξωθεν καὶ τὸν Παρμενίδην μετʼ αὐτοῦ καὶ Ἀριστοτέλη τὸν τῶν τριάκοντα γενόμενον, καὶ σμίκρʼ ἄττα ἔτι ἐπακοῦσαι τῶν γραμμάτων· οὐ μὴν αὐτός γε, ἀλλὰ καὶ πρότερον ἀκηκοέναι τοῦ Ζήνωνος.<milestone unit="para" ed="P"/>τὸν οὖν Σωκράτη ἀκούσαντα πάλιν τε κελεῦσαι τὴν πρώτην ὑπόθεσιν τοῦ πρώτου λόγου ἀναγνῶναι, καὶ ἀναγνωσθείσης,
+<milestone unit="section" resp="Stephanus" n="127e"/>πῶς, φάναι, ὦ Ζήνων, τοῦτο λέγεις; εἰ πολλά ἐστι τὰ ὄντα, ὡς ἄρα δεῖ αὐτὰ ὅμοιά τε εἶναι καὶ ἀνόμοια, τοῦτο δὲ δὴ ἀδύνατον· οὔτε γὰρ τὰ ἀνόμοια ὅμοια οὔτε τὰ ὅμοια ἀνόμοια οἷόν τε εἶναι; οὐχ οὕτω λέγεις;<milestone unit="para" ed="P"/>οὕτω, φάναι τὸν Ζήνωνα.<milestone unit="para" ed="P"/>οὐκοῦν εἰ ἀδύνατον τά τε ἀνόμοια ὅμοια εἶναι καὶ τὰ ὅμοια ἀνόμοια, ἀδύνατον δὴ καὶ πολλὰ εἶναι; εἰ γὰρ πολλὰ εἴη, πάσχοι ἂν τὰ ἀδύνατα. ἆρα τοῦτό ἐστιν ὃ βούλονταί σου οἱ λόγοι, οὐκ ἄλλο τι ἢ διαμάχεσθαι παρὰ πάντα τὰ λεγόμενα ὡς οὐ πολλά ἐστι; καὶ τούτου αὐτοῦ οἴει σοι τεκμήριον εἶναι ἕκαστον τῶν λόγων, ὥστε καὶ ἡγῇ τοσαῦτα τεκμήρια παρέχεσθαι, ὅσουσπερ λόγους γέγραφας, ὡς οὐκ <milestone n="128" unit="page"/><milestone unit="section" resp="Stephanus" n="128a"/> ἔστι πολλά; οὕτω λέγεις, ἢ ἐγὼ οὐκ ὀρθῶς καταμανθάνω;</said></p></div>
+<!-- source lines 123-128 -->
+				<div type="textpart" subtype="section" resp="perseus" n="128">
+				 <p><said who="#Κέφαλος" rend="merge"><milestone unit="para" ed="P"/>οὔκ, ἀλλά, φάναι τὸν Ζήνωνα, καλῶς συνῆκας ὅλον τὸ γράμμα ὃ βούλεται.<milestone unit="para" ed="P"/>μανθάνω, εἰπεῖν τὸν Σωκράτη, ὦ Παρμενίδη, ὅτι Ζήνων ὅδε οὐ μόνον τῇ ἄλλῃ σου φιλίᾳ βούλεται ᾠκειῶσθαι, ἀλλὰ καὶ τῷ συγγράμματι. ταὐτὸν γὰρ γέγραφε τρόπον τινὰ ὅπερ σύ, μεταβάλλων δὲ ἡμᾶς πειρᾶται ἐξαπατᾶν ὡς ἕτερόν τι λέγων. σὺ μὲν γὰρ ἐν τοῖς ποιήμασιν ἓν φῂς εἶναι τὸ
+<milestone unit="section" resp="Stephanus" n="128b"/>πᾶν, καὶ τούτων τεκμήρια παρέχῃ καλῶς τε καὶ εὖ· ὅδε δὲ αὖ οὐ πολλά φησιν εἶναι, τεκμήρια δὲ καὶ αὐτὸς πάμπολλα καὶ παμμεγέθη παρέχεται. τὸ οὖν τὸν μὲν ἓν φάναι, τὸν δὲ μὴ πολλά, καὶ οὕτως ἑκάτερον λέγειν ὥστε μηδὲν τῶν αὐτῶν εἰρηκέναι δοκεῖν σχεδόν τι λέγοντας ταὐτά, ὑπὲρ ἡμᾶς τοὺς ἄλλους φαίνεται ὑμῖν τὰ εἰρημένα εἰρῆσθαι.<milestone unit="para" ed="P"/>ναί, φάναι τὸν Ζήνωνα, ὦ Σώκρατες. σὺ δʼ οὖν τὴν ἀλήθειαν τοῦ γράμματος οὐ πανταχοῦ ᾔσθησαι. καίτοι
+<milestone unit="section" resp="Stephanus" n="128c"/>ὥσπερ γε αἱ Λάκαιναι σκύλακες εὖ μεταθεῖς τε καὶ ἰχνεύεις τὰ λεχθέντα· ἀλλὰ πρῶτον μέν σε τοῦτο λανθάνει, ὅτι οὐ παντάπασιν οὕτω σεμνύνεται τὸ γράμμα, ὥστε ἅπερ σὺ λέγεις διανοηθὲν γραφῆναι, τοὺς ἀνθρώπους δὲ ἐπικρυπτόμενον ὥς τι μέγα διαπραττόμενον· ἀλλὰ σὺ μὲν εἶπες τῶν συμβεβηκότων τι, ἔστι δὲ τό γε ἀληθὲς βοήθειά τις ταῦτα <del>τὰ γράμματα</del> τῷ Παρμενίδου λόγῳ πρὸς τοὺς ἐπιχειροῦντας
+<milestone unit="section" resp="Stephanus" n="128d"/>αὐτὸν κωμῳδεῖν ὡς εἰ ἕν ἐστι, πολλὰ καὶ γελοῖα συμβαίνει πάσχειν τῷ λόγῳ καὶ ἐναντία αὑτῷ. ἀντιλέγει δὴ οὖν τοῦτο τὸ γράμμα πρὸς τοὺς τὰ πολλὰ λέγοντας, καὶ ἀνταποδίδωσι ταὐτὰ καὶ πλείω, τοῦτο βουλόμενον δηλοῦν, ὡς ἔτι γελοιότερα πάσχοι ἂν αὐτῶν ἡ ὑπόθεσις, εἰ πολλά ἐστιν, ἢ ἡ τοῦ ἓν εἶναι, εἴ τις ἱκανῶς ἐπεξίοι. διὰ τοιαύτην δὴ φιλονικίαν ὑπὸ νέου ὄντος ἐμοῦ ἐγράφη, καί τις αὐτὸ ἔκλεψε γραφέν, ὥστε οὐδὲ βουλεύσασθαι ἐξεγένετο εἴτʼ
+<milestone unit="section" resp="Stephanus" n="128e"/>ἐξοιστέον αὐτὸ εἰς τὸ φῶς εἴτε μή. ταύτῃ οὖν σε λανθάνει, ὦ Σώκρατες, ὅτι οὐχ ὑπὸ νέου φιλονικίας οἴει αὐτὸ γεγράφθαι, ἀλλʼ ὑπὸ πρεσβυτέρου φιλοτιμίας· ἐπεί, ὅπερ γʼ εἶπον, οὐ κακῶς ἀπῄκασας.</said></p></div>
+<!-- added -->
+         </div>
+      </body>
+   </text>
+</TEI>

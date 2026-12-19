@@ -1,0 +1,51 @@
+id: theon-of-smyrna-expositio-c30
+title: Does Adrastus' rule a, a+b, a+2b+c turn a proportion into a proportion, giving 1,2,4; 1,3,9; ...?
+statement: For positive whole a, b, c with a*c = b^2, a*(a+2b+c) = (a+b)^2; the rule takes 1, n, n^2 to 1, n+1, (n+1)^2 for every n >= 1; and it takes 1,1,1 to 1,2,4, then 1,3,9, 1,4,16, 1,5,25.
+kind: yes-no
+date:
+  earliest: 100
+  latest: 150
+  note: Composition date of the text (catalog theon-of-smyrna-expositio). Theon is probably the 'Theon the mathematician' whose observations of Mercury and Venus in 127-132 CE Ptolemy reports (Almagest IX.9, X.1-2), and Theon of Alexandria calls him 'the old Theon'. A bust dedicated by his son is dated c. 135 CE. The latest authors he cites are Thrasyllus (d. 36 CE) and …
+source:
+  text: theon-of-smyrna-expositio
+  author: Theon of Smyrna
+  work: Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio)
+  locus: p.107-108 H.
+  citation: "Theon of Smyrna, Mathematics Useful for Reading Plato (Expositio), p.107-108 H.. Edition named in the catalog: Bullialdus, I. (ed.) First main division of Theon's Expositio (arithmetic and music). Paris, 1644. Read in theon-smyrnaeus-expositio.hiller.grc.xml."
+  witness: Two Venice manuscripts, which contain the two main divisions of the work respectively (Heath; dates not checked here). Extracts from Theon also follow Hero's Definitions in the Byzantine manuscripts.
+  original: |-
+    τὰς δὲ ἀποδείξεις ὁ μὲν Ἐρατοσθένης φησὶ παρα-
+    λείψειν. ὁ δὲ Ἄδραστος γνωριμώτερον δείκνυσιν, ὅτι
+    τριῶν ἐκτεθέντων ὅρων ἐν ᾗ δήποτε ἀναλογίᾳ, ἐὰν
+
+    2 pr. ἐν supra vs. A, fort. A ἀρήτοις A 4 διπλα-
+    σίοις — ἐπιμορίοις del. Bull. 5 ἔφαμεν; p. 85, 11
+    10 inscr. περὶ ἰσότητος ὅτι ἀρχὴ ἀναλογιῶν καὶ πῶς
+    γίνεται πολλαπλασία A 15 Ἐρατοσθένης: cf. Philol.
+    XXX p. 66. Bernhardy p. 170 22 ἀναλογίας] ἰσότητος?
+    25 ἡδήποτε A1, οἱαδήποτε A2
+
+     [pb 108]
+    τρεῖς ἕτεροι ληφθῶσιν ἐκ. τούτων πεπλασμένοι ὁ μὲν
+    τῷ πρώτῳ ἴσος, ὁ δὲ σύνθετος ἐκ πρώτου καὶ δευτέρου,
+    ὁ δʼ ἑνὸς πρώτου καὶ δύο δευτέρων καὶ τρίτου, οἱ
+    ληφθέντες οὕτως πάλιν ἔσονται ἀνάλογον. καὶ ἐκ τῆς
+
+     ἐν ἴσοις ὅροιρ ἀναλογίας γεννᾶται ἡ ἐν διπλασίοις ἀνα-
+    λ …
+  translation: Adrastus shows that if three terms are set out in any proportion and three others are formed from them, one equal to the first, one composed of the first and second, one of the first, two seconds and the third, the terms so formed will again be in proportion; from the proportion in equal terms comes that in doubles, from that the one in triples, then in quadruples, and so on in the other multiples. Let the proportion of equality be set out in three least equal terms, three units ... we get 1, 2, 4 in double ratio; again 1, 3, 9 in triple; 1, 4, 16 in quadruple; 1, 5, 25 in quintuple, and so on without end in the successive multiples.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: Nicomachus I.23; a, a+b, a+2b+c with b^2=ac Checked in Lean (OldestOpen.Listed.r3u42.c12_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u42.c12
+  resolution: OldestOpen.Listed.r3u42.c12_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "the text writes 'πε' (85) for 25 in the last example Listed by one reader in December 2026; the attribution and the status have not been checked independently. 'Any proportion' read as a geometric proportion of three whole numbers. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u42.Fidelity.c12_equiv)."

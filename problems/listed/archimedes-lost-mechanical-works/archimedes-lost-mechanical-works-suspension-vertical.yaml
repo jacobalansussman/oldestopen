@@ -1,0 +1,42 @@
+id: archimedes-lost-mechanical-works-suspension-vertical
+title: Does a suspended body rest with its centre of gravity on the vertical through the point of suspension?
+statement: Any finite body of positive point weights in space hung from P and at rest (zero total moment about P) has its centre of gravity on the vertical through P.
+kind: yes-no
+date:
+  earliest: -265
+  latest: -212
+  note: Composition date of the text (catalog archimedes-lost-mechanical-works). Dated within Archimedes's lifetime.
+source:
+  text: archimedes-lost-mechanical-works
+  author: Archimedes of Syracuse
+  work: Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports)
+  locus: Heiberg II Fragmenta 12 = Quadrature of the Parabola 6
+  citation: "Archimedes, lost mechanical works (On Balances, Centres of Gravity, On Supports), Heiberg II Fragmenta 12 = Quadrature of the Parabola 6. Edition named in the catalog: Hultsch, F. (ed.) Pappi Alexandrini Collectionis quae supersunt, vol. III. Berlin, 1878. Read in heiberg-1881-archimedis-opera-vol2.pdf.txt."
+  witness: "Archimedes's own citations (Method, Lemma 10; On Floating Bodies II.2: 'proved in the Equilibriums'); Heron, Mechanics I.24, I.25, I.32 (1st century CE, Arabic version; I.24 cites Archimedes on centres of gravity and his 'Schriften über das Gleichgewicht', Nix pp. 62-64); Pappus, Collection VIII (c. 320 CE, p. 1068 Hultsch); Simplicius on Aristotle's De caelo (6th century)."
+  original: |-
+    Archimedes reroay. παραβ. 6 p. 300, 23: ἕκαστον γὰρ 19
+    τῶν κρεμαμένων, ἐξ οὗ σαμείου κα κατασταϑῇ, μένει,
+    ὥστε κατὰ κάϑετον εἶμεν τό τε σαμεῖον τοῦ κρεμαστοῦ
+
+    Archimedes, ed. Heiberg. II. j : 30
+    === page 480 ===
+    466 . FRAGMENTA.
+
+    καὶ τὸ κέντρον τοῦ βάρεος τοῦ κρεμαμένου. δεδείκται
+    γὰρ καὶ τοῦτο.
+  translation: For each of the suspended bodies, from whatever point it is set up, stays so that the point of suspension and the centre of gravity of the suspended body are on the vertical; for this too has been proved.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: standard statics (equilibrium of a suspended rigid body) Checked in Lean (OldestOpen.Listed.r3u08.c28_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u08.c28
+  resolution: OldestOpen.Listed.r3u08.c28_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: 'Listed by one reader in December 2026; the attribution and the status have not been checked independently. Rest is read as vanishing moment of gravity about the suspension point. Fidelity: the two independent statements first differed; a review against the source ruled "main was right". Same content in a different model (main: finite point weights, lever moments; blind: measures and centres of gravity); main faithful; conversion between models needs measure machinery, left not proved. A fresh independent statement is still needed.'

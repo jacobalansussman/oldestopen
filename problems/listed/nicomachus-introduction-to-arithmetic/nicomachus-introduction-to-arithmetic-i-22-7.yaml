@@ -1,0 +1,50 @@
+id: nicomachus-introduction-to-arithmetic-i-22-7
+title: Which rows of the ten-by-ten table give which kinds of relation?
+statement: "In the table with entries i·j (1 <= i, j <= 10): row i (i >= 2) is i times the first row; row i+1 to row i (2 <= i <= 9) is superparticular (i+1)/i; row 2k+3 to row k+2 (k = 1, 2, 3) is superpartient with k+1 parts; row 2k+3 to row k+1 (k = 1, 2, 3) is double superparticular with part the (k+1)-th."
+kind: yes-no
+date:
+  earliest: 50
+  latest: 150
+  note: "Composition date of the text (catalog nicomachus-introduction-to-arithmetic). Nicomachus is usually said to have flourished c. 100 CE (Heath), and the work is often dated c. 100. The firm limits are wider: his Manual of Harmonics cites Thrasyllus (died 36 CE), and Cassiodorus reports that Apuleius of Madauros (born c. 124, active under the Antonines) translated the …"
+source:
+  text: nicomachus-introduction-to-arithmetic
+  author: Nicomachus of Gerasa
+  work: Nicomachus of Gerasa, Introduction to Arithmetic
+  locus: I.22.7 (p.58)
+  citation: "Nicomachus of Gerasa, Introduction to Arithmetic, I.22.7 (p.58). Edition named in the catalog: Hoche, R. (ed.) Nicomachi Geraseni Pythagorei Introductionis arithmeticae libri II. Leipzig: Teubner, 1866. Read in nicomachus-introductio-arithmetica.hoche-1866.grc.xml."
+  witness: About 100 Greek manuscripts survive. Acerbi's survey of the tradition (2020) names Madrid, Biblioteca Nacional de España, MS 4678 (Matrit. 4678), dated 1060-1080, and Paris, BnF, gr. 2479 (second half of the 12th century) as the two earliest witnesses. Göttingen, Cod. philol. 66, which Hoche (1866) used as his main manuscript and which Robbins (1926) still dated to the 10th century, is in fact a late-13th-century copy in the archaizing script of the early Palaeologan period (Acerbi and Gioffreda 2019; Acerbi 2020). The text is quoted and paraphrased much earlier in Iamblichus's commentary on it (c. 300 CE), and Boethius's Latin adaptation dates from c. 500.
+  original: |-
+    τὰ τοῦ πολλαπλασίου εὔτακτα εἴδη ἐπʼ ἄπειρον
+    ὑποδεικνύουσι πρὸς τὸν αὐτὸν ἀεὶ πρῶτον ἅπαντες
+    συγκρινόμενοι, πρὸς δὲ τούς ὑπεράνω πάντας ἐφεξῆς
+    εἷς ἕκαστος πρὸς τὸν γείτονα· τῆς ἀρχῆς ᾑμῖν ἀπὸ
+
+     τοῦ δευτέρου γινομένης στίχου πάντα τὰ τοῦ ἐπιμορίου
+    εἴδη κατὰ τὴν οἰκείαν εὐταξίαν γεννᾶται, ἀπὸ
+    δὲ τοῦ τρίτου στίχου πρὸς αὐτόν τε πρῶτον καὶ
+    τοὺς συνεχεῖς αὐτῷ καθʼ ἕκαστον οἱ ἀπὸ τοῦ πέμπτου
+    περισσοταγεῖς πάντες ἀντεξεταζόμενοι τὰ τοῦ
+
+     ἐπιμεροῦς πάντα εἴδη εὔτακτα ὑποδείξουσι· τοῦ δὲ
+    πολλαπλασιεπιμορίου αἱ συγκρίσεις τάξιν φυσικὴν
+    καὶ ἰδίαν ἕξουσιν, ἐὰν ἀπὸ τοῦ δευτέρου στίχου ἀρχόμενοι
+    τοὺς ἀπὸ τοῦ πέμπτου συγκρίνωμεν ἀριθμούς,
+    πρῶτον πρὸς πρῶτον καὶ δεύτερον πρὸς δεύτερον
+
+     καὶ τρίτον πρὸς τρίτ …
+  translation: All the rows compared with the same first row show the species of multiple forever; each with its neighbour above, beginning from the second row, all the superparticulars in order; from the third row, compared with it and its successors, the odd-placed rows from the fifth show all the superpartients; the comparisons of the multiple superparticular have their natural order if from the second row we compare those from the fifth, first with first, and with the third those from the seventh, with the fourth those from the ninth.
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Ground given by the reader: row i : row j = i : j Checked in Lean (OldestOpen.Listed.r3u40.c06_true)."
+  year: null
+  note: null
+lean:
+  statement: OldestOpen.Listed.r3u40.c06
+  resolution: OldestOpen.Listed.r3u40.c06_true
+  fidelity: passed
+  reading: edited
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently. The superparticulars begin with row 3 against row 2 ('beginning from the second row'); row 2 against row 1 is a multiple. Fidelity: an independent statement written from the original was proved equivalent (OldestOpen.Listed.r3u40.c06_equiv)."

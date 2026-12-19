@@ -1,0 +1,32 @@
+id: "hero-geometrica-12-33-steps"
+title: "Working: Obtuse triangle with base 9, side 10, longest side 17: the base produced by 6 and height 8; added …"
+statement: "Each of these steps, as the text states it, holds: (1) 17 x 17 = 289 [17*17 = 289] (12.34); (2) 289 - 181 = 108 [289 - (81 + 100) = 108] (12.34); (3) 1/2 x 108 = 54 [108/2 = 54] (12.34); (4) 54 : 9 = 6 [54/9 = 6] (12.34); (5) 6 x 8 = 48, 1/2 = 24 [6*8/2 = 24] (12.35); (6) 9 + 6 = 15 [9 + 6 = 15] (12.36); (7) 15 x 8 = 120, 1/2 = 60 [15*8/2 = 60] (12.36); (8) 60 - 24 = 36 [60 - 24 = 36] (12.37); (9) 289 - 100 = 189 [289 - 100 = 189] (12.38); (10) 189 : 9 = 21 [189/9 = 21] (12.38); (11) 21 + 9 = 30 [21 + 9 = 30] (12.38); (12) 1/2 x 30 = 15 [30/2 = 15] (12.38); (13) 15 - 9 = 6 [15 - 9 = 6] (12.38); (14) 100 - 36 = 64 [100 - 36 = 64] (12.38); (15) V64 = 8 [sqrt(64) = 8] (12.38); (16) 8 x 9 = 72 [8*9 = 72] (12.39)."
+kind: "yes-no"
+date:
+  earliest: 50
+  latest: 1000
+  note: "Composition date of the text (catalog hero-geometrica). A collection based on Hero (1st century CE) but not his work in its present form. A theorem attributed to a Patricius suggests that he edited it; Tannery identified him with the 10th-century Nicephorus Patricius (Heath). The range runs from Hero to the Byzantine redaction. The Geodaesia and the …"
+source:
+  text: "hero-geometrica"
+  author: "Hero (Heron) of Alexandria (core); Byzantine editors, perhaps Patricius"
+  work: "Hero of Alexandria (attributed), Geometrica"
+  locus: "12.33-40 (p. 250-254)"
+  citation: "Hero of Alexandria (attributed), Geometrica, 12.33-40 (p. 250-254). Edition named in the catalog: Hultsch, F. (ed.) Heronis Alexandrini geometricorum et stereometricorum reliquiae. Berlin, 1864. Read in heiberg-1912-heronis-opera-vol4.pdf.txt."
+  witness: "Byzantine manuscripts, including the Constantinople codex of the Metrica, which supplies additional sections (Heiberg ch. 24)."
+  original: "Ein stumpfwinkliges Dreieck, dessen Grundlinie — 9\n  Schoinien, die aufgerichtete stumpfe Seite — 10 Schoinien,\n1 die Hypotenuse — 17 Schoinien;\n  zu finden seinen Rauminhalt.\n  Mache so: die Grundlinie sei ver- 7\n  lüngert, und auf die verlängerte\n  Gerade sei dieSenkrechte gezogen,\n  und es entstehe ein rechtwinkliges  ie\n  Dreieck. Zuerst muß man also  AEN\n  finden, wieviel Schoinien die Verlüngerung ist, und wieviel\n  die Kathete. Es wird aber so gefunden: 17 der Hypotenuse 34\n  >= 17 = 289; subtrahiere hiervon 9 der Grundlinie >< 9\n  — 81 und 10 der stumpfen Seite x 10 = 100, d.h. 289\n  -- 181 = 108; 5 x 108 = 54, 54:9 der Grundlinie — 6;\n  so viel Schoinien ist die Verlüngerung. Und es …"
+  translation: null
+  emendation: null
+  attribution: "unchecked"
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Direct computation, checked in Lean (OldestOpen.Calc.HeroGeometrica.r070_steps_true)."
+  year: null
+  note: "Problem: Obtuse triangle with base 9, side 10, longest side 17: the base produced by 6 and height 8; added triangle 24; whole 15 x 8 / 2 = 60, the obtuse triangle 36."
+lean:
+  statement: "OldestOpen.Calc.HeroGeometrica.r070_steps"
+  resolution: "OldestOpen.Calc.HeroGeometrica.r070_steps_true"
+  fidelity: "unchecked"
+  reading: "edited"
+other_formalizations: []
+notes: "Listed by one reader in December 2026; the attribution and the status have not been checked independently."

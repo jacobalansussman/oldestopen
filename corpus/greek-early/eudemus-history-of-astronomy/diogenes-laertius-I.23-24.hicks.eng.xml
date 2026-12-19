@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:lang="eng">
+		<fileDesc>
+			<titleStmt>
+				<title>Lives of Eminent Philosophers</title>
+				<author xml:lang="lat">Diogenes Laertius</author>
+				<editor>R. D. Hicks</editor>
+				
+			<principal>Gregory Crane</principal>
+			<respStmt>
+				<resp>Prepared under the supervision of</resp>
+				<name>Bridget Almas</name>
+				<name>Lisa Cerrato</name>
+				<name>Rashmi Singhal</name>
+			</respStmt>
+			<funder>National Endowment for the Humanities Division of Preservation and Access</funder></titleStmt>
+			<publicationStmt>
+				<publisher>Cultural Heritage Langauge Technologies</publisher>
+				<pubPlace>Kansas City Missouri</pubPlace>
+				<date when="2005-11-01">November 1, 2005</date>
+				<publisher>Trustees of Tufts University</publisher>
+				<pubPlace>Medford, MA</pubPlace>
+				<authority>Perseus Digital Library Project</authority>
+				<date cert="medium">2009</date>
+				<idno type="filename">tlg0004.tlg001.perseus-eng2.xml</idno>
+				<availability>
+				<licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+				<p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+				</availability>
+			</publicationStmt>
+			
+			<sourceDesc>
+				<biblStruct>
+					<monogr>
+						<author>Diogenes Laertius</author>
+						<title rend="italic">Lives of Eminent Philosophers</title>
+						<editor role="translator">R. D. Hicks</editor>
+						<imprint>
+							<pubPlace>Cambridge, MA</pubPlace>
+							<publisher>Harvard University Press</publisher>
+							<pubPlace>London</pubPlace>
+							<publisher>William Heinemann Ltd.</publisher>
+							<date>1925</date>
+						</imprint>
+						<extent>Two volumes</extent>
+					</monogr>
+					<ref target="https://archive.org/details/livesofeminentph01diog/page/2">Internet Archive</ref>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<quotation marks="none"/>
+				<correction status="low"> <p>Data Entry</p> </correction>
+			</editorialDecl>
+			<p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture</p>
+			<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+					<p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+).(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+				<cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts book.</p></cRefPattern>
+			</refsDecl>
+<refsDecl xml:id="CTS">
+  <citeStructure match="/TEI/text/body" use="@xml:base">
+    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+      </citeStructure>
+    </citeStructure>
+  </citeStructure>
+</refsDecl>
+</encodingDesc>
+
+		<profileDesc>
+			<langUsage>
+				<language ident="eng">English</language>
+				<language ident="grc">Greek</language>
+				<language ident="lat">Latin</language>
+				<language ident="fre">French</language>
+			</langUsage>
+		</profileDesc>
+<revisionDesc>
+  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+<change when="2022-08-10" who="Lisa Cerrato">EpiDoc and CTS conversion and general header review.</change>
+<change who="balmas01" when="2013-09-13">moving Greg's work-in-progress on CTS-izing greco-roman collection texts to a Work directory </change> 
+<change who="gcrane" when="2013-06-30">file tagging modified to bring it into easier conformance with CTS</change> 
+<change who="rsingh04" when="2009-12-09">moved more xml files around based on copyright status</change> 
+<change who="rsingh04" when="2009-11-17">moved more texts around based on copyright status</change> 
+<change who="student AD" when="2009-07-30">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-23">adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-17">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-07-16">student adding milestone numbers - ad</change> 
+<change who="student AD" when="2009-07-02">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-26">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="student AD" when="2009-06-24">student adding section numbers, putting foreign lang tags on footnotes - ad</change> 
+<change who="rsingh04" when="2009-06-22">beta code versions of diogenes, greek and english. also combined the two volumes of each text (originally in incunabula/Diogenes[English|Greek][1|2].xml into one. still need to add sections for citation support</change>
+<change who="RS" when="2009-06-22">unspecified file update or migration</change> 	
+	</revisionDesc>
+	</teiHeader>
+<!-- Oldest Open excerpt: Diogenes Laertius I.23-24 in R. D. Hicks s translation (Loeb, 1925). Source lines 178-186 copied verbatim from canonical-greekLit tlg0004.tlg001.perseus-eng2.xml, inside the source teiHeader and wrapper tags (book 1, chapter 1). -->
+<text xml:lang="eng">
+<body xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2">
+<div n="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2" n="1"> 
+<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:1" n="1"> 
+<!-- source lines 178-186 -->
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:1.1" n="23">
+<p rend="align(indent)">After engaging in politics he became a student of nature. According to some he left nothing in writing; for the <title rend="italic">Nautical Astronomy</title><note resp="editor"><foreign xml:lang="lat">Cf.</foreign> Simplicius, <title rend="italic">In Phys.</title> i. 23, 29-33 d.</note> attributed to him is said to be by Phocus of Samos. Callimachus knows him as the discoverer of the Ursa Minor; for he says in his <title rend="italic">Iambics</title>:
+<quote rend="blockquote">Who first of men the course made plain
+	<l/>Of those small stars we call the Wain,
+	<l/>Whereby Phoenicians sail the main.<note resp="editor">Greek mariners steered by the Great Bear, the Phoenicians by the Little Bear, as Ovid states, <title rend="italic">Tristia</title>, iv. 3. 1, 2.</note>.</quote>
+	But according to others he wrote nothing but two treatises, one <title rend="italic">On the Solstice</title> and one <title rend="italic">On the Equinox</title>, regarding all other matters as incognizable. He seems by some accounts to have been the first to study astronomy,<note resp="editor">See Sir T. L. Heath, <title rend="italic">Aristarchus of Samos</title>, pp. 12-23.</note>, the first to predict eclipses of the sun and to fix the solstices; so Eudemus in his <title rend="italic">History of Astronomy.</title> It was this which gained for him the admiration of Xenophanes and Herodotus and the notice of Heraclitus and Democritus.</p> </div>
+<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:1.1" n="24">
+<p rend="align(indent)">And some, including Choerilus the poet, declare that he was the first to maintain the immortality of the soul. He was the first to determine the sun’s course from solstice to solstice, and according to some the first to declare the size of the sun to be one seven hundred and twentieth part of the solar circle, and the size of the moon to be the same fraction of the lunar circle. He was the first to give the last day of the month the name of Thirtieth, and the first, some say, to discuss physical problems.</p> 
+<p rend="align(indent)">Aristotle<note resp="editor"><title rend="italic">De anima</title>, A 2, 405 a 19.</note> and Hippias affirm that, arguing from the magnet and from amber, he attributed a soul or life even to inanimate objects. Pamphila states that, <pb n="V1_27"/> having learnt geometry from the Egyptians, he was the first to inscribe a right-angled triangle in a circle, whereupon he sacrificed an ox. </p></div>
+</div></div></div></body></text>
+</TEI>
