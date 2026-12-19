@@ -1,19 +1,16 @@
-# colab/: the Lean workers
+# `colab/`: Remote Lean workers
 
-Lean builds for this repo run on five Colab machines (CPU, High-RAM), never on the Mac: Mathlib's cache alone is
-~7.5 GB.
+Because Mathlib's build cache alone is roughly 7.5 GB, the maintainers run Lean builds for this repository on a pool of five high-RAM CPU Google Colab runtimes rather than on a laptop. Anyone with sufficient disk space and memory can instead run `lake build` locally inside `lean/`.
 
-1. **Bring the Colabs up:** double-click **Colab Up** on the Desktop (or run `~/misc/colab/colab-up`). It starts
-   the five notebooks and wires the slot scripts `ssh.sh` … `ssh5.sh` in
-   `~/misc/fft/verify/checks/wht43/colab-run` (override with `COLAB_SLOT_DIR`).
-2. **Make them Lean workers:** `colab/fleet.sh setup`. This pushes `lean/` and runs `setup.sh` on each one (elan,
-   the pinned toolchain, Mathlib's cache, `lake build`). It is idempotent, and each worker writes
-   `/content/oldestopen/READY` when done.
-3. **Use them:**
-   - `colab/fleet.sh status`: cores, RAM, load, READY, and the last log line for each worker
-   - `colab/fleet.sh lean OldestOpen/Foo.lean`: syncs `lean/` to the least-loaded READY worker and checks one file
-   - `colab/fleet.sh build [n]`: syncs and runs `lake build`
-   - `colab/fleet.sh sh <n> '<command>'`: any command in the worker's `lean/`
-   - `npm run audit:lean`: the axiom/statement audit (docs/RULES.md §5), run on a worker
+The helper script `colab/fleet.sh` drives up to five SSH-accessible Colab runtimes via slot scripts (`ssh.sh`, `ssh2.sh`, …, `ssh5.sh`) in `$COLAB_SLOT_DIR`:
 
-Colab runtimes are temporary. After one is recycled, run Colab Up and then `colab/fleet.sh setup` again.
+1. **Provision workers:** Start the Colab runtimes and expose SSH wrapper scripts in `$COLAB_SLOT_DIR`.
+2. **Initialize Lean on each worker:** Run `colab/fleet.sh setup`. This uploads `lean/` and runs `colab/setup.sh` on every reachable worker (installing `elan`, the pinned Lean toolchain, Mathlib's cache, and running `lake build`). Setup is idempotent and writes `/content/oldestopen/READY` when complete.
+3. **Run builds and checks:**
+   - `colab/fleet.sh status` — report CPU cores, RAM, load, readiness, and latest setup log line for each worker.
+   - `colab/fleet.sh lean OldestOpen/Foo.lean` — sync `lean/` to the least-loaded ready worker and type-check a single file.
+   - `colab/fleet.sh build [n]` — sync `lean/` and run `lake build`.
+   - `colab/fleet.sh sh <n> '<command>'` — run an arbitrary command inside `lean/` on worker `n`.
+   - `npm run audit:lean` — run the declaration and axiom audit (`docs/RULES.md` §5) on a ready worker.
+
+Because Colab runtimes are ephemeral, re-run `colab/fleet.sh setup` whenever a runtime is recycled.

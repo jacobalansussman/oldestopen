@@ -247,7 +247,7 @@ ${body}
 </main>
 <footer class="site">
   <p>${fmtNum(catalog.length)} source text${catalog.length === 1 ? '' : 's'} cataloged · ${fmtNum(problems.length)} ${problems.length === 1 ? 'entry' : 'entries'} (${fmtNum(open.length)} open, ${fmtNum(settled.length)} settled) · built ${new Date().toISOString().slice(0, 10)}</p>
-  <p><a href="${REPO}">Data, Lean proofs and code on GitHub</a></p>
+  <p><a href="${REPO}">Data, Lean proofs, and code on GitHub</a></p>
 </footer>
 <script>${THEME_SCRIPT}</script>
 </body>

@@ -1,9 +1,7 @@
-# corpus/
+# `corpus/`
 
-The texts themselves, in their original languages. There is one folder per catalog entry,
-`corpus/<slice>/<catalog-id>/`, holding the text files and a `SOURCE.yaml` that records edition, licence, coverage
-and origin for each one. Texts are stored only when copying is allowed (docs/RULES.md §7). Copyrighted editions are
-linked in `SOURCE.yaml`, and bulk files such as scans live in the store outside git.
+Original-language source texts corresponding to entries in `catalog/`. Each cataloged work has a matching folder at `corpus/<slice>/<catalog-id>/` containing its redistributable text files and a `SOURCE.yaml` file that records the edition, license, coverage, and origin of each file.
 
-The format is in `docs/CORPUS.md`. Check it with `npm run corpus:check`, and see progress with
-`npm run corpus:stats`.
+Texts are committed here only when their license permits redistribution (`docs/RULES.md` §7). Copyrighted editions are cited and linked in `SOURCE.yaml`, and bulk artifacts such as page scans live in external storage outside git.
+
+See [`docs/CORPUS.md`](../docs/CORPUS.md) for the specification. Validate all folders with `npm run corpus:check`, and view collection progress with `npm run corpus:stats`.
