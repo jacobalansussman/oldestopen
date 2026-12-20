@@ -235,6 +235,33 @@ The survey of texts from 120 to 1277 CE is still under way. Two independent read
 
 **Independence.** The rule is independent of Nicomachus, but not of Thābit ibn Qurra. All three authors transmit the same rule, and it is not known whether Ibn Sīnā or al-Baghdādī wrote first.
 
+### How the four amicable statements depend on each other
+
+The five entries amount to four distinct statements. For each n, write a = 3·2ⁿ⁻¹ − 1, b = 3·2ⁿ − 1, c = 9·2²ⁿ⁻¹ − 1, and M = 2ⁿ⁺¹ − 1. By Thābit's theorem, for n ≥ 2, whenever a and b are prime, the resulting pair is amicable if and only if c is prime.
+
+1. There are infinitely many amicable pairs (Thābit's heading; Ibn Fallūs's "without end," read broadly).
+2. Thābit's rule gives a pair for infinitely many n—that is, a, b, and c are all prime infinitely often (Thābit, on the stronger reading).
+3. Whenever M, a, and b are prime (n ≥ 2), the pair is amicable (the rule in Ibn Sīnā, al-Baghdādī, and Ibn Fallūs).
+4. That rule gives a pair for infinitely many n (Ibn Fallūs's "without end," read as a claim about his rule).
+
+**One implies the next.** Statement 4 implies 2, because every pair the later rule produces has a, b, and c prime. Statement 2 implies 1. Neither implication reverses.
+
+**One question bears on three of them.** Statements 2, 3, and 4 all require a and b to be prime together. Suppose a and b are never both prime for any n above 7. Then:
+
+- Statement 2 is false: Thābit's rule yields only the three known pairs (n = 2, 4, 7).
+- Statement 4 is false, for the same reason.
+- Statement 3 is true: for n from 2 to 7, M is prime only at n = 2, 4, and 6; at n = 6, a = 95 is composite; so only n = 2 and n = 4 meet the rule's conditions, and both give amicable pairs (220 and 284; 17,296 and 18,416).
+
+Statement 1 would remain untouched, and proving statement 1 would settle none of the other three.
+
+**What is known.** By our own computation (a probable-prime test, December 2026), a and b are both prime for n = 1, 2, 3, 4, and 7, and for no other n up to 5,000. Borho found no further pair from Thābit's rule up to n = 20,000 (cited by Brentjes 1988, p. 478).
+
+**Limits.**
+
+- This supposition is sufficient to settle the three statements, not necessary: each could be settled by something weaker. A single n where M, a, and b are prime and c is composite would refute statement 3 on its own.
+- Nothing here is proved either way, and we make no claim about which outcome is likely.
+- These links are our own observation; we have not searched the literature for them.
+
 ### Not entries
 
 - **Later statements about perfect numbers:** Ibn Sīnā (Arithmetic, p. 32) states that every perfect number is even; al-Baghdādī, Boethius, and Fibonacci make equivalent claims. The mathematics is open and the wording is clear, but these restate Nicomachus and would be settled alongside his entries. Ibn Sīnā also repeats the false claim of one perfect number per decimal order and notes that final digits of 6 and 8 need not alternate (true).

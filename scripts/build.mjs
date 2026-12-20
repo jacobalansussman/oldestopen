@@ -68,6 +68,19 @@ const nextLabel = (p) => {
 };
 // The second survey (texts from SCOPE_LIMIT to this year) is under way; later years have only been searched briefly.
 const SECOND_SURVEY_LIMIT = 1277;
+// The five amicable-number entries make four statements that depend on one another (docs/attribution-audits.md,
+// "How the four amicable statements depend on each other"). The note is shown only while all five are listed.
+const AMICABLE_IDS = ['thabit-infinitely-many-amicable', 'ibn-sina-amicable-rule', 'al-baghdadi-amicable-rule',
+  'ibn-fallus-amicable-rule', 'ibn-fallus-amicable-without-end'];
+const amicableNote = AMICABLE_IDS.every((id) => rest.some((p) => p.id === id)) ? `
+  <p class="provisional">The five amicable-number entries below amount to four distinct statements, and they are linked.
+  If the rule given by Ibn Sīnā, al-Baghdādī, and Ibn Fallūs produced pairs without end, Thābit's rule would too, and
+  there would be infinitely many amicable pairs; the reverse does not follow. Three of the four also turn on a single
+  question: whether 3·2ⁿ⁻¹&nbsp;−&nbsp;1 and 3·2ⁿ&nbsp;−&nbsp;1 are ever both prime for any n above 7. If they never
+  are, Thābit's rule produces only the three known pairs, and the later rule always holds, because only n&nbsp;=&nbsp;2
+  and n&nbsp;=&nbsp;4 would ever meet its conditions and both give amicable pairs. Whether infinitely many amicable pairs
+  exist would still be open. Nothing is proved either way. These links are our own observation, not taken from the
+  literature; the details are in <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>.</p>` : '';
 // Entries after the survey's cut-off are backups from outside the survey (RULES §7).
 const outside = (p) => p.date.earliest > SCOPE_LIMIT;
 // Entries older than the headline, and how many of them are checked in Lean (RULES §1).
@@ -345,7 +358,7 @@ const home = `
   <p class="provisional">All of these fall outside our completed systematic survey, which covers texts up to
   ${SCOPE_LIMIT}&nbsp;CE. A second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE is still under way: the
   pre-${SECOND_SURVEY_LIMIT} entries below reflect what it has turned up so far, and earlier open problems from those
-  centuries may still emerge. The period after ${SECOND_SURVEY_LIMIT} has only been searched briefly.</p>` : ''}` : ''}
+  centuries may still emerge. The period after ${SECOND_SURVEY_LIMIT} has only been searched briefly.</p>` : ''}${amicableNote}` : ''}
   ${rest.length ? rest.map((p) => `${nextLabel(p)}${card(p)}`).join('\n')
     : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
   ${NOT_HERE}
