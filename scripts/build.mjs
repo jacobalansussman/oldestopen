@@ -128,7 +128,7 @@ function card(p, big = false, showDate = !big) {
   ${dateNote}
   <${big ? 'h2' : 'h3'}>${esc(p.title)}</${big ? 'h2' : 'h3'}>
   <p class="statement">${esc(p.statement.trim())}</p>
-  ${p.caveat ? `<p class="caveat">${esc(p.caveat.trim()).replace(/\[([^\]]+)\]\((https:\/\/doi\.org\/[^)\s]+)\)/g, '<a href="$2">$1</a>')}</p>` : ''}
+  ${p.caveat ? `<p class="caveat">${esc(p.caveat.trim())}</p>` : ''}
   ${quote(p)}
   <p class="meta"><span>${sourceLine(p)}</span>${outside(p) ? `<span class="muted">outside the survey (after ${SCOPE_LIMIT}&nbsp;CE)</span>` : ''}</p>
   <p class="meta"><span class="badge ${esc(p.status)}">${esc(STATUS[p.status])}</span>${proof}${lean}
