@@ -1,0 +1,68 @@
+id: ibn-fallus-amicable-rule
+title: Does Ibn Fallūs's rule always produce amicable numbers?
+statement: |
+  Sum the chessboard numbers 1 + 2 + 4 + … + 2ⁿ. If the sum is prime, add the last term to it and subtract the
+  preceding term from it; if two primes result, their product times the last term gives the first member of an amicable
+  pair. In symbols, for n ≥ 2: if 2ⁿ⁺¹ − 1, 3·2ⁿ − 1, and 3·2ⁿ⁻¹ − 1 are all prime, then 2ⁿ(3·2ⁿ − 1)(3·2ⁿ⁻¹ − 1) and
+  2ⁿ(9·2²ⁿ⁻¹ − 1) are amicable.
+caveat: |
+  Mathematics: open on the conditional reading stated here, for the same reason as Ibn Sīnā's rule: it works at n = 2
+  and n = 4, no other n below about 77 million satisfies all three conditions, and no proof or disproof is known.
+  Wording: contested. The Arabic reads "and two primes result" without an "if." Taken literally, it claims both derived
+  numbers are prime whenever the sum is prime, which fails at n = 6 (the sum is 127, prime, yet 3·2⁵ − 1 = 95 = 5·19).
+  His editor supplies the "if," yielding the three-condition rule stated above. Independence: independent of
+  Nicomachus, but a later statement of the rule found in Ibn Sīnā and al-Baghdādī two centuries earlier.
+kind: yes-no
+date:
+  earliest: 1194
+  latest: 1252
+  note: |
+    The treatise is undated; the range is the author's lifetime (Brentjes 1988, p. 469), who notes that he composed it
+    while on pilgrimage.
+source:
+  text: null
+  author: Ismāʿīl ibn Ibrāhīm ibn Fallūs
+  work: Kitāb iʿdād al-isrār fī asrār al-aʿdād
+  locus: "chapter 2, section 13 (f. 21a–21b)"
+  citation: "Arabic: S. Brentjes, “The first perfect numbers and three types of amicable numbers in a manuscript on elementary number theory by Ibn Fallūs”, Erdem 4, no. 11 (1988), p. 473 (her text of f. 21a line 14 to f. 21b line 8). Our translation."
+  witness: null
+  original: |
+    وتوليدها من الأعداد الشطرنجية بأن نجمعها فإن حصل أول زدنا عليه آخرها ونقصنا منه ما قبل آخرها فيحصل أولان تضرب أحدهما في الآخر ثم المبلغ في آخر الأعداد يخرج أول المتحابين
+  translation: |
+    They are generated from the chessboard numbers as follows: we sum them; if a prime results, we add their last term
+    to it and subtract the preceding term from it, and two primes result; you multiply one by the other, then the
+    product by the last of the summed numbers, yielding the first of the two amicable numbers.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The "chessboard numbers" are the powers of two: 1, 2, 4, 8, …. Brentjes (1988, p. 473) translates with a supplied
+    second "if" ("(If) two prime numbers result") and reads a general three-condition rule, noting that Ibn Fallūs,
+    unlike Ibn Sīnā's printed text, makes the prime-sum condition unambiguously general. That reading is open. As
+    printed, however, the Arabic has no second "if": taken literally, it claims that two primes result whenever the sum
+    is prime, which is false at n = 6 (127 is prime; 95 is not). Because one reading is open and the other false, the
+    entry is graded contested. Whether the "if" is absent in all three surviving manuscripts of the treatise has not
+    been checked.
+
+    The edge case n = 1 (1 + 2 = 3, giving 5 and 2, and the non-amicable pair 20 and 34) falls inside the wording
+    unless two is excluded from the primes. Ibn Fallūs follows Nicomachus, for whom primes are odd, though his own
+    definition of prime has not been checked directly in the manuscript.
+status: open
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: |
+  A backup entry from outside the completed survey, which covers texts up to 120 CE (RULES §7). It turned up in the
+  ongoing survey of texts from 120 to 1277 CE.
+
+  The mathematics is identical to ibn-sina-amicable-rule; see the notes there for the status evidence.
+
+  The Arabic was verified on page images of Brentjes's article (p. 473) in December 2026; the manuscripts themselves
+  (Berlin 5970, Cairo Dār al-Kutub, Istanbul Aya Sofya 2761) have not been inspected. Brentjes notes that Quṭb al-Dīn
+  al-Shīrāzī transmits the rule in the same form later in the century.
+
+  The same passage closes by stating that amicable numbers are generated "without end"; that claim is tracked as a
+  separate entry (ibn-fallus-amicable-without-end). The treatise also defines a "third kind" of amicable numbers (one
+  even, one odd) without asking whether such a pair exists, so that modern open question is not an entry.

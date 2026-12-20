@@ -1,0 +1,105 @@
+id: ibn-sina-amicable-rule
+title: Does Ibn Sīnā's rule always produce amicable numbers?
+statement: |
+  Sum the doubling series 1 + 2 + 4 + … + 2ⁿ. If the sum is prime, and both the sum plus its last term and the sum
+  minus the preceding term are prime, then the product of those two primes and the last term has an amicable partner:
+  itself plus the last term times their sum. In symbols, for n ≥ 2: if 2ⁿ⁺¹ − 1, 3·2ⁿ − 1, and 3·2ⁿ⁻¹ − 1 are all
+  prime, then 2ⁿ(3·2ⁿ − 1)(3·2ⁿ⁻¹ − 1) and 2ⁿ(9·2²ⁿ⁻¹ − 1) are amicable.
+caveat: |
+  Mathematics: open on the three-prime reading stated here. The rule works at n = 2 (220 and 284) and n = 4 (17,296
+  and 18,416). In general it holds if and only if 9·2²ⁿ⁻¹ − 1 is prime whenever the three conditions are met—neither
+  proved nor disproved, and no other n below about 77 million satisfies all three conditions. Wording: contested. The
+  printed Cairo edition uses two dual pronouns, and one specialist (Brentjes 1988) reads the prime-sum clause as a
+  remark about the preceding example (220 and 284) rather than a general condition. Without that condition the rule is
+  false: n = 3 yields 2,024 and 2,296, which are not amicable. Independence: independent of Nicomachus, but derived
+  from Thābit ibn Qurra's theorem with its final condition omitted; al-Baghdādī gives the same rule around the same
+  time.
+kind: yes-no
+date:
+  earliest: 1020
+  latest: 1027
+  note: Composition of the Shifāʾ, completed in Isfahan around 1027.
+source:
+  text: null
+  author: Ibn Sīnā (Avicenna)
+  work: "Kitāb al-Shifāʾ, Mathematics, Part 2: Arithmetic (al-Ḥisāb)"
+  locus: "Book 1, p. 28, lines 15–20 (ed. Maẓhar)"
+  citation: "Arabic: Ibn Sīnā, al-Shifāʾ, al-Riyāḍiyyāt 2: al-Ḥisāb, ed. ʿAbd al-Ḥamīd Luṭfī Maẓhar, rev. Ibrāhīm Madkūr (Cairo, 1975), p. 28, lines 15–20. Read in the Qom offset reprint (Marʿashī Najafī, 1405 AH / 1984–85; 2nd printing 1433 AH / 2012 CE), whose page and line numbers match citations to the 1975 Cairo print; also compared with MS Leiden, Cod. Or. 84 (1476–77 CE), f. 640r. Our translation."
+  witness: null
+  original: |
+    وإذا جمعت أعداد زوج الزوج والواحد معهما فاجتمع عدد أول بشرط أن يكون إذا زيد عليهما آخرها ونقص الذي قبله كان المبلغ بعد الزيادة والمبلغ بعد النقصان أوليا فضرب المبلغ المزيد عليه في المبلغ المنقوص ثم ضرب ما اجتمع في آخر المجموعات حصل عدد له حبيب، وحبيبه العدد الذي يكون من زيادة مجموع الزائد والناقص المذكورين ضربا في آخر المجموعات على العدد الموجود أولا الذي له حبيب وهما متحابان.
+  translation: |
+    When you sum the even-times-even numbers, with the unit along with the two of them, and a prime number results—on
+    condition that when their last term is added to the two of them and the term before it is subtracted, the total
+    after addition and the total after subtraction are prime—then multiplying the increased total by the decreased
+    total, and multiplying the product by the last of the summed numbers, yields a number that has a friend. Its friend
+    is the number obtained by adding the sum of the aforementioned increased and decreased numbers, multiplied by the
+    last of the summed numbers, to the first number found (the one that has a friend). The two are amicable.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The even-times-even numbers are the doubling sequence 2, 4, 8, …. As printed in Maẓhar's edition, the sentence
+    twice uses a dual pronoun ("with the two of them", "to the two of them"), even though the noun "numbers" (aʿdād),
+    "their last" (ākhiruhā), and "the last of the summed numbers" (ākhir al-majmūʿāt) are all plural. Two published
+    interpretations disagree.
+
+    Rashed (1983, note 30a) reads a general three-condition rule, as stated above, adding that this requires correcting
+    the edition's reading (without specifying which words). Brentjes (1988, pp. 474–475) retains the first dual and
+    takes it to refer back to the preceding example, 220 and 284: the two even-times-even numbers 2 and 4 plus the unit
+    make 7, a prime. On her reading, the only general conditions are that the two derived numbers are prime—a rule that
+    fails at n = 3. She also emends the singular "prime" (awwaliyyan) at line 17 to the dual (awwalayn).
+
+    Inspection of the printed page (December 2026, by two independent readers) confirms the exact wording above and
+    shows that Maẓhar's apparatus records no manuscript variant for lines 15–20. However, lines 4–14 only list the
+    divisors of 284 and 220 without singling out 2 and 4 or the sum 7, and Maẓhar's own editorial notes (p. 12) write
+    the passage's quantities as general formulas in n (without stating which must be prime). Furthermore, an
+    independent manuscript not collated by Maẓhar—Leiden, Universiteitsbibliotheek, Cod. Or. 84 (copied 1476–77 CE),
+    f. 640r—reads non-dual pronouns in both places (maʿahā, ʿalayhā) and also corrects an identical unnoted spurious
+    dual on printed p. 67, line 17 (minhumā vs. Leiden f. 647v minhā); Ibn Sīnā's own Geometry (Book IX, Prop. 36,
+    p. 295) likewise uses non-dual maʿahā in the parallel Euclidean formula. Because Maẓhar's published critical edition
+    still prints the two duals without apparatus notes and specialists disagree in print, the entry remains graded
+    contested.
+
+    The edge case n = 1 (1 + 2 = 3, giving 5 and 2, and the non-amicable pair 20 and 34) is excluded on the natural
+    reading: the sentence refers to "numbers" with a last term and a preceding one, and Ibn Sīnā classifies prime and
+    composite as kinds of odd number (p. 31, line 21). Still, he never states explicitly that two is not prime, and he
+    cross-references Euclid's Elements, where two is prime.
+status: open
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: |
+  A backup entry from outside the completed survey, which covers texts up to 120 CE (RULES §7). It turned up in the
+  ongoing survey of texts from 120 to 1277 CE. Thābit's Proposition 10 (thabit-infinitely-many-amicable) is older and
+  sits first in line when contested readings are counted.
+
+  Why it is open. Whenever 3·2ⁿ − 1 and 3·2ⁿ⁻¹ − 1 are odd primes, the proper divisors of the first number always sum
+  to the second, and those of the second sum to the first if and only if 9·2²ⁿ⁻¹ − 1 is prime (Annaby 2023, Lemmas 1
+  and 2; verified independently). The rule therefore claims that whenever 2ⁿ⁺¹ − 1, 3·2ⁿ − 1, and 3·2ⁿ⁻¹ − 1 are prime
+  (n ≥ 2), 9·2²ⁿ⁻¹ − 1 is also prime. The first condition requires 2ⁿ⁺¹ − 1 to be a Mersenne prime. Across all 52
+  Mersenne primes known in December 2026 beyond 31, at least one of the other two numbers is composite (Annaby checked
+  the first 51; we verified all 52). Because GIMPS has exhaustively tested every Mersenne exponent below 77,232,917
+  (milestone of 8 September 2025), no n below that bound satisfies all three conditions except 2 and 4. Neither a larger
+  counterexample nor a proof is known. Annaby calls the rule an unsolved conjecture, and a December 2026 literature
+  search found no later proof or refutation.
+
+  The same rule appears in al-Baghdādī (al-baghdadi-amicable-rule) and Ibn Fallūs (ibn-fallus-amicable-rule). Brentjes
+  suggests it arose from the Aya Sofya manuscript tradition of Thābit's theorem—which includes 2ⁿ⁺¹ − 1 among the
+  primality conditions—with Thābit's final condition on 9·2²ⁿ⁻¹ − 1 dropped.
+
+  On p. 32 of the same edition, Ibn Sīnā also states that every perfect number is even, that there is one in each
+  decimal order (false), and that their final digits are 6 or 8 though not necessarily alternating (true). These restate
+  Nicomachus and are not separate entries here.
+
+  A Lean statement exists in the 120–1277 survey's Lean project
+  (OldestOpen1277.IbnSinaBaghdadiAmicable.IbnSinaAmicableConjecture) and has not yet been moved into this repository or
+  rebuilt.
+
+  References: R. Rashed, "Nombres amiables, parties aliquotes et nombres figurés aux XIIIème et XIVème siècles",
+  Archive for History of Exact Sciences 28 (1983), 107–147. S. Brentjes, "The first perfect numbers and three types of
+  amicable numbers in a manuscript on elementary number theory by Ibn Fallūs", Erdem 4, no. 11 (1988), pp. 467–483.
+  M. H. Annaby, "On the extraction of amicable pairs between Ibn Sīnā–al-Baghdādī and al-Kāshī", arXiv:2302.12891
+  (2023).

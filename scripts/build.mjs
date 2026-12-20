@@ -32,24 +32,42 @@ const STATUS = {
 };
 const fmtNum = (n) => Number(n).toLocaleString('en-US');
 
+const RETIRED_PROVED = {
+  'ibn-al-khawwam-cube-and-square': {
+    label: 'Proved (Dec 2026, via BSD)',
+    note: 'Proved decidable in Lean 4 (v4.34.1) by combining an effective Mordell-curve solver with OpenAI\'s formalized Birch and Swinnerton-Dyer proof (OAI.NumberTheory.BSD.RADCOM.main; OldestOpen.Khawwam.Abel.answer26_correct, verified with standard axioms only and zero sorry under ordinary Lean; official Comparator check and wording polish pending). Original text preserved crossed out below.',
+  },
+  'ibn-al-khawwam-two-cubes': {
+    label: 'Proved (Dec 2026, via BSD)',
+    note: 'Proved decidable in Lean 4 (v4.34.1) by combining an effective Mordell-curve solver with OpenAI\'s formalized Birch and Swinnerton-Dyer proof (OAI.NumberTheory.BSD.RADCOM.main; OldestOpen.Khawwam.Abel.answer27_correct, verified with standard axioms only and zero sorry under ordinary Lean; official Comparator check and wording polish pending). Original text preserved crossed out below.',
+  },
+};
+const isCrossedOut = (p) => Object.prototype.hasOwnProperty.call(RETIRED_PROVED, p.id);
 const open = problems.filter((p) => p.status === 'open').sort(byDate);
+const activeOpen = open.filter((p) => !isCrossedOut(p));
 const settled = problems.filter((p) => p.status !== 'open').sort(byDate);
 // The oldest entries in a list sorted by date, with any ties.
 const oldest = (list) => list.length ? list.filter((p) => p.date.latest === list[0].date.latest && p.date.earliest === list[0].date.earliest) : [];
 // The headline: the oldest open entries whose attribution counts (RULES §2: word for word, plain meaning, or contested).
-const eligible = open.filter((p) => HEADLINE_GRADES.includes(p.source?.attribution));
+const eligible = activeOpen.filter((p) => HEADLINE_GRADES.includes(p.source?.attribution));
 const head = oldest(eligible);
 const rest = open.filter((p) => !head.includes(p));
 // Next in line: the next open entries at each grade (GRADE_TIERS). Tiers that pick the same entries share one group.
 const nextGroups = [];
 for (const t of GRADE_TIERS) {
-  const picks = oldest(rest.filter((p) => t.grades.includes(p.source?.attribution)));
+  const picks = oldest(rest.filter((p) => !isCrossedOut(p) && t.grades.includes(p.source?.attribution)));
   if (!picks.length) continue;
   const same = nextGroups.find((g) => g.picks.length === picks.length && g.picks.every((p) => picks.includes(p)));
   if (same) same.labels.push(t.label); else nextGroups.push({ labels: [t.label], picks });
 }
-const shownNext = new Set(nextGroups.flatMap((g) => g.picks));
-const otherOpen = rest.filter((p) => !shownNext.has(p));
+// The other open entries are listed oldest first; an entry that is next in line at some grade carries that label.
+const lowerFirst = (l) => l.charAt(0).toLowerCase() + l.slice(1);
+const nextLabel = (p) => {
+  const g = nextGroups.find((x) => x.picks.includes(p));
+  return g ? `<p class="tier">Next in line: ${g.labels.map((l) => esc(lowerFirst(l))).join(' <span aria-hidden="true">·</span> ')}</p>\n  ` : '';
+};
+// The second survey (texts from SCOPE_LIMIT to this year) is under way; later years have only been searched briefly.
+const SECOND_SURVEY_LIMIT = 1277;
 // Entries after the survey's cut-off are backups from outside the survey (RULES §7).
 const outside = (p) => p.date.earliest > SCOPE_LIMIT;
 // Entries older than the headline, and how many of them are checked in Lean (RULES §1).
@@ -123,9 +141,15 @@ function card(p, big = false, showDate = !big) {
   const dateHeader = showDate ? `<p class="item-year">${c.approx ? '<span class="circa">c.</span>' : ''}<span class="num">${c.num}</span><span class="era">${c.era}</span>${p.date.earliest !== p.date.latest ? `<span class="range">${esc(fmtRange(p.date))}</span>` : ''}</p>` : '';
   // Small print under the year, e.g. how a Hijri date converts (date.note).
   const dateNote = showDate && p.date.note ? `<p class="date-note">${esc(p.date.note.trim())}</p>` : '';
-  return `<article class="${big ? 'hero-item' : 'item'}">
+  const retired = RETIRED_PROVED[p.id];
+  const retiredBox = retired
+    ? `<p class="retired-note"><span class="badge true">${esc(retired.label)}</span> ${esc(retired.note)}</p>`
+    : '';
+  return `<article class="${big ? 'hero-item' : 'item'}${retired ? ' crossed-out' : ''}">
   ${dateHeader}
   ${dateNote}
+  ${retiredBox}
+  <div class="${retired ? 'struck-body' : 'card-body'}">
   <${big ? 'h2' : 'h3'}>${esc(p.title)}</${big ? 'h2' : 'h3'}>
   <p class="statement">${esc(p.statement.trim())}</p>
   ${p.caveat ? `<p class="caveat">${esc(p.caveat.trim())}</p>` : ''}
@@ -133,6 +157,7 @@ function card(p, big = false, showDate = !big) {
   <p class="meta"><span>${sourceLine(p)}</span>${outside(p) ? `<span class="muted">outside the survey (after ${SCOPE_LIMIT}&nbsp;CE)</span>` : ''}</p>
   <p class="meta"><span class="badge ${esc(p.status)}">${esc(STATUS[p.status])}</span>${proof}${lean}
   ${unchecked ? '<span class="muted">attribution not yet verified against the original text</span>' : ''}</p>
+  </div>
 </article>`;
 }
 
@@ -295,8 +320,8 @@ const home = `
     verified against a reliable edition rather than a modern summary. Each entry is graded on how directly the passage
     supports it: <strong>word for word</strong> (stated explicitly), <strong>plain meaning</strong> (the natural
     reading of the author's words), or <strong>contested</strong> (the words are present, but careful readers disagree
-    on what they mean). All three count toward the record, with contested entries clearly marked; "Next in line" shows
-    the next open problem at each grade. Later restatements do not count: if a later writer asks for more than the
+    on what they mean). All three count toward the record, with contested entries clearly marked; the list of other
+    open problems below flags the next entry in line at each grade. Later restatements do not count: if a later writer asks for more than the
     original author did—asking for all solutions where the author asked for one, for example—that is a new problem,
     dated to whoever first posed it.</p>
     <p>Entries are titled and stated in their authors' own terms. If a later theorem shows an entry is equivalent to a
@@ -309,14 +334,20 @@ const home = `
 </section>
 
 <section>
-  <h2>Next in line</h2>
-  ${nextGroups.length ? `<p class="provisional">If the problems above are settled, below are the next known open
-  problems at each attribution grade (including contested readings, plain meaning, and word for word).${rest.some(outside)
-    ? ` They fall outside our systematic survey, which covers texts up to ${SCOPE_LIMIT}&nbsp;CE; the period after
-  Nicomachus has only been searched briefly, so earlier open problems may still turn up.` : ''}</p>` : ''}
-  ${nextGroups.length ? nextGroups.map((g) => `<p class="tier">${g.labels.map(esc).join(' <span aria-hidden="true">·</span> ')}</p>
-  ${g.picks.map((p) => card(p)).join('\n')}`).join('\n') : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
-  ${otherOpen.length ? `<p class="tier">Also open</p>\n  ${otherOpen.map((p) => card(p)).join('\n')}` : ''}
+  <h2>Other old open problems</h2>
+  ${rest.length ? `<p class="provisional">Every other open entry on record, ordered from oldest to newest. For each one,
+  we separate three questions. <strong>Is the mathematics open?</strong> The status badge gives the verdict, and the
+  note below the statement explains which reading it applies to. <strong>Did the author actually say it?</strong> The
+  attribution grade below the quotation measures how directly the text supports the claim, and "Why this grade?" sets
+  out the competing reading. <strong>Is it independent?</strong> The same note records whether the entry builds on an
+  earlier one. Any entry labeled "Next in line" would take the headline at that strictness tier if the problems above it
+  were settled.</p>${rest.some(outside) ? `
+  <p class="provisional">All of these fall outside our completed systematic survey, which covers texts up to
+  ${SCOPE_LIMIT}&nbsp;CE. A second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE is still under way: the
+  pre-${SECOND_SURVEY_LIMIT} entries below reflect what it has turned up so far, and earlier open problems from those
+  centuries may still emerge. The period after ${SECOND_SURVEY_LIMIT} has only been searched briefly.</p>` : ''}` : ''}
+  ${rest.length ? rest.map((p) => `${nextLabel(p)}${card(p)}`).join('\n')
+    : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
   ${NOT_HERE}
   ${WHY_SO_FEW}
 </section>

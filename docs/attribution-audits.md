@@ -70,7 +70,7 @@ A preliminary scan of published open-problem lists—Wikipedia's *List of unsolv
 
 - **Ibn al-Khawwām, *al-Fawāʾid al-Bahāʾiyya* (Isfahan, Shaʿbān 675 AH, beginning around 8 January 1277; Fazlıoğlu and Derouiche print "January 1276" due to a calendar-conversion slip):** The strongest lead. Its closing chapter lists 33 problems that the author explicitly states nobody has solved (seven of which Bahāʾ al-Dīn al-ʿĀmilī later repeated around 1600). All 33 were audited individually below.
 - **Perfect cuboid:** Often attributed to Paul Halcke (1719), who found the smallest Euler brick $(44, 117, 240)$ (whose space diagonal is irrational). No evidence was found that Halcke asked for an integer space diagonal; the first explicit statement of the perfect cuboid problem remains unidentified.
-- **Amicable numbers:** Three questions remain open (whether infinitely many pairs exist, whether an opposite-parity pair exists, and whether a coprime pair exists), but no pre-1742 text posing any of them was found in this brief pass.
+- **Amicable numbers:** Three questions remain open (whether infinitely many pairs exist, whether an opposite-parity pair exists, and whether a coprime pair exists), but no pre-1742 text posing any of them was found in this brief pass. (Superseded for the first question: see the survey of 120–1277 CE below.)
 - **Infinitely many Mersenne or Fermat primes:** No pre-1742 poser was found (Eisenstein conjectured infinitely many Fermat primes in 1844).
 - **Odd perfect numbers in Descartes (1638) and Frenicle (1657):** Not independent backups, because they repeat Nicomachus's problem and would be settled simultaneously with it.
 - **Kepler's conjecture (1611) and Fermat's claims:** All settled.
@@ -174,3 +174,78 @@ Both problems are therefore graded **contested** and recorded as backup entries 
 
 - **Counting contested readings:** Ibn al-Khawwām #26 and #27 (1277);
 - **Plain meaning and word for word:** Goldbach's conjecture (1742).
+
+(Later in December 2026, the ongoing 120–1277 CE survey turned up older contested entries; see the next section. Ibn al-Khawwām's two problems remain on the site as open, contested entries dated 1277.)
+
+## Survey of 120–1277 CE: amicable numbers (December 2026)
+
+The survey of texts from 120 to 1277 CE is still under way. Two independent readers each compiled the open candidates it had produced and checked one another's lists against page images of the editions. This section records what both verified directly. For every item it separates three questions: whether the mathematics is open, whether the author's words state the claim, and whether it is independent of an earlier entry.
+
+**Notation.** For n ≥ 2, write M = 2ⁿ⁺¹ − 1, a = 3·2ⁿ⁻¹ − 1, b = 3·2ⁿ − 1, and c = 9·2²ⁿ⁻¹ − 1. Thābit's theorem states that if a, b, and c are prime, then 2ⁿab and 2ⁿc are amicable.
+
+### Thābit ibn Qurra, Proposition 10 (c. 860–901)
+
+- **Edition:** A. S. Saidan, *Amicable Numbers by Thābit ibn Qurra* (Amman, 1977), pp. 50 and 54, verified on page images.
+- **The words:** The heading promises to show how to find amicable numbers "as many as we wish" (*kam shiʾnā*); the text twice instructs the reader to continue along the doubling series "until we reach" numbers that are prime.
+- **Mathematics:** Whether infinitely many amicable pairs exist is open (Guy, *Unsolved Problems in Number Theory*, B4). Whether Thābit's rule itself yields infinitely many is also open; only n = 2, 4, and 7 are known.
+- **Attribution:** Contested. Read broadly, the heading and loop assert infinitely many pairs; read narrowly, they merely announce a general construction, while the proof establishes only the conditional rule. Rashed (1983, p. 119) notes that neither the Arabic writers nor Fermat and Descartes seem to have doubted that the theorem yields infinitely many pairs.
+- **Manuscripts:** Saidan prints the Aya Sofya 4830 text (1229 CE), which requires M, a, and b to be prime before testing c. The older Paris manuscript, BnF arabe 2457 (copied in 969 CE), names only a and b there (Saidan's apparatus, p. 54; quoted by Brentjes 1988, note 50), and Thābit's proof uses only a, b, and c. The heading has no variant.
+- **Independence:** Independent of Nicomachus.
+- **Entry:** `problems/thabit-infinitely-many-amicable.yaml`. This is now the earliest open backup when contested readings are counted.
+
+### The three-prime rule: Ibn Sīnā, al-Baghdādī, and Ibn Fallūs
+
+**The rule:** if M, a, and b are prime (n ≥ 2), then 2ⁿab and 2ⁿc are amicable. It corresponds to the Aya Sofya form of Thābit's theorem with the final condition (c prime) omitted.
+
+**Mathematics.** Whenever a and b are odd primes, the pair is amicable if and only if c is prime (Annaby, arXiv:2302.12891, 2023, Lemmas 1 and 2; independently verified). Thus the rule asserts that M, a, and b all prime implies c prime.
+
+- It holds at n = 2 (220 and 284) and n = 4 (17,296 and 18,416).
+- For every one of the 52 Mersenne primes known beyond 31, either a or b is composite (Annaby checked the first 51; verified here for all 52, alongside a direct check of every n ≤ 3,000).
+- Every Mersenne exponent below 77,232,917 has been tested exhaustively (GIMPS milestone, 8 September 2025), so no other n below that bound satisfies all three conditions.
+- No proof is known that the conditions never hold again, or that c would be prime if they did. Annaby calls the rule an unsolved conjecture, and a December 2026 search found no later proof or refutation.
+- With only a and b prime, the rule is false: n = 3 yields 2,024 and 2,296, which are not amicable.
+- With n = 1 allowed and 2 counted as prime, the rule is also false: it yields 20 and 34, which are not amicable.
+
+**Ibn Sīnā, *al-Shifāʾ*, Arithmetic, p. 28, lines 15–20 (c. 1020–1027).**
+
+- **Edition:** ed. ʿAbd al-Ḥamīd Luṭfī Maẓhar, rev. Ibrāhīm Madkūr (Cairo, 1975), verified in the Qom offset reprint (Marʿashī Najafī, 1405 AH / 1984–85; 2nd printing 1433 AH / 2012 CE, ISBN 978-600-161-071-4), whose page and line numbers match citations to the 1975 Cairo print (and whose preface footnotes explicitly cite the 1975 Cairo edition).
+- **The words:** As quoted in the entry. Two pronouns are dual ("with the two of them", "to the two of them"), while the noun "numbers," "their last," and "the last of the summed numbers" are plural and "prime" at line 17 is singular.
+- **Apparatus in the edition:** Page 28 carries only one note (at line 4) and records no manuscript variant for lines 15–20. Because Madkūr's preface notes that Maẓhar collated three manuscripts, repaired copyist errors, and died before final publication, silence on p. 28 is weak evidence about the manuscripts.
+- **Two published readings:** Rashed (1983, note 30a) reads the general three-prime rule, adding that this requires correcting the edition's reading (without specifying which words). Brentjes (1988, pp. 474–475) retains the first dual, takes the opening clause to refer back to the preceding example (220 and 284: 2 + 4 + 1 = 7), and reads a general two-prime rule, which is false at n = 3.
+- **Context and editor's notes:** Lines 4–14 only list the divisors of 284 and 220 without singling out 2 and 4 or the sum 7; lines 1–3 treat "the even-times-even numbers" in general. Maẓhar's own remarks (p. 12) write M + 2ⁿ = b, M − 2ⁿ⁻¹ = a, and a + b = 9·2ⁿ⁻¹ − 2 for a general n (without stating which must be prime).
+- **Independent manuscript check (MS Leiden, Cod. Or. 84, 1476–77 CE):** An uncollated 15th-century witness (`https://hdl.handle.net/1887.1/item:3351173`, f. 640r) reads non-dual pronouns in both places (*maʿahā* and *ʿalayhā*) and also reads non-dual *minhā* on f. 647v where Maẓhar's printed p. 67, line 17 prints an unnoted spurious dual (*minhumā*); Ibn Sīnā's own *Geometry* (Book IX, Prop. 36, p. 295) likewise uses non-dual *maʿahā* in the parallel Euclidean formula.
+- **n = 1:** The sentence speaks of "numbers" with a last term and a preceding one, and on p. 31, line 21 Ibn Sīnā treats prime and composite as kinds of odd number. Still, he never explicitly says 2 is not prime, and he cross-references Euclid's *Elements*, where 2 is prime.
+- **Attribution:** Contested. Although the Leiden manuscript and internal evidence strongly favor the three-prime reading, Maẓhar's published critical edition still prints the two duals without apparatus notes, two specialists disagree in print, and n ≥ 2 is inferred rather than stated verbatim.
+- **Entry:** `problems/ibn-sina-amicable-rule.yaml`.
+
+**al-Baghdādī, *al-Takmila fī al-ḥisāb*, pp. 230–231 (before 1037).**
+
+- **Edition:** A. S. Saidan (Kuwait, 1985), verified on page images.
+- **The words:** He states all three tests at the step after 220 and 284 (both numbers prime, and a prime left after subtracting the next even-times-even number), yet his closing loop sentence ("and this is its rule") mentions only the two primes.
+- **Attribution:** Contested. Carrying all three tests to every step yields the open rule; taking the closing sentence literally yields the false two-prime rule. Because he defines four as the first even-times-even number, n starts cleanly at 2.
+- **Entry:** `problems/al-baghdadi-amicable-rule.yaml`.
+
+**Ibn Fallūs, *Kitāb iʿdād al-isrār*, chapter 2, section 13 (1194–1252).**
+
+- **Edition:** The Arabic printed by Brentjes (1988, p. 473), verified on page images; the manuscripts themselves have not been inspected.
+- **The rule:** The Arabic says "and two primes result" without an "if." Brentjes supplies the "if" to obtain the three-prime rule. Taken literally, it asserts that both derived numbers are prime whenever M is prime, which fails at n = 6 (M = 127; a = 95).
+- **"Without end":** The passage closes "and in this way they are generated without end." Read broadly, this claims infinitely many amicable pairs (open); read narrowly, it means "and so on."
+- **Attribution:** Contested for both entries.
+- **Entries:** `problems/ibn-fallus-amicable-rule.yaml`, `problems/ibn-fallus-amicable-without-end.yaml`.
+
+**Independence.** The rule is independent of Nicomachus, but not of Thābit ibn Qurra. All three authors transmit the same rule, and it is not known whether Ibn Sīnā or al-Baghdādī wrote first.
+
+### Not entries
+
+- **Later statements about perfect numbers:** Ibn Sīnā (Arithmetic, p. 32) states that every perfect number is even; al-Baghdādī, Boethius, and Fibonacci make equivalent claims. The mathematics is open and the wording is clear, but these restate Nicomachus and would be settled alongside his entries. Ibn Sīnā also repeats the false claim of one perfect number per decimal order and notes that final digits of 6 and 8 need not alternate (true).
+- **Abū Jaʿfar's report** that earlier writers asked whether an odd perfect number exists (Brentjes 1987, p. 223): the same problem as Nicomachus's.
+- **Ibn Fallūs's "third kind" of amicable numbers:** He defines the class (one even, one odd) without asking whether any such pair exists.
+- **Settled claims encountered along the way:** al-Baghdādī's claim that 24 is the unique number whose proper divisors sum to one and a half times itself (false: 91,963,648 is another); al-Karajī's x⁴ + 10 = y² (no rational solution).
+
+### Still unchecked
+
+- Maẓhar's three manuscripts of Ibn Sīnā's Arithmetic (Bakhīt, Dār al-Kutub, Damad al-Jadīda) and a copy of the 1975 Cairo printing itself (beyond the Qom offset reprint and MS Leiden Or. 84).
+- Which exact correction Rashed had in mind in 1983, note 30a (and whether Rashed 1994, p. 312 specifies it).
+- The three manuscripts of Ibn Fallūs, and his own definition of prime.
+- The composition date of Ibn Fallūs's treatise within his lifetime (1194–1252).
+- Moving and rebuilding the Lean statements from the 120–1277 survey's Lean project into this repository.

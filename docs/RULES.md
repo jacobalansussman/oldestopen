@@ -118,16 +118,18 @@ Attribution (§2) is verified the same way:
 - A second agent tries to lower the grade, checking for narrower readings, shifted quantifiers or domains, or phrasing imported from modern secondary literature.
 - If the two agents disagree on how to interpret the passage, the grade is `contested`; otherwise, the lower grade applies.
 
-The grade is stored in `source.attribution`. Until this check runs, the grade remains `unchecked` and the entry is excluded from the ranking. Entries graded `word-for-word`, `plain-meaning`, or `contested` all count in the ranking, with contested entries clearly marked. Below the headline, "Next in line" displays the next open entry at each strictness tier (including contested readings, plain meaning or stricter, and word for word).
+The grade is stored in `source.attribution`. Until this check runs, the grade remains `unchecked` and the entry is excluded from the ranking. Entries graded `word-for-word`, `plain-meaning`, or `contested` all count in the ranking, with contested entries clearly marked. Below the headline, the remaining open entries are listed chronologically, and the next open entry at each strictness tier (including contested readings, plain meaning or stricter, and word for word) is labeled "Next in line."
 
 ## 7. Sources
 
 - **Scope:** All cultures and languages up to and including Nicomachus of Gerasa (c. 100 CE). A text falls in scope if its earliest plausible composition date is 120 CE or earlier; texts whose date range extends past 120 CE are flagged as *borderline*. The catalog aims to cover everything older than the headline so that nothing earlier is overlooked.
 - **Backups:** Entries composed after 120 CE are recorded only as backups in case the headline problems are ever settled, and the site marks them as outside the systematic survey. The current backups are:
-  - counting contested readings: Ibn al-Khawwām's problems 26 and 27 (1277);
+  - counting contested readings: Thābit ibn Qurra's Proposition 10 on amicable numbers (c. 860–901);
   - plain meaning and word for word: Goldbach's conjecture (1742).
 
-  Because the period between Nicomachus and 1742 has only been surveyed briefly, an earlier backup may still exist.
+  The other open backups on record are all graded *contested*: the amicable-number rule in Ibn Sīnā (c. 1020–1027), al-Baghdādī (before 1037), and Ibn Fallūs (before 1252); Ibn Fallūs's statement that amicable numbers are generated "without end"; and Ibn al-Khawwām's problems 26 and 27 (1277). For each entry, the site separates three questions: whether the mathematics is open, how directly the author's words state the claim, and whether the entry is independent of an earlier one.
+
+  A second survey covering 120–1277 CE is still under way, and the period after 1277 has only been searched briefly, so earlier backups may still emerge.
 - **Three tiers**, all tracked in `catalog/`:
   1. **Published:** Editions exist. This is the corpus from which entries are extracted and formalized.
   2. **Known unpublished:** Material known to exist—such as unedited museum tablets—recorded with notes on whether it may contain mathematical problems.

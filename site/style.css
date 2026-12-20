@@ -136,6 +136,14 @@ details.not-here li { margin: 8px 0 0; }
 .item-year .circa { margin-right: 0.25em; font-style: italic; }
 .item-year .era { margin-left: 0.2em; }
 .item-year .range { font: 14px/1 var(--sans); letter-spacing: 0; color: var(--muted); margin-left: 0.8em; }
+.crossed-out .struck-body { opacity: 0.72; }
+.crossed-out .struck-body h3,
+.crossed-out .struck-body .statement,
+.crossed-out .struck-body .caveat,
+.crossed-out .struck-body blockquote,
+.crossed-out .struck-body .why p { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.retired-note { margin: 0 0 14px; padding: 10px 14px; background: var(--done-bg); color: var(--fg); border-left: 3px solid var(--done-fg); border-radius: 4px; font: 14px/1.55 var(--sans); }
+.retired-note .badge { margin-right: 8px; }
 
 .definition { background: var(--code-bg); padding: 18px 22px; border-radius: 6px; }
 .definition summary { font-size: 1.35rem; font-weight: 600; line-height: 1.25; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }

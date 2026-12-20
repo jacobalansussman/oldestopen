@@ -1,0 +1,74 @@
+id: al-baghdadi-amicable-rule
+title: Does al-Baghdādī's rule always produce amicable numbers?
+statement: |
+  Start from 5 and 11, and repeatedly double each number and add one. Whenever both numbers are prime, and the larger
+  minus the matching power of two is also prime, the product of the two primes and that power of two forms one member
+  of an amicable pair. In symbols, for n ≥ 2: if 3·2ⁿ⁻¹ − 1, 3·2ⁿ − 1, and 2ⁿ⁺¹ − 1 are all prime, then
+  2ⁿ(3·2ⁿ − 1)(3·2ⁿ⁻¹ − 1) and 2ⁿ(9·2²ⁿ⁻¹ − 1) are amicable.
+caveat: |
+  Mathematics: open on the three-prime reading stated here, for the same reason as Ibn Sīnā's rule: it works at n = 2
+  and n = 4, no other n below about 77 million satisfies all three conditions, and no proof or disproof is known.
+  Wording: contested. al-Baghdādī states the third test (the subtraction) at the step after 220 and 284, yet his
+  closing sentence—which states the general loop—mentions only the two primes. With only two conditions, the rule is
+  false: n = 3 yields 2,024 and 2,296, which are not amicable. Independence: independent of Nicomachus, but derived
+  from Thābit ibn Qurra; it is the same rule as Ibn Sīnā's, and it is not known which of the two wrote first.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: |
+    The Takmila is undated. al-Baghdādī died in 1037 (429 AH); the earlier bound is our estimate.
+source:
+  text: null
+  author: ʿAbd al-Qāhir ibn Ṭāhir al-Baghdādī
+  work: al-Takmila fī al-ḥisāb (The Completion of Arithmetic)
+  locus: "pp. 230–231 (ed. Saidan)"
+  citation: "Arabic: A. S. Saidan (ed.), ʿAbd al-Qāhir ibn Ṭāhir al-Baghdādī, al-Takmila fī al-ḥisāb (Kuwait: Institute of Arabic Manuscripts, 1985), pp. 230–231. Our translation."
+  witness: null
+  original: |
+    فإن أردنا ما وراء ذلك من الأعداد المتحابة، ضربنا الأحد عشر في اثنين، والخمسة في اثنين، وزدنا على كل واحد من المبلغين واحداً، ونظرنا: فإن كان كل واحد منهما أولياً، وإذا أسقط منه زوج الزوج الذي يلي ما أسقط أولاً، بقي عدد أولي، ضرب أحدهما في الآخر، ثم ما بلغ في زوج الزوج الثاني، وهو ثمانية. وإن لم يكونا من الأعداد الأولية، فلا يكون منهما عددان متحابان، وينبغي أن يضربا في اثنين ويزاد على كل واحد من المبلغين واحد، ثم لا يني يفعل ذلك إلى أن ينتهي الأمر فيهما إلى أن يكون العددان من الأعداد الأولية، فنضرب أحدهما في الآخر، ثم ما بلغ في زوج الزوج الذي في رتبته، فما بلغ فهو أحد العددين المتحابين. وهذا قياسه.
+  translation: |
+    If we want amicable numbers beyond that, we multiply eleven by two and five by two, add one to each result, and
+    check: if each is prime, and when the even-times-even number following the one subtracted first is subtracted from
+    it a prime remains, we multiply one by the other and the result by the second even-times-even number, which is
+    eight. If they are not prime, they yield no amicable pair, and each should be multiplied by two with one added to
+    the result. One keeps doing this until both numbers are prime; then we multiply one by the other and the result by
+    the even-times-even number of that rank, yielding one of the two amicable numbers. And this is its rule.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    al-Baghdādī first constructs 220 and 284 from 5 and 11, checking that 11 is prime and that 11 − 4 is prime. In the
+    passage quoted he moves to the next step and again states three tests: both new numbers prime, and a prime left
+    after subtracting the next even-times-even number. On one reading, "and this is its rule" carries all three tests
+    into every later step, giving the open rule stated above. On the other reading, the closing sentence is taken
+    literally: repeat until "the two numbers are prime," then multiply. That two-condition rule is false—at the very
+    next step, 23 and 11 are both prime, yielding 2,024 and 2,296, which are not amicable. (His third test does fail
+    there, since 23 − 8 = 15, though he does not say what to do when the two numbers are prime and the third test
+    fails.) Because both readings fit the Arabic, the entry is graded contested. He explicitly defines four as the
+    first even-times-even number, so the rule starts cleanly at n = 2.
+status: open
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: |
+  A backup entry from outside the completed survey, which covers texts up to 120 CE (RULES §7). It turned up in the
+  ongoing survey of texts from 120 to 1277 CE.
+
+  The mathematics is identical to ibn-sina-amicable-rule; see the notes there for the status evidence (Annaby 2023;
+  the 52 known Mersenne primes; the GIMPS milestone of 8 September 2025).
+
+  The passage was verified on page images of Saidan's edition (pp. 230–231) in December 2026. Saidan notes at the foot
+  of p. 230 that pages are missing from one of his two manuscripts here, leaving him to rely on the other alone.
+
+  Elsewhere in the Takmila, al-Baghdādī makes other claims about perfect and related numbers—including that every
+  perfect number ends in 6 or 8 (restating Nicomachus) and that 24 is the only number whose proper divisors sum to one
+  and a half times itself (false: 91,963,648 is another). Neither is a separate entry here.
+
+  A Lean statement for the three-condition rule exists in the 120–1277 survey's Lean project
+  (OldestOpen1277.IbnSinaBaghdadiAmicable) and has not yet been moved into this repository or rebuilt.
+
+  Reference: M. H. Annaby, "On the extraction of amicable pairs between Ibn Sīnā–al-Baghdādī and al-Kāshī",
+  arXiv:2302.12891 (2023).

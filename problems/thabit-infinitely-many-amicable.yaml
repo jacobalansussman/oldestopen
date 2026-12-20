@@ -1,0 +1,78 @@
+id: thabit-infinitely-many-amicable
+title: Can we find as many amicable numbers as we wish?
+statement: |
+  There are infinitely many pairs of amicable numbers—pairs of distinct positive integers in which each equals the sum
+  of the proper divisors of the other.
+caveat: |
+  Mathematics: open. Whether infinitely many amicable pairs exist has neither been proved nor disproved. Wording:
+  contested. Thābit announces that he will show how to find amicable numbers "as many as we wish," yet what he actually
+  proves is a conditional rule that yields a pair whenever certain numbers are prime. That rule is known to produce only
+  three pairs (220 and 284; 17,296 and 18,416; 9,363,584 and 9,437,056), and whether it generates infinitely many is
+  also open. Independence: independent of Nicomachus's perfect-number claims.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 901
+  note: |
+    The treatise is undated. Thābit ibn Qurra died in February 901; the earlier bound estimates the start of his
+    working life in Baghdad.
+source:
+  text: null
+  author: Thābit ibn Qurra
+  work: Maqāla fī istikhrāj al-aʿdād al-mutaḥābba (On Finding Amicable Numbers)
+  locus: "Proposition 10"
+  citation: "Arabic: A. S. Saidan (ed.), Amicable Numbers by Thābit ibn Qurra (Amman: University of Jordan, 1977), p. 50, with the editor's apparatus on p. 54 (from two manuscripts: Istanbul, Aya Sofya 4830, and Paris, BnF arabe 2457). Our translation."
+  witness: null
+  original: |
+    نريد أن نبين كيف نجد اعدادا متحابة ، كم شئنا .
+    … فان كان كل واحد من اعداد ز ، ح ، ط عددا اولا غير الاثنين ، فهو الذي نريد ، والا تجاوزنا الاعداد التي جمعت الى غيرها حتى ننتهي الى ما تكون هذه الاعداد منه اوايل .
+  translation: |
+    We wish to show how to find amicable numbers, as many as we wish.
+    … If each of the numbers z, ḥ, ṭ is a prime number other than two, that is what we want; otherwise we move past the
+    summed numbers to others, until we reach a point where these numbers are prime.
+  emendation: null
+  attribution: contested
+  attribution_note: |
+    The heading of Proposition 10 promises amicable numbers "as many as we wish" (kam shiʾnā), and the text twice
+    instructs the reader to continue along the doubling series "until we reach" numbers that are prime. Read broadly,
+    this asserts that the method never runs dry—implying infinitely many amicable pairs. Read narrowly, "as many as we
+    wish" is a standard idiom for introducing a general construction, and the proof that follows establishes only that
+    the rule works whenever its auxiliary numbers are prime, without claiming how often that occurs. Because both
+    readings fit the Arabic, the entry is graded contested, matching Nicomachus's "and so on to infinity" (I.16.4).
+    Rashed (1983, p. 119) remarks that neither the Arabic writers nor Fermat and Descartes seem to have doubted that the
+    theorem produces infinitely many pairs.
+
+    The two surviving manuscripts also differ in the quoted condition. Saidan prints the Aya Sofya 4830 text (1229 CE),
+    which requires three numbers (z = 2ⁿ⁺¹ − 1, ḥ = 3·2ⁿ − 1, ṭ = 3·2ⁿ⁻¹ − 1) to be prime before testing the fourth
+    (9·2²ⁿ⁻¹ − 1). The older Paris manuscript (BnF arabe 2457, copied in 969 CE) names only ḥ and ṭ there, as Saidan
+    records in his apparatus (p. 54), and Thābit's proof uses only ḥ, ṭ, and the fourth number. The heading itself has
+    no manuscript variant.
+status: open
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: |
+  A backup entry from outside the completed survey, which covers texts up to 120 CE (RULES §7). It turned up in the
+  ongoing survey of texts from 120 to 1277 CE and is now the earliest backup when contested readings are counted—about
+  380 years older than Ibn al-Khawwām's problems (1277).
+
+  Two open questions sit behind the broad reading: (1) whether infinitely many amicable pairs exist at all (Guy,
+  Unsolved Problems in Number Theory, B4), and (2) whether Thābit's rule itself generates infinitely many. For (2),
+  only n = 2, 4, and 7 are known under the Paris manuscript's three-prime condition, and only n = 2 and 4 under the Aya
+  Sofya text's four-prime condition (at n = 7, 2⁸ − 1 = 255 is composite). Borho found no further pair up to
+  n = 20,000 (cited by Brentjes 1988, p. 478). The entry formalizes (1), which matches the heading.
+
+  The conditional rule itself (if the numbers are prime, the resulting pair is amicable) is Thābit's proved theorem and
+  is not the open claim here.
+
+  The heading and quoted sentence were verified directly on page images of Saidan's edition (pp. 50 and 54) in December
+  2026 by two independent readers (see also Brentjes 1988, note 50). Lean statements for both (1) and (2) exist in the
+  120–1277 survey's Lean project (OldestOpen1277.ThabitAmicable) and have not yet been moved into this repository or
+  rebuilt.
+
+  References: R. Rashed, "Nombres amiables, parties aliquotes et nombres figurés aux XIIIème et XIVème siècles",
+  Archive for History of Exact Sciences 28 (1983), 107–147. S. Brentjes, "The first perfect numbers and three types of
+  amicable numbers in a manuscript on elementary number theory by Ibn Fallūs", Erdem 4, no. 11 (1988), pp. 467–483.
