@@ -80,7 +80,7 @@ A preliminary scan of published open-problem lists—Wikipedia's *List of unsolv
 **Sources:**
 - İhsan Fazlıoğlu, "İbn el-Havvâm, eserleri ve el-Fevâid el-Bahâiyye…'deki çözümsüz problemler bahsi," *Osmanlı Bilimi Araştırmaları* 1 (1995), open access via DergiPark (file 13359), which builds on Abdeljaouad (1986) and includes a critical Arabic edition of the 33 problems in Appendix 2 (pp. 122–125) collated from ten manuscripts (including BL Or. 5615 and India Office 771).
 - Derouiche, arXiv:2511.08400 (2025), which omits problems 7 and 24 and misstates several formulas, though its Figure 1 reproduces one page of the Sadr Madrasa manuscript covering the chapter heading and problems 1–4.
-- G. H. F. Nesselmann, *Essenz der Rechenkunst* (1843, Archive.org `essenzderrechenk00amil`), checked for the problems repeated by Bahāʾ al-Dīn al-ʿĀmilī (corresponding to Ibn al-Khawwām #1, 4, 8, 17, 18, 19, 24, and 32).
+- G. H. F. Nesselmann, *Essenz der Rechenkunst* (1843, Archive.org `essenzderrechenk00amil`), checked for the seven problems repeated by Bahāʾ al-Dīn al-ʿĀmilī (in his order, Ibn al-Khawwām #4, 18, 17, 24, 32, 8, and 19; the same list is in Fazlıoğlu 1995, p. 81).
 - Tomov, "Mathematical remarks on a list of problems attributed to Ibn al-Khawwām" (Zenodo 22978633, 2026, CC BY), which corrects Derouiche and supplies proofs for problems 11, 16, 17, 21, and 28.
 
 Following Fazlıoğlu, all problems are interpreted over the positive rational numbers. Rational-point checks below were verified in PARI/GP 2.19 (`ellrank` for proved Mordell–Weil ranks and `hyperellratpoints` for point searches).
@@ -107,7 +107,7 @@ Following Fazlıoğlu, all problems are interpreted over the positive rational n
 | 18 | $x^2 + 10$ and $x^2 - 10$ both squares | Impossible | 10 is not a congruent number (Genocchi); PARI rank 0 |
 | 19 | $x^2 + x + 2$ and $x^2 - x - 2$ both squares | Solved ($x = 34/15$) | Genocchi 1885 (cited by Fazlıoğlu); Tomov §4.6 |
 | 20 | $x^4 + 10x + 10$ a square | Solved ($x = 3$) | Libri (cited by Fazlıoğlu); Tomov §4.6 |
-| 21 | A square minus its root, times its root, equals the square | Solved (no rational root) | Cubic (Tomov §4.4) |
+| 21 | A square minus its root, times the root of that difference, equals the square: $(x^2 - x)\sqrt{x^2 - x} = x^2$ | Solved (no rational root) | Cubic $x^3 - 3x^2 + 2x - 1 = 0$ (Fazlıoğlu; Tomov §4.4) |
 | 22 | Two numbers with difference $10\sqrt{y}$ and $x/y + y/x = \sqrt{y}$ | Solved | Cubic (Cardano) |
 | 23 | A cube whose difference from its own square is a square | Impossible (except trivial $1$) | Reduces to Euler's theorem on $y^2 = x^3 \pm 1$; PARI rank 0 |
 | 24 | A cube split into two cubes | Impossible | Fermat $n = 3$ |
@@ -138,7 +138,7 @@ Following Fazlıoğlu, all problems are interpreted over the positive rational n
 The Arabic participle *mafrūḍ* (`مفروض`, "posited, given") is the standard term for an input datum—used identically in problems 4, 5, 6, 15, and 25 for a value fixed in advance by the poser rather than chosen by the solver. Neither problem includes a qualifier such as "for any number," "when possible," or "which numbers." Two readings therefore remain possible:
 
 - **Reading A (narrow — settled):** Solve it for *any* given positive rational number. This is **impossible**: $1$ is neither a sum of two positive rational cubes (Fermat $n = 3$) nor a sum of a positive rational cube and a positive rational square (Euler: the only rational solutions to $y^2 = x^3 + 1$ have $x \in \{-1, 0, 2\}$).
-- **Reading B (broad — open):** Determine *which* given numbers can be split this way, and find the decomposition when possible. This remains **open**: no general algorithm is known, as deciding solvability amounts to computing the rank of an elliptic curve.
+- **Reading B (broad — open):** Determine *which* given numbers can be split this way, and find the decomposition when possible. At the time of this audit this was **open**: no general algorithm was known, as deciding solvability amounts to computing the rank of an elliptic curve. (See "Settled on Reading B" below.)
 
 (Kāshānī's autograph commentary, Penn LJS 296, ends before this chapter, and other manuscript scans were not available online.)
 
@@ -175,7 +175,26 @@ Both problems are therefore graded **contested** and recorded as backup entries 
 - **Counting contested readings:** Ibn al-Khawwām #26 and #27 (1277);
 - **Plain meaning and word for word:** Goldbach's conjecture (1742).
 
-(Later in December 2026, the ongoing 120–1277 CE survey turned up older contested entries; see the next section. Ibn al-Khawwām's two problems remain on the site as open, contested entries dated 1277.)
+(Later in December 2026, the ongoing 120–1277 CE survey turned up older contested entries; see the survey section below.)
+
+### Settled on Reading B (December 2026)
+
+On December 19, 2026, OpenAI released a proof, formalized in Lean, of the rank part of the Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ ("The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ," `openai/math`, family 386). Given that theorem, Reading B is settled for both problems: a procedure decides, for every positive rational number, whether it can be split, and finds the two parts when it can. Both entries are now recorded as settled (`status: true`) and stay on the site crossed out.
+
+**How the procedure works.** Problem 26 for a number $n$ asks for a rational point on $Y^2 = X^3 + m$ with $X < 0 < Y$; problem 27 asks for a rational point on $Y^2 = X^3 - 432m^2$ with $|Y| < 36m$ (in each case $m$ is a positive integer computed from $n$). The procedure runs two searches side by side. One lists pairs of positive rational numbers and tests them. The other computes rational approximations to $L(E, 1)$ until they show it is not zero. If the curve has positive rank, its rational points are dense on the real curve, so the first search finds a pair. If the rank is zero, the rank conjecture gives $L(E, 1) \neq 0$, so the second search stops; then only the finitely many torsion points need checking. The conditional form of this method goes back to Manin ("Cyclotomic fields and modular curves," *Russian Mathematical Surveys* 26:6, 1971).
+
+**What has been checked.** Our own Lean development defines the procedure and proves that it answers correctly for every positive rational $n$ (`answer26_correct`, `answer27_correct`). It and OpenAI's formalization compile under Lean 4.34.1 with only the standard axioms and no `sorry`.
+
+**Limits.**
+
+- The proof is days old and has not been peer-reviewed. OpenAI's own catalog lists the review status of its formalization as "unchecked."
+- Our Lean development is public (github.com/jacobalansussman/al-khawwam-lean) but has not been reviewed by anyone outside the project.
+- Both were checked with an ordinary Lean build, not under the Comparator checker.
+- That the procedure is computable rests on Lean compiling it without the `noncomputable` marker. It is not stated as a theorem (`ComputablePred`, RULES §4), which is why the Lean fields of the two entries stay empty.
+- The procedure has not been run end to end, and no bound on its running time is proved.
+- Reading A was settled long before, and the grade of both entries stays *contested*.
+
+If the proof is withdrawn or a gap is found, both entries go back to open.
 
 ## Survey of 120–1277 CE: amicable numbers (December 2026)
 
@@ -244,7 +263,7 @@ The five entries amount to four distinct statements. For each n, write a = 3·2�
 3. Whenever M, a, and b are prime (n ≥ 2), the pair is amicable (the rule in Ibn Sīnā, al-Baghdādī, and Ibn Fallūs).
 4. That rule gives a pair for infinitely many n (Ibn Fallūs's "without end," read as a claim about his rule).
 
-**One implies the next.** Statement 4 implies 2, because every pair the later rule produces has a, b, and c prime. Statement 2 implies 1. Neither implication reverses.
+**One implies the next.** Statement 4 implies 2, because every pair the later rule produces has a, b, and c prime. Statement 2 implies 1. No argument is known for either converse.
 
 **One question bears on three of them.** Statements 2, 3, and 4 all require a and b to be prime together. Suppose a and b are never both prime for any n above 7. Then:
 

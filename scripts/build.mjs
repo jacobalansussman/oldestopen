@@ -15,6 +15,8 @@ const OUT = join(ROOT, '_site');
 mkdirSync(OUT, { recursive: true });
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Turns a bare github.com/owner/repo address in already-escaped text into a link.
+const linkRepos = (html) => html.replace(/\bgithub\.com\/[\w.-]+\/[\w.-]*\w/g, (m) => `<a href="https://${m}">${m}</a>`);
 const REPO = 'https://github.com/jacobalansussman/oldestopen';
 const textById = new Map(catalog.map((c) => [c.id, c]));
 const byText = new Map();
@@ -32,14 +34,16 @@ const STATUS = {
 };
 const fmtNum = (n) => Number(n).toLocaleString('en-US');
 
+// Entries settled after they went on the home page stay there, crossed out. The box above each one gives the lead
+// sentence below, then the entry's own proof.note (status and limits) and proof.citation.
 const RETIRED_PROVED = {
   'ibn-al-khawwam-cube-and-square': {
-    label: 'Proved (Dec 2026, via BSD)',
-    note: 'Proved decidable in Lean 4 (v4.34.1) by combining an effective Mordell-curve solver with OpenAI\'s formalized Birch and Swinnerton-Dyer proof (OAI.NumberTheory.BSD.RADCOM.main; OldestOpen.Khawwam.Abel.answer26_correct, verified with standard axioms only and zero sorry under ordinary Lean; official Comparator check and wording polish pending). Original text preserved crossed out below.',
+    label: 'Settled, December 2026',
+    note: 'A procedure now decides, for any given positive rational number, whether it can be divided this way, and the procedure has been proved correct. The proof rests on the rank part of the Birch and Swinnerton-Dyer conjecture, for which OpenAI released a proof formalized in Lean on December 19, 2026.',
   },
   'ibn-al-khawwam-two-cubes': {
-    label: 'Proved (Dec 2026, via BSD)',
-    note: 'Proved decidable in Lean 4 (v4.34.1) by combining an effective Mordell-curve solver with OpenAI\'s formalized Birch and Swinnerton-Dyer proof (OAI.NumberTheory.BSD.RADCOM.main; OldestOpen.Khawwam.Abel.answer27_correct, verified with standard axioms only and zero sorry under ordinary Lean; official Comparator check and wording polish pending). Original text preserved crossed out below.',
+    label: 'Settled, December 2026',
+    note: 'A procedure now decides, for any given positive rational number, whether it can be divided this way, and the procedure has been proved correct. The proof rests on the rank part of the Birch and Swinnerton-Dyer conjecture, for which OpenAI released a proof formalized in Lean on December 19, 2026.',
   },
 };
 const isCrossedOut = (p) => Object.prototype.hasOwnProperty.call(RETIRED_PROVED, p.id);
@@ -51,7 +55,7 @@ const oldest = (list) => list.length ? list.filter((p) => p.date.latest === list
 // The headline: the oldest open entries whose attribution counts (RULES §2: word for word, plain meaning, or contested).
 const eligible = activeOpen.filter((p) => HEADLINE_GRADES.includes(p.source?.attribution));
 const head = oldest(eligible);
-const rest = open.filter((p) => !head.includes(p));
+const rest = [...open.filter((p) => !head.includes(p)), ...problems.filter((p) => isCrossedOut(p) && p.status !== 'open')].sort(byDate);
 // Next in line: the next open entries at each grade (GRADE_TIERS). Tiers that pick the same entries share one group.
 const nextGroups = [];
 for (const t of GRADE_TIERS) {
@@ -75,7 +79,7 @@ const AMICABLE_IDS = ['thabit-infinitely-many-amicable', 'ibn-sina-amicable-rule
 const amicableNote = AMICABLE_IDS.every((id) => rest.some((p) => p.id === id)) ? `
   <p class="provisional">The five amicable-number entries below amount to four distinct statements, and they are linked.
   If the rule given by Ibn Sīnā, al-Baghdādī, and Ibn Fallūs produced pairs without end, Thābit's rule would too, and
-  there would be infinitely many amicable pairs; the reverse does not follow. Three of the four also turn on a single
+  there would be infinitely many amicable pairs; the reverse is not known to hold. Three of the four also turn on one
   question: whether 3·2ⁿ⁻¹&nbsp;−&nbsp;1 and 3·2ⁿ&nbsp;−&nbsp;1 are ever both prime for any n above 7. If they never
   are, Thābit's rule produces only the three known pairs, and the later rule always holds, because only n&nbsp;=&nbsp;2
   and n&nbsp;=&nbsp;4 would ever meet its conditions and both give amicable pairs. Whether infinitely many amicable pairs
@@ -146,17 +150,18 @@ function cleanProof(p) {
 function card(p, big = false, showDate = !big) {
   const unchecked = !p.source?.attribution || p.source.attribution === 'unchecked';
   // Open entries show their Lean statement; settled ones show the proof that settles them and whether Lean has checked it.
-  const lean = p.status === 'open'
+  const retired = RETIRED_PROVED[p.id];
+  const shown = retired ? 'open' : p.status;
+  const lean = shown === 'open'
     ? (p.lean?.statement ? `<span>Lean statement: <code>${esc(p.lean.statement)}</code></span>` : '<span class="muted">no Lean statement yet</span>')
     : (p.lean?.resolution ? `<span>Verified in Lean: <code>${esc(p.lean.resolution)}</code></span>` : '<span class="muted">not yet checked in Lean</span>');
-  const proof = cleanProof(p);
+  const proof = retired ? '' : cleanProof(p);
   const c = circa(p.date);
   const dateHeader = showDate ? `<p class="item-year">${c.approx ? '<span class="circa">c.</span>' : ''}<span class="num">${c.num}</span><span class="era">${c.era}</span>${p.date.earliest !== p.date.latest ? `<span class="range">${esc(fmtRange(p.date))}</span>` : ''}</p>` : '';
   // Small print under the year, e.g. how a Hijri date converts (date.note).
   const dateNote = showDate && p.date.note ? `<p class="date-note">${esc(p.date.note.trim())}</p>` : '';
-  const retired = RETIRED_PROVED[p.id];
   const retiredBox = retired
-    ? `<p class="retired-note"><span class="badge true">${esc(retired.label)}</span> ${esc(retired.note)}</p>`
+    ? `<div class="retired-note"><p><span class="badge true">${esc(retired.label)}</span> ${esc(retired.note)}</p><p>${p.proof?.note ? `${esc(p.proof.note.trim())} ` : ''}The entry as it stood is kept below, crossed out.</p>${p.proof?.citation ? `<p class="retired-source">${linkRepos(esc(p.proof.citation.trim()))}</p>` : ''}</div>`
     : '';
   return `<article class="${big ? 'hero-item' : 'item'}${retired ? ' crossed-out' : ''}">
   ${dateHeader}
@@ -168,7 +173,7 @@ function card(p, big = false, showDate = !big) {
   ${p.caveat ? `<p class="caveat">${esc(p.caveat.trim())}</p>` : ''}
   ${quote(p)}
   <p class="meta"><span>${sourceLine(p)}</span>${outside(p) ? `<span class="muted">outside the survey (after ${SCOPE_LIMIT}&nbsp;CE)</span>` : ''}</p>
-  <p class="meta"><span class="badge ${esc(p.status)}">${esc(STATUS[p.status])}</span>${proof}${lean}
+  <p class="meta"><span class="badge ${esc(shown)}">${esc(STATUS[shown])}</span>${proof}${lean}
   ${unchecked ? '<span class="muted">attribution not yet verified against the original text</span>' : ''}</p>
   </div>
 </article>`;
@@ -187,13 +192,15 @@ const NOT_HERE = `<details class="why not-here">
   dating to 2026.</p>
   <p><strong>The congruent number problem (10th century).</strong> A number <i>n</i> is <em>congruent</em> if some
   rational square remains a square when <i>n</i> is either added or subtracted—for example, 5 is congruent because
-  (41/12)²&nbsp;+&nbsp;5&nbsp;=&nbsp;(49/12)² and (41/12)²&nbsp;−&nbsp;5&nbsp;=&nbsp;(31/12)². The open problem of
+  (41/12)²&nbsp;+&nbsp;5&nbsp;=&nbsp;(49/12)² and (41/12)²&nbsp;−&nbsp;5&nbsp;=&nbsp;(31/12)². The problem of
   deciding which numbers have this property is often traced to two 10th-century Arabic texts, but both simply generate
   examples from right triangles; neither takes a given number and asks whether it qualifies. Later authors tackled
   narrower pieces: Fibonacci (1225) solved the case of 5 and correctly noted that many numbers fail, while Ibn
   al-Khawwām (1277) asked only about 10 (which fails). The general classification question first appears in the 1850s,
   when Genocchi and Collins began systematically separating congruent numbers from non-congruent ones. Under our
-  rules, it dates to roughly 1855—more than a century after Goldbach (1742).</p>
+  rules, it dates to roughly 1855—more than a century after Goldbach (1742). It was open until December 2026: if the
+  proof of the rank part of the Birch and Swinnerton-Dyer conjecture released that month stands, Tunnell's 1983
+  criterion settles it.</p>
   <p class="date-note">The c.&nbsp;1855 date is drawn from Dickson's <cite>History of the Theory of Numbers</cite>
   (vol.&nbsp;II, ch.&nbsp;16); Genocchi's and Collins's original papers have not yet been verified firsthand.</p>
 </details>`;
@@ -348,7 +355,7 @@ const home = `
 
 <section>
   <h2>Other old open problems</h2>
-  ${rest.length ? `<p class="provisional">Every other open entry on record, ordered from oldest to newest. For each one,
+  ${rest.length ? `<p class="provisional">Every other open entry on record, ordered from oldest to newest${rest.some(isCrossedOut) ? `, together with ${rest.filter(isCrossedOut).length === 2 ? 'two entries' : 'the entries'} settled in December 2026, which are kept crossed out` : ''}. For each one,
   we separate three questions. <strong>Is the mathematics open?</strong> The status badge gives the verdict, and the
   note below the statement explains which reading it applies to. <strong>Did the author actually say it?</strong> The
   attribution grade below the quotation measures how directly the text supports the claim, and "Why this grade?" sets

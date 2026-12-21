@@ -38,7 +38,20 @@ source:
     in Ibn al-Khawwām (including al-Kāshī in 1320, a later commentator cited by Nesselmann in 1843, Fazlıoğlu in 1995,
     and Tomov in 2026) lay out the possible cases without settling on a single reading. No earlier surviving
     text—including Diophantus—poses the question.
-status: open
+status: true
+proof:
+  citation: |
+    Rank conjecture: OpenAI, “The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ”
+    (github.com/openai/math, family 386; released with a Lean formalization on December 19, 2026). Decision procedure:
+    the conditional method going back to Yu. I. Manin, “Cyclotomic fields and modular curves,” Russian Mathematical
+    Surveys 26:6 (1971), 7–78, written out for x³ + y² = n and proved correct in our own Lean development
+    (answer26_correct; github.com/jacobalansussman/al-khawwam-lean).
+  year: 2026
+  note: |
+    Machine-checked but not yet peer-reviewed. OpenAI's catalog lists the review status of its formalization as
+    "unchecked." We rebuilt that formalization and our own unmodified sources with Lean 4.34.1 (standard axioms only,
+    no sorry) in an ordinary build, not under the Comparator checker, and the decision procedure has not yet been run
+    end to end. If the proof is withdrawn or a gap is found, this entry returns to open.
 lean:
   statement: null
   resolution: null
@@ -46,6 +59,11 @@ lean:
   reading: edited
 other_formalizations: []
 notes: |
+  Settled in December 2026 on the reading "which numbers can be divided this way?" (see proof). The caveat and the
+  attribution note above are kept as they were written while the problem was open; the site shows the entry crossed
+  out. The Lean fields stay empty because the Lean proof lives in a separate public repository
+  (github.com/jacobalansussman/al-khawwam-lean), not in this one.
+
   Problem 26 of the 33 in the book's closing chapter. All 33 were checked, and the others are settled
   (docs/attribution-audits.md). This is a backup entry from outside the completed survey, which covers texts up to
   120 CE (RULES §7). Until December 2026 it stood next in line when contested readings were counted; Thābit ibn Qurra's

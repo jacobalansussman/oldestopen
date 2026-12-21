@@ -6,7 +6,7 @@ These rules determine what the site displays as "the oldest open problem." Every
 
 > **The oldest open problem** is the oldest documented mathematical problem or claim that remains unsolved: nobody has proved it true, disproved it, or proved that it is independent (neither provable nor disprovable).
 
-A published proof settles an entry, whether or not it has been formalized in Lean. A proof that has been retracted, or remains disputed in print, does not.
+A published proof settles an entry, whether or not it has been formalized in Lean. **Published means public:** anyone can read the proof and check it. It need not have appeared in a journal or been refereed; when a proof is new and has not been reviewed, the entry says so. A proof that has been retracted, or remains disputed in print, does not settle an entry.
 
 **Lean is how the project verifies its own work.** It serves two purposes:
 - **Formalizing open entries:** Every open problem is stated in Lean so there is no ambiguity about what remains unsolved. Automated checks verify that the Lean statement matches the primary source (§6).
@@ -127,7 +127,9 @@ The grade is stored in `source.attribution`. Until this check runs, the grade re
   - counting contested readings: Thābit ibn Qurra's Proposition 10 on amicable numbers (c. 860–901);
   - plain meaning and word for word: Goldbach's conjecture (1742).
 
-  The other open backups on record are all graded *contested*: the amicable-number rule in Ibn Sīnā (c. 1020–1027), al-Baghdādī (before 1037), and Ibn Fallūs (before 1252); Ibn Fallūs's statement that amicable numbers are generated "without end"; and Ibn al-Khawwām's problems 26 and 27 (1277). For each entry, the site separates three questions: whether the mathematics is open, how directly the author's words state the claim, and whether the entry is independent of an earlier one.
+  The other open backups on record are all graded *contested*: the amicable-number rule in Ibn Sīnā (c. 1020–1027), al-Baghdādī (before 1037), and Ibn Fallūs (before 1252); and Ibn Fallūs's statement that amicable numbers are generated "without end." For each entry, the site separates three questions: whether the mathematics is open, how directly the author's words state the claim, and whether the entry is independent of an earlier one.
+
+  Ibn al-Khawwām's problems 26 and 27 (1277), also graded *contested*, were backups until December 2026. They are now recorded as settled and shown crossed out. The proof has two parts. The first is OpenAI's proof of the rank part of the Birch and Swinnerton-Dyer conjecture, which is public (§1) but only days old and not yet peer-reviewed. The second is our own step from that theorem to the two problems, which is checked in Lean; its code is public at github.com/jacobalansussman/al-khawwam-lean (§1) and has not yet been reviewed by anyone outside the project. If the proof is withdrawn or a gap is found, the entries return to the open list (§1).
 
   A second survey covering 120–1277 CE is still under way, and the period after 1277 has only been searched briefly, so earlier backups may still emerge.
 - **Three tiers**, all tracked in `catalog/`:
