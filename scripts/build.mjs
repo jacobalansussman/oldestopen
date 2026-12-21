@@ -70,8 +70,9 @@ const nextLabel = (p) => {
   const g = nextGroups.find((x) => x.picks.includes(p));
   return g ? `<p class="tier">Next in line: ${g.labels.map((l) => esc(lowerFirst(l))).join(' <span aria-hidden="true">·</span> ')}</p>\n  ` : '';
 };
-// The second survey (texts from SCOPE_LIMIT to this year) is under way; later years have only been searched briefly.
+// The second survey (120–1277 CE) is completed across obtainable digital sources; a third survey (1278–1600 CE) is under way.
 const SECOND_SURVEY_LIMIT = 1277;
+const THIRD_SURVEY_LIMIT = 1600;
 // The five amicable-number entries make four statements that depend on one another (docs/attribution-audits.md,
 // "How the four amicable statements depend on each other"). The note is shown only while all five are listed.
 const AMICABLE_IDS = ['thabit-infinitely-many-amicable', 'ibn-sina-amicable-rule', 'al-baghdadi-amicable-rule',
@@ -87,11 +88,12 @@ const amicableNote = AMICABLE_IDS.every((id) => rest.some((p) => p.id === id)) ?
   literature; the details are in <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>.</p>` : '';
 // Entries after the survey's cut-off are backups from outside the survey (RULES §7).
 const outside = (p) => p.date.earliest > SCOPE_LIMIT;
-// A note in the list, just above the first entry later than the second survey's end (now Goldbach, 1742).
+// A note in the list, just above the first entry later than the completed second survey (now Goldbach, 1742).
 const firstPastSurvey = rest.find((p) => p.date.earliest > SECOND_SURVEY_LIMIT);
 const surveyGapNote = (p) => p === firstPastSurvey ? `<p class="provisional survey-gap"><strong>Not yet searched
-  comprehensively past this point.</strong> Our survey has so far reached Ibn al-Khawwām (${SECOND_SURVEY_LIMIT}&nbsp;CE). The
-  years after that have only been searched briefly, so open problems older than the ${rest.filter((q) => q.date.earliest > SECOND_SURVEY_LIMIT).length === 1 ? 'entry' : 'entries'} below may
+  comprehensively past this point.</strong> Our completed digital surveys so far reach Ibn al-Khawwām (${SECOND_SURVEY_LIMIT}&nbsp;CE).
+  A third survey covering 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE is now under way, and later centuries have only been searched
+  briefly, so open problems older than the ${rest.filter((q) => q.date.earliest > SECOND_SURVEY_LIMIT).length === 1 ? 'entry' : 'entries'} below may
   still be missing from this list.</p>
   ` : '';
 // Entries older than the headline, and how many of them are checked in Lean (RULES §1).
@@ -369,10 +371,11 @@ const home = `
   out the competing reading. <strong>Is it independent?</strong> The same note records whether the entry builds on an
   earlier one. Any entry labeled "Next in line" would take the headline at that strictness tier if the problems above it
   were settled.</p>${rest.some(outside) ? `
-  <p class="provisional">All of these fall outside our completed systematic survey, which covers texts up to
-  ${SCOPE_LIMIT}&nbsp;CE. A second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE is still under way: the
-  pre-${SECOND_SURVEY_LIMIT} entries below reflect what it has turned up so far, and earlier open problems from those
-  centuries may still emerge. The period after ${SECOND_SURVEY_LIMIT} has only been searched briefly.</p>` : ''}${amicableNote}` : ''}
+  <p class="provisional">All of these fall after our first systematic survey (through ${SCOPE_LIMIT}&nbsp;CE). Our
+  second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE is now completed across all obtainable digital
+  sources, and a third survey covering 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE is currently under way. Many print-only,
+  manuscript-only, or copyrighted works could not be checked, so earlier open problems from unchecked editions or
+  manuscripts—as well as from 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE and later centuries—may still emerge.</p>` : ''}${amicableNote}` : ''}
   ${rest.length ? rest.map((p) => `${surveyGapNote(p)}${nextLabel(p)}${card(p)}`).join('\n')
     : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
   ${NOT_HERE}
@@ -480,9 +483,11 @@ const sources = `
 <section>
   <h1>Sources</h1>
   <p>This catalog lists mathematical texts across all cultures from our completed ancient survey (up to and including
-  Nicomachus of Gerasa, c.&nbsp;100&nbsp;CE) and our second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE
-  (through Ibn al-Khawwām). Texts are grouped into three tiers—published, known but unpublished, and known but lost—and
-  collapsed by date range, ordered oldest first by latest plausible date of composition.</p>
+  Nicomachus of Gerasa, c.&nbsp;100&nbsp;CE) and our completed second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE
+  (through Ibn al-Khawwām); a third survey covering 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE is now under way. Note that many
+  print-only, manuscript-only, or copyrighted works could not be checked directly. Texts are grouped into three
+  tiers—published, known but unpublished, and known but lost—and collapsed by date range, ordered oldest first by latest
+  plausible date of composition.</p>
   <p class="catalog-controls"><button class="toggle-all" type="button">Expand all</button></p>
 </section>
 ${TIERS.map(([name, f]) => {

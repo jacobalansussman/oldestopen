@@ -131,7 +131,7 @@ The grade is stored in `source.attribution`. Until this check runs, the grade re
 
   Ibn al-Khawwām's problems 26 and 27 (1277), also graded *contested*, were backups until December 2026. They are now recorded as settled and shown crossed out. The proof has two parts. The first is OpenAI's proof of the rank part of the Birch and Swinnerton-Dyer conjecture, which is public (§1) but only days old and not yet peer-reviewed. The second is our own step from that theorem to the two problems, which is checked in Lean; its code is public at github.com/jacobalansussman/al-khawwam-lean (§1) and has not yet been reviewed by anyone outside the project. If the proof is withdrawn or a gap is found, the entries return to the open list (§1).
 
-  A second survey covering 120–1277 CE is still under way, and the period after 1277 has only been searched briefly, so earlier backups may still emerge.
+  Our second survey covering 120–1277 CE is completed across all obtainable digital sources, and a third survey covering 1278–1600 CE is now under way; later centuries have only been searched briefly. Many print-only, manuscript-only, or copyrighted works could not be checked, so earlier backups may still emerge from unchecked editions or manuscripts.
 - **Three tiers**, all tracked in `catalog/`:
   1. **Published:** Editions exist. This is the corpus from which entries are extracted and formalized.
   2. **Known unpublished:** Material known to exist—such as unedited museum tablets—recorded with notes on whether it may contain mathematical problems.
