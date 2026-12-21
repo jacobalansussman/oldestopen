@@ -19,7 +19,7 @@ const { problems, errors } = validateAll();
 if (errors.length) { console.error(`fix validation errors first (npm run validate): ${errors.length}`); process.exit(1); }
 
 const NAME = /^[A-Za-z_][A-Za-z0-9_'.]*$/;
-const lines = ['import OldestOpen', ''];
+const lines = ['import OldestOpen', 'import OldestOpen1277', ''];
 const expect = [];   // { id, decl, role }
 for (const p of problems) {
   const { statement, resolution } = p.lean ?? {};
