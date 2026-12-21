@@ -205,13 +205,16 @@ const NOT_HERE = `<details class="why not-here">
   deciding which numbers have this property is often traced to two 10th-century Arabic texts, but both simply generate
   examples from right triangles; neither takes a given number and asks whether it qualifies. Later authors tackled
   narrower pieces: Fibonacci (1225) solved the case of 5 and correctly noted that many numbers fail, while Ibn
-  al-Khawwām (1277) asked only about 10 (which fails). The general classification question first appears in the 1850s,
-  when Genocchi and Collins began systematically separating congruent numbers from non-congruent ones. Under our
-  rules, it dates to roughly 1855—more than a century after Goldbach (1742). It was open until December 2026: if the
-  proof of the rank part of the Birch and Swinnerton-Dyer conjecture released that month stands, Tunnell's 1983
+  al-Khawwām (1277) asked only about 10 (which fails). The general question first appears in Luca Pacioli's
+  <cite>Summa de arithmetica</cite> (1494): a number will often be put to us, he writes, and we will be asked whether
+  such a square can be found, and the answer is "very difficult" to give. The first systematic answers came in the
+  1850s, when Genocchi and Collins began separating congruent numbers from non-congruent ones. Under our rules, the
+  question dates to 1494, after Ibn al-Khawwām (1277) and before Goldbach (1742). It was open until December 2026:
+  if the proof of the rank part of the Birch and Swinnerton-Dyer conjecture released that month stands, Tunnell's 1983
   criterion settles it.</p>
-  <p class="date-note">The c.&nbsp;1855 date is drawn from Dickson's <cite>History of the Theory of Numbers</cite>
-  (vol.&nbsp;II, ch.&nbsp;16); Genocchi's and Collins's original papers have not yet been verified firsthand.</p>
+  <p class="date-note">The 1494 date rests on our reading of fols.&nbsp;14v and 15v of the <cite>Summa</cite>, set out
+  in <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>. Fibonacci's
+  <cite>Liber quadratorum</cite> has not been re-read for an earlier wording of the general question.</p>
 </details>`;
 
 const WHY_SO_FEW = `<details class="why not-here">

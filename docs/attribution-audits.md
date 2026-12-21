@@ -50,7 +50,7 @@ An anonymous fragment in Paris, BnF arabe 2457, fol. 81r–86r (copied 969–972
   At each step in the secondary literature, the number gradually shifted from an output computed by the author into an input handed to the author.
 - **Verdict:** **Not said.** Unlike Ibn al-Khawwām's problem 27 ("we want to divide a given number into two cubes"), where the target number is the input, the 10th-century texts ask for a square and a number together and solve that problem themselves. The entry was removed (and these texts also lie outside the pre-120 CE catalog scope).
 
-**Provisional date of the classification problem under our rules:** Starting from Dickson (*History* II, ch. 16, pp. 459–466), the decision question "given $n$, is $n$ congruent?" first emerges in the 1850s:
+**Provisional date of the classification problem under our rules:** We first dated the decision question "given $n$, is $n$ congruent?" to the 1850s, working from Dickson (*History* II, ch. 16, pp. 459–466). Reading Pacioli's 1494 *Summa* directly moves it back to 1494:
 
 | Text | What it actually does | Counts as the open classification problem? |
 |---|---|---|
@@ -58,11 +58,27 @@ An anonymous fragment in Paris, BnF arabe 2457, fol. 81r–86r (copied 969–972
 | Two 10th-century Arabic texts | Generate the number from a right triangle (see above). | No |
 | Fibonacci, *Liber quadratorum* (1225) | Solves $n = 5$; asserts that no square is congruent and that many numbers fail (both true, hence settled). | Settled claims only |
 | Ibn al-Khawwām #18 (1277); Bahāʾ al-Dīn, problem 2 (c. 1600) | Ask about $n = 10$ alone (not congruent; Genocchi 1855). | No |
+| Pacioli, *Summa de arithmetica* (1494), fols. 14v and 15v | Asks it of a number supplied in advance and calls the answer "difficillima" (see below). | Yes, provisionally the first |
+| Tartaglia, *General trattato* II (1556), fols. 143r–144r (read in OCR only) | Repeats Pacioli: very difficult, with rules that work only by trial. | Repeats Pacioli |
 | Gosselin (1577) | Starts from a number already known to be congruent and finds its square. | No |
 | Barlow (1811); Cunliffe (1818) | Prove 1 and 2 are not congruent; give a method "when $n$ is given." | Close |
-| Genocchi (1855); Collins (1855 abstract; 1858 tract "on the possible and impossible cases…") | Systematically classify numbers as congruent or not: prove no prime $8m + 3$ is congruent and identify all congruent numbers below 20 ($5, 6, 7, 13, 14, 15$). | Most likely first |
+| Genocchi (1855); Collins (1855 abstract; 1858 tract "on the possible and impossible cases…") | Systematically classify numbers as congruent or not: prove no prime $8m + 3$ is congruent and identify all congruent numbers below 20 ($5, 6, 7, 13, 14, 15$). | Yes; the first systematic answers we know of |
 
-This yields a provisional date of **c. 1855**—more than a century after Goldbach (1742)—so it does not affect the backup ranking. The public-domain papers of Genocchi and Collins have not yet been inspected firsthand; doing so would establish the exact date and grade.
+**What Pacioli says** (read on the page images of the [Smithsonian copy](https://archive.org/details/summadearithmeti00paci); abbreviations expanded):
+
+- **The question (fol. 15v).** "Molte volte a noi sira proposto un numero et siremo domandati se'l si pozza trovare un quadrato che trattone el ditto numero resti quadrato e giontoli el ditto numero facia quadrato. La qual resposta a darla fia difficillima." In English: many times a number will be put to us, and we will be asked whether a square can be found that leaves a square when the number is subtracted and makes a square when it is added; giving the answer is very difficult.
+- **Fractions are allowed.** The first example is $n = 6$, answered by $6\tfrac14$.
+- **No complete rule.** The method is to search a table of known congruent numbers for one whose quotient by $n$ is a square. If the search fails, Pacioli says only that the question must be solved by other rules. Fol. 14v says that Leonardo of Pisa worked hard to give rules, but "generaliter non servano a tutte" (in general they do not serve for all cases), so one must search "a tastoni" (by feel).
+- **Limits of this reading.** Pacioli does not say outright that nobody can answer the question. The *Liber quadratorum* has not been re-read for an earlier wording. A second, independent reading of the same page images agrees on the wording. The passage has no formal grade yet.
+
+This gives a provisional date of **1494**, after Ibn al-Khawwām (1277) and before Goldbach (1742).
+
+**Status: settled in December 2026, on the same condition as Ibn al-Khawwām's problems 26 and 27.** Multiplying $n$ by a rational square does not change the answer, so it is enough to decide positive squarefree integers.
+
+- **Every such $n$.** [Tunnell (1983)](https://doi.org/10.1007/BF01389327) showed that a finite count decides whether $L(E_n, 1) = 0$ for $E_n\colon y^2 = x^3 - n^2x$. By the rank part of the Birch and Swinnerton-Dyer conjecture, that happens exactly when $n$ is congruent. OpenAI's December 2026 proof of the rank part is public but not yet peer-reviewed. We have not checked this combined argument in Lean.
+- **$n \equiv 5, 6, 7 \pmod 8$.** Every such squarefree $n$ is congruent, assuming the rank part for $E_n$. This implication is checked in Lean in our paper [hexagon:2612.05207](https://hexagonmath.org/abs/2612.05207) ([code](https://github.com/jacobalansussman/congruent-numbers-lean)). It has not been compiled together with OpenAI's proof, and it does not decide the classes $1, 2, 3 \pmod 8$, where both answers occur ($1$ is not congruent, $41$ is).
+
+If OpenAI's proof is withdrawn or a gap is found, the question is open again and becomes a backup dated 1494, ahead of Goldbach. The headline is unaffected either way. The papers of Genocchi and Collins have not been inspected firsthand.
 
 ## Brief backup search (December 2026)
 
