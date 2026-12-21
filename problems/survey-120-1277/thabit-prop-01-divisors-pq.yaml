@@ -1,0 +1,41 @@
+id: thabit-prop-01-divisors-pq
+title: Are the only proper divisors greater than 1 of a product of two primes
+  its two prime factors?
+statement: Every product p·q of two prime numbers p and q has no divisor greater
+  than 1 and less than p·q other than p and q.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 1, p. 33
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), p. 33. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 1 (Saidan 1977, pp. 33-34)
+    via Euclid Elements VII.30; checked in Lean
+    (OldestOpen1277.ThabitAmicable.Prop01DivisorsPQ_true).
+  year: 900
+  note: Immediate consequence of Euclid's lemma (unique prime factorization).
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop01DivisorsPQ
+  resolution: OldestOpen1277.ThabitAmicable.Prop01DivisorsPQ_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First preparatory lemma for Thabit's divisor-sum classification of
+  2^n·p·q in Proposition 6. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

@@ -1,0 +1,47 @@
+id: bhaskara-lilavati-264-265
+title: "Aṅkapāśa: multiset permutations n! / (k_1! ... k_r!) and their digit sum"
+statement: "When n digits contain repeated multiplicities k_1, ..., k_r (sum k_i
+  = n), the number of distinct permutations is M = n! / (k_1! * ... * k_r!), and
+  their sum is (M / n) * (sum d_i) * (10^n - 1) / 9. Bhāskara's worked examples:
+  {2, 2, 1, 1} yields 4! / (2! * 2!) = 6 numbers (2211, 2121, 2112, 1212, 1221,
+  1122) summing to 9999; {4, 8, 5, 5, 5} yields 5! / 3! = 20 numbers summing to
+  1199988."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Aṅkapāśa, verses 264–265 (Lil 264–265; Colebrooke §270–271)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Orbit-stabilizer theorem for permutations of a multiset and explicit
+    verification of both lists and sums; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil264_265_MultisetPermutations_true).
+  year: 1150
+  note: Full multinomial coefficient rule with exact enumeration of all 6 and 20
+    permutations in Bhāskara's own prose commentary.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil264_265_MultisetPermutations
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil264_265_MultisetPermutations_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "For {2,2,1,1}: 2211+2121+2112+1212+1221+1122 = 9999; for {4,8,5,5,5}:
+  (20/5)*(4+8+5+5+5)*11111 = 4*27*11111 = 1199988. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are."

@@ -1,0 +1,46 @@
+id: yanghui-xj-duoji-frustum-pile
+title: Rectangular frustum pile sum (fangduo / chutong xiji)
+statement: For a rectangular frustum pile of height h >= 1 with top layer a x b
+  and bottom layer c x d where c = a + h - 1 and d = b + h - 1, Yang Hui's
+  discrete chutong (frustum) sum satisfies 6 * sum_{k=0}^{h-1} (a + k)(b + k) =
+  h * ((2a + c)*b + (2c + a)*d + (d - b)).
+kind: yes-no
+date:
+  earliest: 1261
+  latest: 1261
+  note: Yang Hui completed the Xiangjie jiuzhang suanfa in 1261 CE (Southern Song
+    dynasty).
+source:
+  text: yang-hui-xiangjie-jiuzhang-suanfa
+  author: Yang Hui (楊輝)
+  work: Xiangjie jiuzhang suanfa (詳解九章算法)
+  locus: Shanggong / Duoji (Commercial Press 1936 ed., Yijiatang congshu, fangduo
+    / chutong)
+  citation: Yang Hui (楊輝), Xiangjie jiuzhang suanfa (詳解九章算法, 1261 CE), surviving
+    text in Yongle dadian juan 16343–16344
+    (raw/chinese/yang-hui-xiangjie-jiuzhang-suanfa/yongle-dadian-j16343-16344.txt)
+    and Song Jingchang (ed.), Yijiatang congshu / Commercial Press 1936 edition
+    (scans/chinese/yang-hui-xiangjie-jiuzhang-suanfa/xiangjie-jiuzhang-suanfa-nlc.pdf).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Shen Kuo (1088) and Yang Hui, Xiangjie jiuzhang suanfa (1261 CE)
+  year: 1261
+  note: Exact algebraic identity proved by induction on h (with h >= 1 so c = a +
+    h - 1, d = b + h - 1).
+lean:
+  statement: OldestOpen1277.Wave5Classics.YangHuiXJ_DuojiFrustum
+  resolution: OldestOpen1277.Wave5Classics.YangHuiXJ_DuojiFrustum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous Shen Kuo–Yang Hui discrete correction (+ (d - b)/6 * h) to the
+  continuous Nine Chapters chutong prismoid volume. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

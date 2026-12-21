@@ -1,0 +1,48 @@
+id: fibonacci-lq-prop-04-brahmagupta-fibonacci
+title: Does the product of two sums of two squares equal a sum of two squares in
+  two ways?
+statement: >-
+  For any four integers a, b, c, d, the product (a^2 + b^2)(c^2 + d^2) admits
+  both representations
+
+  (a·c + b·d)^2 + (a·d - b·c)^2 and (a·c - b·d)^2 + (a·d + b·c)^2 (yielding 2
+  distinct representations when the four
+
+  numbers are non-proportional and neither sum is a square, 3 when one sum is a
+  square, and 4 when both are squares).
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 4, Boncompagni pp. 257-260
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 257-260; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    4.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 4 (Boncompagni 1862,
+    pp. 257-260; earlier Brahmagupta 628 CE); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp04BrahmaguptaFibonacci_true).
+  year: 1225
+  note: Elementary polynomial identity in Z (ring).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp04BrahmaguptaFibonacci
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp04BrahmaguptaFibonacci_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The celebrated Brahmagupta-Fibonacci identity, given a full algebraic and
+  geometric proof in Liber quadratorum. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

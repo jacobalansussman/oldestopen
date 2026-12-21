@@ -1,0 +1,55 @@
+id: haytham-euclid-05-lambert-h2-acute-false
+title: Refutation in H^2 that every trirectangular (Lambert) quadrilateral has a
+  right fourth angle (false)
+statement: Without Euclid's Parallel Postulate, three right angles do NOT force
+  the fourth angle of a quadrilateral to be right. In the Poincaré upper
+  half-plane H^2, the four geodesics x = 0, x^2 + y^2 = 1, x^2 + y^2 = 4, and (x
+  - 5/3)^2 + y^2 = 16/9 form a Lambert quadrilateral with three right angles at
+  (0, 1), (0, 2), and (3/5, 4/5), while at the fourth vertex (3/2, sqrt(7)/2)
+  the geodesic radii have inner product 3/2 != 0 (fourth angle strictly acute).
+kind: yes-no
+date:
+  earliest: 1015
+  latest: 1038
+  note: Ibn al-Haytham composed his Commentary on the Premises of Euclid in Cairo
+    c. 1025 CE.
+source:
+  text: ibn-al-haytham-euclid-premises-doubts
+  author: Ibn al-Haytham (Alhazen)
+  work: Sharḥ muṣādarāt Kitāb Uqlīdis (Commentary on the Premises of Euclid)
+  locus: Book I, Part II, Postulate V (Sude 1974, pp. 102–103)
+  citation: Ibn al-Haytham (Alhazen), Sharḥ muṣādarāt Kitāb Uqlīdis (Commentary on
+    the Premises of Euclid's Elements, c. 1025 CE), ed. & tr. Barbara Hooper
+    Sude, Ibn al-Haytham's Commentary on the Premises of Euclid's Elements
+    (Ph.D. diss., Princeton University, 1974) ([local archive]).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Lambert (1766) & Poincaré upper half-plane model H^2
+  year: 1868
+  note: Explicit H^2 Lambert quadrilateral with orthogonal circles (5/3)^2 = 1 +
+    (4/3)^2 and nonzero radial dot product 3/2 at (3/2, sqrt(7)/2).
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.Haytham05_LambertRightAngleH2
+  resolution: OldestOpen1277.Wave8GreekIslamic.Haytham05_LambertRightAngleH2_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Concrete conformal H^2 witness demonstrating the necessity of Euclid V
+  for rectangles. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Fourth angle of a Lambert quadrilateral is right iff the geometry is
+    Euclidean (strictly acute in H^2)
+  note: Explicit rational/algebraic H^2 counterexample to Ibn al-Haytham's
+    elimination of the acute-angle hypothesis.

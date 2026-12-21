@@ -1,0 +1,47 @@
+id: brahmagupta-bss-18-71-81
+title: Double-square Diophantine system ax + 1 = u^2 and bx + 1 = v^2 (with a =
+  17, b = 13)
+statement: For any distinct rational numbers a != b, setting x = 8*(a + b)/(a -
+  b)^2, u = (3*a + b)/(a - b), and v = (3*b + a)/(a - b) satisfies a*x + 1 = u^2
+  and b*x + 1 = v^2. For Brahmagupta's challenge in BSS 18.81 (a = 17, b = 13),
+  this yields the integer solution x = 15, u = 16 (17*15 + 1 = 256 = 16^2), v =
+  14 (13*15 + 1 = 196 = 14^2).
+kind: find
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verses 71 & 81 (BSS 18.71, 18.81; Colebrooke §78–79)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Exact rational identities a*(8(a+b)/(a-b)^2) + 1 = ((3a+b)/(a-b))^2
+    and b*(8(a+b)/(a-b)^2) + 1 = ((3b+a)/(a-b))^2; verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_71_81_TwoSquares_true).
+  year: 628
+  note: Solved parametrically by Brahmagupta himself in BSS 18.71; Pṛthūdaka works
+    out the example (a, b) = (17, 13) -> x = 15.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_71_81_TwoSquares
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_71_81_TwoSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of Brahmagupta's famous 'mathematician within a year' (ā vatsarāt
+  gaṇakaḥ) challenge problems, immediately paired with his general solution
+  rule. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

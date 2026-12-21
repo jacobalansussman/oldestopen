@@ -1,0 +1,47 @@
+id: fibonacci-la-ch7-greedy-4-49
+title: Does 4/49 decompose as 1/14 + 1/98 (shorter than the greedy step from 1/13)?
+statement: >-
+  The fraction 4/49 admits the two-term unit fraction decomposition 4/49 = 1/14
+  + 1/98 (obtained by skipping the
+
+  greedy unit fraction 1/13, whose remainder 4/49 - 1/13 = 3/637 requires
+  further splitting).
+kind: find
+date:
+  earliest: 1202
+  latest: 1228
+  note: Liber abaci (1202, revised 1228).
+source:
+  text: fibonacci-liber-abaci
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber abaci
+  locus: Chapter 7 (Closing remark on Differentia VII), Boncompagni p. 83
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. I: Il Liber
+    abbaci (Rome, 1857), p. 83. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct rational arithmetic (4/49 = 8/98 = 7/98 + 1/98 = 1/14 + 1/98,
+    and 4/49 - 1/13 = 3/637); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciUnitFraction4_49_true).
+  year: 1202
+  note: Elementary rational identity.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciUnitFraction4_49
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciUnitFraction4_49_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Notice that even on the fraction 4/49, Fibonacci is solely illustrating a
+  practical heuristic for avoiding large
+
+  denominators, never posing a conjecture on 3-term representations of 4/n.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

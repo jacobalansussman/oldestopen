@@ -1,0 +1,51 @@
+id: boethius-abundant-deficient-infinite
+title: Are there infinitely many abundant numbers and infinitely many deficient
+  numbers?
+statement: >-
+  Both the set of abundant positive integers (sigma_0(n) > n) and the set of
+  deficient positive integers
+
+  (sigma_0(n) < n) are infinite.
+kind: yes-no
+date:
+  earliest: 500
+  latest: 506
+  note: Composition date of Boethius's De institutione arithmetica.
+source:
+  text: boethius-de-institutione-arithmetica
+  author: Anicius Manlius Severinus Boethius
+  work: De institutione arithmetica
+  locus: Book I, Chapter 20, Friedlein pp. 41.24-42.3
+  citation: "G. Friedlein (ed.), Anicii Manlii Torquati Severini Boetii De
+    institutione arithmetica libri duo (Leipzig: Teubner, 1867), pp. 41.24-42.3.
+    Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Elementary number theory: every proper multiple 6k (k >= 2) of 6 is
+    abundant (proper divisors include 1, k, 2k, 3k summing to 6k + 1 > 6k), and
+    every prime (or every power of 2, 2^k with k >= 1) is deficient
+    (sigma_0(2^k) = 2^k - 1 < 2^k); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.AbundantAndDeficientInfinite_tr\
+    ue)."
+  year: 506
+  note: Immediate from the infinite families {6k | k >= 2} (abundant) and {2^k | k
+    >= 1} (deficient).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.AbundantAndDeficientInfinite
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.AbundantAndDeficientInfinite_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Contrasts starkly with Boethius's description of perfect numbers in the
+  immediately preceding sentence ("pauci" and
+
+  "facile numerabiles"). Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

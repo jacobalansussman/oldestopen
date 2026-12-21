@@ -1,0 +1,46 @@
+id: fibonacci-pg-inscribed-square-triangle
+title: "Square inscribed in a triangle: s = bh/(b + h) and equilateral triangle
+  of side 10"
+statement: A square of side s > 0 inscribed on base b > 0 of a triangle of
+  altitude h > 0 satisfies (h - s)/h = s/b iff s = b*h / (b + h). In Fibonacci's
+  worked equilateral triangle of side 10 (b = 10, h = 5*sqrt(3)), s = 20*sqrt(3)
+  - 30 > 0, and its area x = s^2 = 2100 - 1200*sqrt(3) satisfies Fibonacci's
+  quadratic equation x^2 + 90000 = 4200*x.
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio VIII, Boncompagni 1862 Vol. II, p. 221
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. VIII (Boncompagni 1862 p. 221);
+    general formula and quadratic verified in Lean.
+  year: 1220
+  note: Similarity gives (h - s)/h = s/b, hence s = bh/(b+h); rationalizing
+    50*sqrt(3)/(10 + 5*sqrt(3)) gives 20*sqrt(3) - 30.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGInscribedSquare
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGInscribedSquare_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous algebraic-geometry problem transmitted from Abu Kamil /
+  al-Khwarizmi into Fibonacci's Practica geometriae. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

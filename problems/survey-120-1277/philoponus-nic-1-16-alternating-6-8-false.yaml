@@ -1,0 +1,52 @@
+id: philoponus-nic-1-16-alternating-6-8-false
+title: Consecutive even perfect numbers alternate terminal digits 6 and 8 (FALSE)
+statement: Claim that consecutive even perfect numbers end in distinct decimal
+  digits (alternating between 6 and 8) — refuted by the 5th and 6th even perfect
+  numbers 2^12*(2^13 - 1) and 2^16*(2^17 - 1), which both end in 6.
+kind: yes-no
+date:
+  earliest: 520
+  latest: 550
+  note: John Philoponus's Alexandrian commentary on Nicomachus's Introduction to
+    Arithmetic (c. 520–550 CE).
+source:
+  text: philoponus-in-nicomachum
+  author: John Philoponus
+  work: Commentary on Nicomachus's Introduction to Arithmetic
+  locus: Book I, §ριε on Nicomachus I.16 (Hoche 1864, Part I, p. 32.25–26; PDF p. 61)
+  citation: "R. Hoche (ed.), Ioannis Philoponi in Nicomachi Arithmeticam
+    introductionem, Parts I–II (Wesel: A. Bagel, 1864–1865) & Part III (Berlin:
+    Calvary, 1867)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Counterexample: 5th and 6th even perfect numbers 33550336 and
+    8589869056 both end in 6; disproved in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_Alternating6And8_false\
+    )."
+  year: 1536
+  note: Repeats Nicomachus I.16.3; directly audited in
+    greek-syriac-hebrew-tier1-audit.md §7.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_Alternating6And8
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_Alternating6And8_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Hoche 1864 Book I p. 32 (PDF p. 61). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Even perfect numbers end in 6 or 8, but do NOT strictly alternate
+    (both the 5th and 6th end in 6).
+  note: Inherited from Nicomachus I.16.3.

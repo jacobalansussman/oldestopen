@@ -1,0 +1,45 @@
+id: tusi-shakl-book3-sum-diff-arcs-sines
+title: "Book III Chapter III: Finding two arcs from their sum/difference and
+  ratio of sines"
+statement: For any real angles alpha, beta with cos((alpha + beta)/2) != 0 and
+  cos((alpha - beta)/2) != 0, (sin alpha + sin beta) * tan((alpha - beta)/2) =
+  (sin alpha - sin beta) * tan((alpha + beta)/2); moreover, for every angle
+  theta, sqrt((sin theta)^2 + (cos theta)^2) = 1 (the unit-radius Pythagorean
+  relation).
+kind: find
+date:
+  earliest: 1260
+  latest: 1260
+  note: Nasir al-Din al-Tusi completed the Arabic version of Kitab shakl al-qita'
+    in 1260 CE.
+source:
+  text: nasir-al-din-al-tusi-shakl-al-qita
+  author: Nasir al-Din al-Tusi
+  work: Kitab shakl al-qita' (Treatise on the Complete Quadrilateral)
+  locus: Book III, Chapter III (Caratheodory 1891, French p. 81)
+  citation: "A. Pacha Caratheodory (ed. & trans.), Traite du quadrilatere attribue
+    a Nassiruddin-el-Toussy (Constantinople: Typographie et lithographie
+    Osmanie, 1891 / 1309 AH)."
+  witness: MS Edhem Pasha (Caratheodory 1891)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Nasir al-Din al-Tusi, Kitab shakl al-qita' Book III Ch. III (1260;
+    Caratheodory 1891 p. 81); verified in Lean.
+  year: 1260
+  note: Setting u = (alpha + beta)/2, v = (alpha - beta)/2, expanding sin(u +/- v)
+    yields the exact tangent-sum identity.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSumDiffArcsSines
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSumDiffArcsSines_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Trigonometric identity (equivalent to the Law of Tangents) used by
+  al-Tusi to invert spherical and plane ratios. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

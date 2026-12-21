@@ -1,0 +1,47 @@
+id: boethius-first-four-perfect
+title: Are 6, 28, 496, and 8128 the perfect numbers below 10, 100, 1000, and
+  10000 respectively?
+statement: >-
+  The numbers 6, 28, 496, and 8128 are perfect numbers, and they are the unique
+  perfect numbers below 10, 100, 1000,
+
+  and 10,000 in each successive order of magnitude (i.e. {n < 10000 | n.Perfect}
+  = {6, 28, 496, 8128}).
+kind: classification
+date:
+  earliest: 500
+  latest: 506
+  note: Composition date of Boethius's De institutione arithmetica (early 6th
+    century CE).
+source:
+  text: boethius-de-institutione-arithmetica
+  author: Anicius Manlius Severinus Boethius
+  work: De institutione arithmetica
+  locus: Book I, Chapter 20, Friedlein p. 42, lines 3-6
+  citation: "G. Friedlein (ed.), Anicii Manlii Torquati Severini Boetii De
+    institutione arithmetica libri duo (Leipzig: Teubner, 1867), p. 42.3-6. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct verification for all n < 10,000 (the only perfect numbers below
+    10,000 are 6, 28, 496, and 8128); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.FirstFourPerfect_true).
+  year: 506
+  note: Elementary finite computation; all four are verified perfect and no other
+    n < 10,000 is perfect.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.FirstFourPerfect
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.FirstFourPerfect_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Boethius transmits the first four perfect numbers to the Latin Middle
+  Ages without extending the list. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

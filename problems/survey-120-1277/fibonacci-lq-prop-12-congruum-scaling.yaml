@@ -1,0 +1,46 @@
+id: fibonacci-lq-prop-12-congruum-scaling
+title: Does multiplying a congruum and its three squares by any square yield
+  another congruum and three squares?
+statement: >-
+  If x^2, y^2, z^2 are three squares in arithmetic progression with common
+  difference c (so y^2 - c = x^2 and
+
+  y^2 + c = z^2), then for any positive integer e, (e·x)^2, (e·y)^2, (e·z)^2 are
+  three squares in arithmetic
+
+  progression with common difference e^2 · c.
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 12, Boncompagni p. 270
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), p. 270; L. E. Sigler (trans.), The Book of Squares (1987), Prop. 12.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 12 (Boncompagni 1862,
+    p. 270); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp12CongruumScaling_true).
+  year: 1225
+  note: Elementary ring identity.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp12CongruumScaling
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp12CongruumScaling_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Equivalently, being a congruent number depends only on the square-free
+  part of c. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

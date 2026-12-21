@@ -1,0 +1,45 @@
+id: bhaskara-bijaganita-123
+title: Quartic equation x^4 - 2(x^2 + 200x) = 9999 solved by square completion
+statement: Find the positive integer x such that x^4 - 2*(x^2 + 200*x) = 9999.
+  Adding 4*x^2 + 400*x + 1 to both sides yields (x^2 + 1)^2 = (2*x + 100)^2,
+  whence x^2 - 2*x - 99 = 0 gives the positive root x = 11 (and second real root
+  x = -9).
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Madhyamāharaṇa, verse 123 (BG 123; Colebrooke §138)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita (Colebrooke 1817, pp. 215–216): x^4 - 2x^2 -
+    400x - 9999 = (x - 11)*(x + 9)*(x^2 + 2x + 101); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG123_Quartic_true)."
+  year: 1150
+  note: Remarkable 12th-century Ferrari-style quartic square completion; the
+    quadratic factor x^2 + 2x + 101 = (x+1)^2 + 100 > 0 has no real roots, so x
+    = 11 and x = -9 are ALL real solutions.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG123_Quartic
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG123_Quartic_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "In Lean we prove the exact characterization over R: x^4 - 2*(x^2 +
+  200*x) = 9999 <-> x = 11 ∨ x = -9. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are."

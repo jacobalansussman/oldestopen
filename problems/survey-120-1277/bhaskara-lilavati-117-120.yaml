@@ -1,0 +1,45 @@
+id: bhaskara-lilavati-117-120
+title: Sums of natural numbers, triangular numbers, squares, and cubes (with
+  tables n = 1..9)
+statement: "For every natural number n, with T_n = n*(n + 1)/2: (1) sum_{k=1}^n
+  k = T_n; (2) sum_{k=1}^n T_k = T_n*(n + 2)/3; (3) sum_{k=1}^n k^2 = T_n*(2n +
+  1)/3; (4) sum_{k=1}^n k^3 = T_n^2. At n = 9, these evaluate to 45, 165, 285,
+  and 2025 respectively."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Śreḍhīvyavahāra, verses 117–120 (Lil 117–120; Colebrooke §117–120)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n and direct evaluation for n = 1..9 (matching Bhāskara's
+    tables in Lil 118p, 120p); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil117_120_SeriesTables_true).
+  year: 1150
+  note: Cleanly collects all four classical finite power/figurate summation rules
+    and verifies all 36 table entries for n = 1..9.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil117_120_SeriesTables
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil117_120_SeriesTables_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Continues the tradition of Āryabhaṭa (AB 2.21–22) and Brahmagupta (BSS
+  12.19–20). Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

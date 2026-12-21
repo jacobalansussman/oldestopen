@@ -1,0 +1,43 @@
+id: bhaskara-bijaganita-124
+title: "Two-positive-root quadratic problem: the troop of monkeys"
+statement: A troop of x monkeys has (x / 8)^2 monkeys playing in the forest and
+  12 monkeys on the hill, so (x / 8)^2 + 12 = x. Both x = 16 and x = 48 are
+  valid positive integer solutions.
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Madhyamāharaṇa, verse 124 (BG 124; Colebrooke §139)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita (Colebrooke 1817, p. 216): (x/8)^2 + 12 = x
+    <-> x^2 - 64x + 768 = (x - 16)(x - 48) = 0; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG124_MonkeysTwoRoots_true)."
+  year: 1150
+  note: "Bhāskara's flagship illustration of BG 115: recognizing and accepting
+    BOTH positive roots (16 and 48) of a quadratic equation."
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG124_MonkeysTwoRoots
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG124_MonkeysTwoRoots_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Contrasted immediately with BG 125 where the second root (5) is rejected
+  because 5/5 - 3 = -2 is negative. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

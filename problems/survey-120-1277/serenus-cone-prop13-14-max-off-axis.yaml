@@ -1,0 +1,45 @@
+id: serenus-cone-prop13-14-max-off-axis
+title: Maximum vertex triangle in an obtuse right cone (h < r) is right-angled
+  isosceles with area (r² + h²)/2 (Props. XIII–XIV)
+statement: When a right circular cone has 0 < h < r, every vertex triangle
+  satisfies (r² - d²)(h² + d²) ≤ ((r² + h²)/2)², with strict maximum attained at
+  d = √((r² - h²)/2) ∈ (0, r), where the half-base √(r² - d²) equals the slant
+  altitude √(h² + d²) (a right-angled isosceles triangle) and area (r² + h²)/2
+  strictly exceeds the axial area r h.
+kind: find
+date:
+  earliest: 250
+  latest: 350
+  note: Composed by Serenus of Antinoöpolis (c. 3rd–4th c. CE).
+source:
+  text: serenus-section-of-cone
+  author: Serenus of Antinoöpolis
+  work: De sectione coni (On the Section of a Cone)
+  locus: Propositions XIII–XIV (Heiberg 1896, pp. 146–150)
+  citation: "J. L. Heiberg (ed.), Sereni Antinoensis Opuscula (Leipzig: Teubner,
+    1896), pp. 120–295"
+  witness: MS Vaticanus graecus 206 (12th–13th c.), Greek text and Latin
+    translation in Heiberg (1896)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "J. L. Heiberg (ed.), Sereni Antinoensis Opuscula (Leipzig: Teubner,
+    1896), pp. 120–295"
+  year: 300
+  note: Immediate from ((r² + h²)/2)² - (r² - d²)(h² + d²) = (d² - (r² - h²)/2)² ≥ 0.
+lean:
+  statement: OldestOpen1277.Wave9KinematicsAndCubics.SerenusConeProp14MaxOffAxis
+  resolution: OldestOpen1277.Wave9KinematicsAndCubics.SerenusConeProp14MaxOffAxis_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Equivalently, viewing the vertex triangle as two generators of slant
+  length l = √(r² + h²) enclosing apex angle θ, its area (1/2) l² sin θ is
+  maximized at θ = π/2 when the cone's apex angle exceeds π/2. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

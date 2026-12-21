@@ -1,0 +1,47 @@
+id: shen-kuo-mengxi-bitan-18-huiyuan-shu
+title: "Huiyuan shu (會圓術): chord formula and arc-length approximation for
+  circular segments"
+statement: For a circle of diameter d and circular segment of sagitta v (0 ≤ v ≤
+  d/2), the chord length is exactly c = 2 * sqrt((d/2)^2 - (d/2 - v)^2) = 2 *
+  sqrt(v*(d - v)), and Shen Kuo's practical arc-length formula is s_approx = c +
+  2*v^2/d. For his worked example (d = 10 bu, v = 2 bu, Song unit 1 bu = 5 chi),
+  the chord is c = 8 bu and the formula yields s_approx = 8 + 4/5 = 44/5 bu (= 8
+  bu 4 chi).
+kind: find
+date:
+  earliest: 1086
+  latest: 1093
+  note: Composition of Mengxi bitan (夢溪筆談), Ch. 18 (Jiyi 技藝).
+source:
+  text: shen-kuo-mengxi-bitan
+  author: Shen Kuo (沈括)
+  work: Mengxi bitan (夢溪筆談)
+  locus: Juan 18 (技藝), entry 301 (Hu Daojing numbering, second part)
+  citation: Shen Kuo, Mengxi bitan, Juan 18 (Jiyi), zh.wikisource.org; cf. Hu
+    Daojing, Mengxi bitan jiaozheng (1956), item 301.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Pythagorean theorem for the chord c = 2*sqrt(v*(d-v)) and direct
+    rational arithmetic for Shen Kuo's huiyuan formula on d = 10, v = 2;
+    verified in Lean (OldestOpen1277.ChineseTier1.ShenKuoHuiyuanShu_true).
+  year: 1088
+  note: In Song metrology 1 bu = 5 chi, so 8/10 bu = 4 chi, yielding 8 bu 4 chi =
+    44/5 bu. Note that Shen Kuo's formula was later adopted in Guo Shoujing's
+    Shoushi calendar (1280).
+lean:
+  statement: OldestOpen1277.ChineseTier1.ShenKuoHuiyuanShu
+  resolution: OldestOpen1277.ChineseTier1.ShenKuoHuiyuanShu_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In Song dynasty metrology 1 bu = 5 chi, which explains why Shen Kuo
+  converts 2*2^2/10 = 0.8 bu into 4 chi ('退上一位為四尺') to get 8 bu 4 chi. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

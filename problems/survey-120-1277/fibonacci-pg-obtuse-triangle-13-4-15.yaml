@@ -1,0 +1,44 @@
+id: fibonacci-pg-obtuse-triangle-13-4-15
+title: External altitude and area of the obtuse triangle 13-4-15
+statement: In the obtuse scalene triangle with sides 13, 4, and 15 (base 4), the
+  external altitude foot lies at distance (15^2 - 13^2 - 4^2)/(2*4) = 5 beyond
+  the obtuse vertex, giving altitude sqrt(13^2 - 5^2) = sqrt(15^2 - 9^2) = 12
+  and area 54 - 30 = 12 * 4 / 2 = 24.
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio III, Differentia tertia, Boncompagni 1862 Vol. II, pp. 38-39
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. III (Boncompagni 1862 pp. 38-39);
+    verified in Lean.
+  year: 1220
+  note: Follows from Euclid II.12 (external projection) and difference of two
+    right triangles (5-12-13 and 9-12-15).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGObtuse13_4_15
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGObtuse13_4_15_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Companion obtuse Heronian triangle to the acute 13-14-15 triangle (built
+  from the same 5-12-13 and 9-12-15 right triangles). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

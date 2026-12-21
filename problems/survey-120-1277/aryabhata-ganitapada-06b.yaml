@@ -1,0 +1,53 @@
+id: aryabhata-ganitapada-06b
+title: Volume of a triangular pyramid equals half the base area times the height
+  (FALSE)
+statement: The volume of a six-edged solid (triangular pyramid / tetrahedron)
+  with base area B and height h equals (1 / 2) * B * h.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 6b (AB 2.6, second half)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Refuted by Euclid Elements XII.7 (and earlier Democritus/Eudoxus; in
+    India corrected by Brahmagupta BSS 12.44): the exact volume of a pyramid is
+    (1/3)*B*h, not (1/2)*B*h; disproved in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata06b_PyramidVolume_false)."
+  year: -300
+  note: For any B > 0, h > 0, (1/2)*B*h != (1/3)*B*h (50% overestimate).
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata06b_PyramidVolume
+  resolution: OldestOpen1277.IndianTier1.Aryabhata06b_PyramidVolume_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the two famous exact-formula errors in the Gaṇitapāda (alongside
+  the sphere volume in AB 2.7b). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: V = (1 / 3) * B * h
+  note: Āryabhaṭa appears to have generalized the factor 1/2 from the 2D triangle
+    area formula in AB 2.6a to the 3D triangular pyramid in AB 2.6b, despite
+    knowing the exact discrete tetrahedral sum n(n+1)(n+2)/6 in AB 2.21.
+    Brahmagupta (BSS 12.44) later gave the correct factor 1/3.

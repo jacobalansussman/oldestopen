@@ -1,0 +1,41 @@
+id: brahmagupta-bss-12-35
+title: Rational right triangle from a given leg and arbitrary parameter
+statement: For any rational side a and nonzero rational parameter k, setting b =
+  (a^2 / k - k) / 2 and c = (a^2 / k + k) / 2 satisfies a^2 + b^2 = c^2.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 35 (BSS 12.35; Colebrooke §35)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic identity a^2 + ((a^2/k - k)/2)^2 = ((a^2/k + k)/2)^2;
+    verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_35_RightTriangleParam_true).
+  year: 628
+  note: Generates all rational right triangles having a prescribed leg a.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_35_RightTriangleParam
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_35_RightTriangleParam_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notice c - b = k and c + b = a^2 / k, directly inverting c^2 - b^2 = a^2.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

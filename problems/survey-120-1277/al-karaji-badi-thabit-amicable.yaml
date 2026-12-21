@@ -1,0 +1,42 @@
+id: al-karaji-badi-thabit-amicable
+title: Conditional Thābit ibn Qurra amicable-number rule (Book I Ch. V)
+statement: For any n ≥ 2, if p = 3·2^(n-1) - 1, q = 3·2^n - 1, and r =
+  9·2^(2n-1) - 1 are all prime, then A = 2^n p q and B = 2^n r are amicable
+  numbers.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1020
+  note: Composed by al-Karajī in early 11th-century Baghdad.
+source:
+  text: al-karaji-badi
+  author: Abū Bakr Muḥammad ibn al-Ḥasan al-Karajī
+  work: al-Badīʿ fī al-ḥisāb (The Marvelous in Calculation)
+  locus: Book I, Ch. [V], fol. 36v–41r (Anbouba 1964, Arabic pp. 26–28, Sommaire
+    p. 35)
+  citation: A. Anbouba (ed.), L'Algèbre al-Badīʿ d'al-Karagī, Publications de
+    l'Université Libanaise, Section des Études Mathématiques II, Beirut, 1964
+  witness: MS Vatican Barberini Orientale 36 (115 folios), edited by Adel Anbouba (1964)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: A. Anbouba (ed.), L'Algèbre al-Badīʿ d'al-Karagī, Publications de
+    l'Université Libanaise, Section des Études Mathématiques II, Beirut, 1964
+  year: 1010
+  note: Conditional derivation via excess/deficiency lemmas for 2^n r and 2^n p q;
+    makes no claim of infinitude of amicable pairs.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlKarajiBadiThabitAmicable
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlKarajiBadiThabitAmicable_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Formalized in Lean by invoking
+  OldestOpen1277.ThabitAmicable.Prop10Conditional_true. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

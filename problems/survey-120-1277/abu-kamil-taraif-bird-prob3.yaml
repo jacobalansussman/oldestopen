@@ -1,0 +1,49 @@
+id: abu-kamil-taraif-bird-prob3
+title: "Bird Problem 3: 100 birds of 4 species (prices 4, 1, 1/2, 1/10) —
+  exactly 98 solutions"
+statement: "Buy 100 birds for 100 dirhams in positive integers from 4 species:
+  geese at 4 dirhams, hens at 1, pigeons at 1/2, and starlings at 1/10 (a + b +
+  c + d = 100 and 40*a + 10*b + 5*c + d = 1000). Positive integer solutions are
+  parameterized bijectively by k in [1, 19] and a in [(3*k+2)/2, (99+4*k)/7]
+  with d = 5*k, c = 6*a - 9*k, b = 100 + 4*k - 7*a, yielding exactly 98
+  solutions."
+kind: find
+date:
+  earliest: 880
+  latest: 925
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; Kitab
+    al-tara'if fi al-hisab (Book of Birds) is dated c. 880-925 CE.
+source:
+  text: abu-kamil-rare-things
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab al-tara'if fi al-hisab (Book of Birds)
+  locus: Problem 3 (Suter 1910-1911; Rashed 2012)
+  citation: "H. Suter, 'Das Buch der Seltenheiten der Rechenkunst von Abu Kamil
+    el-Misri', Bibliotheca Mathematica 3rd ser. 11 (1910-1911), pp. 100-120; R.
+    Rashed, Abu Kamil: Algebre et analyse diophantienne (Berlin: De Gruyter,
+    2012)."
+  witness: MS Leiden Or. 1003
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab al-tara'if Prob. 3 (exact count 98 verified by Suter
+    1910-11 & Rashed 2012); proved via explicit bijection and Finset.card_sigma
+    in Lean.
+  year: 1910
+  note: Eliminating b yields 30*a = 5*c + 9*d, forcing 5 | d (d = 5*k) and summing
+    the 19 interval lengths gives 98.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb3
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb3_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First 4-species indeterminate problem in Kitab al-tara'if, illustrating
+  Abu Kamil's systematic enumeration of all positive integer solutions.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

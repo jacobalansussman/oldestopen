@@ -1,0 +1,46 @@
+id: campanus-ten-invalid-modes-for-ab
+title: "Non-validity of the 10 remaining compound ratios for a : b"
+statement: Given generic positive quantities satisfying a / b = (c / d) * (e /
+  f), none of the remaining 10 compound ratios of {c, d, e, f} holds universally
+  — witnessed by (a, b, c, d, e, f) = (10, 21, 2, 3, 5, 7), where a / b = 10/21
+  differs from all 10 other compound ratios.
+kind: yes-no
+date:
+  earliest: 1255
+  latest: 1270
+  note: Tractatus de proportione et proportionalitate attributed to Campanus of
+    Novara (fl. c. 1255-1296), edited alongside Jordanus Nemorarius by H. L. L.
+    Busard (1971).
+source:
+  text: campanus-de-proportione
+  author: Campanus of Novara (attributed)
+  work: De proportione et proportionalitate
+  locus: Impossibility of the 10 remaining modes (Busard 1971, Centaurus 15, pp.
+    218-219)
+  citation: H. L. L. Busard, 'Die Traktate De proportionibus von Jordanus
+    Nemorarius und Campanus', Centaurus 15 (1971), pp. 193-227 (critical Latin
+    edition of Campanus pp. 213-222 from MS Vienna 5277, Florence S. Marco 184,
+    Vat. lat. 3380, Paris BnF lat. 7377B, etc.).
+  witness: MS Vienna 5277 f. 169r
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Campanus, De proportione et proportionalitate (Busard 1971 pp.
+    218-219); verified by explicit counterexample in Lean.
+  year: 1260
+  note: At (10, 21, 2, 3, 5, 7), a/b = 10/21 is strictly distinct from all 10
+    remaining compound ratios of {2, 3, 5, 7}.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.CampanusTenInvalidModesAB
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.CampanusTenInvalidModesAB_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Establishes sharpness: each of the 9 useful pairs admits exactly 2 (not
+  more) valid compound-ratio expressions. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are."

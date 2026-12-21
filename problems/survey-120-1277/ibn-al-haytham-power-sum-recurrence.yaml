@@ -1,0 +1,43 @@
+id: ibn-al-haytham-power-sum-recurrence
+title: Ibn al-Haytham's general power-sum recurrence identity
+statement: For every natural number p and n, (n + 1) ∑_{k=1}^n k^p = ∑_{k=1}^n
+  k^(p+1) + ∑_{m=1}^n ∑_{k=1}^m k^p.
+kind: yes-no
+date:
+  earliest: 1010
+  latest: 1038
+  note: Composed by Ibn al-Haytham in Cairo (c. 1010–1038 CE).
+source:
+  text: ibn-al-haytham-paraboloid
+  author: Abū ʿAlī al-Ḥasan ibn al-Ḥasan ibn al-Haytham (Alhazen)
+  work: Fī misāḥat al-mujassam al-mukāfiʾ (On the Measurement of the Paraboloid)
+  locus: Lemmas 1–4 method (Suter 1912, pp. 291–297)
+  citation: H. Suter, 'Die Abhandlung über die Ausmessung des Paraboloides von
+    el-Ḥasan b. el-Ḥasan b. el-Haitham', Bibliotheca Mathematica (3) 12 (1912),
+    pp. 289–332
+  witness: German translation by H. Suter (1912) from Arabic MSS India Office 734
+    & Paris
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: H. Suter, 'Die Abhandlung über die Ausmessung des Paraboloides von
+    el-Ḥasan b. el-Ḥasan b. el-Haitham', Bibliotheca Mathematica (3) 12 (1912),
+    pp. 289–332
+  year: 1025
+  note: Proved by Ibn al-Haytham for p = 1, 2, 3 (and explicitly remarked to
+    generalize to all higher powers); formalized in Lean for all p, n ∈ ℕ by
+    induction on n.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.IbnAlHaythamPowerSumRecurrence
+  resolution: OldestOpen1277.Wave7IslamicGeometry.IbnAlHaythamPowerSumRecurrence_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: A landmark pre-modern general induction-style algebraic recurrence
+  enabling arbitrary power-sum formulas. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

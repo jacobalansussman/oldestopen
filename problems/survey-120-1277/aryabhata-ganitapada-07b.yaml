@@ -1,0 +1,53 @@
+id: aryabhata-ganitapada-07b
+title: Exact volume of a sphere equals great-circle area times its square root (FALSE)
+statement: For a sphere of radius r and great-circle area A = pi * r^2, the
+  exact volume without remainder equals A * sqrt(A) = pi^(3/2) * r^3.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 7b (AB 2.7, second half)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Refuted by Archimedes, On the Sphere and Cylinder I.34 (and in India
+    corrected by Bhāskara II, Līlāvatī 201): the exact volume is (4/3)*pi*r^3,
+    whereas A*sqrt(A) = pi^(3/2)*r^3 requires pi = 16/9 < 2, contradicting pi >
+    3; disproved in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata07b_SphereVolume_false)."
+  year: -250
+  note: Āryabhaṭa explicitly claims 'niravaśeṣam' ('without remainder / exact'),
+    yet pi^(3/2) ≈ 5.5683 exceeds (4/3)*pi ≈ 4.1888 by ~33%.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata07b_SphereVolume
+  resolution: OldestOpen1277.IndianTier1.Aryabhata07b_SphereVolume_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Together with AB 2.6b, this is the second classic false volume formula in
+  Āryabhaṭa's Gaṇitapāda. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: V = (4 / 3) * pi * r^3
+  note: Āryabhaṭa mistakenly generalized cube volume V = A * sqrt(A) (where A =
+    s^2 for a cube face) to a sphere (taking A = pi*r^2). Note that if pi were
+    16/9, the formula would match (4/3)*pi*r^3, but pi > 3.

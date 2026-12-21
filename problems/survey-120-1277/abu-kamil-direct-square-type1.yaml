@@ -1,0 +1,46 @@
+id: abu-kamil-direct-square-type1
+title: Direct formula for x^2 in the composite quadratic x^2 + bx = n
+statement: For any positive reals b, n, x satisfying x^2 + b*x = n, the square
+  x^2 is given directly by x^2 = n + b^2/2 - sqrt(n*b^2 + b^4/4). In Abu Kamil's
+  worked example x^2 + 10*x = 39, this yields x^2 = 39 + 50 - sqrt(3900 + 2500)
+  = 89 - 80 = 9.
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: First composite type, Paris MS lat. 7377A ff. 71v-73r; Karpinski 1914 pp.
+    40-42
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A, ff. 71v-73r
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Karpinski 1914 pp. 40-42); proved
+    algebraically in Lean.
+  year: 900
+  note: Since (b*x + b^2/2)^2 = b^2*(x^2 + b*x) + b^4/4 = n*b^2 + b^4/4, taking
+    the positive root gives x^2 = n - b*x = n + b^2/2 - sqrt(n*b^2 + b^4/4).
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilDirectSquareType1
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilDirectSquareType1_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Abu Kamil systematically extended al-Khwarizmi by giving direct formulas
+  and Euclidean geometric proofs for x^2 (the census/mal) as well as x.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,46 @@
+id: shen-kuo-mengxi-bitan-18-xiji-shu
+title: "Xiji shu (隙積術): exact sum of a truncated rectangular pyramid of discrete
+  objects"
+statement: For a discrete stack of n horizontal layers whose k-th layer (0 ≤ k <
+  n) is an (a + k) × (b + k) rectangle (top a × b, bottom c × d with c = a + n -
+  1, d = b + n - 1), the total number of objects satisfies 6 * sum_{k=0}^{n-1}
+  (a + k)(b + k) = n * ((2b + d)*a + (2d + b)*c + (c - a)). In Shen Kuo's worked
+  wine-jar example (a = b = 2, c = d = 12, n = 11), the total is 649.
+kind: yes-no
+date:
+  earliest: 1086
+  latest: 1093
+  note: Composition of Mengxi bitan (夢溪筆談), Ch. 18 (Jiyi 技藝).
+source:
+  text: shen-kuo-mengxi-bitan
+  author: Shen Kuo (沈括)
+  work: Mengxi bitan (夢溪筆談)
+  locus: Juan 18 (技藝), entry 301 (Hu Daojing numbering, first part)
+  citation: Shen Kuo, Mengxi bitan, Juan 18 (Jiyi), zh.wikisource.org; cf. Hu
+    Daojing, Mengxi bitan jiaozheng (1956), item 301.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic induction on the number of layers n (exact polynomial
+    identity for finite sums of squares/products); verified in Lean
+    (OldestOpen1277.ChineseTier1.ShenKuoXijiShu_true).
+  year: 1088
+  note: First systematic finite-difference / higher-order arithmetic series
+    summation formula in Chinese mathematics, later expanded by Yang Hui and Zhu
+    Shijie.
+lean:
+  statement: OldestOpen1277.ChineseTier1.ShenKuoXijiShu
+  resolution: OldestOpen1277.ChineseTier1.ShenKuoXijiShu_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Shen Kuo decomposes the discrete frustum sum into the continuous frustum
+  (chutong) volume plus the discrete edge-excess correction n*(c - a)/6 = n*(n -
+  1)/6. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,43 @@
+id: fibonacci-pg-common-angle-triangle-ratio
+title: Ratio of areas of two triangles sharing a common angle
+statement: Two triangles sharing an angle theta (with sin theta > 0) and
+  enclosing side pairs (a, b) and (a', b') have area ratio ((1/2)*a*b*sin theta)
+  / ((1/2)*a'*b'*sin theta) = (a*b) / (a'*b'), and have equal areas if and only
+  if a*b = a'*b'.
+kind: yes-no
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio IV (De divisione camporum), Boncompagni 1862 Vol. II, pp. 110-111
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid Elements VI.15/23; Fibonacci, Practica geometriae Dist. IV
+    (Boncompagni 1862 pp. 110-111); verified in Lean.
+  year: 1220
+  note: Canceling (1/2)*sin theta > 0 immediately yields the ratio and equality
+    criterion.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGCommonAngleRatio
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGCommonAngleRatio_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Master lemma for Distinctio IV (Fibonacci's reconstruction of Euclid's
+  lost On Divisions of Figures). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

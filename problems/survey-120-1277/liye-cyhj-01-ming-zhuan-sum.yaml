@@ -1,0 +1,45 @@
+id: liye-cyhj-01-ming-zhuan-sum
+title: Products of Ming and Zhuan hypotenuse-plus-leg sums equal radius squared
+statement: In any right triangle with positive legs a, b, hypotenuse c (a^2 +
+  b^2 = c^2), and inradius r, define the Ming triangle (a_m, b_m, c_m) =
+  (r*(c-a)/b, r*(c-a)/a, r*c*(c-a)/(a*b)) and the Zhuan triangle (a_z, b_z, c_z)
+  = (r*(c-b)/b, r*(c-b)/a, r*c*(c-b)/(a*b)). Then (c_m + b_m)*(c_z + a_z) = r^2
+  and (c_m + a_m)*(c_z + b_z) = r^2. In Li Ye's diagram (Ming (72, 135, 153),
+  Zhuan (16, 30, 34), r = 120), (153 + 135)*(34 + 16) = 120^2 and (153 + 72)*(34
+  + 30) = 120^2.
+kind: yes-no
+date:
+  earliest: 1248
+  latest: 1248
+  note: Li Ye completed the Ceyuan haijing in 1248 CE (preface dated 9th month of
+    the wushen year 1248).
+source:
+  text: li-ye-ceyuan-haijing
+  author: Li Ye / Li Zhi (李冶)
+  work: Ceyuan haijing (測圓海鏡)
+  locus: Juan 1, Shibie zaji, L259
+  citation: Li Ye (李冶), Ceyuan haijing (測圓海鏡, 12 juan, 1248 CE), Siku quanshu /
+    zh.wikisource.org critical UTF-8 text
+    (raw/chinese/li-ye-ceyuan-haijing/ceyuan-haijing.txt).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Li Ye, Ceyuan haijing (1248 CE), Juan 1 Shibie zaji
+  year: 1248
+  note: With Ming = (r(c-a)/b, r(c-a)/a, ...) scaled so a_m = r(c-a)/b, c_m + a_m
+    = r*b/a (gaogu) and c_z + b_z = r*a/b (pinggou); both products equal r^2.
+lean:
+  statement: OldestOpen1277.Wave5Classics.LiYe01_MingZhuanSum
+  resolution: OldestOpen1277.Wave5Classics.LiYe01_MingZhuanSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified both generally for any Pythagorean triple (a,b,c) and concretely
+  on Ming (72,135,153) and Zhuan (16,30,34). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

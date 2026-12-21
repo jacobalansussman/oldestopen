@@ -1,0 +1,48 @@
+id: brahmagupta-bss-18-64-65
+title: Brahmagupta's bhāvanā (composition identity) for Pell-type equations Nx^2
+  + k = y^2
+statement: For any ring elements N, x_1, y_1, k_1, x_2, y_2, k_2 satisfying
+  N*x_1^2 + k_1 = y_1^2 and N*x_2^2 + k_2 = y_2^2, the composed pair (x_3, y_3)
+  = (x_1*y_2 + x_2*y_1, N*x_1*x_2 + y_1*y_2) satisfies N*x_3^2 + k_1*k_2 = y_3^2
+  (equivalently, (y_1^2 - N*x_1^2)*(y_2^2 - N*x_2^2) = (y_1*y_2 + N*x_1*x_2)^2 -
+  N*(x_1*y_2 + x_2*y_1)^2); and dividing by k when k_1 = k_2 = k != 0 yields a
+  rational solution (x_3/k, y_3/k) for additive +1.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verses 64–65 (BSS 18.64–65; Colebrooke §65–66)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Brahmagupta's identity (multiplicativity of the norm in Z[sqrt(N)]);
+    verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_64_65_Bhavana_true).
+  year: 628
+  note: Landmark composition law (samāsabhāvanā) in number theory, a millennium
+    before Lagrange and Gauss.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_64_65_Bhavana
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_64_65_Bhavana_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly yields integral solutions to Nx^2 + 1 = y^2 whenever k ∈ {-1,
+  +2, -2} (and with BSS 18.67–68, whenever k ∈ {+4, -4}). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,57 @@
+id: fibonacci-lq-prop-18-ratio-two-square-diffs
+title: "Can one find three squares whose consecutive differences have a
+  prescribed ratio a : b?"
+statement: >-
+  Given positive integers a < b, there exist three integer squares x^2 < y^2 <
+  z^2 whose consecutive differences
+
+  satisfy (y^2 - x^2) / (z^2 - y^2) = a / b, i.e., b · (y^2 - x^2) = a · (z^2 -
+  y^2) (illustrated by Fibonacci for
+
+  consecutive ratios, square ratios such as 16 : 25 via 16^2, 20^2, 25^2, and
+  general coprime ratios such as 11 : 43
+
+  via 5^2 = 25, 27^2 = 729, 59^2 = 3481).
+kind: construction
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 18, Boncompagni pp. 275-279
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 275-279; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    18.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by Fibonacci in Liber quadratorum Prop. 18 (Boncompagni 1862,
+    pp. 275-279), including (5^2, 27^2, 59^2) for 11:43; universally satisfied
+    for all a, b > 0 by (x, y, z) = (b, 4a + b, 4a + 3b), giving y^2 - x^2 =
+    8a(2a + b) and z^2 - y^2 = 8b(2a + b); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp18RatioSquareDiffs_true).
+  year: 1225
+  note: Proved universally for all positive integers a, b in Lean, along with
+    Fibonacci's explicit 11:43 example (5, 27, 59).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp18RatioSquareDiffs
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp18RatioSquareDiffs_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The explicit universal witness (x, y, z) = (b, 4a + b, 4a + 3b) satisfies x <
+  y < z and
+
+  b·(y^2 - x^2) = 8ab(2a + b) = a·(z^2 - y^2) for every pair of positive
+  integers a, b. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

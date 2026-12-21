@@ -1,0 +1,47 @@
+id: tusi-shakl-book5-spherical-law-of-sines
+title: "Book V: Spherical Law of Sines (al-shakl al-mughni)"
+statement: "For any spherical triangle on the unit sphere S^2 with unit vertices
+  uA, uB, uC, side arcs a, b, c (uB.uC = cos a, uC.uA = cos b, uA.uB = cos c,
+  with sin a, sin b, sin c > 0), and dihedral angles A, B, C ((uA x uB).(uA x
+  uC) = sin c * sin b * cos A, etc., with sin A, sin B, sin C > 0), the
+  Spherical Law of Sines holds: sin a / sin A = sin b / sin B = sin c / sin C."
+kind: yes-no
+date:
+  earliest: 1260
+  latest: 1260
+  note: Nasir al-Din al-Tusi completed the Arabic version of Kitab shakl al-qita'
+    in 1260 CE.
+source:
+  text: nasir-al-din-al-tusi-shakl-al-qita
+  author: Nasir al-Din al-Tusi
+  work: Kitab shakl al-qita' (Treatise on the Complete Quadrilateral)
+  locus: Book V (al-shakl al-mughni / supplementary figure, Caratheodory 1891,
+    French pp. 144-152)
+  citation: "A. Pacha Caratheodory (ed. & trans.), Traite du quadrilatere attribue
+    a Nassiruddin-el-Toussy (Constantinople: Typographie et lithographie
+    Osmanie, 1891 / 1309 AH)."
+  witness: MS Edhem Pasha (Caratheodory 1891)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Nasr / Abu al-Wafa / al-Biruni / al-Tusi, Shakl al-qita' Book V
+    (1260; Caratheodory 1891 pp. 144-152); proved via 3D vector triple product
+    and Binet-Cauchy identity in Lean.
+  year: 1260
+  note: ‖(uA x uB) x (uA x uC)‖^2 = (sin c * sin b * sin A)^2 = det(uA, uB, uC)^2,
+    which is invariant under cyclic permutation of (A, B, C).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalLawOfSines
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalLawOfSines_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Centerpiece of Book V: al-Tusi systematically replaces the 6-term
+  Menelaus theorem with the 4-term Spherical Law of Sines (the 'dispensing
+  theorem', al-shakl al-mughni). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are."

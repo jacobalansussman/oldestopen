@@ -1,0 +1,50 @@
+id: jordanus-vii-58
+title: If a * p is perfect (p prime) and 0 < d < p does not divide a, then a * d
+  is abundant
+statement: If p is prime, a * p is perfect, 0 < d < p, and d does not divide a,
+  then a * d is abundant.
+kind: yes-no
+date:
+  earliest: 1215
+  latest: 1235
+  note: Composition date of Jordanus de Nemore's De elementis arithmetice artis
+    (preserved in Lefèvre d'Étaples's 1496/1514 editions and Busard's 1991
+    critical edition).
+source:
+  text: jordanus-de-elementis-arithmetice
+  author: Jordanus de Nemore
+  work: De elementis arithmetice artis (Arithmetica)
+  locus: Book VII, Prop. 58 (Lefèvre 1496/1514)
+  citation: "J. Faber Stapulensis (Jacques Lefèvre d'Étaples), ed., In hoc opere
+    contenta: Arithmetica decem libris demonstrata (Paris, 1496; 2nd ed. 1514,
+    PDF pp. 46–48); cf. H. L. L. Busard (Stuttgart, 1991)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Jordanus de Nemore, De elementis arithmetice artis, Book VII (ed.
+    Lefèvre 1496/1514; ed. Busard 1991); machine-checked in Lean
+    (OldestOpen1277.JordanusBook7.Prop58_true).
+  year: 1496
+  note: "Unconditionally true (even without assuming a * p is even): from a*p =
+    s(a*p) ≤ a + (p+1)*s(a) and the disjointness of a.divisors and d *
+    a.properDivisors inside (a*d).properDivisors, s(a*d) ≥ a + (d+1)*s(a) gives
+    (p+1)*(s(a*d) - a*d) ≥ 2*(p-d)*a > 0. Illustrated in Lefèvre with 4 * 7 = 28
+    (perfect) and 4 * 6 = 24 (abundant)."
+lean:
+  statement: OldestOpen1277.JordanusBook7.Prop58
+  resolution: OldestOpen1277.JordanusBook7.Prop58_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Unconditionally true (even without assuming a * p is even): from a*p =
+  s(a*p) ≤ a + (p+1)*s(a) and the disjointness of a.divisors and d *
+  a.properDivisors inside (a*d).properDivisors, s(a*d) ≥ a + (d+1)*s(a) gives
+  (p+1)*(s(a*d) - a*d) ≥ 2*(p-d)*a > 0. Illustrated in Lefèvre with 4 * 7 = 28
+  (perfect) and 4 * 6 = 24 (abundant). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are."

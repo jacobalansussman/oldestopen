@@ -1,0 +1,48 @@
+id: fibonacci-lq-prop-01-pythagorean-sum-odds
+title: Does any odd square added to the sum of all smaller odd numbers yield a square?
+statement: >-
+  For every integer k >= 1, taking the odd square (2k + 1)^2 together with the
+  sum of all positive odd integers
+
+  strictly less than (2k + 1)^2 gives a Pythagorean triple: (2k + 1)^2 + (2k^2 +
+  2k)^2 = (2k^2 + 2k + 1)^2
+
+  (illustrated by Fibonacci with 3^2 + 4^2 = 5^2, 6^2 + 8^2 = 10^2, and 9^2 +
+  12^2 = 15^2).
+kind: construction
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum, dedicated to Emperor Frederick II in 1225 CE.
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 1, Boncompagni pp. 253-254
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 253-254; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    1.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 1 (Boncompagni 1862,
+    pp. 253-254); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp01Pythagorean_true).
+  year: 1225
+  note: Elementary polynomial identity (2k + 1)^2 + (2k^2 + 2k)^2 = (2k^2 + 2k +
+    1)^2.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp01Pythagorean
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp01Pythagorean_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First proposition of Liber quadratorum (also includes even-square and
+  three-odd-term generalizations on p. 254). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

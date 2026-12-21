@@ -1,0 +1,42 @@
+id: jordanus-dnd-05-diff-prod
+title: Given the difference and product of two numbers, their sum is determined
+  (Prop. I.5)
+statement: If x - y = d and x * y = p, then (x + y)^2 = d^2 + 4*p. In Jordanus's
+  example (d = 6, p = 16), (x + y)^2 = 100, giving x + y = 10 and (x, y) = (8,
+  2).
+kind: find
+date:
+  earliest: 1220
+  latest: 1235
+  note: Jordanus de Nemore flourished c. 1220–1235 CE; De numeris datis is the
+    landmark medieval European treatise of symbolic algebra.
+source:
+  text: jordanus-de-numeris-datis
+  author: Jordanus de Nemore
+  work: De numeris datis
+  locus: Book I, Prop. 5 (Treutlein 1879, §5, p. 136; PDF p. 349)
+  citation: "P. Treutlein (ed.), 'Der Traktat des Jordanus Nemorarius De numeris
+    datis', Abhandlungen zur Geschichte der Mathematik, Heft 2 (Leipzig:
+    Teubner, 1879), pp. 125–166."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Identity (x + y)^2 = (x - y)^2 + 4*x*y; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND05_DiffProd_true).
+  year: 1225
+  note: Dual to Prop. I.3.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND05_DiffProd
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND05_DiffProd_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Treutlein (1879) p. 136. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

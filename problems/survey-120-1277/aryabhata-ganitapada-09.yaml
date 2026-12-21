@@ -1,0 +1,45 @@
+id: aryabhata-ganitapada-09
+title: Equivalent-rectangle area reduction and hexagon chord equal to radius
+statement: For any plane figure reduced to an equivalent rectangle of mean
+  length L and mean breadth B, its area is L * B; and in any circle of radius r,
+  the chord subtending one-sixth of the circumference (central angle 2*pi/6 =
+  pi/3) equals the radius r (equivalently 2 * r * sin(pi / 6) = r).
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 9 (AB 2.9)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid Elements IV.15 (side of regular inscribed hexagon equals
+    radius); 2 * r * sin(pi/6) = r verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata09_HexagonChord_true).
+  year: -300
+  note: The hexagon chord identity is the geometric starting point for Archimedes'
+    and Āryabhaṭa's inscribed-polygon computation of pi.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata09_HexagonChord
+  resolution: OldestOpen1277.IndianTier1.Aryabhata09_HexagonChord_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First half is a general methodological rule for reducing plane figures to
+  base × altitude; second half states the exact chord of 60 degrees. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

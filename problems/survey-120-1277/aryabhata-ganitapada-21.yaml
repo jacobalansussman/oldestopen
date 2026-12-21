@@ -1,0 +1,44 @@
+id: aryabhata-ganitapada-21
+title: Sum of triangular numbers (tetrahedral pile sum)
+statement: For every natural number n, the sum of the first n triangular numbers
+  T_k = k*(k + 1)/2 satisfies sum_{k=1}^n T_k = n*(n + 1)*(n + 2)/6 = ((n + 1)^3
+  - (n + 1))/6.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 21 (AB 2.21)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n and polynomial identity (n+1)^3 - (n+1) = n(n+1)(n+2);
+    verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata21_TriangularSum_true).
+  year: 499
+  note: Gives both the factored form n(n+1)(n+2)/6 and the cubic form ((n+1)^3 -
+    (n+1))/6.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata21_TriangularSum
+  resolution: OldestOpen1277.IndianTier1.Aryabhata21_TriangularSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Rodet and Clark note the irony that Āryabhaṭa knew the exact discrete
+  tetrahedral sum ~ n^3/6 here yet wrote V = (1/2)Bh instead of (1/3)Bh in AB
+  2.6b. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

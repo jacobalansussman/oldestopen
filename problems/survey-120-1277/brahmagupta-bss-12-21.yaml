@@ -1,0 +1,44 @@
+id: brahmagupta-bss-12-21
+title: Brahmagupta's formula for the area of a cyclic quadrilateral (and triangle)
+statement: For a cyclic quadrilateral with side lengths a, b, c, d and
+  semiperimeter s = (a + b + c + d)/2 (and for a triangle when d = 0), the exact
+  area A satisfies A^2 = (s - a)*(s - b)*(s - c)*(s - d).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 21 (BSS 12.21; Colebrooke §21)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Brahmagupta's theorem (proved via Bretschneider's formula when
+    opposite angles satisfy A + C = pi, or Ptolemy's theorem); algebraic proof
+    from cyclic angle condition cos C = -cos A verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_21_CyclicQuadArea_true).
+  year: 628
+  note: Generalizes Heron's formula (d = 0) to all cyclic quadrilaterals.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_21_CyclicQuadArea
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_21_CyclicQuadArea_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Formalized in Lean via the exact law-of-cosines identity for two opposite
+  triangles sharing a diagonal with opposite angles summing to pi (cos C = -cos
+  A, sin C = sin A). Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

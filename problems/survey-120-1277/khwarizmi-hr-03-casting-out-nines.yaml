@@ -1,0 +1,42 @@
+id: khwarizmi-hr-03-casting-out-nines
+title: Casting out nines (Neunerprobe) for digit sums, doubling, and multiplication
+statement: "For all natural numbers n, a, b: n % 9 = (Nat.digits 10 n).sum % 9,
+  (2 * n) % 9 = (2 * (n % 9)) % 9, and (a * b) % 9 = ((a % 9) * (b % 9)) % 9."
+kind: yes-no
+date:
+  earliest: 820
+  latest: 835
+  note: al-Khwārizmī wrote his treatise on Hindu-Arabic decimal reckoning in
+    Baghdad c. 825 CE; survives via 12th-century Latin Dixit Algorizmi.
+source:
+  text: al-khwarizmi-hindu-reckoning
+  author: Muḥammad ibn Mūsā al-Khwārizmī
+  work: Kitāb al-ḥisāb al-Hindī (Dixit Algorizmi)
+  locus: Section 5 (Folkerts & Kunitzsch 1997, Latin L558–575)
+  citation: "Muḥammad ibn Mūsā al-Khwārizmī, Kitāb al-ḥisāb al-Hindī / Dixit
+    Algorizmi (c. 825 CE), ed., tr. & comm. Menso Folkerts & Paul Kunitzsch, Die
+    älteste lateinische Schrift über das indische Rechnen nach al-Ḫwārizmī
+    (Munich: Bayerische Akademie der Wissenschaften, 1997) ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: al-Khwārizmī (c. 825 CE); Folkerts & Kunitzsch (1997, §5)
+  year: 825
+  note: Since 10 ≡ 1 (mod 9), Nat.modEq_nine_digits_sum gives n % 9 = (Nat.digits
+    10 n).sum % 9; multiplicative congruence by Nat.mul_mod.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.Khwarizmi03_CastingOutNines
+  resolution: OldestOpen1277.Wave8GreekIslamic.Khwarizmi03_CastingOutNines_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Earliest Latin exposition of the Neunerprobe (essential for dust-board
+  calculation where intermediate digits were erased). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

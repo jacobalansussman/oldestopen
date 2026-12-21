@@ -1,0 +1,47 @@
+id: bhaskara-bijaganita-50-60
+title: Kuṭṭaka solvability condition and worked problem 221x + 65 = 195y
+statement: For a linear Diophantine equation a*x + c = b*y (a, b > 0), if an
+  integer d divides both a and b but does not divide c, then no integer solution
+  (x, y) exists (duṣṭa / ill-posed); otherwise dividing by g = gcd(a, b) yields
+  coprime a', b' and the Euclidean pulverizer yields all integer solutions. In
+  Bhāskara's worked example 221*x + 65 = 195*y (BG 60), gcd(221, 195) = 13
+  divides 65, reducing to 17*x + 5 = 15*y with least positive solution (x, y) =
+  (5, 6).
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Kuṭṭaka, verses 50–52 & 60 (BG 50–52, 60; Colebrooke §53–57, §65)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bézout's theorem / divisibility obstruction and direct check 221*5 +
+    65 = 1170 = 195*6; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG50_60_Kuttaka_true).
+  year: 1150
+  note: Explicit necessary and sufficient solvability criterion for a*x + c = b*y
+    plus Bhāskara's flagship worked example (identical to Līlāvatī 247).
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG50_60_Kuttaka
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG50_60_Kuttaka_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Bhāskara gives the full general family (x, y) = (5 + 15k, 6 + 17k).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

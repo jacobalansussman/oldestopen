@@ -1,0 +1,55 @@
+id: campanus-03-15-horn-archimedean-false
+title: Archimedean comparability of the horn angle with a rectilinear angle (false)
+statement: "Campanus's X.1 addendum proves that the horn angle violates the
+  Archimedean property relative to rectilinear angles: claiming that for a
+  positive rectilinear slope eps > 0 (e.g. eps = 1) there exists a finite
+  natural multiple N : ℕ such that N copies of the circle's deflection exceed
+  the ray everywhere near 0 (∀ x ∈ (0, 1), eps * x <= N * (1 - sqrt(1 - x^2)))
+  is FALSE."
+kind: yes-no
+date:
+  earliest: 1255
+  latest: 1259
+  note: Campanus of Novara completed his influential Latin edition and original
+    mathematical commentary on Euclid's Elements c. 1255–1259 CE.
+source:
+  text: campanus-euclid-elements
+  author: Campanus of Novara
+  work: Edition and Commentary on Euclid's Elements
+  locus: Book X, Prop. 1, Campani additio (Hervagius 1546, X.1)
+  citation: "Campanus of Novara, Euclidis Megarensis... Elementorum Geometricorum
+    libri XV (c. 1255–1259 CE), ed. Johann Herwagen (Basel: Hervagius, 1546)
+    (scans/europe-latin/campanus-euclid-elements/hervagius_1546_euclid_campanus\
+    .pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Campanus of Novara, Elements X.1 addendum (c. 1255–1259)
+  year: 1259
+  note: Applying the horn-angle bound with slope eps' = 1 / (N + 1) produces x ∈
+    (0, 1) with (N + 1)*(1 - sqrt(1 - x^2)) < x.
+lean:
+  statement: OldestOpen1277.Wave7Classics.Campanus_III15_HornArchimedean
+  resolution: OldestOpen1277.Wave7Classics.Campanus_III15_HornArchimedean_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Landmark medieval analysis of the Archimedean axiom and non-Archimedean
+  magnitudes (influencing Peletier, Clavius, and Wallis). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: "Non-Archimedean: no finite multiple of the horn angle exceeds a
+    positive rectilinear angle near 0"
+  note: Direct formalization of Campanus's celebrated refutation of applying
+    Euclid X.1 to curvilinear vs rectilinear angles.

@@ -1,0 +1,47 @@
+id: ibn-al-haytham-paraboloid-ordinate-8-15
+title: Volume of a paraboloid rotated about its bounding ordinate equals 8/15 of
+  the circumscribing cylinder
+statement: Subdividing the bounding ordinate into n ≥ 1 equal parts, the
+  inscribed and circumscribed manshūrs of the ordinate-rotated paraboloid have
+  exact cylinder-volume ratios L_n = (1/n) ∑_{k=1}^n (1 - k²/n²)² = 8/15 - (15
+  n³ + 1)/(30 n⁴) and U_n = (1/n) ∑_{k=0}^{n-1} (1 - k²/n²)² = 8/15 + (15 n³ -
+  1)/(30 n⁴), satisfying L_n < 8/15 < U_n and U_n - L_n = 1/n; hence 8/15 is the
+  unique ratio squeezed between all inscribed and circumscribed manshūrs.
+kind: find
+date:
+  earliest: 1010
+  latest: 1038
+  note: Composed by Ibn al-Haytham in Cairo (c. 1010–1038 CE).
+source:
+  text: ibn-al-haytham-paraboloid
+  author: Abū ʿAlī al-Ḥasan ibn al-Ḥasan ibn al-Haytham (Alhazen)
+  work: Fī misāḥat al-mujassam al-mukāfiʾ (On the Measurement of the Paraboloid)
+  locus: Part II (Suter 1912, pp. 311–319, commentary p. 331)
+  citation: H. Suter, 'Die Abhandlung über die Ausmessung des Paraboloides von
+    el-Ḥasan b. el-Ḥasan b. el-Haitham', Bibliotheca Mathematica (3) 12 (1912),
+    pp. 289–332
+  witness: German translation by H. Suter (1912)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: H. Suter, 'Die Abhandlung über die Ausmessung des Paraboloides von
+    el-Ḥasan b. el-Ḥasan b. el-Haitham', Bibliotheca Mathematica (3) 12 (1912),
+    pp. 289–332
+  year: 1025
+  note: Ibn al-Haytham's original integration result (equivalent to ∫_0^1 (1 -
+    x²)² dx = 8/15), proved via Lemmas 2 and 4 and double exhaustion.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.IbnAlHaythamParaboloidOrdinate815
+  resolution: OldestOpen1277.Wave7IslamicGeometry.IbnAlHaythamParaboloidOrdinate815_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Formalized in Lean using Ibn al-Haytham's exact discrete Riemann sums L_n
+  and U_n and proving uniqueness of 8/15 as the squeezed limit. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

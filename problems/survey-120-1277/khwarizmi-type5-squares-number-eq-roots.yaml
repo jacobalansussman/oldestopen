@@ -1,0 +1,49 @@
+id: khwarizmi-type5-squares-number-eq-roots
+title: "Canonical Type 5: Squares and number equal to roots (x^2 + c = bx)"
+statement: "For positive real numbers b, c, the equation x^2 + c = b*x has: (1)
+  no real solution when (b/2)^2 < c; (2) the unique solution x = b/2 when
+  (b/2)^2 = c; and (3) two positive solutions x = b/2 +/- sqrt((b/2)^2 - c) when
+  (b/2)^2 > c. Al-Khwarizmi's classic worked example is x^2 + 21 = 10x, giving x
+  = 3 or x = 7."
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Canonical Equations, Type 5 (Musharrafa-Mursi pp. 19-20, geometric proof
+    pp. 23-24; Rosen pp. 11-12, 16-18)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Canonical
+    Equations, Type 5 (Musharrafa-Mursi pp. 19-20, geometric proof pp. 23-24;
+    Rosen pp. 11-12, 16-18).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Canonical Equations, Type 5 (Musharrafa-Mursi pp. 19-20,
+    geometric proof pp. 23-24; Rosen pp. 11-12, 16-18)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiType5SquaresNumberEqRoots_true).
+  year: 820
+  note: Completing the square (x - b/2)^2 = (b/2)^2 - c yields all three
+    discriminant cases explicitly distinguished by al-Khwarizmi.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiType5SquaresNumberEqRoots
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiType5SquaresNumberEqRoots_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Second compound canonical form; notable for al-Khwarizmi's explicit
+  recognition of both positive roots and of the discriminant condition (b/2)^2 <
+  c for impossibility. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

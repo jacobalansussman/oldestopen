@@ -1,0 +1,43 @@
+id: fibonacci-lq-prop-10-symmetric-average
+title: Does the sum of symmetrically placed pairs around M equal M times the
+  number of terms?
+statement: >-
+  If k numbers lie below M by amounts d_1, ..., d_k and k numbers lie above M by
+  the exact same amounts
+
+  d_1, ..., d_k, then the sum of all 2k numbers equals 2k · M.
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 10, Boncompagni p. 265
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), p. 265; L. E. Sigler (trans.), The Book of Squares (1987), Prop. 10.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 10 (Boncompagni 1862,
+    p. 265); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp10SymmetricAverage_true).
+  year: 1225
+  note: Elementary sum identity ∑ ((M - d_i) + (M + d_i)) = ∑ 2M = 2k·M.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp10SymmetricAverage
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp10SymmetricAverage_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used in Proposition 11 to compute sums of blocks of consecutive odd
+  numbers centered around a midpoint. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

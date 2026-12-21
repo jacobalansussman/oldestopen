@@ -1,0 +1,44 @@
+id: khwarizmi-six-problems-06
+title: "Six Problems #6: (x/3) * (x/4) = x + 24"
+statement: Find a positive number x such that (x/3)*(x/4) = x + 24. Clearing
+  denominators yields Type 6 (x^2 = 12x + 288), whose unique positive solution
+  is x = 24.
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of the Six Problems, Problem 6 (Musharrafa-Mursi p. 37; Rosen p. 39)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    the Six Problems, Problem 6 (Musharrafa-Mursi p. 37; Rosen p. 39).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of the Six Problems, Problem 6 (Musharrafa-Mursi p.
+    37; Rosen p. 39)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiSixProblems06_true).
+  year: 820
+  note: Reduces to x^2 = 12x + 288 = (x - 24)(x + 12) + 288 + 12x, unique positive
+    root x = 24.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems06
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems06_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Sixth of the Six Problems, illustrating Canonical Type 6. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

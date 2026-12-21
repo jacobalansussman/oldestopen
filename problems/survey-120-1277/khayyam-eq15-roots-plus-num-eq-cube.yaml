@@ -1,0 +1,45 @@
+id: khayyam-eq15-roots-plus-num-eq-cube
+title: "Equation 15 (bx + a = x^3): unique positive root via parabola and
+  equilateral hyperbola"
+statement: For all reals a, b > 0, b*x + a = x^3 has a unique positive real root
+  x > 0. Moreover, any first-quadrant intersection (x, y) of Khayyam's parabola
+  x^2 = sqrt(b)*y and equilateral hyperbola y^2 = x*(x + a/b) satisfies b*x + a
+  = x^3.
+kind: construction
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Third irreducible trinomial cubic (Eq. 15), Woepcke 1851 Arabic p. 23,
+    French pp. 36-38
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra Eq. 15 (Woepcke 1851 Arabic p. 23, French pp.
+    36-38); verified in Lean.
+  year: 1074
+  note: Existence via IVT on [0, a + b + 1]; uniqueness since any positive root
+    satisfies x^2 > b, making x'^2 + x'*x + x^2 - b > 0.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq15RootsPlusNumEqCube
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq15RootsPlusNumEqCube_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Third irreducible trinomial cubic, always admitting a unique positive
+  root. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

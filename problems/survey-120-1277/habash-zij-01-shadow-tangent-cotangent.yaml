@@ -1,0 +1,43 @@
+id: habash-zij-01-shadow-tangent-cotangent
+title: Habash's shadow functions (umbra recta and umbra versa) and gnomon hypotenuse
+statement: For gnomon length g > 0 (e.g., g = 12 digits or g = 60 parts) and
+  solar altitude θ ∈ (0, π/2), the horizontal shadow (umbra recta, s_r = g * cos
+  θ / sin θ) and vertical shadow (umbra versa, s_v = g * sin θ / cos θ) satisfy
+  s_r * s_v = g^2 and g^2 + s_r^2 = (g / sin θ)^2.
+kind: yes-no
+date:
+  earliest: 830
+  latest: 870
+  note: Ahmad ibn 'Abd Allah Habash al-Hasib compiled al-Zij al-Dimashqi in
+    Baghdad/Samarra c. 830–870 CE (MS Istanbul Yeni Cami 784/2).
+source:
+  text: habash-al-hasib-zij-trigonometry
+  author: Ahmad ibn 'Abd Allah Habash al-Hasib
+  work: al-Zij al-Dimashqi (Zij of Habash al-Hasib)
+  locus: Sections IVl–m & Table 47 (Debarnot 1987, pp. 46, 63)
+  citation: "M.-Th. Debarnot, 'The Zij of Habash al-Hasib: A Survey of MS Istanbul
+    Yeni Cami 784/2', Annals of the New York Academy of Sciences 500 (1987), pp.
+    35–69; PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Habash al-Hasib, al-Zij al-Dimashqi IVl–m & Table 47 (c. 850 CE;
+    Debarnot 1987, pp. 46, 63)
+  year: 850
+  note: Direct algebraic consequence of sin^2 θ + cos^2 θ = 1 with sin θ > 0, cos
+    θ > 0.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.Habash01_ShadowTangentCotangent
+  resolution: OldestOpen1277.Wave9TrigAndOptics.Habash01_ShadowTangentCotangent_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Habash's Table 47 is the earliest known tangent/shadow table (al-zill) in
+  mathematical history. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

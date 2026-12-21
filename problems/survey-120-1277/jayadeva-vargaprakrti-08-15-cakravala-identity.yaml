@@ -1,0 +1,45 @@
+id: jayadeva-vargaprakrti-08-15-cakravala-identity
+title: Jayadeva's cakravāla (cyclic method) step identity
+statement: If N * a^2 + k = b^2 with k != 0 over Q, then for every rational t,
+  letting a1 = (a * t + b) / k, k1 = (t^2 - N) / k, and b1 = t * a1 - a * k1, we
+  have b1 = (N * a + b * t) / k and N * a1^2 + k1 = b1^2.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1073
+  note: Ācārya Jayadeva flourished before 1073 CE, when Udayadivākara quoted his
+    20 stanzas on vargaprakṛti in the Sundarī commentary on the Laghubhāskarīya.
+source:
+  text: jayadeva-vargaprakrti
+  author: Jayadeva (Ācārya Jayadeva)
+  work: Verses on Vargaprakṛti (preserved in Udayadivākara's Sundarī)
+  locus: Stanzas 8–15 (Shukla 2019, pp. 142–144)
+  citation: "K. S. Shukla, 'Ācārya Jayadeva, the Mathematician', Gaṇita 5(1),
+    1954, pp. 1–20; reprinted in A. Kolachana, K. Mahesh, & K. Ramasubramanian
+    (eds.), Studies in Indian Mathematics and Astronomy: Selected Articles of
+    Kripa Shankar Shukla (Springer, 2019), pp. 133–152."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Composition of N*a^2 + k = b^2 with N*1^2 + (t^2 - N) = t^2 divided by
+    k^2; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIdentity_true).
+  year: 1073
+  note: Earliest surviving explicit statement of the cakravāla algorithm (about a
+    century before Bhāskara II's Bījagaṇita).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIdentity
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIdentity_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Jayadeva computes the new greater root via b1 = t*a1 - a*k1,
+  algebraically equivalent to Bhāskara II's (N*a + b*t)/k. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

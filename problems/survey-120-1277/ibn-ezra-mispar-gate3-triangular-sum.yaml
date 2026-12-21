@@ -1,0 +1,42 @@
+id: ibn-ezra-mispar-gate3-triangular-sum
+title: Three closed-form formulas for the triangular sum 1 + 2 + ... + n
+statement: For every natural number n, the triangular sum T_n = sum_{k=1}^{n} k
+  satisfies T_n = n * (n/2 + 1/2) = (n + 1) * (n / 2) = (n^2 + n) / 2 in Q;
+  specifically T_11 = 66, T_18 = 171, and T_30 = 465.
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1150
+  note: Composed c. 1140–1150 CE in Italy/Provence as the earliest Hebrew treatise
+    on Hindu–Arabic positional arithmetic.
+source:
+  text: ibn-ezra-sefer-ha-mispar
+  author: Abraham ibn Ezra
+  work: Sefer ha-Mispar (Book of the Number)
+  locus: Gate III (Addition), Silberberg 1895, pp. 24–25 (PDF pp. 41–42)
+  citation: "M. Silberberg (ed. & trans.), Sefer ha-Mispar: Das Buch der Zahl, ein
+    hebräisch-arithmetisches Werk des R. Abraham ibn Esra (Frankfurt am Main: J.
+    Kauffmann, 1895)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_TriangularSum_true).
+  year: 1146
+  note: Ibn Ezra explicitly presents (n^2 + n)/2 as his own third method alongside
+    n*(n/2 + 1/2) and (n+1)*(n/2).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_TriangularSum
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_TriangularSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Silberberg (1895), Gate III, pp. 24–25. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

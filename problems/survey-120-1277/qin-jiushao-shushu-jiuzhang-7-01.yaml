@@ -1,0 +1,55 @@
+id: qin-jiushao-shushu-jiuzhang-7-01
+title: Earthwork and county labor quota for a terraced tower (計作清臺)
+statement: Computes the frustum volume (1,540,000 cubic chi) of a terraced
+  platform (height 12 zhang, top 5×7 zhang, bottom 15×17 zhang) and labor quotas
+  across three counties with sloped haul-road penalties; Siku editors flag
+  computational errors starting from the round-trip haul step.
+kind: find
+date:
+  earliest: 1247
+  latest: 1247
+  note: Preface dated Chunyou 7 (1247 CE).
+source:
+  text: qin-jiushao-shushu-jiuzhang
+  author: Qin Jiushao (秦九韶)
+  work: Shushu jiuzhang (數書九章 / 數學九章)
+  locus: Chapter 7 (Yingjian (營建, Architecture & Civil Engineering)), Problem 1 (卷7上)
+  citation: "Qin Jiushao, Shushu jiuzhang (Siku Quanshu edition 數學九章,
+    zh.wikisource.org), Ch. 7 Problem 1 (卷7上: 計作清臺); cf. Ulrich Libbrecht,
+    Chinese Mathematics in the Thirteenth Century (MIT Press, 1973)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Qin Jiushao's worked procedure (1247 CE), Siku Quanshu editorial
+    commentary, and Ulrich Libbrecht, Chinese Mathematics in the Thirteenth
+    Century (1973).
+  year: 1973
+  note: Frustum volume 120/6 * ((2*70+170)*50 + (2*170+70)*150) = 20 * (15500 +
+    61500) = 1,540,000 cubic chi is exact, while Siku editors annotate
+    '按此條起共十一條數皆誤' on the subsequent haul-road labor calculations.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Frustum volume 120/6 * ((2*70+170)*50 + (2*170+70)*150) = 20 * (15500 +
+  61500) = 1,540,000 cubic chi is exact, while Siku editors annotate
+  '按此條起共十一條數皆誤' on the subsequent haul-road labor calculations. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.
+error:
+  suspected: false
+  kind: computation
+  origin: composition
+  propagated: true
+  expected: Volume 1,540,000 cubic chi is exact; 11 subsequent haul/labor values
+    are erroneous per Siku editors
+  note: Error in weighting sloped-road round-trip distance propagates into
+    per-worker earthwork and county quotas.

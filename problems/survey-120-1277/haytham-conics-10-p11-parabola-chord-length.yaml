@@ -1,0 +1,47 @@
+id: haytham-conics-10-p11-parabola-chord-length
+title: "Completion P11 (Props. 28–29): Parabola secant chord-length formula BG^2
+  = (z + r)(z - 4h)"
+statement: Let a parabola y^2 = r*x (r > 0) be cut at two points B = (xB, yB)
+  and G = (xG, yG) by a secant through an external axis point D = (-h, 0) (h >
+  0) of slope m (yB = m(xB + h), yG = m(xG + h)) with m^2 = r / z (z > 4h, where
+  chord AE parallel to BG ends at E = (z, √(rz))). If xB ≠ xG, then the squared
+  chord length satisfies BG^2 = (xG - xB)^2 + (yG - yB)^2 = (z + r) * (z - 4h).
+kind: yes-no
+date:
+  earliest: 1010
+  latest: 1038
+  note: Ibn al-Haytham wrote his Maqala fi tamam kitab al-makhrutat (Completion of
+    the Conics, reconstructing lost Book VIII of Apollonius) in Egypt c.
+    1010–1038 CE.
+source:
+  text: ibn-al-haytham-knowns-completion-conics
+  author: Ibn al-Haytham (Alhazen)
+  work: Completion of the Conics (Tamam kitab al-makhrutat)
+  locus: Completion of the Conics, P11 (Propositions 28–29; Hogendijk 1985, pp. 26–27)
+  citation: "J. P. Hogendijk (ed., trans.), Ibn al-Haytham's Completion of the
+    Conics, Sources in the History of Mathematics and Physical Sciences 7 (New
+    York: Springer, 1985); PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ibn al-Haytham, Completion of the Conics, Props. 28–29 (Hogendijk
+    1985, pp. 26–27)
+  year: 1030
+  note: From m^2(x + h)^2 = rx with m^2 = r/z, xB and xG are distinct roots of x^2
+    + (2h - z)x + h^2 = 0, so xB + xG = z - 2h, xB*xG = h^2, (xG - xB)^2 = z(z -
+    4h), and BG^2 = (1 + r/z)(xG - xB)^2 = (z + r)(z - 4h).
+lean:
+  statement: OldestOpen1277.Wave8DiophantusTusi.HaythamConics10_P11ParabolaChord
+  resolution: OldestOpen1277.Wave8DiophantusTusi.HaythamConics10_P11ParabolaChord_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Reduces the prescribed-chord problem P11 on a parabola to a quadratic
+  equation constructible by ruler and compass. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

@@ -1,0 +1,45 @@
+id: bhaskara1-mbh-1-50-pulveriser-family
+title: General parametric solution family of the linear pulveriser
+  (Mahābhāskarīya I.50)
+statement: If (alpha, beta) ∈ ℤ × ℤ solves the pulveriser equation a * alpha - c
+  = b * beta, then for every m ∈ ℤ, (m * b + alpha, m * a + beta) also solves a
+  * x - c = b * y; conversely, when gcd(a, b) = 1, every integer solution (x, y)
+  of a * x - c = b * y has the form (m * b + alpha, m * a + beta) for some m ∈
+  ℤ.
+kind: yes-no
+date:
+  earliest: 629
+  latest: 629
+  note: Bhāskara I completed the Āryabhaṭīyabhāṣya in 629 CE (Valabhī, Gujarat),
+    shortly after the Mahābhāskarīya.
+source:
+  text: bhaskara-i-mahabhaskariya
+  author: Bhāskara I
+  work: Mahābhāskarīya
+  locus: Chapter I, v. 50 (Shukla 1960, pp. 40–41; PDF pp. 125–126)
+  citation: "Bhāskara I, Mahābhāskarīya (c. 629 CE), ed. & tr. K. S. Shukla,
+    Mahā-Bhāskarīya (Bhāskara I and His Works, Part II) (Lucknow: Lucknow
+    University, 1960)
+    (scans/indian/bhaskara-i-mahabhaskariya/shukla_1960_mahabhaskariya.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bhāskara I, Mahābhāskarīya I.50 (629 CE)
+  year: 629
+  note: Forward direction by ring; converse follows from Euclid's lemma
+    (IsCoprime.dvd_of_dvd_mul_left) since b | a*(x - alpha).
+lean:
+  statement: OldestOpen1277.Wave6Classics.Bhaskara1MBh_PulveriserFamily
+  resolution: OldestOpen1277.Wave6Classics.Bhaskara1MBh_PulveriserFamily_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Explicit statement of the complete affine lattice of solutions to ax - by
+  = c. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

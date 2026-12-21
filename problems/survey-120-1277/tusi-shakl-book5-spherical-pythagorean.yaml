@@ -1,0 +1,43 @@
+id: tusi-shakl-book5-spherical-pythagorean
+title: "Book V: Spherical Pythagorean theorem (cos c = cos a * cos b)"
+statement: In any right spherical triangle on the unit sphere S^2 with right
+  angle at B ((uB x uA) . (uB x uC) = 0), hypotenuse c (uA.uC = cos c), and legs
+  a, b (uB.uC = cos a, uB.uA = cos b), we have cos c = cos a * cos b.
+kind: yes-no
+date:
+  earliest: 1260
+  latest: 1260
+  note: Nasir al-Din al-Tusi completed the Arabic version of Kitab shakl al-qita'
+    in 1260 CE.
+source:
+  text: nasir-al-din-al-tusi-shakl-al-qita
+  author: Nasir al-Din al-Tusi
+  work: Kitab shakl al-qita' (Treatise on the Complete Quadrilateral)
+  locus: Book V, 1st consequence of supplementary figure (Caratheodory 1891,
+    French p. 159)
+  citation: "A. Pacha Caratheodory (ed. & trans.), Traite du quadrilatere attribue
+    a Nassiruddin-el-Toussy (Constantinople: Typographie et lithographie
+    Osmanie, 1891 / 1309 AH)."
+  witness: MS Edhem Pasha (Caratheodory 1891)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Nasir al-Din al-Tusi, Kitab shakl al-qita' Book V (1260; Caratheodory
+    1891 p. 159); proved via Binet-Cauchy identity in Lean.
+  year: 1260
+  note: 0 = (uB x uA).(uB x uC) = (uB.uB)*(uA.uC) - (uB.uC)*(uA.uB) = cos c - cos
+    a * cos b.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalPythagorean
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalPythagorean_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fundamental cosine law for right spherical triangles, proved in 3 lines
+  via the Binet-Cauchy identity. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

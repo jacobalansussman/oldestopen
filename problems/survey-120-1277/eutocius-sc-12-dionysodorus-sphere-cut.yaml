@@ -1,0 +1,45 @@
+id: eutocius-sc-12-dionysodorus-sphere-cut
+title: Dionysodorus's parabola-hyperbola solution to cutting a sphere in a given ratio
+statement: "To cut a sphere of radius r > 0 by a plane at height x into segments
+  of ratio m : n (m, n > 0), Archimedes's cubic is x^2 * (3*r - x) = 4 * r^3 *
+  (n / (m + n)). Dionysodorus intersects the parabola y^2 = (r * (n / (m + n)))
+  * (3*r - x) and the hyperbola x * y = 2 * r^2 * (n / (m + n)); any
+  intersection (x, y) satisfies x^2 * (3*r - x) = 4 * r^3 * (n / (m + n))."
+kind: construction
+date:
+  earliest: 510
+  latest: 540
+  note: Eutocius of Ascalon composed his commentaries on Archimedes in the early
+    6th century CE (dedicated to Ammonius and Isidore of Miletus).
+source:
+  text: eutocius-commentary-archimedes-sphere-cylinder
+  author: Eutocius of Ascalon (preserving Dionysodorus)
+  work: Commentary on Archimedes' On the Sphere and Cylinder
+  locus: In SC II.4, 'As Dionysodorus' (Heiberg III, pp. 152–160; XML @103185)
+  citation: "Eutocius of Ascalon, Commentarii in libros De sphaera et cylindro (c.
+    510–540 CE), ed. J. L. Heiberg, Archimedis opera omnia cum commentariis
+    Eutocii, Vol. III (Leipzig: Teubner, 1915); First1KGreek TEI XML
+    (raw/greek-byzantine/eutocius-commentary-archimedes-sphere-cylinder/tlg4072\
+    .tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Dionysodorus (c. 200 BCE) apud Eutocius, In SC II.4
+  year: -200
+  note: Squaring x*y = 2*r^2*lam and substituting y^2 = r*lam*(3r - x) cancels
+    r*lam > 0 to give x^2*(3r - x) = 4*r^3*lam.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.EutociusSC12_DionysodorusSphereCut
+  resolution: OldestOpen1277.Wave8GreekIslamic.EutociusSC12_DionysodorusSphereCut_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Alternative conic solution preserved in Eutocius after Archimedes's own
+  appendix was thought lost. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

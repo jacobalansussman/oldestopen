@@ -1,0 +1,48 @@
+id: bhaskara-lilavati-130-131
+title: Binary exponentiation geometric-series formula and 30-day cowrie doubling sum
+statement: For a geometric progression with first term a, common ratio r != 1,
+  and n terms, computing r^n by binary exponentiation (squaring when the
+  exponent is even, multiplying by r when odd) yields the exact sum
+  sum_{k=0}^{n-1} a * r^k = a * (r^n - 1) / (r - 1). For a = 2, r = 2, n = 30
+  (Lil 131), the total is 2 * (2^30 - 1) = 2147483646 cowries; and for a = 2, r
+  = 3, n = 7 (Lil 132), the total is 2 * (3^7 - 1) / 2 = 2186.
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Śreḍhīvyavahāra, verses 130–131 (Lil 130–131; Colebrooke §127–128)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Geometric series identity (r - 1) * sum_{k=0}^{n-1} a * r^k = a * (r^n
+    - 1) and direct computation; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil130_131_GeomSeries_true).
+  year: 1150
+  note: Uses Piṅgala's classic binary-exponentiation algorithm (Chandahsūtra) to
+    compute r^n in O(log n) steps.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil130_131_GeomSeries
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil130_131_GeomSeries_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Bhāskara also converts 2,147,483,646 cowries into 104,857 niṣkas, 9
+  drammas, 9 paṇas, 2 kākiṇīs, 6 cowries (since 1 niṣka = 16*16*4*20 = 20480
+  cowries; 104857*20480 + 9*1280 + 9*80 + 2*20 + 6 = 2147483646!). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

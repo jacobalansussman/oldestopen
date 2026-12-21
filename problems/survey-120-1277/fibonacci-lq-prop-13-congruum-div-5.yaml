@@ -1,0 +1,46 @@
+id: fibonacci-lq-prop-13-congruum-div-5
+title: Can one find a congruum divisible by 5 (such as 720 = 5 · 12^2)?
+statement: >-
+  There exists a congruum divisible by 5 whose fifth part is a square:
+  specifically 720 = 5 · 12^2, obtained from
+
+  a = 4, b = 5 in Proposition 11, with the three squares 31^2 = 961, 41^2 =
+  1681, and 49^2 = 2401 satisfying
+
+  1681 - 720 = 961 and 1681 + 720 = 2401.
+kind: find
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 13, Boncompagni p. 271
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), p. 271; L. E. Sigler (trans.), The Book of Squares (1987), Prop. 13.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Solved by Fibonacci in Liber quadratorum Prop. 13 (Boncompagni 1862,
+    p. 271): 41^2 - 720 = 31^2 and 41^2 + 720 = 49^2 with 720 = 5·12^2; checked
+    in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp13Congruum720_true)."
+  year: 1225
+  note: Direct numerical verification.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp13Congruum720
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp13Congruum720_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Shows that 5 is a congruent number (earlier solved by al-Karaji and
+  al-Baghdadi as well). Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

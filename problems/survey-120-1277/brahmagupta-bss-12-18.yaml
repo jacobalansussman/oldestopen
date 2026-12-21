@@ -1,0 +1,42 @@
+id: brahmagupta-bss-12-18
+title: Number of terms of an arithmetic progression from sum, first term, and
+  difference
+statement: Given first term a, common difference d > 0, and sum S = n*(2a + (n -
+  1)*d)/2 of n > 0 terms (with 2a + (n - 1)*d > 0), the number of terms is n =
+  (sqrt(8*d*S + (2*a - d)^2) - (2*a - d)) / (2*d).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 18 (BSS 12.18; Colebrooke §18)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Quadratic formula applied to d*n^2 + (2a - d)*n - 2S = 0; verified in
+    Lean (OldestOpen1277.IndianTier1.Brahmagupta12_18_ArithProgTerms_true).
+  year: 628
+  note: Algebraically cleaner equivalent of Āryabhaṭa AB 2.20.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_18_ArithProgTerms
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_18_ArithProgTerms_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly uses (2a - d) as the linear coefficient of d*n^2 + (2a - d)*n =
+  2S. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

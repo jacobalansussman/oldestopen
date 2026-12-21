@@ -1,0 +1,51 @@
+id: boethius-alternating-6-8
+title: Do perfect numbers always end alternately in 6 and 8?
+statement: All perfect numbers end in the decimal digits 6 and 8, and in
+  increasing order they always alternate between 6 and 8.
+kind: yes-no
+date:
+  earliest: 500
+  latest: 506
+  note: Composition date of Boethius's De institutione arithmetica.
+source:
+  text: boethius-de-institutione-arithmetica
+  author: Anicius Manlius Severinus Boethius
+  work: De institutione arithmetica
+  locus: Book I, Chapter 20, Friedlein p. 42, lines 6-10
+  citation: "G. Friedlein (ed.), Anicii Manlii Torquati Severini Boetii De
+    institutione arithmetica libri duo (Leipzig: Teubner, 1867), p. 42.6-10. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Refuted by the 5th and 6th perfect numbers (33,550,336 and
+    8,589,869,056), which both end in 6 (Cataldi 1603; earlier Ibn Fallus);
+    checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8_false).
+  year: 1603
+  note: Consecutive even perfect numbers 2^12(2^13 - 1) and 2^16(2^17 - 1) both
+    end in 6.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly against Friedlein (1867), p. 42.6-10. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Every even perfect number ends in 6 or 8, but the terminal digits do
+    not alternate.
+  note: Inherited from Nicomachus I.16.3 and widely repeated across the Latin
+    Middle Ages.

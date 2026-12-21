@@ -1,0 +1,43 @@
+id: aryabhata-ganitapada-25
+title: Quadratic formula for compound interest over a secondary period
+statement: If a principal A > 0 earns monthly interest x > 0, and that interest
+  x is re-loaned for time t > 0 at the same rate so that the combined sum of x
+  and the interest on x equals B = x + t*x^2/A, then x = (sqrt(A*B*t + (A/2)^2)
+  - A/2) / t.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 25 (AB 2.25)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Positive root of t*x^2 + A*x - A*B = 0; verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata25_CompoundInterest_true).
+  year: 499
+  note: "Parameśvara's worked example: A = 100, t = 6, B = 16 gives x = (sqrt(9600
+    + 2500) - 50)/6 = (110 - 50)/6 = 10."
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata25_CompoundInterest
+  resolution: OldestOpen1277.IndianTier1.Aryabhata25_CompoundInterest_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Direct application of the quadratic formula to commercial arithmetic.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

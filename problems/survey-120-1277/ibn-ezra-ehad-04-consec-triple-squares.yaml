@@ -1,0 +1,45 @@
+id: ibn-ezra-ehad-04-consec-triple-squares
+title: Excess of the two smaller squares over the largest for three consecutive
+  integers
+statement: "For any integer n, the excess of the sum of squares of (n - 1) and n
+  over the square of (n + 1) equals n * (n - 4): (n - 1)^2 + n^2 - (n + 1)^2 = n
+  * (n - 4). Thus (3, 4, 5) gives zero excess (a right triangle), while (10, 11,
+  12) gives 11 * 7 = 77."
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1155
+  note: Abraham ibn Ezra's treatise on the arithmetic and geometric properties of
+    the nine digits 1–9 (c. 1140–1155 CE).
+source:
+  text: ibn-ezra-sefer-ha-ehad
+  author: Abraham ibn Ezra
+  work: Sefer ha-Eḥad (Book of the One)
+  locus: Digit 4, §69 (Pinsker & Goldhardt 1867, pp. 45–46; PDF pp. 56–57)
+  citation: "S. Pinsker & M. A. Goldhardt (eds.), Sefer ha-Eḥad ʻal teshaʻ
+    ha-misparim ha-peshuṭim (Odessa: L. Nitzsche & A. Zederboim, 1867; Harvard
+    HathiTrust hvd.hwtvjg)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Polynomial identity (n-1)^2 + n^2 - (n+1)^2 = n^2 - 4n = n*(n-4);
+    verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad04_ConsecTripleSquares_true).
+  year: 1150
+  note: Explains why (3, 4, 5) is the unique right triangle with consecutive
+    integer sides, while (n-1, n, n+1) is acute for n >= 5 and obtuse for n = 3.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad04_ConsecTripleSquares
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad04_ConsecTripleSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: An original, striking algebraic-geometric rule in Ibn Ezra's chapter on
+  the number 4. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

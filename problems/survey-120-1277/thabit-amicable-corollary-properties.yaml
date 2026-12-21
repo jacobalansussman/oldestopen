@@ -1,0 +1,50 @@
+id: thabit-amicable-corollary-properties
+title: In any amicable pair, is the smaller abundant and the larger deficient by
+  their difference?
+statement: >-
+  For any two distinct amicable numbers a < b, the smaller number a is abundant
+  (sum of proper divisors > a) with
+
+  excess b - a, the larger number b is deficient (sum of proper divisors < b)
+  with deficiency b - a, and the sum of
+
+  all proper divisors of a and b together equals a + b.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Conclusion / Corollary after Proposition 10, p. 53
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), p. 53. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Immediate from the definition of amicable pairs (sigma_0(a) = b and
+    sigma_0(b) = a with a < b), stated by Thabit ibn Qurra (p. 53); checked in
+    Lean (OldestOpen1277.ThabitAmicable.AmicableCorollary_true).
+  year: 900
+  note: Elementary consequence of the definition of amicable numbers.
+lean:
+  statement: OldestOpen1277.ThabitAmicable.AmicableCorollary
+  resolution: OldestOpen1277.ThabitAmicable.AmicableCorollary_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Note that Thabit makes no claim here about the parity of amicable numbers
+  (neither that all are even nor that both
+
+  members have the same parity). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

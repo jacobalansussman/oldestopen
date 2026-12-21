@@ -1,0 +1,46 @@
+id: antaki-magic-square-2x2-impossible
+title: Is a 2x2 magic square with distinct entries impossible?
+statement: There is no 2x2 array of distinct natural numbers whose rows,
+  columns, and main diagonals all have the same sum (in particular, no normal
+  2x2 magic square exists).
+kind: yes-no
+date:
+  earliest: 970
+  latest: 987
+  note: Composition date of Abu al-Qasim al-Antaki's treatise on magic squares (he
+    died in 987 CE).
+source:
+  text: al-antaki-magic-squares
+  author: Abu al-Qasim 'Ali ibn Ahmad al-Antaki
+  work: Treatise on Magic Squares (Fi al-awfaq, Book III of his commentary on
+    Nicomachus)
+  locus: A.II.36 (trans. p. 165, Arabic p. 299; cf. Abu al-Wafa' B.7, pp. 214, 341)
+  citation: "J. Sesiano, Magic Squares in the Tenth Century: Two Arabic Treatises
+    by Antaki and Buzjani (Springer, 2017), Text A (English translation and
+    critical Arabic edition). A.II.36 (trans. p. 165, Arabic p. 299; cf. Abu
+    al-Wafa' B.7, pp. 214, 341)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Constructed by al-Antaki (A.II.36 (trans. p. 165, Arabic p. 299; cf.
+    Abu al-Wafa' B.7, pp. 214, 341)); Sesiano (2017); verified in Lean
+    (OldestOpen1277.IslamicTier1.AntakiMagicSquare2x2Impossible_true).
+  year: 987
+  note: Equal sums of row 0 (M 0 0 + M 0 1 = S) and column 0 (M 0 0 + M 1 0 = S)
+    immediately force M 0 1 = M 1 0, contradicting distinctness (the exact proof
+    supplied by Abu al-Wafa' in B.7).
+lean:
+  statement: OldestOpen1277.IslamicTier1.AntakiMagicSquare2x2Impossible
+  resolution: OldestOpen1277.IslamicTier1.AntakiMagicSquare2x2Impossible_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Al-Antaki states the impossibility of order 2; Abu al-Wafa' (B.7)
+  supplies the explicit corner-deletion proof. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

@@ -1,0 +1,43 @@
+id: ibn-sahl-02-parabolic-mirror-reflection
+title: "Parabolic burning mirror: axial rays reflect to the focus"
+statement: For any point H = (x, y) (x > 0) on the parabola y^2 = 4f*x (f > 0)
+  with focus A = (f, 0) and tangent axis-intercept L = (-x, 0), the focal
+  distance satisfies HA = LA = x + f (triangle HLA is isosceles), and the
+  tangent vector t = (2x, y) makes equal angles (equal normalized dot products)
+  with the incident axial ray direction (1, 0) and the focal ray direction H - A
+  = (x - f, y).
+kind: yes-no
+date:
+  earliest: 980
+  latest: 1000
+  note: Abu Sa'd al-'Ala' ibn Sahl composed On Burning Instruments (Kitab
+    al-harraqat) in Baghdad c. 984 CE.
+source:
+  text: ibn-sahl-burning-mirrors
+  author: Abu Sa'd al-'Ala' ibn Sahl
+  work: On Burning Mirrors and Lenses (Kitab al-harraqat)
+  locus: On Burning Instruments, Part I (Rashed 1990, pp. 470–471)
+  citation: "R. Rashed, 'A Pioneer in Anaclastics: Ibn Sahl on Burning Mirrors and
+    Lenses', Isis 81(3) (1990), pp. 464–491; PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ibn Sahl, On Burning Instruments (c. 984 CE; Rashed 1990, pp. 470–471)
+  year: 984
+  note: Since y^2 = 4fx, (x - f)^2 + y^2 = (x + f)^2, so |H - A| = x + f = |L - A|
+    and (t · (H - A)) = 2x(x - f) + 4fx = 2x(x + f) = (t · (1, 0)) * |H - A|.
+lean:
+  statement: OldestOpen1277.Wave8DiophantusTusi.IbnSahl02_ParabolicMirrorReflection
+  resolution: OldestOpen1277.Wave8DiophantusTusi.IbnSahl02_ParabolicMirrorReflection_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Exact law-of-reflection proof for the paraboloidal burning mirror.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

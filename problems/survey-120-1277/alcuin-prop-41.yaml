@@ -1,0 +1,44 @@
+id: alcuin-prop-41
+title: A sow and her piglets multiplying in a square sty
+statement: Multiplying by 8 at each of 6 stages (1 initial litter + 4 corners +
+  final center) produces 8^1 = 8, 8^2 = 64, 8^3 = 512, 8^4 = 4096, 8^5 = 32768,
+  and 8^6 = 262,144 pigs.
+kind: find
+date:
+  earliest: 790
+  latest: 804
+  note: Traditional attribution to Alcuin of York at the Carolingian court (late
+    8th / early 9th century).
+source:
+  text: alcuin-propositiones
+  author: Alcuin of York (attributed)
+  work: Propositiones ad acuendos iuvenes
+  locus: Propositio XLI
+  citation: "J.-P. Migne, ed., Patrologia Latina, Vol. 101: B. Flacci Albini seu
+    Alcuini Opera Omnia (Paris, 1851), cols. 1145–1160 (via la.wikisource.org)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Alcuin's worked solution in J.-P. Migne, Patrologia Latina, Vol. 101
+    (1851), cols. 1145–1160; J. Hadley & D. Singmaster, Mathematical Gazette 76
+    (1992), 102–126; verified in Lean (OldestOpen1277.Alcuin.Prop41_true).
+  year: 1992
+  note: Migne PL 101 prints XXXII DCCLXXXVIII (32,788) instead of 32,768 for 8^5,
+    and propagates this slip by computing 8 * 32,788 = 262,304 instead of 8^6 =
+    262,144.
+lean:
+  statement: OldestOpen1277.Alcuin.Prop41
+  resolution: OldestOpen1277.Alcuin.Prop41_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Migne PL 101 prints XXXII DCCLXXXVIII (32,788) instead of 32,768 for 8^5,
+  and propagates this slip by computing 8 * 32,788 = 262,304 instead of 8^6 =
+  262,144. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

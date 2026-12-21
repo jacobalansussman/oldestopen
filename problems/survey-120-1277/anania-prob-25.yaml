@@ -1,0 +1,44 @@
+id: anania-prob-25
+title: Three ants eating a sower's seeds in Arats
+statement: Find the total number x of seeds given x/3 + x/4 + x/26 + 1239 = x.
+  The unique solution is x = 3,276.
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 25 (Matevosyan fragment 1)
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob25_true).
+  year: 2024
+  note: "Discovered by A. Matevosyan (1974) in a Matenadaran parchment fragment
+    without recorded answers: (1 - 1/3 - 1/4 - 1/26)x = (59/156)x = 1239 gives x
+    = 21 * 156 = 3,276."
+lean:
+  statement: OldestOpen1277.Anania.Prob25
+  resolution: OldestOpen1277.Anania.Prob25_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Discovered by A. Matevosyan (1974) in a Matenadaran parchment fragment
+  without recorded answers: (1 - 1/3 - 1/4 - 1/26)x = (59/156)x = 1239 gives x =
+  21 * 156 = 3,276. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."

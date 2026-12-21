@@ -1,0 +1,42 @@
+id: pappus-synagoge-03-means-inequality
+title: Ordering and product identity of the arithmetic, geometric, and harmonic means
+statement: For all positive real numbers a, b > 0, the arithmetic mean AM = (a +
+  b) / 2, geometric mean GM = sqrt(a * b), and harmonic mean HM = 2 * a * b / (a
+  + b) satisfy HM <= GM <= AM and AM * HM = GM^2, with equalities iff a = b.
+kind: yes-no
+date:
+  earliest: 320
+  latest: 350
+  note: Pappus of Alexandria flourished in the first half of the fourth century CE
+    (solar eclipse of 320 CE observed in his Almagest commentary).
+source:
+  text: pappus-synagoge
+  author: Pappus of Alexandria
+  work: Synagoge (Mathematical Collection)
+  locus: Book III, Part II (Hultsch Vol. 1, pp. 70–84; TEI XML Book 3 §§34–42)
+  citation: "F. Hultsch (ed.), Pappi Alexandrini Collectionis quae supersunt, 3
+    vols. (Berlin: Weidmann, 1876–1878); First1KGreek TEI XML
+    (tlg2032.tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elementary real algebra from (sqrt(a) - sqrt(b))^2 >= 0; verified in
+    Lean (OldestOpen1277.GreekHebrewIndianWave3.Pappus03_MeansInequality_true).
+  year: 340
+  note: Pappus's semicircle diagram displays AM, GM, HM simultaneously as nested
+    segments.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Pappus03_MeansInequality
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Pappus03_MeansInequality_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classical Book III construction addressed to Pandrosion and her students.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

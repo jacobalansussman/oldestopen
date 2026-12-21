@@ -1,0 +1,46 @@
+id: fibonacci-pg-regular-tetrahedron
+title: Altitude, circumradius, and volume of a regular tetrahedron (edge 12
+  worked example)
+statement: In every regular tetrahedron of edge a > 0, the squared distance from
+  the foot of the altitude to any base vertex is R^2 = a^2 / 3, the squared
+  altitude is h^2 = (2/3)*a^2, the squared base area is B^2 = (3/16)*a^4, and
+  the squared volume V^2 = (1/9)*B^2*h^2 equals a^6 / 72. At Fibonacci's worked
+  example a = 12, R^2 = 48, h^2 = 96, B^2 = 3888, and V^2 = 41472.
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio VI, Pars secunda (De dimensione pyramidum), Boncompagni 1862
+    Vol. II, pp. 169-170
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. VI (Boncompagni 1862 pp.
+    169-170); verified in Lean.
+  year: 1220
+  note: Exact polynomial identities and rational evaluation at a = 12.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularTetrahedron
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularTetrahedron_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Opening stereometric theorem of Fibonacci's treatise on pyramids,
+  explicitly deriving the general (2/3) and (1/3) ratios. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

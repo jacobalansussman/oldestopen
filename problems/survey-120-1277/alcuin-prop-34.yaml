@@ -1,0 +1,42 @@
+id: alcuin-prop-34
+title: Distributing 100 modii of grain to 100 household members
+statement: Verify Alcuin's positive integer solution (m = 11, w = 15, c = 74) to
+  m + w + c = 100 and 3m + 2w + c/2 = 100.
+kind: find
+date:
+  earliest: 790
+  latest: 804
+  note: Traditional attribution to Alcuin of York at the Carolingian court (late
+    8th / early 9th century).
+source:
+  text: alcuin-propositiones
+  author: Alcuin of York (attributed)
+  work: Propositiones ad acuendos iuvenes
+  locus: Propositio XXXIV
+  citation: "J.-P. Migne, ed., Patrologia Latina, Vol. 101: B. Flacci Albini seu
+    Alcuini Opera Omnia (Paris, 1851), cols. 1145–1160 (via la.wikisource.org)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Alcuin's worked solution in J.-P. Migne, Patrologia Latina, Vol. 101
+    (1851), cols. 1145–1160; J. Hadley & D. Singmaster, Mathematical Gazette 76
+    (1992), 102–126; verified in Lean (OldestOpen1277.Alcuin.Prop34_true).
+  year: 1992
+  note: Eliminating c gives 5m + 3w = 100, which has 6 positive integer solutions
+    (m = 2, 5, 8, 11, 14, 17); Alcuin exhibits (11, 15, 74).
+lean:
+  statement: OldestOpen1277.Alcuin.Prop34
+  resolution: OldestOpen1277.Alcuin.Prop34_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Eliminating c gives 5m + 3w = 100, which has 6 positive integer solutions
+  (m = 2, 5, 8, 11, 14, 17); Alcuin exhibits (11, 15, 74). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

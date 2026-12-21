@@ -1,0 +1,45 @@
+id: khwarizmi-six-problems-05
+title: "Six Problems #5: Divide 10 so the sum of the squares of the parts is 58"
+statement: Divide 10 into two positive parts x and 10 - x such that x^2 + (10 -
+  x)^2 = 58. Expanding and halving reduces to Type 5 (x^2 + 21 = 10x), whose
+  solutions are x = 3 and x = 7.
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of the Six Problems, Problem 5 (Musharrafa-Mursi pp. 36-37; Rosen
+    pp. 38-39)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    the Six Problems, Problem 5 (Musharrafa-Mursi pp. 36-37; Rosen pp. 38-39).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of the Six Problems, Problem 5 (Musharrafa-Mursi pp.
+    36-37; Rosen pp. 38-39)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiSixProblems05_true).
+  year: 820
+  note: Algebraic reduction yields 2x^2 - 20x + 100 = 58, i.e., x^2 + 21 = 10x,
+    with roots 3 and 7.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems05
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems05_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fifth of the Six Problems, illustrating Canonical Type 5. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

@@ -1,0 +1,42 @@
+id: yanghui-xj-duoji-triangular-pile
+title: Triangular pyramid pile sum (sanjiao duo)
+statement: For every natural number n, the sum of the first n triangular numbers
+  T_k = k(k+1)/2 (Yang Hui's sanjiao duo) satisfies 6 * sum_{k=1}^n (k*(k+1)/2)
+  = n * (n + 1) * (n + 2).
+kind: yes-no
+date:
+  earliest: 1261
+  latest: 1261
+  note: Yang Hui completed the Xiangjie jiuzhang suanfa in 1261 CE (Southern Song
+    dynasty).
+source:
+  text: yang-hui-xiangjie-jiuzhang-suanfa
+  author: Yang Hui (楊輝)
+  work: Xiangjie jiuzhang suanfa (詳解九章算法)
+  locus: Shanggong / Duoji (Commercial Press 1936 ed., Yijiatang congshu, sanjiao duo)
+  citation: Yang Hui (楊輝), Xiangjie jiuzhang suanfa (詳解九章算法, 1261 CE), surviving
+    text in Yongle dadian juan 16343–16344
+    (raw/chinese/yang-hui-xiangjie-jiuzhang-suanfa/yongle-dadian-j16343-16344.txt)
+    and Song Jingchang (ed.), Yijiatang congshu / Commercial Press 1936 edition
+    (scans/chinese/yang-hui-xiangjie-jiuzhang-suanfa/xiangjie-jiuzhang-suanfa-nlc.pdf).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Yang Hui, Xiangjie jiuzhang suanfa (1261 CE), Shanggong duoji
+  year: 1261
+  note: Direct induction on n using Finset.sum_range_succ.
+lean:
+  statement: OldestOpen1277.Wave5Classics.YangHuiXJ_DuojiTriangular
+  resolution: OldestOpen1277.Wave5Classics.YangHuiXJ_DuojiTriangular_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Foundational Song-dynasty stacked-pile (duoji) finite-series identity
+  extending Shen Kuo's xiji method. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

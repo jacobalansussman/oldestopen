@@ -1,0 +1,45 @@
+id: ibn-ezra-ehad-09-casting-nines-and-sq
+title: Balance of nines (10^k ≡ 1 mod 9, multiples of 9) and squaring identity
+  n^2 = (n+d)(n-d) + d^2
+statement: (1) Every power of 10 satisfies 10^k % 9 = 1, and for every digit k
+  in {1, ..., 9}, 9 * k = 10 * (k - 1) + (10 - k) with tens and units digits
+  summing to (k - 1) + (10 - k) = 9. (2) For all integers n, d, n^2 = (n + d) *
+  (n - d) + d^2 (illustrated by 19^2 = 20 * 18 + 1 = 361).
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1155
+  note: Abraham ibn Ezra's treatise on the arithmetic and geometric properties of
+    the nine digits 1–9 (c. 1140–1155 CE).
+source:
+  text: ibn-ezra-sefer-ha-ehad
+  author: Abraham ibn Ezra
+  work: Sefer ha-Eḥad (Book of the One)
+  locus: Digit 9, §§20–24 (Pinsker & Goldhardt 1867, pp. 64–70; PDF pp. 75–81)
+  citation: "S. Pinsker & M. A. Goldhardt (eds.), Sefer ha-Eḥad ʻal teshaʻ
+    ha-misparim ha-peshuṭim (Odessa: L. Nitzsche & A. Zederboim, 1867; Harvard
+    HathiTrust hvd.hwtvjg)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Modular induction on 10^k ≡ 1 (mod 9) and algebraic identity; verified
+    in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad09_CastingNinesAndSq_true).
+  year: 1150
+  note: Explains both the 'balance of nine' (moznayim) check and rapid mental
+    squaring.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad09_CastingNinesAndSq
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad09_CastingNinesAndSq_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Closes Sefer ha-Eḥad with the decimal arithmetic properties of the digit
+  9. Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

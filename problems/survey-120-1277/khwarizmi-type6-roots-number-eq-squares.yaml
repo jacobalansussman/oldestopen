@@ -1,0 +1,47 @@
+id: khwarizmi-type6-roots-number-eq-squares
+title: "Canonical Type 6: Roots and number equal to squares (bx + c = x^2)"
+statement: For all positive real numbers b, c, x, the equation b*x + c = x^2
+  holds if and only if x = b/2 + sqrt((b/2)^2 + c). Al-Khwarizmi's worked
+  example is 3x + 4 = x^2, giving x = 4 (and square 16).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Canonical Equations, Type 6 (Musharrafa-Mursi p. 20, geometric proof pp.
+    25-26; Rosen pp. 12, 19-20)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Canonical
+    Equations, Type 6 (Musharrafa-Mursi p. 20, geometric proof pp. 25-26; Rosen
+    pp. 12, 19-20).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Canonical Equations, Type 6 (Musharrafa-Mursi p. 20,
+    geometric proof pp. 25-26; Rosen pp. 12, 19-20)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiType6RootsNumberEqSquares_true).
+  year: 820
+  note: Completing the square (x - b/2)^2 = (b/2)^2 + c; since sqrt((b/2)^2 + c) >
+    b/2, the positive root is unique.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiType6RootsNumberEqSquares
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiType6RootsNumberEqSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Third compound canonical form, completing al-Khwarizmi's six-type
+  classification of all linear and quadratic equations with positive terms.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,62 @@
+id: baghdadi-amicable-rule-defective
+title: Does al-Baghdadi's simplified doubling rule (without checking 9·2^(2n-1)
+  - 1) always give amicable pairs?
+statement: >-
+  For every n >= 2, if p_1 = 3·2^n - 1, p_2 = 3·2^(n-1) - 1, and (optionally)
+  p_1 - 2^n = 2^(n+1) - 1 are prime,
+
+  then a = 2^n · p_1 · p_2 and b = a + 2^n · (p_1 + p_2) = 2^n · (9·2^(2n-1) -
+  1) form an amicable pair (omitting
+
+  the primality test on 9·2^(2n-1) - 1).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 3, pp. 230-231
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), pp. 230-231. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Disproved at n = 3: p_1 = 23 and p_2 = 11 are both prime, giving a =
+    8·23·11 = 2024 and b = 2024 + 8·34 = 2296 = 8·287, where 287 = 7·41 is
+    composite and sigma_0(2296) = 2744 != 2024; checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.DefectiveAmicableRule_false)."
+  year: null
+  note: Without the Mersenne primality check p_1 - 2^n = 2^(n+1) - 1 prime (under
+    the abbreviated 2-prime reading of his closing loop on p. 231), the rule
+    fails immediately at n = 3. WITH the 3-prime check explicitly given on p.
+    230, however, n = 3 is excluded (2^4 - 1 = 15 is composite) and the
+    resulting conjecture is GENUINELY OPEN (see baghdadi-amicable-mersenne-rule
+    and ibn-sina-amicable-mersenne-rule; Annaby 2023, arXiv:2302.12891).
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.DefectiveAmicableRule
+  resolution: OldestOpen1277.BaghdadiTakmila.DefectiveAmicableRule_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Demonstrates why al-Baghdadi's rule cannot yield an open infinitude
+  claim: the rule as stated is already false at n = 3. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Thabit ibn Qurra's rule additionally requires r = 9·2^(2n-1) - 1 to be prime.
+  note: al-Baghdadi drops the primality condition on the third factor r =
+    9·2^(2n-1) - 1 (which is 287 = 7·41 at n = 3).

@@ -1,0 +1,48 @@
+id: thabit-prop-10-conditional
+title: Does Thabit's prime-triple rule always produce an amicable pair?
+statement: >-
+  For every integer n >= 2, if p = 3·2^(n-1) - 1, q = 3·2^n - 1, and r =
+  9·2^(2n-1) - 1 are all odd primes, then
+
+  2^n·p·q and 2^n·r form an amicable pair.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 10, pp. 50-53
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), pp. 50-53. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 10 (Saidan 1977, pp. 51-53)
+    using Propositions 5, 6, and 9; checked in Lean
+    (OldestOpen1277.ThabitAmicable.Prop10Conditional_true).
+  year: 900
+  note: Proved in the treatise itself; the condition n >= 2 ensures p = 3·2^(n-1)
+    - 1 > 2 (an odd prime, as Thabit requires "other than two").
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop10Conditional
+  resolution: OldestOpen1277.ThabitAmicable.Prop10Conditional_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The earliest known theorem generating amicable pairs beyond the single
+  classical example (220, 284). For n = 2 it
+
+  gives (220, 284); for n = 4 it gives (17296, 18416); for n = 7 it gives
+  (9363584, 9437056). Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

@@ -1,0 +1,43 @@
+id: haytham-conics-04-p3-tangent-radius-circle
+title: "Completion P3 (Props. 8–9): Apollonius circle locus TA / TE = α"
+statement: For vertex A = (0, 0), center E = (d/2, 0) (d > 0), and ratio 0 < α <
+  1, a point T = (x, y) satisfies TA^2 = α^2 * TE^2 if and only if T lies on the
+  circle centered at F = (-d*α^2 / (2*(1 - α^2)), 0) with radius R = d*α / (2*(1
+  - α^2)).
+kind: yes-no
+date:
+  earliest: 1010
+  latest: 1038
+  note: Ibn al-Haytham wrote his Maqala fi tamam kitab al-makhrutat (Completion of
+    the Conics, reconstructing lost Book VIII of Apollonius) in Egypt c.
+    1010–1038 CE.
+source:
+  text: ibn-al-haytham-knowns-completion-conics
+  author: Ibn al-Haytham (Alhazen)
+  work: Completion of the Conics (Tamam kitab al-makhrutat)
+  locus: Completion of the Conics, P3 (Propositions 8–9; Hogendijk 1985, pp. 16–17)
+  citation: "J. P. Hogendijk (ed., trans.), Ibn al-Haytham's Completion of the
+    Conics, Sources in the History of Mathematics and Physical Sciences 7 (New
+    York: Springer, 1985); PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ibn al-Haytham, Completion of the Conics, Props. 8–9 (Hogendijk 1985, p. 17)
+  year: 1030
+  note: "Exact polynomial factorization: (x^2 + y^2) - α^2((x - d/2)^2 + y^2) = (1
+    - α^2)((x - xF)^2 + y^2 - R^2)."
+lean:
+  statement: OldestOpen1277.Wave8DiophantusTusi.HaythamConics04_P3TangentRadiusCircle
+  resolution: OldestOpen1277.Wave8DiophantusTusi.HaythamConics04_P3TangentRadiusCircle_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used by Ibn al-Haytham with dilation u(x,y) = (2x,2y) to construct
+  tangents with prescribed BK/BE ratio. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

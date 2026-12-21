@@ -1,0 +1,45 @@
+id: sharaf-tusi-eq1-root-count
+title: "Equation (1): x³ + c = a x² — exact positive root-count classification
+  (0, 1, or 2)"
+statement: "For a, c > 0: if c > 4 a³/27 there is no positive root; if c = 4
+  a³/27 there is a unique positive root x = 2a/3; if c < 4 a³/27 there are
+  exactly two positive roots, one in (0, 2a/3) and one in (2a/3, a)."
+kind: classification
+date:
+  earliest: 1170
+  latest: 1200
+  note: Composed by Sharaf al-Dīn al-Ṭūsī in the late 12th century.
+source:
+  text: sharaf-al-din-al-tusi-al-muadalat
+  author: Sharaf al-Dīn al-Muẓaffar ibn Muḥammad al-Ṭūsī
+  work: Kitāb al-muʿādalāt (Treatise on Equations)
+  locus: Part II, Equation (1) ([T2, pp. 1–18]; Hogendijk 1989, pp. 72–73)
+  citation: J. P. Hogendijk, 'Sharaf al-Dīn al-Ṭūsī on the number of positive
+    roots of cubic equations', Historia Mathematica 16 (1989), pp. 69–85
+    (analyzing R. Rashed ed. 1986)
+  witness: Arabic critical edition in Rashed (1986, Vol. 2 [T2]), analyzed in
+    Hogendijk (1989)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: J. P. Hogendijk, 'Sharaf al-Dīn al-Ṭūsī on the number of positive
+    roots of cubic equations', Historia Mathematica 16 (1989), pp. 69–85
+    (analyzing R. Rashed ed. 1986)
+  year: 1185
+  note: Proved by al-Ṭūsī via the shifted equation y³ + a y² = (4/27) a³ - c and
+    strict monotonicity; formalized in Lean via intermediate_value_Icc and
+    strict monotonicity on (0, 2a/3].
+lean:
+  statement: OldestOpen1277.Wave9KinematicsAndCubics.SharafTusiEq1RootCount
+  resolution: OldestOpen1277.Wave9KinematicsAndCubics.SharafTusiEq1RootCount_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Complete exact positive-root count criterion directly in terms of the
+  coefficients a and c. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

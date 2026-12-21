@@ -1,0 +1,43 @@
+id: proclus-euclid-prop47-pythagoras-triples
+title: Pythagoras's odd-number formula for Pythagorean triples (Prop. XLVII)
+statement: For every integer k, taking the odd leg a = 2*k + 1, the other leg b
+  = ((2*k + 1)^2 - 1) / 2 = 2*k^2 + 2*k, and hypotenuse c = b + 1 = 2*k^2 + 2*k
+  + 1 satisfies a^2 + b^2 = c^2. For k = 1 (a = 3), this gives (3, 4, 5).
+kind: yes-no
+date:
+  earliest: 440
+  latest: 485
+  note: Proclus Diadochus (412–485 CE), head of the Neoplatonic Academy in Athens.
+source:
+  text: proclus-in-euclidem
+  author: Proclus Diadochus
+  work: In primum Euclidis Elementorum librum commentarii
+  locus: Commentary on Book I, Prop. XLVII (Friedlein 1873, p. 428.7–21; PDF p. 443)
+  citation: "G. Friedlein (ed.), Procli Diadochi in primum Euclidis Elementorum
+    librum commentarii (Leipzig: Teubner, 1873); cf. G. R. Morrow (tr.),
+    Proclus: A Commentary on the First Book of Euclid's Elements (Princeton,
+    1970)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Polynomial identity (2k+1)^2 + (2k^2+2k)^2 = (2k^2+2k+1)^2; verified
+    in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.ProclusProp47_PythagorasTriples_true).
+  year: 450
+  note: Primary classical witness for Pythagoras's parametric Pythagorean triple
+    family.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.ProclusProp47_PythagorasTriples
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.ProclusProp47_PythagorasTriples_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from scan of Friedlein 1873, p. 428 (PDF p. 443).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

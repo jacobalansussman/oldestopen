@@ -1,0 +1,49 @@
+id: brahmagupta-bss-12-44-46
+title: Exact volumes of a pyramid (V = Bh/3) and rectangular frustum
+statement: The volume of a uniform prism is B * h, and the exact volume of a
+  pyramid (sūcī) with base area B and height h is B * h / 3 (correcting
+  Āryabhaṭa's B * h / 2). For a rectangular frustum of top dimensions a_1 × b_1,
+  bottom dimensions a_2 × b_2, and depth h, setting V_prac =
+  ((a_1+a_2)/2)*((b_1+b_2)/2)*h and V_autra = ((a_1*b_1 + a_2*b_2)/2)*h,
+  Brahmagupta's formula V_exact = V_prac + (V_autra - V_prac)/3 equals the exact
+  frustum volume (h/6)*(a_1*b_1 + a_2*b_2 + (a_1+a_2)*(b_1+b_2)).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verses 44–46 (BSS 12.44–46; Colebrooke §44–46)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Exact polynomial identity V_prac + (V_autra - V_prac)/3 =
+    (h/6)*(2*a_1*b_1 + 2*a_2*b_2 + a_1*b_2 + a_2*b_1); verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_44_46_FrustumVolume_true).
+  year: 628
+  note: Corrects Āryabhaṭa's false pyramid volume (AB 2.6b) and gives a remarkably
+    elegant exact formula for general rectangular frusta (valid even when top
+    and bottom rectangles are non-similar!).
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_44_46_FrustumVolume
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_44_46_FrustumVolume_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notice V_prac + (V_autra - V_prac)/3 = (1/3)*V_autra + (2/3)*V_prac =
+  (h/6)*(a_1*b_1 + a_2*b_2 + 4*a_mid*b_mid), which is Simpson's prismoidal rule!
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

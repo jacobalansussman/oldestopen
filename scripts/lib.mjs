@@ -11,10 +11,11 @@ export const SCHOOLS_FILE = join(ROOT, 'schools.yaml');
 
 // Earliest plausible composition date (CE) for a text to be in scope: Nicomachus of Gerasa, c. 100 CE (RULES §7).
 export const SCOPE_LIMIT = 120;
+export const SECOND_SURVEY_LIMIT = 1277;
 export const NICOMACHUS = 100;
 
 export const ENUMS = {
-  region: ['egypt', 'mesopotamia', 'greek', 'roman', 'chinese', 'indian', 'other'],
+  region: ['egypt', 'mesopotamia', 'greek', 'roman', 'chinese', 'indian', 'islamic', 'europe', 'byzantine', 'other'],
   kind: ['treatise', 'problem-text', 'procedure-text', 'table', 'school-exercise', 'group', 'fragment',
     'testimonium', 'passage', 'inscription', 'object'],
   status: ['published', 'partially-published', 'unpublished', 'lost'],
@@ -118,8 +119,8 @@ export function validateCatalogEntry(d, rel) {
     else if (d.earliest_witness.earliest != null || d.earliest_witness.latest != null)
       checkRange(d.earliest_witness, 'earliest_witness', errs, { required: false });
   }
-  if (isInt(d.composition?.earliest) && d.composition.earliest > SCOPE_LIMIT)
-    errs.push(`out of scope: composition.earliest ${d.composition.earliest} is after ${SCOPE_LIMIT} CE (RULES §7)`);
+  if (isInt(d.composition?.earliest) && d.composition.earliest > SECOND_SURVEY_LIMIT)
+    errs.push(`out of scope: composition.earliest ${d.composition.earliest} is after ${SECOND_SURVEY_LIMIT} CE (RULES §7)`);
   if (!d.contents || !isStr(d.contents.summary)) errs.push('contents.summary is required');
   else {
     checkEnum(d.contents.contains_claims, 'contains_claims', 'contents.contains_claims', errs);
@@ -280,6 +281,7 @@ export function validateAll() {
     }
     if (ancientRules.length) {
       for (const c of catalogList) {
+        if (c._file.startsWith('catalog/survey-120-1277/')) continue;
         const hits = ancientRules.filter((s) => matchSchool(c, s.match));
         if (hits.length === 0) warnings.push(`schools.yaml: catalog entry ${c.id} (${c._file}) matches no ancient school`);
         else if (hits.length > 1) errors.push(`schools.yaml: catalog entry ${c.id} matches multiple schools (${hits.map((h) => h.id).join(', ')})`);

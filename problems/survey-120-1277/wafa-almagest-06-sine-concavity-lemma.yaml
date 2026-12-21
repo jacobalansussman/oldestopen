@@ -1,0 +1,41 @@
+id: wafa-almagest-06-sine-concavity-lemma
+title: Strict concavity lemma for equally spaced sines in [0, π/2]
+statement: "For any real arcs a ≥ 0 and h > 0 with a + 2h ≤ π/2, the first
+  differences of sine are strictly decreasing: sin(a + 2h) - sin(a + h) < sin(a
+  + h) - sin a."
+kind: yes-no
+date:
+  earliest: 975
+  latest: 995
+  note: Abu al-Wafa' al-Buzjani composed his Kitab al-Majisti in Baghdad c.
+    975–995 CE.
+source:
+  text: abu-al-wafa-almagest-trig
+  author: Abu al-Wafa' al-Buzjani
+  work: Kitab al-Majisti (Almagest)
+  locus: Book I, §1.1 (Moussa 2011, pp. 16–17)
+  citation: A. Moussa, 'The Mathematical Methods of Abu al-Wafa' al-Buzjani in his
+    Almagest', Arabic Sciences and Philosophy 21(1) (2011), pp. 1–56; PDF on SSD
+    ([local archive]).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu al-Wafa' al-Buzjani, al-Majisti I (c. 980 CE; Moussa 2011, pp. 16–17)
+  year: 980
+  note: Using sin a + sin(a + 2h) = 2 sin(a + h) cos h, the difference equals 2
+    sin(a + h)(1 - cos h) > 0 since 0 < a + h < π/2 and 0 < h < π/2.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.Wafa06_SineConcavityLemma
+  resolution: OldestOpen1277.Wave9TrigAndOptics.Wafa06_SineConcavityLemma_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key analytical lemma powering Abu al-Wafa''s 9-decimal-place computation
+  of sin(30') and sin(1°). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

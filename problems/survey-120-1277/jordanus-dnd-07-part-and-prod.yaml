@@ -1,0 +1,42 @@
+id: jordanus-dnd-07-part-and-prod
+title: Given one part b and a*(a + b) = d, the other part a is determined (Prop. I.7)
+statement: If a * (a + b) = d, then (2*a + b)^2 = 4*d + b^2. In Jordanus's
+  example (b = 6, d = 40), 4*40 + 36 = 196 = 14^2, so a = (14 - 6)/2 = 4 and a +
+  b = 10.
+kind: find
+date:
+  earliest: 1220
+  latest: 1235
+  note: Jordanus de Nemore flourished c. 1220–1235 CE; De numeris datis is the
+    landmark medieval European treatise of symbolic algebra.
+source:
+  text: jordanus-de-numeris-datis
+  author: Jordanus de Nemore
+  work: De numeris datis
+  locus: Book I, Prop. 7 (Treutlein 1879, §7, p. 136; PDF p. 349)
+  citation: "P. Treutlein (ed.), 'Der Traktat des Jordanus Nemorarius De numeris
+    datis', Abhandlungen zur Geschichte der Mathematik, Heft 2 (Leipzig:
+    Teubner, 1879), pp. 125–166."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Polynomial identity (2a + b)^2 = 4*a*(a + b) + b^2; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND07_PartAndProd_true).
+  year: 1225
+  note: Jordanus reduces a^2 + b*a = d to Prop. I.5 by considering factors (a + b)
+    and a whose difference is b.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND07_PartAndProd
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND07_PartAndProd_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Treutlein (1879) p. 136. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

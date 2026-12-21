@@ -1,0 +1,46 @@
+id: aryabhata-ganitapada-02
+title: Decimal place-value powers from 10^0 to 10^9
+statement: The ten place-value denominations eka (1), daśa (10), śata (100),
+  sahasra (1000), ayuta (10^4), niyuta (10^5), prayuta (10^6), koṭi (10^7),
+  arbuda (10^8), and vṛnda (10^9) increase by a factor of 10 from each place to
+  the next, forming the powers 10^0, 10^1, ..., 10^9.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 2 (AB 2.2)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Definitional property of the base-10 positional power sequence
+    (10^{k+1} = 10 * 10^k); verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata02_DecimalPlaces_true).
+  year: 499
+  note: Earliest surviving explicit Sanskrit verse stating the decimal place-value
+    rule ('from place to place each is ten times the preceding').
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata02_DecimalPlaces
+  resolution: OldestOpen1277.IndianTier1.Aryabhata02_DecimalPlaces_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Gaṇitapāda verse 1 (AB 2.1) is the opening invocation (maṅgalācaraṇa)
+  paying reverence to Brahman and the planets and stating that Āryabhaṭa sets
+  forth the science honored at Kusumapura; it contains no mathematical claim.
+  Mathematical rules begin at verse 2. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

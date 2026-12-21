@@ -1,0 +1,43 @@
+id: pappus-synagoge-03-harmonic-ratio
+title: Pappus's ratio characterization of the harmonic mean
+statement: For positive real numbers a, b, c > 0, the defining Greek proportion
+  of the harmonic mean a / b = (a - c) / (c - b) (equivalently a * (c - b) = b *
+  (a - c)) holds if and only if c = 2 * a * b / (a + b).
+kind: yes-no
+date:
+  earliest: 320
+  latest: 350
+  note: Pappus of Alexandria flourished in the first half of the fourth century CE
+    (solar eclipse of 320 CE observed in his Almagest commentary).
+source:
+  text: pappus-synagoge
+  author: Pappus of Alexandria
+  work: Synagoge (Mathematical Collection)
+  locus: Book III, Part II (Hultsch Vol. 1, pp. 70–74; TEI XML Book 3 §§34–40)
+  citation: "F. Hultsch (ed.), Pappi Alexandrini Collectionis quae supersunt, 3
+    vols. (Berlin: Weidmann, 1876–1878); First1KGreek TEI XML
+    (tlg2032.tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct algebraic equivalence a*(c - b) = b*(a - c) <-> c*(a + b) =
+    2*a*b; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Pappus03_HarmonicRatio_true).
+  year: 340
+  note: Exact equivalence between the Greek proportion definition and the modern
+    harmonic-mean formula.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Pappus03_HarmonicRatio
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Pappus03_HarmonicRatio_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used repeatedly in Book III §§34–40 to construct the harmonic mean inside
+  a semicircle. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

@@ -1,0 +1,56 @@
+id: fibonacci-lq-prop-20-master-theodore
+title: Can one find three numbers x1, x2, x3 such that S + x1^2, S + x1^2 +
+  x2^2, and S + x1^2 + x2^2 + x3^2 are all squares?
+statement: >-
+  There exist positive integers x1, x2, x3 (with S = x1 + x2 + x3) such that S +
+  x1^2, S + x1^2 + x2^2, and
+
+  S + x1^2 + x2^2 + x3^2 are all squares: specifically Fibonacci's integer
+  solution (35, 144, 360) (with S = 539,
+
+  yielding 42^2 = 1764, 150^2 = 22500, and 390^2 = 152100), as well as his
+  rational solution (16/5, 48/5, 144/5)
+
+  (with S = 208/5, yielding (36/5)^2, 12^2, and (156/5)^2).
+kind: find
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 20 (Questio magistri Theodori), Boncompagni pp. 279-283
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 279-283; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    20.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Solved by Fibonacci in Liber quadratorum Prop. 20 (Boncompagni 1862,
+    pp. 279-283): integer solution (35, 144, 360) with S = 539 giving 42^2,
+    150^2, 390^2, and rational solution (16/5, 48/5, 144/5) giving (36/5)^2,
+    12^2, (156/5)^2; checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp20MasterTheodore_true)."
+  year: 1225
+  note: Direct numerical verification.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp20MasterTheodore
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp20MasterTheodore_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The sole surviving manuscript (Milan, Ambrosianus E. 75 sup., fol. 39v) breaks
+  off mid-sentence on p. 283 while
+
+  Fibonacci is presenting a four-number extension of Master Theodore's problem.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

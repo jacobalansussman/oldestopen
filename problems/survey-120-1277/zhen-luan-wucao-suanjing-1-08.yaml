@@ -1,0 +1,53 @@
+id: zhen-luan-wucao-suanjing-1-08
+title: Area of a snake-shaped field (flawed unweighted 3-width average)
+statement: For a snake-shaped field of length 92 bu with head width 33 bu,
+  middle width 57 bu, and tail width 18 bu, Zhen Luan computes ((33+57+18)/3) ×
+  92 = 3312 sq bu = 13 mu 192 sq bu; modeled as two equal-length trapezoids
+  joined at the middle, the exact area is ((33+2×57+18)/4) × 92 = 3795 sq bu =
+  15 mu 195 sq bu.
+kind: find
+date:
+  earliest: 550
+  latest: 570
+  note: Composition of Wucao suanjing by Zhen Luan (Northern Zhou, mid-6th century
+    CE).
+source:
+  text: zhen-luan-wucao-suanjing
+  author: Zhen Luan (甄鸞)
+  work: Wucao suanjing (五曹算經)
+  locus: Juan 1 (Tiancao (田曹, Field Department)), Problem 8
+  citation: Zhen Luan, Wucao suanjing, Juan 1 (Tiancao (田曹, Field Department)),
+    Problem 8 (zh.wikisource.org); cf. Qian Baocong (錢寶琮), Suanjing shishu
+    (1963).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct arithmetic verification; cf. Qian Baocong (錢寶琮), Suanjing
+    shishu (1963).
+  year: 1963
+  note: Same unweighted 3-width average error as Juan 1 Problems 5–6; two
+    trapezoids of length 46 each have area 3795 sq bu = 15 mu 195 sq bu.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Same unweighted 3-width average error as Juan 1 Problems 5–6; two
+  trapezoids of length 46 each have area 3795 sq bu = 15 mu 195 sq bu. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: 3795 sq bu = 15 mu 195 sq bu for two equal-height trapezoids
+  note: Averages the three widths equally instead of weighting the interior width
+    twice.

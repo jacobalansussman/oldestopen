@@ -1,0 +1,44 @@
+id: mahavira-gss-06-218-219-combinations
+title: Binomial coefficient formula C(n, r) and combinations of 6 tastes, 5
+  jewels, 4 flowers
+statement: The number of r-combinations of n objects satisfies r! * C(n, r) =
+  prod_{i=0}^{r-1} (n - i) for r <= n. For the 6 tastes (GSS VI.219), C(6, 1) =
+  6, C(6, 2) = 15, C(6, 3) = 20, C(6, 4) = 15, C(6, 5) = 6, C(6, 6) = 1 (total
+  63); for 5 jewels (VI.220), total 31; for 4 flowers (VI.221), total 15.
+kind: find
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter VI (Mixed Problems), verses 218–221 (Raṅgācārya 1912, p. 150)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Standard falling-factorial characterization of Nat.choose (r! * C(n,
+    r) = descFactorial n r); verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira06_218_Combinations_true).
+  year: 850
+  note: Earliest extant general explicit formula for binomial coefficients C(n, r)
+    in a mathematical treatise.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira06_218_Combinations
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira06_218_Combinations_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Mahāvīra's VI.218 is celebrated as the earliest surviving general formula
+  for C(n, r) = n(n-1)...(n-r+1)/r!. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

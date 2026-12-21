@@ -1,0 +1,45 @@
+id: bhaskara-bijaganita-108
+title: "Indeterminate system: sum and difference are squares, product is a cube"
+statement: Find two positive numbers x, y such that x + y is a square, x - y is
+  a square, and x * y is a cube. Bhāskara II's solution (x, y) = (12500, 10000)
+  satisfies 12500 + 10000 = 150^2, 12500 - 10000 = 50^2, and 12500 * 10000 =
+  500^3.
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Ekavarṇasamīkaraṇa, verse 108 (BG 108; Colebrooke §121)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita (Colebrooke 1817, p. 202): setting x = 5t^2,
+    y = 4t^2 makes x+y = (3t)^2, x-y = t^2, and xy = 20t^4 = (10t)^3 -> t = 50
+    -> (12500, 10000); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG108_SumDiffSqProdCube_true)."
+  year: 1150
+  note: Classic higher-degree Diophantine challenge solved cleanly by homogeneous
+    scaling.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG108_SumDiffSqProdCube
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG108_SumDiffSqProdCube_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Solved by Bhāskara himself via x = 5y^2, y_2 = 4y^2. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

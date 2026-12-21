@@ -1,0 +1,43 @@
+id: anania-prob-27
+title: A blind man asking the time of day
+statement: In a 12-hour day, find the elapsed time x (in hours) satisfying x +
+  (1/2)*(1/7)*x + x/4 = 12. The unique solution is x = 336/37 hours (9 3/37
+  hours; or 672/37 hours in a 24-hour day, i.e., 28/37 of the day).
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 27 (Matevosyan fragment 3)
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob27_true).
+  year: 2024
+  note: "From Matevosyan (1974): (1 + 1/14 + 1/4)x = (37/28)x = 12 gives x =
+    336/37 hours (28/37 of a day)."
+lean:
+  statement: OldestOpen1277.Anania.Prob27
+  resolution: OldestOpen1277.Anania.Prob27_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "From Matevosyan (1974): (1 + 1/14 + 1/4)x = (37/28)x = 12 gives x =
+  336/37 hours (28/37 of a day). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are."

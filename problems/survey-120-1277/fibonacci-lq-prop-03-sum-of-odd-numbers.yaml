@@ -1,0 +1,43 @@
+id: fibonacci-lq-prop-03-sum-of-odd-numbers
+title: Does the sum of the first n consecutive odd numbers from 1 equal n^2?
+statement: >-
+  For every natural number n, the sum of the first n odd positive integers
+  equals n^2:
+
+  ∑ k in Finset.range n, (2k + 1) = n^2.
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 3, Boncompagni pp. 255-256
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 255-256; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    3.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 3 (Boncompagni 1862,
+    pp. 255-256) from Prop. 2; checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp03SumOdds_true).
+  year: 1225
+  note: Elementary induction on n.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp03SumOdds
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp03SumOdds_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Foundational identity underlying Fibonacci's entire theory of squares and
+  congrua in the treatise. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

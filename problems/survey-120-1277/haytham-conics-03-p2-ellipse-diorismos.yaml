@@ -1,0 +1,55 @@
+id: haytham-conics-03-p2-ellipse-diorismos
+title: Refutation of Ibn al-Haytham's Prop. 7 claim that P2 always has a
+  solution for an ellipse
+statement: "In Proposition 7n–p, Ibn al-Haytham claims that for an ellipse
+  x^2/a^2 + y^2/b^2 = 1 (0 < b ≤ a) with major axis AD (A = (a,0), far vertex D
+  = (-a,0)), one can always construct a tangent BS (meeting the axis at S =
+  (a^2/x, 0) for some 0 < x < a) with BS / SD = α for EVERY positive ratio α >
+  0. This claim is FALSE: for every point B = (x, y) on the ellipse with 0 < x <
+  a, BS^2 < SD^2 strictly, so α ≥ 1 has NO solution."
+kind: yes-no
+date:
+  earliest: 1010
+  latest: 1038
+  note: Ibn al-Haytham wrote his Maqala fi tamam kitab al-makhrutat (Completion of
+    the Conics, reconstructing lost Book VIII of Apollonius) in Egypt c.
+    1010–1038 CE.
+source:
+  text: ibn-al-haytham-knowns-completion-conics
+  author: Ibn al-Haytham (Alhazen)
+  work: Completion of the Conics (Tamam kitab al-makhrutat)
+  locus: Completion of the Conics, P2 (Proposition 7n–p; Hogendijk 1985, pp. 13–16)
+  citation: "J. P. Hogendijk (ed., trans.), Ibn al-Haytham's Completion of the
+    Conics, Sources in the History of Mathematics and Physical Sciences 7 (New
+    York: Springer, 1985); PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: J. P. Hogendijk, Ibn al-Haytham's Completion of the Conics (1985), pp. 13, 16
+  year: 1985
+  note: For any 0 < b ≤ a and 0 < x < a, BS^2 - SD^2 = (a^2-x^2)^2/x^2 +
+    b^2(a^2-x^2)/a^2 - a^2(a+x)^2/x^2 ≤ -2a^2(a+x)/x < 0, so BS / SD < 1 always;
+    α = 1 is impossible.
+lean:
+  statement: OldestOpen1277.Wave8DiophantusTusi.HaythamConics03_P2EllipseDiorismos
+  resolution: OldestOpen1277.Wave8DiophantusTusi.HaythamConics03_P2EllipseDiorismos_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the famous diorismos errors identified by Hogendijk in the
+  preliminary extant manuscript of the Completion. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null

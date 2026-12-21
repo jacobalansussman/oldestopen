@@ -1,0 +1,47 @@
+id: ibn-al-haytham-solid-cubic-rational-instances
+title: Rational instances of x^3 + x = k and irrationality at k = 1
+statement: While integer values such as k = 2 (x = 1), k = 10 (x = 2), and k =
+  30 (x = 3) admit rational solutions to x^3 + x = k, there is no rational
+  number x satisfying x^3 + x = 1 — illustrating why Ibn al-Haytham classifies
+  the problem as 'solid' (requiring conic sections).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1040
+  note: Composition date of Ibn al-Haytham's Qawl fi mas'ala 'adadiyya mujassama
+    (MS IO Islamic 1270 = Loth 734, ff. 118v-119r).
+source:
+  text: ibn-al-haytham-solid-numerical-problem
+  author: Ibn al-Haytham (al-Hasan ibn al-Hasan)
+  work: Qawl fi mas'ala 'adadiyya mujassama (Treatise on a Solid Numerical Problem)
+  locus: Introduction & Problem Statement (Sesiano 1976, pp. 189-191)
+  citation: J. Sesiano, 'Un Memoire d'Ibn al-Haytham sur un Probleme arithmetique
+    solide', Centaurus 20:3 (1976), pp. 189-195 (literal French translation from
+    MS London, India Office Library Loth 734, ff. 118v-119r). Our English
+    rendering from Sesiano's French. Introduction & Problem Statement (Sesiano
+    1976, pp. 189-191).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elementary rational-root test on x^3 + x - 1 = 0; verified in Lean
+    (OldestOpen1277.IslamicTier1.IbnAlHaythamSolidCubicRationalCases_true).
+  year: 1040
+  note: If x = p/q in lowest terms satisfies x^3 + x = 1, then q | p^3 forces q =
+    1, but p^3 + p = 1 has no integer root (p <= 0 gives <= 0; p >= 1 gives >=
+    2).
+lean:
+  statement: OldestOpen1277.IslamicTier1.IbnAlHaythamSolidCubicRationalCases
+  resolution: OldestOpen1277.IslamicTier1.IbnAlHaythamSolidCubicRationalCases_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Clarifies the mathematical reason why Ibn al-Haytham solved this
+  'numerical' problem via conic sections rather than rational arithmetic.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

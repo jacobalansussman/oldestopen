@@ -1,0 +1,44 @@
+id: fibonacci-pg-heron-area-formula
+title: Heron's area formula for arbitrary triangles (worked on 20-13-11 and 13-14-15)
+statement: For any triangle with sides a, b, c (c != 0), semiperimeter s = (a +
+  b + c)/2, projection x = (a^2 + c^2 - b^2)/(2*c), and altitude squared h^2 =
+  a^2 - x^2, the squared area equals (c/2)^2 * (a^2 - x^2) = s * (s - a) * (s -
+  b) * (s - c). In Fibonacci's worked examples, (20, 13, 11) gives s = 22 and
+  A^2 = 4356 = 66^2, and (13, 14, 15) gives s = 21 and A^2 = 7056 = 84^2.
+kind: yes-no
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio III, Boncompagni 1862 Vol. II, p. 41
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Heron of Alexandria, Metrica I.8; Fibonacci, Practica geometriae Dist.
+    III (Boncompagni 1862 pp. 41-43); verified in Lean.
+  year: 1220
+  note: Exact polynomial identity after clearing denominators, plus direct
+    rational verification on (20, 13, 11) and (13, 14, 15).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGHeronFormula
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGHeronFormula_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key transmission of Heron's proof and formula into Latin Europe via
+  Arabic geometric sources (Banu Musa). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

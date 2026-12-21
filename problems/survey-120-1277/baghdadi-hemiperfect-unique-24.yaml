@@ -1,0 +1,54 @@
+id: baghdadi-hemiperfect-unique-24
+title: Is 24 the unique number whose sum of proper divisors equals itself plus
+  its half?
+statement: >-
+  There is no positive integer n other than 24 whose sum of proper divisors
+  equals 3n/2 (equivalently,
+
+  2 · sigma_0(n) = 3 · n, or sigma(n) = (5/2) · n, i.e., 5-hemiperfect numbers).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 8, p. 240
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), p. 240. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Disproved by the counterexample n = 91,963,648 = 2^8 · 7 · 19 · 37 ·
+    73 (OEIS A141643), for which sigma(n) = 511 · 8 · 20 · 38 · 74 = 229,909,120
+    = (5/2)·n and sigma_0(n) = 137,945,472 = (3/2)·n; checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.HemiperfectUnique24_false).
+  year: null
+  note: Elementary counterexample verified via multiplicativity of sigma.
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.HemiperfectUnique24
+  resolution: OldestOpen1277.BaghdadiTakmila.HemiperfectUnique24_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "The sequence of 5-hemiperfect numbers (sigma(n) = 5n/2) is OEIS A141643:
+  24, 91963648, 224844864, ... Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: 24 is the smallest, not the unique, solution to 2·sigma_0(n) = 3·n;
+    the next is 91,963,648.
+  note: "Over-generalization from small numerical search: no other solution exists
+    below 91,963,648."

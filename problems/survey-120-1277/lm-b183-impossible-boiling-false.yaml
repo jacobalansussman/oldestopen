@@ -1,0 +1,51 @@
+id: lm-b183-impossible-boiling-false
+title: "Liber Mahameleth B.183: impossible must-boiling specification (false)"
+statement: Problem B.183 proposes boiling 10 measures of must down to 1/3 (=
+  10/3 measures, requiring 20/3 to evaporate) while supposing 7 measures have
+  already evaporated before 2 overflow. Claiming that 7 <= 10 - 10/3 (i.e., that
+  a non-negative further evaporation e >= 0 satisfies 7 + e = 10 - 10/3) is
+  false.
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1160
+  note: Composed in Toledo in the mid-12th century (John of Seville circle),
+    largest Latin commercial-algebra treatise before Fibonacci.
+source:
+  text: liber-mahameleth
+  author: Anonymous (Toledo; John of Seville circle)
+  work: Liber Mahameleth
+  locus: Problem B.183 (Sesiano 2014, Latin L9379–9405, trans. p. 883)
+  citation: "Anonymous (Toledo, 12th century), Liber Mahameleth, ed., tr. & comm.
+    Jacques Sesiano, Liber Mahameleth: A 12th-Century Mathematical Treatise,
+    Sources and Studies in the History of Mathematics and Physical Sciences
+    (Cham: Springer, 2014) ([local archive] (1).pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Liber Mahameleth B.183 (c. 1150); Sesiano (2014, p. 883)
+  year: 1150
+  note: 7 > 20/3 = 10 - 10/3, so no e >= 0 satisfies 7 + e = 20/3.
+lean:
+  statement: OldestOpen1277.Wave6Classics.LM_B183_ImpossibleBoiling
+  resolution: OldestOpen1277.Wave6Classics.LM_B183_ImpossibleBoiling_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Explicitly marked 'impossibilis' by the 12th-century author in the
+  chapter on boiling must. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Evaporation before overflow must be < 20/3
+  note: Intentionally constructed impossible problem in Liber Mahameleth to teach
+    readers to recognize infeasible boiling constraints.

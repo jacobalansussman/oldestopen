@@ -1,0 +1,54 @@
+id: zhang-qiujian-suanjing-3-31
+title: Side of a cube equal in volume to a 132-chi sphere (scribal error '208'
+  for '108')
+statement: Under V = (9/16)d^3, s^3 = 132^3 × 9/16 = 1,293,732. Since 108^3 =
+  1,259,712 with remainder 34,020 and 3×108^2 + 1 = 34,993, the answer is 108
+  34,020/34,993 chi; the transmitted Siku text erroneously prints '208 chi'
+  ('二百八尺') instead of '108 chi' ('一百八尺').
+kind: find
+date:
+  earliest: 468
+  latest: 486
+  note: Composition of Zhang Qiujian suanjing (Northern Wei, c. 468–486 CE).
+source:
+  text: zhang-qiujian-suanjing
+  author: Zhang Qiujian (張丘建)
+  work: Zhang Qiujian suanjing (張丘建算經 / 張邱建算經)
+  locus: Juan 3, Problem 31
+  citation: Zhang Qiujian, Zhang Qiujian suanjing (Siku Quanshu edition 張邱建算經,
+    zh.wikisource.org), Juan 3, Problem 31; cf. Qian Baocong (錢寶琮), Suanjing
+    shishu (1963).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Zhang Qiujian, Zhang Qiujian suanjing (c. 468–486 CE); cf. Qian
+    Baocong (錢寶琮), Suanjing shishu (1963). Verified in Lean
+    (OldestOpen1277.ChineseWave2.ZhangSphereToCube3_31AsWritten_false).
+  year: 1963
+  note: 108^3 + 34,020 = 1,293,732 = 132^3 × 9/16 and 3×108^2 + 1 = 34,993 match
+    the fractional part exactly, proving '二百八尺' (208) is a scribal corruption of
+    '一百八尺' (108). Verified in Lean.
+lean:
+  statement: OldestOpen1277.ChineseWave2.ZhangSphereToCube3_31AsWritten
+  resolution: OldestOpen1277.ChineseWave2.ZhangSphereToCube3_31AsWritten_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: 108^3 + 34,020 = 1,293,732 = 132^3 × 9/16 and 3×108^2 + 1 = 34,993 match
+  the fractional part exactly, proving '二百八尺' (208) is a scribal corruption of
+  '一百八尺' (108). Verified in Lean. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: copying
+  origin: transmission
+  propagated: false
+  expected: 108 34,020/34,993 chi
+  note: Graphic corruption of 一 (1) to 二 (2) in '一百八尺' -> '二百八尺' while the
+    fractional part 34020/34993 remains exact for 108.

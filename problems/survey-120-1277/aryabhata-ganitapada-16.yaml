@@ -1,0 +1,46 @@
+id: aryabhata-ganitapada-16
+title: Lamp height and base distance from two gnomon shadows
+statement: If a gnomon of height g is placed at two collinear positions casting
+  shadows s_1 and s_2 (s_2 > s_1) with distance D between the tips of the two
+  shadows, then the horizontal distance from the lamp base to the first shadow
+  tip is koṭi = s_1 * D / (s_2 - s_1) and the lamp height is H = koṭi * g / s_1
+  = g * D / (s_2 - s_1).
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 16 (AB 2.16)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Double-difference similar-triangle equations (s_1 / g = x_1 / H and
+    s_2 / g = (x_1 + D) / H); verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata16_TwoShadows_true).
+  year: 499
+  note: Exact analogue of Liu Hui's double-difference (chongcha) method in China
+    (263 CE), restated by Brahmagupta (BSS 12.54).
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata16_TwoShadows
+  resolution: OldestOpen1277.IndianTier1.Aryabhata16_TwoShadows_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Here D is the distance between the shadow tips (chāyāgravivara) = (x_2 -
+  x_1) where x_i is the distance from lamp foot to shadow tip i. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

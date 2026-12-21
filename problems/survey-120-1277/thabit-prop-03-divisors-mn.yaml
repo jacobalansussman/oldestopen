@@ -1,0 +1,46 @@
+id: thabit-prop-03-divisors-mn
+title: What are all divisors of a product of two composite numbers?
+statement: >-
+  For any two positive integers m and n, every divisor d of m·n can be written
+  as a product a·b where a divides m
+
+  and b divides n (so the proper divisors > 1 of m·n are precisely m, n, the
+  proper divisors > 1 of m and of n,
+
+  the products of each side with proper divisors > 1 of the other, and products
+  of proper divisors > 1 of m and n).
+kind: classification
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 3, p. 35
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), pp. 35-38. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 3 (Saidan 1977, pp. 35-38);
+    checked in Lean (OldestOpen1277.ThabitAmicable.Prop03DivisorsMN_true).
+  year: 900
+  note: Elementary divisor factorization lemma (Nat.exists_mul_eq_of_dvd_mul).
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop03DivisorsMN
+  resolution: OldestOpen1277.ThabitAmicable.Prop03DivisorsMN_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Third preparatory lemma, used in Proposition 6 to enumerate all proper
+  divisors of 2^n·(p·q). Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

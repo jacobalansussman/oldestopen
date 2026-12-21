@@ -1,0 +1,46 @@
+id: fibonacci-pg-pentagon-hexagon-decagon
+title: Regular pentagon side, diagonal, and Euclid XIII.10 / XIV sum-of-squares
+  identities
+statement: "For a circle of radius r > 0 with inscribed decagon side s10 =
+  r*(sqrt(5) - 1)/2: (1) the inscribed pentagon side satisfies s5^2 = r^2 +
+  s10^2 = r^2*(5 - sqrt(5))/2; (2) the pentagon diagonal d5 = s5*(1 + sqrt(5))/2
+  satisfies d5^2 = r^2*(5 + sqrt(5))/2; (3) s5^2 + d5^2 = 5*r^2 (five times the
+  square of the hexagon side)."
+kind: yes-no
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Dist. III p. 109; Dist. VI p. 197; Dist. VIII p. 210 (Boncompagni 1862
+    Vol. II)
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid Elements XIII.10 & Hypsicles Book XIV; Fibonacci, Practica
+    geometriae (Boncompagni 1862 pp. 109, 197); verified in Lean.
+  year: 1220
+  note: Exact radical algebra using (sqrt(5))^2 = 5.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGPentagonHexDec
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGPentagonHexDec_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Core algebraic pentagon/decagon identities used throughout Distinctio VI
+  (dodecahedron/icosahedron) and Distinctio VIII. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.

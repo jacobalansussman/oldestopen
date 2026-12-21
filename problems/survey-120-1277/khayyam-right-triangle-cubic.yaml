@@ -1,0 +1,49 @@
+id: khayyam-right-triangle-cubic
+title: Omar Khayyam's right-triangle problem and the cubic x^3 + 200x = 20x^2 + 2000
+statement: In a right triangle with legs 10 and x > 0, hypotenuse c = sqrt(100 +
+  x^2), and altitude to the hypotenuse h = 10*x/c, the geometric condition c =
+  10 + h is equivalent to Omar Khayyam's cubic x^3 + 200*x = 20*x^2 + 2000 (an
+  instance of Eq. 24 with a = 2000, b = 200, c = 20). This equation has a unique
+  positive real root x, and it satisfies 15 < x < 16.
+kind: construction
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala (Eq. 24) / Risala
+    fi qismat rub' al-da'ira
+  locus: Eq. 24 geometric application (x^3 + 200x = 20x^2 + 2000); cf. Woepcke
+    1851 French pp. 62-65 and Rashed & Vahabzadeh 2000
+  citation: F. Woepcke, L'Algebre d'Omar Alkhayyami (Paris, 1851), Eq. 24 pp.
+    62-65; R. Rashed & B. Vahabzadeh, Omar Khayyam the Mathematician (New York,
+    2000), Treatise on the Division of a Quadrant of a Circle.
+  witness: MS Tehran University 1751 (Risala fi qismat rub' al-da'ira) / Eq. 24 in
+    Woepcke 1851
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Division of a Quadrant / Algebra Eq. 24 (c. 1070-1079);
+    algebraic equivalence, uniqueness, and 15 < x < 16 verified in Lean.
+  year: 1074
+  note: Equivalence proved by clearing sqrt(100 + x^2) and factoring out x > 0;
+    strict monotonicity via the exact sum-of-squares difference formula for f(x)
+    = x^3 + 200x - 20x^2 (f'(x) = 3(x - 20/3)^2 + 200/3 > 0).
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamRightTriangleCubic
+  resolution: OldestOpen1277.IslamicWave4.KhayyamRightTriangleCubic_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the most famous geometric cubics of Islamic mathematics,
+  explicitly motivating Khayyam's systematic classification of all 14 cubic
+  equations. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

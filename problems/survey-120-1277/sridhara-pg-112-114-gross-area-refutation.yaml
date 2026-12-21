@@ -1,0 +1,45 @@
+id: sridhara-pg-112-114-gross-area-refutation
+title: Śrīdhara's refutation of the gross area rule on the (13, 13, 24) triangle
+  (Rules 112–114)
+statement: "The gross area rule ((base + face)/2) * ((flank1 + flank2)/2) fails
+  on the isosceles triangle with flank sides 13, 13 and base 24 (face 0): its
+  gross area is ((24 + 0)/2) * ((13 + 13)/2) = 156, whereas its altitude is
+  sqrt(13^2 - 12^2) = 5 and its true area is (24 / 2) * 5 = 60 != 156."
+kind: yes-no
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Plane Figures (Kṣetra-vyavahāra), Rules 112–114 (Shukla 1959, trans. pp.
+    87–88; PDF pp. 326–327)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct arithmetic verification (5^2 + 12^2 = 13^2, 12 * 5 = 60 !=
+    156); checked in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG112_GrossAreaRefutation_true).
+  year: 750
+  note: Śrīdhara explicitly rejects the traditional sthūla ('gross') rule and
+    announces he will give accurate rules only.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG112_GrossAreaRefutation
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG112_GrossAreaRefutation_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notable critical remark by Śrīdhara against the gross-area rule found in
+  Brahmagupta BSS 12.21 and Mahāvīra GSS VII.7. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

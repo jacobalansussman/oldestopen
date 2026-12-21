@@ -1,0 +1,44 @@
+id: abu-kamil-taraif-bird-prob5
+title: "Bird Problem 5: impossible 3-species system (prices 5, 1/2, 1/20) — zero
+  solutions"
+statement: There do not exist positive integers x, y, z satisfying x + y + z =
+  100 and 5*x + y/2 + z/20 = 100 (equivalently 100*x + 10*y + z = 2000), because
+  subtracting x + y + z = 100 yields 99*x + 9*y = 1900, which has no integer
+  solution modulo 9.
+kind: yes-no
+date:
+  earliest: 880
+  latest: 925
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; Kitab
+    al-tara'if fi al-hisab (Book of Birds) is dated c. 880-925 CE.
+source:
+  text: abu-kamil-rare-things
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab al-tara'if fi al-hisab (Book of Birds)
+  locus: Problem 5 (impossible problem; Suter 1910-1911; Rashed 2012)
+  citation: "H. Suter, 'Das Buch der Seltenheiten der Rechenkunst von Abu Kamil
+    el-Misri', Bibliotheca Mathematica 3rd ser. 11 (1910-1911), pp. 100-120; R.
+    Rashed, Abu Kamil: Algebre et analyse diophantienne (Berlin: De Gruyter,
+    2012)."
+  witness: MS Leiden Or. 1003
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab al-tara'if Prob. 5 (c. 900 CE); modular obstruction
+    mod 9 proved in Lean.
+  year: 900
+  note: 9 divides 99*x + 9*y = 1900, contradiction since 1900 mod 9 = 1.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb5
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb5_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Demonstrates Abu Kamil's awareness of divisibility/congruence
+  obstructions in linear Diophantine systems. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

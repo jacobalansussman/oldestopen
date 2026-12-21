@@ -1,0 +1,56 @@
+id: haytham-euclid-04-equidistant-h2-false
+title: Refutation of Ibn al-Haytham's unconditional equidistant-straight-line
+  postulate in H^2 (false)
+statement: Ibn al-Haytham assumed that sliding a fixed perpendicular segment
+  along a straight line traces a straight equidistant line. In the Poincaré
+  upper half-plane model H^2 of hyperbolic geometry, the equidistant curve at
+  constant hyperbolic distance arsinh(1) from the vertical geodesic x = 0 is the
+  Euclidean ray y = x (x > 0), which is NOT a hyperbolic geodesic (neither a
+  vertical line x = c nor a semicircle (x - c)^2 + y^2 = r^2).
+kind: yes-no
+date:
+  earliest: 1015
+  latest: 1038
+  note: Ibn al-Haytham composed his Commentary on the Premises of Euclid in Cairo
+    c. 1025 CE.
+source:
+  text: ibn-al-haytham-euclid-premises-doubts
+  author: Ibn al-Haytham (Alhazen)
+  work: Sharḥ muṣādarāt Kitāb Uqlīdis (Commentary on the Premises of Euclid)
+  locus: Book I, Part II, Postulate V (Sude 1974, intro p. 74, trans. pp. 96–102)
+  citation: Ibn al-Haytham (Alhazen), Sharḥ muṣādarāt Kitāb Uqlīdis (Commentary on
+    the Premises of Euclid's Elements, c. 1025 CE), ed. & tr. Barbara Hooper
+    Sude, Ibn al-Haytham's Commentary on the Premises of Euclid's Elements
+    (Ph.D. diss., Princeton University, 1974) ([local archive]).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Bolyai–Lobachevsky–Beltrami–Poincaré (19th c.); Sabra / Sude (1974)
+  year: 1868
+  note: Testing (1,1), (2,2), (3,3) on y = x refutes both vertical-line and
+    boundary-centered semicircle equations.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.Haytham04_EquidistantStraightH2
+  resolution: OldestOpen1277.Wave8GreekIslamic.Haytham04_EquidistantStraightH2_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Kernel-verified counterexample in the Poincaré upper half-plane H^2
+  exposing the exact hidden postulate in Ibn al-Haytham's proof. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Equidistant locus is straight if and only if Euclid's Parallel
+    Postulate V holds
+  note: Ibn al-Haytham's hidden equivalent to Euclid V (later recognized by Omar
+    Khayyám, al-Ṭūsī, and Saccheri).

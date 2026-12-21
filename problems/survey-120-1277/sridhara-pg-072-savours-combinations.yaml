@@ -1,0 +1,43 @@
+id: sridhara-pg-072-savours-combinations
+title: Combinations of savours via iterative quotient products (Rule 72 & Ex. 95)
+statement: For all natural numbers n and r, r! * C(n, r) = prod_{i=0}^{r-1} (n -
+  i), matching Śrīdhara's iterative quotient products (n/1), (n/1)*((n-1)/2),
+  ..., and yielding for the 6 savours (Ex. 95) the counts 6, 15, 20, 15, 6, 1
+  summing to 63.
+kind: find
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Mixtures (Combinations of Savours), Rule 72 & Ex. 95 (Shukla 1959, trans.
+    p. 58; PDF p. 297)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on r using (r+1)*C(n,r+1) = (n-r)*C(n,r); verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG072_SavoursCombinations_true).
+  year: 750
+  note: Together with Mahāvīra GSS VI.218, one of the earliest explicit formulas
+    for C(n, r).
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG072_SavoursCombinations
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG072_SavoursCombinations_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly illustrated on the classical six Indian tastes (rasas).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

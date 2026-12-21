@@ -1,0 +1,54 @@
+id: brahmagupta-bss-12-40
+title: Circle circumference and area claimed exact with pi = sqrt(10) (FALSE)
+statement: For a circle of diameter d > 0, the exact (sūkṣma) circumference is
+  sqrt(10 * d^2) and the exact area is sqrt(10 * (d / 2)^4), i.e., pi =
+  sqrt(10).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 40 (BSS 12.40; Colebrooke §40)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Refuted by Archimedes' bound pi < 22/7 (and Real.pi_lt_d4: pi <
+    3.1416), since pi^2 < 3.15^2 = 9.9225 < 10 implies pi != sqrt(10); disproved
+    in Lean (OldestOpen1277.IndianTier1.Brahmagupta12_40_SqrtTenPi_false)."
+  year: -250
+  note: Unlike Āryabhaṭa (who qualified 62832/20000 as 'āsanna' = approximate),
+    Brahmagupta calls 3 'vyāvahārika' (practical) and sqrt(10) ≈ 3.1623 'sūkṣma'
+    (exact/fine), which is mathematically false (overestimates pi by ~0.66%).
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_40_SqrtTenPi
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_40_SqrtTenPi_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The practical (vyāvahārika) approximation pi ≈ 3 is explicitly marked
+  practical, whereas sqrt(10) is claimed as sūkṣma (exact). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: C = pi * d and A = pi * (d / 2)^2 where pi ≈ 3.14159... < sqrt(10) ≈ 3.16228
+  note: Jaina mathematical tradition widely used sqrt(10) for pi; Brahmagupta
+    adopted it as his 'exact' (sūkṣma) value even though Āryabhaṭa (499 CE) had
+    already given the far more accurate 3.1416.

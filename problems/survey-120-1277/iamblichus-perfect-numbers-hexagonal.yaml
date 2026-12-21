@@ -1,0 +1,52 @@
+id: iamblichus-perfect-numbers-hexagonal
+title: Is every even perfect number a hexagonal (and triangular) number?
+statement: >-
+  Every even perfect number is a hexagonal number (of the form m(2m - 1) for
+  some positive integer m), and hence also
+
+  a triangular number (of the form k(k + 1)/2).
+kind: yes-no
+date:
+  earliest: 280
+  latest: 325
+  note: Composition date of Iamblichus's commentary In Nicomachi arithmeticam
+    introductionem.
+source:
+  text: iamblichus-in-nicomachum
+  author: Iamblichus of Chalcis
+  work: In Nicomachi arithmeticam introductionem
+  locus: Pistelli p. 69, lines 9-19 (Tennulius p. 97)
+  citation: "H. Pistelli (ed.), Iamblichi in Nicomachi arithmeticam introductionem
+    liber (Leipzig: Teubner, 1894), p. 69.9-19. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Proved by Leonhard Euler (De numeris amicabilibus / Tractatus de
+    numerorum doctrina, posthumous 1849; Euclid-Euler theorem): every even
+    perfect number has the form 2^(p-1)(2^p - 1) = m(2m - 1) with m = 2^(p-1),
+    which is hexagonal and equal to the (2m - 1)-th triangular number; checked
+    in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.EvenPerfectHexagonal_true)."
+  year: 1747
+  note: Immediate corollary of the Euclid-Euler characterization of even perfect
+    numbers (Mathlib's Nat.eq_two_pow_mul_mersenne_of_perfect_of_even or
+    equivalent).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.EvenPerfectHexagonal
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.EvenPerfectHexagonal_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Remarkable early observation connecting perfect numbers to hexagonal and
+  triangular numbers (6 = H_2 = T_3,
+
+  28 = H_4 = T_7, 496 = H_16 = T_31, 8128 = H_64 = T_127). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

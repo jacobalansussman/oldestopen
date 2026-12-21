@@ -1,0 +1,46 @@
+id: philoponus-nic-2-10-pentagonal-numbers
+title: Pentagonal number progression (step 3) and decomposition P_{n+1} =
+  (n+1)^2 + T_n
+statement: "Defining the n-th pentagonal number P_n = sum_{k=0}^{n-1} (3*k + 1):
+  (1) 2 * P_n = n * (3*n - 1) (giving 1, 5, 12, 22, 35, 51), and (2) P_{n+1} =
+  (n + 1)^2 + sum_{k=0}^{n-1} (k + 1) (every pentagonal number equals the
+  corresponding square plus the preceding triangular number: 4 + 1 = 5, 9 + 3 =
+  12)."
+kind: yes-no
+date:
+  earliest: 520
+  latest: 550
+  note: John Philoponus's Alexandrian commentary on Nicomachus's Introduction to
+    Arithmetic (c. 520–550 CE).
+source:
+  text: philoponus-in-nicomachum
+  author: John Philoponus
+  work: Commentary on Nicomachus's Introduction to Arithmetic
+  locus: Book II, §§λϛ–μδ on Nicomachus II.10–12 (Hoche 1865, Part II, pp. 11–13;
+    PDF pp. 28, 30)
+  citation: "R. Hoche (ed.), Ioannis Philoponi in Nicomachi Arithmeticam
+    introductionem, Parts I–II (Wesel: A. Bagel, 1864–1865) & Part III (Berlin:
+    Calvary, 1867)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.Philoponus2_10_PentagonalNumbers_true).
+  year: 530
+  note: Exact figurate-number identity linking pentagonal, square, and triangular
+    numbers.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus2_10_PentagonalNumbers
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus2_10_PentagonalNumbers_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Hoche 1865 Book II pp. 11–13 (PDF pp. 28, 30).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

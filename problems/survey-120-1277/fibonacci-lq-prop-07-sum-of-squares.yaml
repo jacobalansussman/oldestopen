@@ -1,0 +1,44 @@
+id: fibonacci-lq-prop-07-sum-of-squares
+title: Does n(n + 1)(2n + 1) equal six times the sum of the first n squares?
+statement: >-
+  For every natural number n, the solid product n · (n + 1) · (2n + 1) equals 6
+  times the sum of the squares of the
+
+  first n positive integers: 6 · (∑ k in Finset.Icc 1 n, k^2) = n · (n + 1) ·
+  (2n + 1).
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 7, Boncompagni pp. 262-263
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 262-263; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    7.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 7 (Boncompagni 1862,
+    pp. 262-263; earlier Archimedes, On Spirals Prop. 10); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp07SumSquares_true).
+  year: 1225
+  note: Elementary induction on n.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp07SumSquares
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp07SumSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci proves this cleanly via telescoping differences of
+  n(n+1)(2n+1). Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

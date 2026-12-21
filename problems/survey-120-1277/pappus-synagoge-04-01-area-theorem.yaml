@@ -1,0 +1,46 @@
+id: pappus-synagoge-04-01-area-theorem
+title: Pappus's Area Theorem (generalization of the Pythagorean theorem to
+  arbitrary triangles)
+statement: Given any triangle ABC in R^2 and arbitrary parallelograms on sides
+  AB (with side vector u) and BC (with side vector v) whose opposite sides
+  extended meet at Theta (so Theta = A + u + t1*(B - A) = C + v + t2*(B - C)),
+  the signed areas satisfy det(B - A, u) + det(C - B, v) = det(C - A, Theta -
+  B).
+kind: yes-no
+date:
+  earliest: 320
+  latest: 350
+  note: Pappus of Alexandria flourished in the first half of the fourth century CE
+    (solar eclipse of 320 CE observed in his Almagest commentary).
+source:
+  text: pappus-synagoge
+  author: Pappus of Alexandria
+  work: Synagoge (Mathematical Collection)
+  locus: Book IV, Proposition 1 (Hultsch Vol. 1, pp. 176–178; TEI XML Book 4 §1)
+  citation: "F. Hultsch (ed.), Pappi Alexandrini Collectionis quae supersunt, 3
+    vols. (Berlin: Weidmann, 1876–1878); First1KGreek TEI XML
+    (tlg2032.tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bilinearity and alternation of 2x2 determinant (signed parallelogram
+    area); verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Pappus04_01_AreaTheorem_true).
+  year: 340
+  note: Reduces immediately to Euclid I.47 when angle B = 90° and the
+    parallelograms are squares.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Pappus04_01_AreaTheorem
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Pappus04_01_AreaTheorem_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the most famous theorems of the Synagoge, explicitly heralded by
+  Pappus as generalizing Euclid I.47. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

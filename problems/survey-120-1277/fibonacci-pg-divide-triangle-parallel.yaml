@@ -1,0 +1,46 @@
+id: fibonacci-pg-divide-triangle-parallel
+title: Dividing triangles by parallel lines and cutting area 10 from an
+  equilateral triangle of side 10
+statement: Cutting a triangle of base b > 0 and height h > 0 by a line parallel
+  to the base at linear scale t > 0 produces a top triangle of area ratio t^2.
+  In Fibonacci's worked problem (Dist. VIII), cutting a trapezoid of area 10
+  from the bottom of an equilateral triangle of side 10 leaves a top equilateral
+  triangle of side x > 0 satisfying x^2 = 100 - 40/sqrt(3).
+kind: construction
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Dist. IV pp. 111-113 & Dist. VIII pp. 218-219 (Boncompagni 1862 Vol. II)
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. IV & VIII (Boncompagni 1862 pp.
+    111-113, 218-219); verified in Lean.
+  year: 1220
+  note: Exact scaling ratio t^2 and algebraic solution of (sqrt(3)/4)*x^2 + 10 =
+    (sqrt(3)/4)*10^2.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGDivideTriangleParallel
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGDivideTriangleParallel_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Combines Fibonacci's Euclidean division of triangles by parallel lines
+  (Dist. IV) with his algebraic solution in radicals (Dist. VIII). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

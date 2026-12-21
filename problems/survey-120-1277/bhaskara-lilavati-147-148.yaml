@@ -1,0 +1,45 @@
+id: bhaskara-lilavati-147-148
+title: Rational right-triangle (Pythagorean triple) parametrization from two
+  parameters
+statement: For any two numbers m, n, setting upright a = 2*m*n, base b = m^2 -
+  n^2, and hypotenuse c = m^2 + n^2 yields a rational right triangle satisfying
+  a^2 + b^2 = c^2 (e.g., (2, 1) -> (4, 3, 5); (3, 2) -> (12, 5, 13); (4, 2) ->
+  (16, 12, 20)).
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Kṣetravyavahāra, verses 147–148 (Lil 147–148; Colebrooke §144–145)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Polynomial identity (2*m*n)^2 + (m^2 - n^2)^2 = (m^2 + n^2)^2;
+    verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil147_PythagoreanParam_true).
+  year: 1150
+  note: Together with Lil 141–146, Bhāskara gives four distinct parametrizations
+    of rational right triangles.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil147_PythagoreanParam
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil147_PythagoreanParam_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Matches Euclid Elements X.28 Lemma 1 and Brahmagupta BSS 12.33. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

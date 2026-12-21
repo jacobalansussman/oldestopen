@@ -1,0 +1,48 @@
+id: khwarizmi-type4-squares-roots-eq-number
+title: "Canonical Type 4: Squares and roots equal to a number (x^2 + bx = c)"
+statement: For all positive real numbers b, c, x, the compound quadratic x^2 +
+  b*x = c holds if and only if x = sqrt((b/2)^2 + c) - b/2. Al-Khwarizmi's
+  flagship worked examples are x^2 + 10x = 39 (x = 3), 2x^2 + 10x = 48 (x = 3),
+  and (1/2)x^2 + 5x = 28 (x = 4).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Canonical Equations, Type 4 (Musharrafa-Mursi pp. 17-19, geometric proof
+    pp. 21-22; Rosen pp. 8-10, 13-16)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Canonical
+    Equations, Type 4 (Musharrafa-Mursi pp. 17-19, geometric proof pp. 21-22;
+    Rosen pp. 8-10, 13-16).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Canonical Equations, Type 4 (Musharrafa-Mursi pp. 17-19,
+    geometric proof pp. 21-22; Rosen pp. 8-10, 13-16)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiType4SquaresRootsEqNumber_true).
+  year: 820
+  note: Completing the square (x + b/2)^2 = (b/2)^2 + c; proved geometrically by
+    al-Khwarizmi in two ways (four corner squares and two side rectangles).
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiType4SquaresRootsEqNumber
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiType4SquaresRootsEqNumber_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First of the three compound canonical equations (al-ajnas al-muqtarina);
+  x^2 + 10x = 39 became the most famous quadratic equation in medieval Islamic
+  and Latin algebra. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

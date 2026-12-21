@@ -1,0 +1,55 @@
+id: brahmagupta-bss-18-34
+title: Division of zero by zero claimed to equal zero (FALSE)
+statement: In exact arithmetic where division is the inverse of multiplication
+  (q = a / b iff a = b * q uniquely), zero divided by zero equals zero (0 / 0 =
+  0).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verse 34 (BSS 18.34; Colebrooke §34)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Elementary ring/field theory: the equation 0 * q = 0 holds for every
+    q (e.g., q = 0 and q = 1), so 0 / 0 has no unique quotient satisfying the
+    multiplicative-inverse specification of division; disproved in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_34_ZeroDivZero_false)."
+  year: 628
+  note: While the sign rules in BSS 18.34 are correct for nonzero divisors, the
+    specific clause 'khaṃ kha-bhaktaṃ kham' (0 / 0 = 0) fails because 0 has no
+    multiplicative inverse and 0 * q = 0 is not uniquely solved by q = 0.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_34_ZeroDivZero
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_34_ZeroDivZero_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the most famous historical conceptual slips in the early
+  development of zero arithmetic. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: 0 / 0 is indeterminate (undefined as a unique quotient in Q or R).
+  note: In Lean/Mathlib, totalized division assigns 0 / 0 = 0 by convention, so
+    the mathematical error is properly formalized via the specification of exact
+    division (there is no unique q such that 0 * q = 0, and assigning 0 / 0 = 0
+    breaks cancellation a = (a * b) / b).

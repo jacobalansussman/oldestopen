@@ -1,0 +1,54 @@
+id: zhen-luan-wucao-suanjing-1-06
+title: Area of a drum field (flawed unweighted 3-width average)
+statement: For a drum field (two equal-height trapezoids joined at a wider
+  middle) of total length 85 bu, end widths 40 bu and 40 bu, and middle width 52
+  bu, Zhen Luan computes ((40+40+52)/3) × 85 = 3740 sq bu = 15 mu 140 sq bu; the
+  exact area is ((40+2×52+40)/4) × 85 = 3910 sq bu = 16 mu 70 sq bu.
+kind: find
+date:
+  earliest: 550
+  latest: 570
+  note: Composition of Wucao suanjing by Zhen Luan (Northern Zhou, mid-6th century
+    CE).
+source:
+  text: zhen-luan-wucao-suanjing
+  author: Zhen Luan (甄鸞)
+  work: Wucao suanjing (五曹算經)
+  locus: Juan 1 (Tiancao (田曹, Field Department)), Problem 6
+  citation: Zhen Luan, Wucao suanjing, Juan 1 (Tiancao (田曹, Field Department)),
+    Problem 6 (zh.wikisource.org); cf. Qian Baocong (錢寶琮), Suanjing shishu
+    (1963).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct arithmetic verification; cf. Qian Baocong (錢寶琮), Suanjing
+    shishu (1963). Verified in Lean
+    (OldestOpen1277.ChineseWave2.WucaoDrumField_false).
+  year: 1963
+  note: "Siku Quanshu commentary explicitly flags this rule as erroneous
+    ('此術亦踈舛'): exact area of the two trapezoids is 46 × 85 = 3910 sq bu = 16 mu
+    70 sq bu."
+lean:
+  statement: OldestOpen1277.ChineseWave2.WucaoDrumField
+  resolution: OldestOpen1277.ChineseWave2.WucaoDrumField_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Siku Quanshu commentary explicitly flags this rule as erroneous
+  ('此術亦踈舛'): exact area of the two trapezoids is 46 × 85 = 3910 sq bu = 16 mu 70
+  sq bu. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: 3910 sq bu = 16 mu 70 sq bu via ((40 + 2*52 + 40)/4) * 85
+  note: Unweighted average of three widths instead of weighting the shared middle
+    width twice.

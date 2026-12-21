@@ -1,0 +1,57 @@
+id: bhaskara-lilavati-046-047
+title: Zero multiplication followed by zero division claimed to leave a quantity
+  unchanged (FALSE)
+statement: As an unconditional arithmetic law over Q or R, multiplying any
+  quantity x by zero and then dividing by zero leaves x unchanged, i.e., there
+  exists a division operation div(_, 0) such that div(x * 0, 0) = x for every x.
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Śūnyaparikarmāṣṭaka, verses 46–47 (Lil 46–47; Colebrooke §46–47)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Elementary algebra: since 0 * x = 0 = 0 * y for all x, y (e.g., x =
+    0, y = 1), no function f : Q -> Q can satisfy f(x * 0) = x for all x;
+    disproved in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil46_ZeroCancel_false)."
+  year: 1150
+  note: Bhāskara treats 0 as a formal symbolic factor (anticipating limit
+    cancellation (x*ε)/ε -> x), which is invalid as an unconditional identity of
+    arithmetic on numbers.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil46_ZeroCancel
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil46_ZeroCancel_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Historians note Bhāskara's formal cancellation of 0 foreshadows
+  infinitesimal cancellation in calculus, yet as an arithmetic law on numbers it
+  is false. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: x * 0 = 0 loses all information about x, so division by 0 cannot
+    recover x (though in calculus, lim_{t->0} (x*t)/t = x).
+  note: Propagated directly into Bhāskara's worked examples Lil 47 (yielding x =
+    14) and BG 120–121 (yielding x = 9 and x = 2) by postponing evaluation of
+    multiplication by 0 until it cancels a later division by 0.

@@ -1,0 +1,46 @@
+id: proclus-euclid-def04-ellipse-trammel
+title: "Proclus's sliding-segment locus (trammel of Archimedes): midpoint traces
+  a circle, other points trace ellipses"
+statement: If a straight segment of length a + b (a, b > 0) slides with
+  endpoints (X, 0) and (0, Y) on perpendicular axes so X^2 + Y^2 = (a + b)^2,
+  then the point P = (b / (a + b) * X, a / (a + b) * Y) dividing the segment
+  into lengths a and b lies on the ellipse (P.1 / b)^2 + (P.2 / a)^2 = 1; in
+  particular, when a = b (the midpoint M), M.1^2 + M.2^2 = a^2 (a circle).
+kind: yes-no
+date:
+  earliest: 440
+  latest: 485
+  note: Proclus Diadochus (412–485 CE), head of the Neoplatonic Academy in Athens.
+source:
+  text: proclus-in-euclidem
+  author: Proclus Diadochus
+  work: In primum Euclidis Elementorum librum commentarii
+  locus: Commentary on Book I, Def. IV (Friedlein 1873, p. 106.9–19; PDF p. 121)
+  citation: "G. Friedlein (ed.), Procli Diadochi in primum Euclidis Elementorum
+    librum commentarii (Leipzig: Teubner, 1873); cf. G. R. Morrow (tr.),
+    Proclus: A Commentary on the First Book of Euclid's Elements (Princeton,
+    1970)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct coordinate verification (P.1/b)^2 + (P.2/a)^2 = (X^2 +
+    Y^2)/(a+b)^2 = 1; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef04_EllipseTrammel_true).
+  year: 450
+  note: Earliest surviving explicit description of the ellipsograph (trammel of
+    Archimedes).
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef04_EllipseTrammel
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef04_EllipseTrammel_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from scan of Friedlein 1873, p. 106 (PDF p. 121).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

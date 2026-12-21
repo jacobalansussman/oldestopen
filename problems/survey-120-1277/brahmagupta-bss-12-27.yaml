@@ -1,0 +1,43 @@
+id: brahmagupta-bss-12-27
+title: Circumradius and circumdiameter of a triangle (and cyclic quadrilateral)
+statement: For a triangle with sides a, b, c, altitude h_c onto side c, and
+  circumradius R (satisfying c = 2*R*sin C and area A = (1/2)*c*h_c =
+  (1/2)*a*b*sin C), the circumradius is R = a*b/(2*h_c) and the circumdiameter
+  is D = 2*R = a*b/h_c.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 27 (BSS 12.27; Colebrooke §27)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Extended law of sines (2R = c / sin C and a*b*sin C = c*h_c); verified
+    in Lean (OldestOpen1277.IndianTier1.Brahmagupta12_27_Circumdiameter_true).
+  year: 628
+  note: Explicitly mentions the circle passing through the vertices of both a
+    triangle and a quadrilateral (confirming cyclicity in Ch. 12).
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_27_Circumdiameter
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_27_Circumdiameter_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Crucial textual evidence that Brahmagupta's quadrilateral theory in Ch.
+  12 concerns cyclic quadrilaterals. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

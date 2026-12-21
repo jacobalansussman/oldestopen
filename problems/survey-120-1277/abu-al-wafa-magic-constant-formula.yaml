@@ -1,0 +1,48 @@
+id: abu-al-wafa-magic-constant-formula
+title: General magic constant formula M_n = n(n^2 + 1)/2 and bordered subsquare sums
+statement: For every order n >= 1, the magic constant S of any normal magic
+  square of order n satisfies 2*S = n*(n^2 + 1), i.e., S = n*((n^2 + 1)/2) for
+  odd n and S = (n/2)*(n^2 + 1) for even n. For an inner bordered square of
+  order m inside an order-n square, the magic sum is m*(n^2 + 1)/2 (illustrated
+  by Abu al-Wafa' with m = 5 inside n = 9 giving 5*41 = 205, and m = 6 inside n
+  = 10 giving 3*101 = 303).
+kind: find
+date:
+  earliest: 970
+  latest: 998
+  note: Composition date of Abu al-Wafa' al-Buzjani's treatise on magic squares
+    (he died in 998 CE in Baghdad).
+source:
+  text: abu-al-wafa-magic-squares
+  author: Abu al-Wafa' Muhammad ibn Muhammad al-Buzjani
+  work: Fi tartib al-'adad al-wafq fi al-murabba'at (On the Arrangement of Magic
+    Numbers in Squares)
+  locus: B.2(ii) (trans. p. 209, Arabic p. 336)
+  citation: "J. Sesiano, Magic Squares in the Tenth Century: Two Arabic Treatises
+    by Antaki and Buzjani (Springer, 2017), Text B (English translation and
+    critical Arabic edition). B.2(ii) (trans. p. 209, Arabic p. 336)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved/constructed by Abu al-Wafa' al-Buzjani (B.2(ii) (trans. p. 209,
+    Arabic p. 336)); Sesiano (2017); verified in Lean
+    (OldestOpen1277.IslamicTier1.AbuAlWafaMagicConstant_true).
+  year: 998
+  note: Summing all n rows gives n*S = sum_{k=1}^{n^2} k = n^2*(n^2 + 1)/2, so 2*S
+    = n*(n^2 + 1).
+lean:
+  statement: OldestOpen1277.IslamicTier1.AbuAlWafaMagicConstant
+  resolution: OldestOpen1277.IslamicTier1.AbuAlWafaMagicConstant_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Explicit tenth-century statement of the magic constant formula for both
+  ordinary and bordered magic squares of arbitrary order n. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

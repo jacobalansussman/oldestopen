@@ -1,0 +1,50 @@
+id: fibonacci-lq-prop-09-congruum-div-24
+title: Is ab(a + b)(b - a) always divisible by 24 when a and b are coprime with
+  a + b even?
+statement: >-
+  For any positive integers a < b that are coprime and whose sum a + b is even
+  (equivalently, a and b are both odd),
+
+  the product a · b · (a + b) · (b - a) is divisible by 24. (More generally,
+  without coprimality, 24 divides
+
+  a · b · (a + b) · (b - a) whenever a + b is even, and 24 divides 4 · a · b ·
+  (a + b) · (b - a) for all integers a, b.)
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 9, Boncompagni pp. 264-265
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 264-265; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    9.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 9 (Boncompagni 1862,
+    pp. 264-265); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp09CongruumDiv24_true).
+  year: 1225
+  note: Elementary modular arithmetic mod 8 and mod 3 (for odd a, b, one of a+b,
+    b-a is divisible by 4 and the other by 2, so 8 | (a+b)(b-a); and mod 3,
+    either 3 | a, 3 | b, or a^2 ≡ b^2 ≡ 1 so 3 | (a+b)(b-a)).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp09CongruumDiv24
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp09CongruumDiv24_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Introduces the congruum formula ab(a + b)(b - a) (with a + b even) and
+  proves its fundamental divisibility by 24. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

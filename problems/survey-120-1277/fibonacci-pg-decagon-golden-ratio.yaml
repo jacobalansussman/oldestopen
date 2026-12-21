@@ -1,0 +1,43 @@
+id: fibonacci-pg-decagon-golden-ratio
+title: Inscribed regular decagon side and golden-ratio division (diameter 8
+  worked example)
+statement: "The side s10 = r*(sqrt(5) - 1)/2 of a regular decagon inscribed in a
+  circle of radius r > 0 divides r + s10 in extreme and mean ratio: s10^2 +
+  r*s10 = r^2 and (r + s10)/r = r/s10. For Fibonacci's worked circle of diameter
+  8 (r = 4), s10 = sqrt(20) - 2 and s10^2 = 24 - sqrt(320)."
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio III, Boncompagni 1862 Vol. II, p. 109 (cf. Dist. VIII pp. 207-208)
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid Elements XIII.9; Fibonacci, Practica geometriae Dist. III
+    (Boncompagni 1862 p. 109); verified in Lean.
+  year: 1220
+  note: Direct algebraic verification using (sqrt(5))^2 = 5.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGDecagonGoldenRatio
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGDecagonGoldenRatio_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci's explicit numerical radical calculation of Euclid XIII.9 in
+  diameter 8. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

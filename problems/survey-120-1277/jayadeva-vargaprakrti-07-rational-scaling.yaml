@@ -1,0 +1,45 @@
+id: jayadeva-vargaprakrti-07-rational-scaling
+title: Rational solution of N*x^2 + 1 = y^2 by square-root scaling of interpolators
+statement: If N * a^2 + k = b^2, N * a1^2 + k1 = b1^2, and k * k1 = K^2 with K
+  != 0 over Q, then x = (a * b1 + a1 * b) / K and y = (N * a * a1 + b * b1) / K
+  satisfy N * x^2 + 1 = y^2. In particular, if N * a^2 + k = b^2 with k != 0,
+  then x = 2 * a * b / k and y = (N * a^2 + b^2) / k satisfy N * x^2 + 1 = y^2.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1073
+  note: Ācārya Jayadeva flourished before 1073 CE, when Udayadivākara quoted his
+    20 stanzas on vargaprakṛti in the Sundarī commentary on the Laghubhāskarīya.
+source:
+  text: jayadeva-vargaprakrti
+  author: Jayadeva (Ācārya Jayadeva)
+  work: Verses on Vargaprakṛti (preserved in Udayadivākara's Sundarī)
+  locus: Stanza 7 (Shukla 2019, p. 140)
+  citation: "K. S. Shukla, 'Ācārya Jayadeva, the Mathematician', Gaṇita 5(1),
+    1954, pp. 1–20; reprinted in A. Kolachana, K. Mahesh, & K. Ramasubramanian
+    (eds.), Studies in Indian Mathematics and Astronomy: Selected Articles of
+    Kripa Shankar Shukla (Springer, 2019), pp. 133–152."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct division of samāsa-bhāvanā by K^2; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Jayadeva07_RationalScaling_true).
+  year: 1073
+  note: Also gives integral solutions directly whenever k in {±1, ±2} (and via one
+    more step for ±4).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva07_RationalScaling
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva07_RationalScaling_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Jayadeva explicitly observes that unit-interpolator solutions remain
+  unit-interpolator solutions under iterated bhāvanā. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

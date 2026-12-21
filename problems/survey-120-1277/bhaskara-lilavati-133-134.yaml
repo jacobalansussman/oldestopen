@@ -1,0 +1,47 @@
+id: bhaskara-lilavati-133-134
+title: Enumeration of sama, ardhasama, and viṣama Sanskrit meters (anuṣṭubh n = 8)
+statement: For a four-quarter Sanskrit verse with n syllables per quarter (each
+  syllable light or heavy), the number of uniform (sama) meters is S = 2^n, the
+  number of strictly half-uniform (ardhasama) meters is S^2 - S = 2^(2n) - 2^n,
+  and the number of strictly non-uniform (viṣama) meters is S^4 - S^2 = 2^(4n) -
+  2^(2n). For anuṣṭubh (n = 8), these are 256, 65280, and 4294901760 (summing to
+  2^32 = 4294967296).
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Śreḍhīvyavahāra, verses 133–134 (Lil 133–134; Colebrooke §130–131)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Partition of all (2^n)^4 = 2^(4n) four-quarter stanzas into sama
+    (2^n), strictly ardhasama (2^(2n) - 2^n), and strictly viṣama (2^(4n) -
+    2^(2n)); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil133_134_AnustubhMeters_true).
+  year: 1150
+  note: Clean combinatorial partition verified both in general for all n and at n
+    = 8 (256 + 65280 + 4294901760 = 2^32).
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil133_134_AnustubhMeters
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil133_134_AnustubhMeters_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly builds on Brahmagupta BSS Ch. 20 and Virahāṅka/Kedārabhaṭṭa
+  prosody. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

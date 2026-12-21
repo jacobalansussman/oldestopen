@@ -1,0 +1,41 @@
+id: brahmagupta-bss-12-19
+title: Sum of triangular numbers (saṅkalita-saṅkalita)
+statement: If T_n = sum_{k=1}^n k = n*(n + 1)/2 is the n-th triangular number,
+  then the sum of the first n triangular numbers is sum_{k=1}^n T_k = T_n * (n +
+  2) / 3 = n*(n + 1)*(n + 2)/6.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 19 (BSS 12.19; Colebrooke §19)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n; verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_19_TriangularSum_true).
+  year: 628
+  note: Expresses tetrahedral numbers as T_n * (n + 2) / 3.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_19_TriangularSum
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_19_TriangularSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Matches Āryabhaṭa AB 2.21 and Bhāskara II Līlāvatī 117. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

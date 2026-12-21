@@ -1,0 +1,44 @@
+id: abu-kamil-div10-quotients-sqrt5
+title: Divide 10 so the sum of reciprocal quotients equals sqrt(5) (nested
+  radical denesting)
+statement: Let r = sqrt(225 - sqrt(50000)) and x = 5 - r. Then r denests to
+  sqrt(125) - 10, 0 < x < 10, and x/(10 - x) + (10 - x)/x = sqrt(5).
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: Irrational-coefficient problems, Karpinski 1914 p. 47
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Karpinski 1914 p. 47); denesting and
+    equation verified in Lean.
+  year: 900
+  note: 225 - sqrt(50000) = 225 - 100*sqrt(5) = (5*sqrt(5) - 10)^2, so x = 15 -
+    5*sqrt(5) satisfies x/(10-x) + (10-x)/x = sqrt(5).
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilDiv10QuotientsSqrt5
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilDiv10QuotientsSqrt5_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Celebrated early quadratic with an irrational constant term and
+  nested-radical solution, copied verbatim by Fibonacci. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

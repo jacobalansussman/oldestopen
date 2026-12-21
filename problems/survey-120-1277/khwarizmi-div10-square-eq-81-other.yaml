@@ -1,0 +1,45 @@
+id: khwarizmi-div10-square-eq-81-other
+title: "Division of 10: Square of one part equals 81 times the other"
+statement: Divide 10 into two positive parts x and 10 - x such that (10 - x)^2 =
+  81*x. The unique solution in (0, 10) is x = 1 (and 10 - x = 9).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of Miscellaneous Problems, Problem 6 (Musharrafa-Mursi pp. 41-42;
+    Rosen pp. 44-45)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    Miscellaneous Problems, Problem 6 (Musharrafa-Mursi pp. 41-42; Rosen pp.
+    44-45).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of Miscellaneous Problems, Problem 6
+    (Musharrafa-Mursi pp. 41-42; Rosen pp. 44-45)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiDiv10SquareEq81Other_true).
+  year: 820
+  note: Reduces to x^2 + 100 = 101x, factoring as (x - 1)(x - 100) = 0; since 100
+    > 10, the unique solution in (0, 10) is x = 1.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SquareEq81Other
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SquareEq81Other_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Clean worked example of Type 5 with fractional half-root 50.5. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

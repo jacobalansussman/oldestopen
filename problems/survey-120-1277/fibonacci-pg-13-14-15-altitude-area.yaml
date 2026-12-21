@@ -1,0 +1,45 @@
+id: fibonacci-pg-13-14-15-altitude-area
+title: Altitude foot projection and area of the 13-14-15 triangle (3 projection
+  methods)
+statement: In an acute triangle with sides a, b and base c != 0 split into
+  segments x + y = c by the altitude foot (so a^2 - x^2 = b^2 - y^2), we have x
+  = (a^2 + c^2 - b^2)/(2*c) and y = (b^2 + c^2 - a^2)/(2*c). For Fibonacci's
+  classic 13-14-15 triangle on base 14, this gives segments 5 and 9, altitude
+  12, and area 84.
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio III, Boncompagni 1862 Vol. II, pp. 34-36
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition (from MS Vat. Urb. lat. 292)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. III (Boncompagni 1862 pp. 34-36);
+    verified in Lean.
+  year: 1220
+  note: Direct algebraic consequence of Euclid II.13 (a^2 - x^2 = b^2 - (c - x)^2).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPG13_14_15
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPG13_14_15_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci presents three distinct algebraic rules for finding the
+  projection segments (casus) before deriving the altitude 12 and area 84.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

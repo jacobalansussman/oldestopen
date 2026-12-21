@@ -1,0 +1,45 @@
+id: jayadeva-vargaprakrti-08-15-cakravala-integrality
+title: Integrality theorem for Jayadeva's cakravāla step
+statement: If N, a, b, k, t are integers with N * a^2 + k = b^2, gcd(a, k) = 1,
+  and k divides (a * t + b), then k divides (t^2 - N) and k divides (N * a + b *
+  t), so the next cakravāla triple (a1, b1, k1) consists of integers satisfying
+  N * a1^2 + k1 = b1^2.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1073
+  note: Ācārya Jayadeva flourished before 1073 CE, when Udayadivākara quoted his
+    20 stanzas on vargaprakṛti in the Sundarī commentary on the Laghubhāskarīya.
+source:
+  text: jayadeva-vargaprakrti
+  author: Jayadeva (Ācārya Jayadeva)
+  work: Verses on Vargaprakṛti (preserved in Udayadivākara's Sundarī)
+  locus: Stanzas 8–15 & Shukla Exposition (Shukla 2019, p. 144, fn. 9)
+  citation: "K. S. Shukla, 'Ācārya Jayadeva, the Mathematician', Gaṇita 5(1),
+    1954, pp. 1–20; reprinted in A. Kolachana, K. Mahesh, & K. Ramasubramanian
+    (eds.), Studies in Indian Mathematics and Astronomy: Selected Articles of
+    Kripa Shankar Shukla (Springer, 2019), pp. 133–152."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elementary divisibility using a^2*(t^2 - N) = (a*t + b)*(a*t - b) + k
+    and gcd(a, k) = 1; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIntegrality_true).
+  year: 1073
+  note: Explains why solving the linear congruence a*t + b ≡ 0 (mod k) guarantees
+    exact integer division in all three outputs.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIntegrality
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva08_CakravalaIntegrality_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Crucial arithmetic backbone ensuring every iteration of Jayadeva's cyclic
+  method stays in Z. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

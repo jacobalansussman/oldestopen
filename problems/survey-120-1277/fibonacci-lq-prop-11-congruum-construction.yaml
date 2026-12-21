@@ -1,0 +1,51 @@
+id: fibonacci-lq-prop-11-congruum-construction
+title: Does 4ab(a + b)(b - a) (or ab(a + b)(b - a) for a + b even) always yield
+  three squares in arithmetic progression?
+statement: >-
+  For any integers 0 < a < b, setting c = 4·a·b·(a + b)·(b - a), the three
+  squares (b^2 - a^2 - 2ab)^2,
+
+  (a^2 + b^2)^2, and (b^2 - a^2 + 2ab)^2 form an arithmetic progression with
+  common difference c (so c is a congruum);
+
+  when a + b is even, dividing the squares by 4 gives common difference a·b·(a +
+  b)·(b - a).
+kind: construction
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 11, Boncompagni pp. 265-270
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 265-270; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    11.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 11 (Boncompagni 1862,
+    pp. 265-270); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp11CongruumConstruction_true).
+  year: 1225
+  note: Elementary polynomial identity (a^2 + b^2)^2 ± 4ab(a+b)(b-a) = (b^2 - a^2
+    ± 2ab)^2 (note b^2 - a^2 - 2ab may be negative when b/a < 1 + sqrt(2), which
+    is precisely Fibonacci's ratio split b/a vs (a+b)/(b-a), while its square is
+    positive).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp11CongruumConstruction
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp11CongruumConstruction_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The central constructive theorem of Liber quadratorum on congrua (three
+  squares in arithmetic progression). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

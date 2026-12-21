@@ -1,0 +1,44 @@
+id: jordanus-vii-51
+title: Finding evenly-even and oddly-even numbers summing to an evenly-even number
+statement: For every m ≥ 1, there exist oddly-even numbers (e.g., 12 and 20,
+  summing to 32 = 2^5) and m evenly-even numbers (2^5, 2^6, ..., 2^(4+m)) whose
+  total sum is evenly-even (2^(5+m)).
+kind: find
+date:
+  earliest: 1215
+  latest: 1235
+  note: Composition date of Jordanus de Nemore's De elementis arithmetice artis
+    (preserved in Lefèvre d'Étaples's 1496/1514 editions and Busard's 1991
+    critical edition).
+source:
+  text: jordanus-de-elementis-arithmetice
+  author: Jordanus de Nemore
+  work: De elementis arithmetice artis (Arithmetica)
+  locus: Book VII, Prop. 51 (Lefèvre 1496/1514)
+  citation: "J. Faber Stapulensis (Jacques Lefèvre d'Étaples), ed., In hoc opere
+    contenta: Arithmetica decem libris demonstrata (Paris, 1496; 2nd ed. 1514,
+    PDF pp. 46–48); cf. H. L. L. Busard (Stuttgart, 1991)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Jordanus de Nemore, De elementis arithmetice artis, Book VII (ed.
+    Lefèvre 1496/1514; ed. Busard 1991); machine-checked in Lean
+    (OldestOpen1277.JordanusBook7.Prop51_true).
+  year: 1496
+  note: Lefèvre illustrates m = 2 with 12 + 20 + 32 + 64 = 128 = 2^7; in general
+    12 + 20 + ∑_{j=0}^{m-1} 2^(5+j) = 2^(5+m).
+lean:
+  statement: OldestOpen1277.JordanusBook7.Prop51
+  resolution: OldestOpen1277.JordanusBook7.Prop51_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Lefèvre illustrates m = 2 with 12 + 20 + 32 + 64 = 128 = 2^7; in general
+  12 + 20 + ∑_{j=0}^{m-1} 2^(5+j) = 2^(5+m). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

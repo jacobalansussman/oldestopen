@@ -1,0 +1,40 @@
+id: baghdadi-odd-lt-945-deficient
+title: Is every odd positive integer below 945 deficient?
+statement: "Every odd positive integer n < 945 is deficient: the sum of its
+  proper divisors is strictly less than n."
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 2, p. 228
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), p. 228. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated by al-Baghdadi (Saidan 1985, p. 228); finite verification of
+    sigma_0(n) < n for all odd 1 <= n < 945; checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.AllOddLt945Deficient_true).
+  year: 1037
+  note: Elementary finite computation.
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.AllOddLt945Deficient
+  resolution: OldestOpen1277.BaghdadiTakmila.AllOddLt945Deficient_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Companion claim immediately preceding baghdadi-945-smallest-odd-abundant
+  on p. 228. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

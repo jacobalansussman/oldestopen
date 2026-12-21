@@ -1,0 +1,41 @@
+id: aryabhata-ganitapada-24
+title: Finding two numbers from their product and difference
+statement: For any two real numbers a >= b >= 0 with product P = a*b and
+  difference D = a - b, the two numbers are recovered by a = (sqrt(4*P + D^2) +
+  D) / 2 and b = (sqrt(4*P + D^2) - D) / 2.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 24 (AB 2.24)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic identity 4*a*b + (a - b)^2 = (a + b)^2; verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata24_FactorsFromProdDiff_true).
+  year: 499
+  note: Standard Babylonian/Greek/Indian quadratic-system reduction.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata24_FactorsFromProdDiff
+  resolution: OldestOpen1277.IndianTier1.Aryabhata24_FactorsFromProdDiff_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Restated by Brahmagupta (BSS 18.99) and Bhāskara II (BG 131). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

@@ -1,0 +1,47 @@
+id: abu-al-wafa-4x4-magic-square
+title: Abu al-Wafa's 4x4 normal magic square (magic sum 34)
+statement: Abu al-Wafa's 4x4 square obtained by symmetric exchanges from the
+  natural square — [[4,14,15,1], [9,7,6,12], [5,11,10,8], [16,2,3,13]] — is a
+  normal magic square with sum 34, and both its four corners (4+1+16+13) and its
+  central 2x2 block (7+6+11+10) also sum to 34.
+kind: construction
+date:
+  earliest: 970
+  latest: 998
+  note: Composition date of Abu al-Wafa' al-Buzjani's treatise on magic squares
+    (he died in 998 CE in Baghdad).
+source:
+  text: abu-al-wafa-magic-squares
+  author: Abu al-Wafa' Muhammad ibn Muhammad al-Buzjani
+  work: Fi tartib al-'adad al-wafq fi al-murabba'at (On the Arrangement of Magic
+    Numbers in Squares)
+  locus: B.8, Fig. b18 / Fig. B.8c (trans. pp. 215-216, Arabic p. 342)
+  citation: "J. Sesiano, Magic Squares in the Tenth Century: Two Arabic Treatises
+    by Antaki and Buzjani (Springer, 2017), Text B (English translation and
+    critical Arabic edition). B.8, Fig. b18 / Fig. B.8c (trans. pp. 215-216,
+    Arabic p. 342)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved/constructed by Abu al-Wafa' al-Buzjani (B.8, Fig. b18 / Fig.
+    B.8c (trans. pp. 215-216, Arabic p. 342)); Sesiano (2017); verified in Lean
+    (OldestOpen1277.IslamicTier1.AbuAlWafa4x4MagicSquare_true).
+  year: 998
+  note: Verified bijectively on 1..16 via explicit inverse map, all rows, columns,
+    main diagonals, corners, and central 2x2 block summing to 34.
+lean:
+  statement: OldestOpen1277.IslamicTier1.AbuAlWafa4x4MagicSquare
+  resolution: OldestOpen1277.IslamicTier1.AbuAlWafa4x4MagicSquare_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Left-right reflection of the famous Durer Melencolia I square (1514),
+  constructed more than five centuries earlier by Abu al-Wafa'. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

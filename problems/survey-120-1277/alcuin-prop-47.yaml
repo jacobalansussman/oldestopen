@@ -1,0 +1,42 @@
+id: alcuin-prop-47
+title: A bishop dividing 12 loaves among 12 clergy
+statement: Find positive integers p (priests), d (deacons), l (lectors) with p +
+  d + l = 12 and 2p + d/2 + l/4 = 12. The unique positive integer solution is p
+  = 5, d = 1, l = 6.
+kind: find
+date:
+  earliest: 790
+  latest: 804
+  note: Traditional attribution to Alcuin of York at the Carolingian court (late
+    8th / early 9th century).
+source:
+  text: alcuin-propositiones
+  author: Alcuin of York (attributed)
+  work: Propositiones ad acuendos iuvenes
+  locus: Propositio XLVII
+  citation: "J.-P. Migne, ed., Patrologia Latina, Vol. 101: B. Flacci Albini seu
+    Alcuini Opera Omnia (Paris, 1851), cols. 1145–1160 (via la.wikisource.org)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Alcuin's worked solution in J.-P. Migne, Patrologia Latina, Vol. 101
+    (1851), cols. 1145–1160; J. Hadley & D. Singmaster, Mathematical Gazette 76
+    (1992), 102–126; verified in Lean (OldestOpen1277.Alcuin.Prop47_true).
+  year: 1992
+  note: Eliminating l gives 7p + d = 36; since p + d < 12, p = 5, d = 1, l = 6 is
+    the unique positive integer solution.
+lean:
+  statement: OldestOpen1277.Alcuin.Prop47
+  resolution: OldestOpen1277.Alcuin.Prop47_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Eliminating l gives 7p + d = 36; since p + d < 12, p = 5, d = 1, l = 6 is
+  the unique positive integer solution. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

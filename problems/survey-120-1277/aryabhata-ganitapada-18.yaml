@@ -1,0 +1,46 @@
+id: aryabhata-ganitapada-18
+title: Arrows (sampātaśaras) of two intersecting circles from their overlap (grāsa)
+statement: When two circles of diameters d_1 and d_2 intersect along their line
+  of centers with overlap (grāsa) g = s_1 + s_2 (where 0 < g < min(d_1, d_2) and
+  the common chord has half-length y satisfying y^2 = s_1(d_1 - s_1) = s_2(d_2 -
+  s_2)), the two arrows are uniquely s_1 = g * (d_2 - g) / (d_1 + d_2 - 2g) and
+  s_2 = g * (d_1 - g) / (d_1 + d_2 - 2g).
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 18 (AB 2.18)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elimination of s_2 = g - s_1 from s_1(d_1 - s_1) = s_2(d_2 - s_2);
+    verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata18_IntersectingCircles_true).
+  year: 499
+  note: Used in solar and lunar eclipse geometry to locate the common chord of the
+    eclipsing and eclipsed disks.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata18_IntersectingCircles
+  resolution: OldestOpen1277.IndianTier1.Aryabhata18_IntersectingCircles_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notice the remarkable cancellation of the quadratic terms s_1^2 and s_2^2
+  in s_1(d_1 - s_1) = (g - s_1)(d_2 - g + s_1), making the solution linear in
+  s_1. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

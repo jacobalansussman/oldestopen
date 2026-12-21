@@ -1,0 +1,43 @@
+id: brahmagupta-bss-18-44
+title: Brahmagupta's general formula for solving quadratic equations
+statement: For any quadratic equation a*x^2 + b*x = c with a != 0 and 4*a*c +
+  b^2 >= 0, setting x = (sqrt(4*a*c + b^2) - b) / (2*a) satisfies a*x^2 + b*x =
+  c.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verse 44 (BSS 18.44; Colebrooke §44)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Completing the square (4a(ax^2 + bx) + b^2 = (2ax + b)^2); verified in
+    Lean (OldestOpen1277.IndianTier1.Brahmagupta18_44_QuadraticFormula_true).
+  year: 628
+  note: Earliest fully explicit general algebraic formula for ax^2 + bx = c
+    permitting negative coefficients; BSS 18.45 immediately gives the equivalent
+    form (sqrt(a*c + (b/2)^2) - b/2)/a.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_44_QuadraticFormula
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_44_QuadraticFormula_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Works for all real coefficients a != 0 with nonnegative discriminant b^2
+  + 4ac >= 0. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

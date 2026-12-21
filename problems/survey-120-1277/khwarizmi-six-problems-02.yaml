@@ -1,0 +1,45 @@
+id: khwarizmi-six-problems-02
+title: "Six Problems #2: Divide 10 so 10^2 equals (2 + 7/9) times one part's square"
+statement: Divide 10 into two positive parts x and 10 - x such that 10^2 = (2 +
+  7/9)*x^2 (equivalently 10^2 = (6 + 1/4)*(10 - x)^2). The unique solution is x
+  = 6 and 10 - x = 4, reducing to Type 2 (x^2 = 36).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of the Six Problems, Problem 2 (Musharrafa-Mursi pp. 34-35; Rosen
+    pp. 36-37)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    the Six Problems, Problem 2 (Musharrafa-Mursi pp. 34-35; Rosen pp. 36-37).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of the Six Problems, Problem 2 (Musharrafa-Mursi pp.
+    34-35; Rosen pp. 36-37)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiSixProblems02_true).
+  year: 820
+  note: Normalizing (25/9)*x^2 = 100 by multiplying by 9/25 gives x^2 = 36, hence
+    x = 6.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems02
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiSixProblems02_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Second of the Six Problems, illustrating Canonical Type 2. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

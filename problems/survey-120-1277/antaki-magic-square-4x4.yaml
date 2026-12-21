@@ -1,0 +1,48 @@
+id: antaki-magic-square-4x4
+title: Al-Antaki's 4x4 normal magic square (magic sum 34)
+statement: Al-Antaki's bishop-move construction in A.II.37 produces the 4x4
+  array [[9,7,14,4], [6,12,1,15], [3,13,8,10], [16,2,11,5]], which is a normal
+  magic square containing 1..16 bijectively with row, column, and main-diagonal
+  sum equal to 34.
+kind: construction
+date:
+  earliest: 970
+  latest: 987
+  note: Composition date of Abu al-Qasim al-Antaki's treatise on magic squares (he
+    died in 987 CE).
+source:
+  text: al-antaki-magic-squares
+  author: Abu al-Qasim 'Ali ibn Ahmad al-Antaki
+  work: Treatise on Magic Squares (Fi al-awfaq, Book III of his commentary on
+    Nicomachus)
+  locus: A.II.37, Fig. a21* (trans. p. 165, Arabic pp. 299-300)
+  citation: "J. Sesiano, Magic Squares in the Tenth Century: Two Arabic Treatises
+    by Antaki and Buzjani (Springer, 2017), Text A (English translation and
+    critical Arabic edition). A.II.37, Fig. a21* (trans. p. 165, Arabic pp.
+    299-300)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Constructed by al-Antaki (A.II.37, Fig. a21* (trans. p. 165, Arabic
+    pp. 299-300)); Sesiano (2017); verified in Lean
+    (OldestOpen1277.IslamicTier1.AntakiMagicSquare4x4_true).
+  year: 987
+  note: Verified bijectively on 1..16 via explicit inverse map, with all 4 rows, 4
+    columns, and 2 diagonals summing to 34.
+lean:
+  statement: OldestOpen1277.IslamicTier1.AntakiMagicSquare4x4
+  resolution: OldestOpen1277.IslamicTier1.AntakiMagicSquare4x4_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In Sesiano (2017, p. 165), Fig. a21* follows the Arabic text's
+  step-by-step bishop-move instructions verbatim, while the manuscript drawing
+  (Fig. a22) is its reflection across the ascending diagonal. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

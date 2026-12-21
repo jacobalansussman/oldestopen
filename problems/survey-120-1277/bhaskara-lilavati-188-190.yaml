@@ -1,0 +1,50 @@
+id: bhaskara-lilavati-188-190
+title: Bhāskara II's simplified diagonal formula for Brahmagupta cyclic quadrilaterals
+statement: For a cyclic quadrilateral constructed from two right triangles (a_1,
+  b_1, c_1) and (a_2, b_2, c_2) with sides a_1*c_2, b_1*c_2, a_2*c_1, b_2*c_1,
+  the two diagonals are directly given without Brahmagupta's cumbersome square
+  roots by d_1 = a_1*a_2 + b_1*b_2 and d_2 = a_1*b_2 + b_1*a_2 (and swapping two
+  adjacent sides gives the third diagonal d_3 = c_1*c_2). For (3, 4, 5) and (5,
+  12, 13), sides (25, 39, 52, 60) immediately yield diagonals 3*12 + 4*5 = 56,
+  3*5 + 4*12 = 63, and third diagonal 5*13 = 65.
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Kṣetravyavahāra, verses 188–190 (Lil 188–190; Colebrooke §187–189)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bhāskara II, Līlāvatī 189–190 (Colebrooke 1817, pp. 81–83); exact
+    agreement with Brahmagupta's radical formula and worked example (25, 39, 52,
+    60; diagonals 56, 63, 65) verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil188_190_CyclicDiagonals_true).
+  year: 1150
+  note: Also implicitly exhibits the third diagonal c_1*c_2 = 65 obtained by
+    permuting sides of a cyclic quadrilateral (later known as Parameśvara's
+    circumradius theorem).
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil188_190_CyclicDiagonals
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil188_190_CyclicDiagonals_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notice (3*12+4*5)^2 + (3*5-4*12)^2 = 56^2 + 33^2 = 65^2 and 63^2 + 16^2 =
+  65^2 (Brahmagupta-Fibonacci two-square identity!). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

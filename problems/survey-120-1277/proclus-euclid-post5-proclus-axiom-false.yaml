@@ -1,0 +1,56 @@
+id: proclus-euclid-post5-proclus-axiom-false
+title: Proclus's Axiom (a line meeting one of two parallels must meet the other)
+  fails in hyperbolic geometry (FALSE)
+statement: "Claim that in the Poincaré upper half-plane model H^2 = {(x, y) :
+  R^2 | y > 0} (where hyperbolic geodesics are vertical rays x = c and upper
+  semicircles (x - c)^2 + y^2 = r^2), whenever two geodesics L and M1 are
+  disjoint (parallel) and a third geodesic M2 intersects M1, M2 must also
+  intersect L."
+kind: yes-no
+date:
+  earliest: 440
+  latest: 485
+  note: Proclus Diadochus (412–485 CE), head of the Neoplatonic Academy in Athens.
+source:
+  text: proclus-in-euclidem
+  author: Proclus Diadochus
+  work: In primum Euclidis Elementorum librum commentarii
+  locus: Postulate V & Prop. XXIX (Friedlein 1873, pp. 191.16–25, 371.24–25; PDF
+    pp. 206, 384)
+  citation: "G. Friedlein (ed.), Procli Diadochi in primum Euclidis Elementorum
+    librum commentarii (Leipzig: Teubner, 1873); cf. G. R. Morrow (tr.),
+    Proclus: A Commentary on the First Book of Euclid's Elements (Princeton,
+    1970)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Counterexample in the Poincaré upper half-plane model (Beltrami 1868
+    / Klein 1871): L is x = 3, M1 is x = 0, M2 is x^2 + y^2 = 1 meeting M1 at
+    (0, 1) while disjoint from L; disproved in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.ProclusPost5_ProclusAxiom_false)."
+  year: 1868
+  note: Proves Postulate V / Proclus's Axiom is independent of neutral geometry.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.ProclusPost5_ProclusAxiom
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.ProclusPost5_ProclusAxiom_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Landmark historical attempted proof of the Parallel Postulate, audited in
+  greek-syriac-hebrew-tier1-audit.md §3A. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Parallel Postulate V (equivalently Proclus's Axiom) is independent of
+    Euclid's other axioms and fails in hyperbolic geometry.
+  note: Proclus tacitly assumed parallel lines stay at bounded distance, which is
+    equivalent to Postulate V itself.

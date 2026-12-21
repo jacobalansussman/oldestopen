@@ -1,0 +1,47 @@
+id: aryabhata-ganitapada-32-33
+title: Kuṭṭaka (pulverizer) algorithm for simultaneous linear congruences
+statement: Given positive integers a_1, a_2 and remainders r_1, r_2 (r_1 >= r_2)
+  such that gcd(a_1, a_2) divides (r_1 - r_2), the Euclidean reciprocal division
+  of a_1 by a_2 and back-substitution along the quotient chain (vallī) computes
+  an integer N satisfying N ≡ r_1 (mod a_1) and N ≡ r_2 (mod a_2). In
+  Parameśvara's worked example (8x ≡ 4 mod 29 and 17x ≡ 7 mod 45, or
+  equivalently N ≡ 10 mod 29 and N ≡ 19 mod 45), the kuṭṭaka yields the exact
+  simultaneous solution.
+kind: find
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verses 32–33 (AB 2.32–2.33)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Extended Euclidean algorithm / Chinese Remainder Theorem (Bézout's
+    identity); verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata32_33_Kuttaka_true).
+  year: 499
+  note: First systematic description of the Indian kuṭṭaka (linear Diophantine
+    solver / CRT) via continued-fraction convergents.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata32_33_Kuttaka
+  resolution: OldestOpen1277.IndianTier1.Aryabhata32_33_Kuttaka_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verses 32 and 33 form a single syntactic unit describing the kuṭṭaka
+  algorithm. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

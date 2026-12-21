@@ -1,0 +1,50 @@
+id: thabit-prop-09-four-doubles-difference
+title: Does d(a + d - 1) = c·((d(a + d) - 1) - (d + c - 1)(b + c - 1)) for four
+  terms a, 2a, 4a, 8a?
+statement: >-
+  For any four positive integers a, b, c, d in continued doubling ratio with a
+  >= 1 (b = 2a, c = 4a, d = 8a),
+
+  d·(a + d - 1) = c·((d·(a + d) - 1) - (d + c - 1)·(b + c - 1)).
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 9, pp. 49-50
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), pp. 49-50. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 9 (Saidan 1977, pp. 49-50)
+    from Propositions 7 and 8; checked in Lean
+    (OldestOpen1277.ThabitAmicable.Prop09FourDoublesDiff_true).
+  year: 900
+  note: Elementary polynomial identity (both sides equal 72·a^2 - 8·a for a >= 1).
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop09FourDoublesDiff
+  resolution: OldestOpen1277.ThabitAmicable.Prop09FourDoublesDiff_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The key algebraic identity applied in Proposition 10 (with a = 2^(n-2), so c =
+  2^n, d = 2^(n+1), d + c - 1 = 3·2^n - 1,
+
+  b + c - 1 = 3·2^(n-1) - 1, and d(a + d) - 1 = 9·2^(2n-1) - 1) to equate the
+  difference A - L = 2^n(s - ht) with
+
+  both the excess of L and the deficiency of A. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

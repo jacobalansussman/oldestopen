@@ -1,0 +1,43 @@
+id: proclus-euclid-def17-thales-diameter
+title: Thales's diameter bisection theorem via reflection involution (Def. XVII)
+statement: Reflection across a diameter, R(x, y) = (x, -y), is a
+  distance-preserving involution (R(R(P)) = P and distSq(R(P), R(Q)) = distSq(P,
+  Q)) mapping the upper semicircle {(x, y) | x^2 + y^2 = r^2 and 0 <= y} onto
+  the lower semicircle {(x, y) | x^2 + y^2 = r^2 and y <= 0}.
+kind: yes-no
+date:
+  earliest: 440
+  latest: 485
+  note: Proclus Diadochus (412–485 CE), head of the Neoplatonic Academy in Athens.
+source:
+  text: proclus-in-euclidem
+  author: Proclus Diadochus
+  work: In primum Euclidis Elementorum librum commentarii
+  locus: Commentary on Book I, Def. XVII (Friedlein 1873, p. 157.10–23; PDF p. 172)
+  citation: "G. Friedlein (ed.), Procli Diadochi in primum Euclidis Elementorum
+    librum commentarii (Leipzig: Teubner, 1873); cf. G. R. Morrow (tr.),
+    Proclus: A Commentary on the First Book of Euclid's Elements (Princeton,
+    1970)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elementary coordinate isometry verification; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef17_ThalesDiameter_true).
+  year: -580
+  note: Proclus preserves Eudemus's attribution of the earliest congruence proof
+    to Thales.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef17_ThalesDiameter
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.ProclusDef17_ThalesDiameter_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from scan of Friedlein 1873, p. 157 (PDF p. 172).
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

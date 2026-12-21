@@ -1,0 +1,45 @@
+id: khwarizmi-div10-sum-squares-plus-diff-54
+title: "Division of 10: Sum of squares plus difference of parts equals 54"
+statement: Divide 10 into two parts x < 10 - x such that x^2 + (10 - x)^2 + ((10
+  - x) - x) = 54. The unique solution with 0 < x < 5 is x = 4 (and 10 - x = 6).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of Miscellaneous Problems, Problem 3 (Musharrafa-Mursi pp. 38-39;
+    Rosen p. 41)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    Miscellaneous Problems, Problem 3 (Musharrafa-Mursi pp. 38-39; Rosen p. 41).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of Miscellaneous Problems, Problem 3
+    (Musharrafa-Mursi pp. 38-39; Rosen p. 41)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumSquaresPlusDiff54_true).
+  year: 820
+  note: Reduces to x^2 + 28 = 11x, factoring as (x - 4)(x - 7) = 0; the
+    requirement that x is the smaller part selects x = 4 (giving parts 4 and 6).
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumSquaresPlusDiff54
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumSquaresPlusDiff54_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notice that the second algebraic root x = 7 makes (10 - x) - x = -4
+  negative, which is why al-Khwarizmi selects only the subtraction root x = 4.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

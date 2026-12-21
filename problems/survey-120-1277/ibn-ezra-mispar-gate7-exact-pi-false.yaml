@@ -1,0 +1,51 @@
+id: ibn-ezra-mispar-gate7-exact-pi-false
+title: Exact circle circumference equals (20*sqrt(2)/9) * d (FALSE)
+statement: Claim that for a circle of diameter 10, the exact circumference
+  equals sqrt(987 + 5/9 + 8/81) = 200 * sqrt(2) / 9 ('neither more nor less'),
+  i.e., pi = 20 * sqrt(2) / 9.
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1150
+  note: Composed c. 1140–1150 CE in Italy/Provence as the earliest Hebrew treatise
+    on Hindu–Arabic positional arithmetic.
+source:
+  text: ibn-ezra-sefer-ha-mispar
+  author: Abraham ibn Ezra
+  work: Sefer ha-Mispar (Book of the Number)
+  locus: Gate VII (Circle Mensuration), Silberberg 1895, pp. 87–88 (PDF pp. 102–103)
+  citation: "M. Silberberg (ed. & trans.), Sefer ha-Mispar: Das Buch der Zahl, ein
+    hebräisch-arithmetisches Werk des R. Abraham ibn Esra (Frankfurt am Main: J.
+    Kauffmann, 1895)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Since pi < 3.1416, pi^2 < 9.87 < 800/81 = (20*sqrt(2)/9)^2 ≈ 9.8765;
+    disproved in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_ExactPi_false).
+  year: 1146
+  note: Although 20*sqrt(2)/9 ≈ 3.142697 lies inside Archimedes' bounds (3 +
+    10/71, 3 + 1/7), it is strictly greater than pi.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_ExactPi
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_ExactPi_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Silberberg (1895), PDF pp. 102–103. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: C = 10 * pi ≈ 31.4159265..., whereas 200*sqrt(2)/9 ≈ 31.426968...
+  note: Ibn Ezra asserted this chord construction gave the circumference 'neither
+    more nor less' (exact).

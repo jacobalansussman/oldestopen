@@ -1,0 +1,48 @@
+id: bhaskara-bijaganita-75-cakravala
+title: The cakravāla (cyclic method) step identity for Pell's equation
+statement: Given integers N, a, b, k (k != 0) satisfying N*a^2 + k = b^2, if an
+  integer m is chosen (via kuṭṭaka) so that k divides (a*m + b), then a' = (a*m
+  + b)/k, b' = (b*m + N*a)/k, and k' = (m^2 - N)/k are ALL integers satisfying
+  N*a'^2 + k' = b'^2 (exact rational/integer identity for any k != 0, and
+  divisibility k | (b*m + N*a) and k | (m^2 - N) whenever gcd(a, k) = 1).
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Vargaprakṛti, verse 75 (BG 75; Colebrooke §83–86)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Jayadeva (c. 1050) / Bhāskara II (1150) cakravāla step identity
+    (algebraic identity N*((am+b)/k)^2 + (m^2-N)/k = ((bm+Na)/k)^2 plus
+    integrality lemma when gcd(a,k)=1; termination proved by Krishnaswami
+    Ayyangar 1929 and Selenius 1975); algebraic step and integrality verified in
+    Lean (OldestOpen1277.IndianTier1.BhaskaraBG75_CakravalaStep_true).
+  year: 1150
+  note: One of the crowning achievements of medieval mathematics—called by Hermann
+    Hankel 'the finest thing achieved in the theory of numbers before Lagrange'.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG75_CakravalaStep
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG75_CakravalaStep_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "We verify both the exact rational identity and the exact integer
+  divisibility: if k | (a*m + b) and N*a^2 + k = b^2 and gcd(a, k) = 1, then k |
+  (b*m + N*a) and k | (m^2 - N)! Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are."

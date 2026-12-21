@@ -1,0 +1,59 @@
+id: iamblichus-alternating-6-8
+title: Do perfect numbers end alternately in 6 and 8?
+statement: >-
+  The perfect numbers in increasing order end alternately in the decimal digits
+  6 and 8 (so the 1st, 3rd, 5th, ...
+
+  end in 6 and the 2nd, 4th, 6th, ... end in 8).
+kind: yes-no
+date:
+  earliest: 280
+  latest: 325
+  note: Composition date of Iamblichus's commentary In Nicomachi arithmeticam
+    introductionem.
+source:
+  text: iamblichus-in-nicomachum
+  author: Iamblichus of Chalcis
+  work: In Nicomachi arithmeticam introductionem
+  locus: Pistelli p. 33, lines 23-25 (Tennulius p. 46)
+  citation: "H. Pistelli (ed.), Iamblichi in Nicomachi arithmeticam introductionem
+    liber (Leipzig: Teubner, 1894), p. 33.23-25. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Refuted by the 5th and 6th perfect numbers (33,550,336 and
+    8,589,869,056), which both end in 6 (first recorded by Ibn Fallus, 13th c.,
+    and in Europe by Cataldi, 1603); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8_false).
+  year: 1603
+  note: Even among even perfect numbers (as Iamblichus defines perfect numbers on
+    pp. 31-32), consecutive even perfect numbers 2^12(2^13 - 1) = 33,550,336 and
+    2^16(2^17 - 1) = 8,589,869,056 both end in 6.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.Alternating6And8_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The terminal digit of 2^(p-1)(2^p - 1) depends on p mod 4 (6 when p ≡ 1 mod 4
+  or p = 2; 8 when p ≡ 3 mod 4), and
+
+  Mersenne prime exponents 2, 3, 5, 7, 13, 17, 19, 31, ... do not alternate mod
+  4. Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: "Every even perfect number ends in 6 or 8, but they do not alternate:
+    the 5th and 6th both end in 6."
+  note: Over-generalization from the first four perfect numbers (6, 28, 496,
+    8128), inherited from Nicomachus I.16.3.

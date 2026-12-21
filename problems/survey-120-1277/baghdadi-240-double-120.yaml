@@ -1,0 +1,43 @@
+id: baghdadi-240-double-120
+title: Does the sum of proper divisors of 120 equal twice 120?
+statement: >-
+  The sum of the proper divisors of 120 equals 240 = 2 · 120 (equivalently,
+  sigma(120) = 3 · 120, making 120 a
+
+  3-perfect / triperfect number).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 8, p. 240
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), p. 240. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated by al-Baghdadi (Saidan 1985, p. 240); direct divisor sum
+    sigma_0(120) = 240; checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.Triperfect120_true).
+  year: 1037
+  note: Elementary computation; 120 is the smallest 3-perfect number.
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.Triperfect120
+  resolution: OldestOpen1277.BaghdadiTakmila.Triperfect120_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Earliest recorded example of a multiply perfect (3-perfect) number (OEIS
+  A005820: 120, 672, 523776, ...). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are."

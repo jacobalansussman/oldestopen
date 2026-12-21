@@ -1,0 +1,50 @@
+id: campanus-six-useless-pairs-impossible
+title: Impossibility of the 6 useless pairs (a:d, a:f, b:c, b:e, c:e, d:f) via
+  scaling invariance
+statement: Under the compound-ratio hypothesis a / b = (c / d) * (e / f), none
+  of the 6 'useless' pairs (a/d, a/f, b/c, b/e, c/e, d/f — those lying on the
+  same side of a*d*f = b*c*e) universally equals any of the 12 compound ratios
+  of the remaining four quantities. For each pair, scaling the two terms by (2,
+  1/2) while keeping the other four equal to 1 preserves a/b = (c/d)*(e/f) while
+  giving pair ratio 4 != 1.
+kind: yes-no
+date:
+  earliest: 1255
+  latest: 1270
+  note: Tractatus de proportione et proportionalitate attributed to Campanus of
+    Novara (fl. c. 1255-1296), edited alongside Jordanus Nemorarius by H. L. L.
+    Busard (1971).
+source:
+  text: campanus-de-proportione
+  author: Campanus of Novara (attributed)
+  work: De proportione et proportionalitate
+  locus: Impossibility of the 6 useless pairs (Busard 1971, Centaurus 15, pp. 219-220)
+  citation: H. L. L. Busard, 'Die Traktate De proportionibus von Jordanus
+    Nemorarius und Campanus', Centaurus 15 (1971), pp. 193-227 (critical Latin
+    edition of Campanus pp. 213-222 from MS Vienna 5277, Florence S. Marco 184,
+    Vat. lat. 3380, Paris BnF lat. 7377B, etc.).
+  witness: MS Vienna 5277 f. 169v
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Thabit ibn Qurra / Campanus, De proportione et proportionalitate
+    (Busard 1971 pp. 219-220); verified in Lean.
+  year: 1260
+  note: Scaling any same-side pair by (2, 1/2) preserves a*d*f = b*c*e while
+    yielding ratio 4 outside the 12 compound ratios (all equal to 1) of the
+    remaining four 1s.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.CampanusSixUselessPairs
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.CampanusSixUselessPairs_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "A gem of medieval mathematical reasoning: Campanus even invokes an
+  explicit pigeonhole argument ('more than 12 choices of h among 12 compound
+  ratios') to rule out case-splitting formulas. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are."

@@ -1,0 +1,44 @@
+id: sunzi-suanjing-3-25
+title: Unknown number leaving remainders 2, 3, 2 mod 3, 5, 7 (物不知數 — Chinese
+  Remainder Theorem)
+statement: The least positive integer x satisfying x ≡ 2 (mod 3), x ≡ 3 (mod 5),
+  and x ≡ 2 (mod 7) is x = 23; moreover 70 ≡ 1 (mod 3), 21 ≡ 1 (mod 5), 15 ≡ 1
+  (mod 7) (each divisible by the other two moduli) yield the general CRT
+  solution (70*r1 + 21*r2 + 15*r3) mod 105.
+kind: find
+date:
+  earliest: 280
+  latest: 470
+  note: Composition of Sunzi suanjing (dated between late 3rd and 5th century CE).
+source:
+  text: sunzi-suanjing
+  author: Sunzi (孫子)
+  work: Sunzi suanjing (孫子算經)
+  locus: Juan 3, Problem 25
+  citation: Sunzi suanjing, Juan 3, Problem 25 (zh.wikisource.org); cf. Lam Lay
+    Yong & Ang Tian Se, Fleeting Footsteps (1992/2004).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct arithmetic verification; cf. Lam & Ang, Fleeting Footsteps
+    (1992); verified in Lean (OldestOpen1277.ChineseTier1.SunziCRT_true).
+  year: 400
+  note: The foundational Chinese Remainder Theorem problem (locus III.25 in the
+    Wikisource text; traditionally cited as III.26 in Qian Baocong's edition).
+    Formalized in full generality in Lean.
+lean:
+  statement: OldestOpen1277.ChineseTier1.SunziCRT
+  resolution: OldestOpen1277.ChineseTier1.SunziCRT_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The foundational Chinese Remainder Theorem problem (locus III.25 in the
+  Wikisource text; traditionally cited as III.26 in Qian Baocong's edition).
+  Formalized in full generality in Lean. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

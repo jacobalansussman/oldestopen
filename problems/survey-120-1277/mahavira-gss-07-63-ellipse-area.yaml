@@ -1,0 +1,51 @@
+id: mahavira-gss-07-63-ellipse-area
+title: Minutely accurate area of an ellipse equals (b/4)*sqrt(4*a^2 + 6*b^2) (FALSE)
+statement: Claim that the exact area of an ellipse with major diameter a > 0 and
+  minor diameter b > 0 equals (b / 4) * sqrt(4 * a^2 + 6 * b^2) (matching the
+  true ellipse area (pi / 4) * a * b).
+kind: yes-no
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter VII (Measurement of Areas), verses 63–64 (Raṅgācārya 1912, p. 201)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: At a = b = 2 (a circle of radius 1), Mahāvīra's formula yields
+    sqrt(10) != pi; disproved in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_63_EllipseArea_false).
+  year: -225
+  note: Exact ellipse area (pi/4)*a*b was already proved by Archimedes (On Conoids
+    and Spheroids Prop. 4).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_63_EllipseArea
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_63_EllipseArea_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the earliest Indian attempts to give an algebraic formula for the
+  perimeter and area of an ellipse (āyatavṛtta). Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Area = (pi / 4) * a * b.
+  note: Mahāvīra generalized A = (d/4)*C from the circle (with pi = sqrt(10)) to
+    the ellipse using minor diameter b.

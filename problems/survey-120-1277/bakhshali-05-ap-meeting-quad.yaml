@@ -1,0 +1,44 @@
+id: bakhshali-05-ap-meeting-quad
+title: Meeting of a uniform traveler and an arithmetically accelerating traveler
+statement: A traveler moving at constant speed D with head start T is overtaken
+  by an AP traveler (first day a, daily increment d) at time t iff D*T + D*t =
+  ((t - 1)*d/2 + a)*t, equivalent to d*t^2 - (2*(D - a) + d)*t = 2*D*T. In Kaye
+  §85 Ex. (i) (D = 5, T = 6, a = 3, d = 4), the unique positive solution is t =
+  5 days (total distance 55).
+kind: find
+date:
+  earliest: 200
+  latest: 750
+  note: Radiocarbon dating places the birch-bark folios across the 3rd–10th c. CE,
+    with mathematical strata c. 200–750 CE.
+source:
+  text: bakhshali-manuscript
+  author: Anonymous (Bakhshālī Manuscript)
+  work: Bakhshālī Manuscript
+  locus: Section C (Kaye 1927, Part I, §85 Ex. i, p. 45)
+  citation: "Anonymous, Bakhshālī Manuscript (birch-bark Sanskrit codex, c.
+    3rd–8th c. CE), ed. & tr. G. R. Kaye, The Bakhshālī Manuscript: A Study in
+    Mediaeval Mathematics, Parts I–II (Calcutta, 1927) & Part III (Delhi, 1933)
+    (scans/indian/bakhshali-manuscript/kaye_1927_bakhshali_parts1_2.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bakhshālī Manuscript; Kaye (1927, §85, p. 45)
+  year: 750
+  note: For D=5, T=6, a=3, d=4, 4t^2 - 8t - 60 = 4(t - 5)(t + 3) = 0 gives unique
+    positive t = 5.
+lean:
+  statement: OldestOpen1277.Wave7Classics.Bakhshali05_APMeetingQuad
+  resolution: OldestOpen1277.Wave7Classics.Bakhshali05_APMeetingQuad_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Exact problem whose non-square discriminant variants motivated the
+  Bakhshālī square-root rule. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

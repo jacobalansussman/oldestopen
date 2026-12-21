@@ -1,0 +1,43 @@
+id: brahmagupta-bss-12-22
+title: Base segments (āvādhā) and altitude of a triangle from its three sides
+statement: In a triangle with base c > 0 and lateral sides a, b, if the altitude
+  h divides the base into segments p, q with p + q = c and a^2 - p^2 = h^2 = b^2
+  - q^2, then p = (c + (a^2 - b^2)/c)/2, q = (c - (a^2 - b^2)/c)/2, and h^2 =
+  a^2 - p^2 = b^2 - q^2.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 22 (BSS 12.22; Colebrooke §22)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elimination of h^2 from a^2 - p^2 = b^2 - (c - p)^2; verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_22_TriangleSegments_true).
+  year: 628
+  note: Standard Indian altitude-projection theorem, restated in Bhāskara II
+    Līlāvatī 165–166.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_22_TriangleSegments
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_22_TriangleSegments_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Works even for obtuse triangles with signed segments (a fact later
+  highlighted by Bhāskara II in Līlāvatī 168). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

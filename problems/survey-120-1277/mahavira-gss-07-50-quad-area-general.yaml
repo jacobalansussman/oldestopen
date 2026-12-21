@@ -1,0 +1,55 @@
+id: mahavira-gss-07-50-quad-area-general
+title: Brahmagupta's area formula applied unconditionally to all quadrilaterals
+  (FALSE)
+statement: Claim that the exact area of any convex quadrilateral with sides a,
+  b, c, d and semiperimeter s = (a+b+c+d)/2 equals sqrt((s-a)*(s-b)*(s-c)*(s-d))
+  regardless of angles (in particular, for every rhombus of side a > 0 and angle
+  theta in (0, pi), its area a^2 * sin(theta) equals a^2).
+kind: yes-no
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter VII (Measurement of Areas), verse 50 (Raṅgācārya 1912, p. 198)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Counterexample: a unit rhombus with interior angle pi/6 has sides
+    1,1,1,1 and area sin(pi/6) = 1/2 != 1 (critiqued by Bhāskara II, Līlāvatī
+    §169); disproved in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_50_QuadAreaGeneral_false)\
+    ."
+  year: 1150
+  note: Brahmagupta's formula holds iff the quadrilateral is cyclic; for general
+    quadrilaterals Bretschneider's formula subtracts a*b*c*d*cos^2((A+C)/2).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_50_QuadAreaGeneral
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira07_50_QuadAreaGeneral_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Same conceptual omission as Brahmagupta BSS 12.21, explicitly noted by
+  Raṅgācārya (p. 198 fn. 50). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Area = sqrt((s-a)(s-b)(s-c)(s-d) - abcd*cos^2((A+C)/2)), requiring
+    cyclicity for the pure side-length formula.
+  note: Like Brahmagupta before him, Mahāvīra states the formula without the
+    cyclic restriction; Bhāskara II famously lambasted this omission.

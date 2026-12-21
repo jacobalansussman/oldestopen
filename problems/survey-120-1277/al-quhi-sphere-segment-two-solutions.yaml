@@ -1,0 +1,47 @@
+id: al-quhi-sphere-segment-two-solutions
+title: Two-segment vs. one-segment classification at c = 2 (full-sphere threshold)
+statement: "Letting t = h/r ∈ (0, 2] and K = c² = 8 / (t (3 - t)²): (1) for
+  every segment larger than a hemisphere (1 ≤ t ≤ 2), 2 ≤ t(3 - t)² ≤ 4 with
+  minimum at the full sphere t = 2 (K = 4); (2) when 2 < K ≤ 4 (√2 < c ≤ 2),
+  there exist two spherical segments, one smaller (t₁ ∈ (0, 1)) and one larger
+  (t₂ ∈ (1, 2]) than a hemisphere; (3) when K > 4 (c > 2), no segment with t ∈
+  [1, 2] exists and there is a unique segment smaller than a hemisphere (t ∈ (0,
+  1))."
+kind: classification
+date:
+  earliest: 975
+  latest: 1000
+  note: Composed by al-Qūhī in late 10th-century Baghdad.
+source:
+  text: al-quhi-paraboloid-archimedes
+  author: Abū Sahl Wayjan ibn Rustam al-Qūhī (al-Kūhī)
+  work: Fī mā zāda min al-ashkāl fī amr al-maqāla al-thāniya (Filling a Lacuna in
+    Book II of Archimedes)
+  locus: Complete classification of cases (Berggren 1996, pp. 151–154, 176–185)
+  citation: J. L. Berggren, 'Al-Kūhī's "Filling a Lacuna in Book II of Archimedes"
+    in the Version of Naṣīr al-Dīn al-Ṭūsī', Centaurus 38 (1996), pp. 140–207
+  witness: Naṣīr al-Dīn al-Ṭūsī's redaction edited and translated by J. L.
+    Berggren (Centaurus 38, 1996)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: J. L. Berggren, 'Al-Kūhī's "Filling a Lacuna in Book II of Archimedes"
+    in the Version of Naṣīr al-Dīn al-Ṭūsī', Centaurus 38 (1996), pp. 140–207
+  year: 985
+  note: Established by al-Qūhī through conic-intersection analysis; formalized in
+    Lean via monotonicity on (0, 1) and intermediate_value_Icc.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlQuhiSphereSegmentClassification
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlQuhiSphereSegmentClassification_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Captures the full three-regime bifurcation (K < 2 impossible, K = 2
+  hemisphere, 2 < K ≤ 4 two solutions, K > 4 unique cap smaller than
+  hemisphere). Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

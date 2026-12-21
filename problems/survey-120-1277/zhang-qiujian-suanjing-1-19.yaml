@@ -1,0 +1,54 @@
+id: zhang-qiujian-suanjing-1-19
+title: Inscribed square beam cut from a 21-cun round log (overestimate 15 cun
+  critiqued by Li Chunfeng)
+statement: Using the crude approximation sqrt(2) ≈ 7/5, Zhang computes square
+  side 21 × 5 / 7 = 15 cun; however 15^2 + 15^2 = 450 > 441 = 21^2, so a 15-cun
+  square does NOT fit inside a 21-cun circle (as Li Chunfeng explicitly notes in
+  his Tang commentary, giving sqrt(220.5) ≈ 14 21/25 cun).
+kind: find
+date:
+  earliest: 468
+  latest: 486
+  note: Composition of Zhang Qiujian suanjing (Northern Wei, c. 468–486 CE).
+source:
+  text: zhang-qiujian-suanjing
+  author: Zhang Qiujian (張丘建)
+  work: Zhang Qiujian suanjing (張丘建算經 / 張邱建算經)
+  locus: Juan 1, Problem 19
+  citation: Zhang Qiujian, Zhang Qiujian suanjing (Siku Quanshu edition 張邱建算經,
+    zh.wikisource.org), Juan 1, Problem 19; cf. Qian Baocong (錢寶琮), Suanjing
+    shishu (1963).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Zhang Qiujian, Zhang Qiujian suanjing (c. 468–486 CE); cf. Qian
+    Baocong (錢寶琮), Suanjing shishu (1963). Verified in Lean
+    (OldestOpen1277.ChineseWave2.ZhangTimberSquare1_19_false).
+  year: 1963
+  note: "Using 5/7 > 1/sqrt(2) overestimates the inscribed square side: 2 × 15^2 =
+    450 > 441 = 21^2, already corrected by Li Chunfeng's Tang commentary.
+    Disproved in Lean."
+lean:
+  statement: OldestOpen1277.ChineseWave2.ZhangTimberSquare1_19
+  resolution: OldestOpen1277.ChineseWave2.ZhangTimberSquare1_19_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Using 5/7 > 1/sqrt(2) overestimates the inscribed square side: 2 × 15^2
+  = 450 > 441 = 21^2, already corrected by Li Chunfeng's Tang commentary.
+  Disproved in Lean. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: sqrt(220.5) ≈ 14.849 cun (Li Chunfeng gives 14 21/25 = 14.84 cun)
+  note: Uses 5/7 > 1/sqrt(2), producing a square whose diagonal 15*sqrt(2) ≈ 21.21
+    exceeds the 21-cun diameter.

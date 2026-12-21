@@ -1,0 +1,42 @@
+id: khwarizmi-hr-05-duplatio-mediatio
+title: Correctness of halving-and-doubling (mediatio & duplatio) binary multiplication
+statement: The medieval algorismus operations of doubling (duplatio) and halving
+  (mediatio) satisfy a * (2 * b) = (2 * a) * b and a * (2 * b + 1) = (2 * a) * b
+  + a, so recursive halving-and-doubling computes exact multiplication a * b for
+  all natural numbers a, b.
+kind: yes-no
+date:
+  earliest: 820
+  latest: 835
+  note: al-Khwārizmī wrote his treatise on Hindu-Arabic decimal reckoning in
+    Baghdad c. 825 CE; survives via 12th-century Latin Dixit Algorizmi.
+source:
+  text: al-khwarizmi-hindu-reckoning
+  author: Muḥammad ibn Mūsā al-Khwārizmī
+  work: Kitāb al-ḥisāb al-Hindī (Dixit Algorizmi)
+  locus: Sections 3 & 8 (Folkerts & Kunitzsch 1997, duplatio & mediatio)
+  citation: "Muḥammad ibn Mūsā al-Khwārizmī, Kitāb al-ḥisāb al-Hindī / Dixit
+    Algorizmi (c. 825 CE), ed., tr. & comm. Menso Folkerts & Paul Kunitzsch, Die
+    älteste lateinische Schrift über das indische Rechnen nach al-Ḫwārizmī
+    (Munich: Bayerische Akademie der Wissenschaften, 1997) ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: al-Khwārizmī (c. 825 CE); Folkerts & Kunitzsch (1997)
+  year: 825
+  note: Strong induction on b proving khwMul a b = a * b.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.Khwarizmi05_DuplatioMediatio
+  resolution: OldestOpen1277.Wave8GreekIslamic.Khwarizmi05_DuplatioMediatio_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Formalizes the classic duplatio-mediatio arithmetic treated as distinct
+  basic operations in medieval algorismus. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

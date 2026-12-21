@@ -1,0 +1,45 @@
+id: campanus-03-15-horn-angle
+title: "Campanus III.15 & X.1 addendum: horn angle is strictly smaller than
+  every positive rectilinear angle"
+statement: "For every positive rectilinear slope eps > 0, there exists x ∈ (0,
+  1) (indeed every 0 < x < min(1, 2*eps/(1 + eps^2))) such that the unit circle
+  lies strictly below the ray y = eps * x near the tangency point (0, 0): 1 -
+  sqrt(1 - x^2) < eps * x."
+kind: yes-no
+date:
+  earliest: 1255
+  latest: 1259
+  note: Campanus of Novara completed his influential Latin edition and original
+    mathematical commentary on Euclid's Elements c. 1255–1259 CE.
+source:
+  text: campanus-euclid-elements
+  author: Campanus of Novara
+  work: Edition and Commentary on Euclid's Elements
+  locus: Book III, Prop. 15 & Book X, Prop. 1, Campani additio (Hervagius 1546,
+    III.15 & X.1)
+  citation: "Campanus of Novara, Euclidis Megarensis... Elementorum Geometricorum
+    libri XV (c. 1255–1259 CE), ed. Johann Herwagen (Basel: Hervagius, 1546)
+    (scans/europe-latin/campanus-euclid-elements/hervagius_1546_euclid_campanus\
+    .pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid III.16; Campanus of Novara, III.15 & X.1 addenda (c. 1255–1259)
+  year: 1259
+  note: Choosing x = min(1/2, eps / (1 + eps^2)) gives x > 0, x < 1, eps*x < 1,
+    and (1 - eps*x)^2 < 1 - x^2.
+lean:
+  statement: OldestOpen1277.Wave7Classics.Campanus_III15_HornAngle
+  resolution: OldestOpen1277.Wave7Classics.Campanus_III15_HornAngle_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Analytic formalization of Campanus's celebrated non-Archimedean
+  horn-angle order property. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

@@ -1,0 +1,45 @@
+id: ptolemy-opt-07-book5-air-water-quadratic
+title: Ptolemy's Book V air-to-water refraction table follows exact constant
+  second differences
+statement: "Ptolemy's eight recorded air-to-water refraction angles at i = 10°,
+  20°, 30°, 40°, 50°, 60°, 70°, 80° (r = 8°, 15.5°, 22.5°, 29°, 35°, 40.5°,
+  45.5°, 50°) agree identically with the quadratic rule r(i) = (33/40) * i -
+  (1/400) * i^2, whose second difference across every 10° step is constant: r(i
+  + 20) - 2*r(i + 10) + r(i) = -1/2."
+kind: yes-no
+date:
+  earliest: 150
+  latest: 170
+  note: Claudius Ptolemy composed the Optics in Alexandria c. 150–170 CE
+    (preserved in Books II–V via Eugenius of Sicily's 12th-century Latin
+    translation from Arabic).
+source:
+  text: ptolemy-optics
+  author: Claudius Ptolemy
+  work: Optics (Optika), Books III–V
+  locus: Optics V.8–11 (Smith 1996, pp. 44–45)
+  citation: "A. M. Smith (trans.), Ptolemy's Theory of Visual Perception: An
+    English Translation of the Optics, TAPS 86.2 (Philadelphia: APS, 1996); PDF
+    on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Claudius Ptolemy, Optics V.8–11 (c. 160 CE; Govi 1885; Smith 1996, pp. 44–45)
+  year: 160
+  note: Verified identically on all 8 tabulated values and algebraically for
+    arbitrary i.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt07_AirWaterQuadratic
+  resolution: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt07_AirWaterQuadratic_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous example of Babylonian-style constant second differences applied to
+  experimental physics. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

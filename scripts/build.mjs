@@ -395,6 +395,9 @@ const TRADITION = {
   roman: 'Roman',
   chinese: 'Chinese',
   indian: 'Indian',
+  islamic: 'Islamic',
+  europe: 'European',
+  byzantine: 'Byzantine',
   other: 'Other',
 };
 const KIND = {
@@ -452,7 +455,11 @@ const ERAS = [
   ['300–100 BCE', (y) => y >= -300 && y < -100],
   ['100–1 BCE', (y) => y >= -100 && y < 0],
   [`1–${SCOPE_LIMIT} CE`, (y) => y >= 1 && y <= SCOPE_LIMIT],
-  [`Extending past ${SCOPE_LIMIT} CE`, (y) => y > SCOPE_LIMIT],
+  ['121–500 CE (Late Antiquity)', (y) => y > SCOPE_LIMIT && y <= 500],
+  ['501–800 CE (Early Medieval)', (y) => y > 500 && y <= 800],
+  ['801–1000 CE (Islamic Golden Age & Contemporaries)', (y) => y > 800 && y <= 1000],
+  [`1001–${SECOND_SURVEY_LIMIT} CE (High Medieval through Ibn al-Khawwām)`, (y) => y > 1000 && y <= SECOND_SURVEY_LIMIT],
+  [`After ${SECOND_SURVEY_LIMIT} CE`, (y) => y > SECOND_SURVEY_LIMIT],
 ];
 const row = (c) => {
   const rawUnit = c.contents?.item_unit ?? '';
@@ -472,9 +479,10 @@ const row = (c) => {
 const sources = `
 <section>
   <h1>Sources</h1>
-  <p>This catalog lists every known mathematical text from all cultures up to and including Nicomachus of Gerasa
-  (c. 100 CE). Texts are grouped into three tiers—published, known but unpublished, and known but lost—and collapsed
-  by date range, ordered oldest first by latest plausible date of composition.</p>
+  <p>This catalog lists mathematical texts across all cultures from our completed ancient survey (up to and including
+  Nicomachus of Gerasa, c.&nbsp;100&nbsp;CE) and our second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE
+  (through Ibn al-Khawwām). Texts are grouped into three tiers—published, known but unpublished, and known but lost—and
+  collapsed by date range, ordered oldest first by latest plausible date of composition.</p>
   <p class="catalog-controls"><button class="toggle-all" type="button">Expand all</button></p>
 </section>
 ${TIERS.map(([name, f]) => {
@@ -536,11 +544,12 @@ function renderSchoolStats(s, schoolProblems) {
   return pills.join('');
 }
 
+const ancientCatalog = catalog.filter((c) => !c._file.startsWith('catalog/survey-120-1277/'));
 const eraMeta = schoolsData?.eras ?? [];
 const allSchools = schoolsData?.schools ?? [];
 const schoolsByEra = new Map(eraMeta.map((e) => [e.id, []]));
 for (const s of allSchools) {
-  const texts = s.match ? catalog.filter((c) => matchSchool(c, s.match)).sort(byDate) : [];
+  const texts = s.match ? ancientCatalog.filter((c) => matchSchool(c, s.match)).sort(byDate) : [];
   const textIds = new Set(texts.map((t) => t.id));
   const linked = s.match
     ? problems.filter((p) => p.source?.text && textIds.has(p.source.text))
@@ -555,7 +564,7 @@ for (const s of allSchools) {
 const schoolTabsHtml = eraMeta.map((e, i) => {
   const list = schoolsByEra.get(e.id) ?? [];
   const sub = e.subtitle_mode === 'catalog'
-    ? `${fmtNum(catalog.length)} cataloged texts · ${list.length} traditions`
+    ? `${fmtNum(ancientCatalog.length)} cataloged texts · ${list.length} traditions`
     : (e.subtitle ?? '');
   return `<button class="era-tab" id="tab-${esc(e.id)}" role="tab" type="button" data-era="${esc(e.id)}" aria-selected="${i === 0 ? 'true' : 'false'}" aria-controls="panel-${esc(e.id)}">
       <span class="et-kicker">${esc(e.kicker)}</span>

@@ -1,0 +1,43 @@
+id: ibn-ezra-ehad-07-planetary-conjunctions
+title: "Planetary conjunction counts among the 7 planets: sum_{k=2}^7 C(7, k) = 120"
+statement: The numbers of k-fold conjunctions among the 7 classical planets for
+  k = 2, 3, 4, 5, 6, 7 are C(7, 2) = 21, C(7, 3) = 35, C(7, 4) = 35, C(7, 5) =
+  21, C(7, 6) = 7, and C(7, 7) = 1, summing to 2^7 - 1 - 7 = 120 total
+  conjunctions.
+kind: find
+date:
+  earliest: 1140
+  latest: 1155
+  note: Abraham ibn Ezra's treatise on the arithmetic and geometric properties of
+    the nine digits 1–9 (c. 1140–1155 CE).
+source:
+  text: ibn-ezra-sefer-ha-ehad
+  author: Abraham ibn Ezra
+  work: Sefer ha-Eḥad (Book of the One)
+  locus: Digit 7 (Pinsker & Goldhardt 1867, pp. 60–62; PDF pp. 71–73)
+  citation: "S. Pinsker & M. A. Goldhardt (eds.), Sefer ha-Eḥad ʻal teshaʻ
+    ha-misparim ha-peshuṭim (Odessa: L. Nitzsche & A. Zederboim, 1867; Harvard
+    HathiTrust hvd.hwtvjg)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct binomial computation (and 2^7 - 1 - 7 = 120); verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad07_PlanetaryConjunctions_true).
+  year: 1150
+  note: Famous medieval Hebrew combinatorial calculation (repeated by Ibn Ezra in
+    Sefer ha-Olam).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad07_PlanetaryConjunctions
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraEhad07_PlanetaryConjunctions_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the earliest European/Hebrew treatments of binomial coefficients
+  C(n, k) and their sum. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

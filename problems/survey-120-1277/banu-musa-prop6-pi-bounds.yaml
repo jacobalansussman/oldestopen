@@ -1,0 +1,46 @@
+id: banu-musa-prop6-pi-bounds
+title: Archimedean numerical bounds 3 + 10/71 < π < 3 + 1/7 (Prop. VI)
+statement: The ratio π of the circumference of a circle to its diameter lies
+  strictly between 3 + 10/71 and 3 + 1/7.
+kind: find
+date:
+  earliest: 835
+  latest: 870
+  note: Composed in 9th-century Baghdad by the Banū Mūsā.
+source:
+  text: banu-musa-measurement-figures
+  author: Banū Mūsā (Muḥammad, Aḥmad, and al-Ḥasan ibn Mūsā ibn Shākir)
+  work: Kitāb maʿrifat misāḥat al-ashkāl al-basīṭa wa-al-kuriyya (Verba Filiorum)
+  locus: Proposition VI (Curtze 1885, pp. 125–133, summary pp. 161–162)
+  citation: M. Curtze, 'Verba filiorum Moysi, filii Sekir, id est Maumeti, Hameti
+    et Hasen. Der Liber trium fratrum de Geometria', Nova Acta der Ksl.
+    Leop.-Carol. Deutschen Akademie der Naturforscher 49 (1885), pp. 105–167
+  witness: Gerard of Cremona's 12th-century Latin translation (MS Basel F.II.33,
+    Thorn, Paris) edited in Curtze (1885); Arabic original revised by Naṣīr
+    al-Dīn al-Ṭūsī
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: M. Curtze, 'Verba filiorum Moysi, filii Sekir, id est Maumeti, Hameti
+    et Hasen. Der Liber trium fratrum de Geometria', Nova Acta der Ksl.
+    Leop.-Carol. Deutschen Akademie der Naturforscher 49 (1885), pp. 105–167
+  year: 850
+  note: Derived following Archimedes's 96-gon method via Eutocius; the Banū Mūsā
+    emphasize that the method yields arbitrarily tight approximations.
+    Formalized in Lean using Mathlib's Real.pi_gt_d4 and Real.pi_lt_d4.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.BanuMusaProp6PiBounds
+  resolution: OldestOpen1277.Wave7IslamicGeometry.BanuMusaProp6PiBounds_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notable for explicitly stating that 3 + 10/71 and 3 + 1/7 are bounds
+  rather than exact values and that the inscribed/circumscribed polygon
+  procedure can be pushed to any desired precision. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

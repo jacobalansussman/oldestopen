@@ -1,0 +1,43 @@
+id: mahavira-gss-03-75-unit-frac-geom
+title: Unit-fraction decomposition of 1 into n >= 2 terms via powers of 3
+statement: For every integer n >= 2, the unit-fraction sum 1/2 + sum_{k=1}^{n-2}
+  (1 / 3^k) + 1 / (2 * 3^(n - 2)) equals 1. For n = 5, 1/2 + 1/3 + 1/9 + 1/27 +
+  1/54 = 1.
+kind: yes-no
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter III (Fractions), verses 75–76 (Raṅgācārya 1912, pp. 54–55)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n (using 1/(2*3^m) = 1/3^(m+1) + 1/(2*3^(m+1))); verified
+    in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira03_75_UnitFracGeom_true).
+  year: 850
+  note: Constructive algorithm giving n distinct unit fractions summing to 1 for
+    every n >= 3 (and 1/2 + 1/2 = 1 for n = 2).
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira03_75_UnitFracGeom
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira03_75_UnitFracGeom_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Part of Mahāvīra's rich kalāsavarṇa chapter on Egyptian-fraction
+  decompositions; purely constructive with no Erdős–Straus-type universal
+  conjecture. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

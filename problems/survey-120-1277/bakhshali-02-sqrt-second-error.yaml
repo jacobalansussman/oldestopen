@@ -1,0 +1,44 @@
+id: bakhshali-02-sqrt-second-error
+title: Bakhshālī second square-root approximation and exact quartic error identity
+statement: For any real A != 0 and b with r1 = A + b / (2A) != 0, the second
+  Bakhshālī square-root approximation r2 = r1 - (b / (2A))^2 / (2 * r1)
+  satisfies the exact quartic error identity r2^2 = (A^2 + b) + ((b / (2A))^2 /
+  (2 * r1))^2; whenever A > 0, r1 > 0, b != 0, it strictly improves r1 (r2 < r1)
+  while remaining an upper bound (A^2 + b < r2^2).
+kind: yes-no
+date:
+  earliest: 200
+  latest: 750
+  note: Radiocarbon dating places the birch-bark folios across the 3rd–10th c. CE,
+    with mathematical strata c. 200–750 CE.
+source:
+  text: bakhshali-manuscript
+  author: Anonymous (Bakhshālī Manuscript)
+  work: Bakhshālī Manuscript
+  locus: Section C (Kaye 1927, Part I, §85, pp. 45–46)
+  citation: "Anonymous, Bakhshālī Manuscript (birch-bark Sanskrit codex, c.
+    3rd–8th c. CE), ed. & tr. G. R. Kaye, The Bakhshālī Manuscript: A Study in
+    Mediaeval Mathematics, Parts I–II (Calcutta, 1927) & Part III (Delhi, 1933)
+    (scans/indian/bakhshali-manuscript/kaye_1927_bakhshali_parts1_2.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bakhshālī Manuscript; Kaye (1927, Part I, p. 45)
+  year: 750
+  note: Since r1^2 = (A^2 + b) + e1, (r1 - e1/(2*r1))^2 = r1^2 - e1 +
+    (e1/(2*r1))^2 = (A^2 + b) + (e1/(2*r1))^2.
+lean:
+  statement: OldestOpen1277.Wave7Classics.Bakhshali02_SqrtSecondError
+  resolution: OldestOpen1277.Wave7Classics.Bakhshali02_SqrtSecondError_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Equivalent to two steps of Newton's method starting from A, achieving
+  quartic convergence. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

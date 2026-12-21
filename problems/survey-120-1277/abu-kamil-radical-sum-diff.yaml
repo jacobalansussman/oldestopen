@@ -1,0 +1,44 @@
+id: abu-kamil-radical-sum-diff
+title: General addition and subtraction formulas for quadratic radicals
+statement: For all real numbers a >= b >= 0, sqrt(a) + sqrt(b) = sqrt(a + b +
+  2*sqrt(a*b)) and sqrt(a) - sqrt(b) = sqrt(a + b - 2*sqrt(a*b)). In Abu Kamil's
+  worked examples, sqrt(18) - sqrt(8) = sqrt(2), sqrt(10) + sqrt(2) = sqrt(12 +
+  2*sqrt(20)), and sqrt(10) - sqrt(2) = sqrt(12 - 2*sqrt(20)).
+kind: yes-no
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: Section on radicals, Karpinski 1914 p. 45
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Karpinski 1914 p. 45); verified in Lean.
+  year: 900
+  note: Direct squaring of both sides, using sqrt(a) >= sqrt(b) >= 0 for the
+    difference formula.
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilRadicalSumDiff
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilRadicalSumDiff_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the earliest systematic algebraic treatments of irrational numbers
+  as genuine algebraic objects, directly transmitting to Fibonacci's Liber
+  Abaci. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

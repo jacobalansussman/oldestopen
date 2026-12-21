@@ -1,0 +1,48 @@
+id: abu-al-wafa-3x3-center-and-corners
+title: In every 3x3 normal magic square, the sum is 15, the center is 5, and all
+  corners are even
+statement: In every normal 3x3 magic square filled with 1..9, the magic sum is
+  15, the central cell must be 5, and all four corner cells must be even numbers
+  ({2, 4, 6, 8}).
+kind: yes-no
+date:
+  earliest: 970
+  latest: 998
+  note: Composition date of Abu al-Wafa' al-Buzjani's treatise on magic squares
+    (he died in 998 CE in Baghdad).
+source:
+  text: abu-al-wafa-magic-squares
+  author: Abu al-Wafa' Muhammad ibn Muhammad al-Buzjani
+  work: Fi tartib al-'adad al-wafq fi al-murabba'at (On the Arrangement of Magic
+    Numbers in Squares)
+  locus: B.3(i)-(ii) (trans. pp. 210-211, Arabic pp. 337-338)
+  citation: "J. Sesiano, Magic Squares in the Tenth Century: Two Arabic Treatises
+    by Antaki and Buzjani (Springer, 2017), Text B (English translation and
+    critical Arabic edition). B.3(i)-(ii) (trans. pp. 210-211, Arabic pp.
+    337-338)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved/constructed by Abu al-Wafa' al-Buzjani (B.3(i)-(ii) (trans. pp.
+    210-211, Arabic pp. 337-338)); Sesiano (2017); verified in Lean
+    (OldestOpen1277.IslamicTier1.AbuAlWafa3x3CenterAndCorners_true).
+  year: 998
+  note: Proved by Abu al-Wafa' in B.3 via parity/case analysis on 9; formalized in
+    Lean by summing the 4 lines through the center (3*e = 15) and showing 9
+    cannot lie in a corner (forcing the two corners adjacent to 9 to be {2, 4}
+    and their opposite corners to be {8, 6}).
+lean:
+  statement: OldestOpen1277.IslamicTier1.AbuAlWafa3x3CenterAndCorners
+  resolution: OldestOpen1277.IslamicTier1.AbuAlWafa3x3CenterAndCorners_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Remarkable 10th-century deductive uniqueness/structure proof for 3x3
+  magic squares. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

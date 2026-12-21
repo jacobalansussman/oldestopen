@@ -1,0 +1,43 @@
+id: khayyam-eq03-pure-cube-two-parabolas
+title: "Equation 3 (x^3 = a): unique positive root via intersection of two parabolas"
+statement: "For every real a > 0, there exists a unique positive real x
+  satisfying x^3 = a, and it is realized by a first-quadrant intersection (x, y)
+  (x, y > 0) of the two parabolas x^2 = y and y^2 = a*x (giving two mean
+  proportionals 1 : x = x : y = y : a)."
+kind: construction
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Simple equation 3 (x^3 = a), Woepcke 1851 French pp. 29, 32
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Menaechmus (c. 350 BCE); Omar Khayyam, Algebra Eq. 3 (Woepcke 1851 pp.
+    29, 32); verified in Lean.
+  year: 1074
+  note: Existence via intermediate value theorem on [0, a + 1], uniqueness via
+    strict monotonicity of x^3, and direct witness y = x^2.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq03PureCube
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq03PureCube_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The single non-reducible simple cubic among Khayyam's 6 simple equations.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,48 @@
+id: jordanus-vii-57
+title: Constructing an odd abundant number divisible by a given odd number
+statement: For every odd positive integer a, there exists an odd abundant number
+  n divisible by a (so 1/a is an aliquot part of n).
+kind: find
+date:
+  earliest: 1215
+  latest: 1235
+  note: Composition date of Jordanus de Nemore's De elementis arithmetice artis
+    (preserved in Lefèvre d'Étaples's 1496/1514 editions and Busard's 1991
+    critical edition).
+source:
+  text: jordanus-de-elementis-arithmetice
+  author: Jordanus de Nemore
+  work: De elementis arithmetice artis (Arithmetica)
+  locus: Book VII, Prop. 57 (Lefèvre 1496/1514)
+  citation: "J. Faber Stapulensis (Jacques Lefèvre d'Étaples), ed., In hoc opere
+    contenta: Arithmetica decem libris demonstrata (Paris, 1496; 2nd ed. 1514,
+    PDF pp. 46–48); cf. H. L. L. Busard (Stuttgart, 1991)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Jordanus de Nemore, De elementis arithmetice artis, Book VII (ed.
+    Lefèvre 1496/1514; ed. Busard 1991); machine-checked in Lean
+    (OldestOpen1277.JordanusBook7.Prop57_true).
+  year: 1496
+  note: "Lefèvre notes 'Hoc videtur supponere aliquem imparem esse abundantem:
+    quod et verum est' and multiplies an odd abundant seed by odd factors
+    starting at a (giving 45045 = 5*7*9*11*13 for a = 5). Multiplying 45045 by a
+    (or taking 45045 when a = 1) proves existence for every odd a by VII.55."
+lean:
+  statement: OldestOpen1277.JordanusBook7.Prop57
+  resolution: OldestOpen1277.JordanusBook7.Prop57_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Lefèvre notes 'Hoc videtur supponere aliquem imparem esse abundantem:
+  quod et verum est' and multiplies an odd abundant seed by odd factors starting
+  at a (giving 45045 = 5*7*9*11*13 for a = 5). Multiplying 45045 by a (or taking
+  45045 when a = 1) proves existence for every odd a by VII.55. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are."

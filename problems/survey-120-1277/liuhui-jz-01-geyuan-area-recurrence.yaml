@@ -1,0 +1,42 @@
+id: liuhui-jz-01-geyuan-area-recurrence
+title: Area of the inscribed 2n-gon from the n-gon side length
+statement: For an inscribed regular n-gon of side s_n in a circle of radius R,
+  the area of the inscribed 2n-gon equals n * (s_n / 2) * R (composed of 2n
+  congruent triangles of base R and altitude s_n / 2). For Liu Hui's starting
+  hexagon (n = 6, R = 10, s_6 = 10), the inscribed dodecagon has exact area 300.
+kind: yes-no
+date:
+  earliest: 263
+  latest: 263
+  note: Liu Hui completed his Commentary on the Nine Chapters in 263 CE (Cao Wei
+    dynasty).
+source:
+  text: liu-hui-jiuzhang-suanshu-zhu
+  author: Liu Hui (劉徽)
+  work: Jiuzhang suanshu zhu (九章算術注)
+  locus: Juan 1 (Fangtian), Commentary on Circle Area (L497–505)
+  citation: Liu Hui (劉徽), Jiuzhang suanshu zhu (九章算術注, 263 CE), Sibu Congkan /
+    Weiboxie critical UTF-8 edition
+    (raw/chinese/liu-hui-jiuzhang-suanshu-zhu/jiuzhang-suanshu-zhu-sibu-congkan.txt).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liu Hui, Jiuzhang suanshu zhu (263 CE), Juan 1 Fangtian
+  year: 263
+  note: Decomposing the 2n-gon into n kites with perpendicular diagonals R and s_n
+    gives area n * (R * s_n / 2); for n=6, R=s=10, area = 300.
+lean:
+  statement: OldestOpen1277.Wave6Classics.LiuHui01_GeyuanAreaRecurrence
+  resolution: OldestOpen1277.Wave6Classics.LiuHui01_GeyuanAreaRecurrence_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key area identity allowing Liu Hui to compute A_192 directly from s_96
+  without finding s_192. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

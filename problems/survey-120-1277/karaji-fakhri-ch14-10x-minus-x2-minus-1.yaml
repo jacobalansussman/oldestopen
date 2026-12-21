@@ -1,0 +1,45 @@
+id: karaji-fakhri-ch14-10x-minus-x2-minus-1
+title: "Chapter XIV istiqra' impossibility: 10x - (x^2 + 1) is never a rational
+  square"
+statement: There do not exist rational numbers x, y such that 10*x - (x^2 + 1) =
+  y^2 (equivalently, (x - 5)^2 + y^2 = 24 has no rational solution).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1020
+  note: Dedicated to the Buyid vizier Fakhr al-Mulk (in office 1011-1016 CE);
+    traditionally dated c. 1000-1020 CE.
+source:
+  text: al-karaji-fakhri
+  author: Abu Bakr al-Karaji
+  work: al-Fakhri fi sina'at al-jabr wa-l-muqabala
+  locus: Ch. XIV (Istiqra' / indeterminate analysis), Woepcke 1853 p. 74; cf.
+    Saidan 1986 p. 168
+  citation: "A. S. Saidan (ed.), History of Algebra in Medieval Islam, Part 1:
+    Study built upon al-Fakhri of al-Karaji (Kuwait, 1986); F. Woepcke, Extrait
+    du Fakhri, traite d'algebre par Abou Bekr Mohammed ben Alhacan Alkarkhi
+    (Paris: Imprimerie Imperiale, 1853)."
+  witness: MS Paris BnF ar. 2459 (reads 'one dirham'); Saidan MS reads 'two dirhams'
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Modular descent modulo 3 on a^2 + b^2 = 24*d^2 (24 = 3*8, -1 is a
+    non-residue mod 3); verified in Lean.
+  year: 1853
+  note: Al-Karaji states the impossibility without proof; cleared-denominator
+    descent mod 3 resolves it completely.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KarajiCh14Impossible1
+  resolution: OldestOpen1277.IslamicWave4.KarajiCh14Impossible1_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First of al-Karaji's three famous examples of supposedly unsolvable
+  quadratic Diophantine forms in Chapter XIV of al-Fakhri. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

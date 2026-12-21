@@ -1,0 +1,46 @@
+id: khayyam-eq19-cube-squares-roots-eq-num
+title: "Equation 19 (x^3 + cx^2 + bx = a): unique positive root via circle and
+  hyperbola"
+statement: For all reals a, b, c > 0, x^3 + c*x^2 + b*x = a has a unique
+  positive real root x > 0 ('no variety of cases and none of its problems is
+  impossible'). Moreover, for 0 < x < a/b, any intersection (x, y) of Khayyam's
+  circle y^2 = (x + c)*(a/b - x) and hyperbola x*y = sqrt(b)*(a/b - x) satisfies
+  x^3 + c*x^2 + b*x = a.
+kind: construction
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: First quadrinomial cubic (Eq. 19), Woepcke 1851 Arabic p. 29, French pp.
+    46-47
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra Eq. 19 (Woepcke 1851 Arabic p. 29, French pp.
+    46-47); verified in Lean.
+  year: 1074
+  note: Existence via IVT on [0, a + 1], uniqueness via strict monotonicity, and
+    algebraic elimination of y and (a/b - x) > 0.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq19CubeSquaresRoots
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq19CubeSquaresRoots_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First of Khayyam's seven quadrinomial cubics, demonstrating his general
+  circle-hyperbola construction method. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

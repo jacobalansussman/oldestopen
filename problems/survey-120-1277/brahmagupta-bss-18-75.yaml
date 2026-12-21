@@ -1,0 +1,48 @@
+id: brahmagupta-bss-18-75
+title: Brahmagupta's Pell equation challenges for N = 92 and N = 83
+statement: Find positive integers x, y solving the Pell equations 92*x^2 + 1 =
+  y^2 and 83*x^2 + 1 = y^2. By bhāvanā composition (BSS 18.64–65), the
+  fundamental solutions are (x, y) = (120, 1151) for N = 92 (92 * 120^2 + 1 =
+  1151^2) and (x, y) = (9, 82) for N = 83 (83 * 9^2 + 1 = 82^2).
+kind: find
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verse 75 (BSS 18.75; Colebrooke §67)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Brahmagupta BSS 18.64–65 and Pṛthūdakasvāmin's commentary (Colebrooke
+    1817, p. 364): for N = 92, start from 92*1^2 + 8 = 10^2 -> compose to (20,
+    192; 64) -> divide by 8 to (5/2, 24; 1) -> self-compose to (120, 1151; 1);
+    for N = 83, start from 83*1^2 - 2 = 9^2 -> self-compose to (18, 164; 4) ->
+    divide by 2 to (9, 82; 1). Verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_75_Pell92_83_true)."
+  year: 628
+  note: The oldest recorded nontrivial Pell-equation challenges with complete
+    solutions via composition.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_75_Pell92_83
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_75_Pell92_83_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Both (120, 1151) and (9, 82) are in fact the minimal positive integer
+  solutions to 92*x^2 + 1 = y^2 and 83*x^2 + 1 = y^2 respectively. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

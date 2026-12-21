@@ -1,0 +1,43 @@
+id: fibonacci-pg-regular-octagon-area
+title: Area of an inscribed regular octagon via diameter and inscribed square side
+statement: A regular octagon inscribed in a circle of diameter d = 2*r (r > 0)
+  has inscribed-square chord s4 = r*sqrt(2) and exact area d * s4 =
+  2*sqrt(2)*r^2 = 8 * (1/2) * r^2 * sin(pi/4). For Fibonacci's worked circle of
+  diameter 8 (r = 4), this yields 16*sqrt(8) = 32*sqrt(2).
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Dist. III p. 111 & Dist. VI p. 168 (Boncompagni 1862 Vol. II)
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. III & VI (Boncompagni 1862 pp.
+    111, 168); verified in Lean.
+  year: 1220
+  note: Exact equality 8 * (1/2) * r^2 * sin(pi/4) = 2*sqrt(2)*r^2 =
+    (2*r)*(r*sqrt(2)).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularOctagonArea
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularOctagonArea_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Clean geometric area formula linking the regular octagon directly to the
+  inscribed square. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

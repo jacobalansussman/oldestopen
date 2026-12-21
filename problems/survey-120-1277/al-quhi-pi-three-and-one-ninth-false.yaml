@@ -1,0 +1,52 @@
+id: al-quhi-pi-three-and-one-ninth-false
+title: Al-Qūhī's false claim that π = 3 + 1/9
+statement: The ratio π of the circumference of a circle to its diameter equals 3
+  + 1/9 = 28/9.
+kind: find
+date:
+  earliest: 985
+  latest: 1000
+  note: Proposed by al-Qūhī in his treatise On the Ratio of Circumference to
+    Diameter (c. 990 CE).
+source:
+  text: al-quhi-paraboloid-archimedes
+  author: Abū Sahl Wayjan ibn Rustam al-Qūhī (al-Kūhī)
+  work: Risāla fī istikhrāj nisbat al-quṭr ilā al-muḥīṭ (On the Ratio of Diameter
+    to Circumference)
+  locus: Main claim (Rashed 2012, Vol. 1; cf. Berggren & Van Brummelen)
+  citation: R. Rashed, Founding Figures and Commentators in Arabic Mathematics
+    (Vol. 1), Routledge, 2012
+  witness: Arabic manuscripts edited in Rashed (2012), Vol. 1
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Archimedes, Measurement of a Circle (c. 250 BCE); refuted immediately
+    by 3 + 10/71 < π
+  year: -250
+  note: "False: 3 + 1/9 = 3.111... is strictly smaller than Archimedes's lower
+    bound 3 + 10/71 = 3.1408... < π. Formalized in Lean via Real.pi_gt_d4."
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlQuhiPiThreeAndOneNinth
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlQuhiPiThreeAndOneNinth_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "One of the most famous historical errors by a first-rank classical
+  geometer: al-Qūhī deduced π = 3 + 1/9 from a false assumption on the center of
+  gravity of a semicircular arc. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: Al-Qūhī assumed by analogy with rectilinear/parabolic figures that the
+    center of gravity of a semicircular arc lies at 3/7 of the radius, which
+    yielded π = 28/9 ≈ 3.1111, contradicting Archimedes's lower bound 223/71 ≈
+    3.1408 < π.

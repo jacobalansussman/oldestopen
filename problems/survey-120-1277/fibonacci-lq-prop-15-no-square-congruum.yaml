@@ -1,0 +1,59 @@
+id: fibonacci-lq-prop-15-no-square-congruum
+title: Can a square number ever be a congruum (equivalently, is 1 a congruent number)?
+statement: >-
+  (a) For any positive integers a < b with a + b even, (a + b) / (b - a) != b /
+  a (equivalently, a(a + b) != b(b - a)).
+
+  (b) No positive square integer can be a congruum: there do not exist positive
+  integers x, y, z, w with
+
+  y^2 - w^2 = x^2 and y^2 + w^2 = z^2 (equivalently, no right triangle with
+  rational sides has square rational area).
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 15, Boncompagni pp. 271-272
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 271-272; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    15.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Part (a) proved by Fibonacci (1225, Boncompagni pp. 271-272; checked
+    in Lean as LQProp15RatioNeq_true); part (b) (no square is a congruum,
+    equivalently 1 is not a congruent number / Fermat's right triangle theorem)
+    proved by Pierre de Fermat by infinite descent (c. 1659, published 1670 in
+    Observations on Diophantus, Obs. 45).
+  year: 1659
+  note: Part (a) is proved directly in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp15RatioNeq_true); part (b)
+    is Fermat's right-triangle theorem (equivalent to Fermat's Last Theorem for
+    exponent 4, settled 1659).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp15RatioNeq
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp15RatioNeq_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  One of the most famous theorems asserted in Liber quadratorum: Fibonacci
+  correctly states that no square can be a
+
+  congruum (1 is not a congruent number), though his argument from part (a) has
+  a gap filled four centuries later by
+
+  Fermat's method of infinite descent. Both part (a) and part (b) are settled
+  true. Extracted during the 120-1277 CE survey (single pass). The source words
+  are not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

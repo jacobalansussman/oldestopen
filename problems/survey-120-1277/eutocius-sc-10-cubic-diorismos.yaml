@@ -1,0 +1,45 @@
+id: eutocius-sc-10-cubic-diorismos
+title: "Archimedes's cubic diorismos: maximum of x^2 (c - x) on [0, c] is (4/27)
+  c^3 at x = (2/3) c"
+statement: For any c > 0 and x ∈ [0, c], Archimedes's cubic expression satisfies
+  x^2 * (c - x) <= (4 / 27) * c^3, with equality if and only if x = (2 / 3) * c.
+  Hence x^2 * (c - x) = a has a root in [0, c] only when a <= (4/27) c^3.
+kind: yes-no
+date:
+  earliest: 510
+  latest: 540
+  note: Eutocius of Ascalon composed his commentaries on Archimedes in the early
+    6th century CE (dedicated to Ammonius and Isidore of Miletus).
+source:
+  text: eutocius-commentary-archimedes-sphere-cylinder
+  author: Eutocius of Ascalon (preserving Archimedes's lost Appendix to SC II.4)
+  work: Commentary on Archimedes' On the Sphere and Cylinder
+  locus: In SC II.4, Archimedes's Cubic Diorismos (Heiberg III, pp. 132–148)
+  citation: "Eutocius of Ascalon, Commentarii in libros De sphaera et cylindro (c.
+    510–540 CE), ed. J. L. Heiberg, Archimedis opera omnia cum commentariis
+    Eutocii, Vol. III (Leipzig: Teubner, 1915); First1KGreek TEI XML
+    (raw/greek-byzantine/eutocius-commentary-archimedes-sphere-cylinder/tlg4072\
+    .tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Archimedes (lost appendix to SC II.4) discovered and preserved by
+    Eutocius (c. 520 CE)
+  year: -225
+  note: (4/27) c^3 - x^2(c - x) = (1/27)(3x - 2c)^2 (3x + c) >= 0, vanishing iff
+    3x = 2c.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.EutociusSC10_CubicDiorismos
+  resolution: OldestOpen1277.Wave8GreekIslamic.EutociusSC10_CubicDiorismos_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the crowning gems of ancient Greek algebra, rediscovered by
+  Eutocius in an old Doric parchment. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

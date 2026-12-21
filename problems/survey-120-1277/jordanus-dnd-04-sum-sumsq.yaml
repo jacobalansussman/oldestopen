@@ -1,0 +1,41 @@
+id: jordanus-dnd-04-sum-sumsq
+title: Given the sum and sum of squares of two numbers, both are determined
+  (Prop. I.4)
+statement: If x + y = s and x^2 + y^2 = q, then (x - y)^2 = 2*q - s^2. In
+  Jordanus's example (s = 10, q = 58), (x - y)^2 = 16, giving x = 7 and y = 3.
+kind: find
+date:
+  earliest: 1220
+  latest: 1235
+  note: Jordanus de Nemore flourished c. 1220–1235 CE; De numeris datis is the
+    landmark medieval European treatise of symbolic algebra.
+source:
+  text: jordanus-de-numeris-datis
+  author: Jordanus de Nemore
+  work: De numeris datis
+  locus: Book I, Prop. 4 (Treutlein 1879, §4, p. 136; PDF p. 349)
+  citation: "P. Treutlein (ed.), 'Der Traktat des Jordanus Nemorarius De numeris
+    datis', Abhandlungen zur Geschichte der Mathematik, Heft 2 (Leipzig:
+    Teubner, 1879), pp. 125–166."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Identity (x - y)^2 = 2*(x^2 + y^2) - (x + y)^2; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND04_SumSumSq_true).
+  year: 1225
+  note: Parallelogram identity used to reduce to Prop. I.1.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND04_SumSumSq
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND04_SumSumSq_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Treutlein (1879) p. 136. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

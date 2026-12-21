@@ -1,0 +1,43 @@
+id: bhaskara-bijaganita-122
+title: Cubic equation x^3 + 12x = 6x^2 + 35 solved by completing the cube
+statement: Find the real number x such that x^3 + 12*x = 6*x^2 + 35. Subtracting
+  6*x^2 + 8 from both sides transforms the equation into (x - 2)^3 = 27 = 3^3,
+  yielding the unique real solution x = 5.
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Madhyamāharaṇa, verse 122 (BG 122; Colebrooke §137)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita (Colebrooke 1817, p. 215): x^3 - 6x^2 + 12x -
+    35 = (x - 2)^3 - 27 = (x - 5)*((x - 1/2)^2 + 27/4); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG122_Cubic_true)."
+  year: 1150
+  note: Demonstrates completing the cube for a solvable depressed-shift cubic
+    equation.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG122_Cubic
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG122_Cubic_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Proved in Lean as an exact biconditional over R: x^3 + 12*x = 6*x^2 + 35
+  <-> x = 5. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."

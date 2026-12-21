@@ -1,0 +1,49 @@
+id: khayyam-eq14-cube-plus-num-eq-roots
+title: "Equation 14 (x^3 + a = bx): complete discriminant classification 4b^3
+  <=> 27a^2 and parabola-hyperbola construction"
+statement: "For all reals a, b > 0, the equation x^3 + a = b*x satisfies: (1) if
+  4*b^3 < 27*a^2, there is no positive root (impossible case); (2) if 4*b^3 =
+  27*a^2, there is a unique positive root x = sqrt(b/3); (3) if 4*b^3 > 27*a^2,
+  there are two distinct positive roots 0 < x1 < x2; (4) any first-quadrant
+  intersection (x, y) of Khayyam's parabola x^2 = sqrt(b)*y and hyperbola y^2 =
+  x*(x - a/b) satisfies x^3 + a = b*x."
+kind: classification
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Second irreducible trinomial cubic (Eq. 14), Woepcke 1851 Arabic pp.
+    21-23, French pp. 34-36
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra Eq. 14 (geometric trichotomy, 1074); exact
+    discriminant 4b^3 >= 27a^2 proved via factorization around x0 = sqrt(b/3)
+    and IVT in Lean.
+  year: 1074
+  note: Uses the algebraic identity x^3 - b*x + 2*x0^3 = (x - x0)^2*(x + 2*x0) at
+    x0 = sqrt(b/3).
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq14CubePlusNumEqRoots
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq14CubePlusNumEqRoots_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key casus irreducibilis trinomial cubic; Khayyam characterizes the 0, 1
+  (tangency), and 2 positive root regimes geometrically. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

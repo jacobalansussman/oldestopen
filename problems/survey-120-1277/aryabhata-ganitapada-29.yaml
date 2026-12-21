@@ -1,0 +1,44 @@
+id: aryabhata-ganitapada-29
+title: Recovering a total sum from the partial sums omitting each term
+statement: "Given n >= 2 quantities x_1, ..., x_n with total sum S = sum_{i=1}^n
+  x_i, if each partial sum omitting one quantity (S - x_i) is known, then the
+  sum of all n partial sums divided by (n - 1) equals S: (sum_{i=1}^n (S - x_i))
+  / (n - 1) = S."
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 29 (AB 2.29)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Linear summation identity sum_{i=1}^n (S - x_i) = n*S - S = (n - 1)*S;
+    verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata29_SumFromOmissions_true).
+  year: 499
+  note: Directly solves the classical 'Bloom of Thymaridas' / omitted-term linear
+    system.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata29_SumFromOmissions
+  resolution: OldestOpen1277.IndianTier1.Aryabhata29_SumFromOmissions_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Once S is found, each individual term is x_i = S - (S - x_i). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

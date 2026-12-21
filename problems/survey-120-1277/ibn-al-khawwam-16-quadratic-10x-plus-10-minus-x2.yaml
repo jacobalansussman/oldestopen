@@ -1,0 +1,46 @@
+id: ibn-al-khawwam-16-quadratic-10x-plus-10-minus-x2
+title: "Ibn al-Khawwam #16: Can 10x + 10 - x^2 be a rational square?"
+statement: There do not exist positive rational numbers x and y such that 10*x +
+  10 - x^2 = y^2, since completing the square gives (x - 5)^2 + y^2 = 35, which
+  has no rational solution modulo 7.
+kind: yes-no
+date:
+  earliest: 1277
+  latest: 1277
+  note: Completed in Sha'ban 675 AH (January 1277 CE) in Isfahan.
+source:
+  text: ibn-al-khawwam-fawaid
+  author: Ibn al-Khawwam al-Baghdadi
+  work: al-Fawa'id al-Baha'iyya fi al-qawa'id al-hisabiyya
+  locus: Closing chapter (unsolved problems), Problem 16 (Fazlioglu 1995, Appendix
+    2, p. 124)
+  citation: Ihsan Fazlioglu, 'Ibn el-Havvam (ol. 724/1324), Eserleri ve el-Fevaid
+    el-Bahaiyye fi el-Kavaid el-Hisabiyye'deki Cozumsuz Problemler Bahsi',
+    Osmanli Bilimi Arastirmalari 1 (1995), pp. 69-127, Appendix 2 critical
+    Arabic text collated from ten manuscripts. Our translation. Closing chapter
+    (unsolved problems), Problem 16 (Fazlioglu 1995, Appendix 2, p. 124).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Sum-of-two-squares obstruction modulo 7 (a^2 + b^2 = 35*d^2 has no
+    nonzero integer solution); cf. Tomov (2026, section 4.1); verified in Lean
+    (OldestOpen1277.IslamicTier1.IbnAlKhawwam16Quadratic10xPlus10MinusX2_true).
+  year: 2026
+  note: Squares mod 7 are {0, 1, 2, 4}, so 7 | (a^2 + b^2) forces 7 | a and 7 | b,
+    hence 7 | d, yielding infinite descent on d.
+lean:
+  statement: OldestOpen1277.IslamicTier1.IbnAlKhawwam16Quadratic10xPlus10MinusX2
+  resolution: OldestOpen1277.IslamicTier1.IbnAlKhawwam16Quadratic10xPlus10MinusX2_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Sixteenth of Ibn al-Khawwam's 33 unsolved problems. Reversing the
+  subtraction (x^2 - 10x - 10 = y^2) admits x = 11, y = 1. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

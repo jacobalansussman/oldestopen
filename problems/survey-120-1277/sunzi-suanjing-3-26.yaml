@@ -1,0 +1,54 @@
+id: sunzi-suanjing-3-26
+title: Beasts and birds with 76 heads and 46 feet (textually corrupted problem)
+statement: As written in the transmitted text, beasts have 6 heads and 4 feet
+  and birds have 2 heads and 2 feet, with 76 heads and 46 feet; the stated
+  answer (8 beasts, 7 birds) yields 6*8 + 2*7 = 62 != 76 heads (though 4*8 + 2*7
+  = 46 feet), and indeed 6a + 2b = 76, 4a + 2b = 46 has no nonnegative integer
+  solution (a = 15, b = -7).
+kind: find
+date:
+  earliest: 280
+  latest: 470
+  note: Composition of Sunzi suanjing (dated between late 3rd and 5th century CE).
+source:
+  text: sunzi-suanjing
+  author: Sunzi (孫子)
+  work: Sunzi suanjing (孫子算經)
+  locus: Juan 3, Problem 26
+  citation: Sunzi suanjing, Juan 3, Problem 26 (zh.wikisource.org); cf. Lam Lay
+    Yong & Ang Tian Se, Fleeting Footsteps (1992/2004).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct arithmetic verification; cf. Lam & Ang, Fleeting Footsteps
+    (1992); verified in Lean
+    (OldestOpen1277.ChineseTier1.SunziBeastsBirdsAsWritten_false).
+  year: 400
+  note: "Classic textual corruption: '禽，二首二足' (2 heads, 2 feet) was corrupted from
+    '禽，四首二足' (4 heads, 2 feet), under which 6*8 + 4*7 = 76 and 4*8 + 2*7 = 46
+    and Sunzi's formula (2F - H)/2 = 8 works."
+lean:
+  statement: OldestOpen1277.ChineseTier1.SunziBeastsBirdsAsWritten
+  resolution: OldestOpen1277.ChineseTier1.SunziBeastsBirdsAsWritten_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Classic textual corruption: '禽，二首二足' (2 heads, 2 feet) was corrupted
+  from '禽，四首二足' (4 heads, 2 feet), under which 6*8 + 4*7 = 76 and 4*8 + 2*7 = 46
+  and Sunzi's formula (2F - H)/2 = 8 works. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: copying
+  origin: transmission
+  propagated: false
+  expected: 4 heads per bird ('禽，四首二足'), giving 6*8 + 4*7 = 76 heads and 4*8 + 2*7
+    = 46 feet
+  note: The procedure '(2*F - H)/2 = (92 - 76)/2 = 8' assumes 4-headed birds,
+    confirming a scribal error in the problem statement.

@@ -1,0 +1,47 @@
+id: thabit-prop-05-classification-2n-p
+title: How is 2^n·p classified as perfect, abundant, or deficient for an odd prime p?
+statement: >-
+  Let n >= 1 and let p be an odd prime, and let S = 2^(n+1) - 1 be the sum 1 + 2
+  + ... + 2^n. Then the sum of
+
+  proper divisors of 2^n·p is 2^n·p + S - p. Consequently, 2^n·p is perfect if p
+  = S, abundant with excess S - p if
+
+  p < S, and deficient with deficiency p - S if p > S.
+kind: classification
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 5, pp. 40-42
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), pp. 40-42. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 5 (Saidan 1977, pp. 40-42);
+    checked in Lean (OldestOpen1277.ThabitAmicable.Prop05Classification_true).
+  year: 900
+  note: Follows from sigma(2^n·p) = (2^(n+1) - 1)(p + 1), whence sigma_0(2^n·p) +
+    p = 2^n·p + (2^(n+1) - 1).
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop05Classification
+  resolution: OldestOpen1277.ThabitAmicable.Prop05Classification_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Applied in Proposition 10 to the larger member A = 2^n·s of the amicable
+  pair, which is deficient by s - (2^(n+1) - 1). Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,52 @@
+id: liu-hui-haidao-07
+title: Depth of a clear pool containing a white stone (望清淵白石)
+statement: From the bank, a lower carpenter's square of gou = 3 chi sights the
+  water's edge at w_lo = 4.5 chi and a submerged white stone at s_lo = 2.4 chi;
+  an upper square sep = 4 chi directly above sights the water's edge at w_hi = 4
+  chi and the stone at s_hi = 2.2 chi. By the double-difference formula
+  (ignoring refraction), the water depth is (((w_lo - w_hi)*s_hi - (s_lo -
+  s_hi)*w_hi) * sep) / ((w_lo - w_hi)*(s_lo - s_hi)) = 12 chi (= 1 zhang 2 chi).
+kind: find
+date:
+  earliest: 263
+  latest: 263
+  note: Appended as Chongcha (重差) to Liu Hui's 263 CE commentary on the Nine
+    Chapters.
+source:
+  text: liu-hui-haidao-suanjing
+  author: Liu Hui (劉徽)
+  work: Haidao suanjing (海島算經)
+  locus: Problem 7
+  citation: Liu Hui, Haidao suanjing (Siku Quanshu edition with Li Chunfeng
+    commentary, zh.wikisource.org), Problem 7; cf. Frank Swetz, The Sea Island
+    Mathematical Manual (1992).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liu Hui's chongcha procedure (263 CE) and Li Chunfeng's commentary
+    (656 CE); Frank Swetz, The Sea Island Mathematical Manual (1992); verified
+    in Lean (OldestOpen1277.ChineseTier1.Haidao07_true).
+  year: 263
+  note: Exact straight-line geometric double-difference formula (assuming straight
+    sightlines without optical refraction). Note that the text also gives a
+    second method (w_lo - s_lo)*sep / ((w_lo - w_hi) + (s_lo - s_hi)) =
+    2.1*4/0.7 = 12 chi, which agrees numerically here by coincidence rather than
+    as a general algebraic identity.
+lean:
+  statement: OldestOpen1277.ChineseTier1.Haidao07
+  resolution: OldestOpen1277.ChineseTier1.Haidao07_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Exact straight-line geometric double-difference formula (assuming
+  straight sightlines without optical refraction). Note that the text also gives
+  a second method (w_lo - s_lo)*sep / ((w_lo - w_hi) + (s_lo - s_hi)) =
+  2.1*4/0.7 = 12 chi, which agrees numerically here by coincidence rather than
+  as a general algebraic identity. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

@@ -1,0 +1,43 @@
+id: abu-kamil-direct-square-type2
+title: Direct formula for x^2 in the composite quadratic x^2 + n = bx
+statement: For any positive reals b, n and real x satisfying x^2 + n = b*x, x^2
+  = b^2/2 - n - sqrt(b^4/4 - n*b^2) or x^2 = b^2/2 - n + sqrt(b^4/4 - n*b^2). In
+  Abu Kamil's worked example x^2 + 21 = 10*x, this gives x^2 = 29 - 20 = 9 or
+  x^2 = 29 + 20 = 49.
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: Second composite type, Paris MS lat. 7377A ff. 73r-74r; Karpinski 1914
+    pp. 42-43
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A, ff. 73r-74r
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Karpinski 1914 pp. 42-43); verified in Lean.
+  year: 900
+  note: Follows from (b*x - b^2/2)^2 = b^4/4 - n*b^2 and x^2 = b*x - n.
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilDirectSquareType2
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilDirectSquareType2_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Handles both branches of the two-root quadratic directly in terms of the
+  square x^2. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

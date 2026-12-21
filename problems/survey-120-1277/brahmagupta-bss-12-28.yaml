@@ -1,0 +1,46 @@
+id: brahmagupta-bss-12-28
+title: Brahmagupta's formulas for the diagonals of a cyclic quadrilateral
+statement: For a cyclic quadrilateral with consecutive sides a, b, c, d > 0
+  (opposite pairs (a, c) and (b, d)) and diagonals p, q > 0 satisfying Ptolemy's
+  relation p*q = a*c + b*d and the ratio p/q = (a*d + b*c)/(a*b + c*d), the
+  diagonals are p = sqrt((a*c + b*d)*(a*d + b*c)/(a*b + c*d)) and q = sqrt((a*c
+  + b*d)*(a*b + c*d)/(a*d + b*c)).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 28 (BSS 12.28; Colebrooke §28)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ptolemy's first and second theorems for cyclic quadrilaterals (p*q =
+    a*c + b*d and p/q = (a*d + b*c)/(a*b + c*d)); verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_28_CyclicQuadDiagonals_true).
+  year: 628
+  note: First explicit closed-form formulas for the diagonals of a cyclic
+    quadrilateral in terms of its four sides alone.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_28_CyclicQuadDiagonals
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_28_CyclicQuadDiagonals_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Later quoted verbatim by Bhāskara II in Līlāvatī 188, alongside his
+  critique of applying it to non-cyclic quadrilaterals. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

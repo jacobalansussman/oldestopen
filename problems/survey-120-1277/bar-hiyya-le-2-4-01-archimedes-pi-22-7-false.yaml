@@ -1,0 +1,55 @@
+id: bar-hiyya-le-2-4-01-archimedes-pi-22-7-false
+title: Exact circle circumference C = (22/7) d and area A = (11/14) d^2 (false)
+statement: Liber Embadorum Ch. II Pt. 4 §§1–2 computes the circumference of a
+  circle as (22/7) * d and its area as d^2 - (1/7 + 1/14) * d^2 = (11/14) * d^2
+  (illustrated on d = 14 -> C = 44, A = 154). As an exact identity for Euclidean
+  circles this claims pi = 22/7, which is false since pi < 3.1416 < 22/7.
+kind: yes-no
+date:
+  earliest: 1116
+  latest: 1116
+  note: Abraham bar Ḥiyya wrote the Ḥibbur ha-Meshiḥah in Barcelona c. 1116 CE;
+    Plato of Tivoli translated it into Latin as Liber Embadorum in 1145 CE.
+source:
+  text: abraham-bar-hiyya-hibbur-ha-meshihah
+  author: Abraham bar Ḥiyya (Savasorda)
+  work: Ḥibbur ha-Meshiḥah ve-ha-Tishboret (Liber Embadorum)
+  locus: Ch. II, Pt. 4, §§1–3 (Curtze 1902, pp. 96–98)
+  citation: "Abraham bar Ḥiyya (Savasorda), Ḥibbur ha-Meshiḥah ve-ha-Tishboret
+    (1116 CE), Plato of Tivoli's 1145 Latin translation Liber Embadorum, ed. &
+    tr. Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter
+    und der Renaissance, I (Leipzig: Teubner, 1902), pp. 1–183
+    (scans/hebrew-syriac-armenian-other/abraham-bar-hiyya-hibbur-ha-meshihah/cu\
+    rtze_1902_liber_embadorum_latin.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Archimedes, Measurement of a Circle Prop. 3 (c. 250 BCE): 3 + 10/71 <
+    pi < 3 + 1/7"
+  year: -250
+  note: Real.pi < 3.1416 < 22/7, so Real.pi != 22/7 and (11/14) d^2 != (pi/4) d^2
+    for d > 0.
+lean:
+  statement: OldestOpen1277.Wave5Classics.BarHiyya_2_4_01_Pi22_7
+  resolution: OldestOpen1277.Wave5Classics.BarHiyya_2_4_01_Pi22_7_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Documents both the surveying approximation (22/7) and its exact
+  refutation against pi. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: C = pi * d and A = (pi / 4) * d^2 with pi < 22/7
+  note: Standard Archimedean upper bound 22/7 treated as a practical surveying
+    rule; in §3 Bar Hiyya notes that astronomers use the finer approximation 3 +
+    8/60 + 30/3600 = 377/120.

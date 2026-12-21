@@ -1,0 +1,44 @@
+id: fibonacci-pg-pyramid-frustum-volume
+title: "Volume of a truncated pyramid (frustum): V = (h/3)(A + B + sqrt(AB))"
+statement: Removing a similar top pyramid of height h_top and base area B > 0
+  from a pyramid of height H = h + h_top and base area A > B (with h_top *
+  sqrt(A) = H * sqrt(B)) yields frustum volume V = (1/3)*A*H - (1/3)*B*h_top =
+  (h/3) * (A + B + sqrt(A*B)). In Fibonacci's worked 13-14-15 example (A = 84, B
+  = 21, H = 24, h = 12), V = (12/3)*(84 + 21 + 42) = 588.
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio VI, Pars secunda, Boncompagni 1862 Vol. II, pp. 174-175
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Heron, Metrica II.8; Fibonacci, Practica geometriae Dist. VI
+    (Boncompagni 1862 pp. 174-175); verified in Lean.
+  year: 1220
+  note: Proved via difference of cubes (sqrt(A)^3 - sqrt(B)^3) / (sqrt(A) -
+    sqrt(B)) = A + B + sqrt(A*B).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGPyramidFrustum
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGPyramidFrustum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classic ancient-to-medieval frustum theorem, proved in full generality by
+  Fibonacci for arbitrary polygonal bases. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

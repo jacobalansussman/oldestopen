@@ -1,0 +1,42 @@
+id: eutocius-circ-02-angle-bisector-step
+title: Euclid VI.3 angle-bisector recurrence used at every polygon doubling
+statement: If positive reals ZE, EG, ZH, HG satisfy the angle-bisector
+  proportion ZE / EG = ZH / HG with ZG = ZH + HG, then (ZE + EG) / ZG = EG / HG
+  (Eutocius's componendo + alternando doubling step).
+kind: yes-no
+date:
+  earliest: 510
+  latest: 540
+  note: Eutocius of Ascalon composed his commentaries on Archimedes in the early
+    6th century CE (dedicated to Ammonius and Isidore of Miletus).
+source:
+  text: eutocius-commentary-archimedes-circle
+  author: Eutocius of Ascalon
+  work: Commentary on Archimedes' Measurement of a Circle
+  locus: In Dim. Circ. Prop. 3 (Heiberg III, p. 234; XML @5600)
+  citation: "Eutocius of Ascalon, Commentarii in Dimensionem circuli (c. 510–540
+    CE), ed. J. L. Heiberg, Archimedis opera omnia cum commentariis Eutocii,
+    Vol. III (Leipzig: Teubner, 1915); First1KGreek TEI XML
+    (raw/greek-byzantine/eutocius-commentary-archimedes-circle/tlg4072.tlg002.1\
+    st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid VI.3; Eutocius, In Dim. Circ. Prop. 3
+  year: 520
+  note: Direct field manipulation in ℝ.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.EutociusCirc02_AngleBisectorStep
+  resolution: OldestOpen1277.Wave8GreekIslamic.EutociusCirc02_AngleBisectorStep_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Core algebraic step applied four times (6 -> 12 -> 24 -> 48 -> 96) for
+  both circumscribed and inscribed polygons. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

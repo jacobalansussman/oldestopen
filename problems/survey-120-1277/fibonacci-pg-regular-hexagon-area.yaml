@@ -1,0 +1,41 @@
+id: fibonacci-pg-regular-hexagon-area
+title: Area of an inscribed regular hexagon via diameter and equilateral chord
+statement: A regular hexagon of side r > 0 inscribed in a circle of diameter d =
+  2*r has equilateral chord c6 = r*sqrt(3), and its area equals d * (3/4) * c6 =
+  (3/4) * d * c6 = (3*sqrt(3)/2) * r^2 = 6 * ((sqrt(3)/4) * r^2).
+kind: find
+date:
+  earliest: 1220
+  latest: 1221
+  note: Fibonacci (Leonardo of Pisa) completed the Practica geometriae in
+    1220/1221 CE.
+source:
+  text: fibonacci-practica-geometriae
+  author: Fibonacci (Leonardo of Pisa)
+  work: Practica geometriae
+  locus: Distinctio VI, Boncompagni 1862 Vol. II, p. 168
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II: Practica
+    geometriae ed opuscoli (Rome: Tipografia delle Scienze Matematiche e
+    Fisiche, 1862), pp. 1-224."
+  witness: Boncompagni 1862 edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Fibonacci, Practica geometriae Dist. VI (Boncompagni 1862 p. 168);
+    verified in Lean.
+  year: 1220
+  note: Exact algebraic equivalence with 6 equilateral triangles of side r.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularHexagonArea
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.FibonacciPGRegularHexagonArea_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci's elegant diameter-chord formula for the regular hexagon area.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

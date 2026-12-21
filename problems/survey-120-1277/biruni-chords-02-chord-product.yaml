@@ -1,0 +1,43 @@
+id: biruni-chords-02-chord-product
+title: Chord-product identity (al-Da'wa al-Thaniya)
+statement: For any radius R and central angles alpha, beta, crd(R, alpha) *
+  crd(R, beta) + crd(R, (alpha - beta)/2)^2 = crd(R, (alpha + beta)/2)^2;
+  equivalently in sines, sin(x) * sin(y) + sin((x - y)/2)^2 = sin((x + y)/2)^2.
+kind: yes-no
+date:
+  earliest: 1020
+  latest: 1030
+  note: al-Bīrūnī composed the Treatise on Chords in Ghazna c. 1020–1030 CE
+    (completed 1027 CE in the Patna manuscript).
+source:
+  text: al-biruni-chords
+  author: Abū Rayḥān Muḥammad ibn Aḥmad al-Bīrūnī
+  work: Istikhrāj al-awtār fī al-dāʾira (Treatise on Chords)
+  locus: Second Claim (al-Daʿwā al-thāniya, Hyderabad 1948, pp. 23–40; OpenITI ara1)
+  citation: "Abū Rayḥān al-Bīrūnī, Kitāb istikhrāj al-awtār fī al-dāʾira
+    bi-khawāṣṣ al-khaṭṭ al-munḥanī al-wāqiʿ fīhā (Hyderabad: Osmania Oriental
+    Publications Bureau, 1948; OpenITI UTF-8 text
+    raw/islamic-classical/al-biruni-chords/openiti-al-biruni-istikhraj-al-awtar\
+    -ara1.txt)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: al-Bīrūnī, Istikhrāj al-awtār (c. 1027 CE), Second Claim
+  year: 1027
+  note: Writing x = u + v, y = u - v gives sin(u+v)sin(u-v) = sin^2 u - sin^2 v
+    using sin_add, sin_sub, and sin^2 + cos^2 = 1.
+lean:
+  statement: OldestOpen1277.Wave5Classics.Biruni02_ChordProduct
+  resolution: OldestOpen1277.Wave5Classics.Biruni02_ChordProduct_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Second fundamental lemma of al-Bīrūnī's treatise (equivalent to
+  sin(u+v)sin(u-v) = sin^2 u - sin^2 v). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

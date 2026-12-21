@@ -1,0 +1,43 @@
+id: liuhui-jz-01-geyuan-doubling
+title: Circle-cutting (geyuan) polygon side-doubling recurrence
+statement: In a circle of radius R > 0 with an inscribed regular n-gon of side s
+  (0 <= s <= 2R), let h = sqrt(R^2 - (s/2)^2) be the apothem (gu) and sag = R -
+  h be the sagitta (xiaogou). Then the side s' of the inscribed 2n-gon satisfies
+  s'^2 = (s/2)^2 + (R - h)^2 = 2R(R - h). For Liu Hui's starting hexagon (R =
+  10, s = 10), h^2 = 75 and s_12^2 = 200 - 20 sqrt(75).
+kind: yes-no
+date:
+  earliest: 263
+  latest: 263
+  note: Liu Hui completed his Commentary on the Nine Chapters in 263 CE (Cao Wei
+    dynasty).
+source:
+  text: liu-hui-jiuzhang-suanshu-zhu
+  author: Liu Hui (劉徽)
+  work: Jiuzhang suanshu zhu (九章算術注)
+  locus: Juan 1 (Fangtian), Commentary on Circle Area (L513–527)
+  citation: Liu Hui (劉徽), Jiuzhang suanshu zhu (九章算術注, 263 CE), Sibu Congkan /
+    Weiboxie critical UTF-8 edition
+    (raw/chinese/liu-hui-jiuzhang-suanshu-zhu/jiuzhang-suanshu-zhu-sibu-congkan.txt).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liu Hui, Jiuzhang suanshu zhu (263 CE), Juan 1 Fangtian
+  year: 263
+  note: Since h^2 = R^2 - (s/2)^2, (s/2)^2 + (R - h)^2 = (R^2 - h^2) + R^2 - 2Rh +
+    h^2 = 2R(R - h).
+lean:
+  statement: OldestOpen1277.Wave6Classics.LiuHui01_GeyuanDoubling
+  resolution: OldestOpen1277.Wave6Classics.LiuHui01_GeyuanDoubling_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Core iterative Pythagorean recurrence of Liu Hui's geyuan
+  (circle-cutting) algorithm. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

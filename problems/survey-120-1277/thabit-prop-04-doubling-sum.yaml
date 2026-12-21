@@ -1,0 +1,46 @@
+id: thabit-prop-04-doubling-sum
+title: Does the last term in a doubling progression exceed the sum of the
+  earlier terms by the first term?
+statement: >-
+  For any integer a >= 1 and any n >= 1, in the continued doubling sequence a,
+  2a, 4a, ..., 2^n·a, the largest
+
+  term 2^n·a exceeds the sum of all preceding terms a + 2a + ... + 2^(n-1)·a by
+  the least term a; that is,
+
+  (∑ k < n, 2^k · a) + a = 2^n · a.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Composition date of Thabit ibn Qurra's treatise on amicable numbers.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 4, p. 39
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), p. 39. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Thabit ibn Qurra in Proposition 4 (Saidan 1977, p. 39);
+    checked in Lean (OldestOpen1277.ThabitAmicable.Prop04DoublingSum_true).
+  year: 900
+  note: Elementary induction on n.
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Prop04DoublingSum
+  resolution: OldestOpen1277.ThabitAmicable.Prop04DoublingSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used repeatedly in Propositions 5, 6, and 10 to sum the divisors arising
+  from powers of two. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

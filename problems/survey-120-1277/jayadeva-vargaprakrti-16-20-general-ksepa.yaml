@@ -1,0 +1,45 @@
+id: jayadeva-vargaprakrti-16-20-general-ksepa
+title: Jayadeva's original method for N*x^2 + C = y^2
+statement: Given N, C, a, b, P, Q in Q with a != 0, N + a = P^2, and N * b^2 + C
+  * a = Q^2, both pairs (x1, y1) = ((Q - P * b) / a, P * (Q - P * b) / a + b)
+  and (x2, y2) = ((Q + P * b) / a, P * (Q + P * b) / a - b) satisfy N * x^2 + C
+  = y^2.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1073
+  note: Ācārya Jayadeva flourished before 1073 CE, when Udayadivākara quoted his
+    20 stanzas on vargaprakṛti in the Sundarī commentary on the Laghubhāskarīya.
+source:
+  text: jayadeva-vargaprakrti
+  author: Jayadeva (Ācārya Jayadeva)
+  work: Verses on Vargaprakṛti (preserved in Udayadivākara's Sundarī)
+  locus: Stanzas 16–20 (Shukla 2019, pp. 146–148)
+  citation: "K. S. Shukla, 'Ācārya Jayadeva, the Mathematician', Gaṇita 5(1),
+    1954, pp. 1–20; reprinted in A. Kolachana, K. Mahesh, & K. Ramasubramanian
+    (eds.), Studies in Indian Mathematics and Astronomy: Selected Articles of
+    Kripa Shankar Shukla (Springer, 2019), pp. 133–152."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Completing the square (a*x ± P*b)^2 = N*b^2 + C*a = Q^2 (or bhāvanā of
+    N*1^2 + a = P^2 and N*b^2 + C*a = Q^2); verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Jayadeva16_GeneralKsepa_true).
+  year: 1073
+  note: Distinct from Brahmagupta's and Bhāskara II's rules for N*x^2 + C = y^2.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva16_GeneralKsepa
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Jayadeva16_GeneralKsepa_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Jayadeva closes stanza 20 with a celebrated boast comparing the
+  difficulty of this rule to setting a fly against the wind. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

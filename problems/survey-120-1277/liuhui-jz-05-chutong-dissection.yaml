@@ -1,0 +1,45 @@
+id: liuhui-jz-05-chutong-dissection
+title: Liu Hui's block-dissection proof of the chutong (rectangular frustum)
+  volume formula
+statement: Decomposing a rectangular frustum (chutong) of top a1 x b1, bottom a2
+  x b2, and height h into central cuboid a1*b1*h, side qiandu prisms (1/2)*(a2 -
+  a1)*b1*h + (1/2)*(b2 - b1)*a1*h, and corner yangma pyramids (1/3)*(a2 -
+  a1)*(b2 - b1)*h yields identically (h / 6) * ((2*a1 + a2)*b1 + (2*a2 +
+  a1)*b2). On Liu Hui's worked example (a1 = 1, b1 = 2, a2 = 3, b2 = 4, h = 1),
+  the volume is 19/3.
+kind: yes-no
+date:
+  earliest: 263
+  latest: 263
+  note: Liu Hui completed his Commentary on the Nine Chapters in 263 CE (Cao Wei
+    dynasty).
+source:
+  text: liu-hui-jiuzhang-suanshu-zhu
+  author: Liu Hui (劉徽)
+  work: Jiuzhang suanshu zhu (九章算術注)
+  locus: Juan 5 (Shanggong), Commentary on Chutong (L3017–3025)
+  citation: Liu Hui (劉徽), Jiuzhang suanshu zhu (九章算術注, 263 CE), Sibu Congkan /
+    Weiboxie critical UTF-8 edition
+    (raw/chinese/liu-hui-jiuzhang-suanshu-zhu/jiuzhang-suanshu-zhu-sibu-congkan.txt).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liu Hui, Jiuzhang suanshu zhu (263 CE), Juan 5 Shanggong
+  year: 263
+  note: Pure polynomial identity matching block sum to (h/6)*((2a1 + a2)b1 + (2a2
+    + a1)b2), verified at (1, 2, 3, 4, 1) -> 19/3.
+lean:
+  statement: OldestOpen1277.Wave6Classics.LiuHui05_ChutongDissection
+  resolution: OldestOpen1277.Wave6Classics.LiuHui05_ChutongDissection_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Masterpiece of Liu Hui's qī (standard solid block) proof method in
+  Chapter 5. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

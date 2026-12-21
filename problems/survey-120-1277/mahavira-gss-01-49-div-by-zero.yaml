@@ -1,0 +1,49 @@
+id: mahavira-gss-01-49-div-by-zero
+title: A number remains unchanged when divided by zero (FALSE)
+statement: Claim that dividing any number a by 0 leaves a unchanged (i.e., q = a
+  is the quotient of a divided by 0, satisfying a = 0 * a for all rational a).
+kind: yes-no
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter I (Terminology), verse 49 (Raṅgācārya 1912, pp. 6–7)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Counterexample a = 1: 1 != 0 * 1; disproved in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira01_49_DivByZero_false)."
+  year: 850
+  note: In any ring where 1 != 0, division by zero cannot satisfy the defining
+    equation a = 0 * q.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira01_49_DivByZero
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira01_49_DivByZero_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous early Indian zero-arithmetic error, contrasting with Brahmagupta's
+  0/0 = 0 (BSS 18.34) and Bhāskara II's khahara. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Division by zero is undefined in Q/R (later Bhāskara II called a/0 khahara).
+  note: Mahāvīra treated dividing by zero as performing no division at all,
+    leaving the dividend unchanged.

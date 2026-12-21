@@ -1,0 +1,47 @@
+id: khwarizmi-div10-sum-quotients-2-1-6
+title: "Division of 10: Sum of the two reciprocal quotients equals 2 1/6"
+statement: Divide 10 into two positive parts x and 10 - x such that x/(10 - x) +
+  (10 - x)/x = 2 + 1/6. The solutions are x = 4 and x = 6. Al-Khwarizmi also
+  states the general identity (a/b)*(b/a) = 1 for all nonzero a, b.
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of Miscellaneous Problems, Problem 4 (Musharrafa-Mursi pp. 39-40;
+    Rosen pp. 41-43)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    Miscellaneous Problems, Problem 4 (Musharrafa-Mursi pp. 39-40; Rosen pp.
+    41-43).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of Miscellaneous Problems, Problem 4
+    (Musharrafa-Mursi pp. 39-40; Rosen pp. 41-43)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumQuotients_true).
+  year: 820
+  note: Clearing denominators gives 6(x^2 + (10-x)^2) = 13x(10-x), i.e., x^2 + 24
+    = 10x, with roots 4 and 6.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumQuotients
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiDiv10SumQuotients_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous division-of-ten problem later repeated throughout Islamic and
+  European algebra (Abu Kamil, al-Karaji, Fibonacci). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

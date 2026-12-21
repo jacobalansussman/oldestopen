@@ -1,0 +1,46 @@
+id: shen-kuo-mengxi-bitan-18-go-board
+title: Total number of 3-state Go board configurations (棊局都數, 3^361)
+statement: "Each of the 19 × 19 = 361 intersections of a Go board can be black,
+  white, or empty, yielding 3^361 total grid colorings (and 3^(k^2) on a k × k
+  grid: 3^4 = 81, 3^9 = 19683, 3^16 = 43046721, 3^25 = 847288609443). Moreover
+  3^361 = (3^19)^19 satisfies 10000^43 < 3^361 < 10000^44, justifying Shen Kuo's
+  magnitude statement of writing 'wan' (10^4) 43 times."
+kind: find
+date:
+  earliest: 1086
+  latest: 1093
+  note: Composition of Mengxi bitan (夢溪筆談), Ch. 18 (Jiyi 技藝).
+source:
+  text: shen-kuo-mengxi-bitan
+  author: Shen Kuo (沈括)
+  work: Mengxi bitan (夢溪筆談)
+  locus: Juan 18 (技藝), entry 304 (Hu Daojing numbering)
+  citation: Shen Kuo, Mengxi bitan, Juan 18 (Jiyi), zh.wikisource.org; cf. Hu
+    Daojing, Mengxi bitan jiaozheng (1956), item 304.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct combinatorics and integer exponentiation (3^361 ≈ 1.7408965 ×
+    10^172, so 10000^43 < 3^361 < 10000^44); verified in Lean
+    (OldestOpen1277.ChineseTier1.ShenKuoGoBoard_true).
+  year: 1088
+  note: Transmitted text has minor digit slips in 3^19 (一十億 vs 十一億), 3^36 (last 8
+    digits), and 3^38, while the core formula 3^361, small boards 2×2..5×5, and
+    the 43-wan magnitude bound are completely exact.
+lean:
+  statement: OldestOpen1277.ChineseTier1.ShenKuoGoBoard
+  resolution: OldestOpen1277.ChineseTier1.ShenKuoGoBoard_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Cites Tang monk Yi Xing (一行) on the Go board count. Shen Kuo clearly
+  states the three states (black, white, empty) per intersection, making the
+  count 3^361 rather than legal Go game states. Also describes exponentiation by
+  repeated squaring of 3^19. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

@@ -1,0 +1,46 @@
+id: fibonacci-la-ch7-differentia-3
+title: If a divides b + 1, does a/b decompose as 1/((b+1)/a) + 1/(b·(b+1)/a)?
+statement: >-
+  For any positive integers a, b with a < b and a | (b + 1), setting q = (b + 1)
+  / a yields the two-term unit
+
+  fraction decomposition a / b = 1 / q + 1 / (b · q).
+kind: yes-no
+date:
+  earliest: 1202
+  latest: 1228
+  note: Liber abaci (1202, revised 1228).
+source:
+  text: fibonacci-liber-abaci
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber abaci
+  locus: Chapter 7 (Tertia differentia disgregationum), Boncompagni p. 80
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. I: Il Liber
+    abbaci (Rome, 1857), p. 80. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated and illustrated by Fibonacci (Liber abaci Ch. 7, Boncompagni p.
+    80); elementary rational identity; checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciDifferentia3_true).
+  year: 1202
+  note: Immediate from 1/q + 1/(b·q) = (b + 1)/(b·q) = (a·q)/(b·q) = a/b.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciDifferentia3
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciDifferentia3_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Part of Fibonacci's seven-distinction constructive framework for Egyptian
+  fractions in Chapter 7 (none of which
+
+  asserts the Erdős-Straus conjecture or poses any open problem on minimal
+  unit-fraction length). Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

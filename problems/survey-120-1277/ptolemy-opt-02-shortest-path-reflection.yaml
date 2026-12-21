@@ -1,0 +1,46 @@
+id: ptolemy-opt-02-shortest-path-reflection
+title: Shortest-path variational principle for reflection in a plane mirror
+statement: For eye E = (0, h1) and object O = (d, h2) with h1 > 0, h2 > 0, and
+  any point P = (x, 0) on the plane mirror y = 0, the total path length |EP| +
+  |PO| = √(x^2 + h1^2) + √((d - x)^2 + h2^2) is minimized uniquely at the
+  equal-angle reflection point x = d * h1 / (h1 + h2), where it equals √(d^2 +
+  (h1 + h2)^2).
+kind: yes-no
+date:
+  earliest: 150
+  latest: 170
+  note: Claudius Ptolemy composed the Optics in Alexandria c. 150–170 CE
+    (preserved in Books II–V via Eugenius of Sicily's 12th-century Latin
+    translation from Arabic).
+source:
+  text: ptolemy-optics
+  author: Claudius Ptolemy
+  work: Optics (Optika), Books III–V
+  locus: Optics III / Hero–Ptolemy Catoptrics (Smith 1996, pp. 27, 36)
+  citation: "A. M. Smith (trans.), Ptolemy's Theory of Visual Perception: An
+    English Translation of the Optics, TAPS 86.2 (Philadelphia: APS, 1996); PDF
+    on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Hero of Alexandria / Claudius Ptolemy, Optics III (c. 160 CE; Smith
+    1996, p. 27)
+  year: 160
+  note: By Cauchy-Schwarz / Minkowski inequality (reflecting O to O' = (d, -h2)),
+    (√(x^2 + h1^2) + √((d-x)^2 + h2^2))^2 ≥ d^2 + (h1 + h2)^2 with equality iff
+    x * h2 = (d - x) * h1.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt02_ShortestPathReflection
+  resolution: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt02_ShortestPathReflection_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classical variational principle unifying geometric optics with Euclidean
+  triangle inequality. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

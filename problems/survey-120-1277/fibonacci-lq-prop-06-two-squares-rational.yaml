@@ -1,0 +1,51 @@
+id: fibonacci-lq-prop-06-two-squares-rational
+title: Given a sum of two squares z = g^2 + d^2, can one find another rational
+  pair summing to z?
+statement: >-
+  Given two positive integers g, d with z = g^2 + d^2, and any Pythagorean
+  triple a^2 + b^2 = f^2 with a·d != b·g
+
+  and a·g != b·d, the rational numbers x = (a·g + b·d) / f and y = (a·d - b·g) /
+  f (and similarly (a·g - b·d)/f,
+
+  (a·d + b·g)/f) satisfy x^2 + y^2 = g^2 + d^2 (illustrated by Fibonacci for 41
+  = 4^2 + 5^2 = (32/5)^2 + (1/5)^2 =
+
+  (31/5)^2 + (8/5)^2).
+kind: construction
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 6, Boncompagni pp. 261-262
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 261-262; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    6.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 6 (Boncompagni 1862,
+    pp. 261-262); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp06TwoSquaresRational_true).
+  year: 1225
+  note: Immediate from ((a·g + b·d)/f)^2 + ((a·d - b·g)/f)^2 = (a^2 + b^2)(g^2 +
+    d^2)/f^2 = g^2 + d^2.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp06TwoSquaresRational
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp06TwoSquaresRational_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Provides an elementary constructive rational parametrization of all
+  points on the circle x^2 + y^2 = g^2 + d^2. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

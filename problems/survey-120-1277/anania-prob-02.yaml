@@ -1,0 +1,44 @@
+id: anania-prob-02
+title: Pearl merchant travelling from Balkh through Ganjak, Nakhchavan, and Dvin
+statement: Find the total number x of pearls given x/2 + x/4 + x/12 + 24 = x,
+  and the total proceeds m = (x/2)*50 + (x/4)*70 + (x/12)*50. The unique
+  solution is x = 144 pearls and m = 6,720 drams (matching Anania's stated
+  answer).
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 2
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob02_true).
+  year: 2024
+  note: (5/6)x + 24 = x gives x = 144; proceeds = 72*50 + 36*70 + 12*50 = 3600 +
+    2520 + 600 = 6720 drams.
+lean:
+  statement: OldestOpen1277.Anania.Prob02
+  resolution: OldestOpen1277.Anania.Prob02_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: (5/6)x + 24 = x gives x = 144; proceeds = 72*50 + 36*70 + 12*50 = 3600 +
+  2520 + 600 = 6720 drams. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

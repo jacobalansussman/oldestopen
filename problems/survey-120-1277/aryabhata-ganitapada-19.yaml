@@ -1,0 +1,43 @@
+id: aryabhata-ganitapada-19
+title: Sum of an arbitrary segment of an arithmetic progression
+statement: In an arithmetic progression with first term a and common difference
+  d, the sum of n consecutive terms starting after p preceding terms is S = n *
+  (a + (p + (n - 1)/2) * d), and for p = 0 with last term l = a + (n - 1)*d, S =
+  ((a + l) / 2) * n.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 19 (AB 2.19)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n over Finset.range; verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata19_ArithProgSum_true).
+  year: 499
+  note: More general than standard AP sum formulas because it explicitly handles
+    an offset of p preceding terms.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata19_ArithProgSum
+  resolution: OldestOpen1277.IndianTier1.Aryabhata19_ArithProgSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Restated (for p = 0) by Brahmagupta in BSS 12.17. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,49 @@
+id: khayyam-eq17-cube-plus-num-eq-squares
+title: "Equation 17 (x^3 + a = cx^2, Archimedes/al-Mahani cubic): complete
+  classification 4c^3 <=> 27a"
+statement: "For all reals a, c > 0, the Archimedes-al-Mahani-Khayyam cubic x^3 +
+  a = c*x^2 satisfies: (1) if 4*c^3 < 27*a, there is no positive root
+  (impossible); (2) if 4*c^3 = 27*a, there is a unique positive root x = 2*c/3;
+  (3) if 4*c^3 > 27*a, there are two distinct positive roots 0 < x1 < x2 < c;
+  (4) for r > 0 with r^3 = a, any first-quadrant intersection (x, y) of
+  Khayyam's hyperbola x*y = r^2 and parabola y^2 = r*(c - x) satisfies x^3 + a =
+  c*x^2."
+kind: classification
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Fifth irreducible trinomial cubic (Eq. 17), Woepcke 1851 Arabic pp.
+    25-26, French pp. 40-44 & Addition B p. 97
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Archimedes (Sphere & Cylinder II.4, Eutocius); Omar Khayyam, Algebra
+    Eq. 17 (Woepcke 1851 pp. 40-44, 97); verified in Lean.
+  year: 1074
+  note: Exact factorization x^3 - c*x^2 + 4*c^3/27 = (x - 2*c/3)^2*(x + c/3) plus
+    IVT on [0, 2c/3] and [2c/3, c].
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq17CubePlusNumEqSquares
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq17CubePlusNumEqSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Historically the most famous cubic in medieval Islamic mathematics,
+  originating in Archimedes's problem of cutting a sphere by a plane in a given
+  volume ratio (al-Mahani's equation). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

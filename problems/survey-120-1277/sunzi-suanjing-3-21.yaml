@@ -1,0 +1,51 @@
+id: sunzi-suanjing-3-21
+title: Quails per square chi and sparrows per square cun on a 1000 × 500 bu field
+statement: A field of 1000 × 500 bu has area 500,000 sq bu = 18,000,000 sq chi
+  (= 1,800,000,000 sq cun, since 1 sq chi = 100 sq cun). The text correctly
+  gives 18,000,000 quails (1 per sq chi), but falsely claims 180,000,000
+  sparrows (1 per sq cun) by multiplying by 10 instead of 100.
+kind: find
+date:
+  earliest: 280
+  latest: 470
+  note: Composition of Sunzi suanjing (dated between late 3rd and 5th century CE).
+source:
+  text: sunzi-suanjing
+  author: Sunzi (孫子)
+  work: Sunzi suanjing (孫子算經)
+  locus: Juan 3, Problem 21
+  citation: Sunzi suanjing, Juan 3, Problem 21 (zh.wikisource.org); cf. Lam Lay
+    Yong & Ang Tian Se, Fleeting Footsteps (1992/2004).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct arithmetic verification; cf. Lam & Ang, Fleeting Footsteps
+    (1992); verified in Lean
+    (OldestOpen1277.ChineseTier1.SunziQuailsSparrows_false).
+  year: 400
+  note: "Well-known ancient unit-squaring mistake: 1 bu^2 = 36 chi^2 is correctly
+    squared, but chi^2 to cun^2 is scaled by 10 ('上十之') instead of 10^2 = 100."
+lean:
+  statement: OldestOpen1277.ChineseTier1.SunziQuailsSparrows
+  resolution: OldestOpen1277.ChineseTier1.SunziQuailsSparrows_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Well-known ancient unit-squaring mistake: 1 bu^2 = 36 chi^2 is correctly
+  squared, but chi^2 to cun^2 is scaled by 10 ('上十之') instead of 10^2 = 100.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: 1,800,000,000 sparrows (18,000,000 sq chi × 100 sq cun/sq chi)
+  note: The procedure '上十之' scales by the linear factor 10 rather than the area
+    factor 10^2 = 100.

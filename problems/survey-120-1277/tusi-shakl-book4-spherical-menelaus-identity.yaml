@@ -1,0 +1,47 @@
+id: tusi-shakl-book4-spherical-menelaus-identity
+title: "Book IV: Spherical Menelaus theorem on the unit sphere S^2"
+statement: For three non-coplanar vertices uA, uB, uC in R^3 (det(uA, uB, uC) !=
+  0) and great-circle division points uD = sin(DC)*uB + sin(BD)*uC, uE =
+  sin(EA)*uC + sin(CE)*uA, and external point uF = sin(FB)*uA - sin(AF)*uB (with
+  sin DC, sin EA, sin FB != 0), uD, uE, uF lie on a great circle (det(uD, uE,
+  uF) = 0) if and only if (sin BD / sin DC) * (sin CE / sin EA) * (sin AF / sin
+  FB) = 1.
+kind: yes-no
+date:
+  earliest: 1260
+  latest: 1260
+  note: Nasir al-Din al-Tusi completed the Arabic version of Kitab shakl al-qita'
+    in 1260 CE.
+source:
+  text: nasir-al-din-al-tusi-shakl-al-qita
+  author: Nasir al-Din al-Tusi
+  work: Kitab shakl al-qita' (Treatise on the Complete Quadrilateral)
+  locus: Book IV (Caratheodory 1891, French pp. 89, 109)
+  citation: "A. Pacha Caratheodory (ed. & trans.), Traite du quadrilatere attribue
+    a Nassiruddin-el-Toussy (Constantinople: Typographie et lithographie
+    Osmanie, 1891 / 1309 AH)."
+  witness: MS Edhem Pasha (Caratheodory 1891)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Menelaus (Sphaerica III.1); Nasir al-Din al-Tusi, Shakl al-qita' Book
+    IV (1260; Caratheodory 1891 pp. 89, 109); proved via 3D determinant
+    multilinearity in Lean.
+  year: 1260
+  note: Exact 3D scalar-triple-product identity det(uD, uE, uF) = (sin DC*sin
+    EA*sin FB - sin BD*sin CE*sin AF) * det(uA, uB, uC).
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalMenelaus
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.TusiSphericalMenelaus_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Exhaustive case analysis of the spherical Menelaus theorem (al-shakl
+  al-qita' al-kuri) across all chord-radius configurations. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

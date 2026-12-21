@@ -1,0 +1,56 @@
+id: baghdadi-rational-two-squares
+title: Is a positive integer a sum of two rational squares iff it is a square or
+  a sum of two integer squares?
+statement: >-
+  A positive integer n can be written as a sum of two nonzero rational squares
+  (n = x^2 + y^2 with x, y in Q,
+
+  x, y > 0) if and only if n is either an integer square or a sum of two integer
+  squares (equivalently, n = a^2 + b^2
+
+  for some integers a, b >= 0).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 10, p. 245
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), p. 245. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fermat (1640) and Euler (1747-1755) via the two-squares
+    theorem (an integer n > 0 is a sum of two rational squares iff it is a sum
+    of two integer squares iff every prime p ≡ 3 (mod 4) divides n to an even
+    power).
+  year: 1755
+  note: Follows from the Fermat-Euler sum-of-two-squares theorem (clearing
+    denominators gives d^2·n = u^2 + v^2, and the parity of v_p(d^2·n) for p ≡ 3
+    mod 4 equals that of v_p(n)).
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.RationalTwoSquaresIffInt
+  resolution: OldestOpen1277.BaghdadiTakmila.RationalTwoSquaresIffInt_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  A remarkably crisp medieval Arabic statement of the equivalence between
+  rational and integral representability as a
+
+  sum of two squares (clearing denominators + Fermat's two-squares theorem,
+  already in Mathlib as
+
+  Nat.eq_sq_add_sq_iff!). Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

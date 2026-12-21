@@ -1,0 +1,43 @@
+id: sridhara-pg-102-combined-sq-sum
+title: Combined identity (∑ r) + n^2 + n^3 = n(n+1)(2n+1)/2 and sum of squares
+  (Rule 102 & Ex. 116)
+statement: "For every natural number n: (1) 2 * ((sum_{r=1}^n r) + n^2 + n^3) =
+  n * (n + 1) * (2 * n + 1), and (2) 6 * (sum_{r=1}^n r^2) = n * (n + 1) * (2 *
+  n + 1) (so the first sum equals 3 times the sum of squares). At n = 5 (Ex.
+  116), these equal 165 and 55."
+kind: find
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Series (Squares, Cubes, and Successive Sums), Rule 102 & Ex. 116 (Shukla
+    1959, trans. pp. 82–83; PDF pp. 321–322)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG102_CombinedSqSum_true).
+  year: 750
+  note: Distinctive Śrīdhara identity linking T_n + n^2 + n^3 = 3 * sum_{r=1}^n r^2.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG102_CombinedSqSum
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG102_CombinedSqSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Shukla 1959 pp. 82–83. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

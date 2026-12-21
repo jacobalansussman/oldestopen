@@ -1,0 +1,42 @@
+id: anania-prob-17
+title: Grain thrown overboard to a chasing whale
+statement: Find the initial grain x (in baskets) given (1 - 1/2) * (1 - 1/5) *
+  (1 - 1/8) * (1 - 1/7) * x = 7200. The unique solution is x = 24,000 baskets
+  (matching Anania's stated answer).
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 17
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob17_true).
+  year: 2024
+  note: (1/2)*(4/5)*(7/8)*(6/7) = 3/10, and (3/10)x = 7200 gives x = 24,000.
+lean:
+  statement: OldestOpen1277.Anania.Prob17
+  resolution: OldestOpen1277.Anania.Prob17_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: (1/2)*(4/5)*(7/8)*(6/7) = 3/10, and (3/10)x = 7200 gives x = 24,000.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,48 @@
+id: bhaskara-lilavati-261-263
+title: "Aṅkapāśa: permutations n! of distinct objects and exact sum of all
+  permuted n-digit numbers"
+statement: "The number of permutations of n distinct digits (or objects) is n!.
+  The sum of all n! base-10 numbers formed by permuting n distinct digits d_1,
+  ..., d_n equals (n! / n) * (sum d_i) * (10^n - 1) / 9 = (n - 1)! * (sum d_i) *
+  R_n (where R_n = sum_{j=0}^{n-1} 10^j). Bhāskara's worked examples: {2, 8} ->
+  2! = 2 numbers summing to 110; {3, 9, 8} -> 3! = 6 numbers summing to 4440;
+  {2, 3, 4, 5, 6, 7, 8, 9} -> 8! = 40320 numbers summing to 2463999975360;
+  Śiva's 10 attributes -> 10! = 3628800; Viṣṇu's 4 attributes -> 4! = 24."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Aṅkapāśa, verses 261–263 (Lil 261–263; Colebrooke §267–269)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Symmetry of S_n (each digit appears (n - 1)! times in each decimal
+    place) and exact evaluation of all five examples; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil261_263_PermutationsAndSum_true).
+  year: 1150
+  note: Earliest systematic closed-form formula for the sum of all permutations of
+    a set of decimal digits.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil261_263_PermutationsAndSum
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil261_263_PermutationsAndSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In Lil 262p, 7! * (2+3+4+5+6+7+8+9) * 11111111 = 5040 * 44 * 11111111 =
+  2,463,999,975,360 exactly! Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

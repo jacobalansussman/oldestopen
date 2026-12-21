@@ -1,0 +1,52 @@
+id: bhaskara1-mbh-7-17-sine-not-exact-false
+title: Non-exactness of Bhāskara I's rational sine formula as an identity on [0,
+  pi] (false)
+statement: "Claiming that Bhāskara I's rational formula B(x) = 16 x (pi - x) /
+  (5 pi^2 - 4 x (pi - x)) equals sin(x) identically for all x ∈ [0, pi] is
+  false: at x = pi/4, B(pi/4) = 12/17 whereas sin(pi/4) = sqrt(2)/2, and
+  (12/17)^2 = 144/289 != 1/2."
+kind: yes-no
+date:
+  earliest: 629
+  latest: 629
+  note: Bhāskara I completed the Āryabhaṭīyabhāṣya in 629 CE (Valabhī, Gujarat),
+    shortly after the Mahābhāskarīya.
+source:
+  text: bhaskara-i-mahabhaskariya
+  author: Bhāskara I
+  work: Mahābhāskarīya
+  locus: Chapter VII, vv. 17–19 (Shukla 1960, pp. 207–209; PDF pp. 292–294)
+  citation: "Bhāskara I, Mahābhāskarīya (c. 629 CE), ed. & tr. K. S. Shukla,
+    Mahā-Bhāskarīya (Bhāskara I and His Works, Part II) (Lucknow: Lucknow
+    University, 1960)
+    (scans/indian/bhaskara-i-mahabhaskariya/shukla_1960_mahabhaskariya.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Shukla (1960, p. 208)
+  year: 1960
+  note: At x = pi/4, B(pi/4) = 12/17 and sin(pi/4) = sqrt(2)/2; squaring gives
+    144/289 = 1/2, contradiction.
+lean:
+  statement: OldestOpen1277.Wave6Classics.Bhaskara1MBh_SineExactEverywhere
+  resolution: OldestOpen1277.Wave6Classics.Bhaskara1MBh_SineExactEverywhere_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Clean refutation complementing the positive interpolation and error-bound
+  theorems. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Rational approximation with max error ~0.0016 on [0, pi]
+  note: Formally separates Bhāskara I's five exact interpolation nodes from an
+    exact global trigonometric identity.

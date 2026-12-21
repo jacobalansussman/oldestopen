@@ -1,0 +1,41 @@
+id: karaji-fakhri-sum-consecutive-products
+title: Sum of products of consecutive integers
+statement: For every natural number n, 3 * sum_{k=1}^n k * (k + 1) = n * (n + 1)
+  * (n + 2). In particular, for al-Karaji's worked example n = 9, 1*2 + 2*3 +
+  ... + 9*10 = 330.
+kind: find
+date:
+  earliest: 1000
+  latest: 1020
+  note: Dedicated to the Buyid vizier Fakhr al-Mulk (in office 1011-1016 CE);
+    traditionally dated c. 1000-1020 CE.
+source:
+  text: al-karaji-fakhri
+  author: Abu Bakr al-Karaji
+  work: al-Fakhri fi sina'at al-jabr wa-l-muqabala
+  locus: Ch. X, Woepcke 1853 p. 61
+  citation: "F. Woepcke, Extrait du Fakhri, traite d'algebre par Abou Bekr
+    Mohammed ben Alhacan Alkarkhi (Paris: Imprimerie Imperiale, 1853), from MS
+    Paris BnF ar. 2459 (Suppl. ar. 952)."
+  witness: MS Paris BnF ar. 2459
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Al-Karaji, al-Fakhri Ch. X (Woepcke 1853, p. 61); proved by induction
+    in Lean.
+  year: 1015
+  note: Follows directly from telescoping / induction on n.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KarajiFakhriSumConsecutiveProducts
+  resolution: OldestOpen1277.IslamicWave4.KarajiFakhriSumConsecutiveProducts_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classical pyramidal / simplicial sum identity linking linear sums and
+  square sums. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

@@ -1,0 +1,43 @@
+id: al-quhi-center-of-gravity-paraboloid
+title: Center of gravity of a paraboloid of revolution lies at 2/3 of the axis
+  from the vertex
+statement: For a paraboloid of revolution subdivided into n ≥ 2 equal axial
+  slabs, the discrete axial center-of-gravity moment ratios satisfy
+  (∑_{k=0}^{n-1} k²) / (n ∑_{k=0}^{n-1} k) = (2n - 1)/(3n) < 2/3 < (2n + 1)/(3n)
+  = (∑_{k=1}^n k²) / (n ∑_{k=1}^n k), uniquely locating the center of gravity at
+  2/3 of the axis from the vertex.
+kind: find
+date:
+  earliest: 975
+  latest: 995
+  note: Composed by al-Qūhī in late 10th-century Baghdad.
+source:
+  text: al-quhi-paraboloid-archimedes
+  author: Abū Sahl Wayjan ibn Rustam al-Qūhī (al-Kūhī)
+  work: Kitāb marākiz al-athqāl (On Centers of Gravity)
+  locus: Paraboloid center of gravity (Rashed 2012, Vol. 1)
+  citation: R. Rashed, Founding Figures and Commentators in Arabic Mathematics
+    (Vol. 1), Routledge, 2012
+  witness: Arabic manuscripts edited in Rashed (2012), Vol. 1
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: R. Rashed (2012), Vol. 1
+  year: 985
+  note: Classical Archimedean result reconstructed and extended by al-Qūhī in his
+    treatise on centers of gravity; formalized via exact discrete moment bounds.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlQuhiParaboloidCenterOfGravity
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlQuhiParaboloidCenterOfGravity_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Uses ∑ k² = n(n+1)(2n+1)/6 and ∑ k = n(n+1)/2 to squeeze the center of
+  gravity strictly between (2n-1)/(3n) and (2n+1)/(3n). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,42 @@
+id: sridhara-pg-069-cistern-drains
+title: Cistern filling time by multiple simultaneous drains (Rule 69)
+statement: If n drains individually fill a cistern in positive times t_0, ...,
+  t_{n-1} > 0, then the combined filling time T = 1 / (sum_{i=0}^{n-1} (1 /
+  t_i)) satisfies sum_{i=0}^{n-1} (T / t_i) = 1 (for n >= 1).
+kind: yes-no
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Mixtures (The Cistern Problem), Rule 69 (Shukla 1959, trans. p. 55; PDF
+    p. 294)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Linearity of finite sums and positivity of harmonic sum; verified in
+    Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG069_CisternDrains_true).
+  year: 750
+  note: Exact harmonic-sum rate law for arbitrary number n >= 1 of drains.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG069_CisternDrains
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG069_CisternDrains_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Parallel to the classic Greek Anthology XIV cistern problems, stated in
+  full n-drain generality. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

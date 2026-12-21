@@ -1,0 +1,50 @@
+id: baghdadi-untouchable-2-and-5
+title: Are 2 and 5 untouchable numbers (never equal to the sum of proper
+  divisors of any integer)?
+statement: >-
+  There is no positive integer n whose sum of proper divisors equals 2, and no
+  positive integer n whose sum of proper
+
+  divisors equals 5.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 3, p. 231; Chapter 8, p. 240
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), pp. 231, 240. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated by al-Baghdadi (Saidan 1985, pp. 231, 240); elementary proof
+    (any composite n has a proper divisor d >= sqrt(n), so sigma_0(n) >= 1 + d,
+    bounding candidates to n <= 25); checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.Untouchable2And5_true).
+  year: 1037
+  note: First recorded mention of untouchable numbers (OEIS A005114) in
+    mathematical history.
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.Untouchable2And5
+  resolution: OldestOpen1277.BaghdadiTakmila.Untouchable2And5_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  al-Baghdadi calls n the "parent" (walid) of sigma_0(n) and sigma_0(n) the
+  "child" (walad) of n, and compares 2 and 5
+
+  to numbers without parentage. He never claims that 5 is the unique odd
+  untouchable number. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

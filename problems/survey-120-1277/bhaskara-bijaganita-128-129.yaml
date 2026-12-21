@@ -1,0 +1,51 @@
+id: bhaskara-bijaganita-128-129
+title: Bhāskara II's dissection and similarity proofs of the Pythagorean theorem
+statement: "For a right triangle with legs a, b and hypotenuse c (worked example
+  a = 15, b = 20, c = 25): (1) placing four congruent copies of the triangle
+  around an inner square of side |b - a| forms a square of side c, giving c^2 =
+  4*(a*b/2) + (b - a)^2 = 2*a*b + (b - a)^2 = a^2 + b^2; (2) dropping the
+  altitude from the right angle to the hypotenuse partitions c into
+  similar-triangle segments a^2/c and b^2/c summing to c, giving a^2/c + b^2/c =
+  c and hence a^2 + b^2 = c^2."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Madhyamāharaṇa, verses 128–129 (BG 128–129; Colebrooke §146–147)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita & Vāsanābhāṣya (Colebrooke 1817, pp.
+    220–222): both the altitude-similarity proof (a^2/c + b^2/c = c) and the
+    famous 4-triangle 'Behold!' (paśya!) dissection proof (2*a*b + (b - a)^2 =
+    a^2 + b^2); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG128_129_PythagorasProof_true)."
+  year: 1150
+  note: Contains BOTH of Bhāskara II's celebrated proofs of the Pythagorean
+    theorem (similar triangles and the four-triangle square dissection).
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG128_129_PythagorasProof
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG128_129_PythagorasProof_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In the 15-20-25 worked example, the four triangles have total area 600
+  and the central square has side 20 - 15 = 5 (area 25), summing to 625 = 25^2;
+  and the hypotenuse segments are 9 and 16 with altitude 12. Extracted during
+  the 120-1277 CE survey (single pass). The source words are not quoted here
+  because the edition that was read may be in copyright; the locus above says
+  where they are.

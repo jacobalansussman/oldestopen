@@ -1,0 +1,45 @@
+id: bhaskara-bijaganita-76-pell-67
+title: Bhāskara II's cakravāla solution of Pell's equation x^2 - 67y^2 = 1
+statement: Find positive integers (x, y) such that 67*y^2 + 1 = x^2
+  (equivalently x^2 - 67*y^2 = 1). By the cakravāla method, Bhāskara II finds
+  the fundamental solution (x, y) = (48842, 5967), satisfying 48842^2 - 67 *
+  5967^2 = 1.
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Vargaprakṛti, verse 76a (BG 76, first problem; Colebrooke §87)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Bījagaṇita (Colebrooke 1817, pp. 176–178): cakravāla
+    chain (1,8,-3) -> (5,41,+6) -> (11,90,-7) -> (27,221,-2), followed by
+    bhāvanā -> (5967, 48842, +1); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraBG76a_Pell67_true)."
+  year: 1150
+  note: All intermediate cakravāla triples (1,8,-3), (5,41,+6), (11,90,-7),
+    (27,221,-2) and final solution (5967, 48842) verified in Lean.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG76a_Pell67
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG76a_Pell67_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: (48842, 5967) is the minimal positive integer solution to x^2 - 67y^2 =
+  1. Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

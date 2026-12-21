@@ -1,0 +1,54 @@
+id: zhen-luan-wucao-suanjing-1-05
+title: Area of a waist-drum field (flawed unweighted 3-width average)
+statement: For a waist-drum field (two equal-height trapezoids joined at a
+  narrower waist) of total length 82 bu, end widths 30 bu and 30 bu, and middle
+  width 12 bu, Zhen Luan computes ((30+30+12)/3) × 82 = 1968 sq bu = 8 mu 48 sq
+  bu; the exact area is ((30+2×12+30)/4) × 82 = 1722 sq bu = 7 mu 42 sq bu.
+kind: find
+date:
+  earliest: 550
+  latest: 570
+  note: Composition of Wucao suanjing by Zhen Luan (Northern Zhou, mid-6th century
+    CE).
+source:
+  text: zhen-luan-wucao-suanjing
+  author: Zhen Luan (甄鸞)
+  work: Wucao suanjing (五曹算經)
+  locus: Juan 1 (Tiancao (田曹, Field Department)), Problem 5
+  citation: Zhen Luan, Wucao suanjing, Juan 1 (Tiancao (田曹, Field Department)),
+    Problem 5 (zh.wikisource.org); cf. Qian Baocong (錢寶琮), Suanjing shishu
+    (1963).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Direct arithmetic verification; cf. Qian Baocong (錢寶琮), Suanjing
+    shishu (1963). Verified in Lean
+    (OldestOpen1277.ChineseWave2.WucaoWaistDrum_false).
+  year: 1963
+  note: "Even the Siku Quanshu commentary explicitly marks this rule as erroneous
+    ('此術踈舛'): two trapezoids of height 41 give 2 × ((30+12)/2) × 41 = 1722 sq bu
+    = 7 mu 42 sq bu."
+lean:
+  statement: OldestOpen1277.ChineseWave2.WucaoWaistDrum
+  resolution: OldestOpen1277.ChineseWave2.WucaoWaistDrum_false
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: "Even the Siku Quanshu commentary explicitly marks this rule as erroneous
+  ('此術踈舛'): two trapezoids of height 41 give 2 × ((30+12)/2) × 41 = 1722 sq bu =
+  7 mu 42 sq bu. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: 1722 sq bu = 7 mu 42 sq bu via ((30 + 2*12 + 30)/4) * 82
+  note: Weights the middle width by 1/3 instead of 1/2 (averaging 3 widths equally
+    instead of summing two trapezoids).

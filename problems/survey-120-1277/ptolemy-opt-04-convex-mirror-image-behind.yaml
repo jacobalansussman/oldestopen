@@ -1,0 +1,44 @@
+id: ptolemy-opt-04-convex-mirror-image-behind
+title: Convex spherical mirror forms virtual image strictly behind the mirror surface
+statement: "For a spherical convex mirror of radius R > 0 and an object at
+  distance d_o > 0 outside the mirror along its axis, the mirror relation 1/d_o
+  - 1/d_i = -2/R gives virtual image distance d_i = R * d_o / (2 * d_o + R),
+  which lies strictly behind the mirror surface and closer than the focal point:
+  0 < d_i < R / 2 < R."
+kind: yes-no
+date:
+  earliest: 150
+  latest: 170
+  note: Claudius Ptolemy composed the Optics in Alexandria c. 150–170 CE
+    (preserved in Books II–V via Eugenius of Sicily's 12th-century Latin
+    translation from Arabic).
+source:
+  text: ptolemy-optics
+  author: Claudius Ptolemy
+  work: Optics (Optika), Books III–V
+  locus: Optics III.99–103 (Smith 1996, p. 39)
+  citation: "A. M. Smith (trans.), Ptolemy's Theory of Visual Perception: An
+    English Translation of the Optics, TAPS 86.2 (Philadelphia: APS, 1996); PDF
+    on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Claudius Ptolemy, Optics III.99–103 (c. 160 CE; Smith 1996, p. 39)
+  year: 160
+  note: Since d_o > 0 and R > 0, 0 < R d_o < (R/2)(2 d_o + R) = R d_o + R^2/2, so
+    0 < d_i < R/2 < R.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt04_ConvexMirrorBehind
+  resolution: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt04_ConvexMirrorBehind_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Captures the paraxial/cathetus virtual image location behind a convex
+  spherical mirror. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

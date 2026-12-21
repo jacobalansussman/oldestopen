@@ -1,0 +1,47 @@
+id: abu-kamil-equilateral-area-plus-altitude
+title: Equilateral triangle whose area plus altitude equals 10 (Pentagon &
+  Decagon Probs. 12-13)
+statement: (Prob. 12) An equilateral triangle of altitude h > 0 has area h^2 /
+  sqrt(3); its area plus altitude equals 10 iff h = sqrt(10*sqrt(3) + 3/4) -
+  sqrt(3)/2. (Prob. 13) The companion quadratic x^2 + 75 = 75*x holds iff x =
+  (75 +/- sqrt(5325))/2.
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala (Pentagon and Decagon appendix)
+  locus: Pentagon and Decagon, Problems 12-13; Karpinski 1914 p. 48
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A (Latin trans. of Abu Kamil's Pentagon and Decagon)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, On the Pentagon and Decagon Probs. 12-13 (Karpinski 1914 p.
+    48); verified in Lean.
+  year: 900
+  note: Clearing sqrt(3) in h^2/sqrt(3) + h = 10 gives h^2 + sqrt(3)*h =
+    10*sqrt(3), yielding the unique positive root h = sqrt(10*sqrt(3) + 3/4) -
+    sqrt(3)/2.
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilEquilateralAreaPlusAltitude
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilEquilateralAreaPlusAltitude_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key geometric-algebra problem from Abu Kamil's treatise on the pentagon
+  and decagon, transmitted directly to Fibonacci's Practica Geometriae.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

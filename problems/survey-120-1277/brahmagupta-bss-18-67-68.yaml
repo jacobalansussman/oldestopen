@@ -1,0 +1,48 @@
+id: brahmagupta-bss-18-67-68
+title: Brahmagupta's auxiliary lemmas reducing Nx^2 ± 4 = y^2 to Pell's equation
+  Nx'^2 + 1 = y'^2
+statement: (1) If N*x^2 + 4 = y^2, then x' = x*(y^2 - 1)/2 and y' = y*(y^2 -
+  3)/2 satisfy N*x'^2 + 1 = y'^2 (and are integers whenever x, y are integers!).
+  (2) If N*x^2 - 4 = y^2, then setting H = (y^2 + 3)*(y^2 + 1)/2, x' = H*x*y and
+  y' = (H - 1)*(y^2 + 2) satisfy N*x'^2 + 1 = y'^2 (and are integers whenever x,
+  y are integers!).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verses 67–68 (BSS 18.67–68; Colebrooke §69, §71)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic identities (corresponding to cubing and raising to the 6th
+    power the unit (y + x*sqrt(N))/2 in O_K); verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_67_68_FourToOne_true).
+  year: 628
+  note: Remarkably, BSS 18.68 applied to (x, y) = (5, 39) for 61*5^2 - 4 = 39^2
+    immediately produces Bhāskara II's celebrated solution (226153980,
+    1766319049) to 61*x^2 + 1 = y^2!
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_67_68_FourToOne
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_67_68_FourToOne_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "In both cases, parity guarantees integrality: if y is even then y^2 ≡ 0
+  (mod 4) so x is even (for +4) or wait: when y is odd, y^2 - 1 and y^2 - 3 are
+  even, and (y^2+3)(y^2+1) is always even! Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are."

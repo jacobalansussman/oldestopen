@@ -1,0 +1,50 @@
+id: bhaskara-lilavati-112-116
+title: Multiplicative binomial coefficient formula C(n, k) and combinatorial
+  applications
+statement: "The number of k-element combinations from n objects is given
+  sequentially by multiplying descending integers n, n-1, ..., n-k+1 divided by
+  ascending integers 1, 2, ..., k: C(n, k) = prod_{j=0}^{k-1} (n - j) / (j + 1).
+  Applying this yields: (1) Gāyatrī meter quarter (n = 6): C(6, k) = 1, 6, 15,
+  20, 15, 6, 1 summing to 2^6 = 64, and full 24-syllable stanza 2^24 = 16777216;
+  (2) 8-door palace (n = 8): sum_{k=1}^8 C(8, k) = 255; (3) 6 tastes (n = 6):
+  sum_{k=1}^6 C(6, k) = 63."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Miśravyavahāra (Chandaściti), verses 112–116 (Lil 112–116;
+    Colebrooke §112–116)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Standard binomial coefficient identity Nat.choose and sum_{k=0}^n C(n,
+    k) = 2^n; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil112_116_Binomials_true).
+  year: 1150
+  note: Clear multiplicative formula for C(n, k) connecting prosody, architecture,
+    and Ayurvedic pharmacology.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil112_116_Binomials
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil112_116_Binomials_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: General multiplicative recurrence (k + 1) * C(n, k + 1) = (n - k) * C(n,
+  k) and all three numerical examples proved in Lean. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

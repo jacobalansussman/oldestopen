@@ -1,0 +1,45 @@
+id: khayyam-eq13-cube-plus-roots-eq-num
+title: "Equation 13 (x^3 + bx = a): unique positive root via parabola and circle"
+statement: For all reals a, b > 0, x^3 + b*x = a has a unique positive real root
+  x > 0 ('no variety of cases and no impossible problems'). Moreover, any
+  first-quadrant intersection (x, y) (x, y > 0) of Khayyam's parabola x^2 =
+  sqrt(b)*y and circle y^2 = x*(a/b - x) satisfies x^3 + b*x = a.
+kind: construction
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: First of the 6 irreducible trinomial cubics (Eq. 13), Woepcke 1851 Arabic
+    p. 21, French pp. 32-34
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra Eq. 13 (Woepcke 1851 Arabic p. 21, French pp.
+    32-34); verified in Lean.
+  year: 1074
+  note: Existence via IVT on [0, a + 1], uniqueness since x^3 + b*x is strictly
+    increasing, and algebraic verification of the parabola-circle intersection.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq13CubePlusRoots
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq13CubePlusRoots_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First of Khayyam's six irreducible trinomial cubics; famously later
+  solved in radicals by del Ferro and Tartaglia. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.

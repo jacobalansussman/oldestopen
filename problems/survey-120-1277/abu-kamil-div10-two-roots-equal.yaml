@@ -1,0 +1,45 @@
+id: abu-kamil-div10-two-roots-equal
+title: Divide 10 into parts u > v with u - 2*sqrt(u) = v + 2*sqrt(v) (quartic
+  reduction)
+statement: For reals 0 < v < u with u + v = 10, u - 2*sqrt(u) = v + 2*sqrt(v) if
+  and only if u = 9 and v = 1. Moreover, Abu Kamil's resulting quartic equation
+  16*x^4 = 256*x^2 (for x > 0) holds iff x = 4.
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: Paris MS lat. 7377A f. 91r; Karpinski 1914 p. 47
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A, f. 91r
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Paris MS f. 91r; Karpinski 1914 p. 47);
+    verified in Lean.
+  year: 900
+  note: Factoring u - v = (sqrt(u) - sqrt(v))(sqrt(u) + sqrt(v)) yields sqrt(u) -
+    sqrt(v) = 2, hence sqrt(u)*sqrt(v) = 3 and u = 9, v = 1.
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamilDiv10TwoRootsEqual
+  resolution: OldestOpen1277.IslamicWave4.AbuKamilDiv10TwoRootsEqual_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Notable early appearance of a fourth-degree algebraic term (census census
+  = x^4) reduced cleanly to a quadratic/linear equation. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

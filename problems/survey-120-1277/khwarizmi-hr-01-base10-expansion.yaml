@@ -1,0 +1,41 @@
+id: khwarizmi-hr-01-base10-expansion
+title: Base-10 Hindu-Arabic positional representation and uniqueness
+statement: "Every natural number n has a unique base-10 positional decomposition
+  built from digits 0..9: n = 10 * (n / 10) + n % 10 with n % 10 < 10, and
+  reconstructing from the decimal digit list recovers n identically."
+kind: yes-no
+date:
+  earliest: 820
+  latest: 835
+  note: al-Khwārizmī wrote his treatise on Hindu-Arabic decimal reckoning in
+    Baghdad c. 825 CE; survives via 12th-century Latin Dixit Algorizmi.
+source:
+  text: al-khwarizmi-hindu-reckoning
+  author: Muḥammad ibn Mūsā al-Khwārizmī
+  work: Kitāb al-ḥisāb al-Hindī (Dixit Algorizmi)
+  locus: Section 1 (Folkerts & Kunitzsch 1997, Latin L40–58)
+  citation: "Muḥammad ibn Mūsā al-Khwārizmī, Kitāb al-ḥisāb al-Hindī / Dixit
+    Algorizmi (c. 825 CE), ed., tr. & comm. Menso Folkerts & Paul Kunitzsch, Die
+    älteste lateinische Schrift über das indische Rechnen nach al-Ḫwārizmī
+    (Munich: Bayerische Akademie der Wissenschaften, 1997) ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: al-Khwārizmī (c. 825 CE); Folkerts & Kunitzsch (1997, §1)
+  year: 825
+  note: Standard Nat.ofDigits_digits 10 n and Euclidean division mod 10.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.Khwarizmi01_Base10Expansion
+  resolution: OldestOpen1277.Wave8GreekIslamic.Khwarizmi01_Base10Expansion_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The treatise that introduced the Hindu-Arabic decimal system and the word
+  'algorithm' to Latin Europe. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

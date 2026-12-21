@@ -1,0 +1,49 @@
+id: bhaskara2-gola-tatkalika-deriv-sin
+title: "Bhāskara II's tātkālika instantaneous motion: differential and
+  mean-value theorem for sine"
+statement: "In Bhāskara II's tātkālika (instantaneous planetary velocity)
+  calculus of the Siddhāntaśiromaṇi: (1) for every x : ℝ, the derivative of sin
+  at x is cos x (HasDerivAt Real.sin (Real.cos x) x); (2) for all x, y : ℝ,
+  sin(y) - sin(x) = 2 * sin((y - x)/2) * cos((x + y)/2); (3) for all x < y,
+  there exists c ∈ (x, y) such that sin(y) - sin(x) = cos(c) * (y - x)."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Bhāskara II completed the Siddhāntaśiromaṇi (including Golādhyāya and
+    Jyotpatti) in 1150 CE (Śaka 1072).
+source:
+  text: bhaskara-ii-siddhantasiromani
+  author: Bhāskara II (Bhāskarācārya)
+  work: Siddhāntaśiromaṇi (Grahagaṇita Spaṣṭādhikāra & Golādhyāya Ch. V)
+  locus: Spaṣṭādhikāra vv. 36–39 & Golādhyāya Ch. V (Wilkinson–Śāstrī 1861, pp.
+    135–145)
+  citation: "Bhāskara II (Bhāskarācārya), Siddhāntaśiromaṇi: Golādhyāya &
+    Jyotpatti (1150 CE), tr. Lancelot Wilkinson, rev. Bāpū Deva Śāstrī,
+    Translation of the Siddhānta Śiromaṇi (Calcutta: Asiatic Society of Bengal,
+    1861)
+    (scans/indian/bhaskara-ii-siddhantasiromani/wilkinson_sastri_1861_siddhanta\
+    siromani_goladhyaya.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Bhāskara II, Siddhāntaśiromaṇi (1150 CE); formalized via
+    Real.hasDerivAt_sin and Lagrange MVT
+  year: 1150
+  note: Uses Real.hasDerivAt_sin, sin-difference product identity, and
+    exists_hasDerivAt_eq_slope.
+lean:
+  statement: OldestOpen1277.Wave7Classics.Bhaskara2_TatkalikaDerivSin
+  resolution: OldestOpen1277.Wave7Classics.Bhaskara2_TatkalikaDerivSin_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Celebrated 12th-century precursor to differential calculus (five
+  centuries before Newton and Leibniz). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

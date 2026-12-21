@@ -1,0 +1,45 @@
+id: ibn-ezra-mispar-gate7-lagrange-sum-sq
+title: General n-term sum-of-squares identity n*sum(a_i^2) - sum_{i<j}(a_i -
+  a_j)^2 = (sum a_i)^2
+statement: "For any natural number n and any tuple a : Fin n -> Q, n * (sum_i
+  a_i^2) - (sum_{i < j} (a_i - a_j)^2) = (sum_i a_i)^2, where the number of
+  pairwise differences equals C(n, 2) = sum_{k=0}^{n-1} k. (Illustrated by Ibn
+  Ezra on (9, 27) -> 36^2, (6, 8, 20) -> 34^2, and n = 6 -> 15 differences.)"
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1150
+  note: Composed c. 1140–1150 CE in Italy/Provence as the earliest Hebrew treatise
+    on Hindu–Arabic positional arithmetic.
+source:
+  text: ibn-ezra-sefer-ha-mispar
+  author: Abraham ibn Ezra
+  work: Sefer ha-Mispar (Book of the Number)
+  locus: Gate VII (Square Roots), Silberberg 1895, pp. 73–74 (PDF pp. 90–91)
+  citation: "M. Silberberg (ed. & trans.), Sefer ha-Mispar: Das Buch der Zahl, ein
+    hebräisch-arithmetisches Werk des R. Abraham ibn Esra (Frankfurt am Main: J.
+    Kauffmann, 1895)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Lagrange's identity for the constant vector (1,...,1); verified in
+    Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_LagrangeSumSq_true).
+  year: 1146
+  note: Remarkably general n-variable algebraic and combinatorial identity stated
+    six centuries before Lagrange.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_LagrangeSumSq
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate7_LagrangeSumSq_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the finest mathematical highlights of Sefer ha-Mispar (verified
+  directly from Silberberg PDF pp. 90–91). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

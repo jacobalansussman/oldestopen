@@ -1,0 +1,53 @@
+id: anania-prob-05
+title: Salaries of the cavalry (stated answer 240 kendinars)
+statement: "As transmitted, the stated answer x = 240 kendinars is claimed to
+  satisfy x/5 + x/8 + 150 = x. This is false: 240/5 + 240/8 + 150 = 228 ≠ 240
+  (the exact solution of the transmitted equation is x = 2,000/9 = 222 2/9)."
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 5
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob05_false).
+  year: 2024
+  note: "Manuscript/transmission error: 240*(1/5 + 1/8) + 150 = 48 + 30 + 150 =
+    228 ≠ 240. Replacing 1/5 with 1/4 gives 240*(1/4 + 1/8) + 150 = 60 + 30 +
+    150 = 240 exactly."
+lean:
+  statement: OldestOpen1277.Anania.Prob05
+  resolution: OldestOpen1277.Anania.Prob05_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Manuscript/transmission error: 240*(1/5 + 1/8) + 150 = 48 + 30 + 150 =
+  228 ≠ 240. Replacing 1/5 with 1/4 gives 240*(1/4 + 1/8) + 150 = 60 + 30 + 150
+  = 240 exactly. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: copying
+  origin: transmission
+  propagated: false
+  expected: 2000/9 for the text as written (or 1/4 in place of 1/5 to match the
+    answer 240)
+  note: "Replacing 1/5 by 1/4 makes x = 240 exact: 60 + 30 + 150 = 240."

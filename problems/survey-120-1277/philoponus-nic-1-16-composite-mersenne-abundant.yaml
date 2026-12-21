@@ -1,0 +1,46 @@
+id: philoponus-nic-1-16-composite-mersenne-abundant
+title: When 2^n - 1 is composite, 2^(n-1) * (2^n - 1) is abundant (not perfect),
+  e.g., 8 * 15 = 120
+statement: For every n >= 2, if 2^n - 1 has a proper nontrivial divisor d (1 < d
+  < 2^n - 1, d | 2^n - 1), then N = 2^(n-1) * (2^n - 1) is strictly abundant (N
+  < sum of proper divisors of N). In Philoponus's example (n = 4, 2^4 - 1 = 15 =
+  3 * 5), 8 * 15 = 120 is abundant (proper-divisor sum = 240 > 120).
+kind: yes-no
+date:
+  earliest: 520
+  latest: 550
+  note: John Philoponus's Alexandrian commentary on Nicomachus's Introduction to
+    Arithmetic (c. 520–550 CE).
+source:
+  text: philoponus-in-nicomachum
+  author: John Philoponus
+  work: Commentary on Nicomachus's Introduction to Arithmetic
+  locus: Book I, §ριε on Nicomachus I.16.4 (Hoche 1864, Part I, pp. 32.25–33.4;
+    PDF p. 62)
+  citation: "R. Hoche (ed.), Ioannis Philoponi in Nicomachi Arithmeticam
+    introductionem, Parts I–II (Wesel: A. Bagel, 1864–1865) & Part III (Berlin:
+    Calvary, 1867)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proper divisors {2^k} (0 <= k < n) and {2^k * m} (0 <= k < n - 1)
+    already sum to N, so adding d gives sum >= N + d > N; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_CompositeMersenneAbundant_true).
+  year: 530
+  note: Exact converse insight explaining why Euclid IX.36 requires 2^n - 1 to be
+    prime.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_CompositeMersenneAbundant
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.Philoponus1_16_CompositeMersenneAbundant_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Hoche 1864 Book I p. 33 (PDF p. 62). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

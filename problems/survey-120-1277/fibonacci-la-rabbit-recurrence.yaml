@@ -1,0 +1,51 @@
+id: fibonacci-la-rabbit-recurrence
+title: How many pairs of rabbits are produced in one year under the Fibonacci
+  recurrence?
+statement: >-
+  Starting from 1 pair of rabbits at month 0, where each pair produces a new
+  pair every month beginning in its second
+
+  month of life, the number of pairs after n months satisfies R(0) = 1, R(1) =
+  2, and R(n + 2) = R(n + 1) + R(n)
+
+  (so R(n) = F_(n+2)), yielding 377 pairs at the end of 12 months.
+kind: find
+date:
+  earliest: 1202
+  latest: 1228
+  note: Liber abaci (1202, revised 1228).
+source:
+  text: fibonacci-liber-abaci
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber abaci
+  locus: Chapter 12 (Quot paria coniculorum in uno anno ex uno pario germinentur),
+    Boncompagni pp. 283-284
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. I: Il Liber
+    abbaci (Rome, 1857), pp. 283-284. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by Fibonacci in Liber abaci Ch. 12 (Boncompagni 1857, pp.
+    283-284); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciRabbit377_true).
+  year: 1202
+  note: Direct evaluation of Nat.fib 14 = 377 and the recurrence Nat.fib (n + 2) =
+    Nat.fib (n + 1) + Nat.fib n.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciRabbit377
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciRabbit377_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  The famous origin of the Fibonacci sequence in European mathematics (earlier
+  studied in Sanskrit prosody by Pingala,
+
+  Virahanka, and Hemacandra). Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

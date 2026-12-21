@@ -1,0 +1,46 @@
+id: khwarizmi-div10-five-times-quotient-50
+title: "Division of 10: 5x plus half of 5x/(10 - x) equals 50"
+statement: Divide 10 into two positive parts x and 10 - x such that 5*x +
+  (1/2)*(5*x/(10 - x)) = 50. The unique solution in (0, 10) is x = 8 (and 10 - x
+  = 2).
+kind: find
+date:
+  earliest: 813
+  latest: 833
+  note: Dedicated to the Abbasid caliph al-Ma'mun (reigned 813-833 CE) in Baghdad.
+source:
+  text: al-khwarizmi-al-jabr
+  author: Muhammad ibn Musa al-Khwarizmi
+  work: al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala
+  locus: Chapter of Miscellaneous Problems, Problem 5 (Musharrafa-Mursi pp. 40-41;
+    Rosen pp. 43-44)
+  citation: A. M. Musharrafa & M. Mursi Ahmad (eds.), Kitab al-jabr wa-l-muqabala
+    (Cairo, 1939; OpenITI Arabic transcription ALCorpus00037-ara1); cf. F. Rosen
+    (ed. & trans.), The Algebra of Mohammed ben Musa (London, 1831). Chapter of
+    Miscellaneous Problems, Problem 5 (Musharrafa-Mursi pp. 40-41; Rosen pp.
+    43-44).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Solved by al-Khwarizmi in al-Kitab al-mukhtasar fi hisab al-jabr
+    wa-l-muqabala (Chapter of Miscellaneous Problems, Problem 5
+    (Musharrafa-Mursi pp. 40-41; Rosen pp. 43-44)); verified in Lean
+    (OldestOpen1277.IslamicTier1.KhwarizmiDiv10FiveTimesQuotient50_true).
+  year: 820
+  note: Reduces to x^2 + 100 = (41/2)x, factoring as (x - 8)(2x - 25) = 0; since
+    25/2 > 10, the unique part in (0, 10) is x = 8.
+lean:
+  statement: OldestOpen1277.IslamicTier1.KhwarizmiDiv10FiveTimesQuotient50
+  resolution: OldestOpen1277.IslamicTier1.KhwarizmiDiv10FiveTimesQuotient50_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Illustrates al-Khwarizmi's rejection of a Type 5 root exceeding 10 when
+  dividing 10 into two parts. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

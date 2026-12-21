@@ -1,0 +1,42 @@
+id: sridhara-pg-104-triple-series-sum
+title: Combined sum of tetrahedral, square, and cube series (Rule 104 & Ex. 118)
+statement: For every natural number n, 4 * ((sum_{m=1}^n sum_{r=1}^m r) +
+  (sum_{r=1}^n r^2) + (sum_{r=1}^n r^3)) = n * (n + 1)^2 * (n + 2). At n = 6
+  (Ex. 118), 56 + 91 + 441 = 588.
+kind: find
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Series (Squares, Cubes, and Successive Sums), Rule 104 & Ex. 118 (Shukla
+    1959, trans. pp. 83–84; PDF pp. 322–323)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Combining Rules 102 and 103 algebraically; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG104_TripleSeriesSum_true).
+  year: 750
+  note: Elegant closed factorization n(n+1)^2(n+2)/4 of the sum of all three
+    classical power/figurate series.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG104_TripleSeriesSum
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG104_TripleSeriesSum_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Signature original summation identity of Śrīdhara's Pāṭīgaṇita. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

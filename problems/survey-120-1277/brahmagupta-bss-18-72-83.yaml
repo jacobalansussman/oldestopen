@@ -1,0 +1,49 @@
+id: brahmagupta-bss-18-72-83
+title: Brahmagupta's three-squares problem (x + y, x - y, xy + 1 all squares)
+  and parametric rule
+statement: Find a pair (x, y) such that x + y, x - y, and x*y + 1 are
+  simultaneously squares (BSS 18.83). Brahmagupta's parametric rule (BSS 18.72)
+  solves this for any nonzero rationals a, b by setting x = 2*a^2*(a^2 +
+  b^2)/b^4 and y = 2*a^2*(a^2 - b^2)/b^4, which satisfy x + y = (2*a^2/b^2)^2, x
+  - y = (2*a/b)^2, and x*y + 1 = ((2*a^4 - b^4)/b^4)^2. For a = 4, b = 2
+  (Pṛthūdaka's example), (x, y) = (40, 24) yields 40 + 24 = 8^2, 40 - 24 = 4^2,
+  and 40*24 + 1 = 31^2.
+kind: find
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 18 (Kuṭṭaka), verses 72 & 83 (BSS 18.72, 18.83; Colebrooke §80–81)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Brahmagupta's parametric rule BSS 18.72 (Colebrooke 1817, pp.
+    369–370); exact rational identities verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta18_72_83_ThreeSquares_true).
+  year: 628
+  note: Settled by Brahmagupta himself in 628 CE; Pṛthūdakasvāmin (c. 864)
+    instantiates a^2 = 16, b^2 = 4 to obtain (x, y) = (40, 24).
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta18_72_83_ThreeSquares
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta18_72_83_ThreeSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Audited in docs/attribution-audits.md: Brahmagupta's rule produces (a^2
+  + b^2)*((2a^2)/b^4) and (a^2 - b^2)*((2a^2)/b^4) since ((a^2+b^2)+(a^2-b^2)) /
+  (((a^2+b^2)-(a^2-b^2))/2)^2 = 2a^2/b^4. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are."

@@ -1,0 +1,48 @@
+id: fibonacci-lq-prop-08-sum-of-odd-squares
+title: Does (2n - 1)(2n + 1)(4n) equal twelve times the sum of the first n odd
+  squares?
+statement: >-
+  For every positive integer n, letting m = 2n - 1 be the n-th odd integer and m
+  + 2 = 2n + 1 the next odd integer,
+
+  the solid product m · (m + 2) · (m + (m + 2)) equals 12 times the sum of the
+  first n odd squares:
+
+  12 · (∑ k in Finset.range n, (2k + 1)^2) = (2n - 1) · (2n + 1) · (4n)
+  (equivalently, 3 · ∑_{k<n} (2k+1)^2 = n(2n-1)(2n+1)).
+kind: yes-no
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 8, Boncompagni pp. 263-264
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 263-264; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    8.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Fibonacci in Liber quadratorum Prop. 8 (Boncompagni 1862,
+    pp. 263-264); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp08SumOddSquares_true).
+  year: 1225
+  note: Elementary induction on n.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp08SumOddSquares
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp08SumOddSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci also extends this on p. 264 to arithmetic progressions of
+  arbitrary constant step d. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

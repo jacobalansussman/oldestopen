@@ -1,0 +1,57 @@
+id: anania-prob-04
+title: Salaries of the clergy of Hagia Sophia (stated answer 3,200)
+statement: "As transmitted, the stated answer x = 3,200 litres is claimed to
+  satisfy x/5 + x/10 + 200 + 2000 = x. This is false: 3200/5 + 3200/10 + 2200 =
+  3160 ≠ 3200 (the exact solution of the transmitted equation is x = 22,000/7 =
+  3,142 6/7)."
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 4
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob04_false).
+  year: 2024
+  note: "Manuscript/transmission discrepancy: with 1/5 and 1/10, 3200 yields 640 +
+    320 + 2200 = 3160 ≠ 3200 (exact root 22000/7). With 1/4 and 1/16 instead of
+    1/5 and 1/10, 3200*(1 - 1/4 - 1/16) = 2200 holds exactly (or 240 litres for
+    bishops instead of 200 gives 3200)."
+lean:
+  statement: OldestOpen1277.Anania.Prob04
+  resolution: OldestOpen1277.Anania.Prob04_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Manuscript/transmission discrepancy: with 1/5 and 1/10, 3200 yields 640
+  + 320 + 2200 = 3160 ≠ 3200 (exact root 22000/7). With 1/4 and 1/16 instead of
+  1/5 and 1/10, 3200*(1 - 1/4 - 1/16) = 2200 holds exactly (or 240 litres for
+  bishops instead of 200 gives 3200). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are."
+error:
+  suspected: false
+  kind: copying
+  origin: transmission
+  propagated: false
+  expected: 22000/7 (or 240 litres for bishops / fractions 1/4 and 1/16 to match
+    the answer 3200)
+  note: The transmitted data (1/5, 1/10, 200, 2000) fail to match the stated
+    answer 3200 by 40 litres.

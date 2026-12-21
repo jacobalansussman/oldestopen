@@ -1,0 +1,40 @@
+id: ibn-ezra-mispar-gate3-doubling-series
+title: "Sum of a doubling geometric progression: sum_{k=0}^m a*2^k = 2*(a*2^m) - a"
+statement: For any rational first term a and natural number m, sum_{k=0}^{m} (a
+  * 2^k) = 2 * (a * 2^m) - a.
+kind: yes-no
+date:
+  earliest: 1140
+  latest: 1150
+  note: Composed c. 1140–1150 CE in Italy/Provence as the earliest Hebrew treatise
+    on Hindu–Arabic positional arithmetic.
+source:
+  text: ibn-ezra-sefer-ha-mispar
+  author: Abraham ibn Ezra
+  work: Sefer ha-Mispar (Book of the Number)
+  locus: Gate III (Addition), Silberberg 1895, p. 26 (PDF p. 43)
+  citation: "M. Silberberg (ed. & trans.), Sefer ha-Mispar: Das Buch der Zahl, ein
+    hebräisch-arithmetisches Werk des R. Abraham ibn Esra (Frankfurt am Main: J.
+    Kauffmann, 1895)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on m; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_DoublingSeries_true).
+  year: 1146
+  note: Special case r = 2 of the geometric series formula.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_DoublingSeries
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.IbnEzraMispar_Gate3_DoublingSeries_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified in Gate III (audit report §6A). Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

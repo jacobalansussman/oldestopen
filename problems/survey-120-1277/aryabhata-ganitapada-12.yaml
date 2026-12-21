@@ -1,0 +1,47 @@
+id: aryabhata-ganitapada-12
+title: Second-difference recursion for computing the sine table
+statement: For equal-arc sine values S_k = R * sin(k * h), the exact second
+  difference satisfies S_{k+1} - 2*S_k + S_{k-1} = -(2 - 2*cos h) * S_k;
+  equivalently, in Āryabhaṭa's discrete approximation with first sine difference
+  D_1 = 225, the decrement from D_1 to D_{n+1} is approximated by (D_1 - D_n) +
+  round(S_n / D_1), giving initial differences 225, 224, 222.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 12 (AB 2.12)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Trigonometric sum-to-product identity sin(x+h) - 2*sin(x) + sin(x-h) =
+    -(2 - 2*cos h)*sin(x); verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata12_SineSecondDiff_true).
+  year: 499
+  note: First recorded discrete second-order difference equation for trigonometric
+    functions in mathematical history.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata12_SineSecondDiff
+  resolution: OldestOpen1277.IndianTier1.Aryabhata12_SineSecondDiff_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Because 2 - 2*cos(3°45') ≈ 0.004282 ≈ 1/233.5 while 1/225 ≈ 0.004444 (and
+  R ≈ 3438, 225/3438 ≈ pi/48), dividing cumulative sines by 225 yields the
+  second differences of the 24-entry table in AB 1.12 up to rounding. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

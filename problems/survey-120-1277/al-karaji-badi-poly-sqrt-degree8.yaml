@@ -1,0 +1,44 @@
+id: al-karaji-badi-poly-sqrt-degree8
+title: Polynomial square-root extraction and coefficient-sum criterion (Book II
+  Ch. II–IV)
+statement: (1) If a polynomial ∑ a_k x^k equals the square of ∑ b_k x^k over ℚ,
+  then the sum of its coefficients ∑ a_k equals (∑ b_k)². (2) Al-Karajī's
+  degree-8 example satisfies 4x⁸ + 12x⁷ + 9x⁶ + 20x⁵ + 42x⁴ + 18x³ + 25x² + 30x
+  + 9 = (2x⁴ + 3x³ + 5x + 3)².
+kind: find
+date:
+  earliest: 1000
+  latest: 1020
+  note: Composed by al-Karajī in early 11th-century Baghdad.
+source:
+  text: al-karaji-badi
+  author: Abū Bakr Muḥammad ibn al-Ḥasan al-Karajī
+  work: al-Badīʿ fī al-ḥisāb (The Marvelous in Calculation)
+  locus: Book II, Ch. [II] & [IV], fol. 70v–81v (Anbouba 1964, Sommaire pp. 40–41)
+  citation: A. Anbouba (ed.), L'Algèbre al-Badīʿ d'al-Karagī, Publications de
+    l'Université Libanaise, Section des Études Mathématiques II, Beirut, 1964
+  witness: MS Vatican Barberini Orientale 36 (115 folios), edited by Adel Anbouba (1964)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: A. Anbouba (ed.), L'Algèbre al-Badīʿ d'al-Karagī, Publications de
+    l'Université Libanaise, Section des Études Mathématiques II, Beirut, 1964
+  year: 1010
+  note: Evaluating the polynomial identity at x = 1 immediately yields the
+    coefficient-sum test; expanding (2x⁴ + 3x³ + 5x + 3)² verifies the degree-8
+    extraction.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlKarajiBadiPolySqrtDegree8
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlKarajiBadiPolySqrtDegree8_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Demonstrates al-Karajī's structural analogy between positional arithmetic
+  and univariate polynomial algebra (later systematized by al-Samawʾal in
+  al-Bāhir). Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

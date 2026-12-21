@@ -1,0 +1,48 @@
+id: ibn-al-haytham-congruence-p7-minimal
+title: Least positive solution 301 for Ibn al-Haytham's p = 7 congruence system
+statement: Using lcm(2, 3, 4, 5, 6) = 60, 60 mod 7 = 4, and finding the least
+  multiple of 7 congruent to 1 mod 4 (namely 21 = 20 + 1, with 20/4 = 5), Ibn
+  al-Haytham obtains 5 * 60 + 1 = 301. This 301 is the smallest positive integer
+  divisible by 7 that leaves remainder 1 upon division by 2, 3, 4, 5, and 6.
+kind: find
+date:
+  earliest: 1000
+  latest: 1038
+  note: Composition date of Ibn al-Haytham's Maqala fi mas'ala 'adadiyya (Cairo,
+    c. 1000-1038 CE).
+source:
+  text: ibn-al-haytham-number-theory
+  author: Ibn al-Haytham (al-Hasan ibn al-Hasan)
+  work: Maqala fi istikhraj mas'ala 'adadiyya (Treatise on Solving a Numerical
+    Problem)
+  locus: MS IO Loth 734 f. 121r-v (Rashed 1980, Arabic pp. 317-318, trans. pp.
+    316, 319)
+  citation: R. Rashed, 'Ibn al-Haytham et le theoreme de Wilson', Archive for
+    History of Exact Sciences 22 (1980), pp. 305-321 (critical Arabic edition
+    from MS India Office Library Loth 734, f. 121, pp. 317-319; French
+    translation pp. 316, 319-321). Our English translation. MS IO Loth 734 f.
+    121r-v (Rashed 1980, Arabic pp. 317-318, trans. pp. 316, 319).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ibn al-Haytham (c. 1000-1038), elementary modular arithmetic; verified
+    in Lean (OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceP7Minimal_true).
+  year: 1038
+  note: n = 1 (mod 2,3,4,5,6) iff 60 | (n - 1), and 7 | (60q + 1) iff q = 5 (mod
+    7), so the least positive solution is q = 5, n = 301.
+lean:
+  statement: OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceP7Minimal
+  resolution: OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceP7Minimal_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Later transmitted (without the Wilson-theorem method) in al-Jalati's
+  13th-century algebra and Fibonacci's Liber Abaci (pp. 281-282). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

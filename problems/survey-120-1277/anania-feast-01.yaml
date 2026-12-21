@@ -1,0 +1,43 @@
+id: anania-feast-01
+title: Guessing dinner hour and glasses of wine
+statement: For all natural numbers h and w with w < 100, (((2 * h + 5) * 5 + 10)
+  * 10 + w) - 350 = 100 * h + w, whose quotient by 100 is h and remainder by 100
+  is w.
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Khrakhchanakank (Feast Puzzle 1)
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Feast01_true).
+  year: 2024
+  note: "Algebraic identity: 10*(5*(2h+5)+10) + w - 350 = (100h + 350) + w - 350 =
+    100h + w."
+lean:
+  statement: OldestOpen1277.Anania.Feast01
+  resolution: OldestOpen1277.Anania.Feast01_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Algebraic identity: 10*(5*(2h+5)+10) + w - 350 = (100h + 350) + w - 350
+  = 100h + w. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are."

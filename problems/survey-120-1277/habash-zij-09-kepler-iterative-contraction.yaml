@@ -1,0 +1,46 @@
+id: habash-zij-09-kepler-iterative-contraction
+title: Convergence of Habash's iterative solver for the Kepler-type equation E =
+  M + e sin E
+statement: "For any real parameter M and 0 < e < 1 (such as Habash's lunar
+  parallax ratio e = 24/60 = 2/5 in Table 44), the iteration map T(E) = M + e *
+  sin E is a strict contraction: |T(x) - T(y)| ≤ e * |x - y| for all reals x, y.
+  Consequently, any fixed point E* = T(E*) is unique, and the iterates E_{n+1} =
+  T(E_n) satisfy geometric convergence |E_n - E*| ≤ e^n * |E_0 - E*|."
+kind: yes-no
+date:
+  earliest: 830
+  latest: 870
+  note: Ahmad ibn 'Abd Allah Habash al-Hasib compiled al-Zij al-Dimashqi in
+    Baghdad/Samarra c. 830–870 CE (MS Istanbul Yeni Cami 784/2).
+source:
+  text: habash-al-hasib-zij-trigonometry
+  author: Ahmad ibn 'Abd Allah Habash al-Hasib
+  work: al-Zij al-Dimashqi (Zij of Habash al-Hasib)
+  locus: Section Xr & Table 44 (Debarnot 1987, p. 59)
+  citation: "M.-Th. Debarnot, 'The Zij of Habash al-Hasib: A Survey of MS Istanbul
+    Yeni Cami 784/2', Annals of the New York Academy of Sciences 500 (1987), pp.
+    35–69; PDF on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Habash al-Hasib, al-Zij al-Dimashqi Xr (c. 850 CE; Kennedy 1956;
+    Debarnot 1987, p. 59)
+  year: 850
+  note: By the Mean Value Theorem, |sin x - sin y| ≤ |x - y|, so |T(x) - T(y)| = e
+    |sin x - sin y| ≤ e |x - y|; uniqueness and e^n error bound follow by
+    induction.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.Habash09_KeplerIterativeContraction
+  resolution: OldestOpen1277.Wave9TrigAndOptics.Habash09_KeplerIterativeContraction_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First known iterative solution of Kepler's equation, predating Kepler by
+  over 750 years. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

@@ -1,0 +1,42 @@
+id: jordanus-dnd-02-chain-diffs
+title: Given the sum of four numbers and their consecutive differences, all four
+  are determined (Prop. I.2)
+statement: If b + c + d + e = a with f = b - e, g = c - e, h = d - e, then 4*e =
+  a - (f + g + h). In Jordanus's example (a = 40, consecutive differences 4, 3,
+  2 so f = 9, g = 5, h = 2), e = 6, d = 8, c = 11, b = 15.
+kind: find
+date:
+  earliest: 1220
+  latest: 1235
+  note: Jordanus de Nemore flourished c. 1220–1235 CE; De numeris datis is the
+    landmark medieval European treatise of symbolic algebra.
+source:
+  text: jordanus-de-numeris-datis
+  author: Jordanus de Nemore
+  work: De numeris datis
+  locus: Book I, Prop. 2 (Treutlein 1879, §2, p. 135; PDF p. 348)
+  citation: "P. Treutlein (ed.), 'Der Traktat des Jordanus Nemorarius De numeris
+    datis', Abhandlungen zur Geschichte der Mathematik, Heft 2 (Leipzig:
+    Teubner, 1879), pp. 125–166."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Linear algebra; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND02_ChainDiffs_true).
+  year: 1225
+  note: Demonstrates Jordanus's letter notation a, b, c, d, e, f, g, h.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND02_ChainDiffs
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND02_ChainDiffs_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Treutlein (1879) p. 135. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,57 @@
+id: anania-prob-15
+title: Proceeds from selling a thoroughbred horse (stated answer 616 dahekans)
+statement: "As transmitted, the stated answer x = 616 dahekans is claimed to
+  satisfy x/4 + x/7 + x/10 + 318 = x. This is false: 616/4 + 616/7 + 616/10 +
+  318 = 621.6 ≠ 616 (the exact solution of the transmitted equation is x =
+  44,520/71). With 1/11 in place of 1/10, 616/4 + 616/7 + 616/11 + 318 = 616
+  holds exactly."
+kind: find
+date:
+  earliest: 650
+  latest: 670
+  note: Composition date of Anania Shirakatsi's Book of Arithmetic (T'vabanut'yun)
+    in 7th-century Armenia.
+source:
+  text: anania-shirakatsi-arithmetic
+  author: Anania Shirakatsi (Ananias of Shirak)
+  work: Book of Arithmetic (T'vabanut'yun)
+  locus: Problem 15
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024, CC BY), translating from H. Orbeli (1918), A. G.
+    Abrahamyan & G. B. Petrosyan (1979), and A. Matevosyan (1974).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: V. Aslanyan, 'The Mathematical Work of Anania Shirakatsi',
+    arXiv:2404.15945 (2024); direct rational arithmetic verified in Lean
+    (OldestOpen1277.Anania.Prob15_false).
+  year: 2024
+  note: "Clear textual corruption: 616 = 8 * 7 * 11 is divisible by 4, 7, and 11
+    (not 10), and 616/4 + 616/7 + 616/11 + 318 = 154 + 88 + 56 + 318 = 616
+    exactly. The transmitted 'one-tenth' corrupted an original 'one-eleventh'."
+lean:
+  statement: OldestOpen1277.Anania.Prob15
+  resolution: OldestOpen1277.Anania.Prob15_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Clear textual corruption: 616 = 8 * 7 * 11 is divisible by 4, 7, and 11
+  (not 10), and 616/4 + 616/7 + 616/11 + 318 = 154 + 88 + 56 + 318 = 616
+  exactly. The transmitted 'one-tenth' corrupted an original 'one-eleventh'.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are."
+error:
+  suspected: false
+  kind: copying
+  origin: transmission
+  propagated: false
+  expected: 44520/71 for the text as written (or 1/11 in place of 1/10 to match
+    the answer 616)
+  note: With 1/11 in place of 1/10, 616/4 + 616/7 + 616/11 + 318 = 154 + 88 + 56 +
+    318 = 616.

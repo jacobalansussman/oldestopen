@@ -1,0 +1,43 @@
+id: jordanus-vii-54
+title: Every evenly-even number (power of 2) is deficient
+statement: "For every k ≥ 1, the power of two 2^k is deficient: the sum of its
+  proper divisors equals 2^k - 1 < 2^k."
+kind: yes-no
+date:
+  earliest: 1215
+  latest: 1235
+  note: Composition date of Jordanus de Nemore's De elementis arithmetice artis
+    (preserved in Lefèvre d'Étaples's 1496/1514 editions and Busard's 1991
+    critical edition).
+source:
+  text: jordanus-de-elementis-arithmetice
+  author: Jordanus de Nemore
+  work: De elementis arithmetice artis (Arithmetica)
+  locus: Book VII, Prop. 54 (Lefèvre 1496/1514)
+  citation: "J. Faber Stapulensis (Jacques Lefèvre d'Étaples), ed., In hoc opere
+    contenta: Arithmetica decem libris demonstrata (Paris, 1496; 2nd ed. 1514,
+    PDF pp. 46–48); cf. H. L. L. Busard (Stuttgart, 1991)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Jordanus de Nemore, De elementis arithmetice artis, Book VII (ed.
+    Lefèvre 1496/1514; ed. Busard 1991); machine-checked in Lean
+    (OldestOpen1277.JordanusBook7.Prop54_true).
+  year: 1496
+  note: The proper divisors of 2^k are 1, 2, 4, ..., 2^(k-1), whose sum is 2^k - 1
+    < 2^k.
+lean:
+  statement: OldestOpen1277.JordanusBook7.Prop54
+  resolution: OldestOpen1277.JordanusBook7.Prop54_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The proper divisors of 2^k are 1, 2, 4, ..., 2^(k-1), whose sum is 2^k -
+  1 < 2^k. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

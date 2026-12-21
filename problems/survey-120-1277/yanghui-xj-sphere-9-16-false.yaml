@@ -1,0 +1,56 @@
+id: yanghui-xj-sphere-9-16-false
+title: Classical Nine Chapters sphere volume formula V = (9/16) d^3 (false)
+statement: The classical Nine Chapters rule quoted and analyzed by Yang Hui
+  claims that the volume of a sphere of diameter d equals (9/16) * d^3 (so d =
+  cbrt(16V / 9)); in fact the true Euclidean sphere volume is (pi / 6) * d^3,
+  and (9/16) * d^3 != (pi / 6) * d^3 for every d > 0.
+kind: yes-no
+date:
+  earliest: 1261
+  latest: 1261
+  note: Yang Hui completed the Xiangjie jiuzhang suanfa in 1261 CE (Southern Song
+    dynasty).
+source:
+  text: yang-hui-xiangjie-jiuzhang-suanfa
+  author: Yang Hui (楊輝)
+  work: Xiangjie jiuzhang suanfa (詳解九章算法)
+  locus: Shaoguang / Kai liyuan (Yongle dadian j.16344, L1407–1425)
+  citation: Yang Hui (楊輝), Xiangjie jiuzhang suanfa (詳解九章算法, 1261 CE), surviving
+    text in Yongle dadian juan 16343–16344
+    (raw/chinese/yang-hui-xiangjie-jiuzhang-suanfa/yongle-dadian-j16343-16344.txt)
+    and Song Jingchang (ed.), Yijiatang congshu / Commercial Press 1936 edition
+    (scans/chinese/yang-hui-xiangjie-jiuzhang-suanfa/xiangjie-jiuzhang-suanfa-nlc.pdf).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Liu Hui (263 CE), Zu Geng (c. 500 CE), and Archimedes (On the Sphere
+    and Cylinder I.34)
+  year: -225
+  note: Exact sphere volume is (pi/6) d^3; since pi < 3.1416, pi/6 < 0.5236 <
+    0.5625 = 9/16.
+lean:
+  statement: OldestOpen1277.Wave5Classics.YangHuiXJ_SphereNineSixteenths
+  resolution: OldestOpen1277.Wave5Classics.YangHuiXJ_SphereNineSixteenths_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classic false formula from the Nine Chapters preserved alongside Zu
+  Chongzhi's correction in Yang Hui's commentary. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: V = (pi / 6) * d^3
+  note: Inherited from the Han-era Jiuzhang suanshu (which assumed pi = 3 and
+    sphere/cylinder = 3/4, giving (3/4)^2 = 9/16). Yang Hui himself notes in the
+    commentary the more accurate milü (Zu Chongzhi's 22/7) value 4190 + 10/21
+    for d = 20.

@@ -1,0 +1,41 @@
+id: al-quhi-paraboloid-volume
+title: Volume of a paraboloid of revolution equals half its circumscribing cylinder
+statement: Subdividing the axis of a paraboloid of revolution into n ≥ 1 equal
+  slices yields inscribed and circumscribed cylindrical slab ratios (n - 1)/(2n)
+  < 1/2 < (n + 1)/(2n), whose unique common limit is 1/2; hence the volume of
+  the paraboloid equals (1/2) π r² h.
+kind: find
+date:
+  earliest: 975
+  latest: 995
+  note: Composed by al-Qūhī in late 10th-century Baghdad.
+source:
+  text: al-quhi-paraboloid-archimedes
+  author: Abū Sahl Wayjan ibn Rustam al-Qūhī (al-Kūhī)
+  work: Fī misāḥat al-mujassam al-mukāfiʾ (On the Measurement of the Paraboloid)
+  locus: Main theorem (Rashed 2012, Vol. 1; cf. Berggren 1996)
+  citation: R. Rashed, Founding Figures and Commentators in Arabic Mathematics
+    (Vol. 1), Routledge, 2012; cf. H. Suter (1912), p. 289
+  witness: Arabic manuscripts edited in Rashed (2012), Vol. 1; summarized by Suter
+    (1912), p. 289
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: R. Rashed (2012), Vol. 1
+  year: 980
+  note: Al-Qūhī simplified Thābit ibn Qurra's uneven-subdivision proof into an
+    elementary equal-subdivision exhaustion argument using ∑ k = n(n+1)/2.
+lean:
+  statement: OldestOpen1277.Wave7IslamicGeometry.AlQuhiParaboloidVolume
+  resolution: OldestOpen1277.Wave7IslamicGeometry.AlQuhiParaboloidVolume_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Formalized via the exact equal-step inscribed and circumscribed cylinder
+  sums and their unique squeezed limit 1/2. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

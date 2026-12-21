@@ -1,0 +1,52 @@
+id: fibonacci-la-ch7-greedy-termination
+title: Does Fibonacci's greedy Egyptian-fraction step strictly decrease the
+  numerator (and hence always terminate)?
+statement: >-
+  For every proper fraction a / b with integers 0 < a < b, let q = ceil(b / a) =
+  (b + a - 1) / a be the least
+
+  integer with 1 / q <= a / b. Then a / b - 1 / q = (a · q - b) / (b · q) has
+  strictly smaller numerator
+
+  0 <= a · q - b < a, so iterating the greedy subtraction terminates in at most
+  a steps and expresses every proper
+
+  fraction as a finite sum of distinct unit fractions.
+kind: yes-no
+date:
+  earliest: 1202
+  latest: 1228
+  note: Liber abaci (1202, revised 1228).
+source:
+  text: fibonacci-liber-abaci
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber abaci
+  locus: Chapter 7 (De septima differentia), Boncompagni pp. 81-82
+  citation: "B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. I: Il Liber
+    abbaci (Rome, 1857), pp. 81-82. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algorithm stated by Fibonacci (1202, Liber abaci Ch. 7); termination
+    proved by J. J. Sylvester (1880, 'On a point in the theory of vulgar
+    fractions', American Journal of Mathematics 3, pp. 332-335); greedy step
+    descent checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciGreedyStep_true).
+  year: 1880
+  note: Immediate from b <= a·q < b + a, hence 0 <= a·q - b < a, with strictly
+    increasing denominators.
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciGreedyStep
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.FibonacciGreedyStep_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First known general presentation of the greedy algorithm for Egyptian
+  fractions. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

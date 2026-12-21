@@ -1,0 +1,58 @@
+id: karaji-fakhri-ch14-10x-minus-x2-minus-5
+title: Chapter XIV istiqra' claim that 10x - x^2 - 5 cannot be a rational square
+  (FALSE)
+statement: Al-Karaji's claim that 10*x - x^2 - 5 cannot be made a rational
+  square for any rational x (disproved by x = 3 and x = 7, which give 10*3 - 3^2
+  - 5 = 16 = 4^2).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1020
+  note: Dedicated to the Buyid vizier Fakhr al-Mulk (in office 1011-1016 CE);
+    traditionally dated c. 1000-1020 CE.
+source:
+  text: al-karaji-fakhri
+  author: Abu Bakr al-Karaji
+  work: al-Fakhri fi sina'at al-jabr wa-l-muqabala
+  locus: Ch. XIV (Istiqra'), Woepcke 1853 p. 74; Saidan 1986 p. 168
+  citation: "A. S. Saidan (ed.), History of Algebra in Medieval Islam, Part 1:
+    Study built upon al-Fakhri of al-Karaji (Kuwait, 1986); F. Woepcke, Extrait
+    du Fakhri, traite d'algebre par Abou Bekr Mohammed ben Alhacan Alkarkhi
+    (Paris: Imprimerie Imperiale, 1853)."
+  witness: MS Paris BnF ar. 2459 / Saidan Arabic edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Counterexample x = 3, y = 4 (and x = 7, y = 4), flagged by F. Woepcke,
+    Extrait du Fakhri (1853), p. 74; disproved in Lean.
+  year: 1853
+  note: (x - 5)^2 + y^2 = 20 = 2^2 + 4^2 has rational (in fact integer!) solutions
+    (x, y) = (3, 4) and (7, 4), as well as infinitely many rational solutions
+    via stereographic projection.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KarajiCh14Claim3
+  resolution: OldestOpen1277.IslamicWave4.KarajiCh14Claim3_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classic historical false impossibility claim in medieval Arabic
+  indeterminate analysis, preserved identically in both the BnF and Saidan
+  manuscript traditions. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: 10*x - x^2 - 5 = y^2 is solvable in Q (and even Z), e.g., x = 3, y = 4
+    (since 20 = 2^2 + 4^2 is a sum of two squares).
+  note: Al-Karaji tested the expression by his standard istiqra' substitutions
+    (requiring either the leading or constant coefficient to be a square, or a
+    visible factorization) and mistakenly concluded no rational square exists,
+    overlooking that completing the square yields (x - 5)^2 + y^2 = 20 = 2^2 +
+    4^2.

@@ -1,0 +1,42 @@
+id: bhaskara-bijaganita-139
+title: Simultaneous congruence system (remainder 5 mod 6, 4 mod 5, 3 mod 4, 2 mod 3)
+statement: "Find the least positive integer N leaving remainders 5, 4, 3, 2 upon
+  division by 6, 5, 4, 3 respectively: N = 59 (since N + 1 is divisible by
+  lcm(6, 5, 4, 3) = 60, so N ≡ 59 mod 60)."
+kind: find
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Bījagaṇita (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-bijaganita
+  author: Bhāskara II (Bhāskarācārya)
+  work: Bījagaṇita
+  locus: Bījagaṇita, Anekavarṇasamīkaraṇa, verse 139 (BG 139; Colebrooke §159)
+  citation: V. G. Āpaṭe (ed.), Bījagaṇita of Bhāskarācārya (ASS 99, Poona, 1930);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Chinese Remainder Theorem (lcm(6, 5, 4, 3) = 60, N ≡ -1 mod 60);
+    verified in Lean (OldestOpen1277.IndianTier1.BhaskaraBG139_CRT59_true).
+  year: 1150
+  note: Classic 'eggs in a basket' remainder problem (earlier in Brahmagupta/Ibn
+    al-Haytham and later in Fibonacci's Liber abaci).
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraBG139_CRT59
+  resolution: OldestOpen1277.IndianTier1.BhaskaraBG139_CRT59_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: "Proved in Lean as an exact biconditional: (N % 6 = 5 ∧ N % 5 = 4 ∧ N % 4
+  = 3 ∧ N % 3 = 2) <-> N % 60 = 59. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are."

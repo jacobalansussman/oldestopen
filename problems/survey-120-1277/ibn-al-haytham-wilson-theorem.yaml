@@ -1,0 +1,46 @@
+id: ibn-al-haytham-wilson-theorem
+title: Does every prime p divide (p - 1)! + 1 (Ibn al-Haytham's Wilson theorem)?
+statement: For every prime number p, the integer (p - 1)! + 1 is divisible by p,
+  and leaves remainder 1 upon division by every integer k with 2 <= k <= p - 1.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1038
+  note: Composition date of Ibn al-Haytham's Maqala fi mas'ala 'adadiyya (Cairo,
+    c. 1000-1038 CE).
+source:
+  text: ibn-al-haytham-number-theory
+  author: Ibn al-Haytham (al-Hasan ibn al-Hasan)
+  work: Maqala fi istikhraj mas'ala 'adadiyya (Treatise on Solving a Numerical
+    Problem)
+  locus: MS IO Loth 734 f. 121v (Rashed 1980, Arabic p. 318, trans. p. 320)
+  citation: R. Rashed, 'Ibn al-Haytham et le theoreme de Wilson', Archive for
+    History of Exact Sciences 22 (1980), pp. 305-321 (critical Arabic edition
+    from MS India Office Library Loth 734, f. 121, pp. 317-319; French
+    translation pp. 316, 319-321). Our English translation. MS IO Loth 734 f.
+    121v (Rashed 1980, Arabic p. 318, trans. p. 320).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated by Ibn al-Haytham (c. 1000-1038); first surviving proof
+    published by J.-L. Lagrange (1771, Demonstration d'un Theoreme Nouveau);
+    verified in Lean (OldestOpen1277.IslamicTier1.IbnAlHaythamWilson_true).
+  year: 1771
+  note: Proved in Lean via ZMod.wilsons_lemma for p | (p-1)! + 1 and elementary
+    factorial divisibility for the remainder 1 mod k (2 <= k <= p-1).
+lean:
+  statement: OldestOpen1277.IslamicTier1.IbnAlHaythamWilson
+  resolution: OldestOpen1277.IslamicTier1.IbnAlHaythamWilson_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Earliest known statement of Wilson's theorem, predating Leibniz and John
+  Wilson / Edward Waring (1770) by more than seven centuries. Edited and
+  translated by R. Rashed (1980). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

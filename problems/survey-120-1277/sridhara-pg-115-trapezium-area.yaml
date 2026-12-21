@@ -1,0 +1,45 @@
+id: sridhara-pg-115-trapezium-area
+title: Exact area of a trapezium and triangle ((base + face)/2 * altitude) (Rule
+  115 & Ex. 128)
+statement: A trapezium with parallel base b, face f, and altitude h decomposed
+  into a rectangle of width f and two flanking right triangles of bases x1, x2
+  (with x1 + f + x2 = b) has total area f*h + (x1*h)/2 + (x2*h)/2 = ((b +
+  f)/2)*h. In Ex. 128 (base 39, face 25, equal flanks 25, altitude 24), 7^2 +
+  24^2 = 25^2 and the area equals 768.
+kind: find
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Plane Figures, Rule 115 & Ex. 128 (Shukla 1959, trans. pp. 88–89; PDF pp.
+    327–328)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic decomposition and exact check for Ex. 128; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG115_TrapeziumArea_true).
+  year: 750
+  note: Exact area rule for all parallel-sided quadrilaterals (trapezia) and
+    triangles (f = 0).
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG115_TrapeziumArea
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG115_TrapeziumArea_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Shukla 1959 pp. 88–89. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

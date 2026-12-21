@@ -1,0 +1,58 @@
+id: qin-jiushao-shushu-jiuzhang-1-02
+title: Ancient calendar epoch conjunction cycle (古曆會積)
+statement: Combining the ancient tropical year 365 1/4 days, synodic month 29
+  499/940 days, and 60-day sexagenary cycle by the Dayan algorithm yields a full
+  cycle of 18,240 years = 225,600 months = 6,662,160 days; however, as noted by
+  the Siku editors and Libbrecht (1973), the stated elapsed/remaining year
+  counts (9,163 and 9,077) contain a computational error in mixing Kaixi
+  calendar sexagenary dates with the ancient Sifen calendar parameters.
+kind: find
+date:
+  earliest: 1247
+  latest: 1247
+  note: Preface dated Chunyou 7 (1247 CE).
+source:
+  text: qin-jiushao-shushu-jiuzhang
+  author: Qin Jiushao (秦九韶)
+  work: Shushu jiuzhang (數書九章 / 數學九章)
+  locus: Chapter 1 (Dayan (大衍, Indeterminate Analysis / Chinese Remainder
+    Theorem)), Problem 2 (卷1上)
+  citation: "Qin Jiushao, Shushu jiuzhang (Siku Quanshu edition 數學九章,
+    zh.wikisource.org), Ch. 1 Problem 2 (卷1上: 古厯會積); cf. Ulrich Libbrecht,
+    Chinese Mathematics in the Thirteenth Century (MIT Press, 1973)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Qin Jiushao's worked procedure (1247 CE), Siku Quanshu editorial
+    commentary, and Ulrich Libbrecht, Chinese Mathematics in the Thirteenth
+    Century (1973).
+  year: 1973
+  note: Siku editors explicitly annotate '按荅數皆不合'; Libbrecht (1973, pp. 366-372)
+    verifies the period 18,240 years = 225,600 months = 6,662,160 days while
+    confirming errors in the congruence setup and elapsed-year result.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Siku editors explicitly annotate '按荅數皆不合'; Libbrecht (1973, pp. 366-372)
+  verifies the period 18,240 years = 225,600 months = 6,662,160 days while
+  confirming errors in the congruence setup and elapsed-year result. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.
+error:
+  suspected: false
+  kind: computation
+  origin: composition
+  propagated: true
+  expected: Consistent calendar period 18,240 yr (6,662,160 d), but Kaixi dates
+    cannot be reconciled with Sifen constants without contradiction
+  note: Siku editors note '題數已不相蒙即推算無誤亦未合' and Libbrecht (1973) documents the
+    computational slip in the Dayan reduction.

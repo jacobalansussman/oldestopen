@@ -1,0 +1,48 @@
+id: biruni-chords-01-broken-chord
+title: Archimedes's Broken-Chord Theorem (al-Da'wa al-Ula)
+statement: Let crd(R, theta) = 2R sin(theta/2) be the chord of central angle
+  theta in a circle of radius R. For an inscribed broken chord AB + BC
+  subtending arcs (gamma + delta) and (gamma - delta) whose midpoint of arc AC
+  drops perpendicular DE to the longer chord AB, the segment AE = crd(R, gamma)
+  * cos(delta/2) satisfies 2 * AE = crd(R, gamma + delta) + crd(R, gamma -
+  delta), i.e., AE = EB + BC.
+kind: yes-no
+date:
+  earliest: 1020
+  latest: 1030
+  note: al-Bīrūnī composed the Treatise on Chords in Ghazna c. 1020–1030 CE
+    (completed 1027 CE in the Patna manuscript).
+source:
+  text: al-biruni-chords
+  author: Abū Rayḥān Muḥammad ibn Aḥmad al-Bīrūnī
+  work: Istikhrāj al-awtār fī al-dāʾira (Treatise on Chords)
+  locus: First Claim (al-Daʿwā al-ūlā, Hyderabad 1948, pp. 3–22; OpenITI ara1)
+  citation: "Abū Rayḥān al-Bīrūnī, Kitāb istikhrāj al-awtār fī al-dāʾira
+    bi-khawāṣṣ al-khaṭṭ al-munḥanī al-wāqiʿ fīhā (Hyderabad: Osmania Oriental
+    Publications Bureau, 1948; OpenITI UTF-8 text
+    raw/islamic-classical/al-biruni-chords/openiti-al-biruni-istikhraj-al-awtar\
+    -ara1.txt)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Archimedes (lost Book of Lemmas) and 20+ proofs collected by al-Bīrūnī
+    (c. 1027 CE)
+  year: 1027
+  note: Trigonometric identity 2 sin(gamma/2) cos(delta/2) = sin((gamma+delta)/2)
+    + sin((gamma-delta)/2) via Real.sin_add and Real.sin_sub.
+lean:
+  statement: OldestOpen1277.Wave5Classics.Biruni01_BrokenChord
+  resolution: OldestOpen1277.Wave5Classics.Biruni01_BrokenChord_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Central unifying lemma of the entire Treatise on Chords, from which
+  al-Bīrūnī derives chord addition/subtraction laws. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

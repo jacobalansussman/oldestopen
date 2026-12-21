@@ -1,0 +1,49 @@
+id: fibonacci-lq-prop-16-square-plus-minus-root
+title: Can one find a rational square x^2 such that both x^2 + x and x^2 - x are
+  squares?
+statement: >-
+  There exists a positive rational number x (namely x = 25/24, arising from the
+  congruum 24 with squares 1, 25, 49)
+
+  such that both x^2 - x = (5/24)^2 and x^2 + x = (35/24)^2 are rational squares
+  (and similarly x^2 ± 2x are squares
+
+  for x = 25/12).
+kind: find
+date:
+  earliest: 1225
+  latest: 1225
+  note: Liber quadratorum (1225 CE).
+source:
+  text: fibonacci-liber-quadratorum
+  author: Fibonacci (Leonardo of Pisa)
+  work: Liber quadratorum (Book of Squares)
+  locus: Proposition 16, Boncompagni pp. 272-273
+  citation: B. Boncompagni (ed.), Scritti di Leonardo Pisano, Vol. II (Rome,
+    1862), pp. 272-273; L. E. Sigler (trans.), The Book of Squares (1987), Prop.
+    16.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Solved by Fibonacci in Liber quadratorum Prop. 16 (Boncompagni 1862,
+    pp. 272-273): x = 25/24 gives x^2 - x = (5/24)^2 and x^2 + x = (35/24)^2;
+    checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.LQProp16SquarePlusMinusRoot_tru\
+    e)."
+  year: 1225
+  note: Direct rational verification (and general construction from any congruum).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp16SquarePlusMinusRoot
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.LQProp16SquarePlusMinusRoot_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Fibonacci also notes on p. 273 the immediate extension to x^2 ± k·x =
+  square by scaling by k (illustrating k = 2). Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

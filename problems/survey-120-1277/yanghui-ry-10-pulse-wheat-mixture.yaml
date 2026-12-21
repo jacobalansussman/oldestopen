@@ -1,0 +1,44 @@
+id: yanghui-ry-10-pulse-wheat-mixture
+title: "Two-price mixture rule (pulse and wheat: 300 shi for 297 kuan)"
+statement: For any two-commodity mixture x + y = N and p1*x + p2*y = M with
+  distinct unit prices p1 != p2, y = (M - p1*N) / (p2 - p1) and x = N - y. In
+  Riyong suanfa Prob. 10 (preserved verbatim in Yongle dadian j.16343), buying
+  300 shi of pulse (785 wen/shi) and wheat (1160 wen/shi) for 297,000 wen gives
+  x = 136 shi pulse and y = 164 shi wheat.
+kind: find
+date:
+  earliest: 1262
+  latest: 1262
+  note: Yang Hui completed the Riyong suanfa in 1262 CE.
+source:
+  text: yang-hui-riyong-suanfa
+  author: Yang Hui (楊輝)
+  work: Riyong suanfa (日用算法)
+  locus: Problem 10 (Yongle dadian j.16343, L531–537; Lam Lay Yong 1972, p. 380)
+  citation: "Yang Hui (楊輝), Riyong suanfa (日用算法, 1262 CE), surviving fragments in
+    Yongle dadian juan 16343 and Lam Lay Yong, 'The Jih yung suan fa: An
+    Elementary Arithmetic Textbook of the Thirteenth Century', Isis 63(3)
+    (1972), 370–383 ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Yang Hui, Riyong suanfa (1262 CE), Yongle dadian j.16343
+  year: 1262
+  note: Eliminating x = N - y gives (p2 - p1)y = M - p1*N; concretely (297000 -
+    785*300)/(1160 - 785) = 61500/375 = 164, x = 136.
+lean:
+  statement: OldestOpen1277.Wave5Classics.YangHuiRY10_PulseWheatMixture
+  resolution: OldestOpen1277.Wave5Classics.YangHuiRY10_PulseWheatMixture_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verbatim surviving Riyong suanfa problem in Yongle dadian j.16343,
+  equivalent to the Chinese 'chicken-and-rabbit' rule. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

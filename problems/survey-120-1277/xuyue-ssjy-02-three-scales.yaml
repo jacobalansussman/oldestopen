@@ -1,0 +1,44 @@
+id: xuyue-ssjy-02-three-scales
+title: Xu Yue and Zhen Luan's three large-number scales (xiashu, zhongshu, shangshu)
+statement: "Starting from wan = 10^4, the three classical Chinese large-number
+  scales for the k-th rank (k >= 1: yi, zhao, jing, ...) are: lower scale
+  xiashu(k) = 10^(4 + k) (10^5, 10^6, 10^7, ...), middle scale zhongshu(k) =
+  10^(8 * k) (10^8, 10^16, 10^24, ...), and upper scale shangshu(k) = 10^(4 *
+  2^k) (10^8, 10^16, 10^32, ...), satisfying shangshu(k + 1) = shangshu(k)^2 and
+  xiashu(k) < zhongshu(k) <= shangshu(k) for all k >= 1."
+kind: yes-no
+date:
+  earliest: 190
+  latest: 220
+  note: Attributed to late Han mathematician Xu Yue (c. 190–220 CE) with
+    6th-century commentary by Zhen Luan.
+source:
+  text: xu-yue-shushu-jiyi
+  author: Xu Yue (徐岳) / Zhen Luan (甄鸞)
+  work: Shushu jiyi (數術記遺)
+  locus: Ten Ranks & Three Scales (Siku Quanshu UTF-8 text, L53)
+  citation: Xu Yue (徐岳, comm. Zhen Luan 甄鸞), Shushu jiyi (數術記遺, Siku Quanshu
+    edition), zh.wikisource.org critical UTF-8 text
+    (raw/chinese/xu-yue-shushu-jiyi/shushu-jiyi-siku.txt).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Xu Yue / Zhen Luan, Shushu jiyi (L53)
+  year: 200
+  note: "Direct exponent laws: (10^(4*2^k))^2 = 10^(4*2^(k+1)), and 4 + k < 8k <=
+    4*2^k for k >= 1."
+lean:
+  statement: OldestOpen1277.Wave7Classics.XuYue02_ThreeScales
+  resolution: OldestOpen1277.Wave7Classics.XuYue02_ThreeScales_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Remarkable doubly-exponential number scale reaching zai = 10^(4 * 2^10) =
+  10^4096 in the upper scale. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

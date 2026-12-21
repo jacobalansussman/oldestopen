@@ -1,0 +1,44 @@
+id: aryabhata-ganitapada-10
+title: Āryabhaṭa's approximation pi ≈ 62832 / 20000 = 3.1416
+statement: Adding 4 to 100, multiplying by 8, and adding 62000 gives 62832 as
+  the approximate circumference of a circle of diameter 20000; equivalently,
+  62832 / 20000 = 3927 / 1250 = 3.1416 approximates pi with error less than
+  10^(-4).
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 10 (AB 2.10)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Standard bounds 3.1415 < pi < 3.1416 (Real.pi_gt_d4, Real.pi_lt_d4);
+    verified in Lean (OldestOpen1277.IndianTier1.Aryabhata10_PiApprox_true).
+  year: 499
+  note: Crucially, Āryabhaṭa qualifies the ratio with 'āsanna' ('approximate'),
+    making the claim mathematically true rather than a false exact equality.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata10_PiApprox
+  resolution: OldestOpen1277.IndianTier1.Aryabhata10_PiApprox_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Matches the perimeter of a regular 384-gon (6 * 2^6 sides) inscribed in a
+  circle of diameter 20000, later cited by Bhāskara II (Līlāvatī 199) in reduced
+  form 3927/1250. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

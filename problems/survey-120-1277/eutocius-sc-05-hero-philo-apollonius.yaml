@@ -1,0 +1,47 @@
+id: eutocius-sc-05-hero-philo-apollonius
+title: Hero, Philo, and Apollonius's equidistant-center neusis for two mean
+  proportionals
+statement: Given a rectangle [0, a] x [0, b] (a, b > 0) with center (a/2, b/2),
+  a line through (a, b) meeting the axes at (a + u, 0) and (0, b + v) (u, v > 0)
+  satisfies collinearity u * v = a * b. If the two intercepts are equidistant
+  from the rectangle's center—((a/2 + u)^2 + (b/2)^2 = (a/2)^2 + (b/2 +
+  v)^2)—then a / v = v / u, v / u = u / b, and v^3 = a^2 * b.
+kind: construction
+date:
+  earliest: 510
+  latest: 540
+  note: Eutocius of Ascalon composed his commentaries on Archimedes in the early
+    6th century CE (dedicated to Ammonius and Isidore of Miletus).
+source:
+  text: eutocius-commentary-archimedes-sphere-cylinder
+  author: Eutocius of Ascalon (preserving Hero, Philo, Apollonius)
+  work: Commentary on Archimedes' On the Sphere and Cylinder
+  locus: In SC II.1, 'As Hero', 'As Philo', 'As Apollonius' (Heiberg III, pp.
+    58–66; XML @38965–43018)
+  citation: "Eutocius of Ascalon, Commentarii in libros De sphaera et cylindro (c.
+    510–540 CE), ed. J. L. Heiberg, Archimedis opera omnia cum commentariis
+    Eutocii, Vol. III (Leipzig: Teubner, 1915); First1KGreek TEI XML
+    (raw/greek-byzantine/eutocius-commentary-archimedes-sphere-cylinder/tlg4072\
+    .tlg001.1st1K-grc1.xml)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Hero / Philo / Apollonius apud Eutocius, In SC II.1
+  year: 520
+  note: Equidistance simplifies to u*(a + u) = v*(b + v); multiplying by v^2 and
+    using u*v = a*b gives (v^3 - a^2*b)*(b + v) = 0.
+lean:
+  statement: OldestOpen1277.Wave8GreekIslamic.EutociusSC05_HeroPhiloApollonius
+  resolution: OldestOpen1277.Wave8GreekIslamic.EutociusSC05_HeroPhiloApollonius_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Unifies the three closely related circle/neusis solutions of Hero, Philo,
+  and Apollonius. Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

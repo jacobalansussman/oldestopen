@@ -1,0 +1,40 @@
+id: abu-kamil-50-among-men
+title: Distributing 50 dirhams among x men versus x + 3 men
+statement: For a positive rational number x, 50/x - 50/(x + 3) = 3 + 1/2 + 1/4
+  (= 15/4) if and only if x = 5.
+kind: find
+date:
+  earliest: 880
+  latest: 920
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; his Kitab fi
+    al-jabr is dated c. 880-920 CE.
+source:
+  text: abu-kamil-algebra
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab fi al-jabr wa-l-muqabala
+  locus: Paris MS lat. 7377A f. 81r; Karpinski 1914 p. 46
+  citation: "L. C. Karpinski, 'The Algebra of Abu Kamil', American Mathematical
+    Monthly 21 (1914), pp. 37-48 (study and excerpts from the medieval Latin MS
+    Paris BnF lat. 7377A, ff. 71v-97r; cf. R. Rashed, Abu Kamil: Algebre et
+    analyse diophantienne, De Gruyter, 2012)."
+  witness: MS Paris BnF lat. 7377A, f. 81r
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abu Kamil, Kitab fi al-jabr (Karpinski 1914 p. 46); verified in Lean.
+  year: 900
+  note: Clearing denominators yields 15*x*(x + 3) = 600, i.e., (x - 5)*(x + 8) = 0.
+lean:
+  statement: OldestOpen1277.IslamicWave4.AbuKamil50AmongMen
+  resolution: OldestOpen1277.IslamicWave4.AbuKamil50AmongMen_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Classic recreational/commercial quadratic problem transmitted across
+  Arabic and European algebra. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

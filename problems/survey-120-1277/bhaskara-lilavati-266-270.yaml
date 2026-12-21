@@ -1,0 +1,51 @@
+id: bhaskara-lilavati-266-270
+title: "Aṅkapāśa: k-permutations of nonzero digits (60480) and stars-and-bars
+  digit-sum compositions (495)"
+statement: (1) The number of k-digit numbers with distinct nonzero digits (1..9)
+  is P(9, k) = 9*8*...*(10 - k); for k = 6 (Lil 267), P(9, 6) = 9*8*7*6*5*4 =
+  60480. (2) For n places and a fixed sum S of nonzero digits (1..9) with n <= S
+  < n + 9 (so the upper bound <= 9 per digit is never violated), the number of
+  n-digit compositions summing to S is C(S - 1, n - 1); for n = 5, S = 13 (Lil
+  270, note 13 < 5 + 9 = 14), the count is C(12, 4) = (12*11*10*9)/(1*2*3*4) =
+  495.
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Aṅkapāśa, verses 266–270 (Lil 266–270; Colebrooke §272–275)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Falling factorial P(9, 6) = 60480 and stars-and-bars bijection for
+    positive compositions of S into n parts (every part is <= S - (n - 1) <= 9
+    whenever S < n + 9); verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil266_270_Compositions495_true).
+  year: 1150
+  note: "Remarkably, Bhāskara explicitly states the exact sharp boundary condition
+    S < n + 9 (Lil 269: navānvitasthānakasaṃkhyakāyā ūne aṅkayoge) under which
+    no digit can exceed 9!"
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil266_270_Compositions495
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil266_270_Compositions495_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In Lean we verify both P(9, 6) = 60480, C(12, 4) = 495, AND the exact
+  cardinality of {(d_1, ..., d_5) in {1..9}^5 | d_1 + d_2 + d_3 + d_4 + d_5 =
+  13} = 495! Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

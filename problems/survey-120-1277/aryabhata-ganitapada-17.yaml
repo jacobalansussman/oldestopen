@@ -1,0 +1,44 @@
+id: aryabhata-ganitapada-17
+title: Pythagorean theorem and chord-arrow (power of a point) identity
+statement: In a right triangle with legs a, b and hypotenuse c, a^2 + b^2 = c^2;
+  and in a circle of diameter d, if a perpendicular chord of half-length y
+  divides the diameter into two arrows (sagittae) s_1 and s_2 = d - s_1, then
+  s_1 * s_2 = y^2.
+kind: yes-no
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 17 (AB 2.17)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid Elements I.47 and III.35; algebraic equivalence (r^2 - (r -
+    s)^2 = s*(2r - s)) verified in Lean
+    (OldestOpen1277.IndianTier1.Aryabhata17_PythagorasChord_true).
+  year: -300
+  note: Both parts follow immediately from the right triangle formed by the
+    radius, half-chord, and distance from center to chord.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata17_PythagorasChord
+  resolution: OldestOpen1277.IndianTier1.Aryabhata17_PythagorasChord_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The chord-arrow identity s*(d - s) = (c/2)^2 is a cornerstone of Indian
+  circle geometry and eclipse calculations. Extracted during the 120-1277 CE
+  survey (single pass). The source words are not quoted here because the edition
+  that was read may be in copyright; the locus above says where they are.

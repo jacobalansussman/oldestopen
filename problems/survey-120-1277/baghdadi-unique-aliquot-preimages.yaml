@@ -1,0 +1,49 @@
+id: baghdadi-unique-aliquot-preimages
+title: Are 4, 8, 15, and 14 the unique preimages of 3, 7, 9, and 10 under the
+  sum-of-proper-divisors function?
+statement: >-
+  Among all positive integers n: (a) sigma_0(n) = 3 iff n = 4; (b) sigma_0(n) =
+  7 iff n = 8; (c) sigma_0(n) = 9 iff
+
+  n = 15; and (d) sigma_0(n) = 10 iff n = 14.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1037
+  note: Composition date of al-Baghdadi's al-Takmila fi al-hisab.
+source:
+  text: al-baghdadi-takmila
+  author: Abu Mansur 'Abd al-Qahir al-Baghdadi
+  work: al-Takmila fi al-hisab (Completion of Arithmetic)
+  locus: Part 5, Chapter 8, p. 240
+  citation: "A. S. Saidan (ed.), 'Abd al-Qahir ibn Tahir al-Baghdadi: al-Takmila
+    fi al-hisab (Kuwait: Institute of Arab Manuscripts, 1985), p. 240. Our
+    translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Stated by al-Baghdadi (Saidan 1985, p. 240); elementary proof (for any
+    composite n, sigma_0(n) >= 1 + d for a divisor d >= sqrt(n), bounding all
+    solutions of sigma_0(n) <= 10 to n <= 81); checked in Lean
+    (OldestOpen1277.BaghdadiTakmila.UniqueAliquotPreimages_true).
+  year: 1037
+  note: Finite check once n is bounded above by (k - 1)^2 for composite n with
+    sigma_0(n) = k.
+lean:
+  statement: OldestOpen1277.BaghdadiTakmila.UniqueAliquotPreimages
+  resolution: OldestOpen1277.BaghdadiTakmila.UniqueAliquotPreimages_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Remarkable early study of the fibers of the aliquot-sum function sigma_0(n),
+  right alongside the untouchable
+
+  numbers 2 and 5 on the same page. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

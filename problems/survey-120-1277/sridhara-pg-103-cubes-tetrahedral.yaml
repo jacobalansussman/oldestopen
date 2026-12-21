@@ -1,0 +1,41 @@
+id: sridhara-pg-103-cubes-tetrahedral
+title: Sum of cubes and tetrahedral sum of triangular numbers (Rule 103 & Ex. 117)
+statement: "For every natural number n: (1) 4 * (sum_{r=1}^n r^3) = (n^2 + n)^2,
+  and (2) 6 * (sum_{m=1}^n sum_{r=1}^m r) = (n^2 + n) * (n + 2). At n = 10 (Ex.
+  117), these sums equal 3025 and 220."
+kind: find
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Series (Squares, Cubes, and Successive Sums), Rule 103 & Ex. 117 (Shukla
+    1959, trans. p. 83; PDF p. 322)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Induction on n; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG103_CubesTetrahedral_true).
+  year: 750
+  note: Uses the common factor (n^2 + n)/2 = T_n for both sums.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG103_CubesTetrahedral
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG103_CubesTetrahedral_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Verified directly from Shukla 1959 p. 83. Extracted during the 120-1277
+  CE survey (single pass). The source words are not quoted here because the
+  edition that was read may be in copyright; the locus above says where they
+  are.

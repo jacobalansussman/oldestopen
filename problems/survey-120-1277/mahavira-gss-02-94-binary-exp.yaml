@@ -1,0 +1,42 @@
+id: mahavira-gss-02-94-binary-exp
+title: Binary exponentiation (repeated squaring and multiplication) for r^n
+statement: The recursive binary-exponentiation algorithm binPow(r, 0) = 1,
+  binPow(r, 2*k) = (binPow(r, k))^2 for k > 0, and binPow(r, 2*k + 1) = r *
+  binPow(r, 2*k) computes r^n for all r in Q and n in N (illustrated in
+  Raṅgācārya's note for n = 12).
+kind: yes-no
+date:
+  earliest: 850
+  latest: 850
+  note: Composed c. 850 CE during the reign of the Rāṣṭrakūṭa king Amoghavarṣa I
+    (r. 814–878 CE).
+source:
+  text: mahavira-ganitasarasangraha
+  author: Mahāvīra (Mahāvīrācārya)
+  work: Gaṇitasārasaṅgraha
+  locus: Chapter II (Arithmetical Operations), verse 94 (Raṅgācārya 1912, pp. 30–31)
+  citation: "M. Raṅgācārya (ed. & tr.), The Gaṇita-sāra-saṅgraha of Mahāvīrācārya
+    with English Translation and Notes (Madras: Government Press, 1912)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Strong induction on n; verified in Lean
+    (OldestOpen1277.GreekHebrewIndianWave3.Mahavira02_94_BinaryExp_true).
+  year: 850
+  note: Exact algorithmic specification of O(log n) exponentiation by squaring.
+lean:
+  statement: OldestOpen1277.GreekHebrewIndianWave3.Mahavira02_94_BinaryExp
+  resolution: OldestOpen1277.GreekHebrewIndianWave3.Mahavira02_94_BinaryExp_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Follows Piṅgala's Chandahsūtra binary-exponentiation tradition and
+  applies it directly to geometric series summation. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

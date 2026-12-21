@@ -1,0 +1,46 @@
+id: lm-b184-b185-boiling-must
+title: "Liber Mahameleth B.184 & B.185: solvable must-boiling concentration equations"
+statement: "In Liber Mahameleth's solvable boiling-must problems: (1) B.184:
+  boiling 10 measures down to 1/3 after 2 overflow leaves 8 measures to be
+  reduced to 8/3 = 2 + 2/3; (2) B.185: starting with x > 4 measures, evaporating
+  2 (concentrating by x/(x - 2)), overflowing 2 (leaving x - 4), and boiling
+  down to 1/3 of original volume yields final volume (x - 4) * (x / (x - 2)) *
+  (1/3) = 5/2, whose unique solution with x > 4 is x = 10."
+kind: find
+date:
+  earliest: 1140
+  latest: 1160
+  note: Composed in Toledo in the mid-12th century (John of Seville circle),
+    largest Latin commercial-algebra treatise before Fibonacci.
+source:
+  text: liber-mahameleth
+  author: Anonymous (Toledo; John of Seville circle)
+  work: Liber Mahameleth
+  locus: Problems B.184–B.185 (Sesiano 2014, trans. pp. 883–887)
+  citation: "Anonymous (Toledo, 12th century), Liber Mahameleth, ed., tr. & comm.
+    Jacques Sesiano, Liber Mahameleth: A 12th-Century Mathematical Treatise,
+    Sources and Studies in the History of Mathematics and Physical Sciences
+    (Cham: Springer, 2014) ([local archive] (1).pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liber Mahameleth B.184–B.185 (c. 1150); Sesiano (2014, pp. 883–887)
+  year: 1150
+  note: Clearing denominators in B.185 gives 2x^2 - 23x + 30 = (x - 10)(2x - 3) =
+    0, so x > 4 uniquely forces x = 10.
+lean:
+  statement: OldestOpen1277.Wave6Classics.LM_B184_BoilingMust
+  resolution: OldestOpen1277.Wave6Classics.LM_B184_BoilingMust_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Companion solvable problems immediately following the impossible B.183;
+  B.185 is a genuinely quadratic concentration problem. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

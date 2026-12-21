@@ -1,0 +1,45 @@
+id: thabit-amicable-pair-220-284
+title: Are 220 and 284 amicable numbers (the n = 2 case of Thabit's rule)?
+statement: >-
+  The numbers 220 = 2^2 · 5 · 11 and 284 = 2^2 · 71 are amicable: the sum of the
+  proper divisors of 220 is 284, and
+
+  the sum of the proper divisors of 284 is 220.
+kind: yes-no
+date:
+  earliest: 860
+  latest: 900
+  note: Concrete n = 2 instance of Thabit ibn Qurra's Proposition 10.
+source:
+  text: thabit-amicable-numbers
+  author: Thabit ibn Qurra
+  work: Maqala fi istikhraj al-a'dad al-mutahabba (Treatise on Finding Amicable
+    Numbers)
+  locus: Proposition 10 (n = 2 instance), pp. 50-53
+  citation: "A. S. Saidan (ed.), Amicable Numbers by Thabit ibn Qurra (Amman:
+    Jordan University, 1977), pp. 50-53 (with concrete n = 2 specialization
+    2^2·5·11 = 220, 2^2·71 = 284)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Follows directly from Thabit's Proposition 10 at n = 2 and by direct
+    divisor summation (1+2+4+5+10+11+20+22+44+55+110 = 284, 1+2+4+71+142 = 220);
+    checked in Lean (OldestOpen1277.ThabitAmicable.Amicable220_284_true).
+  year: 900
+  note: First concrete instance of Thabit's rule (previously cited by Iamblichus
+    c. 300 CE).
+lean:
+  statement: OldestOpen1277.ThabitAmicable.Amicable220_284
+  resolution: OldestOpen1277.ThabitAmicable.Amicable220_284_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: The smallest amicable pair, produced by Thabit's rule at n = 2 (p = 5, q
+  = 11, r = 71). Extracted during the 120-1277 CE survey (single pass). The
+  source words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

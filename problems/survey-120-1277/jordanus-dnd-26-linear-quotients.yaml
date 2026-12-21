@@ -1,0 +1,42 @@
+id: jordanus-dnd-26-linear-quotients
+title: Dividing a number into two parts whose quotients by distinct divisors sum
+  to k (Prop. I.26)
+statement: If a + b = s and a / c + b / d = k with c != 0, d != 0, c != d, then
+  a = c * (s - d * k) / (c - d) and b = d * (c * k - s) / (c - d). In Jordanus's
+  example (s = 10, c = 3, d = 2, k = 4), a = 6 and b = 4.
+kind: find
+date:
+  earliest: 1220
+  latest: 1235
+  note: Jordanus de Nemore flourished c. 1220–1235 CE; De numeris datis is the
+    landmark medieval European treatise of symbolic algebra.
+source:
+  text: jordanus-de-numeris-datis
+  author: Jordanus de Nemore
+  work: De numeris datis
+  locus: Book I, Prop. 26 (Treutlein 1879, §26, p. 142; PDF p. 355)
+  citation: "P. Treutlein (ed.), 'Der Traktat des Jordanus Nemorarius De numeris
+    datis', Abhandlungen zur Geschichte der Mathematik, Heft 2 (Leipzig:
+    Teubner, 1879), pp. 125–166."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: 2x2 linear system solution; verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND26_LinearQuotients_true).
+  year: 1225
+  note: Classic weighted-average / mixture linear system in symbolic letter form.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND26_LinearQuotients
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.JordanusDND26_LinearQuotients_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Directly verified from Treutlein (1879) p. 142. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

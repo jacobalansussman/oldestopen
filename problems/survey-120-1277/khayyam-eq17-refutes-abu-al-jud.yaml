@@ -1,0 +1,45 @@
+id: khayyam-eq17-refutes-abu-al-jud
+title: Khayyam's numerical refutation of Abu al-Jud's false impossibility bound
+  on x^3 + r^3 = cx^2
+statement: Refuting Abu al-Jud's claim that x^3 + r^3 = c*x^2 has no positive
+  solution whenever r > c/2, Omar Khayyam's counterexample c = 80, r = 41
+  satisfies 41 > 80/2 = 40 yet x^3 + 41^3 = 80*x^2 admits two distinct positive
+  roots 0 < x1 < x2 < 80 (since 27*41^3 = 1860867 < 2048000 = 4*80^3).
+kind: yes-no
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Eq. 17 & Additional Remarks, Woepcke 1851 Arabic p. 26, French pp. 43, 82-87
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra (Woepcke 1851 Arabic p. 26, French pp. 43,
+    82-87); verified in Lean.
+  year: 1074
+  note: Follows immediately from KhayyamEq17CubePlusNumEqSquares at a = 41^3, c =
+    80, since 27*41^3 < 4*80^3.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq17RefutesAbuAlJud
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq17RefutesAbuAlJud_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Celebrated historical polemic in which Omar Khayyam discovers and refutes
+  an error by Abu al-Jud ibn al-Layth via a concrete numerical counterexample.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

@@ -1,0 +1,47 @@
+id: khayyam-eq21-cube-roots-num-eq-squares
+title: "Equation 21 (x^3 + bx + a = cx^2): root bound, impossible regime,
+  two-root regime, and circle-hyperbola construction"
+statement: "For all reals a, b, c > 0, the quadrinomial cubic x^3 + b*x + a =
+  c*x^2 satisfies: (1) every positive root satisfies x < c; (2) if c^2 <= 4*b,
+  no positive root exists (impossible case); (3) if 8*a + 4*b*c < c^3, two
+  distinct positive roots exist in (0, c); (4) any intersection (x, y) with x >
+  0 of Khayyam's circle y^2 = (c - x)*(x + a/b) and hyperbola x*y = sqrt(b)*(x +
+  a/b) satisfies x^3 + b*x + a = c*x^2."
+kind: classification
+date:
+  earliest: 1070
+  latest: 1079
+  note: Composed in Samarkand under Abu Tahir before Omar Khayyam's appointment to
+    the Isfahan observatory in 1074-1079 CE.
+source:
+  text: omar-khayyam-algebra
+  author: Omar Khayyam
+  work: Risala fi al-barahin 'ala masa'il al-jabr wa-l-muqabala
+  locus: Third quadrinomial cubic (Eq. 21), Woepcke 1851 Arabic p. 31, French pp.
+    49-51
+  citation: "F. Woepcke (ed. & trans.), L'Algebre d'Omar Alkhayyami, publiee,
+    traduite et accompagnee d'extraits de manuscrits inedits (Paris: Benjamin
+    Duprat, 1851; critical Arabic text from Paris BnF and Leiden MSS)."
+  witness: MSS Paris BnF / Leiden (Woepcke 1851)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Omar Khayyam, Algebra Eq. 21 (Woepcke 1851 Arabic p. 31, French pp.
+    49-51); verified in Lean.
+  year: 1074
+  note: Uses 4*(x^3 + bx + a - cx^2) = 4*x*(x - c/2)^2 + x*(4b - c^2) + 4a for the
+    impossible regime and IVT at x = 0, c/2, c for the two-root regime.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KhayyamEq21CubeRootsNumEqSquares
+  resolution: OldestOpen1277.IslamicWave4.KhayyamEq21CubeRootsNumEqSquares_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Illustrates Khayyam's detailed case analysis of quadrinomial cubics with
+  impossible and two-root regimes. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

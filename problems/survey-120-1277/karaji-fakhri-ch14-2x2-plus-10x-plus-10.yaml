@@ -1,0 +1,44 @@
+id: karaji-fakhri-ch14-2x2-plus-10x-plus-10
+title: "Chapter XIV istiqra' impossibility: 2x^2 + 10x + 10 is never a rational
+  square"
+statement: There do not exist rational numbers x, y such that 2*x^2 + 10*x + 10
+  = y^2 (equivalently, (2*x + 5)^2 - 2*y^2 = 5 has no rational solution).
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1020
+  note: Dedicated to the Buyid vizier Fakhr al-Mulk (in office 1011-1016 CE);
+    traditionally dated c. 1000-1020 CE.
+source:
+  text: al-karaji-fakhri
+  author: Abu Bakr al-Karaji
+  work: al-Fakhri fi sina'at al-jabr wa-l-muqabala
+  locus: Ch. XIV (Istiqra'), Woepcke 1853 p. 74; Saidan 1986 p. 168
+  citation: "A. S. Saidan (ed.), History of Algebra in Medieval Islam, Part 1:
+    Study built upon al-Fakhri of al-Karaji (Kuwait, 1986); F. Woepcke, Extrait
+    du Fakhri, traite d'algebre par Abou Bekr Mohammed ben Alhacan Alkarkhi
+    (Paris: Imprimerie Imperiale, 1853)."
+  witness: MS Paris BnF ar. 2459 / Saidan Arabic edition
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Modular descent modulo 5 on a^2 - 2*b^2 = 5*d^2 (2 is a quadratic
+    non-residue mod 5); verified in Lean.
+  year: 1853
+  note: Al-Karaji asserts impossibility without proof; descent modulo 5 proves no
+    rational solution exists.
+lean:
+  statement: OldestOpen1277.IslamicWave4.KarajiCh14Impossible2
+  resolution: OldestOpen1277.IslamicWave4.KarajiCh14Impossible2_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Second of al-Karaji's three Chapter XIV examples of unsolvable quadratic
+  Diophantine forms; genuinely impossible by local obstruction at p = 5.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

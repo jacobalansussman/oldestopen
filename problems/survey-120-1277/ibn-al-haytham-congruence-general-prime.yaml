@@ -1,0 +1,48 @@
+id: ibn-al-haytham-congruence-general-prime
+title: General infinite family of solutions for any prime p via lcm(2, ..., p - 1)
+statement: For every prime p, letting m = lcm(2, 3, ..., p - 1), we have gcd(m,
+  p) = 1 and there exists h0 < p such that for every natural number t, n = m*(h0
+  + t*p) + 1 is divisible by p and leaves remainder 1 upon division by every
+  integer k with 2 <= k <= p - 1.
+kind: yes-no
+date:
+  earliest: 1000
+  latest: 1038
+  note: Composition date of Ibn al-Haytham's Maqala fi mas'ala 'adadiyya (Cairo,
+    c. 1000-1038 CE).
+source:
+  text: ibn-al-haytham-number-theory
+  author: Ibn al-Haytham (al-Hasan ibn al-Hasan)
+  work: Maqala fi istikhraj mas'ala 'adadiyya (Treatise on Solving a Numerical
+    Problem)
+  locus: MS IO Loth 734 f. 121v (Rashed 1980, Arabic pp. 318-319, trans. pp. 320-321)
+  citation: R. Rashed, 'Ibn al-Haytham et le theoreme de Wilson', Archive for
+    History of Exact Sciences 22 (1980), pp. 305-321 (critical Arabic edition
+    from MS India Office Library Loth 734, f. 121, pp. 317-319; French
+    translation pp. 316, 319-321). Our English translation. MS IO Loth 734 f.
+    121v (Rashed 1980, Arabic pp. 318-319, trans. pp. 320-321).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Ibn al-Haytham (c. 1000-1038); Chinese Remainder Theorem / Wilson's
+    theorem; verified in Lean
+    (OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceGeneralPrime_true).
+  year: 1038
+  note: Since m | (p-1)! and p | ((p-1)! + 1), gcd(m, p) = 1 and taking h0 =
+    ((p-1)!/m) mod p gives p | (m*(h0 + t*p) + 1) and m*(h0 + t*p) + 1 = 1 (mod
+    k) for all 2 <= k <= p-1.
+lean:
+  statement: OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceGeneralPrime
+  resolution: OldestOpen1277.IslamicTier1.IbnAlHaythamCongruenceGeneralPrime_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Generalizes the p = 7 second method to arbitrary primes p, producing
+  infinitely many solutions. Extracted during the 120-1277 CE survey (single
+  pass). The source words are not quoted here because the edition that was read
+  may be in copyright; the locus above says where they are.

@@ -1,0 +1,39 @@
+id: sunzi-suanjing-2-26
+title: Three men sharing half of each other's money (三人持錢)
+statement: The linear system A + (B+C)/2 = 90, B + (A+C)/2 = 70, C + (A+B)/2 =
+  56 has the unique solution A = 72, B = 32, C = 4.
+kind: find
+date:
+  earliest: 280
+  latest: 470
+  note: Composition of Sunzi suanjing (dated between late 3rd and 5th century CE).
+source:
+  text: sunzi-suanjing
+  author: Sunzi (孫子)
+  work: Sunzi suanjing (孫子算經)
+  locus: Juan 2, Problem 26
+  citation: Sunzi suanjing, Juan 2, Problem 26 (zh.wikisource.org); cf. Lam Lay
+    Yong & Ang Tian Se, Fleeting Footsteps (1992/2004).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct arithmetic verification; cf. Lam & Ang, Fleeting Footsteps
+    (1992); verified in Lean
+    (OldestOpen1277.ChineseTier1.SunziThreeMenCoins_true).
+  year: 400
+  note: Solved cleanly via linear elimination; formalized in Lean.
+lean:
+  statement: OldestOpen1277.ChineseTier1.SunziThreeMenCoins
+  resolution: OldestOpen1277.ChineseTier1.SunziThreeMenCoins_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Solved cleanly via linear elimination; formalized in Lean. Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

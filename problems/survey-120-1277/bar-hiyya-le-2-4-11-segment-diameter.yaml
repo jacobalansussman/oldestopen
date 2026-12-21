@@ -1,0 +1,47 @@
+id: bar-hiyya-le-2-4-11-segment-diameter
+title: Circle diameter from chord and sagitta of a circular segment (c = 8, h =
+  2 -> d = 10)
+statement: In any circular segment of chord c, sagitta (height) h != 0, and
+  circle diameter d satisfying the intersecting-chords theorem h * (d - h) =
+  (c/2)^2, the diameter is d = (c/2)^2 / h + h. In Liber Embadorum Ch. II Pt. 4
+  §11, chord c = 8 and sagitta h = 2 give diameter d = 4^2 / 2 + 2 = 10.
+kind: find
+date:
+  earliest: 1116
+  latest: 1116
+  note: Abraham bar Ḥiyya wrote the Ḥibbur ha-Meshiḥah in Barcelona c. 1116 CE;
+    Plato of Tivoli translated it into Latin as Liber Embadorum in 1145 CE.
+source:
+  text: abraham-bar-hiyya-hibbur-ha-meshihah
+  author: Abraham bar Ḥiyya (Savasorda)
+  work: Ḥibbur ha-Meshiḥah ve-ha-Tishboret (Liber Embadorum)
+  locus: Ch. II, Pt. 4, §11 (Curtze 1902, pp. 102–103)
+  citation: "Abraham bar Ḥiyya (Savasorda), Ḥibbur ha-Meshiḥah ve-ha-Tishboret
+    (1116 CE), Plato of Tivoli's 1145 Latin translation Liber Embadorum, ed. &
+    tr. Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter
+    und der Renaissance, I (Leipzig: Teubner, 1902), pp. 1–183
+    (scans/hebrew-syriac-armenian-other/abraham-bar-hiyya-hibbur-ha-meshihah/cu\
+    rtze_1902_liber_embadorum_latin.pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Abraham bar Ḥiyya, Liber Embadorum (1116/1145), Ch. II Pt. 4 §11 (via
+    Euclid III.35)
+  year: 1116
+  note: Dividing h*(d - h) = (c/2)^2 by h != 0 gives d = (c/2)^2 / h + h;
+    concretely 4^2/2 + 2 = 10.
+lean:
+  statement: OldestOpen1277.Wave5Classics.BarHiyya_2_4_11_SegmentDiameter
+  resolution: OldestOpen1277.Wave5Classics.BarHiyya_2_4_11_SegmentDiameter_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Key lemma used by Bar Hiyya before computing circular-segment arc lengths
+  via his chord table. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

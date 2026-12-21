@@ -1,0 +1,44 @@
+id: biruni-chords-03-heron-area
+title: Heron–Archimedes triangle area formula from the broken-chord lemmas
+statement: For any triangle with sides a, b, c, semiperimeter s = (a + b + c)/2,
+  angle gamma satisfying the Law of Cosines c^2 = a^2 + b^2 - 2ab cos(gamma),
+  and area A = (1/2) ab sin(gamma), A^2 = s * (s - a) * (s - b) * (s - c).
+kind: yes-no
+date:
+  earliest: 1020
+  latest: 1030
+  note: al-Bīrūnī composed the Treatise on Chords in Ghazna c. 1020–1030 CE
+    (completed 1027 CE in the Patna manuscript).
+source:
+  text: al-biruni-chords
+  author: Abū Rayḥān Muḥammad ibn Aḥmad al-Bīrūnī
+  work: Istikhrāj al-awtār fī al-dāʾira (Treatise on Chords)
+  locus: Section on triangle area (Archimedes/Heron theorem, Hyderabad 1948, pp.
+    58–61; OpenITI ara1)
+  citation: "Abū Rayḥān al-Bīrūnī, Kitāb istikhrāj al-awtār fī al-dāʾira
+    bi-khawāṣṣ al-khaṭṭ al-munḥanī al-wāqiʿ fīhā (Hyderabad: Osmania Oriental
+    Publications Bureau, 1948; OpenITI UTF-8 text
+    raw/islamic-classical/al-biruni-chords/openiti-al-biruni-istikhraj-al-awtar\
+    -ara1.txt)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Archimedes / Heron (Metrica I.8); al-Bīrūnī, Istikhrāj al-awtār (c. 1027 CE)
+  year: 1027
+  note: Eliminating sin^2 gamma = 1 - cos^2 gamma and 2ab cos gamma = a^2 + b^2 -
+    c^2 yields 16 A^2 = (a+b+c)(a+b-c)(a-b+c)(-a+b+c).
+lean:
+  statement: OldestOpen1277.Wave5Classics.Biruni03_HeronArea
+  resolution: OldestOpen1277.Wave5Classics.Biruni03_HeronArea_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Famous historical source where al-Bīrūnī attributes 'Heron's formula'
+  directly to Archimedes. Extracted during the 120-1277 CE survey (single pass).
+  The source words are not quoted here because the edition that was read may be
+  in copyright; the locus above says where they are.

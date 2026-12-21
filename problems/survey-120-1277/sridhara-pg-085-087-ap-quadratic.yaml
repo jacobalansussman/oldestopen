@@ -1,0 +1,45 @@
+id: sridhara-pg-085-087-ap-quadratic
+title: Śrīdharācārya's quadratic completion and AP number-of-terms formula
+  (Rules 85 & 87)
+statement: "(1) Śrīdharācārya's completion-of-the-square identity: 4*A*(A*x^2 +
+  B*x) + B^2 = (2*A*x + B)^2. (2) For an arithmetic progression with a, d, n > 0
+  and sum s = n*(2*a + (n - 1)*d)/2, (Real.sqrt (8*d*s + (2*a - d)^2) - 2*a + d)
+  / (2*d) = n."
+kind: yes-no
+date:
+  earliest: 750
+  latest: 850
+  note: Śrīdharācārya flourished c. 750–850 CE (between Brahmagupta 628 CE and
+    Mahāvīra 850 CE / Āryabhaṭa II c. 950 CE).
+source:
+  text: sridhara-patiganita
+  author: Śrīdhara (Śrīdharācārya)
+  work: Pāṭīgaṇita
+  locus: Series (Śreḍhī-vyavahāra), Rules 85 & 87 (Shukla 1959, trans. p. 71; PDF
+    p. 310)
+  citation: "K. S. Shukla (ed. & tr.), The Pāṭīgaṇita of Śrīdharācārya with an
+    Ancient Sanskrit Commentary (Lucknow: Lucknow University, 1959)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Direct verification that 8*d*s + (2*a - d)^2 = (2*d*n + 2*a - d)^2
+    when 2*s = n*(2*a + (n-1)*d); verified in Lean
+    (OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG085_APQuadratic_true).
+  year: 750
+  note: Famous 'Śrīdharācārya's rule' multiplying a quadratic by 4*a to avoid
+    fractions before completing the square.
+lean:
+  statement: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG085_APQuadratic
+  resolution: OldestOpen1277.EuropeIndiaGreekWave4.SridharaPG085_APQuadratic_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Bhāskara II (BG 129) explicitly credits the 4a-completion method to
+  Śrīdhara. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.

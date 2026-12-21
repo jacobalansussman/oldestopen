@@ -1,0 +1,71 @@
+id: iamblichus-one-perfect-per-rank
+title: Is there exactly one perfect number in each decimal order of magnitude?
+statement: >-
+  For every integer k >= 0, there is exactly one perfect number n satisfying
+  10^k <= n < 10^(k+1) (one among the
+
+  units, one among the tens, one among the hundreds, one among the thousands,
+  one in the first grade of myriads,
+
+  and so on to infinity).
+kind: yes-no
+date:
+  earliest: 280
+  latest: 325
+  note: Composition date of Iamblichus's commentary In Nicomachi arithmeticam
+    introductionem.
+source:
+  text: iamblichus-in-nicomachum
+  author: Iamblichus of Chalcis
+  work: In Nicomachi arithmeticam introductionem
+  locus: Pistelli p. 33, lines 15-23 (Tennulius pp. 45-46)
+  citation: "H. Pistelli (ed.), Iamblichi in Nicomachi arithmeticam introductionem
+    liber (Leipzig: Teubner, 1894), p. 33.15-23. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Refuted by al-Baghdadi (d. 1037, al-Takmila p. 227) and Hudalrichus
+    Regius (1536): there is no 5-, 6-, or 7-digit perfect number (and by Euler's
+    theorem no even perfect number in [10^4, 10^5), while the fifth perfect
+    number is 33,550,336, which has 8 digits); for even perfect numbers and full
+    bound checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.IamblichusOnePerRank_false)."
+  year: 1536
+  note: Under Iamblichus's own even-only definition of perfect numbers (Pistelli
+    pp. 31-32), no even perfect number lies in [10^4, 10^5), proved in Lean
+    directly from the Euclid-Euler characterization
+    (OldestOpen1277.IamblichusBoethiusFibonacci.IamblichusOnePerRank_false).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.IamblichusOnePerRank
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.IamblichusOnePerRank_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: >-
+  Earliest surviving text to assert outright the famous false pattern of one
+  perfect number per order of magnitude
+
+  (Nicomachus I.16.7 was ambiguous). Verified directly against Pistelli (1894),
+  p. 33.15-23. Extracted during the 120-1277 CE survey (single pass). The source
+  words are not quoted here because the edition that was read may be in
+  copyright; the locus above says where they are.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: There is no perfect number with 5, 6, or 7 digits; the fifth perfect
+    number is 33,550,336 (8 digits).
+  note: >-
+    Over-generalization from the first four perfect numbers (6, 28, 496, 8128),
+    which happen to have 1, 2, 3, and 4
+
+    digits respectively. Repeated later by Ikhwan al-Safa and many medieval
+    writers before refutation by al-Baghdadi
+
+    and Regius.

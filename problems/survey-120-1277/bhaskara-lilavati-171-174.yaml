@@ -1,0 +1,50 @@
+id: bhaskara-lilavati-171-174
+title: Bhāskara II's refutation of unconditioned quadrilateral area from side
+  lengths alone
+statement: "The four side lengths of a general (non-cyclic) quadrilateral do not
+  uniquely determine its diagonals or area. Specifically, for an equilateral
+  quadrilateral (rhombus) with all four sides equal to 25 (semi-perimeter s =
+  50, Brahmagupta's cyclic formula gives 625): choosing one diagonal d_1 = 30
+  yields d_2 = sqrt(4*25^2 - 30^2) = 40 and area 30*40/2 = 600 != 625; choosing
+  d_1 = 14 yields d_2 = sqrt(4*25^2 - 14^2) = 48 and area 14*48/2 = 336 != 625;
+  while the square (cyclic case) has area 625."
+kind: yes-no
+date:
+  earliest: 1150
+  latest: 1150
+  note: Composition of the Līlāvatī (part of the Siddhāntaśiromaṇi, 1150 CE).
+source:
+  text: bhaskara-ii-lilavati
+  author: Bhāskara II (Bhāskarācārya)
+  work: Līlāvatī
+  locus: Līlāvatī, Kṣetravyavahāra, verses 171–174 (Lil 171–174; Colebrooke §169–171)
+  citation: V. G. Āpaṭe (ed.), Līlāvatī of Bhāskarācārya (ASS 107, Poona, 1937);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Bhāskara II, Līlāvatī 171–174 (Colebrooke 1817, pp. 72–74): explicit
+    counterexamples on the side-25 rhombus with diagonals (30, 40) [area 600]
+    and (14, 48) [area 336] vs. square [area 625]; verified in Lean
+    (OldestOpen1277.IndianTier1.BhaskaraLil171_174_QuadIndeterminacy_true)."
+  year: 1150
+  note: Famous geometric critique pinpointing the missing cyclicity hypothesis in
+    Brahmagupta BSS 12.21 and 12.28.
+lean:
+  statement: OldestOpen1277.IndianTier1.BhaskaraLil171_174_QuadIndeterminacy
+  resolution: OldestOpen1277.IndianTier1.BhaskaraLil171_174_QuadIndeterminacy_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: In Lean we prove both the general rhombus formula (d_1/2)^2 + (d_2/2)^2 =
+  s^2 and Bhāskara's three distinct areas (600, 336, 625) for side length 25.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

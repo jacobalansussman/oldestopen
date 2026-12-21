@@ -1,0 +1,43 @@
+id: aryabhata-ganitapada-05
+title: Decimal place-value cube-root extraction algorithm
+statement: Given a decimal integer N with leading partial cube root p already
+  extracted (so N = (10p + d)^3 for the next digit d), the remainder satisfies N
+  - 1000p^3 = 300p^2 d + 30p d^2 + d^3, so dividing the second non-cubic
+  (aghana) place by 3p^2 yields d, subtracting 3p d^2 from the first non-cubic
+  place and d^3 from the cubic (ghana) place leaves the exact next remainder.
+kind: find
+date:
+  earliest: 499
+  latest: 499
+  note: Composition of the Āryabhaṭīya (499 CE; AB 3.10 gives Āryabhaṭa's age as
+    23 at Kaliyuga 3600).
+source:
+  text: aryabhata-i-aryabhatiya
+  author: Āryabhaṭa I
+  work: Āryabhaṭīya
+  locus: Gaṇitapāda, verse 5 (AB 2.5)
+  citation: "K. S. Shukla & K. V. Sarma (eds. & trs.), Āryabhaṭīya of Āryabhaṭa,
+    Part I (New Delhi: INSA, 1976); GRETIL e-text (T. Hayashi); cf. W. E. Clark
+    (tr.), The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic identity (10p + d)^3 = 1000p^3 + 300p^2 d + 30p d^2 + d^3;
+    verified in Lean (OldestOpen1277.IndianTier1.Aryabhata05_CbrtStep_true).
+  year: 499
+  note: Clark (1930, p. 26) illustrates with cbrt(1860867) = 123.
+lean:
+  statement: OldestOpen1277.IndianTier1.Aryabhata05_CbrtStep
+  resolution: OldestOpen1277.IndianTier1.Aryabhata05_CbrtStep_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Later restated in different verse by Brahmagupta (BSS 12.7). Extracted
+  during the 120-1277 CE survey (single pass). The source words are not quoted
+  here because the edition that was read may be in copyright; the locus above
+  says where they are.

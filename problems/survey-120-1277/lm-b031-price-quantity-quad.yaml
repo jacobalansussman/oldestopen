@@ -1,0 +1,44 @@
+id: lm-b031-price-quantity-quad
+title: "Liber Mahameleth B.31: price-quantity quadratic system (u*v = 93, u - v = 28)"
+statement: For any reals u, v with u - v = p and u*v = q, ((u + v)/2)^2 =
+  (p/2)^2 + q (Euclid II.6). In Liber Mahameleth B.31, the system u * v = 93, u
+  - v = 28 (u, v > 0) has unique positive solution price u = 31 and quantity v =
+  3 sextarii.
+kind: find
+date:
+  earliest: 1140
+  latest: 1160
+  note: Composed in Toledo in the mid-12th century (John of Seville circle),
+    largest Latin commercial-algebra treatise before Fibonacci.
+source:
+  text: liber-mahameleth
+  author: Anonymous (Toledo; John of Seville circle)
+  work: Liber Mahameleth
+  locus: Problem B.31 (Sesiano 2014, intro p. lxxiv, trans. p. 796)
+  citation: "Anonymous (Toledo, 12th century), Liber Mahameleth, ed., tr. & comm.
+    Jacques Sesiano, Liber Mahameleth: A 12th-Century Mathematical Treatise,
+    Sources and Studies in the History of Mathematics and Physical Sciences
+    (Cham: Springer, 2014) ([local archive] (1).pdf)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Liber Mahameleth B.31 (c. 1150, via Euclid II.6); Sesiano (2014, p.
+    lxxiv, 796)
+  year: 1150
+  note: ((u+v)/2)^2 = ((u-v)/2)^2 + uv; for u-v=28, uv=93, (v - 3)(v + 31) = 0
+    gives unique positive (31, 3).
+lean:
+  statement: OldestOpen1277.Wave6Classics.LM_B031_PriceQuantityQuad
+  resolution: OldestOpen1277.Wave6Classics.LM_B031_PriceQuantityQuad_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Canonical first quadratic case x^2 = px + q in Liber Mahameleth with
+  geometric proof via Elements II.6. Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

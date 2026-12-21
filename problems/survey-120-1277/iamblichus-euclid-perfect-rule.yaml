@@ -1,0 +1,41 @@
+id: iamblichus-euclid-perfect-rule
+title: Does Euclid's doubling-sum rule always produce a perfect number when the
+  sum is prime?
+statement: If n >= 1 and 2^(n+1) - 1 = 1 + 2 + 4 + ... + 2^n is prime, then 2^n
+  · (2^(n+1) - 1) is a perfect number.
+kind: yes-no
+date:
+  earliest: 280
+  latest: 325
+  note: Composition date of Iamblichus's commentary In Nicomachi arithmeticam
+    introductionem.
+source:
+  text: iamblichus-in-nicomachum
+  author: Iamblichus of Chalcis
+  work: In Nicomachi arithmeticam introductionem
+  locus: Pistelli pp. 33.27-34.12 (Tennulius p. 46)
+  citation: "H. Pistelli (ed.), Iamblichi in Nicomachi arithmeticam introductionem
+    liber (Leipzig: Teubner, 1894), pp. 33.27-34.12. Our translation."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Euclid, Elements IX.36 (c. 300 BCE); checked in Lean
+    (OldestOpen1277.IamblichusBoethiusFibonacci.EuclidPerfectRule_true).
+  year: -300
+  note: Verified via Mathlib's Nat.perfect_two_pow_mul_mersenne_of_prime (or
+    direct divisor sum).
+lean:
+  statement: OldestOpen1277.IamblichusBoethiusFibonacci.EuclidPerfectRule
+  resolution: OldestOpen1277.IamblichusBoethiusFibonacci.EuclidPerfectRule_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Restates Euclid IX.36 without proof, following Nicomachus I.16.4.
+  Extracted during the 120-1277 CE survey (single pass). The source words are
+  not quoted here because the edition that was read may be in copyright; the
+  locus above says where they are.

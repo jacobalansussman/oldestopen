@@ -1,0 +1,44 @@
+id: brahmagupta-bss-12-33
+title: Parametric generation of Pythagorean triples and rational isosceles triangles
+statement: For any two unequal numbers m > n > 0, setting equal sides c = m^2 +
+  n^2, altitude h = 2*m*n, and base b = 2*(m^2 - n^2) produces a rational
+  isosceles triangle composed of two congruent right triangles with legs m^2 -
+  n^2 and 2*m*n and hypotenuse m^2 + n^2, satisfying (m^2 - n^2)^2 + (2*m*n)^2 =
+  (m^2 + n^2)^2.
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 33 (BSS 12.33; Colebrooke §33)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic identity (m^2 - n^2)^2 + (2*m*n)^2 = (m^2 + n^2)^2; verified
+    in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_33_PythagoreanTriples_true).
+  year: 628
+  note: Classic two-parameter formula for Pythagorean triples.
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_33_PythagoreanTriples
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_33_PythagoreanTriples_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used by Brahmagupta to construct rational geometric figures (triangles,
+  trapezoids, cyclic quadrilaterals). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

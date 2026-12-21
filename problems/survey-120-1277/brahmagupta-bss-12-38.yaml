@@ -1,0 +1,50 @@
+id: brahmagupta-bss-12-38
+title: Brahmagupta's construction of rational cyclic quadrilaterals from two
+  Pythagorean triples
+statement: Given two Pythagorean triples (a_1, b_1, c_1) and (a_2, b_2, c_2)
+  (a_i^2 + b_i^2 = c_i^2, all positive), the cyclic quadrilateral with sides a =
+  a_1*c_2, b = b_2*c_1, c = b_1*c_2, d = a_2*c_1 (having perpendicular diagonals
+  of lengths p = a_1*b_2 + b_1*a_2 and q = a_1*a_2 + b_1*b_2) satisfies
+  Brahmagupta's diagonal formulas p^2 = (a*c + b*d)*(a*b + c*d)/(a*d + b*c) and
+  q^2 = (a*c + b*d)*(a*d + b*c)/(a*b + c*d), and its area A = p*q/2 satisfies
+  Brahmagupta's area formula A^2 = (s - a)*(s - b)*(s - c)*(s - d).
+kind: yes-no
+date:
+  earliest: 628
+  latest: 628
+  note: Composition of the Brāhmasphuṭasiddhānta (Śaka 550 = 628 CE, Bhillamāla).
+source:
+  text: brahmagupta-brahmasphutasiddhanta
+  author: Brahmagupta
+  work: Brāhmasphuṭasiddhānta
+  locus: Ch. 12 (Gaṇita), verse 38 (BSS 12.38; Colebrooke §38)
+  citation: Sudhākara Dvivedin (ed.), Brāhmasphuṭasiddhānta (Benares, 1902);
+    GRETIL e-text (T. Hayashi); H. T. Colebrooke (tr.), Algebra, with Arithmetic
+    and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (London,
+    1817).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic verification from a_1^2 + b_1^2 = c_1^2 and a_2^2 + b_2^2 =
+    c_2^2; verified in Lean
+    (OldestOpen1277.IndianTier1.Brahmagupta12_38_RationalCyclicQuad_true).
+  year: 628
+  note: "Produces the celebrated 'Brahmagupta quadrilaterals' with rational sides,
+    perpendicular rational diagonals, rational area, and rational circumdiameter
+    c_1*c_2 (e.g., from (3,4,5) and (5,12,13): sides 25, 39, 52, 60, diagonals
+    56, 63, area 1764)."
+lean:
+  statement: OldestOpen1277.IndianTier1.Brahmagupta12_38_RationalCyclicQuad
+  resolution: OldestOpen1277.IndianTier1.Brahmagupta12_38_RationalCyclicQuad_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: One of the jewels of medieval geometry; later analyzed by Bhāskara II
+  (Līlāvatī 189–190) and Kummer (1848). Extracted during the 120-1277 CE survey
+  (single pass). The source words are not quoted here because the edition that
+  was read may be in copyright; the locus above says where they are.

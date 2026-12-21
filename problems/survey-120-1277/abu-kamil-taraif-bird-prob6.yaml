@@ -1,0 +1,49 @@
+id: abu-kamil-taraif-bird-prob6
+title: "Bird Problem 6: 100 birds of 5 species (prices 2, 1, 1/2, 1/3, 1/4) —
+  exactly 2,678 solutions"
+statement: Buy 100 birds for 100 dirhams in positive integers from 5 species
+  priced at 2, 1, 1/2, 1/3, and 1/4 dirhams (a + b + c + d + e = 100 and 24*a +
+  12*b + 6*c + 4*d + 3*e = 1200). Positive integer solutions are parameterized
+  bijectively by (u, v, a) with u in [1, 19], v in [1, 27], and a in [2*u +
+  (3*v+2)/2, (99+u+v)/3] (d = 3*u, e = 2*v, c = 2*a - 4*u - 3*v, b = 100 + u + v
+  - 3*a), yielding exactly 2,678 solutions.
+kind: find
+date:
+  earliest: 880
+  latest: 925
+  note: Abu Kamil Shuja' ibn Aslam flourished in Egypt c. 850-930 CE; Kitab
+    al-tara'if fi al-hisab (Book of Birds) is dated c. 880-925 CE.
+source:
+  text: abu-kamil-rare-things
+  author: Abu Kamil Shuja' ibn Aslam
+  work: Kitab al-tara'if fi al-hisab (Book of Birds)
+  locus: Problem 6 (Suter 1910-1911; O'Beirne 1965; Rashed 2012)
+  citation: "H. Suter, 'Das Buch der Seltenheiten der Rechenkunst von Abu Kamil
+    el-Misri', Bibliotheca Mathematica 3rd ser. 11 (1910-1911), pp. 100-120; R.
+    Rashed, Abu Kamil: Algebre et analyse diophantienne (Berlin: De Gruyter,
+    2012)."
+  witness: MS Leiden Or. 1003
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: T. H. O'Beirne, Puzzles and Paradoxes (1965); R. Rashed (2012); exact
+    bijection and cardinality 2678 proved fast via Finset.card_sigma + sumUpTo
+    in Lean.
+  year: 1965
+  note: Eliminating b yields 12*a = 6*c + 8*d + 9*e, forcing 3 | d (d = 3*u) and 2
+    | e (e = 2*v); summing the 19*27 = 513 interval lengths yields exactly 2678.
+lean:
+  statement: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb6
+  resolution: OldestOpen1277.Wave5GeometryAndAlgebra.AbuKamilBirdProb6_true
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Crowning problem of Abu Kamil's Book of Birds, whose astonishingly large
+  solution count motivated him to write the treatise. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.

@@ -1,0 +1,54 @@
+id: ptolemy-opt-09-quadratic-refraction-not-snell
+title: "Refutation: Ptolemy's Book V quadratic refraction law does not satisfy
+  exact Snell's law"
+statement: "Claiming that Ptolemy's Book V air-to-water quadratic refraction law
+  in radians r(i) = (33/40)*i - (9/(20*π))*i^2 satisfies exact Snell's law (∃ k
+  : ℝ, ∀ i ∈ [0, π/2], sin(r(i)) = k * sin i) is FALSE: at i = π/6 (30°), r(π/6)
+  = π/8 gives k^2 = 2 - √2, whereas at i = π/2 (90°), r(π/2) = 3π/10 gives k^2 =
+  (3 + √5)/8, forcing 81 = 160."
+kind: yes-no
+date:
+  earliest: 150
+  latest: 170
+  note: Claudius Ptolemy composed the Optics in Alexandria c. 150–170 CE
+    (preserved in Books II–V via Eugenius of Sicily's 12th-century Latin
+    translation from Arabic).
+source:
+  text: ptolemy-optics
+  author: Claudius Ptolemy
+  work: Optics (Optika), Books III–V
+  locus: Optics V.8–21 (Smith 1996, pp. 44–46)
+  citation: "A. M. Smith (trans.), Ptolemy's Theory of Visual Perception: An
+    English Translation of the Optics, TAPS 86.2 (Philadelphia: APS, 1996); PDF
+    on SSD ([local archive])."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Ibn Sahl (c. 984 CE); A. M. Smith, Ptolemy's Theory of Visual
+    Perception (1996), pp. 44–46
+  year: 984
+  note: Exact algebraic contradiction between i = π/6 (k^2 = 2 - √2) and i = π/2
+    (k^2 = (3 + √5)/8), yielding 13 = 8√2 + √5 and hence 81 = 160.
+lean:
+  statement: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt09_QuadraticLawExactSnell
+  resolution: OldestOpen1277.Wave9TrigAndOptics.PtolemyOpt09_QuadraticLawExactSnell_false
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Demonstrates with zero numerical approximation why Ptolemy's quadratic
+  curve diverges from Ibn Sahl / Snell's exact sine law. Extracted during the
+  120-1277 CE survey (single pass). The source words are not quoted here because
+  the edition that was read may be in copyright; the locus above says where they
+  are.
+error:
+  suspected: false
+  kind: unknown
+  origin: unknown
+  propagated: null
+  expected: null
+  note: null
