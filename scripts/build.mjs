@@ -87,6 +87,13 @@ const amicableNote = AMICABLE_IDS.every((id) => rest.some((p) => p.id === id)) ?
   literature; the details are in <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>.</p>` : '';
 // Entries after the survey's cut-off are backups from outside the survey (RULES §7).
 const outside = (p) => p.date.earliest > SCOPE_LIMIT;
+// A note in the list, just above the first entry later than the second survey's end (now Goldbach, 1742).
+const firstPastSurvey = rest.find((p) => p.date.earliest > SECOND_SURVEY_LIMIT);
+const surveyGapNote = (p) => p === firstPastSurvey ? `<p class="provisional survey-gap"><strong>Not yet searched
+  comprehensively past this point.</strong> Our survey has so far reached Ibn al-Khawwām (${SECOND_SURVEY_LIMIT}&nbsp;CE). The
+  years after that have only been searched briefly, so open problems older than the ${rest.filter((q) => q.date.earliest > SECOND_SURVEY_LIMIT).length === 1 ? 'entry' : 'entries'} below may
+  still be missing from this list.</p>
+  ` : '';
 // Entries older than the headline, and how many of them are checked in Lean (RULES §1).
 const olderEntries = head.length ? problems.filter((p) => byDate(p, head[0]) < 0 && !head.includes(p)) : [];
 const olderChecked = olderEntries.filter((p) => p.status !== 'open' && p.lean?.resolution).length;
@@ -366,7 +373,7 @@ const home = `
   ${SCOPE_LIMIT}&nbsp;CE. A second survey covering ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE is still under way: the
   pre-${SECOND_SURVEY_LIMIT} entries below reflect what it has turned up so far, and earlier open problems from those
   centuries may still emerge. The period after ${SECOND_SURVEY_LIMIT} has only been searched briefly.</p>` : ''}${amicableNote}` : ''}
-  ${rest.length ? rest.map((p) => `${nextLabel(p)}${card(p)}`).join('\n')
+  ${rest.length ? rest.map((p) => `${surveyGapNote(p)}${nextLabel(p)}${card(p)}`).join('\n')
     : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
   ${NOT_HERE}
   ${WHY_SO_FEW}
