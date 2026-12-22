@@ -45,6 +45,10 @@ const RETIRED_PROVED = {
     label: 'Settled, December 2026',
     note: 'A procedure now decides, for any given positive rational number, whether it can be divided this way, and the procedure has been proved correct. The proof rests on the rank part of the Birch and Swinnerton-Dyer conjecture, for which OpenAI released a proof formalized in Lean on December 19, 2026.',
   },
+  'pacioli-congruent-number-decision': {
+    label: 'Settled, December 2026',
+    note: 'A procedure now decides, for any given positive rational number, whether it is a congruent number, and the procedure has been proved correct. The proof rests on the rank part of the Birch and Swinnerton-Dyer conjecture, for which OpenAI released a proof formalized in Lean on December 19, 2026.',
+  },
 };
 const isCrossedOut = (p) => Object.prototype.hasOwnProperty.call(RETIRED_PROVED, p.id);
 const open = problems.filter((p) => p.status === 'open').sort(byDate);
@@ -186,33 +190,30 @@ function card(p, big = false, showDate = !big) {
 </article>`;
 }
 
-// Problems that are sometimes called ancient open problems but are not entries here (RULES §2; docs/attribution-audits.md).
+// Problems that are sometimes called ancient open problems (RULES §2; docs/attribution-audits.md).
 const NOT_HERE = `<details class="why not-here">
-  <summary>Why aren't Brahmagupta's "three squares" problem and the congruent number problem listed?</summary>
-  <p>Both are often cited as ancient open problems, but in neither case does the original text actually pose the open
-  question.</p>
+  <summary>Why isn't Brahmagupta's "three squares" problem listed—and why is the congruent number problem dated to 1494 instead of the 10th century?</summary>
+  <p>Both are often cited as much older open problems, but in neither case do the earlier texts actually pose the
+  general open question.</p>
   <p><strong>Brahmagupta's three squares problem (628&nbsp;CE).</strong> A 2026 paper describes finding all pairs
   of numbers <i>x</i> and <i>y</i> such that <i>x</i>&nbsp;+&nbsp;<i>y</i>, <i>x</i>&nbsp;−&nbsp;<i>y</i>, and
   <i>xy</i>&nbsp;+&nbsp;1 are all perfect squares as an open problem going back to Brahmagupta. In fact, Brahmagupta
   only asked for a single pair as an astronomy puzzle (<cite>Brāhmasphuṭasiddhānta</cite> 18.83) and supplied a rule
   that generates solutions (18.72), solving his own problem. Asking for <em>every</em> such pair is a new question
   dating to 2026.</p>
-  <p><strong>The congruent number problem (10th century).</strong> A number <i>n</i> is <em>congruent</em> if some
-  rational square remains a square when <i>n</i> is either added or subtracted—for example, 5 is congruent because
-  (41/12)²&nbsp;+&nbsp;5&nbsp;=&nbsp;(49/12)² and (41/12)²&nbsp;−&nbsp;5&nbsp;=&nbsp;(31/12)². The problem of
-  deciding which numbers have this property is often traced to two 10th-century Arabic texts, but both simply generate
-  examples from right triangles; neither takes a given number and asks whether it qualifies. Later authors tackled
+  <p><strong>Why the congruent number problem is dated to 1494, not the 10th century.</strong> The congruent number
+  decision problem—now listed above (crossed out, dated 1494)—is often traced to two 10th-century Arabic texts
+  (preserved in Paris, BnF arabe 2457), but both simply generate congruent numbers as <em>outputs</em> from right
+  triangles; neither takes an arbitrary number as <em>input</em> and asks whether it qualifies. Later authors tackled
   narrower pieces: Fibonacci (1225) solved the case of 5 and correctly noted that many numbers fail, while Ibn
-  al-Khawwām (1277) asked only about 10 (which fails). The general question first appears in Luca Pacioli's
-  <cite>Summa de arithmetica</cite> (1494): a number will often be put to us, he writes, and we will be asked whether
-  such a square can be found, and the answer is "very difficult" to give. The first systematic answers came in the
-  1850s, when Genocchi and Collins began separating congruent numbers from non-congruent ones. Under our rules, the
-  question dates to 1494, after Ibn al-Khawwām (1277) and before Goldbach (1742). It was open until December 2026:
-  if the proof of the rank part of the Birch and Swinnerton-Dyer conjecture released that month stands, Tunnell's 1983
-  criterion settles it.</p>
-  <p class="date-note">The 1494 date rests on our reading of fols.&nbsp;14v and 15v of the <cite>Summa</cite>, set out
-  in <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>. Fibonacci's
-  <cite>Liber quadratorum</cite> has not been re-read for an earlier wording of the general question.</p>
+  al-Khawwām (1277) asked only about 10 (which fails). The earliest verified statement of the general decision
+  question appears in Luca Pacioli's <cite>Summa de arithmetica</cite> (1494, fols.&nbsp;14v and 15v), shown crossed
+  out above between Ibn al-Khawwām (1277) and Goldbach (1742) because it was settled in December 2026 conditional on
+  the rank part of the Birch and Swinnerton-Dyer conjecture. The first systematic answers came in the 1850s (Genocchi
+  and Collins).</p>
+  <p class="date-note">Full textual evidence and quotations are set out in
+  <a href="${REPO}/blob/main/docs/attribution-audits.md">the attribution audits</a>. Fibonacci's
+  <cite>Liber quadratorum</cite> has not yet been re-read in full for an earlier wording of the general question.</p>
 </details>`;
 
 const WHY_SO_FEW = `<details class="why not-here">
@@ -365,7 +366,7 @@ const home = `
 
 <section>
   <h2>Other old open problems</h2>
-  ${rest.length ? `<p class="provisional">Every other open entry on record, ordered from oldest to newest${rest.some(isCrossedOut) ? `, together with ${rest.filter(isCrossedOut).length === 2 ? 'two entries' : 'the entries'} settled in December 2026, which are kept crossed out` : ''}. For each one,
+  ${rest.length ? `<p class="provisional">Every other open entry on record, ordered from oldest to newest${rest.some(isCrossedOut) ? `, together with ${rest.filter(isCrossedOut).length === 3 ? 'three entries' : `${fmtNum(rest.filter(isCrossedOut).length)} entries`} settled in December 2026, which are kept crossed out` : ''}. For each one,
   we separate three questions. <strong>Is the mathematics open?</strong> The status badge gives the verdict, and the
   note below the statement explains which reading it applies to. <strong>Did the author actually say it?</strong> The
   attribution grade below the quotation measures how directly the text supports the claim, and "Why this grade?" sets
@@ -374,11 +375,12 @@ const home = `
   were settled.</p>${rest.some(outside) ? `
   <p class="provisional">All of these fall after our first systematic survey (through ${SCOPE_LIMIT}&nbsp;CE). Our
   second (${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE) and third (1278–${THIRD_SURVEY_LIMIT}&nbsp;CE) surveys are now
-  completed across all obtainable digital sources—yielding no additional still-open problems between 1278 and
-  ${THIRD_SURVEY_LIMIT}&nbsp;CE beyond Luca Pacioli's 1494 congruent-number decision question (settled conditional on
-  the December 2026 weak BSD proof; see below). Many print-only, manuscript-only, or copyrighted works could not be
-  checked, and centuries after ${THIRD_SURVEY_LIMIT}&nbsp;CE have only been searched briefly, so earlier open problems
-  from unchecked editions, manuscripts, or post-${THIRD_SURVEY_LIMIT} sources may still emerge.</p>` : ''}${amicableNote}` : ''}
+  completed across the digital sources we could obtain and search—yielding no additional still-open problems between
+  1278 and ${THIRD_SURVEY_LIMIT}&nbsp;CE beyond Luca Pacioli's 1494 congruent-number decision question (shown crossed
+  out below, settled conditional on the December 2026 weak BSD proof). Many print-only, manuscript-only, or
+  copyrighted works could not be checked, and centuries after ${THIRD_SURVEY_LIMIT}&nbsp;CE have only been searched
+  briefly, so earlier open problems from unchecked editions, manuscripts, or post-${THIRD_SURVEY_LIMIT} sources may
+  still emerge.</p>` : ''}${amicableNote}` : ''}
   ${rest.length ? rest.map((p) => `${surveyGapNote(p)}${nextLabel(p)}${card(p)}`).join('\n')
     : '<p class="muted">No other entries yet. Problems and claims from the older source texts have yet to be extracted.</p>'}
   ${NOT_HERE}
