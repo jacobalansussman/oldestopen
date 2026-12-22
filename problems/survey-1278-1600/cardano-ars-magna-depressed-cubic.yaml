@@ -1,0 +1,38 @@
+id: cardano-ars-magna-depressed-cubic
+title: Cardano-del Ferro-Tartaglia radical formula for the depressed cubic x^3 + p*x = q
+statement: For all positive real numbers p, q > 0, the unique real root of x^3 + p*x = q is given by
+  x = cbrt(q/2 + sqrt((q/2)^2 + (p/3)^3)) - cbrt(-q/2 + sqrt((q/2)^2 + (p/3)^3)).
+kind: find
+date:
+  earliest: 1545
+  latest: 1545
+  note: Published in Girolamo Cardano's Ars Magna (Nuremberg, 1545), crediting del Ferro and Tartaglia.
+source:
+  text: cardano-ars-magna
+  author: Girolamo Cardano (crediting Scipione del Ferro and Niccolo Tartaglia)
+  work: Artis Magnae, sive de regulis algebraicis (Ars Magna)
+  locus: Chapter XI, On the Cube and First Power Equal to the Number (Witmer 1993, pp. 96-102)
+  citation: G. Cardano, Ars Magna or The Rules of Algebra, trans. T. R. Witmer (Dover, 1993), Chapter
+    XI, pp. 96-102.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved geometrically by cube dissection by Cardano (1545); algebraically by setting x = u
+    - v with u^3 - v^3 = q and u*v = p/3.
+  year: 1545
+  note: Cubing x = u - v yields x^3 + 3*u*v*x = u^3 - v^3; substituting u^3*v^3 = (p/3)^3 gives a
+    quadratic for u^3 and -v^3 with positive discriminant (q/2)^2 + (p/3)^3.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Historic first published general radical solution of cubic equations. Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

@@ -1,0 +1,47 @@
+id: kalonymus-sefer-melakhim-20-sixth-term-cube-false
+title: Kalonymus ben Kalonymus's slip claiming the 6th term of a geometric progression from 1 is a
+  cube (<20>)
+statement: In any geometric progression 1, r, r^2, r^3, r^4, r^5, r^6, ... starting from 1, the 3rd
+  term (r^2) is a square, the 4th (r^3) is a cube, the 5th (r^4) is a square, the 6th (r^5) is a
+  cube, and the 7th (r^6) is both a square and a cube.
+kind: yes-no
+date:
+  earliest: 1317
+  latest: 1328
+  note: Composed c. 1317-1328 CE by Kalonymus ben Kalonymus for King Robert of Anjou.
+source:
+  text: kalonymus-ben-kalonymus-nicomachus-and-melakhim
+  author: Kalonymus ben Kalonymus of Arles
+  work: Sefer Melakhim (The Book of Kings)
+  locus: Part I, Section 2, Proposition <20>, MS Munich BSB Cod.hebr. 290, fol. 58r, ll. 5-7
+  citation: MS Munich, Bayerische Staatsbibliothek, Cod.hebr. 290, fol. 58r, ll. 5-7.
+  witness: MS Munich, BSB Cod.hebr. 290, fol. 58r, ll. 5-7 (direct visual inspection)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Euclid Elements IX.8; direct counterexample r = 2 gives 6th term 2^5 = 32.
+  year: -300
+  note: "False for the 6th term: for r = 2, the 6th term is 2^5 = 32, which is not a cube. By Euclid
+    IX.8, cubes occur at positions 1, 4, 7, 10, ... (indices 3k + 1)."
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Scribal or authorial slip in summarizing Euclid Elements IX.8 (inserting '6th cube' between
+  '5th square' and '7th both square and cube'). Extracted directly from manuscript inspection during
+  the 1278-1600 CE survey. Concise mathematical summary without verbatim reproduction of copyrighted
+  modern editions.
+error:
+  suspected: false
+  kind: computation
+  origin: composition
+  propagated: false
+  expected: Squares occur at positions 3, 5, 7, ... (2k + 1); cubes occur at positions 4, 7, 10, ...
+    (3k + 1).
+  note: The 6th term r^5 is neither a square nor a cube for non-power r such as r = 2.

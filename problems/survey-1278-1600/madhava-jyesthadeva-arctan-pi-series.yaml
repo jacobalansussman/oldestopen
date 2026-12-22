@@ -1,0 +1,41 @@
+id: madhava-jyesthadeva-arctan-pi-series
+title: Madhava-Gregory-Leibniz arctangent and pi/4 power series
+statement: For all real t with |t| <= 1, arctan(t) = sum_{k=0}^infinity (-1)^k * t^(2k+1)/(2k + 1);
+  in particular, at t = 1, pi/4 = sum_{k=0}^infinity (-1)^k/(2k + 1), and at t = 1/sqrt(3), pi =
+  sqrt(12) * sum_{k=0}^infinity (-1)^k / ((2k + 1)*3^k).
+kind: find
+date:
+  earliest: 1400
+  latest: 1530
+  note: Discovered by Madhava (c. 1400) and proved in Jyesthadeva's Ganita-yuktibhasa (c. 1530).
+source:
+  text: jyesthadeva-ganita-yuktibhasa
+  author: Madhava of Sangamagrama / Jyesthadeva
+  work: Ganita-yuktibhasa
+  locus: Chapter 6, Sections 6.5-6.7 (Sarma et al. 2008, Vol. I, pp. 67-72)
+  citation: "K. V. Sarma, K. Ramasubramanian, M. D. Srinivas, and M. S. Sriram, Ganita-yuktibhasa,
+    Vol. I: Mathematics (Springer, 2008), Sections 6.5-6.7, pp. 67-72; cf. R. Roy (1990) in L.
+    Berggren, J. Borwein, and P. Borwein, Pi: A Source Book (Springer, 2000), pp. 92-106."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Derived via term-by-term geometric-series expansion and discrete integration in
+    Jyesthadeva (c. 1530); rigorously proved in modern analysis via Abel's theorem.
+  year: 1530
+  note: Integrating 1/(1 + u^2) = sum_{k=0}^infinity (-1)^k u^(2k) from 0 to t yields the series for
+    |t| < 1, extending to t = 1 by Abel's limit theorem / alternating test.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Followed in Section 6.8 by Madhava's rational remainder corrections (antya-samskara) R_n ~
+  1/(4n), n/(4n^2+1), and (n^2+1)/(4n^3+5n). Extracted during the 1278-1600 CE survey. The source
+  words are not quoted here because the modern edition or study consulted may be in copyright; the
+  locus above identifies where they appear.

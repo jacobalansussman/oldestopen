@@ -1,0 +1,43 @@
+id: cataldi-bongo-even-perfect-number-properties
+title: Bouvelles, Bongo, and Cataldi's theorems on Mersenne exponents and congruences of even
+  perfect numbers
+statement: "For any integer n >= 2: (a) if 2^n - 1 is prime, then n is prime; (b) every even perfect
+  number N = 2^(p-1)*(2^p - 1) > 6 satisfies N == 1 (mod 9); (c) every even perfect number ends in 6
+  or 28 in base 10."
+kind: yes-no
+date:
+  earliest: 1510
+  latest: 1603
+  note: Stated/proved progressively by Charles de Bouvelles (1510), Pietro Bongo (1583-1599), and
+    Pietro Cataldi (written 1588, printed 1603).
+source:
+  text: cataldi-trattato-numeri-perfetti
+  author: Pietro Antonio Cataldi (with Charles de Bouvelles and Pietro Bongo)
+  work: Trattato de' numeri perfetti (1603, composed 1588); Bongo, Numerorum mysteria
+  locus: Propositions on Mersenne primes and perfect-number residues (Picutti 1989, pp. 125, 131-134)
+  citation: E. Picutti, 'Pour l'histoire des sept premiers nombres parfaits,' Historia Mathematica 16
+    (1989), pp. 123-136 (esp. pp. 125, 131-134).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by Cataldi (1603) and Bongo (1583-1618); elementary modular arithmetic and
+    factorization 2^(ab) - 1 = (2^a - 1)*(1 + 2^a + ... + 2^(a(b-1))).
+  year: 1603
+  note: (a) If n = a*b with a, b > 1 then 2^a - 1 properly divides 2^n - 1. (b) For odd prime p >= 3,
+    p = 6k +/- 1 or 3 gives 2^(p-1)*(2^p - 1) == 1 (mod 9). (c) Checking p == 1, 3 (mod 4) yields
+    final digits 6 or 28.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Corrects Nicomachus's false alternating 6/8 rule while retaining the true 6-or-28 ending
+  property, and anticipates Fermat (1640) on composite Mersenne exponents. Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

@@ -1,0 +1,49 @@
+id: al-kashi-amicable-rule-50-false
+title: Al-Kashi's defective amicable-number rule and false pair (2024, 2296) (Book V Ch. 3 Rule 50)
+statement: For any positive integer n >= 2, if p = 3*2^(n-1) - 1 and q = 3*2^n - 1 are both prime,
+  then A = 2^n * p * q and B = 2^n * (p + q + p*q) = 2^n * (9*2^(2n-1) - 1) always form an amicable
+  pair (omitting the primality condition on r = 9*2^(2n-1) - 1); in particular, (2024, 2296) is
+  amicable.
+kind: yes-no
+date:
+  earliest: 1427
+  latest: 1427
+  note: Completed by Jamshid al-Kashi in Samarkand in March 1427 CE.
+source:
+  text: jamshid-al-kashi-miftah-al-hisab
+  author: Ghiyath al-Din Jamshid Mas'ud al-Kashi
+  work: Miftah al-hisab (The Key of Arithmetic)
+  locus: Book V, Chapter 3, Rule 50, pp. 121-125
+  citation: "N. Aydin, L. Hammoudi, and G. Bakbouk, Al-Kashi's Miftah al-Hisab, Vol. III: Algebra
+    (Birkhauser/Springer, 2022), Book V Ch. 3 Rule 50, pp. 121-125."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: Thabit ibn Qurra's amicable-number theorem (c. 860 CE) requires r = 9*2^(2n-1) - 1 to be
+    prime; direct arithmetic counterexample at n = 3.
+  year: 860
+  note: "Refuted at n = 3: p = 11 and q = 23 are prime, giving A = 8*11*23 = 2024 and B = 8*287 =
+    2296. Since 287 = 7*41 is composite, the proper divisor sum of 2296 is 2744 != 2024 (although
+    the proper divisor sum of 2024 is 2296)."
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Al-Kashi's own table and divisor-verification schedule on pp. 123-125 omit the divisors 7,
+  14, 28, 56, 41, 82, 164, and 328 of 2296, falsely certifying (2024, 2296). Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: Thabit ibn Qurra's rule additionally requires r = 9*2^(2n-1) - 1 to be prime.
+  note: Omitting the primality check on r fails immediately at n = 3, where r = 287 = 7*41.

@@ -1,0 +1,39 @@
+id: al-kashi-binomial-triangle-recursion
+title: Al-Kashi's arbitrary-order binomial coefficient triangle recursion (Book I Ch. 5)
+statement: For all integers n >= 1 and 1 <= k <= n - 1, the binomial coefficients C(n, k) appearing
+  in the expansion of (a + 1)^n - a^n satisfy the additive recurrence C(n, k) = C(n - 1, k - 1) +
+  C(n - 1, k) with C(n, 0) = C(n, n) = 1.
+kind: find
+date:
+  earliest: 1427
+  latest: 1427
+  note: Completed by Jamshid al-Kashi in Samarkand in 1427 CE.
+source:
+  text: jamshid-al-kashi-miftah-al-hisab
+  author: Ghiyath al-Din Jamshid Mas'ud al-Kashi
+  work: Miftah al-hisab (The Key of Arithmetic)
+  locus: Book I, Chapter 5, pp. 108-112
+  citation: "N. Aydin and L. Hammoudi, Al-Kashi's Miftah al-Hisab, Vol. I: Arithmetic
+    (Birkhauser/Springer, 2019), Book I Ch. 5, pp. 108-112."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Standard combinatorial and algebraic identity (Pascal's rule), constructed inductively by
+    al-Karaji, al-Samaw'al, and al-Kashi (tabulated to n = 9).
+  year: 1427
+  note: Follows directly by comparing coefficients of a^k in (a + 1)^n = (a + 1)(a + 1)^(n-1).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Al-Kashi explicitly tabulates the binomial triangle up to n = 9 and states that it extends
+  indefinitely for arbitrary n-th root extraction. Extracted during the 1278-1600 CE survey. The
+  source words are not quoted here because the modern edition or study consulted may be in
+  copyright; the locus above identifies where they appear.

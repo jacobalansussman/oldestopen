@@ -1,0 +1,48 @@
+id: kalonymus-sefer-melakhim-36-false-fifth-perfect-130816
+title: Kalonymus ben Kalonymus's false 5th perfect number 130,816 and alternating 6/8 ending rule (<36>)
+statement: Even perfect numbers end alternately in 6 and 8 in base 10 forever, and the fifth perfect
+  number is 130,816 = 2^8 * (2^9 - 1) = 256 * 511.
+kind: yes-no
+date:
+  earliest: 1317
+  latest: 1328
+  note: Composed c. 1317-1328 CE by Kalonymus ben Kalonymus (with marginal/bottom table on fol. 58v).
+source:
+  text: kalonymus-ben-kalonymus-nicomachus-and-melakhim
+  author: Kalonymus ben Kalonymus of Arles
+  work: Sefer Melakhim (The Book of Kings)
+  locus: Part I, Section 2, Proposition <36> and bottom table, MS Munich BSB Cod.hebr. 290, fol. 58v,
+    ll. 17-22
+  citation: MS Munich, Bayerische Staatsbibliothek, Cod.hebr. 290, fol. 58v, ll. 17-22 & bottom table;
+    discussed in T. Levy, Arabic Sciences and Philosophy 6 (1996), p. 81 & n. 57.
+  witness: MS Munich, BSB Cod.hebr. 290, fol. 58v (direct visual inspection)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: 511 = 7 * 73 is composite (noted by 15th-century computers such as Regiomontanus and
+    Vaiaio); 5th and 6th perfect numbers 33,550,336 and 8,589,869,056 both end in 6.
+  year: 1460
+  note: "Both subclaims are false: 2^9 - 1 = 511 = 7 * 73 is composite, so 130,816 is abundant (proper
+    divisor sum 152,186 != 130,816), and the alternating 6/8 digit pattern breaks at the 6th perfect
+    number 8,589,869,056."
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Echoes Nicomachus I.16's alternating-digit claim and Ibn Fallus's c. 1230 composite Mersenne
+  table. Extracted directly from manuscript inspection during the 1278-1600 CE survey. Concise
+  mathematical summary without verbatim reproduction of copyrighted modern editions.
+error:
+  suspected: false
+  kind: computation
+  origin: transmission
+  propagated: true
+  expected: The 5th perfect number is 2^12*(2^13 - 1) = 33,550,336; even perfect numbers end in 6 or 8
+    but do not alternate.
+  note: Unchecked assumption that 2^9 - 1 = 511 is prime (511 = 7 * 73).

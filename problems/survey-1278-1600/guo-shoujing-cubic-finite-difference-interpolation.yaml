@@ -1,0 +1,39 @@
+id: guo-shoujing-cubic-finite-difference-interpolation
+title: Guo Shoujing and Wang Xun's cubic finite-difference interpolation (Ping-Li-Ding San Cha Fa)
+statement: Any cubic polynomial f(n) = a*n + b*n^2 + c*n^3 with f(0) = 0 is uniquely reconstructed
+  from its initial first, second, and constant third finite differences via triangular-stack basis
+  sums f(n) = d_1*n + d_2*C(n, 2) + d_3*C(n, 3).
+kind: find
+date:
+  earliest: 1280
+  latest: 1281
+  note: Promulgated in the Shoushi li (Season-Granting Astronomical Reform) of 1280 CE.
+source:
+  text: guo-shoujing-shoushi-li
+  author: Guo Shoujing and Wang Xun
+  work: Shoushi li (Season-Granting System)
+  locus: Canon Section 3 (Sivin 2009, pp. 415-419; Zelin Xu 2021, pp. 406-412)
+  citation: "N. Sivin, Granting the Seasons: The Chinese Astronomical Reform of 1280 (Springer, 2009),
+    pp. 415-419; Zelin Xu in X. Jiang (ed.), The High Tide of Science and Technology Development in
+    China, Vol. 3 (Springer, 2021), pp. 406-412."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Exact Newton forward-difference polynomial interpolation identity for degree 3.
+  year: 1280
+  note: With ping-cha (first difference), ding-cha (second difference), and li-cha (constant third
+    difference), the triangular-stack summation reproduces f(n) identically.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Used to model the solar equation of center over a quadrant in the Yuan calendar reform.
+  Extracted during the 1278-1600 CE survey. The source words are not quoted here because the modern
+  edition or study consulted may be in copyright; the locus above identifies where they appear.

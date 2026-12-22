@@ -1,0 +1,37 @@
+id: zhu-shijie-siyuan-yujian-duoji-hockey-stick
+title: Zhu Shijie's higher-order duoji (triangular-stack) hockey-stick summation identities
+statement: For every integer p >= 1 (explicitly formulated by Zhu Shijie for p = 1, 2, 3, 4) and
+  every integer n >= 1, sum_{k=1}^n C(k + p - 1, p) = C(n + p, p + 1).
+kind: find
+date:
+  earliest: 1303
+  latest: 1303
+  note: Published by Zhu Shijie in his Siyuan yujian (1303 CE).
+source:
+  text: zhu-shijie-siyuan-yujian
+  author: Zhu Shijie
+  work: Siyuan yujian (Jade Mirror of the Four Unknowns)
+  locus: Jiao Cao Xing Duan and Guo Duo Die Cang chapters (Zelin Xu 2021, pp. 400-412)
+  citation: Zelin Xu, Chapter 10 in X. Jiang (ed.), The High Tide of Science and Technology
+    Development in China, Vol. 3 (Springer, 2021), pp. 400-412.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Standard combinatorial hockey-stick identity, proved by induction on n.
+  year: 1303
+  note: Base case n = 1 gives C(p, p) = 1 = C(p + 1, p + 1); induction uses Pascal's rule C(n + p - 1,
+    p + 1) + C(n + p - 1, p) = C(n + p, p + 1).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Foundation of Song-Yuan duoji finite-series summation theory. Extracted during the 1278-1600
+  CE survey. The source words are not quoted here because the modern edition or study consulted may
+  be in copyright; the locus above identifies where they appear.

@@ -1,0 +1,47 @@
+id: jacopo-da-firenze-false-cubic-rule
+title: Jacopo da Firenze's false quadratic-style rule for the irreducible cubic a*x^3 = b*x + c
+statement: The depressed cubic equation a*x^3 = b*x + c (a, b, c > 0) is solved in general by a
+  quadratic-style radical formula analogous to a*x^2 = b*x + c.
+kind: yes-no
+date:
+  earliest: 1307
+  latest: 1307
+  note: Written by Jacopo da Firenze in Montpellier in September 1307 CE.
+source:
+  text: jacopo-da-firenze-tractatus-algorismi
+  author: Jacopo da Firenze
+  work: Tractatus algorismi
+  locus: Algebra chapter, irreducible cubic/quartic rules (Hoyrup 2007, pp. 160-178)
+  citation: J. Hoyrup, Jacopo da Firenze's Tractatus Algorismi and Early Italian Abbacus Culture
+    (Birkhauser, 2007), pp. 160-178.
+  witness: MS Vatican Vat. lat. 4826
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: True solution requires nested cube roots (del Ferro/Tartaglia/Cardano 1545); direct
+    numerical counterexample for x^3 = x + 1.
+  year: 1545
+  note: "False: Jacopo's rule applies a quadratic-type square-root formula that does not satisfy a*x^3
+    = b*x + c in general (for x^3 = x + 1, the real root is irrational of degree 3 over Q and cannot
+    lie in any quadratic extension)."
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Earliest extant European vernacular algebra chapter; illustrates early abbacus attempts to
+  extend al-Khwarizmi's six quadratic cases to cubics. Extracted during the 1278-1600 CE survey. The
+  source words are not quoted here because the modern edition or study consulted may be in
+  copyright; the locus above identifies where they appear.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: true
+  expected: Cardano's formula (cube roots of quadratic surds) solves x^3 = p*x + q.
+  note: Repeated in several 14th-century Italian abbacus manuscripts before del Ferro/Tartaglia.

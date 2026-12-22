@@ -1,0 +1,39 @@
+id: madhava-jyesthadeva-asymptotic-power-sums
+title: Madhava and Jyesthadeva's asymptotic sum of p-th powers (discrete integration lemma)
+statement: For every integer p >= 0, lim_{n -> infinity} (1 / n^(p+1)) * sum_{k=1}^n k^p = 1/(p + 1).
+kind: find
+date:
+  earliest: 1400
+  latest: 1530
+  note: Formulated by Madhava (c. 1400) and proved inductively in Jyesthadeva's Ganita-yuktibhasa (c.
+    1530).
+source:
+  text: jyesthadeva-ganita-yuktibhasa
+  author: Madhava of Sangamagrama / Jyesthadeva
+  work: Ganita-yuktibhasa
+  locus: Chapter 6, Section 6.4 (Sarma et al. 2008, Vol. I, pp. 62-67)
+  citation: "K. V. Sarma, K. Ramasubramanian, M. D. Srinivas, and M. S. Sriram, Ganita-yuktibhasa
+    (Rationales in Mathematical Astronomy) of Jyesthadeva, Vol. I: Mathematics (Hindustan Book
+    Agency / Springer, 2008), Section 6.4, pp. 62-67."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved inductively via repeated summations (sankalita) in Jyesthadeva (c. 1530);
+    equivalent to integral_0^1 x^p dx = 1/(p + 1).
+  year: 1530
+  note: Using n*S_p(n) - S_p(n) = sum_{k=1}^{n-1} S_p(k) + ... inductively shows S_p(n) =
+    n^(p+1)/(p+1) + O(n^p).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Core analytical lemma underlying the Kerala school's derivation of the arctangent series.
+  Extracted during the 1278-1600 CE survey. The source words are not quoted here because the modern
+  edition or study consulted may be in copyright; the locus above identifies where they appear.

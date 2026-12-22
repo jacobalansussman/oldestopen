@@ -1,0 +1,38 @@
+id: narayana-pandita-pell-sqrt-approximation
+title: Narayana Pandita's square-root approximation bound via Pell's equation (Vargaprakrti)
+statement: If positive integers x, y satisfy Pell's equation N*x^2 + 1 = y^2 for a non-square
+  integer N >= 2, then y/x approximates sqrt(N) from above with error 0 < y/x - sqrt(N) = 1/(x*(y +
+  x*sqrt(N))) < 1/(2*sqrt(N)*x^2).
+kind: find
+date:
+  earliest: 1356
+  latest: 1370
+  note: Composed by Narayana Pandita in his Bijaganitavatamsa (mid-14th century).
+source:
+  text: narayana-pandita-bijaganitavatamsa
+  author: Narayana Pandita
+  work: Bijaganitavatamsa
+  locus: Rule 86 (Kusuba 1993, p. 36)
+  citation: "T. Kusuba, Combinatorics and Magic Squares in India: A Study of Narayana Pandita's
+    Ganitakaumudi, Chapters 13-14 (PhD diss., Brown University, 1993), p. 36."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Elementary algebraic rationalization of (y - x*sqrt(N))*(y + x*sqrt(N)) = 1.
+  year: 1356
+  note: Since y^2 = N*x^2 + 1 > N*x^2, we have y > x*sqrt(N) > 0, so y/x - sqrt(N) = 1/(x*(y +
+    x*sqrt(N))) < 1/(2*sqrt(N)*x^2).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Applies vargaprakrti (Pell solutions) systematically to rational root approximation.
+  Extracted during the 1278-1600 CE survey. The source words are not quoted here because the modern
+  edition or study consulted may be in copyright; the locus above identifies where they appear.

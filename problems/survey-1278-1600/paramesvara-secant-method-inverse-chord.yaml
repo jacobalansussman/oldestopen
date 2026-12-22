@@ -1,0 +1,38 @@
+id: paramesvara-secant-method-inverse-chord
+title: Paramesvara's two-point secant iteration for inverse chord / versine
+statement: Given target chord C = sqrt(Sin(theta)^2 + Vers(theta)^2) on (0, 2R), Paramesvara's
+  two-point update v_{k+1} = v_k + (C - Crd(v_k))*(v_k - v_{k-1})/(Crd(v_k) - Crd(v_{k-1})) is
+  algebraically identical to the secant method for f(v) = Crd(v) - C = 0.
+kind: construction
+date:
+  earliest: 1430
+  latest: 1443
+  note: Composed by Paramesvara in his Siddhantadipika (c. 1430-1443 CE).
+source:
+  text: paramesvara-siddhantadipika
+  author: Vatasseri Paramesvara
+  work: Siddhantadipika (Supercommentary on Govindasvamin's Mahabhaskariyabhasya)
+  locus: Commentary on Mahabhaskariya IV.22 (Plofker 1996, pp. 247-254)
+  citation: K. Plofker, 'An Example of the Secant Method of Iterative Approximation in a
+    Fifteenth-Century Sanskrit Text,' Historia Mathematica 23 (1996), pp. 246-256.
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Algebraic equivalence and local superlinear convergence analysis in Plofker (1996).
+  year: 1996
+  note: Because Crd(v) = sqrt(2*R*v) is strictly increasing and concave on (0, 2R), the secant
+    iteration converges superlinearly (order (1 + sqrt(5))/2) to v = C^2/(2R).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Early pre-modern appearance of the two-point secant root-finding method. Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

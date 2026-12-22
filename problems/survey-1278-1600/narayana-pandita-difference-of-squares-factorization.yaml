@@ -1,0 +1,40 @@
+id: narayana-pandita-difference-of-squares-factorization
+title: Narayana Pandita's difference-of-squares integer factorization (Varakriya)
+statement: Every odd composite integer z > 1 can be factored as z = (y - x)*(y + x) with positive
+  integers y > x >= 0, found by setting a = floor(sqrt(z)), b = z - a^2, and accumulating successive
+  odd integers 2a + 2k - 1 (k = 1, 2, ...) so that sum_{k=1}^n (2a + 2k - 1) - b = (a + n)^2 - z
+  equals a perfect square x^2.
+kind: construction
+date:
+  earliest: 1356
+  latest: 1356
+  note: Completed by Narayana Pandita in 1356 CE.
+source:
+  text: narayana-pandita-ganitakaumudi
+  author: Narayana Pandita
+  work: Ganitakaumudi
+  locus: Vyavahara 11 (Factorization), verses 2-8 (Kusuba 1993, pp. 25-26)
+  citation: "T. Kusuba, Combinatorics and Magic Squares in India: A Study of Narayana Pandita's
+    Ganitakaumudi, Chapters 13-14 (PhD diss., Brown University, 1993), pp. 25-26."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: "Elementary identity: if z = u*v with u <= v odd, then y = (v + u)/2 and x = (v - u)/2 are
+    integers satisfying y^2 - x^2 = z and y >= floor(sqrt(z))."
+  year: 1356
+  note: Anticipates Fermat's 1643 difference-of-squares factorization algorithm by nearly three
+    centuries.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Algorithmic integer factorization in 14th-century Sanskrit arithmetic. Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

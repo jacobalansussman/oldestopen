@@ -1,0 +1,40 @@
+id: kalonymus-sefer-melakhim-81-decimal-order-squares-cubes
+title: Kalonymus ben Kalonymus's base-10 place-value periodicity of pure decimal squares and cubes (<81>)
+statement: For a single nonzero decimal digit d in {1, ..., 9} and integer k >= 0, d * 10^k is a
+  perfect square if and only if k is even and d in {1, 4, 9} (repeating every 2 decimal orders), and
+  d * 10^k is a perfect cube if and only if 3 | k and d in {1, 8} (repeating every 3 decimal
+  orders).
+kind: classification
+date:
+  earliest: 1317
+  latest: 1328
+  note: Composed c. 1317-1328 CE by Kalonymus ben Kalonymus for King Robert of Anjou.
+source:
+  text: kalonymus-ben-kalonymus-nicomachus-and-melakhim
+  author: Kalonymus ben Kalonymus of Arles
+  work: Sefer Melakhim (The Book of Kings)
+  locus: Part I, Section 2, Proposition <81>, MS Munich BSB Cod.hebr. 290, fol. 61v l. 6 - fol. 62r l. 4
+  citation: MS Munich, Bayerische Staatsbibliothek, Cod.hebr. 290, fols. 61v-62r.
+  witness: MS Munich, BSB Cod.hebr. 290, fols. 61v-62r (direct visual inspection)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Unique prime factorization applied to 5-adic valuation v_5(d * 10^k).
+  year: 1328
+  note: For 1 <= d <= 9, v_5(d) = 0 unless d = 5 (where v_2(5) = 0 != 1 = v_5(5), so 5*10^k has v_2 =
+    k and v_5 = k + 1, which can never both be multiples of 2 or 3). Hence v_5(d*10^k) = k forces 2
+    | k (resp. 3 | k) and d to be a square (resp. cube).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: Final proposition (<81>) of Sefer Melakhim Part I, verified directly from MS Munich BSB
+  Cod.hebr. 290 (in the decimal tradition of Abraham ibn Ezra's Sefer ha-Mispar). Extracted directly
+  from manuscript inspection during the 1278-1600 CE survey. Concise mathematical summary without
+  verbatim reproduction of copyrighted modern editions.

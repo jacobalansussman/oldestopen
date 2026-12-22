@@ -1,0 +1,38 @@
+id: zhu-shijie-fourth-order-newton-forward-difference
+title: Zhu Shijie's fourth-order Newton forward-difference formula (Zhaochafa recruitment sum)
+statement: For every positive integer n, the cumulative cubic recruitment sum satisfies sum_{r=1}^n
+  (r + 2)^3 = 27*n + 37*C(n, 2) + 24*C(n, 3) + 6*C(n, 4) = sum_{j=1}^4 C(n, j) * Delta^j f(0), and
+  analogously sum_{r=1}^n (r + 4)^2 = 25*n + 11*C(n, 2) + 2*C(n, 3).
+kind: find
+date:
+  earliest: 1303
+  latest: 1303
+  note: Published by Zhu Shijie in his Siyuan yujian (1303 CE).
+source:
+  text: zhu-shijie-siyuan-yujian
+  author: Zhu Shijie
+  work: Siyuan yujian (Jade Mirror of the Four Unknowns)
+  locus: Zhaochafa recruitment problems (Zelin Xu 2021, pp. 410-412, eqs. 10.9-10.10)
+  citation: Zelin Xu, Chapter 10 in X. Jiang (ed.), The High Tide of Science and Technology
+    Development in China, Vol. 3 (Springer, 2021), pp. 410-412, eqs. (10.9)-(10.10).
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Exact polynomial identity verified by induction on n and binomial expansion.
+  year: 1303
+  note: For n = 1, 2, 3, 4 both sides equal 27, 91, 216, 432; since both sides are degree-4
+    polynomials vanishing at 0, equality holds for all n >= 1.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Anticipates the Newton-Gregory forward-difference formula by over 360 years. Extracted during
+  the 1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

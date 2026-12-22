@@ -1,0 +1,40 @@
+id: stevin-polynomial-euclidean-gcd
+title: Simon Stevin's Euclidean GCD algorithm for univariate polynomials (L'Arithmetique Bk. II
+  Prob. LIII)
+statement: For any two nonzero univariate polynomials f, g in Q[x], repeated Euclidean polynomial
+  division terminates at a last nonzero remainder that is a greatest common divisor gcd(f, g) in
+  Q[x].
+kind: construction
+date:
+  earliest: 1585
+  latest: 1585
+  note: Published in Simon Stevin's L'Arithmetique (Leiden, 1585).
+source:
+  text: stevin-larithmetique-de-thiende
+  author: Simon Stevin
+  work: L'Arithmetique
+  locus: Book II, Problem LIII (Struik 1958, Vol. IIB, pp. 471, 577)
+  citation: "D. J. Struik (ed.), The Principal Works of Simon Stevin, Vol. IIB: Mathematics (C. V.
+    Swets & Zeitlinger, Amsterdam, 1958), pp. 471, 577."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: First extension of Euclid Elements VII.2 from integers to polynomials by Stevin (1585);
+    standard Euclidean domain theorem for F[x].
+  year: 1585
+  note: Because deg(r) < deg(g) strictly decreases at each step over a field, Euclidean division
+    terminates in finitely many steps and preserves the ideal (f, g).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: First explicit Euclidean GCD algorithm for polynomials in mathematical history. Extracted
+  during the 1278-1600 CE survey. The source words are not quoted here because the modern edition or
+  study consulted may be in copyright; the locus above identifies where they appear.

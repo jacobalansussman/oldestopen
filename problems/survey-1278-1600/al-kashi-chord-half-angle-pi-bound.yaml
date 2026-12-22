@@ -1,0 +1,40 @@
+id: al-kashi-chord-half-angle-pi-bound
+title: Al-Kashi's half-angle chord recurrence and 16-digit bound for 2*pi
+statement: In a circle of radius r, the supplementary chord satisfies crd(pi - theta/2) =
+  sqrt(2*r*(r + crd(pi - theta))) (equivalently cos(theta/2) = sqrt((1 + cos(theta))/2)); iterating
+  28 times from an inscribed equilateral triangle yields the 3*2^28-gon bound 2*pi =
+  6.2831853071795865 with error strictly less than 60^(-9).
+kind: find
+date:
+  earliest: 1424
+  latest: 1424
+  note: Completed by Jamshid al-Kashi in Samarkand in July 1424 CE.
+source:
+  text: jamshid-al-kashi-risala-al-muhitiyya
+  author: Ghiyath al-Din Jamshid Mas'ud al-Kashi
+  work: al-Risala al-Muhitiyya (Treatise on the Circumference)
+  locus: Sections 1 and 5-8 (Azarian 2010, pp. 68-77)
+  citation: "M. K. Azarian, 'Al-Risala al-Muhitiyya: A Summary,' Missouri Journal of Mathematical
+    Sciences 22(2) (2010), pp. 64-85 (esp. pp. 68-77)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved geometrically by al-Kashi (1424) using similar right triangles in a semicircle;
+    numerical accuracy verified to 9 sexagesimal / 16 decimal places.
+  year: 1424
+  note: Exact trigonometric half-angle identity; 28 iterations reach a regular polygon of 805,306,368
+    sides, bounding 2*pi to 6;16,59,28,1,34,51,46,14,50 (base 60).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Landmark 15th-century precision computation of pi. Extracted during the 1278-1600 CE survey.
+  The source words are not quoted here because the modern edition or study consulted may be in
+  copyright; the locus above identifies where they appear.

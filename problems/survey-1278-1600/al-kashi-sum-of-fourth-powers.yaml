@@ -1,0 +1,38 @@
+id: al-kashi-sum-of-fourth-powers
+title: Al-Kashi's closed-form formula for the sum of fourth powers (Book V Ch. 3 Rule 14)
+statement: For every positive integer n, sum_{i=1}^n i^4 = (((sum_{i=1}^n i) - 1)/5 + sum_{i=1}^n i)
+  * (sum_{i=1}^n i^2) = n*(n + 1)*(2*n + 1)*(3*n^2 + 3*n - 1)/30.
+kind: find
+date:
+  earliest: 1427
+  latest: 1427
+  note: Completed by Jamshid al-Kashi in Samarkand in 1427 CE.
+source:
+  text: jamshid-al-kashi-miftah-al-hisab
+  author: Ghiyath al-Din Jamshid Mas'ud al-Kashi
+  work: Miftah al-hisab (The Key of Arithmetic)
+  locus: Book V, Chapter 3, Rule 14, p. 91
+  citation: "N. Aydin, L. Hammoudi, and G. Bakbouk, Al-Kashi's Miftah al-Hisab, Vol. III: Algebra
+    (Birkhauser/Springer, 2022), Book V Ch. 3 Rule 14, p. 91."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: First proved geometrically by Ibn al-Haytham (c. 1020); stated in compact factorized form
+    in terms of T_n and sum of squares by al-Kashi (1427).
+  year: 1020
+  note: Since sum_{i=1}^n i = n(n+1)/2, ((T_n - 1)/5 + T_n) = (3n^2 + 3n - 1)/5, whose product with
+    n(n+1)(2n+1)/6 equals sum_{i=1}^n i^4 by induction on n.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Follows Rules 10-13 for sums of pronic products, squares, and cubes. Extracted during the
+  1278-1600 CE survey. The source words are not quoted here because the modern edition or study
+  consulted may be in copyright; the locus above identifies where they appear.

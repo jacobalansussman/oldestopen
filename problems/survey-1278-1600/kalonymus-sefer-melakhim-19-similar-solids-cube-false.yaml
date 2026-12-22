@@ -1,0 +1,48 @@
+id: kalonymus-sefer-melakhim-19-similar-solids-cube-false
+title: Kalonymus ben Kalonymus's false claim that the product of two similar solid numbers is a cube
+  (<19>)
+statement: "If two solid numbers a = x_1*y_1*z_1 and b = x_2*y_2*z_2 are similar (x_1 : x_2 = y_1 :
+  y_2 = z_1 : z_2), then their product a*b is always a cube."
+kind: yes-no
+date:
+  earliest: 1317
+  latest: 1328
+  note: Composed c. 1317-1328 CE by Kalonymus ben Kalonymus for King Robert of Anjou.
+source:
+  text: kalonymus-ben-kalonymus-nicomachus-and-melakhim
+  author: Kalonymus ben Kalonymus of Arles
+  work: Sefer Melakhim (The Book of Kings)
+  locus: Part I, Section 2, Proposition <19>, MS Munich BSB Cod.hebr. 290, fol. 58r, ll. 2-5
+  citation: MS Munich, Bayerische Staatsbibliothek, Cod.hebr. 290, fol. 58r, ll. 2-5 (cataloged in T.
+    Levy, Arabic Sciences and Philosophy 6 (1996), pp. 76-82).
+  witness: MS Munich, BSB Cod.hebr. 290, fol. 58r, ll. 2-5 (direct visual inspection)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "false"
+proof:
+  citation: "Direct arithmetic counterexample: 6 = 1*2*3 and 48 = 2*4*6."
+  year: 1328
+  note: "Refuted immediately: a = 1*2*3 = 6 and b = 2*4*6 = 48 are similar solid numbers (ratio of
+    sides 1 : 2), yet a*b = 288 = 2^5 * 3^2 is not a cube. (In general, a*b = k^3 * a^2 is a cube
+    iff a itself is a cube.)"
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: as-written
+other_formalizations: []
+notes: False over-generalization of Euclid Elements IX.1 (which holds for similar plane numbers
+  yielding a square, stated correctly in <18>, but not for two similar solids). Extracted directly
+  from manuscript inspection during the 1278-1600 CE survey. Concise mathematical summary without
+  verbatim reproduction of copyrighted modern editions.
+error:
+  suspected: false
+  kind: conceptual
+  origin: composition
+  propagated: false
+  expected: The product of THREE mutually similar solid numbers (or a ratio of two similar solids,
+    Euclid VIII.27) relates to cubes, not the product of two.
+  note: Over-analogized from <18> (Euclid IX.1 for similar plane numbers).

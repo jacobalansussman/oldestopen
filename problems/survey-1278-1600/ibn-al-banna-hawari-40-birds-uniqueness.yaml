@@ -1,0 +1,39 @@
+id: ibn-al-banna-hawari-40-birds-uniqueness
+title: Uniqueness of the positive integer solution to the 40-birds Diophantine system
+statement: The linear Diophantine system x + y + z = 40 and (1/8)*x + 2*y + 3*z = 40 in positive
+  integers x, y, z has the unique solution (x, y, z) = (24, 11, 5).
+kind: find
+date:
+  earliest: 1305
+  latest: 1305
+  note: Composed in 1305 CE by al-Hawari commenting on Ibn al-Banna's Talkhis.
+source:
+  text: abd-al-aziz-al-hawari-lubab-al-talkhis
+  author: Abd al-Aziz al-Hawari (commenting on Ibn al-Banna al-Marrakushi)
+  work: al-Lubab fi sharh Talkhis a'mal al-hisab
+  locus: Double false position (kiffat) chapter (Abdeljaouad & Oaks 2013, pp. 25-26)
+  citation: "M. Abdeljaouad and J. A. Oaks, 'Al-Hawari's Essential Commentary: Arabic Arithmetic in
+    the Fourteenth Century,' Suhayl 12 (2013), pp. 9-44 (esp. pp. 25-26)."
+  witness: null
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Proved by al-Hawari (1305) via double false position and divisibility 8 | x; elementary
+    integer arithmetic.
+  year: 1305
+  note: Clearing denominators gives x + 16y + 24z = 320; subtracting x + y + z = 40 gives 15y + 23z =
+    280. Modulo 15, 8z = 10 (mod 15), forcing z = 5 (mod 15); positivity of y requires z = 5, hence
+    y = 11 and x = 24.
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Maghrebi indeterminate 'hundred fowls' variant with explicit uniqueness proof. Extracted
+  during the 1278-1600 CE survey. The source words are not quoted here because the modern edition or
+  study consulted may be in copyright; the locus above identifies where they appear.

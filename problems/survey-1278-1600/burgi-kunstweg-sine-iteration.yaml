@@ -1,0 +1,43 @@
+id: burgi-kunstweg-sine-iteration
+title: Jost Burgi's 1592 Kunstweg additive-halving sine iteration and Perron-Frobenius convergence
+statement: Let M be the n x n matrix with M_{j,k} = min(j, k) for 1 <= k < n and M_{j,n} = j/2
+  (representing one forward-backward cumulative-sum and halving pass of Burgi's Kunstweg). Then v =
+  (sin(pi/(2n)), sin(2*pi/(2n)), ..., sin(n*pi/(2n)))^T is a positive eigenvector of M with dominant
+  eigenvalue mu = 1/(4*sin^2(pi/(4n))), and for every nonzero non-negative initial vector w, (M^k
+  w)_j / (M^k w)_n -> sin(j*pi/(2n)) as k -> infinity.
+kind: yes-no
+date:
+  earliest: 1592
+  latest: 1592
+  note: Presented by Jost Burgi to Emperor Rudolf II in July 1592 (autograph MS Wroclaw IV Qu. 38a).
+source:
+  text: burgi-coss-fundamentum-astronomiae
+  author: Jost Burgi
+  work: Fundamentum Astronomiae
+  locus: Book I, Chapter 11 (Folkerts, Launert & Thom 2016, pp. 140-147)
+  citation: M. Folkerts, D. Launert, and A. Thom, 'Jost Burgi's method for calculating sines,'
+    Historia Mathematica 43 (2016), pp. 133-147 (esp. pp. 140-147).
+  witness: MS Wroclaw, Biblioteka Uniwersytecka, IV Qu. 38a (1592 autograph)
+  original: null
+  translation: null
+  emendation: null
+  attribution: unchecked
+  attribution_note: null
+status: "true"
+proof:
+  citation: Used without proof by Jost Burgi (1592); rigorously proved in 2016 by Andreas Thom in
+    Folkerts, Launert & Thom, Historia Mathematica 43 (2016), pp. 143-147.
+  year: 2016
+  note: Because M has strictly positive entries, the Perron-Frobenius theorem guarantees global
+    projective convergence of power iteration M^k w to the unique positive eigenvector, verified
+    explicitly by trigonometric telescoping to be sin(j*pi/(2n)).
+lean:
+  statement: null
+  resolution: null
+  fidelity: unchecked
+  reading: edited
+other_formalizations: []
+notes: Remarkable 1592 iterative algorithm using only additions and halving whose manuscript text
+  was rediscovered and rigorously proved in 2016. Extracted during the 1278-1600 CE survey. The
+  source words are not quoted here because the modern edition or study consulted may be in
+  copyright; the locus above identifies where they appear.
