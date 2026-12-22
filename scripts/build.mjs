@@ -680,16 +680,16 @@ const uncatalogedCount = problems.length - listedAll.n;
 const entriesPage = `
 <section>
   <h1>Entries</h1>
-  <p>This index lists all ${fmtNum(listedAll.n)} problems and claims extracted from ${fmtNum(textsWithEntries.length)}
-  cataloged source texts—${fmtNum(listedAll.yes)} true, ${fmtNum(listedAll.no)} false, and ${fmtNum(listedAll.open)}
-  open—with ${fmtNum(listedAll.lean)} verified in Lean.${uncatalogedCount ? ` (${fmtNum(uncatalogedCount)} later
-  backup ${uncatalogedCount === 1 ? 'entry appears' : 'entries appear'} on the <a href="index.html">Problems</a> page.)` : ''}
-  Extraction depth differs by era: up to ${SCOPE_LIMIT}&nbsp;CE we extract every individual problem, claim, and worked
-  exercise exhaustively; for ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE and 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE we
-  audit all obtainable texts for open problems, but record only representative settled propositions and notable false
-  claims as individual entries rather than transcribing every routine solved textbook exercise. Texts are grouped by
-  date range and ordered oldest first; entries marked "attribution not yet verified" come from a single pass through
-  the text.</p>
+  <p>This index lists the ${fmtNum(listedAll.n)} problems and claims recorded as individual entries across
+  ${fmtNum(textsWithEntries.length)} of our ${fmtNum(catalog.length)} cataloged source texts—${fmtNum(listedAll.yes)}
+  true, ${fmtNum(listedAll.no)} false, and ${fmtNum(listedAll.open)} open—with ${fmtNum(listedAll.lean)} verified in
+  Lean.${uncatalogedCount ? ` (${fmtNum(uncatalogedCount)} later backup ${uncatalogedCount === 1 ? 'entry appears' : 'entries appear'} on the <a href="index.html">Problems</a> page.)` : ''}
+  Only texts with individually extracted entries appear below; see <a href="catalog.html">Sources</a> for the full
+  catalog of ${fmtNum(catalog.length)} texts. Up to ${SCOPE_LIMIT}&nbsp;CE we extract every individual problem, claim,
+  and worked exercise exhaustively; for ${SCOPE_LIMIT}–${THIRD_SURVEY_LIMIT}&nbsp;CE we audit obtainable texts for open
+  problems but record only representative settled propositions and notable false claims as individual entries rather
+  than transcribing every routine solved textbook exercise. Texts are grouped by date range and ordered oldest first;
+  entries marked "attribution not yet verified" come from a single pass through the text.</p>
   <p class="catalog-controls"><button class="toggle-all" type="button">Expand all</button></p>
 </section>
 ${ERAS.map(([label, inEra]) => {
