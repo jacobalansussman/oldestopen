@@ -61,7 +61,7 @@ An anonymous fragment in Paris, BnF arabe 2457, fol. 81r–86r (copied 969–972
 | Pacioli, *Summa de arithmetica* (1494), fols. 14v and 15v | Asks it of a number supplied in advance and calls the answer "difficillima" (see below). | Yes, provisionally the first |
 | Tartaglia, *General trattato* II (1556), fols. 143r–144r (read in OCR only) | Repeats Pacioli: very difficult, with rules that work only by trial. | Repeats Pacioli |
 | Gosselin (1577) | Starts from a number already known to be congruent and finds its square. | No |
-| Barlow (1811); Cunliffe (1818) | Prove 1 and 2 are not congruent; give a method "when $n$ is given." | Close |
+| Barlow (1811); Cunliffe (1817) | Prove 1 and 2 are not congruent; give a method "when $n$ is given." | Close |
 | Genocchi (1855); Collins (1855 abstract; 1858 tract "on the possible and impossible cases…") | Systematically classify numbers as congruent or not: prove no prime $8m + 3$ is congruent and identify all congruent numbers below 20 ($5, 6, 7, 13, 14, 15$). | Yes; the first systematic answers we know of |
 
 **What Pacioli says** (read on the page images of the [Smithsonian copy](https://archive.org/details/summadearithmeti00paci); abbreviations expanded):
