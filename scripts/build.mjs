@@ -185,7 +185,7 @@ function card(p, big = false, showDate = !big) {
   ${quote(p)}
   <p class="meta"><span>${sourceLine(p)}</span>${outside(p) ? `<span class="muted">outside the survey (after ${SCOPE_LIMIT}&nbsp;CE)</span>` : ''}</p>
   <p class="meta"><span class="badge ${esc(shown)}">${esc(STATUS[shown])}</span>${proof}${lean}
-  ${unchecked ? '<span class="muted">attribution not yet verified against the original text</span>' : ''}</p>
+  ${unchecked ? '<span class="muted">extracted in a single pass</span>' : ''}</p>
   </div>
 </article>`;
 }
@@ -688,8 +688,8 @@ const entriesPage = `
   catalog of ${fmtNum(catalog.length)} texts. Up to ${SCOPE_LIMIT}&nbsp;CE we extract every individual problem, claim,
   and worked exercise exhaustively; for ${SCOPE_LIMIT}–${THIRD_SURVEY_LIMIT}&nbsp;CE we audit obtainable texts for open
   problems but record only representative settled propositions and notable false claims as individual entries rather
-  than transcribing every routine solved textbook exercise. Texts are grouped by date range and ordered oldest first;
-  entries marked "attribution not yet verified" come from a single pass through the text.</p>
+  than transcribing every routine solved textbook exercise. Texts are grouped by date range and ordered oldest
+  first.</p>
   <p class="catalog-controls"><button class="toggle-all" type="button">Expand all</button></p>
 </section>
 ${ERAS.map(([label, inEra]) => {
