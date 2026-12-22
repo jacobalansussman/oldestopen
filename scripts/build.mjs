@@ -185,7 +185,7 @@ function card(p, big = false, showDate = !big) {
   ${quote(p)}
   <p class="meta"><span>${sourceLine(p)}</span>${outside(p) ? `<span class="muted">outside the survey (after ${SCOPE_LIMIT}&nbsp;CE)</span>` : ''}</p>
   <p class="meta"><span class="badge ${esc(shown)}">${esc(STATUS[shown])}</span>${proof}${lean}
-  ${unchecked ? '<span class="muted">extracted in a single pass</span>' : ''}</p>
+  ${unchecked ? '<span class="muted">single reading</span>' : ''}</p>
   </div>
 </article>`;
 }
