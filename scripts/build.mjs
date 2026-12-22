@@ -684,8 +684,12 @@ const entriesPage = `
   cataloged source texts—${fmtNum(listedAll.yes)} true, ${fmtNum(listedAll.no)} false, and ${fmtNum(listedAll.open)}
   open—with ${fmtNum(listedAll.lean)} verified in Lean.${uncatalogedCount ? ` (${fmtNum(uncatalogedCount)} later
   backup ${uncatalogedCount === 1 ? 'entry appears' : 'entries appear'} on the <a href="index.html">Problems</a> page.)` : ''}
-  Texts are grouped by date range and ordered oldest first; entries marked "attribution not yet verified" come from a
-  single pass through the text.</p>
+  Extraction depth differs by era: up to ${SCOPE_LIMIT}&nbsp;CE we extract every individual problem, claim, and worked
+  exercise exhaustively; for ${SCOPE_LIMIT}–${SECOND_SURVEY_LIMIT}&nbsp;CE and 1278–${THIRD_SURVEY_LIMIT}&nbsp;CE we
+  audit all obtainable texts for open problems, but record only representative settled propositions and notable false
+  claims as individual entries rather than transcribing every routine solved textbook exercise. Texts are grouped by
+  date range and ordered oldest first; entries marked "attribution not yet verified" come from a single pass through
+  the text.</p>
   <p class="catalog-controls"><button class="toggle-all" type="button">Expand all</button></p>
 </section>
 ${ERAS.map(([label, inEra]) => {
