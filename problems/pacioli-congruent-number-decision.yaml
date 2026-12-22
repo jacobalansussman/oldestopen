@@ -47,15 +47,16 @@ proof:
     Rank conjecture: OpenAI, “The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ”
     (github.com/openai/math, family 386; released with a Lean formalization on December 19, 2026). Decision criteria:
     J. B. Tunnell, “A classical Diophantine problem and modular forms of weight 3/2,” Inventiones Mathematicae 72
-    (1983), 323–334; and our standalone weak-BSD-only Hecke–Mellin decision procedure in Lean 4 (under review prior to
-    public release).
+    (1983), 323–334; and our standalone weak-BSD-only Hecke–Mellin decision procedure in Lean 4
+    (pacioli_race_decides; github.com/jacobalansussman/pacioli-congruent-lean; companion paper hexagon:2612.05753).
   year: 2026
   note: |
     Conditional on OpenAI's December 19, 2026 proof of the rank part of BSD, which is public but not yet peer-reviewed
     (listed as "unchecked" in OpenAI's catalog). Tunnell's 1983 criterion decides the congruent number problem assuming
-    weak BSD for E_n : y² = x³ − n²x, and we have also formalized a standalone Lean 4 decision procedure taking only
-    WeakBSD (currently under review before public release). If the weak BSD proof is withdrawn or a gap is found, this
-    entry returns to open ahead of Goldbach (1742).
+    weak BSD for E_n : y² = x³ − n²x, and our standalone Lean 4 package (github.com/jacobalansussman/pacioli-congruent-lean;
+    companion paper at https://hexagonmath.org/abs/2612.05753) proves termination and soundness of a computable
+    decision procedure taking only WeakBSD as an explicit hypothesis (not compiled together with OpenAI's proof). If
+    the weak BSD proof is withdrawn or a gap is found, this entry returns to open ahead of Goldbach (1742).
 lean:
   statement: null
   resolution: null
